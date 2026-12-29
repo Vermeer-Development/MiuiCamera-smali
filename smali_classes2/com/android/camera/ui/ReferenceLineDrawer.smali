@@ -149,7 +149,7 @@
 
 # virtual methods
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 26
+    .locals 28
 
     move-object/from16 v0, p0
 
@@ -242,7 +242,7 @@
 
     move-result v12
 
-    if-nez v12, :cond_19
+    if-nez v12, :cond_18
 
     invoke-virtual {v4, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -250,16 +250,12 @@
 
     if-nez v12, :cond_4
 
-    move-object/from16 v25, v1
-
-    move-object/from16 v24, v2
-
-    goto/16 :goto_1a
+    goto/16 :goto_17
 
     :cond_4
     iget-boolean v12, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->r:Z
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v13
 
@@ -267,7 +263,7 @@
 
     int-to-float v13, v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v14
 
@@ -280,7 +276,9 @@
     :goto_1
     iget v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
 
-    if-ge v15, v5, :cond_8
+    if-ge v15, v5, :cond_7
+
+    const/high16 v16, 0x3f800000    # 1.0f
 
     int-to-float v10, v15
 
@@ -292,331 +290,211 @@
 
     sget v5, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
 
-    sub-float v5, v10, v5
+    sub-float v18, v10, v5
 
-    sget v18, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+    sget v5, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
 
-    add-float v10, v10, v18
+    add-float v20, v10, v5
 
-    iget-boolean v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+    iget-boolean v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
 
-    if-eqz v3, :cond_5
+    if-eqz v5, :cond_5
 
     if-eqz v12, :cond_5
 
-    move-object/from16 v24, v2
+    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    iget-object v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+    if-ne v10, v7, :cond_5
 
-    if-ne v2, v7, :cond_6
+    if-ne v15, v11, :cond_5
 
-    if-ne v15, v11, :cond_6
-
-    iget v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    int-to-float v2, v2
-
-    div-float v22, v14, v2
-
-    iget-object v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v5
-
-    move/from16 v21, v10
-
-    move-object/from16 v23, v2
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    int-to-float v3, v2
-
-    div-float v3, v14, v3
-
-    const/16 v18, 0x1
-
-    add-int/lit8 v2, v2, -0x1
-
-    int-to-float v2, v2
-
-    mul-float/2addr v3, v2
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    add-float v20, v3, v2
-
-    sub-float v22, v14, v2
-
-    iget-object v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v2
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    :goto_2
-    const/4 v2, 0x1
-
-    goto :goto_3
-
-    :cond_5
-    move-object/from16 v24, v2
-
-    :cond_6
-    if-eqz v3, :cond_7
-
-    if-eqz v12, :cond_7
-
-    iget-object v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    if-ne v2, v9, :cond_7
-
-    const/4 v2, 0x1
-
-    if-ne v15, v2, :cond_7
-
-    iget v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    int-to-float v2, v2
-
-    div-float v22, v14, v2
-
-    iget-object v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v5
-
-    move/from16 v21, v10
-
-    move-object/from16 v23, v2
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    int-to-float v3, v2
-
-    div-float v3, v14, v3
-
-    const/16 v18, 0x1
-
-    add-int/lit8 v2, v2, -0x1
-
-    int-to-float v2, v2
-
-    mul-float/2addr v3, v2
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    add-float v20, v3, v2
-
-    sub-float v22, v14, v2
-
-    iget-object v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v2
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_2
-
-    :cond_7
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    sub-float v22, v14, v2
-
-    iget-object v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v5
-
-    move/from16 v21, v10
-
-    move-object/from16 v23, v2
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_2
-
-    :goto_3
-    add-int/2addr v15, v2
-
-    move v3, v2
-
-    move-object/from16 v2, v24
-
-    goto/16 :goto_1
-
-    :cond_8
-    move-object/from16 v24, v2
-
-    move v2, v3
-
-    iget-boolean v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
-
-    xor-int/2addr v3, v2
-
-    const/4 v2, 0x0
-
-    :goto_4
     iget v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    if-gt v2, v5, :cond_f
-
-    if-eqz v2, :cond_9
-
-    if-ne v2, v5, :cond_b
-
-    :cond_9
-    if-nez v2, :cond_a
-
-    iget-boolean v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
-
-    if-nez v10, :cond_b
-
-    :cond_a
-    if-ne v2, v5, :cond_e
-
-    iget-boolean v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
-
-    if-eqz v10, :cond_e
-
-    :cond_b
-    int-to-float v10, v2
-
-    mul-float/2addr v10, v14
 
     int-to-float v5, v5
 
-    div-float/2addr v10, v5
+    div-float v21, v14, v5
 
-    sget v5, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+    iget-object v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
 
-    sub-float v5, v10, v5
+    const/high16 v19, 0x3f800000    # 1.0f
+
+    move-object/from16 v17, p1
+
+    move-object/from16 v22, v5
+
+    invoke-virtual/range {v17 .. v22}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    iget v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    int-to-float v10, v5
+
+    div-float v10, v14, v10
+
+    sub-int/2addr v5, v3
+
+    int-to-float v5, v5
+
+    mul-float/2addr v10, v5
+
+    add-float v19, v10, v16
+
+    sub-float v21, v14, v16
+
+    iget-object v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v22, v5
+
+    invoke-virtual/range {v17 .. v22}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_2
+
+    :cond_5
+    if-eqz v5, :cond_6
+
+    if-eqz v12, :cond_6
+
+    iget-object v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    if-ne v5, v9, :cond_6
+
+    if-ne v15, v3, :cond_6
+
+    iget v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    int-to-float v5, v5
+
+    div-float v21, v14, v5
+
+    iget-object v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    const/high16 v19, 0x3f800000    # 1.0f
+
+    move-object/from16 v17, p1
+
+    move-object/from16 v22, v5
+
+    invoke-virtual/range {v17 .. v22}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    iget v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    int-to-float v10, v5
+
+    div-float v10, v14, v10
+
+    sub-int/2addr v5, v3
+
+    int-to-float v5, v5
+
+    mul-float/2addr v10, v5
+
+    add-float v19, v10, v16
+
+    sub-float v21, v14, v16
+
+    iget-object v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v22, v5
+
+    invoke-virtual/range {v17 .. v22}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_2
+
+    :cond_6
+    sub-float v21, v14, v16
+
+    iget-object v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    const/high16 v19, 0x3f800000    # 1.0f
+
+    move-object/from16 v17, p1
+
+    move-object/from16 v22, v5
+
+    invoke-virtual/range {v17 .. v22}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    :goto_2
+    add-int/2addr v15, v3
+
+    goto :goto_1
+
+    :cond_7
+    const/high16 v16, 0x3f800000    # 1.0f
+
+    iget-boolean v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
+
+    xor-int/2addr v5, v3
+
+    const/4 v10, 0x0
+
+    :goto_3
+    iget v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    if-gt v10, v15, :cond_e
+
+    if-eqz v10, :cond_8
+
+    if-ne v10, v15, :cond_a
+
+    :cond_8
+    if-nez v10, :cond_9
+
+    iget-boolean v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
+
+    if-nez v11, :cond_a
+
+    :cond_9
+    if-ne v10, v15, :cond_d
+
+    iget-boolean v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
+
+    if-eqz v11, :cond_d
+
+    :cond_a
+    int-to-float v11, v10
+
+    mul-float/2addr v11, v14
+
+    int-to-float v15, v15
+
+    div-float/2addr v11, v15
+
+    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v24, v11, v15
 
     sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
 
-    add-float/2addr v10, v15
+    add-float v26, v11, v15
 
-    iget-boolean v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+    iget-boolean v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
 
-    if-eqz v15, :cond_c
+    if-eqz v11, :cond_b
 
-    if-eqz v12, :cond_c
+    if-eqz v12, :cond_b
 
-    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v11, v6, :cond_c
+    if-ne v15, v6, :cond_b
 
-    const/4 v11, 0x1
+    if-ne v10, v3, :cond_b
 
-    if-ne v2, v11, :cond_c
-
-    int-to-float v11, v3
+    int-to-float v11, v5
 
     iget v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
 
     int-to-float v15, v15
 
-    div-float v21, v13, v15
+    div-float v25, v13, v15
 
     iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
 
-    move-object/from16 v18, p1
+    move-object/from16 v22, p1
 
-    move/from16 v19, v11
+    move/from16 v23, v11
 
-    move/from16 v20, v5
+    move-object/from16 v27, v15
 
-    move/from16 v22, v10
-
-    move-object/from16 v23, v15
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
-
-    move-object/from16 v25, v1
-
-    int-to-float v1, v15
-
-    div-float v1, v13, v1
-
-    const/16 v18, 0x1
-
-    add-int/lit8 v15, v15, -0x1
-
-    int-to-float v15, v15
-
-    mul-float/2addr v1, v15
-
-    add-float v19, v1, v11
-
-    sub-float v21, v13, v11
-
-    iget-object v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v1
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    :goto_5
-    const/4 v1, 0x1
-
-    goto :goto_6
-
-    :cond_c
-    move-object/from16 v25, v1
-
-    if-eqz v15, :cond_d
-
-    if-eqz v12, :cond_d
-
-    iget-object v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    if-ne v1, v8, :cond_d
-
-    const/4 v1, 0x2
-
-    if-ne v2, v1, :cond_d
-
-    int-to-float v1, v3
-
-    iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
-
-    int-to-float v11, v11
-
-    div-float v21, v13, v11
-
-    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v1
-
-    move/from16 v20, v5
-
-    move/from16 v22, v10
-
-    move-object/from16 v23, v11
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
 
@@ -624,311 +502,374 @@
 
     div-float v15, v13, v15
 
-    const/16 v18, 0x1
-
-    add-int/lit8 v11, v11, -0x1
+    sub-int/2addr v11, v3
 
     int-to-float v11, v11
 
     mul-float/2addr v15, v11
 
-    add-float v19, v15, v1
+    add-float v15, v15, v23
 
-    sub-float v21, v13, v1
-
-    iget-object v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v1
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_5
-
-    :cond_d
-    int-to-float v1, v3
-
-    sub-float v21, v13, v1
+    sub-float v25, v13, v23
 
     iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
 
-    move-object/from16 v18, p1
+    move-object/from16 v27, v11
 
-    move/from16 v19, v1
+    move/from16 v23, v15
 
-    move/from16 v20, v5
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    move/from16 v22, v10
+    goto :goto_4
 
-    move-object/from16 v23, v11
+    :cond_b
+    if-eqz v11, :cond_c
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    if-eqz v12, :cond_c
 
-    goto :goto_5
+    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    :cond_e
-    move-object/from16 v25, v1
-
-    goto :goto_5
-
-    :goto_6
-    add-int/2addr v2, v1
-
-    move-object/from16 v1, v25
+    if-ne v11, v8, :cond_c
 
     const/4 v11, 0x2
 
-    goto/16 :goto_4
+    if-ne v10, v11, :cond_c
+
+    int-to-float v11, v5
+
+    iget v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+
+    int-to-float v15, v15
+
+    div-float v25, v13, v15
+
+    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move/from16 v23, v11
+
+    move-object/from16 v27, v15
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+
+    int-to-float v15, v11
+
+    div-float v15, v13, v15
+
+    sub-int/2addr v11, v3
+
+    int-to-float v11, v11
+
+    mul-float/2addr v15, v11
+
+    add-float v15, v15, v23
+
+    sub-float v25, v13, v23
+
+    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v27, v11
+
+    move/from16 v23, v15
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_4
+
+    :cond_c
+    int-to-float v11, v5
+
+    sub-float v25, v13, v11
+
+    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move/from16 v23, v11
+
+    move-object/from16 v27, v15
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    :cond_d
+    :goto_4
+    add-int/2addr v10, v3
+
+    const/4 v11, 0x2
+
+    goto/16 :goto_3
+
+    :cond_e
+    move v10, v3
+
+    :goto_5
+    iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+
+    if-ge v10, v11, :cond_11
+
+    int-to-float v15, v10
+
+    mul-float/2addr v15, v13
+
+    int-to-float v11, v11
+
+    div-float v23, v15, v11
+
+    sget v11, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+
+    add-float v25, v23, v11
+
+    iget-boolean v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+
+    if-eqz v11, :cond_f
+
+    if-eqz v12, :cond_f
+
+    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    if-ne v15, v9, :cond_f
+
+    if-ne v10, v3, :cond_f
+
+    iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    int-to-float v11, v11
+
+    div-float v26, v14, v11
+
+    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    move-object/from16 v22, p1
+
+    move-object/from16 v27, v11
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    int-to-float v15, v11
+
+    div-float v15, v14, v15
+
+    sub-int/2addr v11, v3
+
+    int-to-float v11, v11
+
+    mul-float/2addr v15, v11
+
+    add-float v24, v15, v16
+
+    sub-float v26, v14, v16
+
+    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v27, v11
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_6
 
     :cond_f
-    move-object/from16 v25, v1
-
-    const/4 v1, 0x1
-
-    :goto_7
-    iget v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
-
-    if-ge v1, v2, :cond_12
-
-    int-to-float v5, v1
-
-    mul-float/2addr v5, v13
-
-    int-to-float v2, v2
-
-    div-float v2, v5, v2
-
-    sget v5, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float/2addr v5, v2
-
-    iget-boolean v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
-
-    if-eqz v10, :cond_10
+    if-eqz v11, :cond_10
 
     if-eqz v12, :cond_10
 
     iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v11, v9, :cond_10
+    if-ne v11, v7, :cond_10
 
-    const/4 v11, 0x1
+    const/4 v11, 0x2
 
-    if-ne v1, v11, :cond_10
+    if-ne v10, v11, :cond_10
 
-    iget v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+    iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
 
-    int-to-float v10, v10
+    int-to-float v11, v11
 
-    div-float v22, v14, v10
+    div-float v26, v14, v11
 
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    const/high16 v20, 0x3f800000    # 1.0f
+    const/high16 v24, 0x3f800000    # 1.0f
 
-    move-object/from16 v18, p1
+    move-object/from16 v22, p1
 
-    move/from16 v19, v2
+    move-object/from16 v27, v11
 
-    move/from16 v21, v5
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    move-object/from16 v23, v10
+    iget v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    int-to-float v15, v11
 
-    iget v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+    div-float v15, v14, v15
 
-    int-to-float v11, v10
+    sub-int/2addr v11, v3
 
-    div-float v11, v14, v11
+    int-to-float v11, v11
 
-    const/4 v15, 0x1
+    mul-float/2addr v15, v11
 
-    sub-int/2addr v10, v15
+    add-float v24, v15, v16
 
-    int-to-float v10, v10
+    sub-float v26, v14, v16
 
-    mul-float/2addr v11, v10
+    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    const/high16 v10, 0x3f800000    # 1.0f
+    move-object/from16 v27, v11
 
-    add-float v20, v11, v10
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    sub-float v22, v14, v10
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v23, v10
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    :goto_8
-    const/4 v2, 0x1
-
-    goto :goto_9
+    goto :goto_6
 
     :cond_10
-    if-eqz v10, :cond_11
+    sub-float v26, v14, v16
 
-    if-eqz v12, :cond_11
+    iget-object v11, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    move-object/from16 v22, p1
+
+    move-object/from16 v27, v11
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    :goto_6
+    add-int/2addr v10, v3
+
+    goto :goto_5
+
+    :cond_11
+    const/4 v7, 0x0
+
+    :goto_7
+    iget v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    if-gt v7, v9, :cond_36
+
+    int-to-float v10, v7
+
+    mul-float/2addr v10, v14
+
+    int-to-float v11, v9
+
+    div-float v24, v10, v11
+
+    sget v10, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+
+    add-float v26, v24, v10
+
+    if-eqz v7, :cond_12
+
+    if-ne v7, v9, :cond_14
+
+    :cond_12
+    if-nez v7, :cond_13
+
+    iget-boolean v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
+
+    if-nez v10, :cond_14
+
+    :cond_13
+    if-ne v7, v9, :cond_17
+
+    iget-boolean v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
+
+    if-eqz v9, :cond_17
+
+    :cond_14
+    iget-boolean v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+
+    if-eqz v9, :cond_15
+
+    if-eqz v12, :cond_15
 
     iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v10, v7, :cond_11
+    if-ne v10, v6, :cond_15
 
-    const/4 v10, 0x2
+    if-ne v7, v3, :cond_15
 
-    if-ne v1, v10, :cond_11
+    int-to-float v9, v5
 
-    iget v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    int-to-float v10, v10
-
-    div-float v22, v14, v10
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v2
-
-    move/from16 v21, v5
-
-    move-object/from16 v23, v10
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    int-to-float v11, v10
-
-    div-float v11, v14, v11
-
-    const/4 v15, 0x1
-
-    sub-int/2addr v10, v15
+    iget v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
 
     int-to-float v10, v10
 
-    mul-float/2addr v11, v10
-
-    const/high16 v10, 0x3f800000    # 1.0f
-
-    add-float v20, v11, v10
-
-    sub-float v22, v14, v10
+    div-float v25, v13, v10
 
     iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v23, v10
+    move-object/from16 v22, p1
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move/from16 v23, v9
+
+    move-object/from16 v27, v10
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    iget v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+
+    int-to-float v10, v9
+
+    div-float v10, v13, v10
+
+    sub-int/2addr v9, v3
+
+    int-to-float v9, v9
+
+    mul-float/2addr v10, v9
+
+    add-float v10, v10, v23
+
+    sub-float v25, v13, v23
+
+    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v27, v9
+
+    move/from16 v23, v10
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_8
-
-    :cond_11
-    const/high16 v10, 0x3f800000    # 1.0f
-
-    sub-float v22, v14, v10
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v2
-
-    move/from16 v21, v5
-
-    move-object/from16 v23, v10
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_8
-
-    :goto_9
-    add-int/2addr v1, v2
-
-    goto/16 :goto_7
-
-    :cond_12
-    const/4 v5, 0x0
-
-    :goto_a
-    iget v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    if-gt v5, v1, :cond_34
-
-    int-to-float v2, v5
-
-    mul-float/2addr v2, v14
-
-    int-to-float v7, v1
-
-    div-float/2addr v2, v7
-
-    sget v7, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float/2addr v7, v2
-
-    if-eqz v5, :cond_13
-
-    if-ne v5, v1, :cond_15
-
-    :cond_13
-    if-nez v5, :cond_14
-
-    iget-boolean v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
-
-    if-nez v9, :cond_15
-
-    :cond_14
-    if-ne v5, v1, :cond_16
-
-    iget-boolean v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
-
-    if-eqz v1, :cond_16
 
     :cond_15
-    iget-boolean v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+    if-eqz v9, :cond_16
 
-    if-eqz v1, :cond_17
-
-    if-eqz v12, :cond_17
+    if-eqz v12, :cond_16
 
     iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v9, v6, :cond_17
+    if-ne v9, v8, :cond_16
 
-    const/4 v9, 0x1
+    const/4 v11, 0x2
 
-    if-ne v5, v9, :cond_17
+    if-ne v7, v11, :cond_16
 
-    int-to-float v1, v3
+    int-to-float v9, v5
 
-    iget v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+    iget v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
 
-    int-to-float v9, v9
+    int-to-float v10, v10
 
-    div-float v18, v13, v9
+    div-float v25, v13, v10
 
-    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v15, p1
+    move-object/from16 v22, p1
 
-    move/from16 v16, v1
+    move/from16 v23, v9
 
-    move/from16 v17, v2
+    move-object/from16 v27, v10
 
-    move/from16 v19, v7
-
-    move-object/from16 v20, v9
-
-    invoke-virtual/range {v15 .. v20}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     iget v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
 
@@ -936,1017 +877,907 @@
 
     div-float v10, v13, v10
 
-    const/4 v11, 0x1
-
-    sub-int/2addr v9, v11
+    sub-int/2addr v9, v3
 
     int-to-float v9, v9
 
     mul-float/2addr v10, v9
 
-    add-float v16, v10, v1
+    add-float v10, v10, v23
 
-    sub-float v18, v13, v1
+    sub-float v25, v13, v23
 
-    iget-object v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v20, v1
+    move-object/from16 v27, v9
 
-    invoke-virtual/range {v15 .. v20}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move/from16 v23, v10
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_8
 
     :cond_16
-    :goto_b
-    const/4 v1, 0x1
+    int-to-float v9, v5
 
-    goto :goto_c
+    sub-float v25, v13, v9
+
+    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move/from16 v23, v9
+
+    move-object/from16 v27, v10
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_17
-    if-eqz v1, :cond_18
+    :goto_8
+    add-int/2addr v7, v3
 
-    if-eqz v12, :cond_18
-
-    iget-object v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    if-ne v1, v8, :cond_18
-
-    const/4 v1, 0x2
-
-    if-ne v5, v1, :cond_18
-
-    int-to-float v1, v3
-
-    iget v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
-
-    int-to-float v9, v9
-
-    div-float v18, v13, v9
-
-    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v15, p1
-
-    move/from16 v16, v1
-
-    move/from16 v17, v2
-
-    move/from16 v19, v7
-
-    move-object/from16 v20, v9
-
-    invoke-virtual/range {v15 .. v20}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
-
-    int-to-float v10, v9
-
-    div-float v10, v13, v10
-
-    const/4 v11, 0x1
-
-    sub-int/2addr v9, v11
-
-    int-to-float v9, v9
-
-    mul-float/2addr v10, v9
-
-    add-float v16, v10, v1
-
-    sub-float v18, v13, v1
-
-    iget-object v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v20, v1
-
-    invoke-virtual/range {v15 .. v20}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_b
+    goto/16 :goto_7
 
     :cond_18
-    int-to-float v1, v3
+    const/high16 v16, 0x3f800000    # 1.0f
 
-    sub-float v18, v13, v1
+    iget-boolean v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->r:Z
 
-    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
-    move-object/from16 v15, p1
+    move-result v10
 
-    move/from16 v16, v1
+    sub-int/2addr v10, v3
 
-    move/from16 v17, v2
+    int-to-float v10, v10
 
-    move/from16 v19, v7
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    move-object/from16 v20, v9
+    move-result v11
 
-    invoke-virtual/range {v15 .. v20}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    sub-int/2addr v11, v3
 
-    goto :goto_b
+    int-to-float v11, v11
 
-    :goto_c
-    add-int/2addr v5, v1
+    move v12, v3
+
+    :goto_9
+    iget v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+
+    const v15, 0x3ec39581    # 0.382f
+
+    if-ge v12, v13, :cond_1e
+
+    iget-boolean v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+
+    if-eqz v13, :cond_19
+
+    if-eqz v5, :cond_19
+
+    const v18, 0x3f1e353f    # 0.618f
+
+    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    if-ne v14, v9, :cond_1a
+
+    if-ne v12, v3, :cond_1a
+
+    mul-float v13, v10, v15
+
+    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v23, v13, v14
+
+    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float v25, v13, v14
+
+    mul-float v26, v11, v15
+
+    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    move-object/from16 v22, p1
+
+    move-object/from16 v27, v14
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v23, v13, v14
+
+    mul-float v14, v11, v18
+
+    add-float v24, v14, v16
+
+    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float v25, v13, v14
+
+    sub-float v26, v11, v16
+
+    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v27, v13
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto/16 :goto_a
 
     :cond_19
-    move-object/from16 v25, v1
+    const v18, 0x3f1e353f    # 0.618f
 
-    move-object/from16 v24, v2
+    :cond_1a
+    if-eqz v13, :cond_1b
 
-    move v1, v3
-
-    iget-boolean v2, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->r:Z
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
-
-    move-result v3
-
-    sub-int/2addr v3, v1
-
-    int-to-float v3, v3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
-
-    move-result v5
-
-    sub-int/2addr v5, v1
-
-    int-to-float v1, v5
-
-    const/4 v5, 0x1
-
-    :goto_d
-    iget v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
-
-    const v11, 0x3f1e353f    # 0.618f
-
-    const v12, 0x3ec39581    # 0.382f
-
-    if-ge v5, v10, :cond_1e
-
-    iget-boolean v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
-
-    if-eqz v10, :cond_1b
-
-    if-eqz v2, :cond_1b
+    if-eqz v5, :cond_1b
 
     iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v13, v9, :cond_1b
+    if-ne v13, v7, :cond_1b
 
-    const/4 v13, 0x1
+    const/4 v13, 0x2
 
-    if-ne v5, v13, :cond_1b
+    if-ne v12, v13, :cond_1b
 
-    mul-float v10, v3, v12
+    mul-float v14, v10, v18
 
     sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
 
-    sub-float v19, v10, v13
+    sub-float v23, v14, v13
 
     sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
 
-    add-float v21, v10, v13
+    add-float v25, v14, v13
 
-    mul-float v22, v1, v12
+    mul-float v26, v11, v15
 
-    iget-object v12, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
 
-    const/high16 v20, 0x3f800000    # 1.0f
+    const/high16 v24, 0x3f800000    # 1.0f
 
-    move-object/from16 v18, p1
+    move-object/from16 v22, p1
 
-    move-object/from16 v23, v12
+    move-object/from16 v27, v13
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    sget v12, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
 
-    sub-float v19, v10, v12
+    sub-float v23, v14, v13
 
-    mul-float/2addr v11, v1
+    mul-float v13, v11, v18
 
-    const/high16 v12, 0x3f800000    # 1.0f
+    add-float v24, v13, v16
 
-    add-float v20, v11, v12
+    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
 
-    sget v11, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+    add-float v25, v14, v13
 
-    add-float v21, v10, v11
+    sub-float v26, v11, v16
 
-    sub-float v22, v1, v12
+    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
 
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+    move-object/from16 v27, v13
 
-    move-object/from16 v23, v10
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    goto :goto_a
 
-    :cond_1a
+    :cond_1b
+    if-ne v12, v3, :cond_1c
+
+    mul-float/2addr v15, v10
+
+    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v23, v15, v13
+
+    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float v25, v15, v13
+
+    sub-float v26, v11, v16
+
+    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    move-object/from16 v22, p1
+
+    move-object/from16 v27, v13
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_a
+
+    :cond_1c
+    const/4 v13, 0x2
+
+    if-ne v12, v13, :cond_1d
+
+    mul-float v14, v10, v18
+
+    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v23, v14, v13
+
+    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float v25, v14, v13
+
+    sub-float v26, v11, v16
+
+    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    move-object/from16 v22, p1
+
+    move-object/from16 v27, v13
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    :cond_1d
+    :goto_a
+    add-int/2addr v12, v3
+
+    goto/16 :goto_9
+
+    :cond_1e
+    const v18, 0x3f1e353f    # 0.618f
+
+    iget-boolean v12, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
+
+    xor-int/2addr v12, v3
+
+    const/4 v13, 0x0
+
+    :goto_b
+    iget v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
+
+    if-gt v13, v14, :cond_28
+
+    if-eqz v13, :cond_20
+
+    if-ne v13, v14, :cond_1f
+
+    goto :goto_c
+
+    :cond_1f
+    move/from16 v19, v15
+
+    goto :goto_d
+
+    :cond_20
+    :goto_c
+    move/from16 v19, v15
+
+    if-nez v13, :cond_21
+
+    iget-boolean v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
+
+    if-nez v15, :cond_22
+
+    :cond_21
+    if-ne v13, v14, :cond_27
+
+    iget-boolean v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
+
+    if-eqz v14, :cond_27
+
+    :cond_22
+    :goto_d
+    iget-boolean v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+
+    if-eqz v14, :cond_24
+
+    if-eqz v5, :cond_24
+
+    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    if-ne v15, v6, :cond_24
+
+    if-ne v13, v3, :cond_24
+
+    int-to-float v14, v12
+
+    mul-float v15, v11, v19
+
+    sget v20, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v20, v15, v20
+
+    sub-float v24, v20, v16
+
+    mul-float v25, v10, v19
+
+    sget v20, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float v20, v15, v20
+
+    sub-float v26, v20, v16
+
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move-object/from16 v27, v3
+
+    move/from16 v23, v14
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    mul-float v14, v10, v18
+
+    add-float v14, v14, v23
+
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v3, v15, v3
+
+    sub-float v24, v3, v16
+
+    sub-float v25, v10, v23
+
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float/2addr v15, v3
+
+    sub-float v26, v15, v16
+
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v27, v3
+
+    move/from16 v23, v14
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    :cond_23
     :goto_e
-    const/4 v10, 0x1
+    const/4 v3, 0x1
 
     goto/16 :goto_f
 
-    :cond_1b
-    if-eqz v10, :cond_1c
+    :cond_24
+    if-eqz v14, :cond_25
 
-    if-eqz v2, :cond_1c
+    if-eqz v5, :cond_25
 
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v10, v7, :cond_1c
+    if-ne v3, v8, :cond_25
 
-    const/4 v10, 0x2
+    const/4 v3, 0x2
 
-    if-ne v5, v10, :cond_1c
+    if-ne v13, v3, :cond_25
 
-    mul-float v10, v3, v11
+    int-to-float v3, v12
 
-    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
-
-    sub-float v19, v10, v13
-
-    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
-
-    add-float v21, v10, v13
-
-    mul-float v22, v1, v12
-
-    iget-object v12, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v12
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    sget v12, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
-
-    sub-float v19, v10, v12
-
-    mul-float/2addr v11, v1
-
-    const/high16 v12, 0x3f800000    # 1.0f
-
-    add-float v20, v11, v12
-
-    sget v11, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
-
-    add-float v21, v10, v11
-
-    sub-float v22, v1, v12
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v23, v10
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_e
-
-    :cond_1c
-    const/4 v10, 0x1
-
-    if-ne v5, v10, :cond_1d
-
-    mul-float/2addr v12, v3
-
-    sget v10, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
-
-    sub-float v19, v12, v10
-
-    sget v10, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
-
-    add-float v21, v12, v10
-
-    const/high16 v10, 0x3f800000    # 1.0f
-
-    sub-float v22, v1, v10
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v10
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_e
-
-    :cond_1d
-    const/4 v10, 0x2
-
-    if-ne v5, v10, :cond_1a
-
-    mul-float/2addr v11, v3
-
-    sget v10, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
-
-    sub-float v19, v11, v10
-
-    sget v10, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
-
-    add-float v21, v11, v10
-
-    const/high16 v10, 0x3f800000    # 1.0f
-
-    sub-float v22, v1, v10
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v10
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_e
-
-    :goto_f
-    add-int/2addr v5, v10
-
-    goto/16 :goto_d
-
-    :cond_1e
-    const/4 v10, 0x1
-
-    iget-boolean v5, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
-
-    xor-int/2addr v5, v10
-
-    const/4 v10, 0x0
-
-    :goto_10
-    iget v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    if-gt v10, v13, :cond_26
-
-    if-eqz v10, :cond_1f
-
-    if-ne v10, v13, :cond_21
-
-    :cond_1f
-    if-nez v10, :cond_20
-
-    iget-boolean v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
-
-    if-nez v14, :cond_21
-
-    :cond_20
-    if-ne v10, v13, :cond_22
-
-    iget-boolean v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
-
-    if-eqz v13, :cond_22
-
-    :cond_21
-    iget-boolean v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
-
-    if-eqz v13, :cond_23
-
-    if-eqz v2, :cond_23
-
-    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    if-ne v14, v6, :cond_23
-
-    const/4 v14, 0x1
-
-    if-ne v10, v14, :cond_23
-
-    int-to-float v13, v5
-
-    mul-float v14, v1, v12
+    mul-float v14, v11, v18
 
     sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
 
-    sub-float v15, v14, v15
+    sub-float v24, v14, v15
 
-    const/high16 v17, 0x3f800000    # 1.0f
-
-    sub-float v20, v15, v17
-
-    mul-float v21, v3, v12
+    mul-float v25, v10, v19
 
     sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float v26, v14, v15
+
+    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move/from16 v23, v3
+
+    move-object/from16 v27, v15
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    mul-float v3, v10, v18
+
+    add-float v3, v3, v23
+
+    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v24, v14, v15
+
+    sub-float v25, v10, v23
+
+    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+
+    add-float v26, v14, v15
+
+    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+
+    move/from16 v23, v3
+
+    move-object/from16 v27, v14
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_e
+
+    :cond_25
+    const/4 v3, 0x1
+
+    if-ne v13, v3, :cond_26
+
+    int-to-float v3, v12
+
+    mul-float v15, v11, v19
+
+    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+
+    sub-float v14, v15, v14
+
+    sub-float v24, v14, v16
+
+    sub-float v25, v10, v3
+
+    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
 
     add-float/2addr v15, v14
 
-    sub-float v22, v15, v17
+    sub-float v26, v15, v16
 
-    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
 
-    move-object/from16 v18, p1
+    move-object/from16 v22, p1
 
-    move/from16 v19, v13
+    move/from16 v23, v3
 
-    move-object/from16 v23, v15
+    move-object/from16 v27, v14
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    mul-float v15, v3, v11
+    goto :goto_e
 
-    add-float v19, v15, v13
+    :cond_26
+    const/4 v3, 0x2
+
+    if-ne v13, v3, :cond_23
+
+    int-to-float v3, v12
+
+    mul-float v14, v11, v18
 
     sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
 
-    sub-float v15, v14, v15
+    sub-float v24, v14, v15
 
-    const/high16 v17, 0x3f800000    # 1.0f
+    sub-float v25, v10, v3
 
-    sub-float v20, v15, v17
+    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
 
-    sub-float v21, v3, v13
+    add-float v26, v14, v15
 
-    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
 
-    add-float/2addr v14, v13
+    move-object/from16 v22, p1
 
-    sub-float v22, v14, v17
+    move/from16 v23, v3
 
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+    move-object/from16 v27, v14
 
-    move-object/from16 v23, v13
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    goto :goto_e
 
-    :cond_22
+    :cond_27
+    :goto_f
+    add-int/2addr v13, v3
+
+    move/from16 v15, v19
+
+    goto/16 :goto_b
+
+    :cond_28
+    move/from16 v19, v15
+
+    move v13, v3
+
+    :goto_10
+    iget v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+
+    if-ge v13, v14, :cond_2d
+
+    iget-boolean v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+
+    if-eqz v14, :cond_2a
+
+    if-eqz v5, :cond_2a
+
+    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    if-ne v15, v9, :cond_2a
+
+    if-ne v13, v3, :cond_2a
+
+    mul-float v23, v10, v19
+
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+
+    add-float v25, v23, v3
+
+    mul-float v26, v11, v19
+
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    move-object/from16 v22, p1
+
+    move-object/from16 v27, v3
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    mul-float v14, v11, v18
+
+    add-float v24, v14, v16
+
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+
+    add-float v25, v23, v3
+
+    sub-float v26, v11, v16
+
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v27, v3
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    :cond_29
     :goto_11
-    const/4 v13, 0x1
+    const/16 v20, 0x1
 
-    goto/16 :goto_12
+    goto :goto_12
 
-    :cond_23
-    if-eqz v13, :cond_24
+    :cond_2a
+    if-eqz v14, :cond_2b
 
-    if-eqz v2, :cond_24
+    if-eqz v5, :cond_2b
 
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v13, v8, :cond_24
+    if-ne v3, v7, :cond_2b
 
-    const/4 v13, 0x2
+    const/4 v3, 0x2
 
-    if-ne v10, v13, :cond_24
+    if-ne v13, v3, :cond_2b
 
-    int-to-float v13, v5
+    mul-float v23, v10, v18
 
-    mul-float v14, v1, v11
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
 
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+    add-float v25, v23, v3
 
-    sub-float v20, v14, v15
+    mul-float v26, v11, v19
 
-    mul-float v21, v3, v12
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+    const/high16 v24, 0x3f800000    # 1.0f
 
-    add-float v22, v14, v15
+    move-object/from16 v22, p1
 
-    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+    move-object/from16 v27, v3
 
-    move-object/from16 v18, p1
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    move/from16 v19, v13
+    mul-float v14, v11, v18
 
-    move-object/from16 v23, v15
+    add-float v24, v14, v16
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
 
-    mul-float v15, v3, v11
+    add-float v25, v23, v3
 
-    add-float v19, v15, v13
+    sub-float v26, v11, v16
 
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    sub-float v20, v14, v15
+    move-object/from16 v27, v3
 
-    sub-float v21, v3, v13
-
-    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
-
-    add-float v22, v14, v13
-
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v23, v13
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_11
 
-    :cond_24
-    const/4 v13, 0x1
+    :cond_2b
+    const/4 v3, 0x1
 
-    if-ne v10, v13, :cond_25
+    if-ne v13, v3, :cond_2c
 
-    int-to-float v13, v5
+    mul-float v23, v10, v19
 
-    mul-float v14, v1, v12
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
 
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+    add-float v25, v23, v3
 
-    sub-float v15, v14, v15
+    sub-float v26, v11, v16
 
-    const/high16 v17, 0x3f800000    # 1.0f
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    sub-float v20, v15, v17
+    const/high16 v24, 0x3f800000    # 1.0f
 
-    sub-float v21, v3, v13
+    move-object/from16 v22, p1
 
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+    move-object/from16 v27, v3
 
-    add-float/2addr v14, v15
-
-    sub-float v22, v14, v17
-
-    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v13
-
-    move-object/from16 v23, v14
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_11
 
-    :cond_25
-    const/4 v13, 0x2
+    :cond_2c
+    const/4 v3, 0x2
 
-    if-ne v10, v13, :cond_22
+    if-ne v13, v3, :cond_29
 
-    int-to-float v13, v5
+    mul-float v23, v10, v18
 
-    mul-float v14, v1, v11
+    sget v3, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
 
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->u:F
+    add-float v25, v23, v3
 
-    sub-float v20, v14, v15
+    sub-float v26, v11, v16
 
-    sub-float v21, v3, v13
+    iget-object v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->w:F
+    const/high16 v24, 0x3f800000    # 1.0f
 
-    add-float v22, v14, v15
+    move-object/from16 v22, p1
 
-    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->k:Landroid/graphics/Paint;
+    move-object/from16 v27, v3
 
-    move-object/from16 v18, p1
-
-    move/from16 v19, v13
-
-    move-object/from16 v23, v14
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_11
 
     :goto_12
-    add-int/2addr v10, v13
+    add-int/lit8 v13, v13, 0x1
+
+    const/4 v3, 0x1
 
     goto/16 :goto_10
 
-    :cond_26
-    const/4 v13, 0x1
-
-    move v10, v13
+    :cond_2d
+    const/4 v3, 0x0
 
     :goto_13
-    iget v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->a:I
+    iget v7, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
 
-    if-ge v10, v14, :cond_2b
+    if-gt v3, v7, :cond_36
 
-    iget-boolean v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+    if-eqz v3, :cond_2e
 
-    if-eqz v14, :cond_28
-
-    if-eqz v2, :cond_28
-
-    iget-object v15, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    if-ne v15, v9, :cond_28
-
-    if-ne v10, v13, :cond_28
-
-    mul-float v13, v3, v12
-
-    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v21, v13, v14
-
-    mul-float v22, v1, v12
-
-    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v13
-
-    move-object/from16 v23, v14
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    mul-float v14, v1, v11
-
-    const/high16 v15, 0x3f800000    # 1.0f
-
-    add-float v20, v14, v15
-
-    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v21, v13, v14
-
-    sub-float v22, v1, v15
-
-    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v23, v14
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    :cond_27
-    :goto_14
-    const/4 v13, 0x1
-
-    goto :goto_15
-
-    :cond_28
-    if-eqz v14, :cond_29
-
-    if-eqz v2, :cond_29
-
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    if-ne v13, v7, :cond_29
-
-    const/4 v13, 0x2
-
-    if-ne v10, v13, :cond_29
-
-    mul-float v13, v3, v11
-
-    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v21, v13, v14
-
-    mul-float v22, v1, v12
-
-    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v13
-
-    move-object/from16 v23, v14
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    mul-float v14, v1, v11
-
-    const/high16 v15, 0x3f800000    # 1.0f
-
-    add-float v20, v14, v15
-
-    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v21, v13, v14
-
-    sub-float v22, v1, v15
-
-    iget-object v14, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v23, v14
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_14
-
-    :cond_29
-    const/4 v13, 0x1
-
-    if-ne v10, v13, :cond_2a
-
-    mul-float v19, v3, v12
-
-    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v21, v19, v13
-
-    const/high16 v13, 0x3f800000    # 1.0f
-
-    sub-float v22, v1, v13
-
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v13
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_14
-
-    :cond_2a
-    const/4 v13, 0x2
-
-    if-ne v10, v13, :cond_27
-
-    mul-float v19, v3, v11
-
-    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v21, v19, v13
-
-    const/high16 v13, 0x3f800000    # 1.0f
-
-    sub-float v22, v1, v13
-
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    move-object/from16 v18, p1
-
-    move-object/from16 v23, v13
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_14
-
-    :goto_15
-    add-int/2addr v10, v13
-
-    goto/16 :goto_13
-
-    :cond_2b
-    const/4 v7, 0x0
-
-    :goto_16
-    iget v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->b:I
-
-    if-gt v7, v9, :cond_34
-
-    if-eqz v7, :cond_2c
-
-    if-ne v7, v9, :cond_2e
-
-    :cond_2c
-    if-nez v7, :cond_2d
-
-    iget-boolean v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
-
-    if-nez v10, :cond_2e
-
-    :cond_2d
-    if-ne v7, v9, :cond_33
-
-    iget-boolean v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
-
-    if-eqz v9, :cond_33
+    if-ne v3, v7, :cond_30
 
     :cond_2e
-    iget-boolean v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+    if-nez v3, :cond_2f
 
-    if-eqz v9, :cond_2f
+    iget-boolean v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->c:Z
 
-    if-eqz v2, :cond_2f
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    if-ne v10, v6, :cond_2f
-
-    const/4 v10, 0x1
-
-    if-ne v7, v10, :cond_2f
-
-    int-to-float v9, v5
-
-    mul-float v10, v1, v12
-
-    const/high16 v13, 0x3f800000    # 1.0f
-
-    sub-float v14, v10, v13
-
-    mul-float v21, v3, v12
-
-    sget v15, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float/2addr v15, v10
-
-    sub-float v22, v15, v13
-
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v9
-
-    move/from16 v20, v14
-
-    move-object/from16 v23, v13
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    mul-float v13, v3, v11
-
-    add-float v19, v13, v9
-
-    sub-float v21, v3, v9
-
-    sget v9, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float/2addr v10, v9
-
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    sub-float v22, v10, v9
-
-    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v23, v9
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    :goto_17
-    const/4 v9, 0x2
-
-    const/4 v10, 0x1
-
-    const/high16 v13, 0x3f800000    # 1.0f
-
-    goto/16 :goto_19
+    if-nez v9, :cond_30
 
     :cond_2f
-    if-eqz v9, :cond_30
+    if-ne v3, v7, :cond_31
 
-    if-eqz v2, :cond_30
+    iget-boolean v7, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->d:Z
+
+    if-eqz v7, :cond_31
+
+    :cond_30
+    iget-boolean v7, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+
+    if-eqz v7, :cond_33
+
+    if-eqz v5, :cond_33
 
     iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-ne v9, v8, :cond_30
+    if-ne v9, v6, :cond_33
 
-    const/4 v9, 0x2
+    const/4 v9, 0x1
 
-    if-ne v7, v9, :cond_30
+    if-ne v3, v9, :cond_33
 
-    int-to-float v9, v5
+    int-to-float v7, v12
 
-    mul-float v10, v1, v11
+    mul-float v15, v11, v19
 
-    mul-float v21, v3, v12
+    sub-float v24, v15, v16
 
-    sget v13, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v22, v10, v13
-
-    iget-object v13, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v9
-
-    move/from16 v20, v10
-
-    move-object/from16 v23, v13
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    mul-float v13, v3, v11
-
-    add-float v19, v13, v9
-
-    sub-float v21, v3, v9
+    mul-float v25, v10, v19
 
     sget v9, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
 
-    add-float v22, v10, v9
+    add-float/2addr v9, v15
+
+    sub-float v26, v9, v16
 
     iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v23, v9
+    move-object/from16 v22, p1
 
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move/from16 v23, v7
 
-    goto :goto_17
+    move-object/from16 v27, v9
 
-    :cond_30
-    const/4 v9, 0x1
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    if-ne v7, v9, :cond_32
+    mul-float v14, v10, v18
 
-    int-to-float v9, v5
+    add-float v14, v14, v23
 
-    mul-float v10, v1, v12
+    sub-float v25, v10, v23
 
-    const/high16 v13, 0x3f800000    # 1.0f
+    sget v7, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
 
-    sub-float v20, v10, v13
+    add-float/2addr v15, v7
 
-    sub-float v21, v3, v9
+    sub-float v26, v15, v16
 
-    sget v14, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+    iget-object v7, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
 
-    add-float/2addr v10, v14
+    move-object/from16 v27, v7
 
-    sub-float v22, v10, v13
+    move/from16 v23, v14
 
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v18, p1
-
-    move/from16 v19, v9
-
-    move-object/from16 v23, v10
-
-    invoke-virtual/range {v18 .. v23}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    const/4 v9, 0x2
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_31
-    :goto_18
-    const/4 v10, 0x1
-
-    goto :goto_19
+    :goto_14
+    const/4 v13, 0x2
 
     :cond_32
-    const/4 v9, 0x2
-
-    const/high16 v13, 0x3f800000    # 1.0f
-
-    if-ne v7, v9, :cond_31
-
-    int-to-float v15, v5
-
-    mul-float v16, v1, v11
-
-    sub-float v17, v3, v15
-
-    sget v10, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
-
-    add-float v18, v16, v10
-
-    iget-object v10, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v14, p1
-
-    move-object/from16 v19, v10
-
-    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_18
-
-    :cond_33
-    const/4 v9, 0x2
-
-    const/high16 v13, 0x3f800000    # 1.0f
-
-    goto :goto_18
-
-    :goto_19
-    add-int/2addr v7, v10
+    :goto_15
+    const/16 v20, 0x1
 
     goto/16 :goto_16
 
+    :cond_33
+    if-eqz v7, :cond_34
+
+    if-eqz v5, :cond_34
+
+    iget-object v7, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->q:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    if-ne v7, v8, :cond_34
+
+    const/4 v13, 0x2
+
+    if-ne v3, v13, :cond_34
+
+    int-to-float v7, v12
+
+    mul-float v24, v11, v18
+
+    mul-float v25, v10, v19
+
+    sget v9, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+
+    add-float v26, v24, v9
+
+    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move/from16 v23, v7
+
+    move-object/from16 v27, v9
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    mul-float v14, v10, v18
+
+    add-float v14, v14, v23
+
+    sub-float v25, v10, v23
+
+    sget v7, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+
+    add-float v26, v24, v7
+
+    iget-object v7, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v27, v7
+
+    move/from16 v23, v14
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_14
+
     :cond_34
-    :goto_1a
-    iget-boolean v1, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+    const/4 v9, 0x1
 
-    if-eqz v1, :cond_36
+    if-ne v3, v9, :cond_35
 
-    move-object/from16 v1, v25
+    int-to-float v7, v12
 
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    mul-float v15, v11, v19
 
-    move-result v1
+    sub-float v24, v15, v16
 
-    if-nez v1, :cond_35
+    sub-float v25, v10, v7
 
-    move-object/from16 v1, v24
+    sget v9, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
 
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    add-float/2addr v15, v9
 
-    move-result v1
+    sub-float v26, v15, v16
 
-    if-eqz v1, :cond_36
+    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move/from16 v23, v7
+
+    move-object/from16 v27, v9
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_14
 
     :cond_35
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    const/4 v13, 0x2
+
+    if-ne v3, v13, :cond_32
+
+    int-to-float v7, v12
+
+    mul-float v24, v11, v18
+
+    sub-float v25, v10, v7
+
+    sget v9, Lcom/android/camera/ui/ReferenceLineDrawer;->t:F
+
+    add-float v26, v24, v9
+
+    iget-object v9, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v22, p1
+
+    move/from16 v23, v7
+
+    move-object/from16 v27, v9
+
+    invoke-virtual/range {v22 .. v27}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    goto :goto_15
+
+    :goto_16
+    add-int/lit8 v3, v3, 0x1
+
+    goto/16 :goto_13
 
     :cond_36
+    :goto_17
+    iget-boolean v3, v0, Lcom/android/camera/ui/ReferenceLineDrawer;->m:Z
+
+    if-eqz v3, :cond_38
+
+    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_37
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_38
+
+    :cond_37
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+
+    :cond_38
     invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
     return-void

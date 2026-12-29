@@ -21,7 +21,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-string v0, "output"
+    const-string/jumbo v0, "output"
 
     invoke-static {p1, v0}, Landroidx/datastore/preferences/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -613,17 +613,17 @@
     :pswitch_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeDeterministicStringMap(ILandroidx/datastore/preferences/protobuf/MapEntryLite$Metadata;Ljava/util/Map;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeDeterministicLongMap(ILandroidx/datastore/preferences/protobuf/MapEntryLite$Metadata;Ljava/util/Map;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeDeterministicIntegerMap(ILandroidx/datastore/preferences/protobuf/MapEntryLite$Metadata;Ljava/util/Map;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
     sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
@@ -652,7 +652,6 @@
     invoke-direct {p0, p1, v0, p3, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeDeterministicBooleanMapEntry(IZLjava/lang/Object;Landroidx/datastore/preferences/protobuf/MapEntryLite$Metadata;)V
 
     :cond_1
-    :goto_0
     return-void
 
     :pswitch_data_0
@@ -2364,7 +2363,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeString(ILjava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->output:Landroidx/datastore/preferences/protobuf/CodedOutputStream;
@@ -2373,7 +2372,6 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeBytes(ILandroidx/datastore/preferences/protobuf/ByteString;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3537,12 +3535,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeBoolListInternal(ILandroidx/datastore/preferences/protobuf/BooleanArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeBoolListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3645,12 +3642,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeDoubleListInternal(ILandroidx/datastore/preferences/protobuf/DoubleArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeDoubleListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3714,12 +3710,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeEnumListInternal(ILandroidx/datastore/preferences/protobuf/IntArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeEnumListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3763,12 +3758,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeFixed32ListInternal(ILandroidx/datastore/preferences/protobuf/IntArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeFixed32ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3812,12 +3806,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeFixed64ListInternal(ILandroidx/datastore/preferences/protobuf/LongArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeFixed64ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3861,12 +3854,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeFloatListInternal(ILandroidx/datastore/preferences/protobuf/FloatArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeFloatListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4036,12 +4028,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeInt32ListInternal(ILandroidx/datastore/preferences/protobuf/IntArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeInt32ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4085,12 +4076,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeInt64ListInternal(ILandroidx/datastore/preferences/protobuf/LongArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeInt64ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4328,7 +4318,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeRawMessageSetExtension(ILandroidx/datastore/preferences/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->output:Landroidx/datastore/preferences/protobuf/CodedOutputStream;
@@ -4337,7 +4327,6 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeMessageSetExtension(ILandroidx/datastore/preferences/protobuf/MessageLite;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4381,12 +4370,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSFixed32ListInternal(ILandroidx/datastore/preferences/protobuf/IntArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSFixed32ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4430,12 +4418,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSFixed64ListInternal(ILandroidx/datastore/preferences/protobuf/LongArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSFixed64ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4479,12 +4466,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSInt32ListInternal(ILandroidx/datastore/preferences/protobuf/IntArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSInt32ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4654,12 +4640,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSInt64ListInternal(ILandroidx/datastore/preferences/protobuf/LongArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeSInt64ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4808,12 +4793,11 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeUInt32ListInternal(ILandroidx/datastore/preferences/protobuf/IntArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeUInt32ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4983,11 +4967,10 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeUInt64ListInternal(ILandroidx/datastore/preferences/protobuf/LongArrayList;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStreamWriter;->writeUInt64ListInternal(ILjava/util/List;Z)V
 
-    :goto_0
     return-void
 .end method

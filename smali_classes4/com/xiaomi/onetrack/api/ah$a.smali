@@ -49,7 +49,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     iget v1, p1, Landroid/os/Message;->what:I
@@ -236,5 +236,6 @@
     invoke-virtual {p0, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
     :cond_6
+    :goto_4
     return-void
 .end method

@@ -78,7 +78,7 @@
 
     aput p0, p2, v0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/google/android/material/datepicker/MaterialCalendar$2;->this$0:Lcom/google/android/material/datepicker/MaterialCalendar;
@@ -105,6 +105,5 @@
 
     aput p0, p2, v0
 
-    :goto_0
     return-void
 .end method

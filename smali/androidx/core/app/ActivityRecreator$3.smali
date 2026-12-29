@@ -65,17 +65,7 @@
 
     invoke-virtual {v0, v1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_2
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-void
 
     :cond_0
     sget-object v0, Landroidx/core/app/ActivityRecreator;->performStopActivity2ParamsMethod:Ljava/lang/reflect/Method;
@@ -95,18 +85,22 @@
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_2
+    return-void
 
-    :goto_0
+    :catchall_0
+    move-exception p0
+
     const-string v0, "ActivityRecreator"
 
     const-string v1, "Exception while invoking performStopActivity"
 
     invoke-static {v0, v1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    goto :goto_2
+    goto :goto_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v0
@@ -133,12 +127,12 @@
 
     if-nez v0, :cond_1
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_1
     throw p0
 
     :cond_2
-    :goto_2
+    :goto_0
     return-void
 .end method

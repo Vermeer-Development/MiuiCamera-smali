@@ -9,7 +9,7 @@
 
 
 # instance fields
-.field private effectRectAttribute:LP0/c;
+.field private effectRectAttribute:LR0/c;
 
 .field private hasEffect:Z
 
@@ -29,12 +29,12 @@
     const/4 v0, 0x0
 
     .line 3
-    iput-object v0, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LP0/c;
+    iput-object v0, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LR0/c;
 
     return-void
 .end method
 
-.method public constructor <init>(ZLP0/c;)V
+.method public constructor <init>(ZLR0/c;)V
     .locals 0
 
     .line 4
@@ -44,17 +44,17 @@
     iput-boolean p1, p0, Lcom/xiaomi/camera/core/EffectData;->hasEffect:Z
 
     .line 6
-    iput-object p2, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LP0/c;
+    iput-object p2, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LR0/c;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public getEffectRectAttribute()LP0/c;
+.method public getEffectRectAttribute()LR0/c;
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LP0/c;
+    iget-object p0, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LR0/c;
 
     return-object p0
 .end method
@@ -67,10 +67,10 @@
     return p0
 .end method
 
-.method public setEffectRectAttribute(LP0/c;)V
+.method public setEffectRectAttribute(LR0/c;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LP0/c;
+    iput-object p1, p0, Lcom/xiaomi/camera/core/EffectData;->effectRectAttribute:LR0/c;
 
     return-void
 .end method

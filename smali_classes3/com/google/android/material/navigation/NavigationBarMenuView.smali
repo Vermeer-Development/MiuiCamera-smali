@@ -366,7 +366,9 @@
 
     invoke-virtual {p0, v0}, Lcom/google/android/material/navigation/NavigationBarMenuView;->createNavigationBarItemView(Landroid/content/Context;)Lcom/google/android/material/navigation/NavigationBarItemView;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -381,12 +383,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -486,7 +487,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/navigation/NavigationBarMenuView;->badgeDrawables:Landroid/util/SparseArray;
@@ -502,6 +503,7 @@
     invoke-virtual {p1, p0}, Lcom/google/android/material/navigation/NavigationBarItemView;->setBadge(Lcom/google/android/material/badge/BadgeDrawable;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -521,7 +523,7 @@
 
     const-string v0, " is not a valid view id"
 
-    invoke-static {p1, v0}, LA/T;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LM4/w;->g(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1299,24 +1301,23 @@
 
     const/4 v1, 0x1
 
-    if-ne p1, p0, :cond_0
+    if-ne p1, p0, :cond_1
 
     const/4 p0, 0x3
 
-    if-le p2, p0, :cond_1
+    if-le p2, p0, :cond_0
 
-    :goto_0
-    move v0, v1
-
-    goto :goto_1
+    return v1
 
     :cond_0
-    if-nez p1, :cond_1
-
-    goto :goto_0
+    return v0
 
     :cond_1
-    :goto_1
+    if-nez p1, :cond_2
+
+    return v1
+
+    :cond_2
     return v0
 .end method
 
@@ -2193,7 +2194,7 @@
 
     invoke-interface {v2, p0}, Landroid/view/MenuItem;->setChecked(Z)Landroid/view/MenuItem;
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -2201,7 +2202,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 

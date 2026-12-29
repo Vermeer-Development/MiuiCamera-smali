@@ -97,7 +97,7 @@
 .end method
 
 .method private parse(Ljava/lang/String;J)V
-    .locals 17
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -138,7 +138,9 @@
     invoke-virtual {v4, v1, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_0
-    const-wide/16 v9, 0x0
+    const-wide/16 v7, 0x0
+
+    move-wide v9, v7
 
     :goto_0
     cmp-long v4, v9, p2
@@ -183,32 +185,34 @@
 
     const/16 v16, 0x3
 
+    move-wide/from16 v17, v5
+
     .line 9
-    aget-byte v7, v3, v16
+    aget-byte v5, v3, v16
 
-    const/4 v8, 0x1
+    const/4 v6, 0x1
 
-    if-ne v7, v8, :cond_2
+    if-ne v5, v6, :cond_2
 
     .line 10
-    iget-object v7, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mFile:Ljava/io/RandomAccessFile;
+    iget-object v5, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mFile:Ljava/io/RandomAccessFile;
 
-    invoke-virtual {v7, v3, v11, v2}, Ljava/io/RandomAccessFile;->read([BII)I
+    invoke-virtual {v5, v3, v11, v2}, Ljava/io/RandomAccessFile;->read([BII)I
 
-    move-result v7
+    move-result v5
 
-    if-ne v7, v2, :cond_1
+    if-ne v5, v2, :cond_1
 
     .line 11
-    iget-wide v7, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mPos:J
+    iget-wide v5, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mPos:J
 
-    add-long/2addr v7, v5
+    add-long v5, v5, v17
 
-    iput-wide v7, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mPos:J
+    iput-wide v5, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mPos:J
 
-    const-wide/16 v7, 0x10
+    const-wide/16 v5, 0x10
 
-    add-long v13, v9, v7
+    add-long v13, v9, v5
 
     .line 12
     invoke-static {v3, v11, v2}, Ljava/nio/ByteBuffer;->wrap([BII)Ljava/nio/ByteBuffer;
@@ -220,12 +224,9 @@
 
     move-result-wide v9
 
-    sub-long/2addr v9, v7
+    sub-long/2addr v9, v5
 
-    :goto_1
-    const-wide/16 v7, 0x0
-
-    goto :goto_2
+    goto :goto_1
 
     .line 14
     :cond_1
@@ -239,77 +240,75 @@
     :cond_2
     invoke-static {v3, v11, v15}, Ljava/nio/ByteBuffer;->wrap([BII)Ljava/nio/ByteBuffer;
 
-    move-result-object v7
+    move-result-object v5
 
     .line 16
-    invoke-virtual {v7}, Ljava/nio/ByteBuffer;->getInt()I
+    invoke-virtual {v5}, Ljava/nio/ByteBuffer;->getInt()I
 
-    move-result v7
+    move-result v5
 
-    sub-int/2addr v7, v2
+    sub-int/2addr v5, v2
 
-    int-to-long v9, v7
+    int-to-long v9, v5
 
-    goto :goto_1
+    :goto_1
+    cmp-long v5, v9, v7
 
-    :goto_2
-    cmp-long v12, v9, v7
+    if-ltz v5, :cond_3
 
-    if-ltz v12, :cond_3
+    const-wide/32 v5, 0x3f3f3f37
 
-    const-wide/32 v15, 0x3f3f3f37
+    cmp-long v5, v9, v5
 
-    cmp-long v12, v9, v15
-
-    if-eqz v12, :cond_3
+    if-eqz v5, :cond_3
 
     .line 17
-    const-string v12, "Atom -> name: "
+    const-string v5, "Atom -> name: "
 
-    const-string v15, " position: "
+    const-string v6, " position: "
 
     .line 18
-    invoke-static {v12, v4, v15}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v4, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v12
+    move-result-object v5
 
-    move-object/from16 v16, v3
+    move-object v15, v3
 
     .line 19
     iget-wide v2, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mPos:J
 
-    invoke-virtual {v12, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     const-string v2, ", length: "
 
     .line 20
-    invoke-static {v9, v10, v2, v12}, LA/c0;->b(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v9, v10, v2, v5}, LQ1/w;->c(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v2
 
     .line 21
     new-array v3, v11, [Ljava/lang/Object;
 
-    const-string v11, "MP4Parser"
+    const-string v5, "MP4Parser"
 
-    invoke-static {v11, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     add-long v2, v13, v9
 
     .line 22
-    new-instance v11, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v11, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 v12, 0x2f
+    const/16 v11, 0x2f
 
-    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v4
 
@@ -317,8 +316,10 @@
 
     move-wide v9, v2
 
-    :goto_3
-    move-object/from16 v3, v16
+    :goto_2
+    move-object v3, v15
+
+    move-wide/from16 v5, v17
 
     const/16 v2, 0x8
 
@@ -335,11 +336,11 @@
     throw v0
 
     :cond_4
-    move-object/from16 v16, v3
+    move-object v15, v3
 
-    const-wide/16 v7, 0x0
+    move-wide/from16 v17, v5
 
-    cmp-long v2, p2, v5
+    cmp-long v2, p2, v17
 
     if-gez v2, :cond_5
 
@@ -350,31 +351,31 @@
 
     move-result-wide v3
 
-    sub-long/2addr v3, v5
+    sub-long v3, v3, v17
 
     add-long v3, v3, p2
 
     invoke-virtual {v2, v3, v4}, Ljava/io/RandomAccessFile;->seek(J)V
 
-    sub-long v2, p2, v5
+    sub-long v2, p2, v17
 
     add-long v9, v2, v13
 
-    goto :goto_3
+    goto :goto_2
 
     .line 25
     :cond_5
     iget-object v2, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mFile:Ljava/io/RandomAccessFile;
 
-    sub-long v3, p2, v5
+    sub-long v3, p2, v17
 
-    long-to-int v9, v3
+    long-to-int v5, v3
 
-    invoke-virtual {v2, v9}, Ljava/io/RandomAccessFile;->skipBytes(I)I
+    invoke-virtual {v2, v5}, Ljava/io/RandomAccessFile;->skipBytes(I)I
 
     move-result v2
 
-    if-lt v2, v9, :cond_6
+    if-lt v2, v5, :cond_6
 
     .line 26
     iget-wide v9, v0, Lnet/majorkernelpanic/streaming/mp4/MP4Parser;->mPos:J
@@ -385,13 +386,13 @@
 
     add-long v9, v13, v3
 
-    goto :goto_3
+    goto :goto_2
 
     .line 27
     :cond_6
     new-instance v0, Ljava/io/IOException;
 
-    const-string/jumbo v1, "skipped < len - 8"
+    const-string v1, "skipped < len - 8"
 
     invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -563,7 +564,7 @@
 
     const-string v0, "Box not found: "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -600,7 +601,7 @@
     :catch_0
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo v0, "stsd box could not be found"
+    const-string v0, "stsd box could not be found"
 
     invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 

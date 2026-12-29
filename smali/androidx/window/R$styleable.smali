@@ -84,11 +84,11 @@
 
     sput-object v0, Landroidx/window/R$styleable;->ActivityRule:[I
 
-    const v0, 0x7f0406f9
+    const v0, 0x7f0406fb
 
-    const v1, 0x7f0406fa
+    const v1, 0x7f0406fc
 
-    const v2, 0x7f040698
+    const v2, 0x7f04069a
 
     filled-new-array {v2, v0, v1}, [I
 
@@ -96,13 +96,13 @@
 
     sput-object v0, Landroidx/window/R$styleable;->SplitPairFilter:[I
 
-    const v0, 0x7f040781
+    const v0, 0x7f040783
 
-    const v1, 0x7f040782
+    const v1, 0x7f040784
 
-    const v2, 0x7f04077f
+    const v2, 0x7f040781
 
-    const v3, 0x7f040780
+    const v3, 0x7f040782
 
     const/4 v4, 0x7
 
@@ -112,7 +112,7 @@
 
     sput-object v4, Landroidx/window/R$styleable;->SplitPairRule:[I
 
-    const v4, 0x7f040643
+    const v4, 0x7f040645
 
     filled-new-array {v4, v2, v3, v0, v1}, [I
 
@@ -125,12 +125,12 @@
     :array_0
     .array-data 4
         0x7f0401c3
-        0x7f040365
-        0x7f040366
-        0x7f04077f
-        0x7f040780
+        0x7f040367
+        0x7f040368
         0x7f040781
         0x7f040782
+        0x7f040783
+        0x7f040784
     .end array-data
 .end method
 

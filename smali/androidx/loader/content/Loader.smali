@@ -267,13 +267,19 @@
     :cond_1
     iget-boolean p2, p0, Landroidx/loader/content/Loader;->mAbandoned:Z
 
-    if-nez p2, :cond_2
+    if-nez p2, :cond_3
 
     iget-boolean p2, p0, Landroidx/loader/content/Loader;->mReset:Z
 
-    if-eqz p2, :cond_3
+    if-eqz p2, :cond_2
+
+    goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
+    :goto_0
     invoke-virtual {p3, p1}, Ljava/io/PrintWriter;->print(Ljava/lang/String;)V
 
     const-string p1, "mAbandoned="
@@ -292,7 +298,6 @@
 
     invoke-virtual {p3, p0}, Ljava/io/PrintWriter;->println(Z)V
 
-    :cond_3
     return-void
 .end method
 
@@ -377,14 +382,13 @@
 
     invoke-virtual {p0}, Landroidx/loader/content/Loader;->forceLoad()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Landroidx/loader/content/Loader;->mContentChanged:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -600,7 +604,7 @@
 
     const-string/jumbo v1, "}"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

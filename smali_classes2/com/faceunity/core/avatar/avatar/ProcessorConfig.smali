@@ -18,7 +18,7 @@
         "maxRange",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setInstanceHeadRotationZRange",
         "(FFZ)V",
         "",
@@ -260,11 +260,6 @@
 
     move v8, v0
 
-    goto :goto_0
-
-    :cond_0
-    move/from16 v8, p7
-
     :goto_0
     move-object v1, p0
 
@@ -280,6 +275,14 @@
 
     move v7, p6
 
+    goto :goto_1
+
+    :cond_0
+    move/from16 v8, p7
+
+    goto :goto_0
+
+    :goto_1
     invoke-virtual/range {v1 .. v8}, Lcom/faceunity/core/avatar/avatar/ProcessorConfig;->setInstanceEyeRotationRange(FFFFFFZ)V
 
     return-void
@@ -789,8 +792,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation
@@ -1345,7 +1348,7 @@
 .end method
 
 .method public final setInstanceEyeRotationRange(FFFFFFZ)V
-    .locals 12
+    .locals 11
 
     const/4 v0, 0x6
 
@@ -1376,9 +1379,7 @@
 
     aput p6, v0, v1
 
-    move-object v1, p0
-
-    iput-object v0, v1, Lcom/faceunity/core/avatar/avatar/ProcessorConfig;->mEyeRotationRange:[F
+    iput-object v0, p0, Lcom/faceunity/core/avatar/avatar/ProcessorConfig;->mEyeRotationRange:[F
 
     .line 3
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
@@ -1390,27 +1391,27 @@
     .line 4
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
 
-    move-result-object v2
+    move-result-object v1
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    move v5, p1
+    move v4, p1
 
-    move v6, p2
+    move v5, p2
 
-    move v7, p3
+    move v6, p3
 
-    move/from16 v8, p4
+    move v7, p4
 
-    move/from16 v9, p5
+    move/from16 v8, p5
 
-    move/from16 v10, p6
+    move/from16 v9, p6
 
-    move/from16 v11, p7
+    move/from16 v10, p7
 
-    invoke-virtual/range {v2 .. v11}, Lcom/faceunity/core/avatar/control/AvatarController;->setInstanceEyeRotationRange(JFFFFFFZ)V
+    invoke-virtual/range {v1 .. v10}, Lcom/faceunity/core/avatar/control/AvatarController;->setInstanceEyeRotationRange(JFFFFFFZ)V
 
     :cond_0
     return-void

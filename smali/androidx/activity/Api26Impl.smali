@@ -21,7 +21,7 @@
         "activity",
         "Landroid/graphics/Rect;",
         "hint",
-        "Lkf/A;",
+        "Lnf/x;",
         "setPipParamsSourceRectHint",
         "(Landroid/app/Activity;Landroid/graphics/Rect;)V",
         "activity_release"

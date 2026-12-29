@@ -57,12 +57,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -144,17 +143,15 @@
     move-result-object v6
 
     .line 9
-    new-instance p0, Lcom/google/zxing/client/result/EmailAddressParsedResult;
+    new-instance v1, Lcom/google/zxing/client/result/EmailAddressParsedResult;
 
     const/4 v3, 0x0
 
     const/4 v4, 0x0
 
-    move-object v1, p0
-
     invoke-direct/range {v1 .. v6}, Lcom/google/zxing/client/result/EmailAddressParsedResult;-><init>([Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public bridge synthetic parse(Lcom/google/zxing/Result;)Lcom/google/zxing/client/result/ParsedResult;

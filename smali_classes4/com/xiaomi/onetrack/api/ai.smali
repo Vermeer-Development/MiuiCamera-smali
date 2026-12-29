@@ -42,7 +42,7 @@
 
     if-eqz p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string p2, "android.intent.action.SCREEN_ON"
@@ -65,12 +65,7 @@
 
     invoke-virtual {p0, p1, v0, v1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    goto :goto_1
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string p2, "android.intent.action.SCREEN_OFF"
@@ -93,9 +88,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_1
+    return-void
 
-    :goto_0
+    :catchall_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string p2, "screenReceiver throwable: "
@@ -117,6 +114,6 @@
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
-    :goto_1
+    :goto_0
     return-void
 .end method

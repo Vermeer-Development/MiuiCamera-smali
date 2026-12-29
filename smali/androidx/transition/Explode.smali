@@ -455,11 +455,11 @@
 
     sget-object v8, Landroidx/transition/Explode;->sDecelerate:Landroid/animation/TimeInterpolator;
 
+    move-object v9, p0
+
     move-object v0, p2
 
     move-object v1, p4
-
-    move-object v9, p0
 
     invoke-static/range {v0 .. v9}, Landroidx/transition/TranslationAnimationCreator;->createAnimation(Landroid/view/View;Landroidx/transition/TransitionValues;IIFFFFLandroid/animation/TimeInterpolator;Landroidx/transition/Transition;)Landroid/animation/Animator;
 
@@ -584,11 +584,11 @@
 
     sget-object v8, Landroidx/transition/Explode;->sAccelerate:Landroid/animation/TimeInterpolator;
 
+    move-object v9, p0
+
     move-object v0, p2
 
     move-object v1, p3
-
-    move-object v9, p0
 
     invoke-static/range {v0 .. v9}, Landroidx/transition/TranslationAnimationCreator;->createAnimation(Landroid/view/View;Landroidx/transition/TransitionValues;IIFFFFLandroid/animation/TimeInterpolator;Landroidx/transition/Transition;)Landroid/animation/Animator;
 

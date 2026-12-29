@@ -1,123 +1,219 @@
-.class public final synthetic Lm3/m;
-.super Ljava/lang/Object;
+.class public Lm3/m;
+.super Lm3/a;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public m:Landroid/graphics/Rect;
 
-.field public final synthetic b:I
+.field public n:Landroid/graphics/Rect;
 
-.field public final synthetic c:Ljava/lang/Object;
-
-.field public final synthetic d:Ljava/lang/Object;
+.field public o:Landroid/graphics/Rect;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;IILjava/lang/Object;)V
+.method public constructor <init>(Lm3/i;)V
     .locals 0
 
-    iput p3, p0, Lm3/m;->a:I
+    invoke-direct {p0, p1}, Lm3/a;-><init>(Lm3/i;)V
 
-    iput-object p1, p0, Lm3/m;->c:Ljava/lang/Object;
+    const/16 p1, 0xa
 
-    iput p2, p0, Lm3/m;->b:I
+    new-array p1, p1, [I
 
-    iput-object p4, p0, Lm3/m;->d:Ljava/lang/Object;
+    fill-array-data p1, :array_0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lm3/a;->e:[I
 
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 6
-
-    iget v0, p0, Lm3/m;->b:I
-
-    iget-object v1, p0, Lm3/m;->c:Ljava/lang/Object;
-
-    iget-object v2, p0, Lm3/m;->d:Ljava/lang/Object;
-
-    iget p0, p0, Lm3/m;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    check-cast v2, Ljava/lang/Throwable;
-
-    check-cast v1, Ljava/lang/String;
-
-    invoke-static {v1, v0, v2}, Lcom/android/camera/log/FileLogger;->k(Ljava/lang/String;ILjava/lang/Throwable;)V
-
-    return-void
-
-    :pswitch_0
-    sget-object p0, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->e:Ljava/lang/String;
-
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v3, "autoQuitSelectedState mSelectedPosition = "
-
-    invoke-direct {p0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    check-cast v1, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;
-
-    iget v3, v1, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->c:I
-
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v3, ", selectedPosition: "
-
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v3, 0x0
-
-    new-array v4, v3, [Ljava/lang/Object;
-
-    sget-object v5, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->e:Ljava/lang/String;
-
-    invoke-static {v5, p0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget p0, v1, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->c:I
-
-    if-ne p0, v0, :cond_1
-
-    iget-boolean p0, v1, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->b:Z
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iput-boolean v3, v1, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->b:Z
-
-    check-cast v2, Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v1, v2, v3}, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->b(Landroidx/recyclerview/widget/RecyclerView;Z)V
-
-    const/4 p0, -0x1
-
-    iput p0, v1, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->c:I
-
-    :cond_1
-    :goto_0
     return-void
 
     nop
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :array_0
+    .array-data 4
+        0x15
+        0x1
+        0xd
+        0x2
+        0x7
+        0x6
+        0x4
+        0x16
+        0x8
+        0x20
+    .end array-data
+.end method
+
+
+# virtual methods
+.method public R()Lm3/k;
+    .locals 0
+
+    sget-object p0, Lm3/k;->b:Lm3/k;
+
+    return-object p0
+.end method
+
+.method public final b()Landroid/graphics/Rect;
+    .locals 2
+
+    iget-object v0, p0, Lm3/m;->m:Landroid/graphics/Rect;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+
+    iput-object v0, p0, Lm3/m;->m:Landroid/graphics/Rect;
+
+    :cond_0
+    iget-object p0, p0, Lm3/m;->m:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final d()Landroid/graphics/Rect;
+    .locals 2
+
+    iget-object v0, p0, Lm3/m;->n:Landroid/graphics/Rect;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+
+    iput-object v0, p0, Lm3/m;->n:Landroid/graphics/Rect;
+
+    :cond_0
+    iget-object p0, p0, Lm3/m;->n:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final f()Landroid/graphics/Rect;
+    .locals 2
+
+    iget-object v0, p0, Lm3/m;->o:Landroid/graphics/Rect;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+
+    iput-object v0, p0, Lm3/m;->o:Landroid/graphics/Rect;
+
+    :cond_0
+    iget-object p0, p0, Lm3/m;->o:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public g()Ln3/a;
+    .locals 1
+
+    new-instance v0, Ln3/f;
+
+    invoke-direct {v0, p0}, Ln3/a;-><init>(Lm3/a;)V
+
+    return-object v0
+.end method
+
+.method public final m(Lcom/android/camera/ActivityBase;)V
+    .locals 5
+
+    iget-object v0, p0, Lm3/a;->f:[I
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    aget v3, v0, v2
+
+    invoke-virtual {p0, v3}, Lm3/a;->i(I)I
+
+    move-result v3
+
+    invoke-virtual {p1, v3}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_0
+
+    const/16 v4, 0x8
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "NormalLayout{mWholeArea="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mPreviewArea="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Lm3/m;->b()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mGalleryArea="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Lm3/m;->d()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mControlArea="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Lm3/m;->f()Landroid/graphics/Rect;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string/jumbo p0, "} "
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/base/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -61,12 +64,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -182,21 +184,19 @@
     goto :goto_1
 
     :cond_1
-    new-instance p0, Lcom/google/common/base/SmallCharMatcher;
-
-    move-object v2, p0
+    new-instance v2, Lcom/google/common/base/SmallCharMatcher;
 
     move-object v7, p1
 
     invoke-direct/range {v2 .. v7}, Lcom/google/common/base/SmallCharMatcher;-><init>([CJZLjava/lang/String;)V
 
-    return-object p0
+    return-object v2
 .end method
 
 .method public static smear(I)I
     .locals 1
 
-    const v0, -0x3361d2af    # -8.2930312E7f
+    const v0, -0x3361d2af    # -8.293031E7f
 
     mul-int/2addr p0, v0
 

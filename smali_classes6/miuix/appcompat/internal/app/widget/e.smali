@@ -28,11 +28,11 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/e;->a:Lmiuix/appcompat/internal/app/widget/ActionBarImpl;
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarImpl;->a:LMh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarImpl;->a:LQh/b;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, LMh/b;->finish()V
+    invoke-virtual {p0}, LQh/b;->finish()V
 
     :cond_0
     return-void

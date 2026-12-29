@@ -40,7 +40,7 @@
 
     const-string p1, "onScrollStateChanged newState = "
 
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -66,11 +66,11 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->p:Lcom/android/camera/fragment/music/FragmentLiveMusicPager;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Ls2/g;
+    iget-object v2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Lu2/g;
 
     const/4 v3, 0x3
 
-    invoke-virtual {v1, v2, v3}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->jb(Ls2/g;I)V
+    invoke-virtual {v1, v2, v3}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Nb(Lu2/g;I)V
 
     :cond_0
     if-nez p2, :cond_6
@@ -102,7 +102,7 @@
     goto :goto_1
 
     :cond_1
-    iget-object v1, p2, Lcom/android/camera/fragment/music/MusicFrameAdapter;->b:Ls2/a;
+    iget-object v1, p2, Lcom/android/camera/fragment/music/MusicFrameAdapter;->b:Lu2/a;
 
     invoke-virtual {v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstVisibleItemPosition()I
 
@@ -167,7 +167,7 @@
 
     const-string v4, " , trimOut: "
 
-    invoke-static {v1, p1, v3, v4}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, v3, v4}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -228,9 +228,9 @@
 
     move-result p1
 
-    iget-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Ls2/g;
+    iget-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Lu2/g;
 
-    iget-wide v0, p2, Ls2/g;->e:J
+    iget-wide v0, p2, Lu2/g;->e:J
 
     long-to-float p2, v0
 
@@ -242,7 +242,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->p:Lcom/android/camera/fragment/music/FragmentLiveMusicPager;
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->bb(J)V
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->hb(J)V
 
     :cond_6
     return-void

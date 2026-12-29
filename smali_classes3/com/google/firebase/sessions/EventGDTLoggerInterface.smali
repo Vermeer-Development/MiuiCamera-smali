@@ -13,7 +13,7 @@
         "",
         "Lcom/google/firebase/sessions/SessionEvent;",
         "sessionEvent",
-        "Lkf/A;",
+        "Lnf/x;",
         "log",
         "(Lcom/google/firebase/sessions/SessionEvent;)V",
         "com.google.firebase-firebase-sessions"

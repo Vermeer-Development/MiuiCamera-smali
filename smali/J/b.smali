@@ -1,462 +1,240 @@
-.class public final synthetic LJ/b;
+.class public abstract LJ/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroidx/constraintlayout/core/state/Interpolator;
-.implements Landroidx/concurrent/futures/CallbackToFutureAdapter$Resolver;
-.implements Lz/e;
-.implements Lr2/f$b;
-.implements Lcom/google/android/exoplayer2/Bundleable$Creator;
-.implements Lcom/google/android/exoplayer2/drm/DrmSessionManager$DrmSessionReference;
-.implements Lcom/google/android/exoplayer2/trackselection/TrackSelector$InvalidationListener;
-.implements Lcom/google/android/exoplayer2/source/ProgressiveMediaExtractor$Factory;
-.implements Lcom/android/camera/guide/DualScreenManager$a;
 
+# static fields
+.field public static volatile a:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "LJ/m;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-# instance fields
-.field public final synthetic a:I
+.field public static final b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
-    .line 1
-    iput p1, p0, LJ/b;->a:I
+    new-instance v0, Ljava/lang/Object;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lcom/android/camera/guide/DualScreenManager;)V
-    .locals 0
-
-    .line 2
-    const/16 p1, 0x11
-
-    iput p1, p0, LJ/b;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, LJ/b;->b:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public static d(III)I
-    .locals 0
+.method public static c(I)Ljava/util/ArrayList;
+    .locals 6
 
-    invoke-static {p0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    const-string v0, "mAllWatermarks.size()="
 
-    move-result-object p0
+    const-string v1, "AbstractWatermarkData"
 
-    invoke-virtual {p0}, Landroid/graphics/Rect;->width()I
+    const-string v2, "getWatermarkByType type = "
 
-    move-result p0
+    invoke-static {v2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
-    sub-int/2addr p1, p0
+    move-result-object v2
 
-    div-int/2addr p1, p2
+    const/4 v3, 0x0
 
-    return p1
-.end method
+    new-array v4, v3, [Ljava/lang/Object;
 
-.method public static e(ILandroid/view/View;I)I
-    .locals 0
+    invoke-static {v1, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    new-instance v1, Ljava/util/ArrayList;
 
-    move-result-object p1
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-virtual {p1, p0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    sget-boolean v2, LI7/c;->i:Z
 
-    move-result p0
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    sub-int/2addr p2, p0
+    invoke-virtual {v2}, LI7/c;->i1()Z
 
-    return p2
-.end method
+    move-result v4
 
-.method public static f(Lcom/android/camera/fragment/top/FragmentTopAlert;ILandroid/view/ViewGroup;)Landroid/view/View;
-    .locals 0
+    if-nez v4, :cond_0
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    iget-object v2, v2, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    move-result-object p0
+    invoke-virtual {v2}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F5()Z
 
-    invoke-static {p0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    move-result v2
 
-    move-result-object p0
+    if-nez v2, :cond_0
 
-    invoke-virtual {p0, p1, p2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
-    .locals 0
-
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .locals 0
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static synthetic i(ILjava/lang/String;)V
-    .locals 0
-
-    if-eqz p0, :cond_0
-
-    return-void
+    return-object v1
 
     :cond_0
-    new-instance p0, Ljava/lang/NullPointerException;
+    sget-object v2, LJ/b;->a:Ljava/util/ArrayList;
 
-    invoke-static {p1}, Lkotlin/jvm/internal/l;->i(Ljava/lang/String;)Ljava/lang/String;
+    if-nez v2, :cond_2
 
-    move-result-object p1
+    sget-object v2, LJ/b;->b:Ljava/lang/Object;
 
-    invoke-direct {p0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    monitor-enter v2
 
-    const-class p1, Lkotlin/jvm/internal/l;
+    :try_start_0
+    sget-object v4, LJ/b;->a:Ljava/util/ArrayList;
 
-    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    if-nez v4, :cond_1
 
-    move-result-object p1
+    new-instance v4, LK9/f;
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->j(Ljava/lang/RuntimeException;Ljava/lang/String;)V
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    new-instance v5, Ljava/util/ArrayList;
+
+    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v5, v4, LK9/f;->a:Ljava/io/Serializable;
+
+    const/4 v5, 0x0
+
+    iput-object v5, v4, LK9/f;->b:Ljava/lang/Object;
+
+    new-instance v5, Ljava/util/ArrayList;
+
+    invoke-virtual {v4}, LK9/f;->d()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-direct {v5, v4}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    sput-object v5, LJ/b;->a:Ljava/util/ArrayList;
+
+    const-string v4, "AbstractWatermarkData"
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    sget-object v0, LJ/b;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-array v5, v3, [Ljava/lang/Object;
+
+    invoke-static {v4, v0, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    monitor-exit v2
+
+    goto :goto_2
+
+    :goto_1
+    monitor-exit v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     throw p0
-.end method
 
-.method public static j(Ljava/lang/Class;Ljava/lang/StringBuffer;Ljava/lang/String;)V
-    .locals 0
+    :cond_2
+    :goto_2
+    sget-object v0, LJ/b;->a:Ljava/util/ArrayList;
 
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    if-eqz v0, :cond_4
 
-    move-result-object p0
+    sget-object v0, LJ/b;->a:Ljava/util/ArrayList;
 
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    move-result v0
 
-    return-void
+    if-nez v0, :cond_4
+
+    sget-object v0, LJ/b;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_3
+    :goto_3
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LJ/m;
+
+    iget v4, v2, LJ/m;->b:I
+
+    if-ne v4, p0, :cond_3
+
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_3
+
+    :cond_4
+    const-string p0, "AbstractWatermarkData"
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v2, "getWatermarkByType list.size() = "
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v1, v0}, LB2/m;->i(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-array v2, v3, [Ljava/lang/Object;
+
+    invoke-static {p0, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-object v1
 .end method
 
 
 # virtual methods
-.method public a()V
-    .locals 8
-
-    const/4 p0, 0x0
-
-    new-array v0, p0, [Ljava/lang/Object;
-
-    const-string v1, "DualScreenManager"
-
-    const-string v2, "handleAuthorizeListener"
-
-    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    sget-object v0, LG0/b;->b:LG0/b$a;
-
-    invoke-virtual {v0}, LG0/b$a;->a()LG0/b;
-
-    move-result-object v0
-
-    const/4 v1, 0x1
-
-    const-string v2, "goMainScreen"
-
-    invoke-virtual {v0, v2, v1}, LG0/b;->a(Ljava/lang/String;Z)V
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    const-string v1, "power"
-
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/os/PowerManager;
-
-    :try_start_0
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v1
-
-    const-string/jumbo v2, "wakeUp"
-
-    sget-object v3, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
-    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    const-class v5, Ljava/lang/String;
-
-    filled-new-array {v3, v4, v5, v4}, [Ljava/lang/Class;
-
-    move-result-object v3
-
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
-    move-result-wide v4
-
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v4
-
-    const/4 v5, 0x2
-
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v5
-
-    const-string/jumbo v6, "rearDisplayPreview"
-
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v7
-
-    filled-new-array {v4, v5, v6, v7}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-static {v1, v0, v2, v3, v4}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    const-string/jumbo v1, "reflect exception: "
-
-    invoke-static {v0, v1}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    new-array v1, p0, [Ljava/lang/Object;
-
-    const-string v2, "Fw36ReflectionUtil"
-
-    invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :goto_0
-    invoke-static {p0, p0}, Lcom/android/camera/guide/DualScreenManager;->f(IZ)V
-
-    return-void
+.method public abstract a()Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "LJ/m;",
+            ">;"
+        }
+    .end annotation
 .end method
 
-.method public attachCompleter(Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Ljava/lang/Object;
-    .locals 0
-
-    invoke-static {p1}, Landroidx/work/ListenableWorker;->a(Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public b(Lz/b;)Ljava/lang/Object;
-    .locals 1
-
-    new-instance p0, Landroid/graphics/PorterDuffColorFilter;
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result p1
-
-    sget-object v0, Landroid/graphics/PorterDuff$Mode;->SRC_ATOP:Landroid/graphics/PorterDuff$Mode;
-
-    invoke-direct {p0, p1, v0}, Landroid/graphics/PorterDuffColorFilter;-><init>(ILandroid/graphics/PorterDuff$Mode;)V
-
-    return-object p0
-.end method
-
-.method public createProgressiveMediaExtractor(Lcom/google/android/exoplayer2/analytics/PlayerId;)Lcom/google/android/exoplayer2/source/ProgressiveMediaExtractor;
-    .locals 0
-
-    new-instance p0, Lcom/google/android/exoplayer2/source/MediaParserExtractorAdapter;
-
-    invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/MediaParserExtractorAdapter;-><init>(Lcom/google/android/exoplayer2/analytics/PlayerId;)V
-
-    return-object p0
-.end method
-
-.method public fromBundle(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/Bundleable;
-    .locals 0
-
-    iget p0, p0, LJ/b;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    invoke-static {p1}, Lcom/google/android/exoplayer2/text/CueGroup;->a(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/text/CueGroup;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_0
-    invoke-static {p1}, Lcom/google/android/exoplayer2/Timeline$Window;->a(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/Timeline$Window;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_1
-    invoke-static {p1}, Lcom/google/android/exoplayer2/DeviceInfo;->a(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/DeviceInfo;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0xb
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public getInterpolation(F)F
-    .locals 0
-
-    invoke-static {p1}, Landroidx/constraintlayout/core/state/Transition;->g(F)F
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public onTrackSelectionsInvalidated()V
-    .locals 0
-
-    invoke-static {}, Lcom/google/android/exoplayer2/offline/DownloadHelper;->d()V
-
-    return-void
-.end method
-
-.method public release()V
-    .locals 0
-
-    invoke-static {}, Lcom/google/android/exoplayer2/drm/DrmSessionManager$DrmSessionReference;->c()V
-
-    return-void
-.end method
-
-.method public updateResource(I)Lr2/a;
-    .locals 3
-
-    iget p0, p0, LJ/b;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->j0()Z
-
-    move-result p0
-
-    new-instance p1, Lr2/a;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    const v0, 0x7f080733
-
-    iput v0, p1, Lr2/a;->a:I
-
-    const/4 v0, 0x0
-
-    iput v0, p1, Lr2/a;->b:I
-
-    const v1, 0x7f140d37
-
-    iput v1, p1, Lr2/a;->c:I
-
-    const/4 v1, 0x0
-
-    iput-object v1, p1, Lr2/a;->f:Ljava/lang/String;
-
-    iput-boolean p0, p1, Lr2/a;->g:Z
-
-    const/4 p0, 0x1
-
-    iput-boolean p0, p1, Lr2/a;->h:Z
-
-    iput-object v1, p1, Lr2/a;->i:Lcom/android/camera/data/data/c;
-
-    const/4 v2, -0x1
-
-    iput v2, p1, Lr2/a;->d:I
-
-    iput-object v1, p1, Lr2/a;->e:Ljava/lang/String;
-
-    iput-boolean v0, p1, Lr2/a;->j:Z
-
-    iput-boolean p0, p1, Lr2/a;->k:Z
-
-    return-object p1
-
-    :pswitch_0
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->G1(I)Lr2/a;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_1
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->c6(I)Lr2/a;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_2
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->n2(I)Lr2/a;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_3
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->l0(I)Lr2/a;
-
-    move-result-object p0
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x7
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+.method public abstract b()Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "LJ/m;",
+            ">;"
+        }
+    .end annotation
 .end method

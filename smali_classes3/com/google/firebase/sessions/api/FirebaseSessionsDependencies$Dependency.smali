@@ -20,18 +20,18 @@
     d2 = {
         "Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;",
         "",
-        "Lbh/a;",
+        "Lfh/a;",
         "mutex",
         "Lcom/google/firebase/sessions/api/SessionSubscriber;",
         "subscriber",
         "<init>",
-        "(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V",
+        "(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V",
         "component1",
-        "()Lbh/a;",
+        "()Lfh/a;",
         "component2",
         "()Lcom/google/firebase/sessions/api/SessionSubscriber;",
         "copy",
-        "(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;",
+        "(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;",
         "",
         "toString",
         "()Ljava/lang/String;",
@@ -42,7 +42,7 @@
         "",
         "equals",
         "(Ljava/lang/Object;)Z",
-        "Lbh/a;",
+        "Lfh/a;",
         "getMutex",
         "Lcom/google/firebase/sessions/api/SessionSubscriber;",
         "getSubscriber",
@@ -61,13 +61,13 @@
 
 
 # instance fields
-.field private final mutex:Lbh/a;
+.field private final mutex:Lfh/a;
 
 .field private subscriber:Lcom/google/firebase/sessions/api/SessionSubscriber;
 
 
 # direct methods
-.method public constructor <init>(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V
+.method public constructor <init>(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V
     .locals 1
 
     const-string v0, "mutex"
@@ -77,14 +77,14 @@
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
     iput-object p2, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->subscriber:Lcom/google/firebase/sessions/api/SessionSubscriber;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
     and-int/lit8 p3, p3, 0x2
@@ -95,19 +95,19 @@
 
     .line 2
     :cond_0
-    invoke-direct {p0, p1, p2}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;-><init>(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V
+    invoke-direct {p0, p1, p2}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;-><init>(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V
 
     return-void
 .end method
 
-.method public static synthetic copy$default(Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;ILjava/lang/Object;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
+.method public static synthetic copy$default(Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;ILjava/lang/Object;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
     .locals 0
 
     and-int/lit8 p4, p3, 0x1
 
     if-eqz p4, :cond_0
 
-    iget-object p1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iget-object p1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
     :cond_0
     and-int/lit8 p3, p3, 0x2
@@ -117,7 +117,7 @@
     iget-object p2, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->subscriber:Lcom/google/firebase/sessions/api/SessionSubscriber;
 
     :cond_1
-    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->copy(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
+    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->copy(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
 
     move-result-object p0
 
@@ -126,10 +126,10 @@
 
 
 # virtual methods
-.method public final component1()Lbh/a;
+.method public final component1()Lfh/a;
     .locals 0
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
     return-object p0
 .end method
@@ -142,7 +142,7 @@
     return-object p0
 .end method
 
-.method public final copy(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
+.method public final copy(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
     .locals 0
 
     const-string p0, "mutex"
@@ -151,7 +151,7 @@
 
     new-instance p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
 
-    invoke-direct {p0, p1, p2}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;-><init>(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V
+    invoke-direct {p0, p1, p2}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;-><init>(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;)V
 
     return-object p0
 .end method
@@ -177,9 +177,9 @@
     :cond_1
     check-cast p1, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
 
-    iget-object v1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iget-object v1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
-    iget-object v3, p1, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iget-object v3, p1, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
     invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -206,10 +206,10 @@
     return v0
 .end method
 
-.method public final getMutex()Lbh/a;
+.method public final getMutex()Lfh/a;
     .locals 0
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
     return-object p0
 .end method
@@ -225,7 +225,7 @@
 .method public hashCode()I
     .locals 1
 
-    iget-object v0, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iget-object v0, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
     invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
@@ -269,7 +269,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lbh/a;
+    iget-object v1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->mutex:Lfh/a;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 

@@ -299,8 +299,6 @@
 
 .method public static ceilingPowerOfTwo(I)I
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const-string/jumbo v0, "x"
 
@@ -327,23 +325,11 @@
     :cond_0
     new-instance v0, Ljava/lang/ArithmeticException;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    const-string v1, "ceilingPowerOfTwo("
 
-    const/16 v2, 0x3a
+    const-string v2, ") not representable as an int"
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    const-string v2, "ceilingPowerOfTwo("
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p0, ") not representable as an int"
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p0, v1, v2}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -528,7 +514,7 @@
     :cond_9
     if-nez p1, :cond_a
 
-    move v3, v4
+    return v4
 
     :cond_a
     return v3
@@ -538,7 +524,7 @@
 
     if-nez p0, :cond_c
 
-    move v2, v4
+    return v4
 
     :cond_c
     return v2
@@ -559,12 +545,11 @@
 
     shl-int p0, v4, p1
 
-    goto :goto_3
+    return p0
 
     :cond_f
     shl-int p0, v2, p1
 
-    :goto_3
     return p0
 .end method
 
@@ -605,7 +590,7 @@
 
     invoke-static {p2}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_a
 
     div-int v0, p0, p1
 
@@ -657,11 +642,11 @@
 
     sub-int/2addr v1, p1
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_4
 
     sget-object p1, Ljava/math/RoundingMode;->HALF_UP:Ljava/math/RoundingMode;
 
-    if-eq p2, p1, :cond_4
+    if-eq p2, p1, :cond_7
 
     sget-object p1, Ljava/math/RoundingMode;->HALF_EVEN:Ljava/math/RoundingMode;
 
@@ -687,47 +672,55 @@
     :goto_1
     and-int/2addr p1, v2
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_3
 
     goto :goto_2
 
     :cond_3
-    if-lez v1, :cond_6
+    return v0
+
+    :cond_4
+    if-lez v1, :cond_5
 
     goto :goto_2
+
+    :cond_5
+    return v0
 
     :pswitch_1
     if-lez p0, :cond_6
 
     goto :goto_2
 
-    :pswitch_2
-    if-gez p0, :cond_6
+    :cond_6
+    return v0
 
-    :cond_4
+    :pswitch_2
+    if-gez p0, :cond_8
+
+    :cond_7
     :goto_2
     :pswitch_3
     add-int/2addr v0, p0
 
-    goto :goto_4
+    :cond_8
+    return v0
 
     :pswitch_4
-    if-nez v1, :cond_5
+    if-nez v1, :cond_9
 
     goto :goto_3
 
-    :cond_5
+    :cond_9
     move v2, v4
 
     :goto_3
     invoke-static {v2}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
-    :cond_6
-    :goto_4
     :pswitch_5
     return v0
 
-    :cond_7
+    :cond_a
     new-instance p0, Ljava/lang/ArithmeticException;
 
     const-string p1, "/ by zero"
@@ -735,6 +728,8 @@
     invoke-direct {p0, p1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
 
     throw p0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -764,19 +759,16 @@
 
     aget p0, v0, p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, 0x7fffffff
 
-    :goto_0
     return p0
 .end method
 
 .method public static floorPowerOfTwo(I)I
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const-string/jumbo v0, "x"
 
@@ -888,10 +880,10 @@
 
 .method public static isPrime(I)Z
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     int-to-long v0, p0
@@ -922,6 +914,9 @@
 .method public static log10(ILjava/math/RoundingMode;)I
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-string/jumbo v0, "x"
@@ -974,6 +969,9 @@
     goto :goto_0
 
     :pswitch_2
+    return v0
+
+    :pswitch_3
     if-ne p0, v1, :cond_0
 
     const/4 p0, 0x1
@@ -986,16 +984,13 @@
     :goto_1
     invoke-static {p0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
-    :pswitch_3
     return v0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1
+        :pswitch_3
         :pswitch_2
-        :pswitch_3
-        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_1
         :pswitch_0
@@ -1133,34 +1128,21 @@
 
     if-ltz p0, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     add-int/2addr p0, p1
 
-    :goto_0
     return p0
 
     :cond_1
     new-instance p0, Ljava/lang/ArithmeticException;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, "Modulus "
 
-    const/16 v1, 0x1f
+    const-string v1, " must be > 0"
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    const-string v1, "Modulus "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p1, " must be > 0"
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1172,6 +1154,9 @@
 .method public static pow(II)I
     .locals 4
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-string v0, "exponent"
@@ -1238,7 +1223,9 @@
     :cond_3
     if-ge p1, v1, :cond_4
 
-    shl-int v2, v3, p1
+    shl-int p0, v3, p1
+
+    return p0
 
     :cond_4
     return v2
@@ -1249,7 +1236,7 @@
     :cond_6
     if-nez p1, :cond_7
 
-    move v2, v3
+    return v3
 
     :cond_7
     return v2
@@ -1259,13 +1246,10 @@
 
     if-nez p0, :cond_9
 
-    goto :goto_2
+    return v3
 
     :cond_9
-    move v3, v0
-
-    :goto_2
-    return v3
+    return v0
 
     :cond_a
     if-ge p1, v1, :cond_c
@@ -1276,14 +1260,13 @@
 
     shl-int p0, v3, p1
 
-    goto :goto_3
+    return p0
 
     :cond_b
     shl-int p0, v3, p1
 
     neg-int p0, p0
 
-    :goto_3
     return p0
 
     :cond_c
@@ -1292,8 +1275,6 @@
 
 .method public static saturatedAdd(II)I
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     int-to-long v0, p0
 
@@ -1310,8 +1291,6 @@
 
 .method public static saturatedMultiply(II)I
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     int-to-long v0, p0
 
@@ -1328,8 +1307,6 @@
 
 .method public static saturatedPow(II)I
     .locals 6
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const-string v0, "exponent"
 
@@ -1449,20 +1426,17 @@
     :cond_a
     if-nez p1, :cond_b
 
-    goto :goto_3
+    return v3
 
     :cond_b
-    move v3, v0
-
-    :goto_3
-    return v3
+    return v0
 
     :cond_c
     and-int/lit8 p0, p1, 0x1
 
     if-nez p0, :cond_d
 
-    move v2, v3
+    return v3
 
     :cond_d
     return v2
@@ -1485,19 +1459,16 @@
 
     shl-int p0, v3, p1
 
-    goto :goto_4
+    return p0
 
     :cond_10
     shl-int p0, v2, p1
 
-    :goto_4
     return p0
 .end method
 
 .method public static saturatedSubtract(II)I
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     int-to-long v0, p0
 
@@ -1565,6 +1536,9 @@
     goto :goto_0
 
     :pswitch_2
+    return v0
+
+    :pswitch_3
     mul-int p1, v0, v0
 
     if-ne p1, p0, :cond_0
@@ -1579,14 +1553,15 @@
     :goto_1
     invoke-static {p0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
-    :pswitch_3
     return v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
+        :pswitch_3
         :pswitch_2
-        :pswitch_3
-        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_1
         :pswitch_0

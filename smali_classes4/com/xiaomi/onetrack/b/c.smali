@@ -161,7 +161,7 @@
 
     const-string v10, ", canUpdate: "
 
-    invoke-static {v5, v3, v8, v9, v10}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v8, v9, v10}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
 

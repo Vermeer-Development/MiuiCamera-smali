@@ -40,8 +40,6 @@
 
 .method public escape(C)[C
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     const/4 p0, 0x0

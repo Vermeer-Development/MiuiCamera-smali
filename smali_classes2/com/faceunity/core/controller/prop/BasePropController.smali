@@ -19,7 +19,7 @@
         "",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "startBackgroundThread",
         "releaseThread",
         "Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;",
@@ -37,7 +37,7 @@
         "Lkotlin/Function0;",
         "unit",
         "release$lib_core_release",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "release",
         "doBackgroundAction",
         "doGLThreadAction",
@@ -47,7 +47,7 @@
         "()Ljava/lang/String;",
         "Lcom/faceunity/core/support/FURenderBridge;",
         "mFURenderBridge$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFURenderBridge",
         "()Lcom/faceunity/core/support/FURenderBridge;",
         "mFURenderBridge",
@@ -104,9 +104,9 @@
 
 .field private controllerThreadId:J
 
-.field private final mBundleManager$delegate:Lkf/f;
+.field private final mBundleManager$delegate:Lnf/e;
 
-.field private final mFURenderBridge$delegate:Lkf/f;
+.field private final mFURenderBridge$delegate:Lnf/e;
 
 .field private mOnPropCallBack:Lcom/faceunity/core/callback/OnPropCallBack;
 
@@ -161,19 +161,19 @@
 
     sget-object v0, Lcom/faceunity/core/controller/prop/BasePropController$mFURenderBridge$2;->INSTANCE:Lcom/faceunity/core/controller/prop/BasePropController$mFURenderBridge$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mFURenderBridge$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mFURenderBridge$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/controller/prop/BasePropController$mBundleManager$2;->INSTANCE:Lcom/faceunity/core/controller/prop/BasePropController$mBundleManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mBundleManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mBundleManager$delegate:Lnf/e;
 
     new-instance v0, Lcom/faceunity/core/controller/prop/PropQueuePool;
 
@@ -210,7 +210,7 @@
     return-object p0
 .end method
 
-.method public static synthetic release$lib_core_release$default(Lcom/faceunity/core/controller/prop/BasePropController;Lzf/a;ILjava/lang/Object;)V
+.method public static synthetic release$lib_core_release$default(Lcom/faceunity/core/controller/prop/BasePropController;LCf/a;ILjava/lang/Object;)V
     .locals 0
 
     if-nez p3, :cond_1
@@ -222,7 +222,7 @@
     const/4 p1, 0x0
 
     :cond_0
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/controller/prop/BasePropController;->release$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/controller/prop/BasePropController;->release$lib_core_release(LCf/a;)V
 
     return-void
 
@@ -383,13 +383,13 @@
     return-void
 .end method
 
-.method public final doGLThreadAction(Lzf/a;)V
+.method public final doGLThreadAction(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -402,7 +402,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FURenderBridge;->doGLThreadAction$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FURenderBridge;->doGLThreadAction$lib_core_release(LCf/a;)V
 
     return-void
 .end method
@@ -410,9 +410,9 @@
 .method public final getMBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mBundleManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mBundleManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -424,9 +424,9 @@
 .method public final getMFURenderBridge()Lcom/faceunity/core/support/FURenderBridge;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mFURenderBridge$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/controller/prop/BasePropController;->mFURenderBridge$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -559,7 +559,7 @@
 
     invoke-virtual {p0, p1, p2, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;D)I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     instance-of p0, p3, Ljava/lang/String;
@@ -572,7 +572,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     instance-of p0, p3, [D
@@ -585,7 +585,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;[D)I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     instance-of p0, p3, Ljava/lang/Integer;
@@ -604,7 +604,7 @@
 
     invoke-virtual {p0, p1, p2, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;D)I
 
-    goto :goto_0
+    return-void
 
     :cond_4
     instance-of p0, p3, Ljava/lang/Float;
@@ -624,17 +624,16 @@
     invoke-virtual {p0, p1, p2, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;D)I
 
     :cond_5
-    :goto_0
     return-void
 .end method
 
-.method public release$lib_core_release(Lzf/a;)V
+.method public release$lib_core_release(LCf/a;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation

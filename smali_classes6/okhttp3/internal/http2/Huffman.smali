@@ -23,7 +23,7 @@
         "symbol",
         "code",
         "codeBitCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "addCode",
         "(III)V",
         "Lokio/ByteString;",
@@ -729,11 +729,11 @@
 .method public final decode(Lokio/BufferedSource;JLokio/BufferedSink;)V
     .locals 8
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "sink"
+    const-string p0, "sink"
 
     invoke-static {p4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -884,11 +884,11 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "sink"
+    const-string p0, "sink"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

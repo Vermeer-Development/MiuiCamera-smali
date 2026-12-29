@@ -507,18 +507,15 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
-    move-result-object p0
-
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-super {p0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -540,12 +537,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -621,17 +617,14 @@
 
     invoke-direct {p0}, Lcom/google/protobuf/MapFieldLite;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/protobuf/MapFieldLite;
 
     invoke-direct {v0, p0}, Lcom/google/protobuf/MapFieldLite;-><init>(Ljava/util/Map;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;

@@ -72,10 +72,6 @@
 
 .method public contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/collect/Multimaps$Keys;->multimap:Lcom/google/common/collect/Multimap;
 
@@ -88,10 +84,6 @@
 
 .method public count(Ljava/lang/Object;)I
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/collect/Multimaps$Keys;->multimap:Lcom/google/common/collect/Multimap;
 
@@ -109,14 +101,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -235,10 +226,6 @@
 
 .method public remove(Ljava/lang/Object;I)I
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const-string v0, "occurrences"
 
@@ -280,7 +267,7 @@
 
     invoke-interface {p0}, Ljava/util/Collection;->clear()V
 
-    goto :goto_1
+    return v0
 
     :cond_2
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
@@ -299,7 +286,6 @@
     goto :goto_0
 
     :cond_3
-    :goto_1
     return v0
 .end method
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/r;
+.implements LNi/r;
 
 
 # annotations
@@ -67,7 +67,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 2
 
     .line 1
     const-string v0, "context"
@@ -76,49 +76,46 @@
 
     const/16 v0, 0xc
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 6
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 5
 
-    const/4 v0, 0x1
+    const/4 p4, 0x1
+
+    const/4 v0, 0x0
 
     const/4 v1, 0x0
-
-    const/4 v2, 0x0
 
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    move-object p2, v2
+    move-object p2, v1
 
     :cond_0
-    const p3, 0x7f04068e
+    const p3, 0x7f040690
 
     .line 2
-    const-string v3, "context"
-
-    invoke-static {p1, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2, v0, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 3
-    invoke-direct {p0, p1, p2, v1, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-
-    .line 4
-    sget-object p2, Llf/v;->a:Llf/v;
+    sget-object p2, Lof/w;->a:Lof/w;
 
     iput-object p2, p0, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;->c:Ljava/lang/Object;
 
     const p2, 0x7f0e01b4
 
-    .line 5
+    .line 4
     invoke-virtual {p0, p2}, Landroidx/preference/Preference;->setLayoutResource(I)V
 
-    .line 6
-    sget-object p2, LP3/a;->a:Ljava/util/LinkedHashMap;
+    .line 5
+    sget-object p2, LR3/a;->a:Ljava/util/LinkedHashMap;
 
     invoke-virtual {p2}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
 
@@ -130,12 +127,12 @@
 
     check-cast p2, Ljava/lang/Iterable;
 
-    .line 7
+    .line 6
     new-instance p3, Ljava/util/ArrayList;
 
     invoke-direct {p3}, Ljava/util/ArrayList;-><init>()V
 
-    .line 8
+    .line 7
     invoke-interface {p2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object p2
@@ -143,68 +140,68 @@
     :goto_0
     invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_4
+    if-eqz v2, :cond_4
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v2
 
-    add-int/lit8 v4, v1, 0x1
+    add-int/lit8 v3, v0, 0x1
 
-    if-ltz v1, :cond_3
+    if-ltz v0, :cond_3
+
+    .line 8
+    move-object v4, v2
+
+    check-cast v4, [I
 
     .line 9
-    move-object v5, v3
-
-    check-cast v5, [I
+    sget-boolean v4, LI7/c;->i:Z
 
     .line 10
-    sget-boolean v5, LG7/b;->i:Z
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
     .line 11
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    invoke-virtual {v4}, LI7/c;->s1()Z
 
-    .line 12
-    invoke-virtual {v5}, LG7/b;->s1()Z
+    move-result v4
 
-    move-result v5
+    if-eqz v4, :cond_1
 
-    if-eqz v5, :cond_1
-
-    if-ltz v1, :cond_2
+    if-ltz v0, :cond_2
 
     goto :goto_1
 
     :cond_1
-    if-lt v1, v0, :cond_2
+    if-lt v0, p4, :cond_2
 
-    .line 13
+    .line 12
     :goto_1
-    invoke-virtual {p3, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_2
-    move v1, v4
+    move v0, v3
 
     goto :goto_0
 
-    .line 14
+    .line 13
     :cond_3
-    invoke-static {}, Llf/n;->z()V
+    invoke-static {}, Lof/o;->B()V
 
-    throw v2
+    throw v1
 
-    .line 15
+    .line 14
     :cond_4
-    invoke-static {p3}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {p3}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object p2
 
-    .line 16
+    .line 15
     iput-object p2, p0, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;->c:Ljava/lang/Object;
 
-    .line 17
+    .line 16
     new-instance p2, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference$a;
 
     invoke-direct {p2, p1, p0}, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference$a;-><init>(Landroid/content/Context;Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;)V
@@ -287,7 +284,7 @@
 
     if-eqz v6, :cond_0
 
-    new-instance v2, Lkf/j;
+    new-instance v2, Lnf/h;
 
     iget v6, p1, Lcom/android/camera/ui/color/ColorPickerView;->y:I
 
@@ -295,7 +292,7 @@
 
     move-result-object v6
 
-    invoke-direct {v2, v5, v6}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v5, v6}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     goto :goto_2
 
@@ -360,7 +357,7 @@
 
     const-string v5, ", depth index is "
 
-    invoke-static {v9, v11, v2, v5}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v9, v11, v2, v5}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -368,7 +365,7 @@
 
     invoke-static {v8, v2, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v2, Lkf/j;
+    new-instance v2, Lnf/h;
 
     invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -378,7 +375,7 @@
 
     move-result-object v6
 
-    invoke-direct {v2, v5, v6}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v5, v6}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     goto :goto_2
 
@@ -403,7 +400,7 @@
     throw v7
 
     :cond_5
-    new-instance v2, Lkf/j;
+    new-instance v2, Lnf/h;
 
     iget v6, p1, Lcom/android/camera/ui/color/ColorPickerView;->y:I
 
@@ -411,10 +408,10 @@
 
     move-result-object v6
 
-    invoke-direct {v2, v5, v6}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v5, v6}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     :goto_2
-    iget-object v5, v2, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v5, v2, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v5, Ljava/lang/Number;
 
@@ -422,9 +419,9 @@
 
     move-result v5
 
-    iput v5, p1, Lcom/android/camera/ui/color/ColorPickerView;->n0:I
+    iput v5, p1, Lcom/android/camera/ui/color/ColorPickerView;->m0:I
 
-    iget-object v2, v2, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v2, v2, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast v2, Ljava/lang/Number;
 
@@ -432,9 +429,9 @@
 
     move-result v2
 
-    iput v2, p1, Lcom/android/camera/ui/color/ColorPickerView;->o0:I
+    iput v2, p1, Lcom/android/camera/ui/color/ColorPickerView;->n0:I
 
-    iget v5, p1, Lcom/android/camera/ui/color/ColorPickerView;->n0:I
+    iget v5, p1, Lcom/android/camera/ui/color/ColorPickerView;->m0:I
 
     invoke-virtual {p1, v5, v2, v1}, Lcom/android/camera/ui/color/ColorPickerView;->k(III)V
 
@@ -444,7 +441,7 @@
 
     const/16 v2, 0xa
 
-    invoke-static {v0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v2}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v2
 
@@ -478,7 +475,7 @@
     goto :goto_3
 
     :cond_6
-    invoke-static {v1}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v1}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v0
 
@@ -486,7 +483,7 @@
 
     invoke-virtual {p1}, Lcom/android/camera/ui/color/ColorPickerView;->h()V
 
-    iget v0, p1, Lcom/android/camera/ui/color/ColorPickerView;->n0:I
+    iget v0, p1, Lcom/android/camera/ui/color/ColorPickerView;->m0:I
 
     invoke-virtual {p1, v0}, Lcom/android/camera/ui/color/ColorPickerView;->g(I)Landroid/graphics/Rect;
 
@@ -498,7 +495,7 @@
 
     int-to-float v0, v0
 
-    iget v1, p1, Lcom/android/camera/ui/color/ColorPickerView;->g0:F
+    iget v1, p1, Lcom/android/camera/ui/color/ColorPickerView;->f0:F
 
     sub-float/2addr v0, v1
 
@@ -513,15 +510,15 @@
     :cond_7
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    iget v0, p1, Lcom/android/camera/ui/color/ColorPickerView;->n0:I
+    iget v0, p1, Lcom/android/camera/ui/color/ColorPickerView;->m0:I
 
-    iget p1, p1, Lcom/android/camera/ui/color/ColorPickerView;->o0:I
+    iget p1, p1, Lcom/android/camera/ui/color/ColorPickerView;->n0:I
 
     const-string v1, "groupIndex = "
 
     const-string v2, " depthIndex = "
 
-    invoke-static {v0, p1, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -535,7 +532,7 @@
 
     iget-object p0, p0, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;->b:Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference$a;
 
-    invoke-virtual {p1, p0}, Lcom/android/camera/ui/color/ColorPickerView;->setColorPickListener(Lf5/a;)V
+    invoke-virtual {p1, p0}, Lcom/android/camera/ui/color/ColorPickerView;->setColorPickListener(Lh5/a;)V
 
     return-void
 

@@ -503,13 +503,12 @@
 
     if-gt v0, v1, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    add-int/lit8 v0, p0, -0x7c
+    add-int/lit8 p0, p0, -0x7c
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 

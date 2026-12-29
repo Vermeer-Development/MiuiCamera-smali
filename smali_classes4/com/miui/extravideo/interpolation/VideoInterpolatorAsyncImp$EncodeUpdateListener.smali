@@ -167,14 +167,13 @@
 
     invoke-static {p0}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->s(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;->this$0:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;
 
     invoke-static {p0}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->p(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -233,7 +232,7 @@
 
     iput-boolean v5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;->mIsEnd:Z
 
-    goto/16 :goto_4
+    return-void
 
     :cond_1
     iget v3, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;->mEncodeIndex:I
@@ -246,7 +245,7 @@
 
     iput-boolean v5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;->mIsEnd:Z
 
-    goto/16 :goto_4
+    return-void
 
     :cond_2
     iget-object v3, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;->this$0:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;
@@ -404,21 +403,20 @@
 
     invoke-virtual {p0, v0}, Lcom/miui/extravideo/interpolation/BufferPool;->release(Lcom/miui/extravideo/interpolation/EncodeBufferHolder;)V
 
-    goto :goto_4
+    return-void
 
     :cond_5
     iput v2, p1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->flag:I
 
     iput-object v1, p1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
 
-    goto :goto_4
+    return-void
 
     :cond_6
     iput v2, p1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->flag:I
 
     iput-object v1, p1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
 
-    :goto_4
     return-void
 .end method
 

@@ -39,7 +39,7 @@
 
     const-string v0, "onReprocessError: "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -65,13 +65,13 @@
 .method public onSuccess(Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;Ljava/lang/String;)V
     .locals 5
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->getParallelTaskData()Laa/o;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->getParallelTaskData()Lca/n;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v1
 
@@ -81,7 +81,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v3, v0, Laa/o;->e:J
+    iget-wide v3, v0, Lca/n;->e:J
 
     invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
@@ -89,7 +89,7 @@
 
     move-result-object v0
 
-    invoke-virtual {v1, v0}, LL3/n;->c(Ljava/lang/String;)J
+    invoke-virtual {v1, v0}, LN3/m;->c(Ljava/lang/String;)J
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;

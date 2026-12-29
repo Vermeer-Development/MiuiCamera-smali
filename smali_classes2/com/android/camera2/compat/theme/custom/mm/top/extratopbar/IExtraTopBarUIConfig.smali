@@ -15,7 +15,7 @@
 .method public getExtraTopBarItemOffsets(Landroid/content/Context;)Landroid/graphics/Rect;
     .locals 1
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result p0
 

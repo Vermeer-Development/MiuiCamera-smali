@@ -171,7 +171,7 @@
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -184,37 +184,27 @@
     .end annotation
 
     .line 1
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    const-string v4, "id"
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p1
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v5, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string/jumbo v0, "tags"
 
-    const-string/jumbo v4, "state"
+    move-object/from16 v4, p3
 
-    move-object/from16 v5, p2
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v5, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/16 v16, 0xff8
 
-    const-string/jumbo v4, "tags"
-
-    move-object/from16 v5, p3
-
-    invoke-static {v5, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v15, 0xff8
-
-    const/16 v16, 0x0
-
-    const/4 v4, 0x0
+    const/16 v17, 0x0
 
     const/4 v5, 0x0
 
@@ -224,21 +214,25 @@
 
     const/4 v8, 0x0
 
-    const-wide/16 v9, 0x0
+    const/4 v9, 0x0
 
-    const/4 v11, 0x0
+    const-wide/16 v10, 0x0
 
-    const-wide/16 v12, 0x0
+    const/4 v12, 0x0
 
-    const/4 v14, 0x0
+    const-wide/16 v13, 0x0
 
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    const/4 v15, 0x0
+
+    move-object/from16 v1, p0
+
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -253,45 +247,33 @@
     .end annotation
 
     .line 2
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    const-string v5, "id"
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v6, p1
+    const-string/jumbo v0, "tags"
 
-    invoke-static {v6, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v4, p3
 
-    const-string/jumbo v5, "state"
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v6, p2
+    const-string/jumbo v0, "outputData"
 
-    invoke-static {v6, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v5, p4
 
-    const-string/jumbo v5, "tags"
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v6, p3
+    const/16 v16, 0xff0
 
-    invoke-static {v6, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v5, "outputData"
-
-    move-object/from16 v6, p4
-
-    invoke-static {v6, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v15, 0xff0
-
-    const/16 v16, 0x0
-
-    const/4 v5, 0x0
+    const/16 v17, 0x0
 
     const/4 v6, 0x0
 
@@ -299,21 +281,25 @@
 
     const/4 v8, 0x0
 
-    const-wide/16 v9, 0x0
+    const/4 v9, 0x0
 
-    const/4 v11, 0x0
+    const-wide/16 v10, 0x0
 
-    const-wide/16 v12, 0x0
+    const/4 v12, 0x0
 
-    const/4 v14, 0x0
+    const-wide/16 v13, 0x0
 
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    const/4 v15, 0x0
+
+    move-object/from16 v1, p0
+
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -329,73 +315,63 @@
     .end annotation
 
     .line 3
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p5
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v6, "id"
+    const-string/jumbo v0, "tags"
 
-    move-object/from16 v7, p1
+    move-object/from16 v4, p3
 
-    invoke-static {v7, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v6, "state"
+    const-string/jumbo v0, "outputData"
 
-    move-object/from16 v7, p2
+    move-object/from16 v5, p4
 
-    invoke-static {v7, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v6, "tags"
+    const-string/jumbo v0, "progress"
 
-    move-object/from16 v7, p3
+    move-object/from16 v6, p5
 
-    invoke-static {v7, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v6, "outputData"
+    const/16 v16, 0xfe0
 
-    move-object/from16 v7, p4
-
-    invoke-static {v7, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v6, "progress"
-
-    move-object/from16 v7, p5
-
-    invoke-static {v7, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v15, 0xfe0
-
-    const/16 v16, 0x0
-
-    const/4 v6, 0x0
+    const/16 v17, 0x0
 
     const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const-wide/16 v9, 0x0
+    const/4 v9, 0x0
 
-    const/4 v11, 0x0
+    const-wide/16 v10, 0x0
 
-    const-wide/16 v12, 0x0
+    const/4 v12, 0x0
 
-    const/4 v14, 0x0
+    const-wide/16 v13, 0x0
 
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    const/4 v15, 0x0
+
+    move-object/from16 v1, p0
+
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;I)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -411,73 +387,63 @@
     .end annotation
 
     .line 4
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p5
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move/from16 v6, p6
+    const-string/jumbo v0, "tags"
 
-    const-string v7, "id"
+    move-object/from16 v4, p3
 
-    move-object/from16 v8, p1
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v8, v7}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string/jumbo v0, "outputData"
 
-    const-string/jumbo v7, "state"
+    move-object/from16 v5, p4
 
-    move-object/from16 v8, p2
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v8, v7}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string/jumbo v0, "progress"
 
-    const-string/jumbo v7, "tags"
+    move-object/from16 v6, p5
 
-    move-object/from16 v8, p3
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v8, v7}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/16 v16, 0xfc0
 
-    const-string v7, "outputData"
-
-    move-object/from16 v8, p4
-
-    invoke-static {v8, v7}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v7, "progress"
-
-    move-object/from16 v8, p5
-
-    invoke-static {v8, v7}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v15, 0xfc0
-
-    const/16 v16, 0x0
-
-    const/4 v7, 0x0
+    const/16 v17, 0x0
 
     const/4 v8, 0x0
 
-    const-wide/16 v9, 0x0
+    const/4 v9, 0x0
 
-    const/4 v11, 0x0
+    const-wide/16 v10, 0x0
 
-    const-wide/16 v12, 0x0
+    const/4 v12, 0x0
 
-    const/4 v14, 0x0
+    const-wide/16 v13, 0x0
 
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    const/4 v15, 0x0
+
+    move-object/from16 v1, p0
+
+    move/from16 v7, p6
+
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;II)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -493,73 +459,63 @@
     .end annotation
 
     .line 5
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p5
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move/from16 v6, p6
+    const-string/jumbo v0, "tags"
 
-    move/from16 v7, p7
+    move-object/from16 v4, p3
 
-    const-string v8, "id"
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v9, p1
+    const-string/jumbo v0, "outputData"
 
-    invoke-static {v9, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v5, p4
 
-    const-string/jumbo v8, "state"
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v9, p2
+    const-string/jumbo v0, "progress"
 
-    invoke-static {v9, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v6, p5
 
-    const-string/jumbo v8, "tags"
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v9, p3
+    const/16 v16, 0xf80
 
-    invoke-static {v9, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/16 v17, 0x0
 
-    const-string v8, "outputData"
+    const/4 v9, 0x0
 
-    move-object/from16 v9, p4
+    const-wide/16 v10, 0x0
 
-    invoke-static {v9, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v12, 0x0
 
-    const-string/jumbo v8, "progress"
+    const-wide/16 v13, 0x0
 
-    move-object/from16 v9, p5
+    const/4 v15, 0x0
 
-    invoke-static {v9, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v1, p0
 
-    const/16 v15, 0xf80
+    move/from16 v7, p6
 
-    const/16 v16, 0x0
+    move/from16 v8, p7
 
-    const/4 v8, 0x0
-
-    const-wide/16 v9, 0x0
-
-    const/4 v11, 0x0
-
-    const-wide/16 v12, 0x0
-
-    const/4 v14, 0x0
-
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -577,79 +533,67 @@
     .end annotation
 
     .line 6
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p5
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move/from16 v6, p6
+    const-string/jumbo v0, "tags"
 
-    move/from16 v7, p7
+    move-object/from16 v4, p3
 
-    move-object/from16 v8, p8
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v9, "id"
+    const-string/jumbo v0, "outputData"
 
-    move-object/from16 v10, p1
+    move-object/from16 v5, p4
 
-    invoke-static {v10, v9}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v9, "state"
+    const-string/jumbo v0, "progress"
 
-    move-object/from16 v10, p2
+    move-object/from16 v6, p5
 
-    invoke-static {v10, v9}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v9, "tags"
+    const-string v0, "constraints"
 
-    move-object/from16 v10, p3
+    move-object/from16 v9, p8
 
-    invoke-static {v10, v9}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v9, "outputData"
+    const/16 v16, 0xf00
 
-    move-object/from16 v10, p4
+    const/16 v17, 0x0
 
-    invoke-static {v10, v9}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-wide/16 v10, 0x0
 
-    const-string/jumbo v9, "progress"
+    const/4 v12, 0x0
 
-    move-object/from16 v10, p5
+    const-wide/16 v13, 0x0
 
-    invoke-static {v10, v9}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v15, 0x0
 
-    const-string v9, "constraints"
+    move-object/from16 v1, p0
 
-    move-object/from16 v10, p8
+    move/from16 v7, p6
 
-    invoke-static {v10, v9}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move/from16 v8, p7
 
-    const/16 v15, 0xf00
-
-    const/16 v16, 0x0
-
-    const-wide/16 v9, 0x0
-
-    const/4 v11, 0x0
-
-    const-wide/16 v12, 0x0
-
-    const/4 v14, 0x0
-
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;J)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -667,79 +611,67 @@
     .end annotation
 
     .line 7
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p5
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move/from16 v6, p6
+    const-string/jumbo v0, "tags"
 
-    move/from16 v7, p7
+    move-object/from16 v4, p3
 
-    move-object/from16 v8, p8
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-wide/from16 v9, p9
+    const-string/jumbo v0, "outputData"
 
-    const-string v11, "id"
+    move-object/from16 v5, p4
 
-    move-object/from16 v12, p1
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v12, v11}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string/jumbo v0, "progress"
 
-    const-string/jumbo v11, "state"
+    move-object/from16 v6, p5
 
-    move-object/from16 v12, p2
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v12, v11}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v0, "constraints"
 
-    const-string/jumbo v11, "tags"
+    move-object/from16 v9, p8
 
-    move-object/from16 v12, p3
+    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v12, v11}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/16 v16, 0xe00
 
-    const-string v11, "outputData"
+    const/16 v17, 0x0
 
-    move-object/from16 v12, p4
+    const/4 v12, 0x0
 
-    invoke-static {v12, v11}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-wide/16 v13, 0x0
 
-    const-string/jumbo v11, "progress"
+    const/4 v15, 0x0
 
-    move-object/from16 v12, p5
+    move-object/from16 v1, p0
 
-    invoke-static {v12, v11}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move/from16 v7, p6
 
-    const-string v11, "constraints"
+    move/from16 v8, p7
 
-    move-object/from16 v12, p8
+    move-wide/from16 v10, p9
 
-    invoke-static {v12, v11}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v15, 0xe00
-
-    const/16 v16, 0x0
-
-    const/4 v11, 0x0
-
-    const-wide/16 v12, 0x0
-
-    const/4 v14, 0x0
-
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -759,79 +691,67 @@
     .end annotation
 
     .line 8
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p5
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move/from16 v6, p6
+    const-string/jumbo v0, "tags"
 
-    move/from16 v7, p7
+    move-object/from16 v4, p3
 
-    move-object/from16 v8, p8
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-wide/from16 v9, p9
+    const-string/jumbo v0, "outputData"
 
-    move-object/from16 v11, p11
+    move-object/from16 v5, p4
 
-    const-string v12, "id"
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v13, p1
+    const-string/jumbo v0, "progress"
 
-    invoke-static {v13, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v6, p5
 
-    const-string/jumbo v12, "state"
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v13, p2
+    const-string v0, "constraints"
 
-    invoke-static {v13, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v9, p8
 
-    const-string/jumbo v12, "tags"
+    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v13, p3
+    const/16 v16, 0xc00
 
-    invoke-static {v13, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/16 v17, 0x0
 
-    const-string v12, "outputData"
+    const-wide/16 v13, 0x0
 
-    move-object/from16 v13, p4
+    const/4 v15, 0x0
 
-    invoke-static {v13, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v1, p0
 
-    const-string/jumbo v12, "progress"
+    move/from16 v7, p6
 
-    move-object/from16 v13, p5
+    move/from16 v8, p7
 
-    invoke-static {v13, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-wide/from16 v10, p9
 
-    const-string v12, "constraints"
+    move-object/from16 v12, p11
 
-    move-object/from16 v13, p8
-
-    invoke-static {v13, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v15, 0xc00
-
-    const/16 v16, 0x0
-
-    const-wide/16 v12, 0x0
-
-    const/4 v14, 0x0
-
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;J)V
-    .locals 17
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -851,73 +771,61 @@
     .end annotation
 
     .line 9
-    move-object/from16 v0, p0
+    const-string v0, "id"
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    move-object/from16 v2, p2
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v3, p3
+    const-string/jumbo v0, "state"
 
-    move-object/from16 v4, p4
+    move-object/from16 v3, p2
 
-    move-object/from16 v5, p5
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move/from16 v6, p6
+    const-string/jumbo v0, "tags"
 
-    move/from16 v7, p7
+    move-object/from16 v4, p3
 
-    move-object/from16 v8, p8
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-wide/from16 v9, p9
+    const-string/jumbo v0, "outputData"
 
-    move-object/from16 v11, p11
+    move-object/from16 v5, p4
 
-    move-wide/from16 v12, p12
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "id"
+    const-string/jumbo v0, "progress"
 
-    move-object/from16 v15, p1
+    move-object/from16 v6, p5
 
-    invoke-static {v15, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v14, "state"
+    const-string v0, "constraints"
 
-    move-object/from16 v15, p2
+    move-object/from16 v9, p8
 
-    invoke-static {v15, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v14, "tags"
+    const/16 v16, 0x800
 
-    move-object/from16 v15, p3
+    const/16 v17, 0x0
 
-    invoke-static {v15, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v15, 0x0
 
-    const-string v14, "outputData"
+    move-object/from16 v1, p0
 
-    move-object/from16 v15, p4
+    move/from16 v7, p6
 
-    invoke-static {v15, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move/from16 v8, p7
 
-    const-string/jumbo v14, "progress"
+    move-wide/from16 v10, p9
 
-    move-object/from16 v15, p5
+    move-object/from16 v12, p11
 
-    invoke-static {v15, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-wide/from16 v13, p12
 
-    const-string v14, "constraints"
-
-    move-object/from16 v15, p8
-
-    invoke-static {v15, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v15, 0x800
-
-    const/16 v16, 0x0
-
-    const/4 v14, 0x0
-
-    invoke-direct/range {v0 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v17}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
@@ -954,7 +862,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "outputData"
+    const-string/jumbo v0, "outputData"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1134,11 +1042,6 @@
 
     move/from16 v16, v0
 
-    goto :goto_8
-
-    :cond_8
-    move/from16 v16, p14
-
     :goto_8
     move-object/from16 v2, p0
 
@@ -1148,7 +1051,15 @@
 
     move-object/from16 v5, p3
 
+    goto :goto_9
+
+    :cond_8
+    move/from16 v16, p14
+
+    goto :goto_8
+
     .line 26
+    :goto_9
     invoke-direct/range {v2 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JI)V
 
     return-void
@@ -1307,7 +1218,7 @@
 
     if-nez v1, :cond_c
 
-    goto :goto_0
+    return v0
 
     :cond_c
     iget-object p0, p0, Landroidx/work/WorkInfo;->progress:Landroidx/work/Data;
@@ -1316,7 +1227,9 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_d
     :goto_0
@@ -1510,7 +1423,7 @@
 
     iget-wide v3, p0, Landroidx/work/WorkInfo;->initialDelayMillis:J
 
-    invoke-static {v2, v1, v3, v4}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v2, v1, v3, v4}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
@@ -1534,7 +1447,7 @@
 
     iget-wide v2, p0, Landroidx/work/WorkInfo;->nextScheduleTimeMillis:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 

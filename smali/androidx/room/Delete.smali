@@ -30,10 +30,10 @@
     d2 = {
         "Landroidx/room/Delete;",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "entity",
         "<init>",
-        "(LGf/d;)V",
+        "(LJf/d;)V",
         "()Ljava/lang/Class;",
         "room-common"
     }

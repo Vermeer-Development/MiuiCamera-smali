@@ -18,7 +18,7 @@
 
 
 # virtual methods
-.method public updateView(Lr2/g;)V
+.method public updateView(Lt2/f;)V
     .locals 3
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
@@ -31,7 +31,7 @@
 
     if-eqz p1, :cond_2
 
-    iget-object v0, p1, Lr2/g;->k:Ljava/lang/String;
+    iget-object v0, p1, Lt2/f;->k:Ljava/lang/String;
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -48,19 +48,19 @@
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->setTexts([Ljava/lang/String;)V
 
     :cond_0
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
-    iget-boolean v1, p1, Lr2/g;->n:Z
+    iget-boolean v1, p1, Lt2/f;->n:Z
 
     const v2, 0x7f060ab5
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    iget-boolean v1, v1, LY/a;->b:Z
+    iget-boolean v1, v1, La0/a;->b:Z
 
     const/4 v2, 0x1
 
@@ -68,13 +68,13 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->setTextColor(IZ)V
 
-    invoke-static {v0, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v0, v2}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v0
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
-    iget p1, p1, Lr2/g;->j:I
+    iget p1, p1, Lt2/f;->j:I
 
     if-nez p1, :cond_1
 
@@ -82,7 +82,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 p1, 0x8
@@ -90,6 +90,5 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

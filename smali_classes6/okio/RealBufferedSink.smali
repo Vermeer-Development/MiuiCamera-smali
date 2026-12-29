@@ -24,7 +24,7 @@
         "source",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Lokio/Buffer;J)V",
         "Lokio/ByteString;",
@@ -119,7 +119,7 @@
 .method public constructor <init>(Lokio/Sink;)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -419,7 +419,7 @@
 .method public write(Ljava/nio/ByteBuffer;)I
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -527,7 +527,7 @@
 .method public write(Lokio/Source;J)Lokio/BufferedSink;
     .locals 4
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -574,7 +574,7 @@
 .method public write([B)Lokio/BufferedSink;
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -610,7 +610,7 @@
 .method public write([BII)Lokio/BufferedSink;
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -646,7 +646,7 @@
 .method public write(Lokio/Buffer;J)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -680,7 +680,7 @@
 .method public writeAll(Lokio/Source;)J
     .locals 6
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -957,7 +957,7 @@
 .method public writeString(Ljava/lang/String;IILjava/nio/charset/Charset;)Lokio/BufferedSink;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -997,7 +997,7 @@
 .method public writeString(Ljava/lang/String;Ljava/nio/charset/Charset;)Lokio/BufferedSink;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1037,7 +1037,7 @@
 .method public writeUtf8(Ljava/lang/String;)Lokio/BufferedSink;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1073,7 +1073,7 @@
 .method public writeUtf8(Ljava/lang/String;II)Lokio/BufferedSink;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

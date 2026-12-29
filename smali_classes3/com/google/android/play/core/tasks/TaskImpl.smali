@@ -452,9 +452,9 @@
 
     if-eqz v1, :cond_0
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return p0
 
@@ -503,9 +503,9 @@
 
     if-eqz v1, :cond_0
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return p0
 

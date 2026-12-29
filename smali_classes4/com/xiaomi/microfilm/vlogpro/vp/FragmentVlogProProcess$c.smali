@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->sf(Z)V
+    value = Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -75,11 +75,11 @@
     goto :goto_2
 
     :cond_0
-    iget-object v0, p1, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Landroid/widget/FrameLayout;
+    iget-object v0, p1, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m0:Landroid/widget/FrameLayout;
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v1, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v1, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$c;->b:I
 
@@ -97,7 +97,7 @@
 
     invoke-virtual {v0, v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;I)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -119,7 +119,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 

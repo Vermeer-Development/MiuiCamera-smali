@@ -161,7 +161,7 @@
 
     if-eq p4, p3, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-double p3, p6
@@ -174,7 +174,7 @@
 
     iput-wide p3, p0, Lcom/android/camera/panorama/PositionDetector;->too_fast_thres:D
 
-    goto :goto_0
+    return-void
 
     :cond_1
     int-to-double p3, p5
@@ -187,7 +187,6 @@
 
     iput-wide p3, p0, Lcom/android/camera/panorama/PositionDetector;->too_fast_thres:D
 
-    :goto_0
     return-void
 .end method
 
@@ -367,7 +366,7 @@
 
     if-lez p0, :cond_5
 
-    move v9, v10
+    return v10
 
     :cond_5
     return v9
@@ -405,7 +404,7 @@
 
     if-gez p0, :cond_b
 
-    move v9, v10
+    return v10
 
     :cond_b
     return v9
@@ -449,7 +448,7 @@
 
     if-lez p0, :cond_11
 
-    move v9, v10
+    return v10
 
     :cond_11
     return v9
@@ -487,7 +486,7 @@
 
     if-gez p0, :cond_17
 
-    move v9, v10
+    return v10
 
     :cond_17
     return v9
@@ -1014,7 +1013,7 @@
 
     iget-wide v0, p0, Lcom/android/camera/panorama/PositionDetector;->cur_x:D
 
-    invoke-static {v0, v1}, LGg/s;->l(D)Z
+    invoke-static {v0, v1}, LC/r2;->q(D)Z
 
     move-result v0
 
@@ -1022,7 +1021,7 @@
 
     iget-wide v0, p0, Lcom/android/camera/panorama/PositionDetector;->prev_x:D
 
-    invoke-static {v0, v1}, LGg/s;->l(D)Z
+    invoke-static {v0, v1}, LC/r2;->q(D)Z
 
     move-result v0
 
@@ -1044,7 +1043,7 @@
     :goto_0
     iget-wide p1, p0, Lcom/android/camera/panorama/PositionDetector;->cur_y:D
 
-    invoke-static {p1, p2}, LGg/s;->l(D)Z
+    invoke-static {p1, p2}, LC/r2;->q(D)Z
 
     move-result p1
 
@@ -1052,7 +1051,7 @@
 
     iget-wide p1, p0, Lcom/android/camera/panorama/PositionDetector;->prev_y:D
 
-    invoke-static {p1, p2}, LGg/s;->l(D)Z
+    invoke-static {p1, p2}, LC/r2;->q(D)Z
 
     move-result p1
 

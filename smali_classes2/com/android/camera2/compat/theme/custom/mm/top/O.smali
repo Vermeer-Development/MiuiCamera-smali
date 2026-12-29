@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lr2/f$c;
+.implements Lt2/e$c;
 
 
 # instance fields
@@ -23,28 +23,42 @@
 
 
 # virtual methods
-.method public final updateResource(I)Lr2/g;
+.method public final updateResource(I)Lt2/f;
     .locals 0
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/O;->a:I
 
     packed-switch p0, :pswitch_data_0
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->c4(I)Lr2/g;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->G6(I)Lt2/f;
 
     move-result-object p0
 
     return-object p0
 
     :pswitch_0
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->c(I)Lr2/g;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->l3(I)Lt2/f;
 
     move-result-object p0
 
     return-object p0
 
     :pswitch_1
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->W(I)Lr2/g;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->i6(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->G(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_3
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->H(I)Lt2/f;
 
     move-result-object p0
 
@@ -52,6 +66,8 @@
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

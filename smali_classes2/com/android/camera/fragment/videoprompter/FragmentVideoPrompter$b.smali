@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ta(Z)V
+    value = Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ra(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

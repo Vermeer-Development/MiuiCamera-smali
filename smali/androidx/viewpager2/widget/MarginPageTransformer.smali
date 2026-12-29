@@ -102,11 +102,10 @@
     :cond_0
     invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationX(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationY(F)V
 
-    :goto_0
     return-void
 .end method

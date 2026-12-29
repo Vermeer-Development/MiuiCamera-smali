@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/base/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -147,19 +150,11 @@
 
     const/4 v0, 0x1
 
-    goto :goto_1
+    goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
-    :goto_0
     sget-object v1, Lcom/google/common/base/FinalizableReferenceQueue;->logger:Ljava/util/logging/Logger;
 
     sget-object v2, Ljava/util/logging/Level;->INFO:Ljava/util/logging/Level;
@@ -170,12 +165,14 @@
 
     const/4 v0, 0x0
 
-    :goto_1
+    :goto_0
     iput-boolean v0, p0, Lcom/google/common/base/FinalizableReferenceQueue;->threadStarted:Z
 
     return-void
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/AssertionError;
 
     invoke-direct {v0, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
@@ -284,7 +281,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     :goto_0
@@ -321,6 +318,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 

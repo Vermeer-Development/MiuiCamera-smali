@@ -103,7 +103,7 @@
 
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_0
     instance-of v0, p1, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;
@@ -129,7 +129,6 @@
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$SmoothStreamingMediaParser;->protectionElement:Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -227,7 +226,7 @@
     goto :goto_0
 
     :cond_2
-    new-instance v0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;
+    new-instance v1, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;
 
     iget v2, p0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$SmoothStreamingMediaParser;->majorVersion:I
 
@@ -245,11 +244,9 @@
 
     iget-object v12, p0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$SmoothStreamingMediaParser;->protectionElement:Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v13}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;-><init>(IIJJJIZLcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;[Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public parseStartTag(Lorg/xmlpull/v1/XmlPullParser;)V

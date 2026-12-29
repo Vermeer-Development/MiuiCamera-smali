@@ -1,24 +1,22 @@
 .class public final Li7/g;
-.super Lj7/H;
+.super Li7/r;
 .source "SourceFile"
 
 
-# annotations
-.annotation runtime LU6/a;
-.end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lj7/H<",
-        "Ljava/util/List<",
-        "Ljava/lang/String;",
-        ">;>;"
-    }
-.end annotation
-
-
 # static fields
-.field public static final d:Li7/g;
+.field public static final b:Li7/g;
+
+.field public static final c:Ljava/math/BigDecimal;
+
+.field public static final d:Ljava/math/BigDecimal;
+
+.field public static final e:Ljava/math/BigDecimal;
+
+.field public static final f:Ljava/math/BigDecimal;
+
+
+# instance fields
+.field public final a:Ljava/math/BigDecimal;
 
 
 # direct methods
@@ -27,171 +25,283 @@
 
     new-instance v0, Li7/g;
 
-    const-class v1, Ljava/util/List;
+    sget-object v1, Ljava/math/BigDecimal;->ZERO:Ljava/math/BigDecimal;
 
-    invoke-direct {v0, v1}, Lj7/H;-><init>(Ljava/lang/Class;)V
+    invoke-direct {v0, v1}, Li7/g;-><init>(Ljava/math/BigDecimal;)V
 
-    sput-object v0, Li7/g;->d:Li7/g;
+    sput-object v0, Li7/g;->b:Li7/g;
+
+    const-wide/32 v0, -0x80000000
+
+    invoke-static {v0, v1}, Ljava/math/BigDecimal;->valueOf(J)Ljava/math/BigDecimal;
+
+    move-result-object v0
+
+    sput-object v0, Li7/g;->c:Ljava/math/BigDecimal;
+
+    const-wide/32 v0, 0x7fffffff
+
+    invoke-static {v0, v1}, Ljava/math/BigDecimal;->valueOf(J)Ljava/math/BigDecimal;
+
+    move-result-object v0
+
+    sput-object v0, Li7/g;->d:Ljava/math/BigDecimal;
+
+    const-wide/high16 v0, -0x8000000000000000L
+
+    invoke-static {v0, v1}, Ljava/math/BigDecimal;->valueOf(J)Ljava/math/BigDecimal;
+
+    move-result-object v0
+
+    sput-object v0, Li7/g;->e:Ljava/math/BigDecimal;
+
+    const-wide v0, 0x7fffffffffffffffL
+
+    invoke-static {v0, v1}, Ljava/math/BigDecimal;->valueOf(J)Ljava/math/BigDecimal;
+
+    move-result-object v0
+
+    sput-object v0, Li7/g;->f:Ljava/math/BigDecimal;
 
     return-void
 .end method
 
-.method public static p(Ljava/util/List;LJ6/f;LT6/C;I)V
-    .locals 2
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public constructor <init>(Ljava/math/BigDecimal;)V
+    .locals 0
 
-    const/4 v0, 0x0
+    invoke-direct {p0}, Li7/r;-><init>()V
 
-    :goto_0
-    if-ge v0, p3, :cond_1
+    iput-object p1, p0, Li7/g;->a:Ljava/math/BigDecimal;
 
-    :try_start_0
-    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/String;
-
-    if-nez v1, :cond_0
-
-    invoke-virtual {p2, p1}, LT6/C;->o(LJ6/f;)V
-
-    goto :goto_1
-
-    :catch_0
-    move-exception p1
-
-    goto :goto_2
-
-    :cond_0
-    invoke-virtual {p1, v1}, LJ6/f;->P(Ljava/lang/String;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    :goto_1
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_0
-
-    :goto_2
-    invoke-static {p2, p1, p0, v0}, Lj7/Q;->m(LT6/C;Ljava/lang/Exception;Ljava/lang/Object;I)V
-
-    const/4 p0, 0x0
-
-    throw p0
-
-    :cond_1
     return-void
 .end method
 
 
 # virtual methods
-.method public final f(Ljava/lang/Object;LJ6/f;LT6/C;)V
-    .locals 4
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final C()Z
+    .locals 1
 
-    check-cast p1, Ljava/util/List;
+    sget-object v0, Li7/g;->c:Ljava/math/BigDecimal;
 
-    invoke-interface {p1}, Ljava/util/List;->size()I
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0, v0}, Ljava/math/BigDecimal;->compareTo(Ljava/math/BigDecimal;)I
 
     move-result v0
 
-    const/4 v1, 0x1
+    if-ltz v0, :cond_0
 
-    if-ne v0, v1, :cond_2
+    sget-object v0, Li7/g;->d:Ljava/math/BigDecimal;
 
-    iget-object p0, p0, Lj7/H;->c:Ljava/lang/Boolean;
+    invoke-virtual {p0, v0}, Ljava/math/BigDecimal;->compareTo(Ljava/math/BigDecimal;)I
 
-    if-nez p0, :cond_0
+    move-result p0
 
-    sget-object v2, LT6/B;->t:LT6/B;
+    if-gtz p0, :cond_0
 
-    iget-object v3, p3, LT6/C;->a:LT6/A;
+    const/4 p0, 0x1
 
-    invoke-virtual {v3, v2}, LT6/A;->r(LT6/B;)Z
-
-    move-result v2
-
-    if-nez v2, :cond_1
+    return p0
 
     :cond_0
-    sget-object v2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    const/4 p0, 0x0
 
-    if-ne p0, v2, :cond_2
-
-    :cond_1
-    invoke-static {p1, p2, p3, v1}, Li7/g;->p(Ljava/util/List;LJ6/f;LT6/C;I)V
-
-    goto :goto_0
-
-    :cond_2
-    invoke-virtual {p2, p1}, LJ6/f;->K(Ljava/lang/Object;)V
-
-    invoke-static {p1, p2, p3, v0}, Li7/g;->p(Ljava/util/List;LJ6/f;LT6/C;I)V
-
-    invoke-virtual {p2}, LJ6/f;->p()V
-
-    :goto_0
-    return-void
+    return p0
 .end method
 
-.method public final g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
+.method public final D()Z
     .locals 1
+
+    sget-object v0, Li7/g;->e:Ljava/math/BigDecimal;
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0, v0}, Ljava/math/BigDecimal;->compareTo(Ljava/math/BigDecimal;)I
+
+    move-result v0
+
+    if-ltz v0, :cond_0
+
+    sget-object v0, Li7/g;->f:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0, v0}, Ljava/math/BigDecimal;->compareTo(Ljava/math/BigDecimal;)I
+
+    move-result p0
+
+    if-gtz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final E()I
+    .locals 0
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->intValue()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final G()J
+    .locals 2
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->longValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final a()LL6/i$b;
+    .locals 0
+
+    sget-object p0, LL6/i$b;->f:LL6/i$b;
+
+    return-object p0
+.end method
+
+.method public final b(LL6/f;LV6/C;)V
+    .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    check-cast p1, Ljava/util/List;
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
 
-    sget-object p0, LJ6/l;->l:LJ6/l;
-
-    invoke-virtual {p4, p0, p1}, Le7/h;->d(LJ6/l;Ljava/lang/Object;)LR6/c;
-
-    move-result-object p0
-
-    invoke-virtual {p4, p2, p0}, Le7/h;->e(LJ6/f;LR6/c;)LR6/c;
-
-    move-result-object p0
-
-    invoke-virtual {p2, p1}, LJ6/f;->j(Ljava/lang/Object;)V
-
-    invoke-interface {p1}, Ljava/util/List;->size()I
-
-    move-result v0
-
-    invoke-static {p1, p2, p3, v0}, Li7/g;->p(Ljava/util/List;LJ6/f;LT6/C;I)V
-
-    invoke-virtual {p4, p2, p0}, Le7/h;->f(LJ6/f;LR6/c;)LR6/c;
+    invoke-virtual {p1, p0}, LL6/f;->v(Ljava/math/BigDecimal;)V
 
     return-void
 .end method
 
-.method public final o(LT6/c;Ljava/lang/Boolean;)LT6/n;
+.method public final c()LL6/l;
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "LT6/c;",
-            "Ljava/lang/Boolean;",
-            ")",
-            "LT6/n<",
-            "*>;"
-        }
-    .end annotation
 
-    new-instance p1, Li7/g;
+    sget-object p0, LL6/l;->r:LL6/l;
 
-    invoke-direct {p1, p0, p2}, Lj7/H;-><init>(Lj7/H;Ljava/lang/Boolean;)V
+    return-object p0
+.end method
 
-    return-object p1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    const/4 v0, 0x1
+
+    if-ne p1, p0, :cond_0
+
+    return v0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    if-nez p1, :cond_1
+
+    return v1
+
+    :cond_1
+    instance-of v2, p1, Li7/g;
+
+    if-eqz v2, :cond_2
+
+    check-cast p1, Li7/g;
+
+    iget-object p1, p1, Li7/g;->a:Ljava/math/BigDecimal;
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p1, p0}, Ljava/math/BigDecimal;->compareTo(Ljava/math/BigDecimal;)I
+
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    return v0
+
+    :cond_2
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->doubleValue()D
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Double;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final l()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final m()Ljava/math/BigInteger;
+    .locals 0
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->toBigInteger()Ljava/math/BigInteger;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final o()Ljava/math/BigDecimal;
+    .locals 0
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    return-object p0
+.end method
+
+.method public final q()D
+    .locals 2
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->doubleValue()D
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final z()Ljava/lang/Number;
+    .locals 0
+
+    iget-object p0, p0, Li7/g;->a:Ljava/math/BigDecimal;
+
+    return-object p0
 .end method

@@ -345,7 +345,7 @@
 
     iput-boolean v0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mThreadHandlerStart:Z
 
-    new-instance v0, Lcom/xiaomi/mediacodec/VideoEncoder;
+    new-instance v1, Lcom/xiaomi/mediacodec/VideoEncoder;
 
     iget v4, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mFps:I
 
@@ -357,47 +357,45 @@
 
     iget-object v8, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mCodecName:Ljava/lang/String;
 
-    move-object v1, v0
+    move-object v9, p0
 
     move v2, p2
 
     move v3, p3
 
-    move-object v9, p0
-
     invoke-direct/range {v1 .. v9}, Lcom/xiaomi/mediacodec/VideoEncoder;-><init>(IIIIILjava/lang/String;Ljava/lang/String;Lcom/xiaomi/mediacodec/VideoEncoder$VideoEncoderCallBack;)V
 
-    iput-object v0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mVideoEncoder:Lcom/xiaomi/mediacodec/VideoEncoder;
+    iput-object v1, v9, Lcom/xiaomi/mediacodec/MiHWEncoder;->mVideoEncoder:Lcom/xiaomi/mediacodec/VideoEncoder;
 
-    iget-boolean p2, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mError:Z
+    iget-boolean p0, v9, Lcom/xiaomi/mediacodec/MiHWEncoder;->mError:Z
 
-    if-eqz p2, :cond_0
+    if-eqz p0, :cond_0
 
-    const/4 p2, 0x0
+    const/4 p0, 0x0
 
-    iput-object p2, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mVideoEncoder:Lcom/xiaomi/mediacodec/VideoEncoder;
+    iput-object p0, v9, Lcom/xiaomi/mediacodec/MiHWEncoder;->mVideoEncoder:Lcom/xiaomi/mediacodec/VideoEncoder;
 
     :cond_0
     invoke-static {p1}, Lcom/xiaomi/mediacodec/EglBase;->create(Lcom/xiaomi/mediacodec/EglBase$Context;)Lcom/xiaomi/mediacodec/EglBase;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mEgl:Lcom/xiaomi/mediacodec/EglBase;
+    iput-object p0, v9, Lcom/xiaomi/mediacodec/MiHWEncoder;->mEgl:Lcom/xiaomi/mediacodec/EglBase;
 
     :try_start_0
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mVideoEncoder:Lcom/xiaomi/mediacodec/VideoEncoder;
+    iget-object p1, v9, Lcom/xiaomi/mediacodec/MiHWEncoder;->mVideoEncoder:Lcom/xiaomi/mediacodec/VideoEncoder;
 
-    invoke-virtual {p2}, Lcom/xiaomi/mediacodec/VideoEncoder;->getInputSurface()Landroid/view/Surface;
+    invoke-virtual {p1}, Lcom/xiaomi/mediacodec/VideoEncoder;->getInputSurface()Landroid/view/Surface;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-virtual {p1, p2}, Lcom/xiaomi/mediacodec/EglBase;->createSurface(Landroid/view/Surface;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/mediacodec/EglBase;->createSurface(Landroid/view/Surface;)V
 
-    iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mEgl:Lcom/xiaomi/mediacodec/EglBase;
+    iget-object p0, v9, Lcom/xiaomi/mediacodec/MiHWEncoder;->mEgl:Lcom/xiaomi/mediacodec/EglBase;
 
-    invoke-virtual {p1}, Lcom/xiaomi/mediacodec/EglBase;->makeCurrent()V
+    invoke-virtual {p0}, Lcom/xiaomi/mediacodec/EglBase;->makeCurrent()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/mediacodec/MiHWEncoder;->onCreated()V
+    invoke-virtual {v9}, Lcom/xiaomi/mediacodec/MiHWEncoder;->onCreated()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -562,9 +560,7 @@
 
 # virtual methods
 .method public CreateEncoder(IIIIILjava/lang/String;Ljava/lang/String;J)Z
-    .locals 11
-
-    move-object v8, p0
+    .locals 4
 
     const-string v0, "CreateEncoder: width:"
 
@@ -572,11 +568,7 @@
 
     const-string v2, " fps:"
 
-    move v3, p1
-
-    move v4, p2
-
-    invoke-static {p1, p2, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -584,23 +576,15 @@
 
     const-string v2, " path:"
 
-    move v5, p3
+    invoke-static {v0, p3, v1, p4, v2}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-    move v6, p4
-
-    invoke-static {v0, p3, v1, p4, v2}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
-
-    move-object/from16 v7, p6
-
-    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v1, " codec name:"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-object/from16 v1, p7
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -608,41 +592,43 @@
 
     invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    move-wide/from16 v9, p8
-
-    iput-wide v9, v8, Lcom/xiaomi/mediacodec/MiHWEncoder;->mJniContext:J
-
-    move-object v0, p0
-
-    move v2, p1
+    iput-wide p8, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mJniContext:J
 
     move v3, p2
 
-    move v4, p3
+    move p2, p1
 
-    move v5, p4
+    move-object p1, p7
 
-    move/from16 v6, p5
+    move-object p7, p6
 
-    invoke-virtual/range {v0 .. v7}, Lcom/xiaomi/mediacodec/MiHWEncoder;->setParams(Ljava/lang/String;IIIIILjava/lang/String;)V
+    move p6, p5
 
-    new-instance v0, Lcom/xiaomi/mediacodec/AudioEncoder;
+    move p5, p4
 
-    invoke-direct {v0}, Lcom/xiaomi/mediacodec/AudioEncoder;-><init>()V
+    move p4, p3
 
-    iput-object v0, v8, Lcom/xiaomi/mediacodec/MiHWEncoder;->mAudioEncoder:Lcom/xiaomi/mediacodec/AudioEncoder;
+    move p3, v3
 
-    invoke-virtual {v0, p0}, Lcom/xiaomi/mediacodec/AudioEncoder;->SetEncoderDataCallback(Lcom/xiaomi/mediacodec/MiHWEncoder;)V
+    invoke-virtual/range {p0 .. p7}, Lcom/xiaomi/mediacodec/MiHWEncoder;->setParams(Ljava/lang/String;IIIIILjava/lang/String;)V
 
-    iget-object v0, v8, Lcom/xiaomi/mediacodec/MiHWEncoder;->mAudioEncoder:Lcom/xiaomi/mediacodec/AudioEncoder;
+    new-instance p1, Lcom/xiaomi/mediacodec/AudioEncoder;
 
-    iget v1, v8, Lcom/xiaomi/mediacodec/MiHWEncoder;->sample_rate:I
+    invoke-direct {p1}, Lcom/xiaomi/mediacodec/AudioEncoder;-><init>()V
 
-    invoke-virtual {v0, v1}, Lcom/xiaomi/mediacodec/AudioEncoder;->initMediacodec(I)V
+    iput-object p1, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mAudioEncoder:Lcom/xiaomi/mediacodec/AudioEncoder;
 
-    const/4 v0, 0x1
+    invoke-virtual {p1, p0}, Lcom/xiaomi/mediacodec/AudioEncoder;->SetEncoderDataCallback(Lcom/xiaomi/mediacodec/MiHWEncoder;)V
 
-    return v0
+    iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->mAudioEncoder:Lcom/xiaomi/mediacodec/AudioEncoder;
+
+    iget p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder;->sample_rate:I
+
+    invoke-virtual {p1, p0}, Lcom/xiaomi/mediacodec/AudioEncoder;->initMediacodec(I)V
+
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public EncodeAudioData([BIIID)Z
@@ -921,7 +907,7 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     new-instance p0, Ljava/lang/StringBuilder;
@@ -938,7 +924,6 @@
 
     invoke-static {p0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 

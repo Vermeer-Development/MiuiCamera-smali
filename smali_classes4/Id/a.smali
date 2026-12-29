@@ -1,37 +1,77 @@
-.class public final LId/a;
+.class public abstract LId/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
-# static fields
-.field public static final a:Ljava/lang/String;
 
-.field public static final b:Ljava/lang/String;
+# instance fields
+.field public a:J
+
+.field public b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>()V
+    .locals 2
 
-    sget-object v0, Lgd/q;->f:Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    sget-object v1, Ljava/io/File;->separator:Ljava/lang/String;
+    const-wide/16 v0, 0x0
 
-    const-string v2, "program_binary"
+    iput-wide v0, p0, LId/a;->a:J
 
-    invoke-static {v0, v2, v1}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    const/4 v0, -0x1
 
-    move-result-object v2
+    iput v0, p0, LId/a;->b:I
 
-    sput-object v2, LId/a;->a:Ljava/lang/String;
+    return-void
+.end method
 
-    const-string v2, "ai_cache"
 
-    invoke-static {v0, v2, v1}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+# virtual methods
+.method public abstract a()V
+.end method
 
-    move-result-object v0
+.method public final onClick(Landroid/view/View;)V
+    .locals 6
 
-    sput-object v0, LId/a;->b:Ljava/lang/String;
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    invoke-virtual {p1}, Landroid/view/View;->getId()I
+
+    move-result p1
+
+    iget v2, p0, LId/a;->b:I
+
+    if-ne v2, p1, :cond_1
+
+    iget-wide v2, p0, LId/a;->a:J
+
+    sub-long v2, v0, v2
+
+    const-wide/16 v4, 0x3e8
+
+    cmp-long p1, v2, v4
+
+    if-ltz p1, :cond_0
+
+    iput-wide v0, p0, LId/a;->a:J
+
+    invoke-virtual {p0}, LId/a;->a()V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    iput p1, p0, LId/a;->b:I
+
+    iput-wide v0, p0, LId/a;->a:J
+
+    invoke-virtual {p0}, LId/a;->a()V
 
     return-void
 .end method

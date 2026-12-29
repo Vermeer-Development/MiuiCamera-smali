@@ -17,20 +17,6 @@
 # instance fields
 .field public a:Z
 
-.field public final synthetic b:Lmiuix/popupwidget/internal/widget/GuidePopupView;
-
-
-# direct methods
-.method public constructor <init>(Lmiuix/popupwidget/internal/widget/GuidePopupView;)V
-    .locals 0
-
-    iput-object p1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView$a;->b:Lmiuix/popupwidget/internal/widget/GuidePopupView;
-
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    return-void
-.end method
-
 
 # virtual methods
 .method public final onAnimationCancel(Landroid/animation/Animator;)V
@@ -46,18 +32,14 @@
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 0
 
-    iget-boolean p1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView$a;->a:Z
+    iget-boolean p0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView$a;->a:Z
 
-    if-eqz p1, :cond_0
+    if-eqz p0, :cond_0
 
     return-void
 
     :cond_0
-    sget p1, Lmiuix/popupwidget/internal/widget/GuidePopupView;->q:I
-
-    iget-object p0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView$a;->b:Lmiuix/popupwidget/internal/widget/GuidePopupView;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->q:I
 
     return-void
 .end method

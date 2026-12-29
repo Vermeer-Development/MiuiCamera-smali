@@ -25,7 +25,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;"
         }
     .end annotation
@@ -40,7 +40,7 @@
             "(",
             "Landroid/content/Context;",
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;II)V"
         }
     .end annotation
@@ -129,10 +129,10 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/android/camera/data/data/B;
+    check-cast p0, Lcom/android/camera/data/data/A;
 
     .line 5
-    iget-object p0, p0, Lcom/android/camera/data/data/B;->f:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/data/data/A;->f:Ljava/lang/String;
 
     const-string p2, "pref_beautify_empty"
 
@@ -149,7 +149,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->m([Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -177,7 +177,7 @@
     move-result-object p2
 
     .line 3
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -185,7 +185,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 

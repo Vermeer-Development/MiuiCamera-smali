@@ -34,7 +34,7 @@
         "getSplitRules",
         "()Ljava/util/Set;",
         "rules",
-        "Lkf/A;",
+        "Lnf/x;",
         "setSplitRules",
         "(Ljava/util/Set;)V",
         "rule",
@@ -277,12 +277,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -358,7 +357,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    sget-object v2, Llf/v;->a:Llf/v;
+    sget-object v2, Lof/w;->a:Lof/w;
 
     if-nez v1, :cond_0
 
@@ -418,7 +417,7 @@
     invoke-virtual {v1, v2}, Landroidx/window/embedding/ExtensionEmbeddingBackend$SplitListenerWrapper;->accept(Ljava/util/List;)V
 
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -468,14 +467,13 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/window/embedding/ExtensionEmbeddingBackend;->splitRules:Ljava/util/concurrent/CopyOnWriteArraySet;
 
     invoke-interface {p1, p0}, Landroidx/window/embedding/EmbeddingInterfaceCompat;->setSplitRules(Ljava/util/Set;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -581,7 +579,7 @@
 
     :cond_1
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

@@ -47,7 +47,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {p1}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->e(Landroid/view/View;)V
 
     return-object v0
 .end method

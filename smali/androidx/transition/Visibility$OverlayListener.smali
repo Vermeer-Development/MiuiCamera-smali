@@ -142,14 +142,13 @@
 
     invoke-virtual {p1, p0}, Landroid/view/ViewGroupOverlay;->add(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/transition/Visibility$OverlayListener;->this$0:Landroidx/transition/Visibility;
 
     invoke-virtual {p0}, Landroidx/transition/Transition;->cancel()V
 
-    :goto_0
     return-void
 .end method
 

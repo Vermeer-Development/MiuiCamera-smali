@@ -32,7 +32,7 @@
     return-void
 .end method
 
-.method public constructor <init>()V
+.method private constructor <init>()V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -111,7 +111,7 @@
 
     const-string v1, "Failed to create window surface. error:"
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -223,12 +223,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -363,7 +362,7 @@
 
     invoke-virtual {v2, v3}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
 
-    move-result-object v2
+    move-result-object v10
 
     const/16 v8, 0x1908
 
@@ -376,8 +375,6 @@
     move v6, p2
 
     move v7, p3
-
-    move-object v10, v2
 
     .line 3
     invoke-static/range {v4 .. v10}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
@@ -392,7 +389,7 @@
     if-ge p1, v1, :cond_0
 
     .line 4
-    invoke-virtual {v2, p1}, Ljava/nio/ByteBuffer;->get(I)B
+    invoke-virtual {v10, p1}, Ljava/nio/ByteBuffer;->get(I)B
 
     move-result p3
 
@@ -405,7 +402,7 @@
     add-int/lit8 p2, p1, 0x1
 
     .line 5
-    invoke-virtual {v2, p2}, Ljava/nio/ByteBuffer;->get(I)B
+    invoke-virtual {v10, p2}, Ljava/nio/ByteBuffer;->get(I)B
 
     move-result p2
 
@@ -418,7 +415,7 @@
     add-int/lit8 p3, p1, 0x2
 
     .line 6
-    invoke-virtual {v2, p3}, Ljava/nio/ByteBuffer;->get(I)B
+    invoke-virtual {v10, p3}, Ljava/nio/ByteBuffer;->get(I)B
 
     move-result p3
 
@@ -473,43 +470,31 @@
 .end method
 
 .method public static dumpGLExtensions(Landroid/opengl/EGLDisplay;)V
-    .locals 4
+    .locals 3
 
-    const-string v0, ""
+    sget-object v0, Lcom/xiaomi/gl/MIGLUtil;->EGL_EXTENSIONS:Ljava/util/Set;
 
-    sget-object v1, Lcom/xiaomi/gl/MIGLUtil;->EGL_EXTENSIONS:Ljava/util/Set;
-
-    monitor-enter v1
+    monitor-enter v0
 
     :try_start_0
-    invoke-interface {v1}, Ljava/util/Set;->isEmpty()Z
+    invoke-interface {v0}, Ljava/util/Set;->isEmpty()Z
 
-    move-result v2
+    move-result v1
 
-    if-eqz v2, :cond_1
+    if-eqz v1, :cond_1
 
-    const/16 v2, 0x3055
+    const/16 v1, 0x3055
 
-    invoke-static {p0, v2}, Landroid/opengl/EGL14;->eglQueryString(Landroid/opengl/EGLDisplay;I)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-instance v2, Ljava/util/StringTokenizer;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p0, v1}, Landroid/opengl/EGL14;->eglQueryString(Landroid/opengl/EGLDisplay;I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-direct {v2, p0}, Ljava/util/StringTokenizer;-><init>(Ljava/lang/String;)V
+    new-instance v1, Ljava/util/StringTokenizer;
+
+    invoke-direct {v1, p0}, Ljava/util/StringTokenizer;-><init>(Ljava/lang/String;)V
 
     :goto_0
-    invoke-virtual {v2}, Ljava/util/StringTokenizer;->hasMoreTokens()Z
+    invoke-virtual {v1}, Ljava/util/StringTokenizer;->hasMoreTokens()Z
 
     move-result p0
 
@@ -517,11 +502,11 @@
 
     sget-object p0, Lcom/xiaomi/gl/MIGLUtil;->EGL_EXTENSIONS:Ljava/util/Set;
 
-    invoke-virtual {v2}, Ljava/util/StringTokenizer;->nextToken()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/util/StringTokenizer;->nextToken()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v2
 
-    invoke-interface {p0, v0}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, v2}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
@@ -533,31 +518,31 @@
     :cond_0
     const-string p0, "MIGLUtil"
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string v2, "EGL extensions: "
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     sget-object v2, Lcom/xiaomi/gl/MIGLUtil;->EGL_EXTENSIONS:Ljava/util/Set;
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-static {p0, v0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v1}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
-    monitor-exit v1
+    monitor-exit v0
 
     return-void
 
     :goto_1
-    monitor-exit v1
+    monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -693,12 +678,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -767,7 +751,7 @@
     :cond_0
     const-string p0, "Config chosen: "
 
-    invoke-static {p0, v5}, LVa/a;->i(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v5}, LIg/v0;->l(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

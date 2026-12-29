@@ -103,11 +103,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
     :try_end_0
@@ -119,7 +114,9 @@
 
     return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     const/4 v0, 0x5
 
     const-string v1, "StreamGifDecoder"
@@ -270,12 +267,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

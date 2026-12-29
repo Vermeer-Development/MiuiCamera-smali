@@ -21,7 +21,7 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera/fragment/FragmentViewPagerContainer;IILandroid/animation/ValueAnimator;)V
+.method public static synthetic Ef(Lcom/android/camera/fragment/FragmentViewPagerContainer;IILandroid/animation/ValueAnimator;)V
     .locals 0
 
     invoke-direct {p0, p1, p2, p3}, Lcom/android/camera/fragment/FragmentViewPagerContainer;->lambda$switchType$1(IILandroid/animation/ValueAnimator;)V
@@ -29,15 +29,15 @@
     return-void
 .end method
 
-.method public static synthetic Ff(ZLV3/b1;)V
+.method public static synthetic Gf(ZLX3/b1;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera/fragment/FragmentViewPagerContainer;->lambda$onExclusionCallback$2(ZLV3/b1;)V
+    invoke-static {p0, p1}, Lcom/android/camera/fragment/FragmentViewPagerContainer;->lambda$onExclusionCallback$2(ZLX3/b1;)V
 
     return-void
 .end method
 
-.method public static synthetic Kf(Lcom/android/camera/fragment/FragmentViewPagerContainer;Landroidx/fragment/app/Fragment;)V
+.method public static synthetic Lf(Lcom/android/camera/fragment/FragmentViewPagerContainer;Landroidx/fragment/app/Fragment;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera/fragment/FragmentViewPagerContainer;->lambda$setPagerFragmentContainer$0(Landroidx/fragment/app/Fragment;)V
@@ -53,19 +53,18 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onExclusionCallback$2(ZLV3/b1;)V
+.method private static synthetic lambda$onExclusionCallback$2(ZLX3/b1;)V
     .locals 0
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p1}, LV3/b1;->hide()V
+    invoke-interface {p1}, LX3/b1;->hide()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-interface {p1}, LV3/b1;->show()V
+    invoke-interface {p1}, LX3/b1;->show()V
 
-    :goto_0
     return-void
 .end method
 
@@ -173,7 +172,7 @@
 
     check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 
@@ -186,7 +185,7 @@
     :cond_1
     if-le p2, p3, :cond_3
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p0
 
@@ -304,7 +303,7 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_2
+    return-void
 
     :cond_0
     :goto_0
@@ -358,26 +357,27 @@
     goto :goto_0
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
 .method public onExclusionCallback(Z)V
-    .locals 1
+    .locals 2
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/BaseFragment;->onExclusionCallback(Z)V
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/b1;
+    const-class v0, LX3/b1;
 
-    invoke-virtual {p0, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p0, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/fragment/L;
+    new-instance v0, LC3/v;
 
-    invoke-direct {v0, p1}, Lcom/android/camera/fragment/L;-><init>(Z)V
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p1, v1}, LC3/v;-><init>(ZI)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -413,11 +413,11 @@
         }
     .end annotation
 
-    new-instance v0, LA/b2;
+    new-instance v0, LC3/F;
 
-    const/16 v1, 0xd
+    const/16 v1, 0xb
 
-    invoke-direct {v0, p0, v1}, LA/b2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/F;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p1, v0}, Ljava/lang/Iterable;->forEach(Ljava/util/function/Consumer;)V
 
@@ -457,9 +457,9 @@
 
     move-result-object v1
 
-    check-cast v1, LV3/i;
+    check-cast v1, LX3/i;
 
-    invoke-interface {v1}, LV3/i;->getHeight()I
+    invoke-interface {v1}, LX3/i;->getHeight()I
 
     move-result v1
 
@@ -471,19 +471,19 @@
 
     move-result-object v2
 
-    check-cast v2, LV3/i;
+    check-cast v2, LX3/i;
 
-    invoke-interface {v2}, LV3/i;->getHeight()I
+    invoke-interface {v2}, LX3/i;->getHeight()I
 
     move-result v2
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v3
 
     if-nez v3, :cond_0
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v3
 
@@ -499,19 +499,17 @@
 
     check-cast v0, Lcom/android/camera/fragment/BaseViewPagerFragment;
 
-    new-instance p1, Lcom/android/camera/fragment/x;
+    new-instance p1, Lcom/android/camera/fragment/z;
 
     const/4 p2, 0x1
 
-    invoke-direct {p1, p0, v1, v2, p2}, Lcom/android/camera/fragment/x;-><init>(Lcom/android/camera/fragment/BaseFragment;III)V
+    invoke-direct {p1, p0, v1, v2, p2}, Lcom/android/camera/fragment/z;-><init>(Lcom/android/camera/fragment/BaseFragment;III)V
 
     invoke-virtual {v0, p1}, Lcom/android/camera/fragment/BaseViewPagerFragment;->changePanelHeightAnim(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    new-instance p1, Lcom/android/camera/fragment/M;
+    new-instance p1, LZ1/b;
 
-    const/4 p2, 0x0
-
-    invoke-direct {p1, p0, p2}, Lcom/android/camera/fragment/M;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LZ1/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p1}, Lcom/android/camera/fragment/BaseViewPagerFragment;->changePanelAlphaAnim(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -522,7 +520,7 @@
 
     if-eqz p0, :cond_5
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
@@ -532,7 +530,7 @@
 
     if-nez p0, :cond_3
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p0
 
@@ -550,7 +548,7 @@
     :cond_2
     invoke-virtual {v0, v1}, Lcom/android/camera/fragment/BaseViewPagerFragment;->toRightOrLeftSlideView(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     :goto_0
@@ -564,6 +562,5 @@
     invoke-virtual {v0, v1}, Lcom/android/camera/fragment/BaseViewPagerFragment;->toBottomOrTopSlideView(Z)V
 
     :cond_5
-    :goto_1
     return-void
 .end method

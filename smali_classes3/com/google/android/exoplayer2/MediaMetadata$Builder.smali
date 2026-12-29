@@ -621,7 +621,7 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/MediaMetadata$Builder;->artworkData:[B
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -637,7 +637,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/MediaMetadata$Builder;->artworkDataType:Ljava/lang/Integer;
 
@@ -649,9 +649,15 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-object p0
+
+    :cond_1
+    :goto_0
     invoke-virtual {p1}, [B->clone()Ljava/lang/Object;
 
     move-result-object p1
@@ -666,7 +672,6 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/MediaMetadata$Builder;->artworkDataType:Ljava/lang/Integer;
 
-    :cond_1
     return-object p0
 .end method
 
@@ -679,7 +684,7 @@
 
     if-nez p1, :cond_0
 
-    return-object p0
+    goto/16 :goto_0
 
     :cond_0
     iget-object v0, p1, Lcom/google/android/exoplayer2/MediaMetadata;->title:Ljava/lang/CharSequence;
@@ -901,6 +906,7 @@
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/MediaMetadata$Builder;->setExtras(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/MediaMetadata$Builder;
 
     :cond_1f
+    :goto_0
     return-object p0
 .end method
 

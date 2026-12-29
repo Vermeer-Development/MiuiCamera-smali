@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/n;
+.implements LX3/n;
 
 
 # annotations
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final F7()V
+.method public final E7()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->b:Landroid/widget/LinearLayout;
@@ -63,7 +63,7 @@
     return-void
 .end method
 
-.method public final V6(Z)V
+.method public final X6(Z)V
     .locals 10
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -103,7 +103,7 @@
 
     if-nez v7, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     iget-object v7, v7, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
@@ -403,9 +403,9 @@
 
     if-nez v0, :cond_12
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
-    invoke-direct {v0, p1}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p1}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -419,9 +419,8 @@
     goto :goto_4
 
     :cond_13
+    :goto_5
     return-void
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -462,7 +461,47 @@
     .end packed-switch
 .end method
 
-.method public final Wc()V
+.method public final getFragmentId()I
+    .locals 0
+
+    const/16 p0, 0xf5
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    invoke-static {}, Lu0/b;->Y()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const p0, 0x7f0e00ab
+
+    return p0
+
+    :cond_0
+    const p0, 0x7f0e00aa
+
+    return p0
+.end method
+
+.method public final getPADLayoutResourceId()I
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isPadOrFoldingPhone"
+        type = 0x0
+    .end annotation
+
+    const p0, 0x7f0e00ab
+
+    return p0
+.end method
+
+.method public final id()V
     .locals 6
 
     iget-object v0, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->b:Landroid/widget/LinearLayout;
@@ -473,9 +512,9 @@
 
     move-result v0
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v1}, LY/a;->h()Z
+    invoke-virtual {v1}, La0/a;->h()Z
 
     move-result v1
 
@@ -507,11 +546,11 @@
     goto :goto_1
 
     :cond_0
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
     const v5, 0x7f06093b
 
-    invoke-virtual {v4, v5, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v5, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
@@ -541,46 +580,6 @@
 
     :cond_2
     return-void
-.end method
-
-.method public final getFragmentId()I
-    .locals 0
-
-    const/16 p0, 0xf5
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    invoke-static {}, Ls0/b;->Y()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    const p0, 0x7f0e00ab
-
-    return p0
-
-    :cond_0
-    const p0, 0x7f0e00aa
-
-    return p0
-.end method
-
-.method public final getPADLayoutResourceId()I
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isPadOrFoldingPhone"
-        type = 0x0
-    .end annotation
-
-    const p0, 0x7f0e00ab
-
-    return p0
 .end method
 
 .method public initView(Landroid/view/View;)V
@@ -624,13 +623,13 @@
 
     if-ne p1, p2, :cond_0
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    iget-boolean p1, p1, LY/a;->b:Z
+    iget-boolean p1, p1, La0/a;->b:Z
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->Wc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->id()V
 
     :cond_0
     return-void
@@ -646,13 +645,13 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->notifyLayoutChange()V
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->Wc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->id()V
 
     :cond_0
     return-void
@@ -666,7 +665,7 @@
         type = 0x0
     .end annotation
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->Wc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->id()V
 
     return-void
 .end method
@@ -691,15 +690,15 @@
 
     if-ne p3, p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/o;
+    new-instance p1, Lkd/a;
 
-    const/16 p2, 0x1d
+    const/4 p2, 0x2
 
-    invoke-direct {p1, p2}, Lcom/android/camera/fragment/o;-><init>(I)V
+    invoke-direct {p1, p2}, Lkd/a;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -710,11 +709,11 @@
 .method public provideEnterAnimation(I)Landroid/view/animation/Animation;
     .locals 2
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object v1, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->b:Landroid/widget/LinearLayout;
 
-    invoke-direct {v0, v1}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v1}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -734,7 +733,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->b:Landroid/widget/LinearLayout;
 
-    invoke-static {v0}, LO/b;->d(Landroid/view/View;)V
+    invoke-static {v0}, LQ/b;->d(Landroid/view/View;)V
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/BaseFragment;->provideExitAnimation(I)Landroid/view/animation/Animation;
 
@@ -743,30 +742,30 @@
     return-object p0
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/n;
+    const-class v0, LX3/n;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/n;
+    const-class v0, LX3/n;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -802,15 +801,15 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, LA/t;
+    new-instance v0, LC/j;
 
-    const/16 v1, 0x1c
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1}, LA/t;-><init>(I)V
+    invoke-direct {v0, v1}, LC/j;-><init>(I)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -832,15 +831,15 @@
 
     if-eqz p2, :cond_0
 
-    invoke-static {}, LV3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/j;->impl()Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v1, LO1/d;
+    new-instance v1, LMa/k;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x5
 
-    invoke-direct {v1, p0, v2}, LO1/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LMa/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -871,19 +870,19 @@
     goto :goto_0
 
     :cond_0
-    sget-object p2, LS3/g$a;->a:LS3/g;
+    sget-object p2, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/i;
+    const-class v1, LX3/i;
 
-    invoke-virtual {p2, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p2, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v1, LA3/i1;
+    new-instance v1, LC3/e0;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x4
 
-    invoke-direct {v1, p0, v2}, LA3/i1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/e0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -912,7 +911,7 @@
     move-result p2
 
     :goto_0
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -923,12 +922,12 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v0
 
     :goto_1
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result v1
 
@@ -962,7 +961,7 @@
 
     invoke-virtual {p2, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->Wc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->id()V
 
     return-void
 .end method
@@ -988,7 +987,7 @@
 
     iget p1, p0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result p2
 
@@ -1029,15 +1028,15 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance p3, LA/C3;
+    new-instance p3, Lm3/r;
 
-    const/16 v0, 0x1c
+    const/4 v0, 0x2
 
-    invoke-direct {p3, v0}, LA/C3;-><init>(I)V
+    invoke-direct {p3, v0}, Lm3/r;-><init>(I)V
 
     invoke-virtual {p2, p3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1059,15 +1058,15 @@
 
     if-eqz p2, :cond_0
 
-    invoke-static {}, LV3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/j;->impl()Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, Lcom/android/camera/module/h0;
+    new-instance v0, LMa/i;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x4
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera/module/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LMa/i;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1098,19 +1097,19 @@
     goto :goto_0
 
     :cond_0
-    sget-object p2, LS3/g$a;->a:LS3/g;
+    sget-object p2, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/i;
+    const-class v0, LX3/i;
 
-    invoke-virtual {p2, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p2, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, LKa/n;
+    new-instance v0, LQ1/d;
 
-    const/4 v1, 0x6
+    const/4 v1, 0x3
 
-    invoke-direct {v0, p0, v1}, LKa/n;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LQ1/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1139,7 +1138,7 @@
     move-result p0
 
     :goto_0
-    invoke-static {}, Ls0/b;->j()I
+    invoke-static {}, Lu0/b;->j()I
 
     move-result p2
 

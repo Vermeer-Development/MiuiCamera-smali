@@ -1,284 +1,173 @@
-.class public final LI3/c;
+.class public final synthetic LI3/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/iqiyi/android/qigsaw/core/splitdownload/Downloader;
+.implements Lio/reactivex/functions/Consumer;
 
 
 # instance fields
-.field public final a:Landroid/util/SparseArray;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/util/SparseArray<",
-            "Lwe/a;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic a:I
 
-.field public final b:Landroid/util/SparseArray;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/util/SparseArray<",
-            "Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+    .locals 0
+
+    iput p2, p0, LI3/c;->a:I
+
+    iput-object p1, p0, LI3/c;->b:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Landroid/util/SparseArray;
-
-    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
-
-    iput-object v0, p0, LI3/c;->a:Landroid/util/SparseArray;
-
-    new-instance v0, Landroid/util/SparseArray;
-
-    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
-
-    iput-object v0, p0, LI3/c;->b:Landroid/util/SparseArray;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 4
+.method public final accept(Ljava/lang/Object;)V
+    .locals 5
 
-    iget-object v0, p0, LI3/c;->b:Landroid/util/SparseArray;
+    iget-object v0, p0, LI3/c;->b:Ljava/lang/Object;
 
-    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->remove(I)V
+    iget p0, p0, LI3/c;->a:I
 
-    iget-object v0, p0, LI3/c;->a:Landroid/util/SparseArray;
+    packed-switch p0, :pswitch_data_0
 
-    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+    check-cast p1, Ljava/lang/Boolean;
 
-    move-result-object v0
+    sget p0, Lcom/android/camera/fragment/settings/camcorder/SoundSettingFragment;->f0:I
 
-    check-cast v0, Lwe/a;
+    check-cast v0, Lcom/android/camera/fragment/settings/camcorder/SoundSettingFragment;
 
-    if-eqz v0, :cond_1
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
-    invoke-static {}, Lwe/b;->a()Lwe/b;
+    move-result p0
 
-    move-result-object v1
+    if-nez p0, :cond_0
 
-    iget-object v1, v1, Lwe/b;->a:LBe/e;
+    invoke-static {}, Lv6/g;->c()Z
 
-    iget-object v2, v1, LBe/e;->h:Ljava/util/concurrent/atomic/AtomicInteger;
+    move-result p0
 
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
-
-    monitor-enter v1
-
-    :try_start_0
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
-
-    new-instance v3, Ljava/util/ArrayList;
-
-    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    :try_start_1
-    invoke-virtual {v1, v0, v2, v3}, LBe/e;->b(Lwe/a;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    :try_start_2
-    invoke-virtual {v1, v2, v3}, LBe/e;->d(Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    move-result v0
-
-    if-gtz v0, :cond_0
-
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
-
-    move-result v0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
+    if-nez p0, :cond_1
 
     :cond_0
-    :goto_0
-    monitor-exit v1
+    invoke-virtual {v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->wf()LP3/a;
 
-    iget-object v0, v1, LBe/e;->h:Ljava/util/concurrent/atomic/AtomicInteger;
+    move-result-object p0
 
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+    if-eqz p0, :cond_1
 
-    invoke-virtual {v1}, LBe/e;->h()V
+    invoke-interface {p0, v0}, LP3/a;->id(LP3/b;)LP3/a;
 
-    iget-object p0, p0, LI3/c;->a:Landroid/util/SparseArray;
+    move-result-object p0
 
-    invoke-virtual {p0, p1}, Landroid/util/SparseArray;->remove(I)V
-
-    goto :goto_2
-
-    :catchall_1
-    move-exception p0
-
-    :try_start_3
-    invoke-virtual {v1, v2, v3}, LBe/e;->d(Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-
-    throw p0
-
-    :goto_1
-    monitor-exit v1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    throw p0
+    invoke-static {p0, v0}, LP3/d;->l(LP3/a;LP3/c;)V
 
     :cond_1
-    :goto_2
     return-void
-.end method
 
-.method public final cancelDownloadSync(I)Z
-    .locals 1
+    :pswitch_0
+    check-cast p1, Lcom/android/camera/litegallery/a;
 
-    iget-object v0, p0, LI3/c;->b:Landroid/util/SparseArray;
+    check-cast v0, Lo3/o;
 
-    invoke-virtual {v0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p0, 0x0
+
+    new-array v1, p0, [Ljava/lang/Object;
+
+    sget-object v2, Lo3/o;->g:Ljava/lang/String;
+
+    const-string v3, "initSecondLoader load start"
+
+    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v0, p1}, Lo3/o;->a(Lcom/android/camera/litegallery/a;)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
-    check-cast v0, Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;
+    invoke-virtual {p1, v0}, Lcom/android/camera/litegallery/a;->h(Landroid/graphics/Bitmap;)V
 
-    if-eqz v0, :cond_0
+    invoke-virtual {p1, p0}, Lcom/android/camera/litegallery/a;->d(Z)V
 
-    invoke-interface {v0}, Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;->onCanceled()V
+    const-string p1, "initSecondLoader load end"
 
-    invoke-virtual {p0, p1}, LI3/c;->a(I)V
+    new-array p0, p0, [Ljava/lang/Object;
 
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final deferredDownload(ILjava/util/List;Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;Z)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(I",
-            "Ljava/util/List<",
-            "Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadRequest;",
-            ">;",
-            "Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;",
-            "Z)V"
-        }
-    .end annotation
-
-    new-instance p0, Ljava/lang/RuntimeException;
-
-    const-string p1, "not supported yet"
-
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final getDownloadSizeThresholdWhenUsingMobileData()J
-    .locals 2
-
-    const-wide/32 v0, 0x3e800000
-
-    return-wide v0
-.end method
-
-.method public final isDeferredDownloadOnlyWhenUsingWifiData()Z
-    .locals 0
-
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final startDownload(ILjava/util/List;Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;)V
-    .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(I",
-            "Ljava/util/List<",
-            "Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadRequest;",
-            ">;",
-            "Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;",
-            ")V"
-        }
-    .end annotation
-
-    const/4 v0, 0x0
-
-    invoke-interface {p2, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadRequest;
-
-    iget-object v1, p0, LI3/c;->b:Landroid/util/SparseArray;
-
-    invoke-virtual {v1, p1, p3}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance v1, Lwe/a$a;
-
-    invoke-virtual {p2}, Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadRequest;->getUrl()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {p2}, Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadRequest;->getFileDir()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {p2}, Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadRequest;->getFileName()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-direct {v1, v2, v3, p2}, Lwe/a$a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    const/16 p2, 0x96
-
-    iput p2, v1, Lwe/a$a;->h:I
-
-    iput-boolean v0, v1, Lwe/a$a;->j:Z
-
-    invoke-virtual {v1}, Lwe/a$a;->a()Lwe/a;
-
-    move-result-object p2
-
-    new-instance v0, LI3/c$a;
-
-    invoke-direct {v0, p0, p3, p1}, LI3/c$a;-><init>(LI3/c;Lcom/iqiyi/android/qigsaw/core/splitdownload/DownloadCallback;I)V
-
-    invoke-virtual {p2, v0}, Lwe/a;->i(LHe/a;)V
-
-    iget-object p0, p0, LI3/c;->a:Landroid/util/SparseArray;
-
-    invoke-virtual {p0, p1, p2}, Landroid/util/SparseArray;->append(ILjava/lang/Object;)V
+    invoke-static {v2, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
+
+    :pswitch_1
+    check-cast v0, Lcom/android/camera/module/video/ProVideoModule;
+
+    check-cast p1, Ljava/lang/Throwable;
+
+    invoke-static {v0, p1}, Lcom/android/camera/module/video/ProVideoModule;->Uj(Lcom/android/camera/module/video/ProVideoModule;Ljava/lang/Throwable;)V
+
+    return-void
+
+    :pswitch_2
+    check-cast v0, Lcom/android/camera/fragment/top/FragmentTopConfig;
+
+    check-cast p1, Lcom/android/camera/data/observeable/RxData$c;
+
+    invoke-static {v0, p1}, Lcom/android/camera/fragment/top/FragmentTopConfig;->yd(Lcom/android/camera/fragment/top/FragmentTopConfig;Lcom/android/camera/data/observeable/RxData$c;)V
+
+    return-void
+
+    :pswitch_3
+    check-cast v0, LMa/o;
+
+    invoke-virtual {v0, p1}, LMa/o;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :pswitch_4
+    check-cast p1, Ljava/lang/Long;
+
+    check-cast v0, LI3/e;
+
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v1
+
+    const-wide/16 v3, 0x0
+
+    cmp-long p0, v1, v3
+
+    if-lez p0, :cond_2
+
+    iget-object p0, v0, LI3/e;->h:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lb6/a$a;
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    invoke-interface {p0, v0, v1}, Lb6/a$a;->b(J)V
+
+    :cond_2
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

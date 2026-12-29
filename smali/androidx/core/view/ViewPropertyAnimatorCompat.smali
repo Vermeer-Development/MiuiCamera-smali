@@ -69,7 +69,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
@@ -80,7 +80,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
-    :goto_0
     return-void
 .end method
 
@@ -605,7 +604,7 @@
 .end method
 
 .method public setUpdateListener(Landroidx/core/view/ViewPropertyAnimatorUpdateListener;)Landroidx/core/view/ViewPropertyAnimatorCompat;
-    .locals 2
+    .locals 3
     .param p1    # Landroidx/core/view/ViewPropertyAnimatorUpdateListener;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -625,9 +624,11 @@
 
     if-eqz p1, :cond_0
 
-    new-instance v1, Landroidx/core/view/z;
+    new-instance v1, Landroidx/core/view/p;
 
-    invoke-direct {v1, p1, v0}, Landroidx/core/view/z;-><init>(Landroidx/core/view/ViewPropertyAnimatorUpdateListener;Landroid/view/View;)V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v0, v2, p1}, Landroidx/core/view/p;-><init>(Landroid/view/View;ILjava/lang/Object;)V
 
     goto :goto_0
 

@@ -1,344 +1,724 @@
 .class public final LCe/a;
-.super Ljava/lang/Object;
+.super Lokhttp3/EventListener;
 .source "SourceFile"
 
 
 # instance fields
-.field public a:Z
+.field public final a:LCe/b;
 
-.field public b:Z
-
-.field public c:Z
-
-.field public d:Z
-
-.field public final e:Lwe/a;
-
-.field public final f:Lye/c;
-
-.field public final g:J
+.field public final b:LCe/e;
 
 
 # direct methods
-.method public constructor <init>(Lwe/a;Lye/c;J)V
+.method public constructor <init>(LCe/b;)V
     .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Lye/c;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lokhttp3/EventListener;-><init>()V
 
-    iput-object p1, p0, LCe/a;->e:Lwe/a;
+    iput-object p1, p0, LCe/a;->a:LCe/b;
 
-    iput-object p2, p0, LCe/a;->f:Lye/c;
+    new-instance p1, LCe/e;
 
-    iput-wide p3, p0, LCe/a;->g:J
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LCe/a;->b:LCe/e;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 11
+.method public final callEnd(Lokhttp3/Call;)V
+    .locals 5
 
-    iget-object v0, p0, LCe/a;->e:Lwe/a;
+    const-string v0, "call"
 
-    iget-object v1, v0, Lwe/a;->d:Landroid/net/Uri;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v1}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
+    invoke-super {p0, p1}, Lokhttp3/EventListener;->callEnd(Lokhttp3/Call;)V
 
-    move-result-object v2
-
-    const-string v3, "content"
-
-    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    const/4 v3, 0x1
-
-    const-wide/16 v4, 0x0
-
-    const/4 v6, 0x0
-
-    if-eqz v2, :cond_1
-
-    invoke-static {v1}, Lxe/d;->a(Landroid/net/Uri;)J
-
-    move-result-wide v1
-
-    cmp-long v1, v1, v4
-
-    if-lez v1, :cond_0
-
-    :goto_0
-    move v1, v3
-
-    goto :goto_1
-
-    :cond_0
-    move v1, v6
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v0}, Lwe/a;->j()Ljava/io/File;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {v1}, Ljava/io/File;->exists()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    goto :goto_0
-
-    :goto_1
-    iput-boolean v1, p0, LCe/a;->b:Z
-
-    iget-object v1, p0, LCe/a;->f:Lye/c;
-
-    iget-object v2, v1, Lye/c;->g:Ljava/util/ArrayList;
-
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    move-result v2
-
-    if-gtz v2, :cond_2
-
-    :goto_2
-    move v0, v6
-
-    goto :goto_4
-
-    :cond_2
-    iget-boolean v7, v1, Lye/c;->i:Z
-
-    if-eqz v7, :cond_3
-
-    goto :goto_2
-
-    :cond_3
-    invoke-virtual {v1}, Lye/c;->c()Ljava/io/File;
-
-    move-result-object v7
-
-    if-nez v7, :cond_4
-
-    goto :goto_2
-
-    :cond_4
-    invoke-virtual {v0}, Lwe/a;->j()Ljava/io/File;
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
 
     move-result-object v0
 
-    invoke-virtual {v1}, Lye/c;->c()Ljava/io/File;
-
-    move-result-object v7
-
-    invoke-virtual {v7, v0}, Ljava/io/File;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_5
-
-    goto :goto_2
-
-    :cond_5
-    invoke-virtual {v1}, Lye/c;->c()Ljava/io/File;
+    invoke-virtual {v0}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Ljava/io/File;->length()J
+    invoke-static {v0}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-wide v7
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    invoke-virtual {v1}, Lye/c;->d()J
+    move-result-wide v0
 
-    move-result-wide v9
+    iget-object v2, p0, LCe/a;->b:LCe/e;
 
-    cmp-long v0, v7, v9
+    iget-wide v3, v2, LCe/e;->a:J
 
-    if-lez v0, :cond_6
+    sub-long/2addr v0, v3
 
-    goto :goto_2
+    iput-wide v0, v2, LCe/e;->g:J
 
-    :cond_6
-    iget-wide v7, p0, LCe/a;->g:J
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
 
-    cmp-long v0, v7, v4
+    move-result-object p1
 
-    if-lez v0, :cond_7
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
 
-    invoke-virtual {v1}, Lye/c;->d()J
+    move-result-object p1
 
-    move-result-wide v9
+    iget-object p0, p0, LCe/a;->a:LCe/b;
 
-    cmp-long v0, v9, v7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    if-eqz v0, :cond_7
+    const-string p0, "httpUrl"
 
-    goto :goto_2
-
-    :cond_7
-    move v0, v6
-
-    :goto_3
-    if-ge v0, v2, :cond_9
-
-    invoke-virtual {v1, v0}, Lye/c;->b(I)Lye/a;
-
-    move-result-object v7
-
-    iget-wide v7, v7, Lye/a;->b:J
-
-    cmp-long v7, v7, v4
-
-    if-gtz v7, :cond_8
-
-    goto :goto_2
-
-    :cond_8
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_3
-
-    :cond_9
-    move v0, v3
-
-    :goto_4
-    iput-boolean v0, p0, LCe/a;->c:Z
-
-    invoke-static {}, Lwe/b;->a()Lwe/b;
-
-    move-result-object v0
-
-    iget-object v0, v0, Lwe/b;->e:LEe/b$a;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iput-boolean v3, p0, LCe/a;->d:Z
-
-    iget-boolean v0, p0, LCe/a;->c:Z
-
-    if-eqz v0, :cond_a
-
-    iget-boolean v0, p0, LCe/a;->b:Z
-
-    if-eqz v0, :cond_a
-
-    move v3, v6
-
-    :cond_a
-    iput-boolean v3, p0, LCe/a;->a:Z
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public final b()Lze/b;
-    .locals 3
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    iget-boolean v0, p0, LCe/a;->c:Z
-
-    if-nez v0, :cond_0
-
-    sget-object p0, Lze/b;->a:Lze/b;
-
-    return-object p0
-
-    :cond_0
-    iget-boolean v0, p0, LCe/a;->b:Z
-
-    if-nez v0, :cond_1
-
-    sget-object p0, Lze/b;->b:Lze/b;
-
-    return-object p0
-
-    :cond_1
-    iget-boolean v0, p0, LCe/a;->d:Z
-
-    if-nez v0, :cond_2
-
-    sget-object p0, Lze/b;->c:Lze/b;
-
-    return-object p0
-
-    :cond_2
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "No cause find with dirty: "
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-boolean p0, p0, LCe/a;->a:Z
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-.end method
-
-.method public final toString()Ljava/lang/String;
+.method public final callFailed(Lokhttp3/Call;Ljava/io/IOException;)V
     .locals 2
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, "call"
 
-    const-string v1, "fileExist["
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v0, "ioe"
 
-    iget-boolean v1, p0, LCe/a;->b:Z
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-super {p0, p1, p2}, Lokhttp3/EventListener;->callFailed(Lokhttp3/Call;Ljava/io/IOException;)V
 
-    const-string v1, "] infoRight["
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v0
 
-    iget-boolean v1, p0, LCe/a;->c:Z
+    invoke-virtual {v0}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    move-result-object v0
 
-    const-string v1, "] outputStreamSupport["
+    invoke-static {v0}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
 
-    iget-boolean v1, p0, LCe/a;->d:Z
+    move-result-object p1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
 
-    const-string v1, "] "
+    move-result-object p1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v0, LCe/d;
 
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    sget-object v1, LCe/c$a;->a:LCe/c$a;
 
-    move-result-object p0
+    invoke-direct {v0, p2, v1}, LCe/d;-><init>(Ljava/io/IOException;LCe/c;)V
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p2, p0, LCe/a;->a:LCe/b;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object p0, p0, LCe/a;->b:LCe/e;
 
-    move-result-object p0
+    invoke-virtual {p2, p1, p0, v0}, LCe/b;->n(Lokhttp3/HttpUrl;LCe/e;LCe/d;)V
 
-    return-object p0
+    return-void
+.end method
+
+.method public final callStart(Lokhttp3/Call;)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lokhttp3/EventListener;->callStart(Lokhttp3/Call;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iput-wide v0, p0, LCe/e;->a:J
+
+    return-void
+.end method
+
+.method public final connectEnd(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;Lokhttp3/Protocol;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "inetSocketAddress"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "proxy"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2, p3, p4}, Lokhttp3/EventListener;->connectEnd(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;Lokhttp3/Protocol;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iget-wide p3, p0, LCe/e;->c:J
+
+    sub-long/2addr p1, p3
+
+    iput-wide p1, p0, LCe/e;->i:J
+
+    return-void
+.end method
+
+.method public final connectFailed(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;Lokhttp3/Protocol;Ljava/io/IOException;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "inetSocketAddress"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "proxy"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "ioe"
+
+    invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super/range {p0 .. p5}, Lokhttp3/EventListener;->connectFailed(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;Lokhttp3/Protocol;Ljava/io/IOException;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p2
+
+    invoke-static {p2}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    new-instance p2, LCe/d;
+
+    sget-object p3, LCe/c$b;->a:LCe/c$b;
+
+    invoke-direct {p2, p5, p3}, LCe/d;-><init>(Ljava/io/IOException;LCe/c;)V
+
+    iget-object p3, p0, LCe/a;->a:LCe/b;
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    invoke-virtual {p3, p1, p0, p2}, LCe/b;->n(Lokhttp3/HttpUrl;LCe/e;LCe/d;)V
+
+    return-void
+.end method
+
+.method public final connectStart(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "inetSocketAddress"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "proxy"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2, p3}, Lokhttp3/EventListener;->connectStart(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iput-wide p1, p0, LCe/e;->c:J
+
+    return-void
+.end method
+
+.method public final dnsEnd(Lokhttp3/Call;Ljava/lang/String;Ljava/util/List;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lokhttp3/Call;",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "+",
+            "Ljava/net/InetAddress;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "domainName"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "inetAddressList"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2, p3}, Lokhttp3/EventListener;->dnsEnd(Lokhttp3/Call;Ljava/lang/String;Ljava/util/List;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iget-wide v0, p0, LCe/e;->b:J
+
+    sub-long/2addr p1, v0
+
+    iput-wide p1, p0, LCe/e;->h:J
+
+    return-void
+.end method
+
+.method public final dnsStart(Lokhttp3/Call;Ljava/lang/String;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "domainName"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2}, Lokhttp3/EventListener;->dnsStart(Lokhttp3/Call;Ljava/lang/String;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iput-wide p1, p0, LCe/e;->b:J
+
+    return-void
+.end method
+
+.method public final requestBodyEnd(Lokhttp3/Call;J)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2, p3}, Lokhttp3/EventListener;->requestBodyEnd(Lokhttp3/Call;J)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iget-wide v0, p0, LCe/e;->e:J
+
+    sub-long/2addr p1, v0
+
+    iput-wide p1, p0, LCe/e;->k:J
+
+    return-void
+.end method
+
+.method public final requestBodyStart(Lokhttp3/Call;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lokhttp3/EventListener;->requestBodyStart(Lokhttp3/Call;)V
+
+    invoke-static {p1}, LC/S1;->k(Lokhttp3/Call;)V
+
+    return-void
+.end method
+
+.method public final requestFailed(Lokhttp3/Call;Ljava/io/IOException;)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "ioe"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2}, Lokhttp3/EventListener;->requestFailed(Lokhttp3/Call;Ljava/io/IOException;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    new-instance v0, LCe/d;
+
+    sget-object v1, LCe/c$c;->a:LCe/c$c;
+
+    invoke-direct {v0, p2, v1}, LCe/d;-><init>(Ljava/io/IOException;LCe/c;)V
+
+    iget-object p2, p0, LCe/a;->a:LCe/b;
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    invoke-virtual {p2, p1, p0, v0}, LCe/b;->n(Lokhttp3/HttpUrl;LCe/e;LCe/d;)V
+
+    return-void
+.end method
+
+.method public final requestHeadersEnd(Lokhttp3/Call;Lokhttp3/Request;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "request"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2}, Lokhttp3/EventListener;->requestHeadersEnd(Lokhttp3/Call;Lokhttp3/Request;)V
+
+    invoke-static {p1}, LC/S1;->k(Lokhttp3/Call;)V
+
+    return-void
+.end method
+
+.method public final requestHeadersStart(Lokhttp3/Call;)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lokhttp3/EventListener;->requestHeadersStart(Lokhttp3/Call;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iput-wide v0, p0, LCe/e;->e:J
+
+    return-void
+.end method
+
+.method public final responseBodyEnd(Lokhttp3/Call;J)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2, p3}, Lokhttp3/EventListener;->responseBodyEnd(Lokhttp3/Call;J)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iget-wide v0, p0, LCe/e;->f:J
+
+    sub-long/2addr p1, v0
+
+    iput-wide p1, p0, LCe/e;->l:J
+
+    return-void
+.end method
+
+.method public final responseBodyStart(Lokhttp3/Call;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lokhttp3/EventListener;->responseBodyStart(Lokhttp3/Call;)V
+
+    invoke-static {p1}, LC/S1;->k(Lokhttp3/Call;)V
+
+    return-void
+.end method
+
+.method public final responseFailed(Lokhttp3/Call;Ljava/io/IOException;)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "ioe"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2}, Lokhttp3/EventListener;->responseFailed(Lokhttp3/Call;Ljava/io/IOException;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    new-instance v0, LCe/d;
+
+    sget-object v1, LCe/c$d;->a:LCe/c$d;
+
+    invoke-direct {v0, p2, v1}, LCe/d;-><init>(Ljava/io/IOException;LCe/c;)V
+
+    iget-object p2, p0, LCe/a;->a:LCe/b;
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    invoke-virtual {p2, p1, p0, v0}, LCe/b;->n(Lokhttp3/HttpUrl;LCe/e;LCe/d;)V
+
+    return-void
+.end method
+
+.method public final responseHeadersEnd(Lokhttp3/Call;Lokhttp3/Response;)V
+    .locals 1
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "response"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2}, Lokhttp3/EventListener;->responseHeadersEnd(Lokhttp3/Call;Lokhttp3/Response;)V
+
+    invoke-static {p1}, LC/S1;->k(Lokhttp3/Call;)V
+
+    return-void
+.end method
+
+.method public final responseHeadersStart(Lokhttp3/Call;)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lokhttp3/EventListener;->responseHeadersStart(Lokhttp3/Call;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iput-wide v0, p0, LCe/e;->f:J
+
+    return-void
+.end method
+
+.method public final secureConnectEnd(Lokhttp3/Call;Lokhttp3/Handshake;)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2}, Lokhttp3/EventListener;->secureConnectEnd(Lokhttp3/Call;Lokhttp3/Handshake;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iget-wide v0, p0, LCe/e;->d:J
+
+    sub-long/2addr p1, v0
+
+    iput-wide p1, p0, LCe/e;->j:J
+
+    return-void
+.end method
+
+.method public final secureConnectStart(Lokhttp3/Call;)V
+    .locals 2
+
+    const-string v0, "call"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lokhttp3/EventListener;->secureConnectStart(Lokhttp3/Call;)V
+
+    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    iget-object p0, p0, LCe/a;->b:LCe/e;
+
+    iput-wide v0, p0, LCe/e;->d:J
+
+    return-void
 .end method

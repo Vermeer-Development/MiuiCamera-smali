@@ -37,7 +37,7 @@
 .end method
 
 .method public static changeMVPMatrix([FFFFF)[F
-    .locals 7
+    .locals 6
 
     mul-float/2addr p1, p4
 
@@ -56,7 +56,7 @@
     :cond_0
     const/16 p4, 0x10
 
-    new-array v6, p4, [F
+    new-array v0, p4, [F
 
     new-array v2, p4, [F
 
@@ -66,12 +66,12 @@
 
     if-lez p3, :cond_1
 
-    move v0, p2
+    move v1, p2
 
     goto :goto_0
 
     :cond_1
-    div-float v0, p2, p1
+    div-float v1, p2, p1
 
     :goto_0
     if-lez p3, :cond_2
@@ -82,7 +82,7 @@
     move p1, p2
 
     :goto_1
-    invoke-static {v2, p4, v0, p1, p2}, Landroid/opengl/Matrix;->scaleM([FIFFF)V
+    invoke-static {v2, p4, v1, p1, p2}, Landroid/opengl/Matrix;->scaleM([FIFFF)V
 
     const/4 v3, 0x0
 
@@ -90,13 +90,11 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v4, p0
 
     invoke-static/range {v0 .. v5}, Landroid/opengl/Matrix;->multiplyMM([FI[FI[FI)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static changeMVPMatrixCrop(FFFF)[F
@@ -195,11 +193,11 @@
 
     const-string v1, ": glError 0x"
 
-    invoke-static {p0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
-    invoke-static {v0, p0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -449,15 +447,15 @@
 
     const/4 v3, 0x0
 
-    move v4, p3
+    move v8, p3
+
+    move-object v10, p0
 
     move v5, p1
 
     move v6, p2
 
-    move v8, p3
-
-    move-object v10, p0
+    move v4, p3
 
     .line 9
     invoke-static/range {v2 .. v10}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
@@ -550,13 +548,10 @@
 
     invoke-static {v1}, Landroid/opengl/GLES20;->glDeleteProgram(I)V
 
-    goto :goto_0
+    return v0
 
     :cond_3
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 .end method
 
 .method public static createTextureObject(I)I
@@ -800,7 +795,7 @@
 
     invoke-static {v0}, Landroid/opengl/GLES20;->glDeleteShader(I)V
 
-    move v0, v2
+    return v2
 
     :cond_0
     return v0

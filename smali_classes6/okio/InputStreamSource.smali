@@ -26,7 +26,7 @@
         "byteCount",
         "read",
         "(Lokio/Buffer;J)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "()Lokio/Timeout;",
@@ -61,7 +61,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -89,7 +89,7 @@
 .method public read(Lokio/Buffer;J)J
     .locals 3
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -155,15 +155,7 @@
 
     invoke-static {v0}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_1
-    :goto_0
     const-wide/16 p0, -0x1
 
     return-wide p0
@@ -189,7 +181,9 @@
 
     return-wide v0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     invoke-static {p0}, Lokio/Okio;->isAndroidGetsocknameError(Ljava/lang/AssertionError;)Z
 
     move-result p1
@@ -208,7 +202,7 @@
     :cond_4
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -236,7 +230,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "source("
+    const-string v1, "source("
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

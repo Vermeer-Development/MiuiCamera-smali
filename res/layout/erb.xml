@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/erb" android:layout_width="@dimen/db6" android:layout_height="@dimen/db6"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <TextView android:textSize="@dimen/do0" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/street_zoom_ring_item_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:textDirection="ltr" style="@style/hh0" />
-    <TextView android:textSize="@dimen/do3" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/street_zoom_ring_item_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/do4" android:text="mm" android:singleLine="true" android:textDirection="ltr" style="@style/hh0" />
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/remote_online_circular_background" android:layout_width="@dimen/dh1" android:layout_height="@dimen/dh0" android:layout_marginTop="@dimen/dh6">
+        <ImageView android:layout_gravity="center" android:id="@id/rotate_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_remote_camera_bg" />
+        <ImageView android:layout_gravity="center" android:id="@id/rotate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_remote_camera_fg" />
+        <ImageView android:layout_gravity="center|right|top" android:id="@id/alter_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/remote_online_alert_icon" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/dh8" android:textColor="@color/setup_wizard_hint_text_color" android:layout_gravity="center" android:paddingLeft="@dimen/dh3" android:paddingRight="@dimen/dh3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dh7" android:text="@string/grt" />
 </LinearLayout>

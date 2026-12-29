@@ -34,9 +34,6 @@
             "TE;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field prevEntry:Lcom/google/common/collect/Multiset$Entry;
@@ -45,9 +42,6 @@
             "Lcom/google/common/collect/Multiset$Entry<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -166,7 +160,7 @@
     .line 6
     iput-object v1, p0, Lcom/google/common/collect/TreeMultiset$2;->current:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    goto :goto_0
+    return-object v0
 
     .line 7
     :cond_0
@@ -178,7 +172,6 @@
 
     iput-object v1, p0, Lcom/google/common/collect/TreeMultiset$2;->current:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    :goto_0
     return-object v0
 
     .line 8

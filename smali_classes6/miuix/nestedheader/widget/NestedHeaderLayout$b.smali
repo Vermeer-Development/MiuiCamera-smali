@@ -35,15 +35,15 @@
 
     move-result-object p1
 
-    sget v0, Lui/a;->miuix_default_color_on_surface_light:I
+    sget v0, Lyi/a;->miuix_default_color_on_surface_light:I
 
-    sget v1, LWh/k;->a:I
+    sget v1, Lai/k;->a:I
 
     invoke-static {p1, v0}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
 
     move-result p1
 
-    invoke-static {p1}, LWh/k;->l(I)Z
+    invoke-static {p1}, Lai/k;->l(I)Z
 
     move-result p1
 
@@ -57,7 +57,7 @@
 .method public final a()Z
     .locals 2
 
-    sget v0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->I0:I
+    sget v0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->H0:I
 
     iget-object v0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout$b;->b:Lmiuix/nestedheader/widget/NestedHeaderLayout;
 
@@ -75,29 +75,28 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p0, v0, v1}, Lni/d;->d(Landroid/content/Context;IZ)Z
+    invoke-static {p0, v0, v1}, Lri/d;->d(Landroid/content/Context;IZ)Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
-.method public final b(Z)LWh/f$b;
-    .locals 1
+.method public final b(Z)Lai/f$b;
+    .locals 2
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
     iget-object p0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout$b;->b:Lmiuix/nestedheader/widget/NestedHeaderLayout;
 
-    iget-object p0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->j0:LWh/g;
+    iget-object p0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->i0:Lai/g;
 
     const/4 v0, 0x0
 
@@ -106,19 +105,31 @@
     return-object v0
 
     :cond_0
-    invoke-virtual {p0, p1}, LWh/g;->b(Z)LWh/f;
+    iget-object v1, p0, Lai/g;->a:Lai/f;
 
-    move-result-object p0
+    iget-object p0, p0, Lai/g;->b:Lai/f;
 
     if-nez p0, :cond_1
 
     goto :goto_0
 
     :cond_1
-    iget-object v0, p0, LWh/f;->c:LWh/f$b;
+    if-eqz p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    move-object v1, p0
 
     :goto_0
+    if-nez v1, :cond_3
+
     return-object v0
+
+    :cond_3
+    iget-object p0, v1, Lai/f;->c:Lai/f$b;
+
+    return-object p0
 .end method
 
 .method public final c(Z)V
@@ -134,7 +145,7 @@
 
     iget-object p0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout$b;->b:Lmiuix/nestedheader/widget/NestedHeaderLayout;
 
-    iput-object p1, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->l0:Landroid/graphics/drawable/ColorDrawable;
+    iput-object p1, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->k0:Landroid/graphics/drawable/ColorDrawable;
 
     :cond_0
     return-void
@@ -143,19 +154,13 @@
 .method public final d(Z)V
     .locals 0
 
-    iget-object p0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout$b;->b:Lmiuix/nestedheader/widget/NestedHeaderLayout;
-
     if-eqz p1, :cond_0
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const/4 p0, 0x0
 
     throw p0
 
     :cond_0
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     const/4 p0, 0x0
 
     throw p0
@@ -166,7 +171,7 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    sget v0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->I0:I
+    sget v0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->H0:I
 
     iget-object p0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout$b;->b:Lmiuix/nestedheader/widget/NestedHeaderLayout;
 
@@ -192,9 +197,9 @@
 
     move-result-object p0
 
-    sget v0, Ldj/a;->colorSurface:I
+    sget v0, Lhj/a;->colorSurface:I
 
-    invoke-static {p0, v0}, Lni/d;->b(Landroid/content/Context;I)Ljava/lang/Integer;
+    invoke-static {p0, v0}, Lri/d;->b(Landroid/content/Context;I)Ljava/lang/Integer;
 
     move-result-object p0
 
@@ -202,7 +207,9 @@
 
     invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_0
     return v1

@@ -15,17 +15,18 @@
         "arrayMapOf",
         "()Landroidx/collection/ArrayMap;",
         "",
-        "Lkf/j;",
+        "Lnf/h;",
         "pairs",
-        "([Lkf/j;)Landroidx/collection/ArrayMap;",
-        "collection-ktx"
+        "([Lnf/h;)Landroidx/collection/ArrayMap;",
+        "collection"
     }
     k = 0x2
     mv = {
         0x1,
-        0x4,
+        0x8,
         0x0
     }
+    xi = 0x30
 .end annotation
 
 
@@ -52,7 +53,7 @@
     return-object v0
 .end method
 
-.method public static final varargs arrayMapOf([Lkf/j;)Landroidx/collection/ArrayMap;
+.method public static final varargs arrayMapOf([Lnf/h;)Landroidx/collection/ArrayMap;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -61,16 +62,16 @@
             "V:",
             "Ljava/lang/Object;",
             ">([",
-            "Lkf/j<",
+            "Lnf/h<",
             "+TK;+TV;>;)",
             "Landroidx/collection/ArrayMap<",
             "TK;TV;>;"
         }
     .end annotation
 
-    const-string v0, "pairs"
+    const-string/jumbo v0, "pairs"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     new-instance v0, Landroidx/collection/ArrayMap;
@@ -90,10 +91,10 @@
     aget-object v3, p0, v2
 
     .line 4
-    iget-object v4, v3, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v4, v3, Lnf/h;->a:Ljava/lang/Object;
 
     .line 5
-    iget-object v3, v3, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v3, v3, Lnf/h;->b:Ljava/lang/Object;
 
     invoke-interface {v0, v4, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

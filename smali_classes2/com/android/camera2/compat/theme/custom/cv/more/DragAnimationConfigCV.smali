@@ -69,7 +69,7 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p0}, LO/b;->d(Landroid/view/View;)V
+    invoke-static {p0}, LQ/b;->d(Landroid/view/View;)V
 
     const/4 v1, 0x2
 
@@ -94,7 +94,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     check-cast v0, Ljava/lang/Boolean;
@@ -127,12 +127,12 @@
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->show(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->hide(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     int-to-float p1, p1
@@ -155,12 +155,12 @@
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->hide(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->show(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     if-eqz v0, :cond_6
@@ -185,12 +185,12 @@
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->hide(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->show(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
     int-to-float p1, p1
@@ -213,7 +213,7 @@
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->show(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_7
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragAnimationConfigCV;->hide(Landroid/view/View;)V
@@ -276,9 +276,9 @@
 
     if-ne v1, v2, :cond_0
 
-    new-instance v1, LO/a;
+    new-instance v1, LQ/a;
 
-    invoke-direct {v1, p0}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v1, p0}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 

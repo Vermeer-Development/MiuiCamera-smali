@@ -118,11 +118,11 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v1, Lcom/xiaomi/idm/internal/Configuration$SendBlockConfiguration;
+    new-instance p1, Lcom/xiaomi/idm/internal/Configuration$SendBlockConfiguration;
 
-    invoke-direct {v1, p0}, Lcom/xiaomi/idm/internal/Configuration$SendBlockConfiguration;-><init>(Lcom/xiaomi/idm/compat/proto/IPCParam$SendBlockConfiguration;)V
+    invoke-direct {p1, p0}, Lcom/xiaomi/idm/internal/Configuration$SendBlockConfiguration;-><init>(Lcom/xiaomi/idm/compat/proto/IPCParam$SendBlockConfiguration;)V
 
-    goto :goto_1
+    return-object p1
 
     :catch_0
     move-exception p0
@@ -148,6 +148,5 @@
 
     invoke-static {v3, p0, p1}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-object v1
 .end method

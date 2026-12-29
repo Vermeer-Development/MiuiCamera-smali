@@ -15,5 +15,5 @@
 
 
 # virtual methods
-.method public abstract e(Landroid/view/ViewGroup;)Landroid/widget/TextView;
+.method public abstract b(Landroid/view/ViewGroup;)Landroid/widget/TextView;
 .end method

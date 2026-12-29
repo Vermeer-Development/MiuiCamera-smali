@@ -7,20 +7,24 @@
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera/module/DollyZoomModule;
 
-.field public final synthetic b:Lcom/android/camera/module/BaseModule;
+.field public final synthetic b:I
+
+.field public final synthetic c:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/module/BaseModule;I)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/DollyZoomModule;II)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/module/A;->a:I
-
-    iput-object p1, p0, Lcom/android/camera/module/A;->b:Lcom/android/camera/module/BaseModule;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/module/A;->a:Lcom/android/camera/module/DollyZoomModule;
+
+    iput p2, p0, Lcom/android/camera/module/A;->b:I
+
+    iput p3, p0, Lcom/android/camera/module/A;->c:I
 
     return-void
 .end method
@@ -28,31 +32,15 @@
 
 # virtual methods
 .method public final run()V
-    .locals 1
+    .locals 2
 
-    iget v0, p0, Lcom/android/camera/module/A;->a:I
+    iget-object v0, p0, Lcom/android/camera/module/A;->a:Lcom/android/camera/module/DollyZoomModule;
 
-    iget-object p0, p0, Lcom/android/camera/module/A;->b:Lcom/android/camera/module/BaseModule;
+    iget v1, p0, Lcom/android/camera/module/A;->b:I
 
-    packed-switch v0, :pswitch_data_0
+    iget p0, p0, Lcom/android/camera/module/A;->c:I
 
-    check-cast p0, Lcom/android/camera/module/CloneModule;
-
-    invoke-static {p0}, Lcom/android/camera/module/CloneModule;->I8(Lcom/android/camera/module/CloneModule;)V
+    invoke-static {v0, v1, p0}, Lcom/android/camera/module/DollyZoomModule;->j9(Lcom/android/camera/module/DollyZoomModule;II)V
 
     return-void
-
-    :pswitch_0
-    check-cast p0, Lcom/android/camera/module/Camera2Module;
-
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->jb(Lcom/android/camera/module/Camera2Module;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

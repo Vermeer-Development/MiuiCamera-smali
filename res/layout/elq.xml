@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.chip.Chip android:layout_width="@dimen/ciq" android:layout_height="@dimen/cio" style="?qt"
+<TextView android:textSize="@dimen/cj0" android:textColor="?sy" android:gravity="center" android:visibility="gone" android:layout_width="@dimen/d54" android:layout_height="@dimen/d54"
   xmlns:android="http://schemas.android.com/apk/res/android" />

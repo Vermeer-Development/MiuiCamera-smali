@@ -44,10 +44,6 @@
 
 .method public treeAggregate(Lcom/google/common/collect/TreeMultiset$AvlNode;)J
     .locals 0
-    .param p1    # Lcom/google/common/collect/TreeMultiset$AvlNode;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -60,7 +56,7 @@
 
     const-wide/16 p0, 0x0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-static {p1}, Lcom/google/common/collect/TreeMultiset$AvlNode;->access$400(Lcom/google/common/collect/TreeMultiset$AvlNode;)I
@@ -69,6 +65,5 @@
 
     int-to-long p0, p0
 
-    :goto_0
     return-wide p0
 .end method

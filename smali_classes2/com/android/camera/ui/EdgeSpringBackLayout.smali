@@ -4,13 +4,13 @@
 
 
 # instance fields
-.field public l0:I
+.field public k0:I
 
-.field public final m0:I
+.field public final l0:I
 
-.field public n0:Landroid/graphics/Paint;
+.field public m0:Landroid/graphics/Paint;
 
-.field public final o0:Lcom/android/camera/ui/q;
+.field public final n0:Lcom/android/camera/ui/p;
 
 
 # direct methods
@@ -19,19 +19,19 @@
 
     invoke-direct {p0, p1, p2}, Lmiuix/springback/view/SpringBackLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance v0, Lcom/android/camera/ui/q;
+    new-instance v0, Lcom/android/camera/ui/p;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->o0:Lcom/android/camera/ui/q;
+    iput-object v0, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->n0:Lcom/android/camera/ui/p;
 
-    sget-object v0, Lec/i;->EdgeSpringBackLayout:[I
+    sget-object v0, Lgc/i;->EdgeSpringBackLayout:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, Lec/i;->EdgeSpringBackLayout_edge:I
+    sget p2, Lgc/i;->EdgeSpringBackLayout_edge:I
 
     const/4 v0, 0x0
 
@@ -39,15 +39,15 @@
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
+    iput p2, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->k0:I
 
-    sget p2, Lec/i;->EdgeSpringBackLayout_edge_size:I
+    sget p2, Lgc/i;->EdgeSpringBackLayout_edge_size:I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->m0:I
+    iput p2, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
 
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
@@ -57,11 +57,11 @@
 
     invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
+    iget v1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->k0:I
 
     const-string v2, ", size "
 
-    invoke-static {p1, v1, p2, v2}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, p2, v2}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -71,11 +71,11 @@
 
     invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p2}, Lcom/android/camera/ui/q;->c(I)Landroid/graphics/Paint;
+    invoke-static {p2}, Lcom/android/camera/ui/p;->c(I)Landroid/graphics/Paint;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->n0:Landroid/graphics/Paint;
+    iput-object p1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->m0:Landroid/graphics/Paint;
 
     return-void
 .end method
@@ -85,15 +85,15 @@
 .method public final E([F[I)V
     .locals 9
 
-    iget-object v0, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->o0:Lcom/android/camera/ui/q;
+    iget-object v0, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->n0:Lcom/android/camera/ui/p;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v0, Landroid/graphics/LinearGradient;
+    new-instance v1, Landroid/graphics/LinearGradient;
 
-    iget v1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->m0:I
+    iget v0, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
 
-    int-to-float v5, v1
+    int-to-float v5, v0
 
     sget-object v8, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
@@ -103,11 +103,9 @@
 
     const/4 v3, 0x0
 
-    move-object v1, v0
+    move-object v7, p1
 
     move-object v6, p2
-
-    move-object v7, p1
 
     invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
@@ -125,15 +123,15 @@
 
     new-instance p2, Landroid/graphics/PorterDuffXfermode;
 
-    sget-object v1, Landroid/graphics/PorterDuff$Mode;->DST_OUT:Landroid/graphics/PorterDuff$Mode;
+    sget-object v0, Landroid/graphics/PorterDuff$Mode;->DST_OUT:Landroid/graphics/PorterDuff$Mode;
 
-    invoke-direct {p2, v1}, Landroid/graphics/PorterDuffXfermode;-><init>(Landroid/graphics/PorterDuff$Mode;)V
+    invoke-direct {p2, v0}, Landroid/graphics/PorterDuffXfermode;-><init>(Landroid/graphics/PorterDuff$Mode;)V
 
     invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    iput-object p1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->n0:Landroid/graphics/Paint;
+    iput-object p1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->m0:Landroid/graphics/Paint;
 
     return-void
 .end method
@@ -181,29 +179,29 @@
 
     invoke-virtual/range {v3 .. v9}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
 
-    move-result v7
+    move-result p1
 
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/view/ViewGroup;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
+    move-object v2, v3
+
+    invoke-super {p0, v2, p2, p3, p4}, Landroid/view/ViewGroup;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
 
     move-result p2
 
-    iget-object v5, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->n0:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->m0:Landroid/graphics/Paint;
 
-    iget v6, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
+    iget v6, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->k0:I
 
-    iget-object p3, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->o0:Lcom/android/camera/ui/q;
+    iget-object p3, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->n0:Lcom/android/camera/ui/p;
 
-    iget v4, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->m0:I
+    iget v3, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
 
     invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-object v2, p1
+    move v4, v3
 
-    move v3, v4
+    invoke-static/range {v0 .. v6}, Lcom/android/camera/ui/p;->b(IILandroid/graphics/Canvas;IILandroid/graphics/Paint;I)V
 
-    invoke-static/range {v0 .. v6}, Lcom/android/camera/ui/q;->b(IILandroid/graphics/Canvas;IILandroid/graphics/Paint;I)V
-
-    invoke-virtual {p1, v7}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v2, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return p2
 .end method
@@ -211,7 +209,7 @@
 .method public getEdgeFlags()I
     .locals 0
 
-    iget p0, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
+    iget p0, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->k0:I
 
     return p0
 .end method
@@ -219,7 +217,7 @@
 .method public setEdgeFlags(I)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->l0:I
+    iput p1, p0, Lcom/android/camera/ui/EdgeSpringBackLayout;->k0:I
 
     return-void
 .end method

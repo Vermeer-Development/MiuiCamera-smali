@@ -255,17 +255,22 @@
 
     move-result p1
 
-    if-nez p1, :cond_a
+    if-nez p1, :cond_b
 
     iget-boolean p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior$4;->val$shouldHandleGestureInsets:Z
 
-    if-eqz p1, :cond_b
+    if-eqz p1, :cond_a
+
+    goto :goto_4
 
     :cond_a
+    return-object p2
+
+    :cond_b
+    :goto_4
     iget-object p0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior$4;->this$0:Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 
     invoke-static {p0, v6}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->access$1200(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;Z)V
 
-    :cond_b
     return-object p2
 .end method

@@ -811,7 +811,7 @@
 
     if-nez p2, :cond_0
 
-    return-object p0
+    goto/16 :goto_2
 
     .line 10
     :cond_0
@@ -831,7 +831,7 @@
 
     if-nez p3, :cond_1
 
-    return-object p0
+    goto/16 :goto_2
 
     .line 13
     :cond_1
@@ -875,7 +875,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_3
 
     .line 19
     check-cast p2, Ljava/util/Collection;
@@ -890,7 +890,7 @@
 
     move-result p3
 
-    if-eqz p3, :cond_3
+    if-eqz p3, :cond_9
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -901,14 +901,11 @@
 
     goto :goto_0
 
-    :cond_3
-    return-object p0
-
     .line 22
-    :cond_4
+    :cond_3
     instance-of v0, p2, Ljava/util/Map;
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_4
 
     .line 23
     check-cast p2, Ljava/util/Map;
@@ -927,7 +924,7 @@
 
     move-result p3
 
-    if-eqz p3, :cond_5
+    if-eqz p3, :cond_9
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -942,14 +939,11 @@
 
     goto :goto_1
 
-    :cond_5
-    return-object p0
-
     .line 26
-    :cond_6
+    :cond_4
     instance-of v0, p2, Ljava/lang/Double;
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_5
 
     .line 27
     check-cast p2, Ljava/lang/Double;
@@ -965,10 +959,10 @@
     return-object p0
 
     .line 28
-    :cond_7
+    :cond_5
     instance-of v0, p2, Ljava/lang/Float;
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_6
 
     .line 29
     check-cast p2, Ljava/lang/Float;
@@ -984,10 +978,10 @@
     return-object p0
 
     .line 30
-    :cond_8
+    :cond_6
     instance-of v0, p2, Ljava/lang/Number;
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_7
 
     .line 31
     check-cast p2, Ljava/lang/Number;
@@ -1003,10 +997,10 @@
     return-object p0
 
     .line 32
-    :cond_9
+    :cond_7
     instance-of v0, p2, Ljava/lang/Boolean;
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_8
 
     .line 33
     check-cast p2, Ljava/lang/Boolean;
@@ -1022,25 +1016,27 @@
     return-object p0
 
     .line 34
-    :cond_a
+    :cond_8
     instance-of v0, p2, [B
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_b
 
     .line 35
     check-cast p2, [B
 
-    if-eqz p3, :cond_b
+    if-eqz p3, :cond_a
 
     .line 36
     array-length p3, p2
 
-    if-nez p3, :cond_b
+    if-nez p3, :cond_a
 
+    :cond_9
+    :goto_2
     return-object p0
 
     .line 37
-    :cond_b
+    :cond_a
     invoke-static {p1}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->getTag(Lcom/google/firebase/encoders/FieldDescriptor;)I
 
     move-result p1
@@ -1065,7 +1061,7 @@
     return-object p0
 
     .line 41
-    :cond_c
+    :cond_b
     iget-object v0, p0, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->objectEncoders:Ljava/util/Map;
 
     .line 42
@@ -1079,7 +1075,7 @@
 
     check-cast v0, Lcom/google/firebase/encoders/ObjectEncoder;
 
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_c
 
     .line 43
     invoke-direct {p0, v0, p1, p2, p3}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->doEncode(Lcom/google/firebase/encoders/ObjectEncoder;Lcom/google/firebase/encoders/FieldDescriptor;Ljava/lang/Object;Z)Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;
@@ -1089,7 +1085,7 @@
     return-object p0
 
     .line 44
-    :cond_d
+    :cond_c
     iget-object v0, p0, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->valueEncoders:Ljava/util/Map;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -1102,7 +1098,7 @@
 
     check-cast v0, Lcom/google/firebase/encoders/ValueEncoder;
 
-    if-eqz v0, :cond_e
+    if-eqz v0, :cond_d
 
     .line 45
     invoke-direct {p0, v0, p1, p2, p3}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->doEncode(Lcom/google/firebase/encoders/ValueEncoder;Lcom/google/firebase/encoders/FieldDescriptor;Ljava/lang/Object;Z)Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;
@@ -1112,10 +1108,10 @@
     return-object p0
 
     .line 46
-    :cond_e
+    :cond_d
     instance-of v0, p2, Lcom/google/firebase/encoders/proto/ProtoEnum;
 
-    if-eqz v0, :cond_f
+    if-eqz v0, :cond_e
 
     .line 47
     check-cast p2, Lcom/google/firebase/encoders/proto/ProtoEnum;
@@ -1131,10 +1127,10 @@
     return-object p0
 
     .line 48
-    :cond_f
+    :cond_e
     instance-of v0, p2, Ljava/lang/Enum;
 
-    if-eqz v0, :cond_10
+    if-eqz v0, :cond_f
 
     .line 49
     check-cast p2, Ljava/lang/Enum;
@@ -1150,7 +1146,7 @@
     return-object p0
 
     .line 50
-    :cond_10
+    :cond_f
     iget-object v0, p0, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->fallbackEncoder:Lcom/google/firebase/encoders/ObjectEncoder;
 
     invoke-direct {p0, v0, p1, p2, p3}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->doEncode(Lcom/google/firebase/encoders/ObjectEncoder;Lcom/google/firebase/encoders/FieldDescriptor;Ljava/lang/Object;Z)Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;
@@ -1363,7 +1359,7 @@
 
     if-nez p2, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     .line 60
     :cond_0
@@ -1396,7 +1392,8 @@
 
     if-eq p3, v1, :cond_1
 
-    goto :goto_0
+    :goto_0
+    return-object p0
 
     .line 62
     :cond_1
@@ -1429,7 +1426,7 @@
 
     invoke-virtual {p1, p2}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_0
+    return-object p0
 
     .line 64
     :cond_2
@@ -1450,7 +1447,7 @@
     .line 65
     invoke-direct {p0, p1}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->writeVarInt32(I)V
 
-    goto :goto_0
+    return-object p0
 
     .line 66
     :cond_3
@@ -1465,7 +1462,6 @@
     .line 67
     invoke-direct {p0, p2}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->writeVarInt32(I)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1514,7 +1510,7 @@
 
     if-nez p4, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     .line 69
     :cond_0
@@ -1547,7 +1543,8 @@
 
     if-eq p4, v1, :cond_1
 
-    goto :goto_0
+    :goto_0
+    return-object p0
 
     .line 71
     :cond_1
@@ -1580,7 +1577,7 @@
 
     invoke-virtual {p1, p2}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_0
+    return-object p0
 
     .line 73
     :cond_2
@@ -1603,7 +1600,7 @@
     .line 74
     invoke-direct {p0, p1, p2}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->writeVarInt64(J)V
 
-    goto :goto_0
+    return-object p0
 
     .line 75
     :cond_3
@@ -1618,7 +1615,6 @@
     .line 76
     invoke-direct {p0, p2, p3}, Lcom/google/firebase/encoders/proto/ProtobufDataEncoderContext;->writeVarInt64(J)V
 
-    :goto_0
     return-object p0
 .end method
 

@@ -185,7 +185,7 @@
     return-void
 .end method
 
-.method public static synthetic J9(Lcom/google/android/material/timepicker/MaterialTimePicker;)V
+.method public static synthetic V9(Lcom/google/android/material/timepicker/MaterialTimePicker;)V
     .locals 0
 
     invoke-direct {p0}, Lcom/google/android/material/timepicker/MaterialTimePicker;->lambda$onViewCreated$0()V
@@ -292,7 +292,7 @@
 
     const-string v0, "no icon for mode: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -344,12 +344,11 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     iget p0, p0, Landroid/util/TypedValue;->data:I
 
-    :goto_0
     return p0
 .end method
 
@@ -1445,11 +1444,11 @@
 
     if-eqz p2, :cond_0
 
-    new-instance p2, LA/d4;
+    new-instance p2, LB2/d;
 
-    const/16 v0, 0x16
+    const/16 v0, 0x17
 
-    invoke-direct {p2, p0, v0}, LA/d4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LB2/d;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v0, 0x64
 

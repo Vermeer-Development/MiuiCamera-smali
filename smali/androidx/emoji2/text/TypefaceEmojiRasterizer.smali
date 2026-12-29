@@ -188,7 +188,7 @@
 
     invoke-virtual/range {v2 .. v8}, Landroid/graphics/Canvas;->drawText([CIIFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {p4, v1}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    invoke-virtual {v8, v1}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
     return-void
 .end method
@@ -366,12 +366,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -393,14 +392,13 @@
 
     iput v0, p0, Landroidx/emoji2/text/TypefaceEmojiRasterizer;->mCache:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
     iput v0, p0, Landroidx/emoji2/text/TypefaceEmojiRasterizer;->mCache:I
 
-    :goto_0
     return-void
 .end method
 
@@ -422,12 +420,11 @@
 
     iput p1, p0, Landroidx/emoji2/text/TypefaceEmojiRasterizer;->mCache:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput v0, p0, Landroidx/emoji2/text/TypefaceEmojiRasterizer;->mCache:I
 
-    :goto_0
     return-void
 .end method
 

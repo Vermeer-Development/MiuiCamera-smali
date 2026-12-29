@@ -6,7 +6,7 @@
 .implements Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV$onFilterChangeListener;
 .implements Landroid/view/View$OnClickListener;
 .implements Lcom/android/camera/fragment/BaseFilterItemAdapter$c;
-.implements Lcom/android/camera/ui/c$e;
+.implements Lcom/android/camera/ui/b$e;
 
 
 # instance fields
@@ -21,9 +21,9 @@
     .end annotation
 .end field
 
-.field protected mComponentFilter:Lb0/a;
+.field protected mComponentFilter:Ld0/a;
 
-.field private mComponentRunningFilterSlide:Lf0/M;
+.field private mComponentRunningFilterSlide:Lh0/Q;
 
 .field protected mCurrentIndex:I
 
@@ -97,7 +97,7 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Ljava/util/concurrent/ConcurrentHashMap;)V
+.method public static synthetic Ef(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Ljava/util/concurrent/ConcurrentHashMap;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$initCloudFilter$5(Ljava/util/concurrent/ConcurrentHashMap;)V
@@ -105,7 +105,7 @@
     return-void
 .end method
 
-.method public static synthetic Ff(Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)V
+.method public static synthetic Gf(Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)V
     .locals 0
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$processCloudFilter$7(Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)V
@@ -113,7 +113,7 @@
     return-void
 .end method
 
-.method public static synthetic Kf(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Lcom/android/camera/data/data/d;)V
+.method public static synthetic Lf(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Lcom/android/camera/data/data/d;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$initCloudFilter$4(Lcom/android/camera/data/data/d;)V
@@ -137,12 +137,14 @@
     return-void
 .end method
 
-.method public static synthetic Ug(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;ILV3/n;)V
+.method public static synthetic Th(Lcom/android/camera/data/data/d;Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)Z
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$notifyItemChanged$1(ILV3/n;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$processCloudFilter$6(Lcom/android/camera/data/data/d;Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)Z
 
-    return-void
+    move-result p0
+
+    return p0
 .end method
 
 .method private adjustItemWidthHeight(Landroid/view/View;Landroid/content/Context;)Landroid/view/ViewGroup$LayoutParams;
@@ -299,6 +301,14 @@
     return-void
 .end method
 
+.method public static synthetic fh(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;ILX3/n;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$notifyItemChanged$1(ILX3/n;)V
+
+    return-void
+.end method
+
 .method private getCurrentType(Ljava/lang/String;)Ljava/lang/String;
     .locals 3
 
@@ -332,14 +342,14 @@
     if-eqz v2, :cond_0
 
     .line 5
-    invoke-static {p1}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {p1}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result p0
 
     if-eqz p0, :cond_1
 
     .line 6
-    iget-object p0, v1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object p0, v1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast p0, Lcom/android/camera/data/data/b;
 
@@ -364,7 +374,7 @@
     goto :goto_0
 
     :cond_2
-    const p1, 0x7f1407a2
+    const p1, 0x7f14086c
 
     .line 10
     :goto_0
@@ -380,21 +390,13 @@
 
     move-result-object p0
 
-    const p1, 0x7f140bbb
+    const p1, 0x7f140c99
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
-.end method
-
-.method public static synthetic gh(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$notifyItemChanged$3(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/lang/String;)V
-
-    return-void
 .end method
 
 .method private initData()V
@@ -417,23 +419,23 @@
 
     iput-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mSupportCloudFilter:Z
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v2, v1, Le0/o;->s:I
+    iget v2, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v2}, Le0/o;->B(I)I
+    invoke-virtual {v1, v2}, Lg0/s;->B(I)I
 
     move-result v1
 
     iput v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentConfigFilter()Lb0/a;
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentConfigFilter()Ld0/a;
 
     move-result-object v1
 
-    iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     iget-boolean v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mSupportCloudFilter:Z
 
@@ -445,33 +447,33 @@
 
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mCloudLiveDataList:Ljava/util/List;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {}, LS0/h;->b()Ljava/util/Map;
+    invoke-static {}, LU0/i;->b()Ljava/util/Map;
 
     move-result-object v3
 
-    invoke-interface {v1, v2, v3}, Lb0/c1;->mapToCloudItems(ILjava/util/Map;)V
+    invoke-interface {v1, v2, v3}, Ld0/Z0;->mapToCloudItems(ILjava/util/Map;)V
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
-    iget v2, v1, Lb0/a;->a:I
+    iget v2, v1, Ld0/a;->a:I
 
     iput v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterCategory:I
 
-    invoke-virtual {v1}, Lb0/a;->getItems()Ljava/util/List;
+    invoke-virtual {v1}, Ld0/a;->getItems()Ljava/util/List;
 
     move-result-object v1
 
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterDataList:Ljava/util/List;
 
-    new-instance v2, LA3/z0;
+    new-instance v2, LP0/f;
 
-    const/16 v3, 0x11
+    const/16 v3, 0xa
 
-    invoke-direct {v2, p0, v3}, LA3/z0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LP0/f;-><init>(Ljava/lang/Object;I)V
 
     check-cast v1, Ljava/util/ArrayList;
 
@@ -484,15 +486,15 @@
     :cond_1
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-interface {v1, v2}, Lb0/c1;->initItems(I)V
+    invoke-interface {v1, v2}, Ld0/Z0;->initItems(I)V
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
-    iget v2, v1, Lb0/a;->a:I
+    iget v2, v1, Ld0/a;->a:I
 
     iput v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterCategory:I
 
-    invoke-virtual {v1}, Lb0/a;->getItems()Ljava/util/List;
+    invoke-virtual {v1}, Ld0/a;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -507,15 +509,15 @@
 .method private isNeedMoveDownFilter()Z
     .locals 3
 
-    invoke-static {}, LV3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/j;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/v0;
+    new-instance v1, LA2/j;
 
-    const/16 v2, 0x1b
+    const/4 v2, 0x0
 
-    invoke-direct {v1, v2}, LA3/v0;-><init>(I)V
+    invoke-direct {v1, v2}, LA2/j;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -535,11 +537,11 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentFilterSlide()Lf0/M;
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentFilterSlide()Lh0/Q;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lf0/M;->i()Z
+    invoke-virtual {p0}, Lh0/Q;->i()Z
 
     move-result p0
 
@@ -547,12 +549,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -593,39 +594,39 @@
 
     :cond_0
     :try_start_0
-    invoke-static {p1}, LS0/h;->a(Ljava/util/concurrent/ConcurrentHashMap;)V
+    invoke-static {p1}, LU0/i;->a(Ljava/util/concurrent/ConcurrentHashMap;)V
 
-    invoke-static {}, LZ/a;->k()Lg0/b;
+    invoke-static {}, Lb0/a;->j()Li0/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lea/a;->f()Lea/a;
+    invoke-virtual {v0}, Lga/a;->f()Lga/a;
 
     const-string v2, "CLOUD_FILTER"
 
-    sget-object v3, LA/f3;->a:Lcom/google/gson/Gson;
+    sget-object v3, LC/I2;->a:Lcom/google/gson/Gson;
 
     invoke-virtual {v3, p1}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v0, v2, v3}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v0, v2, v3}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {v0}, Lea/a;->b()V
+    invoke-virtual {v0}, Lga/a;->b()V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-interface {v0, v2, p1}, Lb0/c1;->mapToCloudItems(ILjava/util/Map;)V
+    invoke-interface {v0, v2, p1}, Ld0/Z0;->mapToCloudItems(ILjava/util/Map;)V
 
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
-    iget v0, p1, Lb0/a;->a:I
+    iget v0, p1, Ld0/a;->a:I
 
     iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterCategory:I
 
-    invoke-virtual {p1}, Lb0/a;->getItems()Ljava/util/List;
+    invoke-virtual {p1}, Ld0/a;->getItems()Ljava/util/List;
 
     move-result-object p1
 
@@ -666,11 +667,11 @@
 
     if-eqz p1, :cond_2
 
-    new-instance v0, LA3/D;
+    new-instance v0, LC3/F;
 
-    const/16 v2, 0x12
+    const/16 v2, 0x11
 
-    invoke-direct {v0, p0, v2}, LA3/D;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v2}, LC3/F;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p1, v0}, Ljava/lang/Iterable;->forEach(Ljava/util/function/Consumer;)V
 
@@ -683,7 +684,7 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mEffectItemAdapter:Lcom/android/camera/fragment/BaseHeaderFilterItemAdapter;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p1, v0}, Lcom/android/camera/fragment/BaseFilterItemAdapter;->updateData(Lcom/android/camera/data/data/c;)V
 
@@ -691,7 +692,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -702,7 +703,7 @@
 
     invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -711,7 +712,6 @@
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
@@ -729,7 +729,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$notifyItemChanged$1(ILV3/n;)V
+.method private synthetic lambda$notifyItemChanged$1(ILX3/n;)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterDataList:Ljava/util/List;
@@ -761,7 +761,7 @@
     goto :goto_0
 
     :cond_0
-    const p2, 0x7f1407a2
+    const p2, 0x7f14086c
 
     invoke-virtual {p0, p2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -812,12 +812,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -834,7 +833,7 @@
 .method private lambda$processCloudFilter$8(ILjava/lang/String;Lcom/android/camera/data/data/d;)V
     .locals 6
 
-    invoke-static {}, LS0/h;->b()Ljava/util/Map;
+    invoke-static {}, LU0/i;->b()Ljava/util/Map;
 
     move-result-object v0
 
@@ -846,21 +845,21 @@
 
     invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->endAnimations()V
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterCategory:I
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterDataList:Ljava/util/List;
 
-    invoke-virtual {v1, v2, v3}, Lb0/a;->i(ILjava/util/List;)V
+    invoke-virtual {v1, v2, v3}, Ld0/a;->i(ILjava/util/List;)V
 
-    iget-object v1, p3, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v1, p3, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v1, Lcom/android/camera/data/data/b;
 
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
-    invoke-virtual {v2}, Lb0/a;->getItems()Ljava/util/List;
+    invoke-virtual {v2}, Ld0/a;->getItems()Ljava/util/List;
 
     move-result-object v2
 
@@ -876,13 +875,13 @@
 
     iget-object v3, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v3}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v3}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v3
 
     if-eqz v3, :cond_0
 
-    iget-object v2, v2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v2, v2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v2, Lcom/android/camera/data/data/b;
 
@@ -893,7 +892,7 @@
     :cond_0
     iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mEffectItemAdapter:Lcom/android/camera/fragment/BaseHeaderFilterItemAdapter;
 
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     add-int/lit8 v4, p1, 0x1
 
@@ -936,34 +935,34 @@
 
     move-result-object v3
 
-    new-instance v4, Lcom/android/camera2/compat/theme/custom/mm/filter/a;
+    new-instance v4, Lcom/android/camera/fragment/C;
 
-    const/4 v5, 0x0
+    const/4 v5, 0x1
 
-    invoke-direct {v4, p3, v5}, Lcom/android/camera2/compat/theme/custom/mm/filter/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, v5, p3}, Lcom/android/camera/fragment/C;-><init>(ILcom/android/camera/data/data/d;)V
 
     invoke-interface {v3, v4}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
     move-result-object v3
 
-    new-instance v4, Lcom/android/camera/features/mode/cinematic/d;
+    new-instance v4, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v5, 0xe
+    const/16 v5, 0x13
 
-    invoke-direct {v4, v5}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-direct {v4, v5}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-interface {v3, v4}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
     goto :goto_0
 
     :cond_1
-    invoke-static {}, LZ/a;->k()Lg0/b;
+    invoke-static {}, Lb0/a;->j()Li0/b;
 
     move-result-object p3
 
-    invoke-virtual {p3}, Lea/a;->f()Lea/a;
+    invoke-virtual {p3}, Lga/a;->f()Lga/a;
 
-    sget-object v2, LA/f3;->a:Lcom/google/gson/Gson;
+    sget-object v2, LC/I2;->a:Lcom/google/gson/Gson;
 
     invoke-virtual {v2, v0}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
 
@@ -971,15 +970,15 @@
 
     const-string v2, "CLOUD_FILTER"
 
-    invoke-virtual {p3, v2, v0}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {p3, v2, v0}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {p3}, Lea/a;->b()V
+    invoke-virtual {p3}, Lga/a;->b()V
 
-    iget-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     iget-object v0, v1, Lcom/android/camera/data/data/b;->h:Ljava/lang/String;
 
-    iput-object v0, p3, Lf0/M;->c:Ljava/lang/String;
+    iput-object v0, p3, Lh0/Q;->c:Ljava/lang/String;
 
     iget-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mCurrentSelected:Ljava/util/concurrent/atomic/AtomicInteger;
 
@@ -1011,7 +1010,7 @@
     goto :goto_0
 
     :cond_0
-    const p1, 0x7f1407a2
+    const p1, 0x7f14086c
 
     invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1023,10 +1022,10 @@
     return-void
 .end method
 
-.method public static synthetic nh(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;ILjava/lang/String;Lcom/android/camera/data/data/d;)V
+.method public static synthetic oh(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/lang/String;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$processCloudFilter$8(ILjava/lang/String;Lcom/android/camera/data/data/d;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$notifyItemChanged$3(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1062,13 +1061,13 @@
 
     if-eqz v2, :cond_0
 
-    invoke-static {p1}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {p1}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    iget-object v1, v1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v1, v1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v1, Lcom/android/camera/data/data/b;
 
@@ -1076,11 +1075,11 @@
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterTextView:Landroid/widget/TextView;
 
-    new-instance v4, LEa/b;
+    new-instance v4, LC/X;
 
-    const/4 v5, 0x3
+    const/4 v5, 0x5
 
-    invoke-direct {v4, p0, v5}, LEa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, p0, v5}, LC/X;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v2, v3, v1, v4}, Lcom/android/camera/fragment/BaseFilterItemAdapter;->setCloudItemStringRes(Landroid/view/View;Landroid/widget/TextView;Lcom/android/camera/data/data/b;Lcom/android/camera/fragment/BaseFilterItemAdapter$b;)V
 
@@ -1102,7 +1101,7 @@
     goto :goto_1
 
     :cond_2
-    const v1, 0x7f1407a2
+    const v1, 0x7f14086c
 
     :goto_1
     invoke-virtual {v3, v1}, Landroid/app/Application;->getString(I)Ljava/lang/String;
@@ -1117,17 +1116,15 @@
     return-void
 .end method
 
-.method public static synthetic sh(Lcom/android/camera/data/data/d;Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)Z
+.method public static synthetic th(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;ILjava/lang/String;Lcom/android/camera/data/data/d;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$processCloudFilter$6(Lcom/android/camera/data/data/d;Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)Z
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$processCloudFilter$8(ILjava/lang/String;Lcom/android/camera/data/data/d;)V
 
-    move-result p0
-
-    return p0
+    return-void
 .end method
 
-.method public static synthetic ui(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/lang/String;)V
+.method public static synthetic vi(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/lang/String;)V
     .locals 0
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->lambda$notifyItemChanged$2(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/lang/String;)V
@@ -1140,13 +1137,13 @@
 .method public canFilterViewScroll()Z
     .locals 0
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result p0
 
     if-nez p0, :cond_0
 
-    invoke-static {}, LZ3/a;->g()Z
+    invoke-static {}, Lb4/a;->g()Z
 
     move-result p0
 
@@ -1154,26 +1151,25 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public abstract getComponentConfigFilter()Lb0/a;
+.method public abstract getComponentConfigFilter()Ld0/a;
 .end method
 
-.method public getComponentFilterSlide()Lf0/M;
+.method public getComponentFilterSlide()Lh0/Q;
     .locals 2
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->z()I
+    invoke-virtual {v0}, Lg0/s;->z()I
 
     move-result v0
 
@@ -1190,23 +1186,23 @@
     move-result v0
 
     :cond_0
-    invoke-static {}, LZ/a;->i()Lha/a;
+    invoke-static {}, Lb0/a;->h()Lja/a;
 
     move-result-object v1
 
-    check-cast v1, Lj0/a$a;
+    check-cast v1, Ll0/a$a;
 
-    invoke-virtual {v1, v0}, Lj0/a$a;->b(I)Lb0/a1;
-
-    move-result-object v0
-
-    const-class v1, Lb0/E;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Ll0/a$a;->b(I)Ld0/X0;
 
     move-result-object v0
 
-    check-cast v0, Lb0/E;
+    const-class v1, Ld0/D;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ld0/D;
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -1214,7 +1210,7 @@
 
     move-result-object p0
 
-    sget-object v1, Lb0/E;->e:Ljava/util/List;
+    sget-object v1, Ld0/D;->e:Ljava/util/List;
 
     invoke-interface {v1, p0}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
@@ -1222,19 +1218,19 @@
 
     if-nez p0, :cond_1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v0, Lf0/M;
+    const-class v0, Lh0/Q;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    move-object v0, p0
+    check-cast p0, Lh0/Q;
 
-    check-cast v0, Lf0/M;
+    return-object p0
 
     :cond_1
     return-object v0
@@ -1277,7 +1273,7 @@
 
     move-result-object v1
 
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->isCinematicLUTs()Z
 
@@ -1305,7 +1301,7 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {v1, v0}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
 
@@ -1321,7 +1317,7 @@
 
     const-string v2, "invalid filter "
 
-    invoke-static {v2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1367,7 +1363,7 @@
         type = 0x0
     .end annotation
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p0
 
@@ -1402,11 +1398,11 @@
 .method public getSeekbarView()Landroid/view/View;
     .locals 1
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentFilterSlide()Lf0/M;
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentFilterSlide()Lh0/Q;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lf0/M;->i()Z
+    invoke-virtual {v0}, Lh0/Q;->i()Z
 
     move-result v0
 
@@ -1435,7 +1431,7 @@
 
     const p0, 0x7f0711b5
 
-    invoke-static {p0}, LA3/E2;->a(I)I
+    invoke-static {p0}, LB2/m;->d(I)I
 
     move-result p0
 
@@ -1476,7 +1472,7 @@
 
     const p0, 0x7f0711b7
 
-    invoke-static {p0}, LA3/E2;->a(I)I
+    invoke-static {p0}, LB2/m;->d(I)I
 
     move-result p0
 
@@ -1509,7 +1505,7 @@
 .method public initCloudFilter()V
     .locals 2
 
-    sget-object v0, LS0/q;->b:Landroidx/lifecycle/MutableLiveData;
+    sget-object v0, LU0/r;->b:Landroidx/lifecycle/MutableLiveData;
 
     new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/filter/c;
 
@@ -1537,7 +1533,7 @@
 
     const-string v2, ""
 
-    invoke-interface {v0, v1, v2, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+    invoke-interface {v0, v1, v2, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
 
     move-result-object v0
 
@@ -1545,7 +1541,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    invoke-virtual {v0, p0}, Lcom/android/camera/ui/CombineSlideView;->setListener(Lcom/android/camera/ui/c$e;)V
+    invoke-virtual {v0, p0}, Lcom/android/camera/ui/CombineSlideView;->setListener(Lcom/android/camera/ui/b$e;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
@@ -1553,11 +1549,11 @@
 
     const/high16 v2, -0x40000000    # -2.0f
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->getButtons()[Ls5/a;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->getButtons()[Lu5/a;
 
     move-result-object v3
 
-    invoke-virtual {v0, v1, v2, v3}, Lcom/android/camera/ui/CombineSlideView;->b(Lcom/android/camera/ui/M;F[Ls5/a;)V
+    invoke-virtual {v0, v1, v2, v3}, Lcom/android/camera/ui/CombineSlideView;->b(Lcom/android/camera/ui/M;F[Lu5/a;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
@@ -1567,11 +1563,11 @@
 
     invoke-virtual {v0, v1}, Lcom/android/camera/ui/CombineSlideView;->l(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentFilterSlide()Lf0/M;
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentFilterSlide()Lh0/Q;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getFilterValue()Ljava/lang/String;
 
@@ -1848,9 +1844,9 @@
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
-    invoke-virtual {p0}, Lf0/M;->i()Z
+    invoke-virtual {p0}, Lh0/Q;->i()Z
 
     move-result p0
 
@@ -1858,11 +1854,11 @@
 
     :cond_1
     :goto_0
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1885,7 +1881,7 @@
 .method public isVerType()Z
     .locals 0
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
@@ -1930,13 +1926,13 @@
 
     iget-object v2, v1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v2}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v2}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    iget-object v1, v1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v1, v1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v1, Lcom/android/camera/data/data/b;
 
@@ -1960,7 +1956,7 @@
     goto :goto_1
 
     :cond_1
-    const v1, 0x7f1407a2
+    const v1, 0x7f14086c
 
     :goto_1
     invoke-virtual {v2, v1}, Landroid/app/Application;->getString(I)Ljava/lang/String;
@@ -1991,7 +1987,7 @@
 .end method
 
 .method public notifyItemChanged(II)V
-    .locals 6
+    .locals 7
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "RestrictedApi"
@@ -2033,13 +2029,15 @@
 
     if-ge p2, v1, :cond_1
 
-    invoke-static {}, LV3/n;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/n;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LN0/h;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/filter/a;
 
-    invoke-direct {v2, p0, p2}, LN0/h;-><init>(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;I)V
+    const/4 v3, 0x0
+
+    invoke-direct {v2, p0, p2, v3}, Lcom/android/camera2/compat/theme/custom/mm/filter/a;-><init>(Ljava/lang/Object;II)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2054,13 +2052,13 @@
 
     if-ge p1, v1, :cond_4
 
-    sget-object v1, LA/t2;->f:LA/t2;
+    sget-object v1, LC/a2;->f:LC/a2;
 
-    iget-boolean v1, v1, LA/t2;->d:Z
+    iget-boolean v1, v1, LC/a2;->d:Z
 
     if-eqz v1, :cond_4
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     if-eqz v1, :cond_4
 
@@ -2074,7 +2072,7 @@
 
     iget-object v1, v1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v1}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v1}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v1
 
@@ -2098,7 +2096,7 @@
 
     check-cast v2, Lcom/android/camera/data/data/d;
 
-    iget-object v2, v2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v2, v2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v2, Lcom/android/camera/data/data/b;
 
@@ -2106,9 +2104,11 @@
 
     iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterTextView:Landroid/widget/TextView;
 
-    new-instance v5, LX0/a;
+    new-instance v5, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
 
-    invoke-direct {v5, p0, v1}, LX0/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    const/4 v6, 0x0
+
+    invoke-direct {v5, v6, p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v3, v4, v2, v5}, Lcom/android/camera/fragment/BaseFilterItemAdapter;->setCloudItemStringRes(Landroid/view/View;Landroid/widget/TextView;Lcom/android/camera/data/data/b;Lcom/android/camera/fragment/BaseFilterItemAdapter$b;)V
 
@@ -2142,7 +2142,7 @@
     goto :goto_0
 
     :cond_3
-    const v1, 0x7f1407a2
+    const v1, 0x7f14086c
 
     :goto_0
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
@@ -2163,13 +2163,13 @@
 
     if-ge p2, v0, :cond_9
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_9
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     if-eqz v0, :cond_9
 
@@ -2183,7 +2183,7 @@
 
     iget-object v0, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v0}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v0}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v0
 
@@ -2207,7 +2207,7 @@
 
     check-cast p2, Lcom/android/camera/data/data/d;
 
-    iget-object p2, p2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object p2, p2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast p2, Lcom/android/camera/data/data/b;
 
@@ -2215,15 +2215,15 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterTextView:Landroid/widget/TextView;
 
-    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
+    new-instance v2, LAc/W;
 
-    const/4 v3, 0x0
+    const/4 v3, 0x1
 
-    invoke-direct {v2, v3, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, p1}, LAc/W;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v0, v1, p2, v2}, Lcom/android/camera/fragment/BaseFilterItemAdapter;->setCloudItemStringRes(Landroid/view/View;Landroid/widget/TextView;Lcom/android/camera/data/data/b;Lcom/android/camera/fragment/BaseFilterItemAdapter$b;)V
 
-    goto :goto_3
+    return-void
 
     :cond_5
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterDataList:Ljava/util/List;
@@ -2354,7 +2354,7 @@
 
     if-eqz v0, :cond_5
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     if-eqz v0, :cond_5
 
@@ -2362,13 +2362,13 @@
 
     if-eqz v0, :cond_5
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
     if-nez v0, :cond_5
 
-    invoke-static {}, LZ3/a;->g()Z
+    invoke-static {}, Lb4/a;->g()Z
 
     move-result v0
 
@@ -2385,7 +2385,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
@@ -2404,7 +2404,7 @@
 
     const-string v5, ", newIndex = "
 
-    invoke-static {v3, v4, v0, v5}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v4, v0, v5}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -2416,9 +2416,9 @@
 
     if-ne v2, v0, :cond_4
 
-    sget-object v2, LA/t2;->f:LA/t2;
+    sget-object v2, LC/a2;->f:LC/a2;
 
-    iget-boolean v2, v2, LA/t2;->d:Z
+    iget-boolean v2, v2, LC/a2;->d:Z
 
     if-eqz v2, :cond_2
 
@@ -2441,7 +2441,7 @@
 
     if-eqz v2, :cond_3
 
-    invoke-static {}, LK3/a;->q()Z
+    invoke-static {}, Llc/c;->q()Z
 
     move-result v2
 
@@ -2484,7 +2484,7 @@
 
     aget p1, p1, v4
 
-    new-instance v3, Lij/g;
+    new-instance v3, Lmj/g;
 
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
@@ -2559,13 +2559,13 @@
 
     invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p2
 
-    iget v3, p2, Le0/o;->s:I
+    iget v3, p2, Lg0/s;->s:I
 
-    invoke-virtual {p2, v3}, Le0/o;->B(I)I
+    invoke-virtual {p2, v3}, Lg0/s;->B(I)I
 
     move-result p2
 
@@ -2577,7 +2577,7 @@
 
     invoke-static {v1, p2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     const/4 v1, 0x0
 
@@ -2630,7 +2630,7 @@
 
     invoke-virtual {v2, p1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
 
-    invoke-static {p2}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {p2}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v2
 
@@ -2638,7 +2638,7 @@
 
     invoke-virtual {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->processCloudFilter(Ljava/lang/String;I)V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p1
@@ -2687,17 +2687,17 @@
     invoke-static {v3, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     const-string v2, "100"
 
-    iput-object v2, v0, Lf0/M;->c:Ljava/lang/String;
+    iput-object v2, v0, Lh0/Q;->c:Ljava/lang/String;
 
     invoke-virtual {p0, p2, p1, v1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->setFilter(Ljava/lang/String;IZ)V
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2742,7 +2742,7 @@
 
     if-gez p1, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -2754,7 +2754,7 @@
 
     iget-object v1, v1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v1}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v1}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v3
 
@@ -2766,7 +2766,7 @@
 
     check-cast p1, Lcom/android/camera/data/data/d;
 
-    iget-object p1, p1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object p1, p1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast p1, Lcom/android/camera/data/data/b;
 
@@ -2774,7 +2774,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->trackCloudFilterChanged(Ljava/lang/String;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
@@ -2785,7 +2785,7 @@
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2796,11 +2796,10 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 
     :cond_2
-    :goto_1
+    :goto_0
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string p1, "onFilterStatsTracked ArrayIndexOutOfBoundsException"
@@ -2858,13 +2857,13 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->showSlideTip()V
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {p2, v0, p1}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -2910,15 +2909,15 @@
 .method public onTouchUpState(I)V
     .locals 2
 
-    new-instance p1, LUb/h;
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_beauty_click"
 
-    iput-object v0, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -2926,21 +2925,21 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p1, LUb/h;->b:LUb/f;
+    iput-object v0, p1, LWb/h;->b:LWb/f;
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getFilterValue()Ljava/lang/String;
 
@@ -2950,13 +2949,13 @@
 
     move-result v0
 
-    invoke-static {v0}, Lc5/a;->c(I)Ljava/lang/String;
+    invoke-static {v0}, Le5/a;->c(I)Ljava/lang/String;
 
     move-result-object v0
 
     const-string v1, "attr_port"
 
-    invoke-virtual {p1, v0, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1, v0, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mCurrentSlideValue:Ljava/lang/String;
 
@@ -2964,21 +2963,21 @@
 
     move-result p0
 
-    invoke-static {p0}, Lc5/a;->d(I)Ljava/lang/String;
+    invoke-static {p0}, Le5/a;->d(I)Ljava/lang/String;
 
     move-result-object p0
 
     const-string v0, "attr_value"
 
-    invoke-virtual {p1, p0, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1, p0, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p0, "attr_trigger_mode"
 
     const-string v0, "click"
 
-    invoke-virtual {p1, v0, p0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1, v0, p0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p1}, LUb/h;->d()V
+    invoke-virtual {p1}, LWb/h;->d()V
 
     return-void
 .end method
@@ -3027,7 +3026,7 @@
 
     move-result v2
 
-    iget-object v3, v0, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v3, v0, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v3, Lcom/android/camera/data/data/b;
 
@@ -3037,7 +3036,7 @@
 
     const-string v6, " filterName = "
 
-    invoke-static {v5, p1, v6}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, p1, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -3057,13 +3056,13 @@
 
     const/4 v6, 0x0
 
-    if-eq v4, v5, :cond_2
+    if-eq v4, v5, :cond_3
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_3
 
-    if-eq v1, v2, :cond_2
+    if-eq v1, v2, :cond_3
 
-    invoke-static {}, LK3/a;->q()Z
+    invoke-static {}, Llc/c;->q()Z
 
     move-result v1
 
@@ -3081,15 +3080,15 @@
 
     move-result-object p2
 
-    const v0, 0x7f1407e1
+    const v0, 0x7f1408ab
 
-    invoke-static {p2, v0, v6}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {p2, v0, v6}, LC/E3;->c(Landroid/content/Context;IZ)V
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     iget-object v0, v3, Lcom/android/camera/data/data/b;->h:Ljava/lang/String;
 
-    iput-object v0, p2, Lf0/M;->c:Ljava/lang/String;
+    iput-object v0, p2, Lh0/Q;->c:Ljava/lang/String;
 
     invoke-virtual {p0, p1, v6}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->updateSlide(Ljava/lang/String;I)V
 
@@ -3106,14 +3105,14 @@
 
     if-eqz v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget v1, v3, Lcom/android/camera/data/data/b;->a:I
 
     const/16 v2, 0x13
 
-    if-eq v1, v2, :cond_3
+    if-eq v1, v2, :cond_2
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mCloudLiveDataList:Ljava/util/List;
 
@@ -3123,7 +3122,7 @@
 
     check-cast v1, Landroidx/lifecycle/MutableLiveData;
 
-    invoke-static {v0, v1}, LS0/i;->a(Lcom/android/camera/data/data/d;Landroidx/lifecycle/MutableLiveData;)V
+    invoke-static {v0, v1}, LU0/j;->a(Lcom/android/camera/data/data/d;Landroidx/lifecycle/MutableLiveData;)V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mCloudLiveDataList:Ljava/util/List;
 
@@ -3139,19 +3138,19 @@
 
     invoke-virtual {v0, p0, v1}, Landroidx/lifecycle/LiveData;->observe(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Observer;)V
 
-    goto :goto_0
-
     :cond_2
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    :goto_0
+    return-void
+
+    :cond_3
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     iget-object v1, v3, Lcom/android/camera/data/data/b;->h:Ljava/lang/String;
 
-    iput-object v1, v0, Lf0/M;->c:Ljava/lang/String;
+    iput-object v1, v0, Lh0/Q;->c:Ljava/lang/String;
 
     invoke-virtual {p0, p1, p2, v6}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->setFilter(Ljava/lang/String;IZ)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -3167,7 +3166,7 @@
 
     const-string v1, "selectItem "
 
-    invoke-static {p1, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3266,7 +3265,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mEffectItemAdapter:Lcom/android/camera/fragment/BaseHeaderFilterItemAdapter;
@@ -3284,8 +3283,6 @@
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mSelectedIndicator:Landroid/widget/ImageView;
 
     invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    nop
 
     :cond_2
     :goto_0
@@ -3410,14 +3407,14 @@
     goto :goto_0
 
     :cond_0
-    const-string/jumbo p0, "slide"
+    const-string p0, "slide"
 
     :goto_0
     const-string p2, "icon"
 
     const-string v0, "attr_filter"
 
-    invoke-static {v0, p1, p0, p2}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1, p0, p2}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -3425,7 +3422,7 @@
 .method public trackFilterChanged(IZ)V
     .locals 1
 
-    invoke-static {p1}, Lc5/a;->c(I)Ljava/lang/String;
+    invoke-static {p1}, Le5/a;->c(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3436,14 +3433,14 @@
     goto :goto_0
 
     :cond_0
-    const-string/jumbo p1, "slide"
+    const-string p1, "slide"
 
     :goto_0
     const-string p2, "icon"
 
     const-string v0, "attr_filter"
 
-    invoke-static {v0, p0, p1, p2}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, p1, p2}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -3482,7 +3479,7 @@
     invoke-direct {v0, v1, v2}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     :cond_0
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v1
 
@@ -3538,7 +3535,7 @@
 
     move-result-object p1
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, p1}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
 
@@ -3546,7 +3543,7 @@
 
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mRecyclerView:Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, v0, p1, p0}, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;->init(Lcom/android/camera/data/data/c;ILcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV$onFilterChangeListener;)V
 
@@ -3579,7 +3576,7 @@
     invoke-direct {v0, v1, v1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     :cond_0
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v1
 
@@ -3639,7 +3636,7 @@
 
     move-result-object p1
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, p1}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
 
@@ -3647,7 +3644,7 @@
 
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mRecyclerView:Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, v0, p1, p0}, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;->init(Lcom/android/camera/data/data/c;ILcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV$onFilterChangeListener;)V
 
@@ -3667,7 +3664,7 @@
 
     if-eqz v0, :cond_7
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     if-eqz v0, :cond_7
 
@@ -3675,13 +3672,13 @@
 
     if-eqz v0, :cond_7
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
     if-nez v0, :cond_7
 
-    invoke-static {}, LZ3/a;->g()Z
+    invoke-static {}, Lb4/a;->g()Z
 
     move-result v0
 
@@ -3704,7 +3701,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto/16 :goto_3
 
     :cond_1
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mFilterDataList:Ljava/util/List;
@@ -3766,7 +3763,7 @@
 
     if-eqz v0, :cond_4
 
-    invoke-static {}, LK3/a;->q()Z
+    invoke-static {}, Llc/c;->q()Z
 
     move-result v0
 
@@ -3809,7 +3806,7 @@
 
     mul-int/2addr v1, p1
 
-    new-instance p1, Lij/g;
+    new-instance p1, Lmj/g;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -3846,7 +3843,7 @@
 
     mul-int/2addr v5, p1
 
-    new-instance p1, Lij/g;
+    new-instance p1, Lmj/g;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -3863,7 +3860,7 @@
 .method public updateSlide(Ljava/lang/String;I)V
     .locals 6
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -3871,7 +3868,7 @@
 
     move-result v2
 
-    invoke-virtual {v0, v1, v2}, Lf0/M;->h(II)Ljava/lang/String;
+    invoke-virtual {v0, v1, v2}, Lh0/Q;->h(II)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3879,29 +3876,29 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
 
-    new-instance v1, Ls5/d;
+    new-instance v1, Lu5/d;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     const/4 v2, 0x0
 
-    iput-object v2, v1, Ls5/d;->a:Ljava/lang/String;
+    iput-object v2, v1, Lu5/d;->a:Ljava/lang/String;
 
     const/4 v3, 0x0
 
-    iput v3, v1, Ls5/d;->b:I
+    iput v3, v1, Lu5/d;->b:I
 
-    iput-object v2, v1, Ls5/d;->c:Ljava/lang/String;
+    iput-object v2, v1, Lu5/d;->c:Ljava/lang/String;
 
     const/4 v4, 0x2
 
-    iput v4, v1, Ls5/d;->d:I
+    iput v4, v1, Lu5/d;->d:I
 
-    iput-object v2, v1, Ls5/d;->f:Lcom/android/camera/ui/c$a$b;
+    iput-object v2, v1, Lu5/d;->f:Lcom/android/camera/ui/b$a$b;
 
     const/4 v2, 0x5
 
-    iput v2, v1, Ls5/d;->e:I
+    iput v2, v1, Lu5/d;->e:I
 
     const-string v2, "pref_beautify_skin_smooth_ratio_key"
 
@@ -3909,15 +3906,15 @@
 
     move-result-object v2
 
-    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     iget v5, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v4, v5}, Lf0/M;->getDefaultValue(I)Ljava/lang/String;
+    invoke-virtual {v4, v5}, Lh0/Q;->getDefaultValue(I)Ljava/lang/String;
 
     move-result-object v4
 
-    invoke-interface {v0, v1, v2, v4}, Lcom/android/camera/ui/M;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-interface {v0, v1, v2, v4}, Lcom/android/camera/ui/M;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
@@ -3941,7 +3938,7 @@
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->setCombineViewContentDescription(Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lf0/M;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentRunningFilterSlide:Lh0/Q;
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -3961,7 +3958,7 @@
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
@@ -3970,7 +3967,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4073,7 +4069,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p1
 
@@ -4240,7 +4236,7 @@
 
     iput v3, p2, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v3
 
@@ -4256,7 +4252,7 @@
 
     const v3, 0x7f07045c
 
-    invoke-static {p1, v3}, Lr5/a;->e(Landroid/content/Context;I)I
+    invoke-static {p1, v3}, Lt5/a;->e(Landroid/content/Context;I)I
 
     move-result p1
 
@@ -4277,13 +4273,13 @@
     goto :goto_1
 
     :cond_2
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-eqz p1, :cond_3
 
     const/4 p1, 0x4
 
-    invoke-static {p1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -4292,7 +4288,7 @@
     goto :goto_0
 
     :cond_3
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -4372,7 +4368,7 @@
 
     move-result-object p1
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, p1}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
 
@@ -4380,15 +4376,15 @@
 
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mRecyclerView:Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, v0, p1, p0}, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;->init(Lcom/android/camera/data/data/c;ILcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV$onFilterChangeListener;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    sget-object p1, Lcom/android/camera/ui/c$b;->b:Lcom/android/camera/ui/c$b;
+    sget-object p1, Lcom/android/camera/ui/b$b;->b:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     return-void
 .end method
@@ -4489,7 +4485,7 @@
 
     move-result-object p1
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, p1}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
 
@@ -4497,7 +4493,7 @@
 
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mRecyclerView:Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     invoke-virtual {p2, v0, p1, p0}, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;->init(Lcom/android/camera/data/data/c;ILcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV$onFilterChangeListener;)V
 

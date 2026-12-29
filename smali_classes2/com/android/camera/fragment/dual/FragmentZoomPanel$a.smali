@@ -46,18 +46,17 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->resetSlideTip()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p1, 0x5
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->onBackEvent(I)Z
 
-    :goto_0
     return-void
 .end method

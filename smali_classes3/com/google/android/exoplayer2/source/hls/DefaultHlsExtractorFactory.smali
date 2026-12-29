@@ -274,9 +274,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p2
+    sget-object p2, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_1
     const/4 v1, 0x0
@@ -337,9 +335,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p3
+    sget-object p3, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_0
     iget-object p0, p2, Lcom/google/android/exoplayer2/Format;->codecs:Ljava/lang/String;
@@ -453,7 +449,7 @@
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
 
-    goto :goto_0
+    return p0
 
     :catchall_0
     move-exception p0
@@ -467,7 +463,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

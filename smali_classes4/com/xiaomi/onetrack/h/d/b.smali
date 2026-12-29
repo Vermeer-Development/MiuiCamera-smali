@@ -72,7 +72,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -82,7 +82,6 @@
     throw v1
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -100,7 +99,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -112,7 +111,6 @@
 
     invoke-static {v0, v1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -134,11 +132,11 @@
 
     .line 12
     :cond_0
-    new-instance v0, Lcom/xiaomi/onetrack/h/d/c;
-
-    move-object v1, v0
+    new-instance v1, Lcom/xiaomi/onetrack/h/d/c;
 
     move-object v2, p0
+
+    move-object v6, p1
 
     move-object v3, p2
 
@@ -146,11 +144,9 @@
 
     move v5, p4
 
-    move-object v6, p1
-
     invoke-direct/range {v1 .. v6}, Lcom/xiaomi/onetrack/h/d/c;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
 
-    invoke-static {v0}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/Runnable;)V
 
     return-void
 .end method

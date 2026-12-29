@@ -2,39 +2,32 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
-
-
-# instance fields
-.field public final synthetic a:Landroidx/core/view/ViewPropertyAnimatorUpdateListener;
-
-.field public final synthetic b:Landroid/view/View;
-
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/core/view/ViewPropertyAnimatorUpdateListener;Landroid/view/View;)V
-    .locals 0
+.method public static bridge synthetic a(Landroid/app/ApplicationExitInfo;)J
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getTimestamp()J
 
-    iput-object p1, p0, Landroidx/core/view/z;->a:Landroidx/core/view/ViewPropertyAnimatorUpdateListener;
+    move-result-wide v0
 
-    iput-object p2, p0, Landroidx/core/view/z;->b:Landroid/view/View;
-
-    return-void
+    return-wide v0
 .end method
 
+.method public static bridge synthetic b(Landroid/view/Window;)Landroid/view/WindowInsetsController;
+    .locals 0
 
-# virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+    invoke-virtual {p0}, Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController;
 
-    iget-object v0, p0, Landroidx/core/view/z;->b:Landroid/view/View;
+    move-result-object p0
 
-    iget-object p0, p0, Landroidx/core/view/z;->a:Landroidx/core/view/ViewPropertyAnimatorUpdateListener;
+    return-object p0
+.end method
 
-    invoke-static {p0, v0, p1}, Landroidx/core/view/ViewPropertyAnimatorCompat;->a(Landroidx/core/view/ViewPropertyAnimatorUpdateListener;Landroid/view/View;Landroid/animation/ValueAnimator;)V
+.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimationController;Landroid/graphics/Insets;FF)V
+    .locals 0
+
+    invoke-interface {p0, p1, p2, p3}, Landroid/view/WindowInsetsAnimationController;->setInsetsAndAlpha(Landroid/graphics/Insets;FF)V
 
     return-void
 .end method

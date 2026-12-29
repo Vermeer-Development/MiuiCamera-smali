@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/module/LongExposureModule$b;
-.super Lv3/e;
+.super Lx3/f;
 .source "SourceFile"
 
 
@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera/module/LongExposureModule$b;->f:Lcom/android/camera/module/LongExposureModule;
 
-    invoke-direct {p0, p2}, Lv3/e;-><init>(Lcom/android/camera/module/Camera2Module;)V
+    invoke-direct {p0, p2}, Lx3/f;-><init>(Lcom/android/camera/module/Camera2Module;)V
 
     return-void
 .end method
@@ -52,19 +52,19 @@
 
     if-eqz v2, :cond_0
 
-    return v0
+    goto/16 :goto_0
 
     :cond_0
-    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->mj(Lcom/android/camera/module/LongExposureModule;)Z
+    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->nj(Lcom/android/camera/module/LongExposureModule;)Z
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    return v0
+    goto :goto_0
 
     :cond_1
-    invoke-static {}, Ll4/A;->q()Z
+    invoke-static {}, Ln4/C;->q()Z
 
     move-result v2
 
@@ -79,25 +79,25 @@
     return v0
 
     :cond_2
-    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->lj(Lcom/android/camera/module/LongExposureModule;)I
+    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->mj(Lcom/android/camera/module/LongExposureModule;)I
 
     move-result v2
 
-    invoke-static {v2}, Lcom/android/camera/data/data/l;->X(I)Z
+    invoke-static {v2}, Lcom/android/camera/data/data/k;->X(I)Z
 
     move-result v2
 
     const/4 v3, 0x1
 
-    if-eqz v2, :cond_6
+    if-eqz v2, :cond_5
 
-    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->nj(Lcom/android/camera/module/LongExposureModule;)Z
+    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->oj(Lcom/android/camera/module/LongExposureModule;)Z
 
     move-result v2
 
     if-eqz v2, :cond_3
 
-    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->mj(Lcom/android/camera/module/LongExposureModule;)Z
+    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->nj(Lcom/android/camera/module/LongExposureModule;)Z
 
     move-result v2
 
@@ -108,7 +108,7 @@
     return v3
 
     :cond_3
-    invoke-static {}, LV3/d1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d1;->impl()Ljava/util/Optional;
 
     move-result-object v2
 
@@ -116,15 +116,15 @@
 
     move-result v3
 
-    if-eqz v3, :cond_5
+    if-eqz v3, :cond_7
 
     invoke-virtual {v2}, Ljava/util/Optional;->get()Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, LV3/d1;
+    check-cast v2, LX3/d1;
 
-    invoke-interface {v2, p1}, LV3/d1;->Ae(I)Z
+    invoke-interface {v2, p1}, LX3/d1;->Ee(I)Z
 
     move-result v2
 
@@ -135,24 +135,20 @@
     :cond_4
     invoke-virtual {v1, p1}, Lcom/android/camera/module/LongExposureModule;->startMagicStarShooting(I)V
 
-    invoke-super {p0, p1}, Lv3/e;->onShutterButtonClick(I)Z
+    invoke-super {p0, p1}, Lx3/f;->onShutterButtonClick(I)Z
 
     move-result p0
 
     return p0
 
     :cond_5
-    :goto_0
-    return v0
-
-    :cond_6
-    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->nj(Lcom/android/camera/module/LongExposureModule;)Z
+    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->oj(Lcom/android/camera/module/LongExposureModule;)Z
 
     move-result p0
 
-    if-nez p0, :cond_9
+    if-nez p0, :cond_8
 
-    invoke-static {}, LV3/d1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
@@ -160,41 +156,41 @@
 
     move-result v2
 
-    if-eqz v2, :cond_8
+    if-eqz v2, :cond_7
 
     invoke-virtual {p0}, Ljava/util/Optional;->get()Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, LV3/d1;
+    check-cast p0, LX3/d1;
 
-    invoke-interface {p0, p1}, LV3/d1;->Ae(I)Z
+    invoke-interface {p0, p1}, LX3/d1;->Ee(I)Z
 
     move-result p0
 
-    if-eqz p0, :cond_7
+    if-eqz p0, :cond_6
 
-    goto :goto_1
+    goto :goto_0
 
-    :cond_7
-    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->sj(Lcom/android/camera/module/LongExposureModule;)V
+    :cond_6
+    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->tj(Lcom/android/camera/module/LongExposureModule;)V
 
     invoke-virtual {v1, p1}, Lcom/android/camera/module/LongExposureModule;->startLongExposureShooting(I)V
 
     return v3
 
-    :cond_8
-    :goto_1
+    :cond_7
+    :goto_0
     return v0
 
-    :cond_9
-    iget-object p0, v1, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    :cond_8
+    iget-object p0, v1, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {p0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object p0
 
-    invoke-virtual {p0}, LZ5/a;->j1()V
+    invoke-virtual {p0}, Lb6/a;->j1()V
 
     invoke-virtual {v1}, Lcom/android/camera/module/LongExposureModule;->stopLongExposureShootingConfig()V
 
@@ -204,11 +200,11 @@
 
     invoke-virtual {v1}, Lcom/android/camera/module/LongExposureModule;->saveLongExposureConfig()V
 
-    if-nez p0, :cond_a
+    if-nez p0, :cond_9
 
-    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->tj(Lcom/android/camera/module/LongExposureModule;)V
+    invoke-static {v1}, Lcom/android/camera/module/LongExposureModule;->uj(Lcom/android/camera/module/LongExposureModule;)V
 
-    :cond_a
+    :cond_9
     return p0
 .end method
 

@@ -59,7 +59,7 @@
 
 # virtual methods
 .method public build(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/engine/EngineKey;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZZLcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/engine/DecodeJob$Callback;)Lcom/bumptech/glide/load/engine/DecodeJob;
-    .locals 19
+    .locals 20
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -91,38 +91,6 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v2, p1
-
-    move-object/from16 v3, p2
-
-    move-object/from16 v4, p3
-
-    move-object/from16 v5, p4
-
-    move/from16 v6, p5
-
-    move/from16 v7, p6
-
-    move-object/from16 v8, p7
-
-    move-object/from16 v9, p8
-
-    move-object/from16 v10, p9
-
-    move-object/from16 v11, p10
-
-    move-object/from16 v12, p11
-
-    move/from16 v13, p12
-
-    move/from16 v14, p13
-
-    move/from16 v15, p14
-
-    move-object/from16 v16, p15
-
-    move-object/from16 v17, p16
-
     iget-object v1, v0, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;->pool:Landroidx/core/util/Pools$Pool;
 
     invoke-interface {v1}, Landroidx/core/util/Pools$Pool;->acquire()Ljava/lang/Object;
@@ -135,21 +103,51 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/bumptech/glide/load/engine/DecodeJob;
+    move-object v2, v1
 
-    move-object/from16 p1, v1
+    check-cast v2, Lcom/bumptech/glide/load/engine/DecodeJob;
 
     iget v1, v0, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;->creationOrder:I
 
-    move/from16 v18, v1
+    add-int/lit8 v3, v1, 0x1
 
-    add-int/lit8 v1, v1, 0x1
+    iput v3, v0, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;->creationOrder:I
 
-    iput v1, v0, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;->creationOrder:I
+    move-object/from16 v3, p1
 
-    move-object/from16 v1, p1
+    move-object/from16 v4, p2
 
-    invoke-virtual/range {v1 .. v18}, Lcom/bumptech/glide/load/engine/DecodeJob;->init(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/engine/EngineKey;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZZLcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/engine/DecodeJob$Callback;I)Lcom/bumptech/glide/load/engine/DecodeJob;
+    move-object/from16 v5, p3
+
+    move-object/from16 v6, p4
+
+    move/from16 v7, p5
+
+    move/from16 v8, p6
+
+    move-object/from16 v9, p7
+
+    move-object/from16 v10, p8
+
+    move-object/from16 v11, p9
+
+    move-object/from16 v12, p10
+
+    move-object/from16 v13, p11
+
+    move/from16 v14, p12
+
+    move/from16 v15, p13
+
+    move/from16 v16, p14
+
+    move-object/from16 v17, p15
+
+    move-object/from16 v18, p16
+
+    move/from16 v19, v1
+
+    invoke-virtual/range {v2 .. v19}, Lcom/bumptech/glide/load/engine/DecodeJob;->init(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/engine/EngineKey;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZZLcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/engine/DecodeJob$Callback;I)Lcom/bumptech/glide/load/engine/DecodeJob;
 
     move-result-object v0
 

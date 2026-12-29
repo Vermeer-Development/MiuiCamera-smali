@@ -15,7 +15,7 @@
 
 # virtual methods
 .method public onFirstChildMeasuredWithMargins(Lcom/google/android/material/carousel/Carousel;Landroid/view/View;)Lcom/google/android/material/carousel/KeylineState;
-    .locals 12
+    .locals 11
     .param p1    # Lcom/google/android/material/carousel/Carousel;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -54,6 +54,8 @@
 
     int-to-float p0, v0
 
+    move v10, p1
+
     goto :goto_1
 
     :cond_0
@@ -70,13 +72,13 @@
     goto :goto_0
 
     :goto_1
-    add-float v0, p1, p0
+    add-float p1, v10, p0
 
-    invoke-static {v0, p1}, Ljava/lang/Math;->min(FF)F
+    invoke-static {p1, v10}, Ljava/lang/Math;->min(FF)F
 
     move-result v8
 
-    new-instance v11, Lcom/google/android/material/carousel/Arrangement;
+    new-instance v0, Lcom/google/android/material/carousel/Arrangement;
 
     const/4 v7, 0x0
 
@@ -94,17 +96,13 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v11
-
-    move v10, p1
-
     invoke-direct/range {v0 .. v10}, Lcom/google/android/material/carousel/Arrangement;-><init>(IFFFIFIFIF)V
 
     invoke-virtual {p2}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-static {p2, p0, p1, v11}, Lcom/google/android/material/carousel/CarouselStrategyHelper;->createLeftAlignedKeylineState(Landroid/content/Context;FFLcom/google/android/material/carousel/Arrangement;)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {p1, p0, v10, v0}, Lcom/google/android/material/carousel/CarouselStrategyHelper;->createLeftAlignedKeylineState(Landroid/content/Context;FFLcom/google/android/material/carousel/Arrangement;)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object p0
 

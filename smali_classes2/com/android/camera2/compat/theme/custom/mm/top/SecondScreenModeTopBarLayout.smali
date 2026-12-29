@@ -29,15 +29,15 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
     iget v2, v2, Landroid/graphics/Rect;->left:I
 
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -45,7 +45,7 @@
 
     sub-int/2addr v3, v1
 
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
     sub-int/2addr v1, v2
 
@@ -57,7 +57,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v1
 

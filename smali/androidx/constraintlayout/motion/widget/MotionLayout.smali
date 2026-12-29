@@ -1497,7 +1497,7 @@
     const-string v3, " ALL VIEWS SHOULD HAVE ID\'s "
 
     .line 30
-    invoke-static {v4, p1, v3}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, p1, v3}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -1535,7 +1535,7 @@
     const-string v3, " NO CONSTRAINTS for "
 
     .line 35
-    invoke-static {v4, p1, v3}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, p1, v3}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -1622,7 +1622,7 @@
     if-ne v7, v3, :cond_4
 
     .line 44
-    invoke-static {v4, p1, v9, v6, v8}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p1, v9, v6, v8}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -1638,7 +1638,7 @@
     if-ne v2, v3, :cond_5
 
     .line 47
-    invoke-static {v4, p1, v9, v6, v8}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p1, v9, v6, v8}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1964,20 +1964,25 @@
 
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
 
-    move-result-wide v9
+    move-result-wide v4
 
     iget-object v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mProgressInterpolator:Landroid/view/animation/Interpolator;
 
     if-nez v1, :cond_a
 
-    goto :goto_3
+    :goto_3
+    move v3, v7
+
+    goto :goto_4
 
     :cond_a
     invoke-interface {v1, v7}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
 
     move-result v7
 
-    :goto_3
+    goto :goto_3
+
+    :goto_4
     if-ge v8, v0, :cond_c
 
     invoke-virtual {p0, v8}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
@@ -1996,16 +2001,12 @@
 
     iget-object v6, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeyCache:Landroidx/constraintlayout/core/motion/utils/KeyCache;
 
-    move v3, v7
-
-    move-wide v4, v9
-
     invoke-virtual/range {v1 .. v6}, Landroidx/constraintlayout/motion/widget/MotionController;->interpolate(Landroid/view/View;FJLandroidx/constraintlayout/core/motion/utils/KeyCache;)Z
 
     :cond_b
     add-int/lit8 v8, v8, 0x1
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_c
     iget-boolean v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mMeasureDuringTransition:Z
@@ -2338,13 +2339,10 @@
 
     if-eqz p0, :cond_3
 
-    goto :goto_2
+    return v1
 
     :cond_3
-    move v1, v0
-
-    :goto_2
-    return v1
+    return v0
 .end method
 
 .method private init(Landroid/util/AttributeSet;)V
@@ -2649,7 +2647,7 @@
 .end method
 
 .method private setupMotionViews()V
-    .locals 15
+    .locals 13
 
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
@@ -2699,30 +2697,30 @@
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    move-result v2
+    move-result v6
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result v4
+    move-result v7
 
-    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
+    iget-object v2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    invoke-virtual {v5}, Landroidx/constraintlayout/motion/widget/MotionScene;->gatPathMotionArc()I
+    invoke-virtual {v2}, Landroidx/constraintlayout/motion/widget/MotionScene;->gatPathMotionArc()I
 
-    move-result v5
+    move-result v2
 
-    const/4 v6, -0x1
+    const/4 v4, -0x1
 
-    if-eq v5, v6, :cond_2
+    if-eq v2, v4, :cond_2
 
-    move v7, v3
+    move v5, v3
 
     :goto_1
-    if-ge v7, v0, :cond_2
+    if-ge v5, v0, :cond_2
 
     iget-object v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    invoke-virtual {p0, v7}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v9
 
@@ -2734,17 +2732,17 @@
 
     if-eqz v8, :cond_1
 
-    invoke-virtual {v8, v5}, Landroidx/constraintlayout/motion/widget/MotionController;->setPathMotionArc(I)V
+    invoke-virtual {v8, v2}, Landroidx/constraintlayout/motion/widget/MotionController;->setPathMotionArc(I)V
 
     :cond_1
-    add-int/lit8 v7, v7, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto :goto_1
 
     :cond_2
-    new-instance v11, Landroid/util/SparseBooleanArray;
+    new-instance v2, Landroid/util/SparseBooleanArray;
 
-    invoke-direct {v11}, Landroid/util/SparseBooleanArray;-><init>()V
+    invoke-direct {v2}, Landroid/util/SparseBooleanArray;-><init>()V
 
     iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
@@ -2752,48 +2750,48 @@
 
     move-result v5
 
-    new-array v12, v5, [I
+    new-array v11, v5, [I
 
     move v5, v3
 
-    move v13, v5
+    move v12, v5
 
     :goto_2
     if-ge v5, v0, :cond_4
 
     invoke-virtual {p0, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v7
+    move-result-object v8
 
-    iget-object v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
+    iget-object v9, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    invoke-virtual {v8, v7}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v9, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v8
 
-    check-cast v7, Landroidx/constraintlayout/motion/widget/MotionController;
+    check-cast v8, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    invoke-virtual {v7}, Landroidx/constraintlayout/motion/widget/MotionController;->getAnimateRelativeTo()I
+    invoke-virtual {v8}, Landroidx/constraintlayout/motion/widget/MotionController;->getAnimateRelativeTo()I
+
+    move-result v9
+
+    if-eq v9, v4, :cond_3
+
+    invoke-virtual {v8}, Landroidx/constraintlayout/motion/widget/MotionController;->getAnimateRelativeTo()I
+
+    move-result v9
+
+    invoke-virtual {v2, v9, v1}, Landroid/util/SparseBooleanArray;->put(IZ)V
+
+    add-int/lit8 v9, v12, 0x1
+
+    invoke-virtual {v8}, Landroidx/constraintlayout/motion/widget/MotionController;->getAnimateRelativeTo()I
 
     move-result v8
 
-    if-eq v8, v6, :cond_3
+    aput v8, v11, v12
 
-    invoke-virtual {v7}, Landroidx/constraintlayout/motion/widget/MotionController;->getAnimateRelativeTo()I
-
-    move-result v8
-
-    invoke-virtual {v11, v8, v1}, Landroid/util/SparseBooleanArray;->put(IZ)V
-
-    add-int/lit8 v8, v13, 0x1
-
-    invoke-virtual {v7}, Landroidx/constraintlayout/motion/widget/MotionController;->getAnimateRelativeTo()I
-
-    move-result v7
-
-    aput v7, v12, v13
-
-    move v13, v8
+    move v12, v9
 
     :cond_3
     add-int/lit8 v5, v5, 0x1
@@ -2801,84 +2799,84 @@
     goto :goto_2
 
     :cond_4
-    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
+    iget-object v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
 
-    if-eqz v5, :cond_9
+    if-eqz v4, :cond_9
 
-    move v5, v3
+    move v4, v3
 
     :goto_3
-    if-ge v5, v13, :cond_6
+    if-ge v4, v12, :cond_6
 
-    iget-object v6, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
+    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    aget v7, v12, v5
+    aget v8, v11, v4
 
-    invoke-virtual {p0, v7}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p0, v8}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v7
+    move-result-object v8
 
-    invoke-virtual {v6, v7}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v5
 
-    check-cast v6, Landroidx/constraintlayout/motion/widget/MotionController;
+    check-cast v5, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    if-nez v6, :cond_5
+    if-nez v5, :cond_5
 
     goto :goto_4
 
     :cond_5
-    iget-object v7, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
+    iget-object v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    invoke-virtual {v7, v6}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+    invoke-virtual {v8, v5}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
 
     :goto_4
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_3
 
     :cond_6
-    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
+    iget-object v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
 
-    invoke-virtual {v5}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :goto_5
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_7
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v5
 
-    :goto_5
-    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+    check-cast v5, Landroidx/constraintlayout/motion/widget/MotionHelper;
 
-    move-result v6
+    iget-object v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    if-eqz v6, :cond_7
-
-    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v6
-
-    check-cast v6, Landroidx/constraintlayout/motion/widget/MotionHelper;
-
-    iget-object v7, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
-
-    invoke-virtual {v6, p0, v7}, Landroidx/constraintlayout/motion/widget/MotionHelper;->onPreSetup(Landroidx/constraintlayout/motion/widget/MotionLayout;Ljava/util/HashMap;)V
+    invoke-virtual {v5, p0, v8}, Landroidx/constraintlayout/motion/widget/MotionHelper;->onPreSetup(Landroidx/constraintlayout/motion/widget/MotionLayout;Ljava/util/HashMap;)V
 
     goto :goto_5
 
     :cond_7
-    move v14, v3
+    move v4, v3
 
     :goto_6
-    if-ge v14, v13, :cond_b
+    if-ge v4, v12, :cond_b
 
     iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    aget v6, v12, v14
+    aget v8, v11, v4
 
-    invoke-virtual {p0, v6}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p0, v8}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v6
+    move-result-object v8
 
-    invoke-virtual {v5, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -2895,32 +2893,28 @@
 
     move-result-wide v9
 
-    move v6, v2
-
-    move v7, v4
-
     invoke-virtual/range {v5 .. v10}, Landroidx/constraintlayout/motion/widget/MotionController;->setup(IIFJ)V
 
     :goto_7
-    add-int/lit8 v14, v14, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_6
 
     :cond_9
-    move v14, v3
+    move v4, v3
 
     :goto_8
-    if-ge v14, v13, :cond_b
+    if-ge v4, v12, :cond_b
 
     iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    aget v6, v12, v14
+    aget v8, v11, v4
 
-    invoke-virtual {p0, v6}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p0, v8}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v6
+    move-result-object v8
 
-    invoke-virtual {v5, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -2931,9 +2925,9 @@
     goto :goto_9
 
     :cond_a
-    iget-object v6, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
+    iget-object v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    invoke-virtual {v6, v5}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+    invoke-virtual {v8, v5}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
 
     iget v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
@@ -2941,40 +2935,36 @@
 
     move-result-wide v9
 
-    move v6, v2
-
-    move v7, v4
-
     invoke-virtual/range {v5 .. v10}, Landroidx/constraintlayout/motion/widget/MotionController;->setup(IIFJ)V
 
     :goto_9
-    add-int/lit8 v14, v14, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_8
 
     :cond_b
-    move v12, v3
+    move v4, v3
 
     :goto_a
-    if-ge v12, v0, :cond_e
+    if-ge v4, v0, :cond_e
 
-    invoke-virtual {p0, v12}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v5
 
-    iget-object v6, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
+    iget-object v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    invoke-virtual {v6, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v8, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v8
 
-    check-cast v6, Landroidx/constraintlayout/motion/widget/MotionController;
+    check-cast v8, Landroidx/constraintlayout/motion/widget/MotionController;
 
     invoke-virtual {v5}, Landroid/view/View;->getId()I
 
     move-result v5
 
-    invoke-virtual {v11, v5}, Landroid/util/SparseBooleanArray;->get(I)Z
+    invoke-virtual {v2, v5}, Landroid/util/SparseBooleanArray;->get(I)Z
 
     move-result v5
 
@@ -2983,11 +2973,13 @@
     goto :goto_b
 
     :cond_c
-    if-eqz v6, :cond_d
+    if-eqz v8, :cond_d
 
     iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    invoke-virtual {v5, v6}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+    invoke-virtual {v5, v8}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+
+    move-object v5, v8
 
     iget v8, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
@@ -2995,17 +2987,11 @@
 
     move-result-wide v9
 
-    move-object v5, v6
-
-    move v6, v2
-
-    move v7, v4
-
     invoke-virtual/range {v5 .. v10}, Landroidx/constraintlayout/motion/widget/MotionController;->setup(IIFJ)V
 
     :cond_d
     :goto_b
-    add-int/lit8 v12, v12, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_a
 
@@ -3360,7 +3346,7 @@
 
     if-lez p0, :cond_0
 
-    move v2, v3
+    return v3
 
     :cond_0
     return v2
@@ -3386,7 +3372,7 @@
 
     if-gez p0, :cond_2
 
-    move v2, v3
+    return v3
 
     :cond_2
     return v2
@@ -3422,7 +3408,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
@@ -3446,6 +3432,7 @@
 
     if-nez v2, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -3613,7 +3600,7 @@
 
     if-nez v1, :cond_2
 
-    return-void
+    goto/16 :goto_4
 
     :cond_2
     iget v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDebugPath:I
@@ -3743,7 +3730,7 @@
 
     move-result-object v4
 
-    invoke-static {v4}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
@@ -3874,6 +3861,7 @@
     goto :goto_3
 
     :cond_9
+    :goto_4
     return-void
 .end method
 
@@ -3991,7 +3979,7 @@
 .end method
 
 .method public evaluate(Z)V
-    .locals 22
+    .locals 20
 
     move-object/from16 v0, p0
 
@@ -4003,7 +3991,7 @@
 
     if-nez v1, :cond_0
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
+    invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
 
     move-result-wide v1
 
@@ -4058,7 +4046,7 @@
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
+    invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
 
     move-result-wide v8
 
@@ -4151,104 +4139,104 @@
 
     if-eqz v14, :cond_d
 
-    iget-wide v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mAnimationStartTime:J
+    move/from16 p1, v11
 
-    sub-long v4, v8, v4
+    iget-wide v11, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mAnimationStartTime:J
 
-    long-to-float v4, v4
+    sub-long v10, v8, v11
 
-    mul-float/2addr v4, v11
+    long-to-float v10, v10
 
-    invoke-interface {v3, v4}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
+    mul-float v10, v10, p1
+
+    invoke-interface {v3, v10}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
 
     move-result v3
 
-    iget-object v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
+    iget-object v10, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    iget-object v5, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mStopLogic:Landroidx/constraintlayout/motion/utils/StopLogic;
+    iget-object v11, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mStopLogic:Landroidx/constraintlayout/motion/utils/StopLogic;
 
-    const/4 v10, 0x2
+    const/4 v12, 0x2
 
-    if-ne v4, v5, :cond_9
+    if-ne v10, v11, :cond_9
 
-    invoke-virtual {v5}, Landroidx/constraintlayout/motion/utils/StopLogic;->isStopped()Z
+    invoke-virtual {v11}, Landroidx/constraintlayout/motion/utils/StopLogic;->isStopped()Z
 
-    move-result v4
+    move-result v10
 
-    if-eqz v4, :cond_8
+    if-eqz v10, :cond_8
 
-    move v4, v10
+    move v10, v12
 
     goto :goto_2
 
     :cond_8
-    move v4, v6
+    move v10, v6
 
     goto :goto_2
 
     :cond_9
-    move v4, v7
+    move v10, v7
 
     :goto_2
     iput v3, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
 
     iput-wide v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastTime:J
 
-    iget-object v5, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
+    iget-object v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    instance-of v8, v5, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
+    instance-of v9, v8, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
 
-    if-eqz v8, :cond_c
+    if-eqz v9, :cond_c
 
-    check-cast v5, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
+    check-cast v8, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
 
-    invoke-virtual {v5}, Landroidx/constraintlayout/motion/widget/MotionInterpolator;->getVelocity()F
-
-    move-result v5
-
-    iput v5, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
-
-    invoke-static {v5}, Ljava/lang/Math;->abs(F)F
+    invoke-virtual {v8}, Landroidx/constraintlayout/motion/widget/MotionInterpolator;->getVelocity()F
 
     move-result v8
 
-    iget v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
+    iput v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
 
-    mul-float/2addr v8, v9
+    invoke-static {v8}, Ljava/lang/Math;->abs(F)F
 
-    cmpg-float v8, v8, v15
+    move-result v9
 
-    if-gtz v8, :cond_a
+    iget v11, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
-    if-ne v4, v10, :cond_a
+    mul-float/2addr v9, v11
+
+    cmpg-float v9, v9, v15
+
+    if-gtz v9, :cond_a
+
+    if-ne v10, v12, :cond_a
 
     iput-boolean v7, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInTransition:Z
 
     :cond_a
-    cmpl-float v8, v5, v2
+    cmpl-float v9, v8, v2
 
-    if-lez v8, :cond_b
+    if-lez v9, :cond_b
 
-    const/high16 v8, 0x3f800000    # 1.0f
-
-    cmpl-float v9, v3, v8
+    cmpl-float v9, v3, v5
 
     if-ltz v9, :cond_b
 
-    iput v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
+    iput v5, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
 
     iput-boolean v7, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInTransition:Z
 
-    const/high16 v3, 0x3f800000    # 1.0f
+    move v3, v5
 
     :cond_b
-    cmpg-float v5, v5, v2
+    cmpg-float v8, v8, v2
 
-    if-gez v5, :cond_c
+    if-gez v8, :cond_c
 
-    cmpg-float v5, v3, v2
+    cmpg-float v8, v3, v2
 
-    if-gtz v5, :cond_c
+    if-gtz v8, :cond_c
 
     iput v2, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
 
@@ -4268,42 +4256,42 @@
 
     move-result v3
 
-    iget-object v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
+    iget-object v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    instance-of v5, v4, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
+    instance-of v9, v8, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
 
-    if-eqz v5, :cond_e
+    if-eqz v9, :cond_e
 
-    check-cast v4, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
+    check-cast v8, Landroidx/constraintlayout/motion/widget/MotionInterpolator;
 
-    invoke-virtual {v4}, Landroidx/constraintlayout/motion/widget/MotionInterpolator;->getVelocity()F
+    invoke-virtual {v8}, Landroidx/constraintlayout/motion/widget/MotionInterpolator;->getVelocity()F
 
-    move-result v4
+    move-result v8
 
-    iput v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
+    iput v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
 
     goto :goto_3
 
     :cond_e
     add-float/2addr v12, v10
 
-    invoke-interface {v4, v12}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
+    invoke-interface {v8, v12}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
 
-    move-result v4
+    move-result v8
 
-    sub-float/2addr v4, v3
+    sub-float/2addr v8, v3
 
-    mul-float/2addr v4, v1
+    mul-float/2addr v8, v1
 
-    div-float/2addr v4, v10
+    div-float/2addr v8, v10
 
-    iput v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
+    iput v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
 
     :goto_3
     move v12, v3
 
     :goto_4
-    move v4, v7
+    move v10, v7
 
     goto :goto_5
 
@@ -4328,7 +4316,7 @@
     invoke-virtual {v0, v3}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setState(Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;)V
 
     :cond_10
-    if-eq v4, v6, :cond_15
+    if-eq v10, v6, :cond_15
 
     if-lez v13, :cond_11
 
@@ -4355,11 +4343,9 @@
     iput-boolean v7, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInTransition:Z
 
     :cond_13
-    const/high16 v3, 0x3f800000    # 1.0f
+    cmpl-float v3, v12, v5
 
-    cmpl-float v4, v12, v3
-
-    if-gez v4, :cond_14
+    if-gez v3, :cond_14
 
     cmpg-float v3, v12, v2
 
@@ -4373,15 +4359,15 @@
     invoke-virtual {v0, v3}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setState(Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;)V
 
     :cond_15
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v3
 
     iput-boolean v7, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
+    invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
 
-    move-result-wide v4
+    move-result-wide v17
 
     iput v12, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mPostInterpolationPosition:F
 
@@ -4389,7 +4375,7 @@
 
     if-nez v8, :cond_16
 
-    move v8, v12
+    move/from16 v16, v12
 
     goto :goto_6
 
@@ -4398,77 +4384,73 @@
 
     move-result v8
 
+    move/from16 v16, v8
+
     :goto_6
+    iget-object v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mProgressInterpolator:Landroid/view/animation/Interpolator;
+
+    if-eqz v8, :cond_17
+
+    iget v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
+
+    div-float v9, v1, v9
+
+    add-float/2addr v9, v12
+
+    invoke-interface {v8, v9}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
+
+    move-result v8
+
+    iput v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
+
     iget-object v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mProgressInterpolator:Landroid/view/animation/Interpolator;
 
-    if-eqz v9, :cond_17
-
-    iget v10, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
-
-    div-float v10, v1, v10
-
-    add-float/2addr v10, v12
-
-    invoke-interface {v9, v10}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
+    invoke-interface {v9, v12}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
 
     move-result v9
 
-    iput v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
+    sub-float/2addr v8, v9
 
-    iget-object v10, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mProgressInterpolator:Landroid/view/animation/Interpolator;
-
-    invoke-interface {v10, v12}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
-
-    move-result v10
-
-    sub-float/2addr v9, v10
-
-    iput v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
+    iput v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mLastVelocity:F
 
     :cond_17
-    move v9, v7
+    move v8, v7
 
     :goto_7
-    if-ge v9, v3, :cond_19
+    if-ge v8, v3, :cond_19
 
-    invoke-virtual {v0, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {v0, v8}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v10
+    move-result-object v15
 
-    iget-object v11, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
+    iget-object v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    invoke-virtual {v11, v10}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v9, v15}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v11
+    move-result-object v9
 
-    move-object/from16 v16, v11
+    move-object v14, v9
 
-    check-cast v16, Landroidx/constraintlayout/motion/widget/MotionController;
+    check-cast v14, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    if-eqz v16, :cond_18
+    if-eqz v14, :cond_18
 
-    iget-boolean v11, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
+    iget-boolean v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
 
-    iget-object v15, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeyCache:Landroidx/constraintlayout/core/motion/utils/KeyCache;
+    iget-object v10, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeyCache:Landroidx/constraintlayout/core/motion/utils/KeyCache;
 
-    move-object/from16 v17, v10
+    move-object/from16 v19, v10
 
-    move/from16 v18, v8
-
-    move-wide/from16 v19, v4
-
-    move-object/from16 v21, v15
-
-    invoke-virtual/range {v16 .. v21}, Landroidx/constraintlayout/motion/widget/MotionController;->interpolate(Landroid/view/View;FJLandroidx/constraintlayout/core/motion/utils/KeyCache;)Z
+    invoke-virtual/range {v14 .. v19}, Landroidx/constraintlayout/motion/widget/MotionController;->interpolate(Landroid/view/View;FJLandroidx/constraintlayout/core/motion/utils/KeyCache;)Z
 
     move-result v10
 
-    or-int/2addr v10, v11
+    or-int/2addr v9, v10
 
-    iput-boolean v10, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
+    iput-boolean v9, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
 
     :cond_18
-    add-int/lit8 v9, v9, 0x1
+    add-int/lit8 v8, v8, 0x1
 
     goto :goto_7
 
@@ -4501,33 +4483,33 @@
     move v3, v7
 
     :goto_8
-    iget-boolean v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
+    iget-boolean v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
 
-    if-nez v4, :cond_1d
+    if-nez v8, :cond_1d
 
-    iget-boolean v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInTransition:Z
+    iget-boolean v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInTransition:Z
 
-    if-nez v4, :cond_1d
+    if-nez v8, :cond_1d
 
     if-eqz v3, :cond_1d
 
-    sget-object v4, Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;->FINISHED:Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;
+    sget-object v8, Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;->FINISHED:Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;
 
-    invoke-virtual {v0, v4}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setState(Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;)V
+    invoke-virtual {v0, v8}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setState(Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;)V
 
     :cond_1d
-    iget-boolean v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mMeasureDuringTransition:Z
+    iget-boolean v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mMeasureDuringTransition:Z
 
-    if-eqz v4, :cond_1e
+    if-eqz v8, :cond_1e
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->requestLayout()V
+    invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->requestLayout()V
 
     :cond_1e
-    iget-boolean v4, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
+    iget-boolean v8, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
 
     xor-int/2addr v3, v6
 
-    or-int/2addr v3, v4
+    or-int/2addr v3, v8
 
     iput-boolean v3, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mKeepAnimating:Z
 
@@ -4536,8 +4518,6 @@
     if-gtz v3, :cond_1f
 
     iget v3, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mBeginState:I
-
-    const/4 v4, -0x1
 
     if-eq v3, v4, :cond_1f
 
@@ -4606,11 +4586,9 @@
     :cond_21
     if-lez v13, :cond_22
 
-    const/high16 v3, 0x3f800000    # 1.0f
+    cmpl-float v3, v12, v5
 
-    cmpl-float v4, v12, v3
-
-    if-eqz v4, :cond_23
+    if-eqz v3, :cond_23
 
     :cond_22
     cmpg-float v3, v1, v2
@@ -4630,7 +4608,7 @@
 
     :cond_24
     :goto_9
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     :cond_25
     :goto_a
@@ -4644,11 +4622,9 @@
 
     if-lez v13, :cond_26
 
-    const/high16 v3, 0x3f800000    # 1.0f
+    cmpl-float v3, v12, v5
 
-    cmpl-float v4, v12, v3
-
-    if-eqz v4, :cond_27
+    if-eqz v3, :cond_27
 
     :cond_26
     cmpg-float v1, v1, v2
@@ -4660,14 +4636,12 @@
     if-nez v1, :cond_28
 
     :cond_27
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->onNewStateAttachHandlers()V
+    invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->onNewStateAttachHandlers()V
 
     :cond_28
     iget v1, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
 
-    const/high16 v3, 0x3f800000    # 1.0f
-
-    cmpl-float v3, v1, v3
+    cmpl-float v3, v1, v5
 
     if-ltz v3, :cond_2a
 
@@ -4725,7 +4699,7 @@
 
     if-nez v1, :cond_2d
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->requestLayout()V
+    invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->requestLayout()V
 
     :cond_2d
     iget v1, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
@@ -4775,7 +4749,7 @@
 
     iget-object v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionCompleted:Ljava/util/ArrayList;
 
-    invoke-static {v1, v0}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v1, v0}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -4913,14 +4887,14 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->lastY:F
 
-    goto :goto_1
+    return-void
 
     :cond_0
     if-nez v1, :cond_1
 
     const-string p0, ""
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4956,7 +4930,6 @@
 
     invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_1
     return-void
 .end method
 
@@ -5336,7 +5309,13 @@
     goto :goto_1
 
     :cond_2
-    invoke-virtual {v1, v2, p2, p3, p4}, Landroidx/constraintlayout/motion/widget/MotionController;->getDpDt(FFF[F)V
+    move v5, p2
+
+    move v6, p3
+
+    move-object v7, p4
+
+    invoke-virtual {v1, v2, v5, v6, v7}, Landroidx/constraintlayout/motion/widget/MotionController;->getDpDt(FFF[F)V
 
     :goto_1
     const/4 p0, 0x2
@@ -5345,19 +5324,19 @@
 
     const/4 p0, 0x0
 
-    aget p1, p4, p0
+    aget p1, v7, p0
 
     mul-float/2addr p1, v0
 
-    aput p1, p4, p0
+    aput p1, v7, p0
 
     const/4 p0, 0x1
 
-    aget p1, p4, p0
+    aget p1, v7, p0
 
     mul-float/2addr p1, v0
 
-    aput p1, p4, p0
+    aput p1, v7, p0
 
     :cond_3
     return-void
@@ -5436,7 +5415,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setProgress(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mEndState:I
@@ -5447,12 +5426,11 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setProgress(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p0, p1, p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setTransition(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -5463,7 +5441,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_8
+    if-eqz p1, :cond_9
 
     :try_start_0
     new-instance v2, Landroidx/constraintlayout/motion/widget/MotionScene;
@@ -5519,7 +5497,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_8
 
     :try_start_1
     invoke-virtual {p0}, Landroid/view/View;->getDisplay()Landroid/view/Display;
@@ -5611,21 +5589,21 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_5
+    return-void
 
     :cond_5
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionLayout$StateCache;->apply()V
 
-    goto :goto_5
+    return-void
 
     :cond_6
     iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_7
 
     iget-object p1, p1, Landroidx/constraintlayout/motion/widget/MotionScene;->mCurrentTransition:Landroidx/constraintlayout/motion/widget/MotionScene$Transition;
 
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_7
 
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionScene$Transition;->getAutoTransition()I
 
@@ -5633,7 +5611,7 @@
 
     const/4 v1, 0x4
 
-    if-ne p1, v1, :cond_9
+    if-ne p1, v1, :cond_7
 
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToEnd()V
 
@@ -5647,7 +5625,8 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_5
+    :cond_7
+    return-void
 
     :goto_3
     :try_start_2
@@ -5657,12 +5636,12 @@
 
     throw p1
 
-    :cond_7
+    :cond_8
     iput-object v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_5
+    return-void
 
     :goto_4
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -5671,11 +5650,9 @@
 
     throw p1
 
-    :cond_8
+    :cond_9
     iput-object v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    :cond_9
-    :goto_5
     return-void
 .end method
 
@@ -5796,12 +5773,12 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_4
     invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout$StateCache;->apply()V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     iget-object v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
@@ -5831,7 +5808,6 @@
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setState(Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState;)V
 
     :cond_6
-    :goto_1
     return-void
 .end method
 
@@ -6047,7 +6023,9 @@
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_0
 
@@ -6367,7 +6345,7 @@
 
     if-nez p5, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     iget-object v0, p5, Landroidx/constraintlayout/motion/widget/MotionScene;->mCurrentTransition:Landroidx/constraintlayout/motion/widget/MotionScene$Transition;
@@ -6409,7 +6387,7 @@
 
     if-eq v3, v1, :cond_2
 
-    return-void
+    goto/16 :goto_0
 
     :cond_2
     invoke-virtual {p5}, Landroidx/constraintlayout/motion/widget/MotionScene;->getMoveWhenScrollAtTop()Z
@@ -6456,7 +6434,7 @@
 
     if-eqz v1, :cond_5
 
-    return-void
+    goto :goto_0
 
     :cond_5
     invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionScene$Transition;->getTouchResponse()Landroidx/constraintlayout/motion/widget/TouchResponse;
@@ -6669,7 +6647,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
@@ -6709,6 +6687,7 @@
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionScene;->setupTouch()V
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -7105,7 +7084,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v1, 0x2
@@ -7140,6 +7119,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 
     :cond_2
@@ -7306,7 +7286,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToState(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScheduledTransitionTo:[I
@@ -7350,7 +7330,6 @@
 
     aput p1, v0, v1
 
-    :goto_1
     return-void
 .end method
 
@@ -7733,7 +7712,7 @@
     :cond_2
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->animateTo(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     cmpl-float p2, p1, v0
@@ -7757,7 +7736,6 @@
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->animateTo(F)V
 
     :cond_5
-    :goto_0
     return-void
 .end method
 
@@ -7844,7 +7822,7 @@
     .line 15
     invoke-virtual {v0, p1, p0, p2}, Landroidx/constraintlayout/widget/ConstraintLayoutStates;->updateConstraints(IFF)V
 
-    goto :goto_0
+    return-void
 
     .line 16
     :cond_0
@@ -7860,7 +7838,6 @@
     invoke-virtual {p1, p0}, Landroidx/constraintlayout/widget/ConstraintSet;->applyTo(Landroidx/constraintlayout/widget/ConstraintLayout;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -7878,7 +7855,7 @@
 
     if-ne v1, v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 2
     :cond_0
@@ -7927,7 +7904,7 @@
     .line 7
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->fireTransitionCompleted()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     if-ne p1, v2, :cond_4
@@ -8170,14 +8147,13 @@
     .line 36
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToStart()V
 
-    goto :goto_3
+    return-void
 
     .line 37
     :cond_7
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setProgress(F)V
 
     :cond_8
-    :goto_3
     return-void
 .end method
 
@@ -8538,7 +8514,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
@@ -8547,6 +8523,7 @@
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -8586,27 +8563,32 @@
 
     const/4 v4, 0x2
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_2
 
-    if-eq p1, v0, :cond_5
+    if-eq p1, v0, :cond_2
 
-    if-eq p1, v4, :cond_5
+    if-eq p1, v4, :cond_2
 
     const/4 v5, 0x4
 
-    if-eq p1, v5, :cond_4
+    if-eq p1, v5, :cond_5
 
     const/4 v5, 0x5
 
-    if-eq p1, v5, :cond_2
+    if-eq p1, v5, :cond_3
 
-    if-eq p1, v3, :cond_5
+    if-eq p1, v3, :cond_2
 
-    if-eq p1, v2, :cond_5
+    if-eq p1, v2, :cond_2
 
-    goto/16 :goto_3
+    goto/16 :goto_7
 
     :cond_2
+    move v5, p3
+
+    goto :goto_1
+
+    :cond_3
     iget p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
 
     iget-object v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
@@ -8619,7 +8601,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_4
 
     iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecelerateLogic:Landroidx/constraintlayout/motion/widget/MotionLayout$DecelerateInterpolator;
 
@@ -8637,9 +8619,9 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    goto/16 :goto_3
+    goto/16 :goto_7
 
-    :cond_3
+    :cond_4
     iget-object v2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mStopLogic:Landroidx/constraintlayout/motion/utils/StopLogic;
 
     iget v3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
@@ -8676,50 +8658,60 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    goto/16 :goto_3
+    goto/16 :goto_7
 
-    :cond_4
+    :cond_5
+    move v5, p3
+
     iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecelerateLogic:Landroidx/constraintlayout/motion/widget/MotionLayout$DecelerateInterpolator;
 
     iget p2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
 
-    iget-object v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
+    iget-object p3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionScene;->getMaxAcceleration()F
+    invoke-virtual {p3}, Landroidx/constraintlayout/motion/widget/MotionScene;->getMaxAcceleration()F
 
-    move-result v0
+    move-result p3
 
-    invoke-virtual {p1, p3, p2, v0}, Landroidx/constraintlayout/motion/widget/MotionLayout$DecelerateInterpolator;->config(FFF)V
+    invoke-virtual {p1, v5, p2, p3}, Landroidx/constraintlayout/motion/widget/MotionLayout$DecelerateInterpolator;->config(FFF)V
 
     iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecelerateLogic:Landroidx/constraintlayout/motion/widget/MotionLayout$DecelerateInterpolator;
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    goto :goto_3
+    goto :goto_7
 
-    :cond_5
-    if-eq p1, v0, :cond_8
+    :goto_1
+    if-eq p1, v0, :cond_9
 
     if-ne p1, v2, :cond_6
 
-    goto :goto_0
+    goto :goto_4
 
     :cond_6
-    if-eq p1, v4, :cond_7
+    if-eq p1, v4, :cond_8
 
-    if-ne p1, v3, :cond_9
+    if-ne p1, v3, :cond_7
+
+    goto :goto_3
 
     :cond_7
-    const/high16 p2, 0x3f800000    # 1.0f
+    :goto_2
+    move v2, p2
 
-    goto :goto_1
+    goto :goto_5
 
     :cond_8
-    :goto_0
-    move p2, v1
+    :goto_3
+    const/high16 p2, 0x3f800000    # 1.0f
+
+    goto :goto_2
 
     :cond_9
-    :goto_1
+    :goto_4
+    move v2, v1
+
+    :goto_5
     iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionScene;->getAutoCompleteMode()I
@@ -8738,23 +8730,25 @@
 
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionScene;->getMaxAcceleration()F
 
-    move-result v5
+    move-result p1
 
-    iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
+    iget-object p2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionScene;->getMaxVelocity()F
+    invoke-virtual {p2}, Landroidx/constraintlayout/motion/widget/MotionScene;->getMaxVelocity()F
 
     move-result v6
 
-    move v2, p2
+    move v3, v5
 
-    move v3, p3
+    move v5, p1
 
     invoke-virtual/range {v0 .. v6}, Landroidx/constraintlayout/motion/utils/StopLogic;->config(FFFFFF)V
 
-    goto :goto_2
+    goto :goto_6
 
     :cond_a
+    move v3, v5
+
     iget-object v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mStopLogic:Landroidx/constraintlayout/motion/utils/StopLogic;
 
     iget v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
@@ -8789,16 +8783,12 @@
 
     move-result v8
 
-    move v2, p2
-
-    move v3, p3
-
     invoke-virtual/range {v0 .. v8}, Landroidx/constraintlayout/motion/utils/StopLogic;->springConfig(FFFFFFFI)V
 
-    :goto_2
+    :goto_6
     iget p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
 
-    iput p2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionGoalPosition:F
+    iput v2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionGoalPosition:F
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
 
@@ -8806,7 +8796,7 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    :goto_3
+    :goto_7
     const/4 p1, 0x0
 
     iput-boolean p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionInstantly:Z
@@ -8829,7 +8819,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionLastPosition:F
@@ -8838,6 +8828,7 @@
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -8909,11 +8900,11 @@
 
     invoke-virtual/range {v2 .. v10}, Landroidx/constraintlayout/motion/utils/StopLogic;->springConfig(FFFFFFFI)V
 
-    iget p2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
+    iget p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
 
-    iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionGoalPosition:F
+    iput v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionGoalPosition:F
 
-    iput p2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
+    iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
 
     iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mStopLogic:Landroidx/constraintlayout/motion/utils/StopLogic;
 
@@ -9098,7 +9089,7 @@
 
     if-ne p2, p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     .line 15
     :cond_1
@@ -9108,12 +9099,12 @@
 
     const/4 v2, 0x0
 
-    if-ne p3, p1, :cond_3
+    if-ne p3, p1, :cond_2
 
     .line 16
     invoke-virtual {p0, v2}, Landroidx/constraintlayout/motion/widget/MotionLayout;->animateTo(F)V
 
-    if-lez p4, :cond_2
+    if-lez p4, :cond_4
 
     int-to-float p1, p4
 
@@ -9122,16 +9113,15 @@
     .line 17
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
-    :cond_2
     return-void
 
     .line 18
-    :cond_3
+    :cond_2
     iget p3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mEndState:I
 
     const/high16 v3, 0x3f800000    # 1.0f
 
-    if-ne p3, p1, :cond_5
+    if-ne p3, p1, :cond_3
 
     .line 19
     invoke-virtual {p0, v3}, Landroidx/constraintlayout/motion/widget/MotionLayout;->animateTo(F)V
@@ -9145,14 +9135,13 @@
     .line 20
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
-    :cond_4
     return-void
 
     .line 21
-    :cond_5
+    :cond_3
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mEndState:I
 
-    if-eq p2, v1, :cond_7
+    if-eq p2, v1, :cond_5
 
     .line 22
     invoke-virtual {p0, p2, p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setTransition(II)V
@@ -9166,7 +9155,7 @@
     .line 25
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToEnd()V
 
-    if-lez p4, :cond_6
+    if-lez p4, :cond_4
 
     int-to-float p1, p4
 
@@ -9175,10 +9164,11 @@
     .line 26
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
-    :cond_6
+    :cond_4
+    :goto_0
     return-void
 
-    :cond_7
+    :cond_5
     const/4 p2, 0x0
 
     .line 27
@@ -9215,7 +9205,7 @@
     .line 34
     iput-object p3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mInterpolator:Landroid/view/animation/Interpolator;
 
-    if-ne p4, v1, :cond_8
+    if-ne p4, v1, :cond_6
 
     .line 35
     iget-object v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
@@ -9231,7 +9221,7 @@
     iput v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
     .line 36
-    :cond_8
+    :cond_6
     iput v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mBeginState:I
 
     .line 37
@@ -9246,7 +9236,7 @@
 
     invoke-direct {v1}, Landroid/util/SparseArray;-><init>()V
 
-    if-nez p4, :cond_9
+    if-nez p4, :cond_7
 
     .line 39
     iget-object p4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
@@ -9261,10 +9251,10 @@
 
     iput p4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
-    goto :goto_0
+    goto :goto_1
 
-    :cond_9
-    if-lez p4, :cond_a
+    :cond_7
+    if-lez p4, :cond_8
 
     int-to-float p4, p4
 
@@ -9274,8 +9264,8 @@
     iput p4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
     .line 41
-    :cond_a
-    :goto_0
+    :cond_8
+    :goto_1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result p4
@@ -9287,8 +9277,8 @@
 
     move v0, p2
 
-    :goto_1
-    if-ge v0, p4, :cond_b
+    :goto_2
+    if-ge v0, p4, :cond_9
 
     .line 43
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
@@ -9322,9 +9312,9 @@
 
     add-int/lit8 v0, v0, 0x1
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_b
+    :cond_9
     const/4 v0, 0x1
 
     .line 47
@@ -9357,149 +9347,149 @@
     .line 52
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    move-result p1
+    move-result v5
 
     .line 53
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result p3
+    move-result v6
 
     .line 54
-    iget-object v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
+    iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
 
-    if-eqz v1, :cond_10
+    if-eqz p1, :cond_e
 
-    move v1, p2
-
-    :goto_2
-    if-ge v1, p4, :cond_d
-
-    .line 55
-    iget-object v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
-
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Landroidx/constraintlayout/motion/widget/MotionController;
-
-    if-nez v4, :cond_c
-
-    goto :goto_3
-
-    .line 56
-    :cond_c
-    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
-
-    invoke-virtual {v5, v4}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+    move p1, p2
 
     :goto_3
-    add-int/lit8 v1, v1, 0x1
+    if-ge p1, p4, :cond_b
 
-    goto :goto_2
+    .line 55
+    iget-object p3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    .line 57
-    :cond_d
-    iget-object v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
-
-    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v1
 
-    :goto_4
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-virtual {p3, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result v4
+    move-result-object p3
 
-    if-eqz v4, :cond_e
+    check-cast p3, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Landroidx/constraintlayout/motion/widget/MotionHelper;
-
-    .line 58
-    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
-
-    invoke-virtual {v4, p0, v5}, Landroidx/constraintlayout/motion/widget/MotionHelper;->onPreSetup(Landroidx/constraintlayout/motion/widget/MotionLayout;Ljava/util/HashMap;)V
+    if-nez p3, :cond_a
 
     goto :goto_4
 
-    :cond_e
-    move v1, p2
+    .line 56
+    :cond_a
+    iget-object v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
+
+    invoke-virtual {v1, p3}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+
+    :goto_4
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_3
+
+    .line 57
+    :cond_b
+    iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mDecoratorsHelpers:Ljava/util/ArrayList;
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
 
     :goto_5
-    if-ge v1, p4, :cond_12
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p3
+
+    if-eqz p3, :cond_c
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p3
+
+    check-cast p3, Landroidx/constraintlayout/motion/widget/MotionHelper;
+
+    .line 58
+    iget-object v1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
+
+    invoke-virtual {p3, p0, v1}, Landroidx/constraintlayout/motion/widget/MotionHelper;->onPreSetup(Landroidx/constraintlayout/motion/widget/MotionLayout;Ljava/util/HashMap;)V
+
+    goto :goto_5
+
+    :cond_c
+    move p1, p2
+
+    :goto_6
+    if-ge p1, p4, :cond_10
 
     .line 59
-    iget-object v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
+    iget-object p3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v5
+    move-result-object v1
 
-    invoke-virtual {v4, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object p3
+
+    move-object v4, p3
 
     check-cast v4, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    if-nez v4, :cond_f
+    if-nez v4, :cond_d
 
-    goto :goto_6
+    goto :goto_7
 
     .line 60
-    :cond_f
+    :cond_d
     iget v7, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
 
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getNanoTime()J
 
     move-result-wide v8
 
-    move v5, p1
-
-    move v6, p3
-
     invoke-virtual/range {v4 .. v9}, Landroidx/constraintlayout/motion/widget/MotionController;->setup(IIFJ)V
 
-    :goto_6
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_5
-
-    :cond_10
-    move v1, p2
-
     :goto_7
-    if-ge v1, p4, :cond_12
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_6
+
+    :cond_e
+    move p1, p2
+
+    :goto_8
+    if-ge p1, p4, :cond_10
 
     .line 61
-    iget-object v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
+    iget-object p3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
 
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v5
+    move-result-object v1
 
-    invoke-virtual {v4, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object p3
+
+    move-object v4, p3
 
     check-cast v4, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    if-nez v4, :cond_11
+    if-nez v4, :cond_f
 
-    goto :goto_8
+    goto :goto_9
 
     .line 62
-    :cond_11
-    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
+    :cond_f
+    iget-object p3, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
-    invoke-virtual {v5, v4}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+    invoke-virtual {p3, v4}, Landroidx/constraintlayout/motion/widget/MotionScene;->getKeyFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
 
     .line 63
     iget v7, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionDuration:F
@@ -9508,19 +9498,15 @@
 
     move-result-wide v8
 
-    move v5, p1
-
-    move v6, p3
-
     invoke-virtual/range {v4 .. v9}, Landroidx/constraintlayout/motion/widget/MotionController;->setup(IIFJ)V
 
-    :goto_8
-    add-int/lit8 v1, v1, 0x1
+    :goto_9
+    add-int/lit8 p1, p1, 0x1
 
-    goto :goto_7
+    goto :goto_8
 
     .line 64
-    :cond_12
+    :cond_10
     iget-object p1, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mScene:Landroidx/constraintlayout/motion/widget/MotionScene;
 
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionScene;->getStaggered()F
@@ -9529,7 +9515,7 @@
 
     cmpl-float p3, p1, v2
 
-    if-eqz p3, :cond_14
+    if-eqz p3, :cond_12
 
     const p3, 0x7f7fffff    # Float.MAX_VALUE
 
@@ -9537,8 +9523,8 @@
 
     move v4, p2
 
-    :goto_9
-    if-ge v4, p4, :cond_13
+    :goto_a
+    if-ge v4, p4, :cond_11
 
     .line 65
     iget-object v5, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
@@ -9577,11 +9563,11 @@
 
     add-int/lit8 v4, v4, 0x1
 
-    goto :goto_9
+    goto :goto_a
 
-    :cond_13
-    :goto_a
-    if-ge p2, p4, :cond_14
+    :cond_11
+    :goto_b
+    if-ge p2, p4, :cond_12
 
     .line 70
     iget-object v4, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mFrameArrayList:Ljava/util/HashMap;
@@ -9630,10 +9616,10 @@
 
     add-int/lit8 p2, p2, 0x1
 
-    goto :goto_a
+    goto :goto_b
 
     .line 75
-    :cond_14
+    :cond_12
     iput v2, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mTransitionPosition:F
 
     .line 76
@@ -9714,7 +9700,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v0, p0, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
@@ -9748,6 +9734,7 @@
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToEnd()V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -9760,7 +9747,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/constraintlayout/motion/widget/MotionScene;->viewTransition(I[Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p0, "MotionLayout"
@@ -9769,6 +9756,5 @@
 
     invoke-static {p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method

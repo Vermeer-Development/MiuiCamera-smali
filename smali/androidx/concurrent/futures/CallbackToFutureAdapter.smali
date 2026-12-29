@@ -71,7 +71,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object v1
 
     :catch_0
     move-exception p0
@@ -79,6 +79,5 @@
     invoke-virtual {v1, p0}, Landroidx/concurrent/futures/CallbackToFutureAdapter$SafeFuture;->setException(Ljava/lang/Throwable;)Z
 
     :cond_0
-    :goto_0
     return-object v1
 .end method

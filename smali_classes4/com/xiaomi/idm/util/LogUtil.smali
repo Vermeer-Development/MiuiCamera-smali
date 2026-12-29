@@ -125,14 +125,13 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p0, p1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

@@ -13,211 +13,215 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 35
+    .locals 34
 
     const/16 v0, 0x1e
 
+    new-array v1, v0, [I
+
+    fill-array-data v1, :array_0
+
     new-array v2, v0, [I
 
-    move-object v1, v2
-
-    fill-array-data v2, :array_0
+    fill-array-data v2, :array_1
 
     new-array v3, v0, [I
 
-    move-object v2, v3
-
-    fill-array-data v3, :array_1
+    fill-array-data v3, :array_2
 
     new-array v4, v0, [I
 
-    move-object v3, v4
-
-    fill-array-data v4, :array_2
+    fill-array-data v4, :array_3
 
     new-array v5, v0, [I
 
-    move-object v4, v5
-
-    fill-array-data v5, :array_3
+    fill-array-data v5, :array_4
 
     new-array v6, v0, [I
 
-    move-object v5, v6
-
-    fill-array-data v6, :array_4
+    fill-array-data v6, :array_5
 
     new-array v7, v0, [I
 
-    move-object v6, v7
-
-    fill-array-data v7, :array_5
+    fill-array-data v7, :array_6
 
     new-array v8, v0, [I
 
-    move-object v7, v8
-
-    fill-array-data v8, :array_6
+    fill-array-data v8, :array_7
 
     new-array v9, v0, [I
 
-    move-object v8, v9
-
-    fill-array-data v9, :array_7
+    fill-array-data v9, :array_8
 
     new-array v10, v0, [I
 
-    move-object v9, v10
-
-    fill-array-data v10, :array_8
+    fill-array-data v10, :array_9
 
     new-array v11, v0, [I
 
-    move-object v10, v11
-
-    fill-array-data v11, :array_9
+    fill-array-data v11, :array_a
 
     new-array v12, v0, [I
 
-    move-object v11, v12
-
-    fill-array-data v12, :array_a
+    fill-array-data v12, :array_b
 
     new-array v13, v0, [I
 
-    move-object v12, v13
-
-    fill-array-data v13, :array_b
+    fill-array-data v13, :array_c
 
     new-array v14, v0, [I
 
-    move-object v13, v14
-
-    fill-array-data v14, :array_c
+    fill-array-data v14, :array_d
 
     new-array v15, v0, [I
 
-    move-object v14, v15
-
-    fill-array-data v15, :array_d
-
-    new-array v15, v0, [I
-
-    move-object/from16 v16, v15
-
-    fill-array-data v16, :array_e
-
-    move-object/from16 v34, v1
-
-    new-array v1, v0, [I
+    fill-array-data v15, :array_e
 
     move-object/from16 v16, v1
 
-    fill-array-data v1, :array_f
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_f
 
     move-object/from16 v17, v1
 
-    fill-array-data v1, :array_10
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_10
 
     move-object/from16 v18, v1
 
-    fill-array-data v1, :array_11
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_11
 
     move-object/from16 v19, v1
 
-    fill-array-data v1, :array_12
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_12
 
     move-object/from16 v20, v1
 
-    fill-array-data v1, :array_13
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_13
 
     move-object/from16 v21, v1
 
-    fill-array-data v1, :array_14
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_14
 
     move-object/from16 v22, v1
 
-    fill-array-data v1, :array_15
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_15
 
     move-object/from16 v23, v1
 
-    fill-array-data v1, :array_16
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_16
 
     move-object/from16 v24, v1
 
-    fill-array-data v1, :array_17
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_17
 
     move-object/from16 v25, v1
 
-    fill-array-data v1, :array_18
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_18
 
     move-object/from16 v26, v1
 
-    fill-array-data v1, :array_19
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_19
 
     move-object/from16 v27, v1
 
-    fill-array-data v1, :array_1a
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1a
 
     move-object/from16 v28, v1
 
-    fill-array-data v1, :array_1b
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1b
 
     move-object/from16 v29, v1
 
-    fill-array-data v1, :array_1c
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1c
 
     move-object/from16 v30, v1
 
-    fill-array-data v1, :array_1d
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1d
 
     move-object/from16 v31, v1
 
-    fill-array-data v1, :array_1e
-
     new-array v1, v0, [I
 
+    fill-array-data v1, :array_1e
+
     move-object/from16 v32, v1
+
+    new-array v1, v0, [I
 
     fill-array-data v1, :array_1f
 
     new-array v0, v0, [I
 
-    move-object/from16 v33, v0
-
     fill-array-data v0, :array_20
 
-    move-object/from16 v1, v34
+    move-object/from16 v33, v32
+
+    move-object/from16 v32, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v17
+
+    move-object/from16 v17, v18
+
+    move-object/from16 v18, v19
+
+    move-object/from16 v19, v20
+
+    move-object/from16 v20, v21
+
+    move-object/from16 v21, v22
+
+    move-object/from16 v22, v23
+
+    move-object/from16 v23, v24
+
+    move-object/from16 v24, v25
+
+    move-object/from16 v25, v26
+
+    move-object/from16 v26, v27
+
+    move-object/from16 v27, v28
+
+    move-object/from16 v28, v29
+
+    move-object/from16 v29, v30
+
+    move-object/from16 v30, v31
+
+    move-object/from16 v31, v33
+
+    move-object/from16 v33, v0
 
     filled-new-array/range {v1 .. v33}, [[I
 

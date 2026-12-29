@@ -118,7 +118,7 @@
 
     invoke-direct {v0, p0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
-    const-string/jumbo p0, "rolloutsState"
+    const-string p0, "rolloutsState"
 
     invoke-virtual {v0, p0}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
@@ -297,7 +297,7 @@
     goto :goto_0
 
     :cond_0
-    const-string/jumbo p0, "rolloutsState"
+    const-string p0, "rolloutsState"
 
     invoke-virtual {v0, p0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -439,7 +439,9 @@
 
     invoke-virtual {p0, p1, v1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v1
@@ -486,7 +488,7 @@
 
     iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/metadata/MetaDataStore;->fileStore:Lcom/google/firebase/crashlytics/internal/persistence/FileStore;
 
-    const-string/jumbo v0, "rollouts-state"
+    const-string v0, "rollouts-state"
 
     invoke-virtual {p0, p1, v0}, Lcom/google/firebase/crashlytics/internal/persistence/FileStore;->getSessionFile(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
 
@@ -661,9 +663,7 @@
     invoke-static {p2, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
     .line 10
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     return-object p0
 
@@ -680,7 +680,7 @@
     const-string p2, "The file has a length of zero for session: "
 
     .line 14
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -688,9 +688,7 @@
     invoke-static {p0, p1}, Lcom/google/firebase/crashlytics/internal/metadata/MetaDataStore;->safeDeleteCorruptFile(Ljava/io/File;Ljava/lang/String;)V
 
     .line 16
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     return-object p0
 .end method
@@ -821,9 +819,7 @@
 
     invoke-static {v2, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -836,15 +832,13 @@
     :goto_2
     const-string v0, "The file has a length of zero for session: "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
     invoke-static {p0, p1}, Lcom/google/firebase/crashlytics/internal/metadata/MetaDataStore;->safeDeleteCorruptFile(Ljava/io/File;Ljava/lang/String;)V
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -1087,27 +1081,26 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 7
-    :goto_1
     invoke-static {p3, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    goto :goto_3
+    return-void
 
     :catchall_0
     move-exception p0
 
     move-object p1, p3
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_0
     move-exception p1
 
-    goto :goto_2
+    goto :goto_1
 
     :catchall_1
     move-exception p0
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_1
     move-exception p2
@@ -1117,7 +1110,7 @@
     move-object p1, p2
 
     .line 8
-    :goto_2
+    :goto_1
     :try_start_2
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
@@ -1132,13 +1125,12 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    goto :goto_1
+    .line 10
+    invoke-static {p3, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    :goto_3
     return-void
 
-    .line 10
-    :goto_4
+    :goto_2
     invoke-static {p1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
     .line 11
@@ -1171,7 +1163,7 @@
 
     const-string p2, "Rollout state is empty for session: "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1212,27 +1204,26 @@
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    :goto_0
     invoke-static {v1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    goto :goto_2
+    return-void
 
     :catchall_0
     move-exception p0
 
     move-object p1, v1
 
-    goto :goto_3
+    goto :goto_1
 
     :catch_0
     move-exception p1
 
-    goto :goto_1
+    goto :goto_0
 
     :catchall_1
     move-exception p0
 
-    goto :goto_3
+    goto :goto_1
 
     :catch_1
     move-exception p2
@@ -1241,7 +1232,7 @@
 
     move-object p1, p2
 
-    :goto_1
+    :goto_0
     :try_start_2
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
@@ -1255,12 +1246,11 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    goto :goto_0
+    invoke-static {v1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 
-    :goto_3
+    :goto_1
     invoke-static {p1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
     throw p0
@@ -1309,14 +1299,14 @@
 
     invoke-static {v1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
 
     move-object p1, v1
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_0
     move-exception p0
@@ -1328,7 +1318,7 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_1
     move-exception p0
@@ -1347,10 +1337,9 @@
 
     invoke-static {p1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    :goto_1
     return-void
 
-    :goto_2
+    :goto_1
     invoke-static {p1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
     throw p0

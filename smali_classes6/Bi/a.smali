@@ -3,225 +3,220 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static a:Ljava/util/Locale;
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LBi/a$a;,
+        LBi/a$c;,
+        LBi/a$e;,
+        LBi/a$d;,
+        LBi/a$b;
+    }
+.end annotation
 
-.field public static b:C
+
+# static fields
+.field public static final f:Z
+
+.field public static final g:Ljava/lang/ThreadLocal;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ThreadLocal<",
+            "LBi/a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:Landroid/util/ArrayMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/util/ArrayMap<",
+            "LBi/a$b;",
+            "Ljava/lang/Long;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final b:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "LBi/a$b;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final c:LBi/a$a;
+
+.field public d:LBi/a$c;
+
+.field public e:Z
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 4
 
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+    const-string v0, "ro.display.mimotion"
+
+    sget-object v1, LBi/f;->b:Ljava/lang/reflect/Method;
+
+    const-string v2, "false"
+
+    if-eqz v1, :cond_0
+
+    :try_start_0
+    filled-new-array {v0, v2}, [Ljava/lang/Object;
 
     move-result-object v0
 
-    sput-object v0, LBi/a;->a:Ljava/util/Locale;
+    const/4 v3, 0x0
 
-    new-instance v0, Ljava/text/DecimalFormatSymbols;
+    invoke-virtual {v1, v3, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget-object v1, LBi/a;->a:Ljava/util/Locale;
+    move-result-object v0
 
-    invoke-direct {v0, v1}, Ljava/text/DecimalFormatSymbols;-><init>(Ljava/util/Locale;)V
+    check-cast v0, Ljava/lang/String;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    invoke-virtual {v0}, Ljava/text/DecimalFormatSymbols;->getZeroDigit()C
+    move-object v2, v0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v3, "key: ro.display.mimotion detail:"
+
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "LiteSystemProperties"
+
+    invoke-static {v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_0
+    :goto_0
+    invoke-static {v2}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
 
     move-result v0
 
-    sput-char v0, LBi/a;->b:C
+    sput-boolean v0, LBi/a;->f:Z
+
+    new-instance v0, Ljava/lang/ThreadLocal;
+
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    sput-object v0, LBi/a;->g:Ljava/lang/ThreadLocal;
 
     return-void
 .end method
 
-.method public static a(II)Ljava/lang/String;
-    .locals 6
+.method public constructor <init>()V
+    .locals 1
 
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object v0
+    new-instance v0, Landroid/util/ArrayMap;
 
-    if-eqz v0, :cond_b
+    invoke-direct {v0}, Landroid/util/ArrayMap;-><init>()V
 
-    sget-object v1, LBi/a;->a:Ljava/util/Locale;
+    iput-object v0, p0, LBi/a;->a:Landroid/util/ArrayMap;
 
-    invoke-virtual {v0, v1}, Ljava/util/Locale;->equals(Ljava/lang/Object;)Z
+    new-instance v0, Ljava/util/ArrayList;
 
-    move-result v1
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    if-nez v1, :cond_0
+    iput-object v0, p0, LBi/a;->b:Ljava/util/ArrayList;
 
-    new-instance v1, Ljava/text/DecimalFormatSymbols;
+    new-instance v0, LBi/a$a;
 
-    invoke-direct {v1, v0}, Ljava/text/DecimalFormatSymbols;-><init>(Ljava/util/Locale;)V
+    invoke-direct {v0, p0}, LBi/a$a;-><init>(LBi/a;)V
 
-    invoke-virtual {v1}, Ljava/text/DecimalFormatSymbols;->getZeroDigit()C
+    iput-object v0, p0, LBi/a;->c:LBi/a$a;
 
-    move-result v1
+    const/4 v0, 0x0
 
-    sput-char v1, LBi/a;->b:C
+    iput-boolean v0, p0, LBi/a;->e:Z
 
-    sput-object v0, LBi/a;->a:Ljava/util/Locale;
+    return-void
+.end method
 
-    :cond_0
-    sget-char v0, LBi/a;->b:C
+.method public static a()LBi/a;
+    .locals 2
 
-    sget-object v1, LWh/l;->b:LWh/l$e;
+    sget-object v0, LBi/a;->g:Ljava/lang/ThreadLocal;
 
-    invoke-virtual {v1}, LWh/l$b;->a()Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Ljava/lang/StringBuilder;
+    if-nez v1, :cond_0
 
-    if-gez p1, :cond_1
+    new-instance v1, LBi/a;
 
-    neg-int p1, p1
+    invoke-direct {v1}, LBi/a;-><init>()V
 
-    add-int/lit8 p0, p0, -0x1
+    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
 
-    const/16 v2, 0x2d
+    :cond_0
+    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    move-result-object v0
 
-    :cond_1
-    const/16 v2, 0x2710
+    check-cast v0, LBi/a;
 
-    const/16 v3, 0x30
+    return-object v0
+.end method
 
-    if-lt p1, v2, :cond_3
 
-    invoke-static {p1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
+# virtual methods
+.method public final b()LBi/a$c;
+    .locals 3
 
-    move-result-object p1
+    iget-object v0, p0, LBi/a;->d:LBi/a$c;
 
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    if-nez v0, :cond_1
 
-    move-result v2
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    :goto_0
-    if-ge v2, p0, :cond_2
+    const/16 v1, 0x21
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iget-object v2, p0, LBi/a;->c:LBi/a$a;
 
-    add-int/lit8 v2, v2, 0x1
+    if-lt v0, v1, :cond_0
+
+    new-instance v0, LBi/a$e;
+
+    invoke-direct {v0, v2}, LBi/a$e;-><init>(LBi/a$a;)V
+
+    iput-object v0, p0, LBi/a;->d:LBi/a$c;
 
     goto :goto_0
 
-    :cond_2
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_0
+    new-instance v0, LBi/a$d;
 
-    goto :goto_2
+    invoke-direct {v0, v2}, LBi/a$d;-><init>(LBi/a$a;)V
 
-    :cond_3
-    const/16 v2, 0x3e8
+    iput-object v0, p0, LBi/a;->d:LBi/a$c;
 
-    if-lt p1, v2, :cond_4
+    :cond_1
+    :goto_0
+    iget-object p0, p0, LBi/a;->d:LBi/a$c;
 
-    const/4 v2, 0x4
-
-    goto :goto_1
-
-    :cond_4
-    const/16 v2, 0x64
-
-    if-lt p1, v2, :cond_5
-
-    const/4 v2, 0x3
-
-    goto :goto_1
-
-    :cond_5
-    const/16 v2, 0xa
-
-    if-lt p1, v2, :cond_6
-
-    const/4 v2, 0x2
-
-    goto :goto_1
-
-    :cond_6
-    const/4 v2, 0x1
-
-    :goto_1
-    if-ge v2, p0, :cond_7
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_1
-
-    :cond_7
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    :goto_2
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    sget-object p1, LWh/l;->b:LWh/l$e;
-
-    invoke-virtual {p1, v1}, LWh/l$b;->b(Ljava/lang/Object;)V
-
-    if-eq v0, v3, :cond_a
-
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    sub-int/2addr v0, v3
-
-    invoke-virtual {p1}, LWh/l$b;->a()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/StringBuilder;
-
-    const/4 v2, 0x0
-
-    :goto_3
-    if-ge v2, v1, :cond_9
-
-    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
-
-    move-result v4
-
-    if-lt v4, v3, :cond_8
-
-    const/16 v5, 0x39
-
-    if-gt v4, v5, :cond_8
-
-    add-int/2addr v4, v0
-
-    int-to-char v4, v4
-
-    :cond_8
-    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_3
-
-    :cond_9
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    sget-object v0, LWh/l;->b:LWh/l$e;
-
-    invoke-virtual {v0, p1}, LWh/l$b;->b(Ljava/lang/Object;)V
-
-    :cond_a
     return-object p0
-
-    :cond_b
-    new-instance p0, Ljava/lang/NullPointerException;
-
-    const-string p1, "locale == null"
-
-    invoke-direct {p0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
-
-    throw p0
 .end method

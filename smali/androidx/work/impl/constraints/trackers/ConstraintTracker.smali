@@ -35,7 +35,7 @@
         "(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V",
         "Landroidx/work/impl/constraints/ConstraintListener;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addListener",
         "(Landroidx/work/impl/constraints/ConstraintListener;)V",
         "removeListener",
@@ -276,7 +276,7 @@
     invoke-interface {p1, p0}, Landroidx/work/impl/constraints/ConstraintListener;->onConstraintChanged(Ljava/lang/Object;)V
 
     :cond_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -312,7 +312,9 @@
 
     invoke-virtual {p0}, Landroidx/work/impl/constraints/trackers/ConstraintTracker;->readSystemState()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -372,7 +374,7 @@
 
     :cond_0
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -421,7 +423,7 @@
 
     iget-object p1, p0, Landroidx/work/impl/constraints/trackers/ConstraintTracker;->listeners:Ljava/util/LinkedHashSet;
 
-    invoke-static {p1}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {p1}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p1
 
@@ -431,15 +433,15 @@
 
     move-result-object v1
 
-    new-instance v2, LAb/q;
+    new-instance v2, LC/m1;
 
-    const/4 v3, 0x3
+    const/4 v3, 0x7
 
-    invoke-direct {v2, v3, p1, p0}, LAb/q;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p1, p0}, LC/m1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 

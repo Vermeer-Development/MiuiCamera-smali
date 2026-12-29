@@ -136,9 +136,7 @@
 
     .line 16
     :cond_1
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->overrides:Ljava/util/Map;
 
@@ -187,9 +185,7 @@
     iput-object p4, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->callback:Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder$DialogCallback;
 
     .line 6
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->overrides:Ljava/util/Map;
 
@@ -213,7 +209,7 @@
 .end method
 
 .method private buildForAndroidX()Landroid/app/Dialog;
-    .locals 9
+    .locals 10
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -254,11 +250,17 @@
 
     const-string v5, "getContext"
 
-    invoke-virtual {v2, v5, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const/4 v6, 0x0
+
+    new-array v7, v6, [Ljava/lang/Class;
+
+    invoke-virtual {v2, v5, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v5
 
-    invoke-virtual {v5, v3, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v7, v6, [Ljava/lang/Object;
+
+    invoke-virtual {v5, v3, v7}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -268,27 +270,27 @@
 
     move-result-object v5
 
-    sget v6, Lcom/google/android/exoplayer2/ui/R$layout;->exo_track_selection_dialog:I
+    sget v7, Lcom/google/android/exoplayer2/ui/R$layout;->exo_track_selection_dialog:I
 
-    invoke-virtual {v5, v6, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+    invoke-virtual {v5, v7, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
 
     move-result-object v5
 
     invoke-direct {p0, v5}, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->setUpDialogView(Landroid/view/View;)Landroid/content/DialogInterface$OnClickListener;
 
-    move-result-object v6
+    move-result-object v7
 
-    const-string/jumbo v7, "setTitle"
+    const-string/jumbo v8, "setTitle"
 
-    const-class v8, Ljava/lang/CharSequence;
+    const-class v9, Ljava/lang/CharSequence;
 
-    filled-new-array {v8}, [Ljava/lang/Class;
+    filled-new-array {v9}, [Ljava/lang/Class;
+
+    move-result-object v9
+
+    invoke-virtual {v2, v8, v9}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v8
-
-    invoke-virtual {v2, v7, v8}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v7
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->title:Ljava/lang/CharSequence;
 
@@ -296,17 +298,17 @@
 
     move-result-object p0
 
-    invoke-virtual {v7, v3, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v8, v3, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     const-string/jumbo p0, "setView"
 
-    const-class v7, Landroid/view/View;
+    const-class v8, Landroid/view/View;
 
-    filled-new-array {v7}, [Ljava/lang/Class;
+    filled-new-array {v8}, [Ljava/lang/Class;
 
-    move-result-object v7
+    move-result-object v8
 
-    invoke-virtual {v2, p0, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v2, p0, v8}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
 
@@ -316,7 +318,7 @@
 
     invoke-virtual {p0, v3, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo p0, "setPositiveButton"
+    const-string p0, "setPositiveButton"
 
     filled-new-array {v4, v0}, [Ljava/lang/Class;
 
@@ -332,13 +334,13 @@
 
     move-result-object v5
 
-    filled-new-array {v5, v6}, [Ljava/lang/Object;
+    filled-new-array {v5, v7}, [Ljava/lang/Object;
 
     move-result-object v5
 
     invoke-virtual {p0, v3, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo p0, "setNegativeButton"
+    const-string p0, "setNegativeButton"
 
     filled-new-array {v4, v0}, [Ljava/lang/Class;
 
@@ -362,11 +364,15 @@
 
     const-string p0, "create"
 
-    invoke-virtual {v2, p0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v0, v6, [Ljava/lang/Class;
+
+    invoke-virtual {v2, p0, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
 
-    invoke-virtual {p0, v3, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v0, v6, [Ljava/lang/Object;
+
+    invoke-virtual {p0, v3, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -527,25 +533,27 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/google/android/exoplayer2/ui/TrackSelectionView;
+    move-object v0, p1
 
-    iget-boolean v0, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->allowMultipleOverrides:Z
+    check-cast v0, Lcom/google/android/exoplayer2/ui/TrackSelectionView;
 
-    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setAllowMultipleOverrides(Z)V
+    iget-boolean p1, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->allowMultipleOverrides:Z
 
-    iget-boolean v0, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->allowAdaptiveSelections:Z
+    invoke-virtual {v0, p1}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setAllowMultipleOverrides(Z)V
 
-    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setAllowAdaptiveSelections(Z)V
+    iget-boolean p1, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->allowAdaptiveSelections:Z
 
-    iget-boolean v0, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->showDisableOption:Z
+    invoke-virtual {v0, p1}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setAllowAdaptiveSelections(Z)V
 
-    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setShowDisableOption(Z)V
+    iget-boolean p1, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->showDisableOption:Z
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->trackNameProvider:Lcom/google/android/exoplayer2/ui/TrackNameProvider;
+    invoke-virtual {v0, p1}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setShowDisableOption(Z)V
 
-    if-eqz v0, :cond_0
+    iget-object p1, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->trackNameProvider:Lcom/google/android/exoplayer2/ui/TrackNameProvider;
 
-    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setTrackNameProvider(Lcom/google/android/exoplayer2/ui/TrackNameProvider;)V
+    if-eqz p1, :cond_0
+
+    invoke-virtual {v0, p1}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->setTrackNameProvider(Lcom/google/android/exoplayer2/ui/TrackNameProvider;)V
 
     :cond_0
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->trackGroups:Ljava/util/List;
@@ -558,15 +566,13 @@
 
     const/4 v5, 0x0
 
-    move-object v0, p1
-
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/ui/TrackSelectionView;->init(Ljava/util/List;ZLjava/util/Map;Ljava/util/Comparator;Lcom/google/android/exoplayer2/ui/TrackSelectionView$TrackSelectionListener;)V
 
-    new-instance v0, Lcom/google/android/exoplayer2/ui/B;
+    new-instance p1, Lcom/google/android/exoplayer2/ui/B;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/android/exoplayer2/ui/B;-><init>(Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;Lcom/google/android/exoplayer2/ui/TrackSelectionView;)V
+    invoke-direct {p1, p0, v0}, Lcom/google/android/exoplayer2/ui/B;-><init>(Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;Lcom/google/android/exoplayer2/ui/TrackSelectionView;)V
 
-    return-object v0
+    return-object p1
 .end method
 
 
@@ -582,7 +588,9 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->buildForPlatform()Landroid/app/Dialog;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -621,9 +629,7 @@
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     goto :goto_0
 

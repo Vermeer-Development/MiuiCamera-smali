@@ -1,11 +1,11 @@
 .class final Landroidx/tracing/TraceKt$traceAsync$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/tracing/TraceKt;->traceAsync(Ljava/lang/String;ILzf/l;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/tracing/TraceKt;->traceAsync(Ljava/lang/String;ILCf/l;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
         "<T:",
         "Ljava/lang/Object;",
         ">",
-        "Lqf/c;"
+        "Ltf/c;"
     }
 .end annotation
 
@@ -32,7 +32,7 @@
     xi = 0xb0
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.tracing.TraceKt"
     f = "Trace.kt"
     l = {
@@ -53,19 +53,19 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/e;)V
+.method public constructor <init>(Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/tracing/TraceKt$traceAsync$1;",
             ">;)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p1}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -89,7 +89,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p1, v0, p1, p0}, Landroidx/tracing/TraceKt;->traceAsync(Ljava/lang/String;ILzf/l;Lof/e;)Ljava/lang/Object;
+    invoke-static {p1, v0, p1, p0}, Landroidx/tracing/TraceKt;->traceAsync(Ljava/lang/String;ILCf/l;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

@@ -35,7 +35,7 @@
 
 .field public final g:I
 
-.field public h:Ldd/b;
+.field public h:Lfd/b;
 
 .field public i:F
 
@@ -88,7 +88,7 @@
 
     iput p2, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->c:I
 
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     mul-int/lit8 p2, p2, 0x2
 
@@ -316,27 +316,27 @@
     :goto_0
     if-nez p2, :cond_1
 
-    iget-object p1, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Ldd/b;
+    iget-object p1, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Lfd/b;
 
     iget p2, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->l:F
 
-    iput p2, p1, Ldd/b;->e:F
+    iput p2, p1, Lfd/b;->e:F
 
     iget p2, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->d:I
 
-    iput p2, p1, Ldd/b;->j:I
+    iput p2, p1, Lfd/b;->j:I
 
     iget p2, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->m:I
 
-    invoke-virtual {p1, p2}, Ldd/b;->setLoopNum(I)V
+    invoke-virtual {p1, p2}, Lfd/b;->setLoopNum(I)V
 
-    iget-object p1, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Ldd/b;
+    iget-object p1, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Lfd/b;
 
     iget-object p0, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->k:[D
 
-    invoke-virtual {p1, p0}, Ldd/b;->setAudioFrameData([D)V
+    invoke-virtual {p1, p0}, Lfd/b;->setAudioFrameData([D)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     if-ne p2, v0, :cond_2
@@ -352,7 +352,6 @@
     iput p0, p1, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -394,13 +393,13 @@
     return-object p1
 
     :cond_0
-    new-instance p2, Ldd/b;
+    new-instance p2, Lfd/b;
 
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
-    invoke-direct {p2, p1}, Ldd/b;-><init>(Landroid/content/Context;)V
+    invoke-direct {p2, p1}, Lfd/b;-><init>(Landroid/content/Context;)V
 
     new-instance p1, Landroid/view/ViewGroup$LayoutParams;
 
@@ -414,9 +413,9 @@
 
     iget-object p2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    check-cast p2, Ldd/b;
+    check-cast p2, Lfd/b;
 
-    iput-object p2, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Ldd/b;
+    iput-object p2, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Lfd/b;
 
     return-object p1
 .end method

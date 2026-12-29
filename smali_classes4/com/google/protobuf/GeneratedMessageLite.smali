@@ -358,7 +358,7 @@
 
     invoke-interface {v1, p0, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -368,7 +368,6 @@
     throw p0
 
     :cond_2
-    :goto_1
     return-object v0
 .end method
 
@@ -729,7 +728,7 @@
 .end method
 
 .method public static newRepeatedGeneratedExtension(Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/Internal$EnumLiteMap;ILcom/google/protobuf/WireFormat$FieldType;ZLjava/lang/Class;)Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;
-    .locals 13
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<ContainingType::",
@@ -749,43 +748,39 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    move-object v1, p2
 
-    move-result-object v2
+    sget-object p2, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    new-instance v6, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;
+    move v2, p3
 
-    new-instance v4, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    move-object p3, p1
 
-    const/4 v11, 0x1
+    move-object p1, p0
 
-    move-object v7, v4
+    new-instance p0, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;
 
-    move-object v8, p2
+    new-instance v0, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    move/from16 v9, p3
+    const/4 v4, 0x1
 
-    move-object/from16 v10, p4
+    move-object v3, p4
 
-    move/from16 v12, p5
+    move v5, p5
 
-    invoke-direct/range {v7 .. v12}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;-><init>(Lcom/google/protobuf/Internal$EnumLiteMap;ILcom/google/protobuf/WireFormat$FieldType;ZZ)V
+    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;-><init>(Lcom/google/protobuf/Internal$EnumLiteMap;ILcom/google/protobuf/WireFormat$FieldType;ZZ)V
 
-    move-object v0, v6
+    move-object p5, p6
 
-    move-object v1, p0
+    move-object p4, v0
 
-    move-object v3, p1
+    invoke-direct/range {p0 .. p5}, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Lcom/google/protobuf/MessageLite;Ljava/lang/Object;Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
 
-    move-object/from16 v5, p6
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Lcom/google/protobuf/MessageLite;Ljava/lang/Object;Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
-
-    return-object v6
+    return-object p0
 .end method
 
 .method public static newSingularGeneratedExtension(Lcom/google/protobuf/MessageLite;Ljava/lang/Object;Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/Internal$EnumLiteMap;ILcom/google/protobuf/WireFormat$FieldType;Ljava/lang/Class;)Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;
-    .locals 8
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<ContainingType::",
@@ -804,17 +799,21 @@
         }
     .end annotation
 
-    new-instance v6, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;
+    move-object v1, p3
 
-    new-instance v7, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    move-object p3, p2
+
+    move-object p2, p1
+
+    move-object p1, p0
+
+    new-instance p0, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;
+
+    new-instance v0, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
     const/4 v4, 0x0
 
     const/4 v5, 0x0
-
-    move-object v0, v7
-
-    move-object v1, p3
 
     move v2, p4
 
@@ -822,21 +821,13 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;-><init>(Lcom/google/protobuf/Internal$EnumLiteMap;ILcom/google/protobuf/WireFormat$FieldType;ZZ)V
 
-    move-object v0, v6
+    move-object p5, p6
 
-    move-object v1, p0
+    move-object p4, v0
 
-    move-object v2, p1
+    invoke-direct/range {p0 .. p5}, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Lcom/google/protobuf/MessageLite;Ljava/lang/Object;Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
 
-    move-object v3, p2
-
-    move-object v4, v7
-
-    move-object v5, p6
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Lcom/google/protobuf/MessageLite;Ljava/lang/Object;Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
-
-    return-object v6
+    return-object p0
 .end method
 
 .method public static parseDelimitedFrom(Lcom/google/protobuf/GeneratedMessageLite;Ljava/io/InputStream;)Lcom/google/protobuf/GeneratedMessageLite;
@@ -1324,21 +1315,15 @@
     :catch_1
     move-exception p0
 
-    goto :goto_0
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance p1, Lcom/google/protobuf/InvalidProtocolBufferException;
 
     invoke-direct {p1, p0}, Lcom/google/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
 
     throw p1
 
-    :goto_1
+    :catch_2
+    move-exception p0
+
     invoke-virtual {p0}, Lcom/google/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
 
     move-result p1
@@ -1483,15 +1468,15 @@
     .line 4
     invoke-interface {v0, p0}, Lcom/google/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
     :try_end_0
-    .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Lcom/google/protobuf/UninitializedMessageException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Lcom/google/protobuf/UninitializedMessageException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_3
 
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception p1
 
     goto :goto_0
 
@@ -1506,12 +1491,9 @@
     goto :goto_2
 
     :catch_3
-    move-exception p1
-
-    goto :goto_3
+    move-exception p0
 
     .line 5
-    :goto_0
     invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p1
@@ -1534,7 +1516,7 @@
     throw p0
 
     .line 8
-    :goto_1
+    :goto_0
     invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p2
@@ -1565,7 +1547,7 @@
     throw p0
 
     .line 11
-    :goto_2
+    :goto_1
     invoke-virtual {p1}, Lcom/google/protobuf/UninitializedMessageException;->asInvalidProtocolBufferException()Lcom/google/protobuf/InvalidProtocolBufferException;
 
     move-result-object p1
@@ -1577,7 +1559,7 @@
     throw p0
 
     .line 12
-    :goto_3
+    :goto_2
     invoke-virtual {p1}, Lcom/google/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
 
     move-result p2
@@ -1601,7 +1583,7 @@
 .end method
 
 .method private static parsePartialFrom(Lcom/google/protobuf/GeneratedMessageLite;[BIILcom/google/protobuf/ExtensionRegistryLite;)Lcom/google/protobuf/GeneratedMessageLite;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -1625,17 +1607,19 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/google/protobuf/GeneratedMessageLite;
+    move-object v1, p0
+
+    check-cast v1, Lcom/google/protobuf/GeneratedMessageLite;
 
     .line 16
     :try_start_0
     invoke-static {}, Lcom/google/protobuf/Protobuf;->getInstance()Lcom/google/protobuf/Protobuf;
 
+    move-result-object p0
+
+    invoke-virtual {p0, v1}, Lcom/google/protobuf/Protobuf;->schemaFor(Ljava/lang/Object;)Lcom/google/protobuf/Schema;
+
     move-result-object v0
-
-    invoke-virtual {v0, p0}, Lcom/google/protobuf/Protobuf;->schemaFor(Ljava/lang/Object;)Lcom/google/protobuf/Schema;
-
-    move-result-object v6
 
     add-int v4, p2, p3
 
@@ -1644,10 +1628,6 @@
 
     invoke-direct {v5, p4}, Lcom/google/protobuf/ArrayDecoders$Registers;-><init>(Lcom/google/protobuf/ExtensionRegistryLite;)V
 
-    move-object v0, v6
-
-    move-object v1, p0
-
     move-object v2, p1
 
     move v3, p2
@@ -1655,22 +1635,22 @@
     invoke-interface/range {v0 .. v5}, Lcom/google/protobuf/Schema;->mergeFrom(Ljava/lang/Object;[BIILcom/google/protobuf/ArrayDecoders$Registers;)V
 
     .line 18
-    invoke-interface {v6, p0}, Lcom/google/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
+    invoke-interface {v0, v1}, Lcom/google/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
 
     .line 19
-    iget p1, p0, Lcom/google/protobuf/AbstractMessageLite;->memoizedHashCode:I
+    iget p0, v1, Lcom/google/protobuf/AbstractMessageLite;->memoizedHashCode:I
 
-    if-nez p1, :cond_0
+    if-nez p0, :cond_0
 
-    return-object p0
+    return-object v1
 
     .line 20
     :cond_0
-    new-instance p1, Ljava/lang/RuntimeException;
+    new-instance p0, Ljava/lang/RuntimeException;
 
-    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
-    throw p1
+    throw p0
     :try_end_0
     .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_2
     .catch Lcom/google/protobuf/UninitializedMessageException; {:try_start_0 .. :try_end_0} :catch_1
@@ -1678,17 +1658,23 @@
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_3
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
     :catch_1
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :catch_2
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
@@ -1696,9 +1682,9 @@
     :catch_3
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->truncatedMessage()Lcom/google/protobuf/InvalidProtocolBufferException;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1, p0}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0, v1}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
@@ -1706,16 +1692,16 @@
 
     .line 22
     :goto_0
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
-    move-result-object p2
+    move-result-object p1
 
-    instance-of p2, p2, Lcom/google/protobuf/InvalidProtocolBufferException;
+    instance-of p1, p1, Lcom/google/protobuf/InvalidProtocolBufferException;
 
-    if-eqz p2, :cond_1
+    if-eqz p1, :cond_1
 
     .line 23
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p0
 
@@ -1725,11 +1711,11 @@
 
     .line 24
     :cond_1
-    new-instance p2, Lcom/google/protobuf/InvalidProtocolBufferException;
+    new-instance p1, Lcom/google/protobuf/InvalidProtocolBufferException;
 
-    invoke-direct {p2, p1}, Lcom/google/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {p1, p0}, Lcom/google/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
 
-    invoke-virtual {p2, p0}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p1, v1}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
@@ -1737,11 +1723,11 @@
 
     .line 25
     :goto_1
-    invoke-virtual {p1}, Lcom/google/protobuf/UninitializedMessageException;->asInvalidProtocolBufferException()Lcom/google/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0}, Lcom/google/protobuf/UninitializedMessageException;->asInvalidProtocolBufferException()Lcom/google/protobuf/InvalidProtocolBufferException;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1, p0}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0, v1}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
@@ -1749,22 +1735,22 @@
 
     .line 26
     :goto_2
-    invoke-virtual {p1}, Lcom/google/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
+    invoke-virtual {p0}, Lcom/google/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
 
-    move-result p2
+    move-result p1
 
-    if-eqz p2, :cond_2
+    if-eqz p1, :cond_2
 
     .line 27
-    new-instance p2, Lcom/google/protobuf/InvalidProtocolBufferException;
+    new-instance p1, Lcom/google/protobuf/InvalidProtocolBufferException;
 
-    invoke-direct {p2, p1}, Lcom/google/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {p1, p0}, Lcom/google/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
 
-    move-object p1, p2
+    move-object p0, p1
 
     .line 28
     :cond_2
-    invoke-virtual {p1, p0}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0, v1}, Lcom/google/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 

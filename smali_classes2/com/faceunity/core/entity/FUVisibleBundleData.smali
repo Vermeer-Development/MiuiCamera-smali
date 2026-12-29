@@ -163,7 +163,7 @@
 .end method
 
 .method public synthetic constructor <init>(Ljava/lang/String;[ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 7
+    .locals 1
 
     and-int/lit8 p7, p6, 0x2
 
@@ -171,58 +171,37 @@
 
     if-eqz p7, :cond_0
 
-    move-object v3, v0
-
-    goto :goto_0
+    move-object p2, v0
 
     :cond_0
-    move-object v3, p2
+    and-int/lit8 p7, p6, 0x4
 
-    :goto_0
-    and-int/lit8 p2, p6, 0x4
-
-    if-eqz p2, :cond_1
+    if-eqz p7, :cond_1
 
     .line 5
-    sget-object p2, Lcom/faceunity/core/entity/FUBundleData;->Companion:Lcom/faceunity/core/entity/FUBundleData$Companion;
+    sget-object p3, Lcom/faceunity/core/entity/FUBundleData;->Companion:Lcom/faceunity/core/entity/FUBundleData$Companion;
 
-    invoke-virtual {p2, p1}, Lcom/faceunity/core/entity/FUBundleData$Companion;->getFileName(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p3, p1}, Lcom/faceunity/core/entity/FUBundleData$Companion;->getFileName(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
     :cond_1
-    move-object v4, p3
+    and-int/lit8 p7, p6, 0x8
 
-    and-int/lit8 p2, p6, 0x8
+    if-eqz p7, :cond_2
 
-    if-eqz p2, :cond_2
-
-    move-object v5, v0
-
-    goto :goto_1
+    move-object p4, v0
 
     :cond_2
-    move-object v5, p4
+    and-int/lit8 p6, p6, 0x10
 
-    :goto_1
-    and-int/lit8 p2, p6, 0x10
+    if-eqz p6, :cond_3
 
-    if-eqz p2, :cond_3
-
-    move-object v6, v0
-
-    goto :goto_2
-
-    :cond_3
-    move-object v6, p5
-
-    :goto_2
-    move-object v1, p0
-
-    move-object v2, p1
+    move-object p5, v0
 
     .line 6
-    invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/entity/FUVisibleBundleData;-><init>(Ljava/lang/String;[ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    :cond_3
+    invoke-direct/range {p0 .. p5}, Lcom/faceunity/core/entity/FUVisibleBundleData;-><init>(Ljava/lang/String;[ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -230,39 +209,34 @@
 
 # virtual methods
 .method public clone()Lcom/faceunity/core/entity/FUBundleData;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/faceunity/core/entity/FUVisibleBundleData;
+    new-instance v0, Lcom/faceunity/core/entity/FUVisibleBundleData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
     move-result-object v1
 
-    iget-object v0, p0, Lcom/faceunity/core/entity/FUVisibleBundleData;->visibleList:[I
+    iget-object v2, p0, Lcom/faceunity/core/entity/FUVisibleBundleData;->visibleList:[I
 
-    if-eqz v0, :cond_0
+    if-eqz v2, :cond_0
 
-    array-length v2, v0
+    array-length v3, v2
 
-    invoke-static {v0, v2}, Ljava/util/Arrays;->copyOf([II)[I
+    invoke-static {v2, v3}, Ljava/util/Arrays;->copyOf([II)[I
 
-    move-result-object v0
+    move-result-object v2
 
-    const-string v2, "java.util.Arrays.copyOf(this, size)"
+    const-string v3, "java.util.Arrays.copyOf(this, size)"
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    :goto_0
-    move-object v2, v0
-
-    goto :goto_1
-
-    :cond_0
-    const/4 v0, 0x0
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     goto :goto_0
 
-    :goto_1
+    :cond_0
+    const/4 v2, 0x0
+
+    :goto_0
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUBundleData;->getName()Ljava/lang/String;
 
     move-result-object v3
@@ -275,11 +249,9 @@
 
     move-result-object v5
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/entity/FUVisibleBundleData;-><init>(Ljava/lang/String;[ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public final getVisibleList()[I

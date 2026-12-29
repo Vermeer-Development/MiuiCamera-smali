@@ -206,118 +206,115 @@
 
     sub-double/2addr v5, v3
 
-    add-double v0, v5, p1
+    add-double/2addr v5, p1
+
+    return-wide v5
 
     :cond_3
     return-wide v0
 .end method
 
 .method public getP(D)D
-    .locals 18
+    .locals 13
 
-    move-object/from16 v0, p0
+    const-wide/16 v0, 0x0
 
-    const-wide/16 v1, 0x0
+    cmpg-double v2, p1, v0
 
-    cmpg-double v3, p1, v1
+    const-wide/high16 v3, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v4, 0x3ff0000000000000L    # 1.0
+    if-gez v2, :cond_0
 
-    if-gez v3, :cond_0
-
-    move-wide v14, v1
+    move-wide v5, v0
 
     goto :goto_0
 
     :cond_0
-    cmpl-double v3, p1, v4
+    cmpl-double v2, p1, v3
 
-    if-lez v3, :cond_1
+    if-lez v2, :cond_1
 
-    move-wide v14, v4
+    move-wide v5, v3
 
     goto :goto_0
 
     :cond_1
-    move-wide/from16 v14, p1
+    move-wide v5, p1
 
     :goto_0
-    iget-object v3, v0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mPosition:[D
+    iget-object p1, p0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mPosition:[D
 
-    invoke-static {v3, v14, v15}, Ljava/util/Arrays;->binarySearch([DD)I
+    invoke-static {p1, v5, v6}, Ljava/util/Arrays;->binarySearch([DD)I
 
-    move-result v3
+    move-result p1
 
-    if-lez v3, :cond_2
+    if-lez p1, :cond_2
 
-    move-wide v1, v4
-
-    goto :goto_1
+    return-wide v3
 
     :cond_2
-    if-eqz v3, :cond_3
+    if-eqz p1, :cond_3
 
-    neg-int v1, v3
+    neg-int p1, p1
 
-    add-int/lit8 v2, v1, -0x1
+    add-int/lit8 p2, p1, -0x1
 
-    iget-object v3, v0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mPeriod:[F
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mPeriod:[F
 
-    aget v4, v3, v2
+    aget v1, v0, p2
 
-    add-int/lit8 v1, v1, -0x2
+    add-int/lit8 p1, p1, -0x2
 
-    aget v3, v3, v1
+    aget v0, v0, p1
 
-    sub-float/2addr v4, v3
+    sub-float/2addr v1, v0
 
-    float-to-double v4, v4
+    float-to-double v1, v1
 
-    iget-object v6, v0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mPosition:[D
+    iget-object v3, p0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mPosition:[D
 
-    aget-wide v7, v6, v2
+    aget-wide v7, v3, p2
 
-    aget-wide v16, v6, v1
+    aget-wide v3, v3, p1
 
-    sub-double v7, v7, v16
+    sub-double/2addr v7, v3
 
-    div-double/2addr v4, v7
+    div-double/2addr v1, v7
 
-    iget-object v0, v0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mArea:[D
+    iget-object p0, p0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mArea:[D
 
-    aget-wide v12, v0, v1
+    aget-wide v11, p0, p1
 
-    float-to-double v0, v3
+    float-to-double p0, v0
 
-    mul-double v2, v4, v16
+    mul-double v7, v1, v3
 
-    sub-double v10, v0, v2
+    sub-double v9, p0, v7
 
-    move-wide v6, v14
+    move-wide v7, v3
 
-    move-wide/from16 v8, v16
+    invoke-static/range {v5 .. v12}, LAc/u;->a(DDDD)D
 
-    invoke-static/range {v6 .. v13}, LA/N;->a(DDDD)D
+    move-result-wide p0
 
-    move-result-wide v0
+    mul-double/2addr v5, v5
 
-    mul-double/2addr v14, v14
+    mul-double v3, v7, v7
 
-    mul-double v16, v16, v16
+    sub-double/2addr v5, v3
 
-    sub-double v14, v14, v16
+    mul-double/2addr v5, v1
 
-    mul-double/2addr v14, v4
+    const-wide/high16 v0, 0x4000000000000000L    # 2.0
 
-    const-wide/high16 v2, 0x4000000000000000L    # 2.0
+    div-double/2addr v5, v0
 
-    div-double/2addr v14, v2
+    add-double/2addr v5, p0
 
-    add-double v1, v14, v0
+    return-wide v5
 
     :cond_3
-    :goto_1
-    return-wide v1
+    return-wide v0
 .end method
 
 .method public getSlope(DDD)D
@@ -771,7 +768,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "pos ="
+    const-string/jumbo v1, "pos ="
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -789,7 +786,7 @@
 
     iget-object p0, p0, Landroidx/constraintlayout/core/motion/utils/Oscillator;->mPeriod:[F
 
-    invoke-static {v0, p0}, LA/P;->g(Ljava/lang/StringBuilder;[F)Ljava/lang/String;
+    invoke-static {v0, p0}, LL8/f;->c(Ljava/lang/StringBuilder;[F)Ljava/lang/String;
 
     move-result-object p0
 

@@ -23,7 +23,7 @@
         "(Ljava/lang/String;)V",
         "",
         "event",
-        "Lkf/A;",
+        "Lnf/x;",
         "onEvent",
         "(ILjava/lang/String;)V",
         "Ljava/lang/String;",
@@ -69,9 +69,9 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/concurrent/CopyOnWriteArrayList<",
-            "Lzf/l<",
+            "LCf/l<",
             "Ljava/lang/String;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -191,9 +191,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lzf/l;
+    check-cast p1, LCf/l;
 
-    invoke-interface {p1, p2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 

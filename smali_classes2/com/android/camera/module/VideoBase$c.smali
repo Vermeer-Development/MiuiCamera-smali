@@ -63,7 +63,7 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/module/VideoBase;->stopVideoRecording(Z)Z
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoBase;->Rc(Lcom/android/camera/module/VideoBase;)V
+    invoke-static {p0}, Lcom/android/camera/module/VideoBase;->Wc(Lcom/android/camera/module/VideoBase;)V
 
     return-void
 .end method
@@ -115,7 +115,7 @@
 
     iget-object p0, p0, Lcom/android/camera/module/VideoBase$c;->a:Ljava/lang/String;
 
-    invoke-static {p1, p0, v0, v1}, Lcom/android/camera/module/VideoBase;->vd(Lcom/android/camera/module/VideoBase;Ljava/lang/String;J)V
+    invoke-static {p1, p0, v0, v1}, Lcom/android/camera/module/VideoBase;->id(Lcom/android/camera/module/VideoBase;Ljava/lang/String;J)V
 
     return-void
 .end method

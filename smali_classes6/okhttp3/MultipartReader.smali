@@ -38,7 +38,7 @@
         "Lokhttp3/MultipartReader$Part;",
         "nextPart",
         "()Lokhttp3/MultipartReader$Part;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Lokio/BufferedSource;",
@@ -212,7 +212,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -383,14 +383,13 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-static {p1, p2, v0, v1}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -523,7 +522,7 @@
 
     const/4 v3, -0x1
 
-    const-string/jumbo v4, "unexpected characters after boundary"
+    const-string v4, "unexpected characters after boundary"
 
     if-eq v2, v3, :cond_7
 

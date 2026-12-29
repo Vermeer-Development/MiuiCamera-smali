@@ -14,7 +14,7 @@
 
 .field public final c:Landroid/graphics/Matrix;
 
-.field public final d:LRa/b;
+.field public final d:LTa/b;
 
 .field public e:Landroid/graphics/Bitmap;
 
@@ -38,7 +38,7 @@
 
 .field public final o:I
 
-.field public p:LPa/e;
+.field public p:LRa/e;
 
 
 # direct methods
@@ -81,13 +81,13 @@
 
     iput v3, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->m:F
 
-    sget-object v4, LPa/c;->SignatureView:[I
+    sget-object v4, LRa/c;->SignatureView:[I
 
     invoke-virtual {p1, p2, v4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LPa/c;->SignatureView_sv_hint_text_size:I
+    sget p2, LRa/c;->SignatureView_sv_hint_text_size:I
 
     invoke-virtual {p1, p2, v3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
@@ -95,7 +95,7 @@
 
     iput p2, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->m:F
 
-    sget p2, LPa/c;->SignatureView_sv_hint_text_color:I
+    sget p2, LRa/c;->SignatureView_sv_hint_text_color:I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -103,7 +103,7 @@
 
     iput p2, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->l:I
 
-    sget p2, LPa/c;->SignatureView_sv_hint_text:I
+    sget p2, LRa/c;->SignatureView_sv_hint_text:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -145,7 +145,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/c;->w(Landroid/content/Context;)Z
+    invoke-static {p1}, LH7/a;->k(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -199,7 +199,7 @@
 
     const/4 v1, 0x7
 
-    invoke-static {p2, v1}, Ljc/c;->r(Landroid/content/Context;I)I
+    invoke-static {p2, v1}, LH7/a;->e(Landroid/content/Context;I)I
 
     move-result p2
 
@@ -213,7 +213,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->c:Landroid/graphics/Matrix;
 
-    new-instance p1, LRa/b;
+    new-instance p1, LTa/b;
 
     iget-object p2, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->a:Landroid/graphics/Paint;
 
@@ -223,53 +223,53 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v1, p1, LRa/b;->a:Ljava/util/ArrayList;
+    iput-object v1, p1, LTa/b;->a:Ljava/util/ArrayList;
 
     new-instance v1, Ljava/util/ArrayList;
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v1, p1, LRa/b;->b:Ljava/util/ArrayList;
+    iput-object v1, p1, LTa/b;->b:Ljava/util/ArrayList;
 
-    new-instance v1, LQa/a;
+    new-instance v1, LSa/a;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v2, v2}, LQa/a;-><init>(FF)V
+    invoke-direct {v1, v2, v2}, LSa/a;-><init>(FF)V
 
-    iput-object v1, p1, LRa/b;->f:LQa/a;
+    iput-object v1, p1, LTa/b;->f:LSa/a;
 
-    new-instance v1, LRa/a;
+    new-instance v1, LTa/a;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    new-instance v2, LQa/a;
+    new-instance v2, LSa/a;
 
-    invoke-direct {v2}, LQa/a;-><init>()V
+    invoke-direct {v2}, LSa/a;-><init>()V
 
-    iput-object v2, v1, LRa/a;->a:Ljava/lang/Object;
+    iput-object v2, v1, LTa/a;->a:LSa/a;
 
-    new-instance v2, LQa/a;
+    new-instance v2, LSa/a;
 
-    invoke-direct {v2}, LQa/a;-><init>()V
+    invoke-direct {v2}, LSa/a;-><init>()V
 
-    iput-object v2, v1, LRa/a;->b:Ljava/lang/Object;
+    iput-object v2, v1, LTa/a;->b:LSa/a;
 
-    new-instance v2, LQa/a;
+    new-instance v2, LSa/a;
 
-    invoke-direct {v2}, LQa/a;-><init>()V
+    invoke-direct {v2}, LSa/a;-><init>()V
 
-    iput-object v2, v1, LRa/a;->c:Ljava/lang/Object;
+    iput-object v2, v1, LTa/a;->c:LSa/a;
 
-    new-instance v2, LQa/a;
+    new-instance v2, LSa/a;
 
-    invoke-direct {v2}, LQa/a;-><init>()V
+    invoke-direct {v2}, LSa/a;-><init>()V
 
-    iput-object v2, v1, LRa/a;->d:Ljava/lang/Object;
+    iput-object v2, v1, LTa/a;->d:LSa/a;
 
-    iput-object v1, p1, LRa/b;->g:LRa/a;
+    iput-object v1, p1, LTa/b;->g:LTa/a;
 
-    iput v0, p1, LRa/b;->j:I
+    iput v0, p1, LTa/b;->j:I
 
     if-nez p2, :cond_1
 
@@ -278,33 +278,33 @@
     invoke-direct {p2}, Landroid/graphics/Paint;-><init>()V
 
     :cond_1
-    iput-object p2, p1, LRa/b;->c:Landroid/graphics/Paint;
+    iput-object p2, p1, LTa/b;->c:Landroid/graphics/Paint;
 
     invoke-virtual {p2}, Landroid/graphics/Paint;->getStrokeWidth()F
 
     move-result p2
 
-    iput p2, p1, LRa/b;->d:F
+    iput p2, p1, LTa/b;->d:F
 
     new-instance p2, Landroid/graphics/RectF;
 
     invoke-direct {p2}, Landroid/graphics/RectF;-><init>()V
 
-    iput-object p2, p1, LRa/b;->k:Landroid/graphics/RectF;
+    iput-object p2, p1, LTa/b;->k:Landroid/graphics/RectF;
 
-    iput-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LRa/b;
+    iput-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LTa/b;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p2
 
-    iput-object p2, p1, LRa/b;->h:Landroid/content/Context;
+    iput-object p2, p1, LTa/b;->h:Landroid/content/Context;
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
-    sget p2, LPa/b;->signature_dialog_signature_view_height:I
+    sget p2, LRa/b;->signature_dialog_signature_view_height:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -362,9 +362,9 @@
 
     move-result-object p0
 
-    sget-object v0, LPa/d;->b:LPa/d;
+    sget-object v0, LRa/d;->b:LRa/d;
 
-    iget v0, v0, LPa/d;->a:I
+    iget v0, v0, LRa/d;->a:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -408,7 +408,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     iget-object v0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->n:Ljava/lang/String;
 
@@ -416,7 +416,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_7
+    if-nez v0, :cond_2
 
     iget v0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->f:I
 
@@ -507,23 +507,24 @@
 
     invoke-virtual {p1, v2, v0, v1, p0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    goto :goto_1
-
     :cond_2
+    return-void
+
+    :cond_3
     iget-boolean v0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->j:Z
+
+    if-eqz v0, :cond_5
+
+    iget-object v0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->p:LRa/e;
 
     if-eqz v0, :cond_4
 
-    iget-object v0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->p:LPa/e;
-
-    if-eqz v0, :cond_3
-
-    invoke-interface {v0}, LPa/e;->b()V
-
-    :cond_3
-    iput-boolean v1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->j:Z
+    invoke-interface {v0}, LRa/e;->b()V
 
     :cond_4
+    iput-boolean v1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->j:Z
+
+    :cond_5
     iget-object v0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->e:Landroid/graphics/Bitmap;
 
     iget-object v2, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->a:Landroid/graphics/Paint;
@@ -534,7 +535,7 @@
 
     iget-boolean p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->h:Z
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_7
 
     iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->a:Landroid/graphics/Paint;
 
@@ -558,9 +559,9 @@
 
     invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
-    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LRa/b;
+    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LTa/b;
 
-    iget-object p1, p1, LRa/b;->b:Ljava/util/ArrayList;
+    iget-object p1, p1, LTa/b;->b:Ljava/util/ArrayList;
 
     invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
 
@@ -572,26 +573,24 @@
 
     iput-boolean p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->j:Z
 
-    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->p:LPa/e;
+    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->p:LRa/e;
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_6
 
-    invoke-interface {p1}, LPa/e;->a()V
-
-    :cond_5
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    goto :goto_1
+    invoke-interface {p1}, LRa/e;->a()V
 
     :cond_6
-    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LRa/b;
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    return-void
+
+    :cond_7
+    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LTa/b;
 
     iget-object p0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->b:Landroid/graphics/Canvas;
 
-    invoke-virtual {p1, p0}, LRa/b;->a(Landroid/graphics/Canvas;)V
+    invoke-virtual {p1, p0}, LTa/b;->a(Landroid/graphics/Canvas;)V
 
-    :cond_7
-    :goto_1
     return-void
 .end method
 
@@ -722,7 +721,7 @@
 
     invoke-virtual {p2}, Landroid/graphics/Bitmap;->recycle()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p3, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
@@ -743,12 +742,11 @@
 
     invoke-virtual {p1, p4}, Landroid/graphics/Canvas;->drawColor(I)V
 
-    :goto_0
     return-void
 .end method
 
 .method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 23
+    .locals 24
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "ClickableViewAccessibility"
@@ -757,7 +755,7 @@
 
     move-object/from16 v0, p0
 
-    iget-object v1, v0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LRa/b;
+    iget-object v1, v0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LTa/b;
 
     iget-object v2, v0, Lcom/xiaomi/camera/hand/signature/SignatureView;->b:Landroid/graphics/Canvas;
 
@@ -777,7 +775,7 @@
 
     move-result-object v4
 
-    new-instance v5, LQa/b;
+    new-instance v5, LSa/b;
 
     const/4 v6, 0x0
 
@@ -795,19 +793,19 @@
 
     invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
-    iput v7, v5, LQa/b;->a:F
+    iput v7, v5, LSa/b;->a:F
 
-    iput v8, v5, LQa/b;->b:F
+    iput v8, v5, LSa/b;->b:F
 
-    iput-wide v9, v5, LQa/b;->c:J
+    iput-wide v9, v5, LSa/b;->c:J
 
-    iget-object v11, v1, LRa/b;->a:Ljava/util/ArrayList;
+    iget-object v11, v1, LTa/b;->a:Ljava/util/ArrayList;
 
     invoke-virtual {v11, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v12, v1, LRa/b;->b:Ljava/util/ArrayList;
+    iget-object v12, v1, LTa/b;->b:Ljava/util/ArrayList;
 
-    iget-object v13, v1, LRa/b;->g:LRa/a;
+    iget-object v13, v1, LTa/b;->g:LTa/a;
 
     const/4 v14, 0x1
 
@@ -815,18 +813,22 @@
 
     move/from16 v16, v7
 
-    if-eqz v3, :cond_11
+    if-eqz v3, :cond_12
 
     const-wide/high16 v17, 0x3ff0000000000000L    # 1.0
 
-    if-eq v3, v14, :cond_3
+    if-eq v3, v14, :cond_4
 
-    if-eq v3, v15, :cond_0
-
-    goto/16 :goto_8
+    if-eq v3, v15, :cond_1
 
     :cond_0
-    iget v2, v1, LRa/b;->j:I
+    :goto_0
+    move/from16 v21, v14
+
+    goto/16 :goto_9
+
+    :cond_1
+    iget v2, v1, LTa/b;->j:I
 
     invoke-virtual {v4}, Landroid/view/MotionEvent;->getActionIndex()I
 
@@ -836,11 +838,11 @@
 
     move-result v3
 
-    if-ne v2, v3, :cond_12
+    if-ne v2, v3, :cond_0
 
-    iget-object v2, v1, LRa/b;->f:LQa/a;
+    iget-object v2, v1, LTa/b;->f:LSa/a;
 
-    iget-wide v3, v2, LQa/a;->d:J
+    iget-wide v3, v2, LSa/a;->d:J
 
     sub-long v3, v9, v3
 
@@ -848,26 +850,26 @@
 
     cmp-long v3, v3, v19
 
-    if-gez v3, :cond_1
+    if-gez v3, :cond_2
 
-    goto/16 :goto_8
+    goto :goto_0
 
-    :cond_1
-    new-instance v3, LQa/a;
+    :cond_2
+    new-instance v3, LSa/a;
 
     move/from16 v4, v16
 
-    invoke-direct {v3, v4, v8}, LQa/a;-><init>(FF)V
+    invoke-direct {v3, v4, v8}, LSa/a;-><init>(FF)V
 
-    iput-wide v9, v3, LQa/a;->d:J
+    iput-wide v9, v3, LSa/a;->d:J
 
-    iget v5, v2, LQa/a;->a:F
+    iget v5, v2, LSa/a;->a:F
 
     sub-float/2addr v4, v5
 
     float-to-double v4, v4
 
-    iget v2, v2, LQa/a;->b:F
+    iget v2, v2, LSa/a;->b:F
 
     sub-float/2addr v8, v2
 
@@ -877,9 +879,9 @@
 
     move-result-wide v4
 
-    iget-object v2, v1, LRa/b;->f:LQa/a;
+    iget-object v2, v1, LTa/b;->f:LSa/a;
 
-    iget-wide v6, v2, LQa/a;->d:J
+    iget-wide v6, v2, LSa/a;->d:J
 
     sub-long/2addr v9, v6
 
@@ -891,7 +893,7 @@
 
     mul-double/2addr v6, v8
 
-    iget-wide v8, v1, LRa/b;->i:D
+    iget-wide v8, v1, LTa/b;->i:D
 
     const-wide v10, 0x3fbeb85200000000L    # 0.12000000476837158
 
@@ -915,9 +917,9 @@
 
     invoke-static {v6, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    iput-wide v8, v1, LRa/b;->i:D
+    iput-wide v8, v1, LTa/b;->i:D
 
-    iget v2, v1, LRa/b;->d:F
+    iget v2, v1, LTa/b;->d:F
 
     float-to-double v6, v2
 
@@ -941,73 +943,67 @@
 
     double-to-float v2, v6
 
-    iput v2, v3, LQa/a;->c:F
+    iput v2, v3, LSa/a;->c:F
 
     invoke-virtual {v13}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v2, v3, LQa/a;->a:F
+    iget v2, v3, LSa/a;->a:F
 
-    iget v6, v3, LQa/a;->b:F
+    iget v6, v3, LSa/a;->b:F
 
-    iget v7, v3, LQa/a;->c:F
+    iget v7, v3, LSa/a;->c:F
 
-    iget-object v8, v13, LRa/a;->a:Ljava/lang/Object;
+    iget-object v8, v13, LTa/a;->a:LSa/a;
 
-    check-cast v8, LQa/a;
-
-    iget-object v9, v13, LRa/a;->c:Ljava/lang/Object;
-
-    check-cast v9, LQa/a;
+    iget-object v9, v13, LTa/a;->c:LSa/a;
 
     invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v10, v9, LQa/a;->a:F
+    iget v10, v9, LSa/a;->a:F
 
-    iget v11, v9, LQa/a;->b:F
+    iget v11, v9, LSa/a;->b:F
 
-    iget v15, v9, LQa/a;->c:F
+    iget v15, v9, LSa/a;->c:F
 
-    invoke-virtual {v8, v10, v11, v15}, LQa/a;->a(FFF)V
+    invoke-virtual {v8, v10, v11, v15}, LSa/a;->a(FFF)V
 
-    iget-object v8, v13, LRa/a;->b:Ljava/lang/Object;
+    iget-object v8, v13, LTa/a;->b:LSa/a;
 
-    check-cast v8, LQa/a;
-
-    iget-object v10, v13, LRa/a;->d:Ljava/lang/Object;
-
-    check-cast v10, LQa/a;
+    iget-object v10, v13, LTa/a;->d:LSa/a;
 
     invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v11, v10, LQa/a;->a:F
+    iget v11, v10, LSa/a;->a:F
 
-    iget v15, v10, LQa/a;->b:F
+    iget v15, v10, LSa/a;->b:F
 
-    iget v14, v10, LQa/a;->c:F
+    move/from16 v21, v14
 
-    invoke-virtual {v8, v11, v15, v14}, LQa/a;->a(FFF)V
+    iget v14, v10, LSa/a;->c:F
 
-    iget v8, v10, LQa/a;->a:F
+    invoke-virtual {v8, v11, v15, v14}, LSa/a;->a(FFF)V
 
-    invoke-static {v8, v2}, LRa/a;->a(FF)F
+    iget v8, v10, LSa/a;->a:F
+
+    invoke-static {v8, v2}, LTa/a;->a(FF)F
 
     move-result v8
 
-    iget v11, v10, LQa/a;->b:F
+    iget v11, v10, LSa/a;->b:F
 
-    invoke-static {v11, v6}, LRa/a;->a(FF)F
+    invoke-static {v11, v6}, LTa/a;->a(FF)F
 
     move-result v11
 
-    iget v14, v10, LQa/a;->c:F
+    iget v14, v10, LSa/a;->c:F
 
-    invoke-static {v14, v7}, LRa/a;->a(FF)F
+    invoke-static {v14, v7}, LTa/a;->a(FF)F
 
     move-result v14
 
-    invoke-virtual {v9, v8, v11, v14}, LQa/a;->a(FFF)V
+    invoke-virtual {v9, v8, v11, v14}, LSa/a;->a(FFF)V
 
-    invoke-virtual {v10, v2, v6, v7}, LQa/a;->a(FFF)V
+    invoke-virtual {v10, v2, v6, v7}, LSa/a;->a(FFF)V
 
     const-wide/high16 v6, 0x4020000000000000L    # 8.0
 
@@ -1025,12 +1021,12 @@
 
     const-wide/16 v6, 0x0
 
-    :goto_0
+    :goto_1
     cmpg-double v2, v6, v17
 
-    if-gez v2, :cond_2
+    if-gez v2, :cond_3
 
-    invoke-virtual {v13, v6, v7}, LRa/a;->b(D)LQa/a;
+    invoke-virtual {v13, v6, v7}, LTa/a;->b(D)LSa/a;
 
     move-result-object v2
 
@@ -1038,17 +1034,19 @@
 
     add-double/2addr v6, v4
 
-    goto :goto_0
-
-    :cond_2
-    iput-object v3, v1, LRa/b;->f:LQa/a;
-
-    goto/16 :goto_8
+    goto :goto_1
 
     :cond_3
+    iput-object v3, v1, LTa/b;->f:LSa/a;
+
+    goto/16 :goto_9
+
+    :cond_4
+    move/from16 v21, v14
+
     move/from16 v3, v16
 
-    iget v6, v1, LRa/b;->j:I
+    iget v6, v1, LTa/b;->j:I
 
     invoke-virtual {v4}, Landroid/view/MotionEvent;->getActionIndex()I
 
@@ -1058,7 +1056,7 @@
 
     move-result v4
 
-    if-ne v6, v4, :cond_10
+    if-ne v6, v4, :cond_11
 
     invoke-virtual {v11}, Ljava/util/ArrayList;->size()I
 
@@ -1066,38 +1064,38 @@
 
     const/4 v6, 0x3
 
-    if-le v4, v6, :cond_f
+    if-le v4, v6, :cond_10
 
     invoke-virtual {v12}, Ljava/util/ArrayList;->size()I
 
     move-result v4
 
-    if-le v4, v6, :cond_f
+    if-le v4, v6, :cond_10
 
-    new-instance v4, LQa/b;
+    new-instance v4, LSa/b;
 
-    invoke-direct {v4}, LQa/b;-><init>()V
+    invoke-direct {v4}, LSa/b;-><init>()V
 
-    new-instance v6, LQa/b;
+    new-instance v6, LSa/b;
 
-    invoke-direct {v6}, LQa/b;-><init>()V
+    invoke-direct {v6}, LSa/b;-><init>()V
 
     invoke-virtual {v11}, Ljava/util/ArrayList;->size()I
 
     move-result v7
 
-    const/4 v8, 0x1
+    add-int/lit8 v7, v7, -0x1
 
-    sub-int/2addr v7, v8
+    move/from16 v8, v21
 
-    :goto_1
-    if-lt v7, v8, :cond_5
+    :goto_2
+    if-lt v7, v8, :cond_6
 
     invoke-virtual {v11, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v4
 
-    check-cast v4, LQa/b;
+    check-cast v4, LSa/b;
 
     add-int/lit8 v6, v7, -0x1
 
@@ -1105,38 +1103,38 @@
 
     move-result-object v6
 
-    check-cast v6, LQa/b;
+    check-cast v6, LSa/b;
 
-    iget v8, v4, LQa/b;->a:F
+    iget v8, v4, LSa/b;->a:F
 
-    iget v9, v6, LQa/b;->a:F
-
-    cmpl-float v8, v8, v9
-
-    if-nez v8, :cond_5
-
-    iget v8, v4, LQa/b;->b:F
-
-    iget v9, v6, LQa/b;->b:F
+    iget v9, v6, LSa/b;->a:F
 
     cmpl-float v8, v8, v9
 
-    if-eqz v8, :cond_4
+    if-nez v8, :cond_6
 
-    goto :goto_2
+    iget v8, v4, LSa/b;->b:F
 
-    :cond_4
+    iget v9, v6, LSa/b;->b:F
+
+    cmpl-float v8, v8, v9
+
+    if-eqz v8, :cond_5
+
+    goto :goto_3
+
+    :cond_5
     add-int/lit8 v7, v7, -0x1
 
     const/4 v8, 0x1
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_5
-    :goto_2
-    iget v7, v4, LQa/b;->a:F
+    :cond_6
+    :goto_3
+    iget v7, v4, LSa/b;->a:F
 
-    iget v8, v6, LQa/b;->a:F
+    iget v8, v6, LSa/b;->a:F
 
     sub-float v9, v7, v8
 
@@ -1144,9 +1142,9 @@
 
     move-result v9
 
-    iget v4, v4, LQa/b;->b:F
+    iget v4, v4, LSa/b;->b:F
 
-    iget v6, v6, LQa/b;->b:F
+    iget v6, v6, LSa/b;->b:F
 
     sub-float v10, v4, v6
 
@@ -1154,50 +1152,50 @@
 
     move-result v10
 
-    iget-object v11, v1, LRa/b;->h:Landroid/content/Context;
+    iget-object v11, v1, LTa/b;->h:Landroid/content/Context;
 
     const/4 v14, 0x7
 
-    invoke-static {v11, v14}, Ljc/c;->r(Landroid/content/Context;I)I
+    invoke-static {v11, v14}, LH7/a;->e(Landroid/content/Context;I)I
 
     move-result v11
 
     int-to-float v11, v11
 
-    iget-object v14, v1, LRa/b;->f:LQa/a;
+    iget-object v14, v1, LTa/b;->f:LSa/a;
 
-    iget v14, v14, LQa/a;->c:F
+    iget v14, v14, LSa/a;->c:F
 
-    iget v15, v1, LRa/b;->d:F
+    iget v15, v1, LTa/b;->d:F
 
-    const/high16 v21, 0x3f000000    # 0.5f
+    const/high16 v22, 0x3f000000    # 0.5f
 
-    mul-float v15, v15, v21
+    mul-float v15, v15, v22
 
     cmpl-float v14, v14, v15
 
-    if-lez v14, :cond_6
+    if-lez v14, :cond_7
 
-    mul-float v11, v11, v21
+    mul-float v11, v11, v22
 
-    :cond_6
+    :cond_7
     float-to-double v14, v9
 
-    move-object/from16 v21, v12
+    move/from16 v23, v6
 
-    move-object/from16 v22, v13
+    move/from16 v22, v7
 
-    float-to-double v12, v10
+    float-to-double v6, v10
 
-    invoke-static {v14, v15, v12, v13}, Ljava/lang/Math;->hypot(DD)D
+    invoke-static {v14, v15, v6, v7}, Ljava/lang/Math;->hypot(DD)D
 
-    move-result-wide v12
+    move-result-wide v6
 
     mul-float/2addr v9, v11
 
     float-to-double v14, v9
 
-    div-double/2addr v14, v12
+    div-double/2addr v14, v6
 
     double-to-float v9, v14
 
@@ -1205,105 +1203,105 @@
 
     float-to-double v14, v10
 
-    div-double/2addr v14, v12
+    div-double/2addr v14, v6
 
-    double-to-float v10, v14
+    double-to-float v6, v14
 
-    cmpl-float v12, v4, v6
+    cmpl-float v7, v4, v23
 
-    iget v5, v5, LQa/b;->b:F
+    iget v5, v5, LSa/b;->b:F
 
-    if-nez v12, :cond_9
+    if-nez v7, :cond_a
 
-    cmpl-float v4, v7, v8
+    cmpl-float v4, v22, v8
 
-    if-lez v4, :cond_7
+    if-lez v4, :cond_8
 
     add-float v7, v3, v9
 
-    goto :goto_6
+    goto :goto_7
 
-    :cond_7
-    cmpg-float v4, v7, v8
+    :cond_8
+    cmpg-float v4, v22, v8
 
-    if-gez v4, :cond_8
+    if-gez v4, :cond_9
+
+    sub-float v7, v3, v9
+
+    goto :goto_7
+
+    :cond_9
+    :goto_4
+    move v7, v3
+
+    goto :goto_7
+
+    :cond_a
+    cmpl-float v10, v22, v8
+
+    if-nez v10, :cond_c
+
+    if-lez v7, :cond_b
+
+    add-float/2addr v5, v9
+
+    goto :goto_4
+
+    :cond_b
+    cmpg-float v4, v22, v8
+
+    if-gez v4, :cond_9
+
+    sub-float/2addr v5, v9
+
+    goto :goto_4
+
+    :cond_c
+    if-lez v10, :cond_e
+
+    cmpg-float v4, v4, v23
+
+    if-gez v4, :cond_d
+
+    add-float v7, v3, v9
+
+    :goto_5
+    sub-float/2addr v5, v6
+
+    goto :goto_7
+
+    :cond_d
+    add-float v7, v3, v9
+
+    :goto_6
+    add-float/2addr v5, v6
+
+    goto :goto_7
+
+    :cond_e
+    cmpg-float v8, v22, v8
+
+    if-gez v8, :cond_9
+
+    cmpg-float v4, v4, v23
+
+    if-gez v4, :cond_9
+
+    if-lez v7, :cond_f
 
     sub-float v7, v3, v9
 
     goto :goto_6
 
-    :cond_8
-    :goto_3
-    move v7, v3
-
-    goto :goto_6
-
-    :cond_9
-    cmpl-float v13, v7, v8
-
-    if-nez v13, :cond_b
-
-    if-lez v12, :cond_a
-
-    add-float/2addr v5, v9
-
-    goto :goto_3
-
-    :cond_a
-    cmpg-float v4, v7, v8
-
-    if-gez v4, :cond_8
-
-    sub-float/2addr v5, v9
-
-    goto :goto_3
-
-    :cond_b
-    if-lez v13, :cond_d
-
-    cmpg-float v4, v4, v6
-
-    if-gez v4, :cond_c
-
-    add-float v7, v3, v9
-
-    :goto_4
-    sub-float/2addr v5, v10
-
-    goto :goto_6
-
-    :cond_c
-    add-float v7, v3, v9
-
-    :goto_5
-    add-float/2addr v5, v10
-
-    goto :goto_6
-
-    :cond_d
-    cmpg-float v7, v7, v8
-
-    if-gez v7, :cond_8
-
-    cmpg-float v4, v4, v6
-
-    if-gez v4, :cond_8
-
-    if-lez v12, :cond_e
-
+    :cond_f
     sub-float v7, v3, v9
 
     goto :goto_5
 
-    :cond_e
-    sub-float v7, v3, v9
+    :goto_7
+    iget-object v3, v1, LTa/b;->f:LSa/a;
 
-    goto :goto_4
-
-    :goto_6
-    iget-object v3, v1, LRa/b;->f:LQa/a;
-
-    iget v3, v3, LQa/a;->c:F
+    iget v3, v3, LSa/a;->c:F
 
     const v4, 0x3e4ccccd    # 0.2f
 
@@ -1315,69 +1313,59 @@
 
     move-result v3
 
-    invoke-virtual/range {v22 .. v22}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v13}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-object/from16 v6, v22
+    iget-object v4, v13, LTa/a;->a:LSa/a;
 
-    iget-object v4, v6, LRa/a;->a:Ljava/lang/Object;
-
-    check-cast v4, LQa/a;
-
-    iget-object v8, v6, LRa/a;->c:Ljava/lang/Object;
-
-    check-cast v8, LQa/a;
+    iget-object v6, v13, LTa/a;->c:LSa/a;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v9, v8, LQa/a;->a:F
+    iget v8, v6, LSa/a;->a:F
 
-    iget v10, v8, LQa/a;->b:F
+    iget v9, v6, LSa/a;->b:F
 
-    iget v12, v8, LQa/a;->c:F
+    iget v10, v6, LSa/a;->c:F
 
-    invoke-virtual {v4, v9, v10, v12}, LQa/a;->a(FFF)V
+    invoke-virtual {v4, v8, v9, v10}, LSa/a;->a(FFF)V
 
-    iget-object v4, v6, LRa/a;->b:Ljava/lang/Object;
+    iget-object v4, v13, LTa/a;->b:LSa/a;
 
-    check-cast v4, LQa/a;
-
-    iget-object v9, v6, LRa/a;->d:Ljava/lang/Object;
-
-    check-cast v9, LQa/a;
+    iget-object v8, v13, LTa/a;->d:LSa/a;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v10, v9, LQa/a;->a:F
+    iget v9, v8, LSa/a;->a:F
 
-    iget v12, v9, LQa/a;->b:F
+    iget v10, v8, LSa/a;->b:F
 
-    iget v13, v9, LQa/a;->c:F
+    iget v14, v8, LSa/a;->c:F
 
-    invoke-virtual {v4, v10, v12, v13}, LQa/a;->a(FFF)V
+    invoke-virtual {v4, v9, v10, v14}, LSa/a;->a(FFF)V
 
-    iget v4, v9, LQa/a;->a:F
+    iget v4, v8, LSa/a;->a:F
 
-    invoke-static {v4, v7}, LRa/a;->a(FF)F
+    invoke-static {v4, v7}, LTa/a;->a(FF)F
 
     move-result v4
 
-    iget v10, v9, LQa/a;->b:F
+    iget v9, v8, LSa/a;->b:F
 
-    invoke-static {v10, v5}, LRa/a;->a(FF)F
+    invoke-static {v9, v5}, LTa/a;->a(FF)F
 
-    move-result v10
+    move-result v9
 
-    invoke-virtual {v8, v4, v10, v3}, LQa/a;->a(FFF)V
+    invoke-virtual {v6, v4, v9, v3}, LSa/a;->a(FFF)V
 
-    invoke-virtual {v9, v7, v5, v3}, LQa/a;->a(FFF)V
+    invoke-virtual {v8, v7, v5, v3}, LSa/a;->a(FFF)V
 
     float-to-double v3, v11
 
     const/4 v5, 0x5
 
-    int-to-double v7, v5
+    int-to-double v5, v5
 
-    div-double/2addr v3, v7
+    div-double/2addr v3, v5
 
     invoke-static {v3, v4}, Ljava/lang/Math;->ceil(D)D
 
@@ -1389,48 +1377,42 @@
 
     div-double v3, v17, v3
 
-    const-wide/16 v7, 0x0
+    const-wide/16 v6, 0x0
 
-    :goto_7
-    cmpg-double v5, v7, v17
+    :goto_8
+    cmpg-double v5, v6, v17
 
-    if-gez v5, :cond_f
+    if-gez v5, :cond_10
 
-    invoke-virtual {v6, v7, v8}, LRa/a;->b(D)LQa/a;
+    invoke-virtual {v13, v6, v7}, LTa/a;->b(D)LSa/a;
 
     move-result-object v5
 
-    move-object/from16 v11, v21
+    invoke-virtual {v12, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v11, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    add-double/2addr v7, v3
-
-    goto :goto_7
-
-    :cond_f
-    invoke-virtual {v1, v2}, LRa/b;->a(Landroid/graphics/Canvas;)V
-
-    iget-object v1, v1, LRa/b;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
+    add-double/2addr v6, v3
 
     goto :goto_8
 
     :cond_10
-    invoke-virtual {v1, v2}, LRa/b;->a(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, v2}, LTa/b;->a(Landroid/graphics/Canvas;)V
 
-    iget-object v1, v1, LRa/b;->b:Ljava/util/ArrayList;
+    iget-object v1, v1, LTa/b;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
 
-    goto :goto_8
+    goto :goto_9
 
     :cond_11
-    move-object v11, v12
+    invoke-virtual {v1, v2}, LTa/b;->a(Landroid/graphics/Canvas;)V
 
-    move-object v6, v13
+    iget-object v1, v1, LTa/b;->b:Ljava/util/ArrayList;
 
+    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
+
+    goto :goto_9
+
+    :cond_12
     move/from16 v3, v16
 
     const/4 v2, 0x0
@@ -1439,84 +1421,75 @@
 
     move-result v4
 
-    iput v4, v1, LRa/b;->j:I
+    iput v4, v1, LTa/b;->j:I
 
-    invoke-virtual {v11}, Ljava/util/ArrayList;->clear()V
+    invoke-virtual {v12}, Ljava/util/ArrayList;->clear()V
 
-    new-instance v2, LQa/a;
+    new-instance v2, LSa/a;
 
-    iget v4, v1, LRa/b;->d:F
+    iget v4, v1, LTa/b;->d:F
 
-    invoke-direct {v2, v3, v8, v4}, LQa/a;-><init>(FFF)V
+    invoke-direct {v2, v3, v8, v4}, LSa/a;-><init>(FFF)V
 
-    iput-wide v9, v2, LQa/a;->d:J
+    iput-wide v9, v2, LSa/a;->d:J
 
-    iput-object v2, v1, LRa/b;->e:LQa/a;
+    iput-object v2, v1, LTa/b;->e:LSa/a;
 
-    iput-object v2, v1, LRa/b;->f:LQa/a;
+    iput-object v2, v1, LTa/b;->f:LSa/a;
 
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v13}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v3, v2, LQa/a;->a:F
+    iget v3, v2, LSa/a;->a:F
 
-    iget v4, v2, LQa/a;->b:F
+    iget v4, v2, LSa/a;->b:F
 
-    iget v2, v2, LQa/a;->c:F
+    iget v2, v2, LSa/a;->c:F
 
-    iget-object v5, v6, LRa/a;->a:Ljava/lang/Object;
+    iget-object v5, v13, LTa/a;->a:LSa/a;
 
-    check-cast v5, LQa/a;
+    invoke-virtual {v5, v3, v4, v2}, LSa/a;->a(FFF)V
 
-    invoke-virtual {v5, v3, v4, v2}, LQa/a;->a(FFF)V
-
-    invoke-static {v3, v3}, LRa/a;->a(FF)F
+    invoke-static {v3, v3}, LTa/a;->a(FF)F
 
     move-result v5
 
-    invoke-static {v4, v4}, LRa/a;->a(FF)F
+    invoke-static {v4, v4}, LTa/a;->a(FF)F
+
+    move-result v6
+
+    invoke-static {v2, v2}, LTa/a;->a(FF)F
 
     move-result v7
 
-    invoke-static {v2, v2}, LRa/a;->a(FF)F
+    iget-object v8, v13, LTa/a;->c:LSa/a;
 
-    move-result v8
+    invoke-virtual {v8, v5, v6, v7}, LSa/a;->a(FFF)V
 
-    iget-object v9, v6, LRa/a;->c:Ljava/lang/Object;
-
-    check-cast v9, LQa/a;
-
-    invoke-virtual {v9, v5, v7, v8}, LQa/a;->a(FFF)V
-
-    invoke-static {v3, v5}, LRa/a;->a(FF)F
+    invoke-static {v3, v5}, LTa/a;->a(FF)F
 
     move-result v5
 
-    invoke-static {v4, v7}, LRa/a;->a(FF)F
+    invoke-static {v4, v6}, LTa/a;->a(FF)F
+
+    move-result v6
+
+    invoke-static {v2, v7}, LTa/a;->a(FF)F
 
     move-result v7
 
-    invoke-static {v2, v8}, LRa/a;->a(FF)F
+    iget-object v8, v13, LTa/a;->b:LSa/a;
 
-    move-result v8
+    invoke-virtual {v8, v5, v6, v7}, LSa/a;->a(FFF)V
 
-    iget-object v9, v6, LRa/a;->b:Ljava/lang/Object;
+    iget-object v5, v13, LTa/a;->d:LSa/a;
 
-    check-cast v9, LQa/a;
-
-    invoke-virtual {v9, v5, v7, v8}, LQa/a;->a(FFF)V
-
-    iget-object v5, v6, LRa/a;->d:Ljava/lang/Object;
-
-    check-cast v5, LQa/a;
-
-    invoke-virtual {v5, v3, v4, v2}, LQa/a;->a(FFF)V
+    invoke-virtual {v5, v3, v4, v2}, LSa/a;->a(FFF)V
 
     const-wide/16 v2, 0x0
 
-    iput-wide v2, v1, LRa/b;->i:D
+    iput-wide v2, v1, LTa/b;->i:D
 
-    :cond_12
-    :goto_8
+    :goto_9
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v1
@@ -1525,19 +1498,19 @@
 
     if-eq v1, v2, :cond_13
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_13
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    iput-boolean v1, v0, Lcom/xiaomi/camera/hand/signature/SignatureView;->i:Z
+    iput-boolean v2, v0, Lcom/xiaomi/camera/hand/signature/SignatureView;->i:Z
 
-    :goto_9
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    :goto_a
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
-    const/4 v0, 0x1
+    const/16 v21, 0x1
 
-    return v0
+    return v21
 .end method
 
 .method public setPenColor(I)V
@@ -1567,7 +1540,7 @@
     :cond_0
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LRa/b;
+    iget-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->d:LTa/b;
 
     iget-object p0, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->a:Landroid/graphics/Paint;
 
@@ -1580,21 +1553,21 @@
     invoke-direct {p0}, Landroid/graphics/Paint;-><init>()V
 
     :cond_1
-    iput-object p0, p1, LRa/b;->c:Landroid/graphics/Paint;
+    iput-object p0, p1, LTa/b;->c:Landroid/graphics/Paint;
 
     invoke-virtual {p0}, Landroid/graphics/Paint;->getStrokeWidth()F
 
     move-result p0
 
-    iput p0, p1, LRa/b;->d:F
+    iput p0, p1, LTa/b;->d:F
 
     return-void
 .end method
 
-.method public setSignatureStateListener(LPa/e;)V
+.method public setSignatureStateListener(LRa/e;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->p:LPa/e;
+    iput-object p1, p0, Lcom/xiaomi/camera/hand/signature/SignatureView;->p:LRa/e;
 
     return-void
 .end method

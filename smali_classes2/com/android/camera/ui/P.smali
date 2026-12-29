@@ -27,7 +27,7 @@
 
 
 # virtual methods
-.method public final d(Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;Z)V
+.method public final b(Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;Z)V
     .locals 1
 
     sget v0, Lcom/android/camera/ui/ModeSelectView;->o:I
@@ -38,23 +38,23 @@
 
     iget-boolean p0, p0, Lcom/android/camera/ui/P;->b:Z
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_2
 
     const/4 p2, 0x1
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->a()V
+    invoke-virtual {p0}, Lqc/c;->a()V
 
     iget-object p0, p1, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;->a:Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
     invoke-virtual {v0, p2, p0}, Lcom/android/camera/ui/ModeSelectView;->j(ZLcom/android/camera/ui/StrokeAdaptiveTextView;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;->a:Lcom/android/camera/ui/StrokeAdaptiveTextView;
@@ -63,29 +63,28 @@
 
     move-result p0
 
-    if-nez p0, :cond_3
+    if-nez p0, :cond_1
 
     iget-object p0, p1, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;->a:Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
     invoke-virtual {v0, p2, p0}, Lcom/android/camera/ui/ModeSelectView;->j(ZLcom/android/camera/ui/StrokeAdaptiveTextView;)V
 
-    goto :goto_0
-
     :cond_1
+    return-void
+
+    :cond_2
     const/4 p2, 0x0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_3
 
     iget-object p0, p1, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;->a:Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setSelected(Z)V
 
-    :cond_2
+    :cond_3
     iget-object p0, p1, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;->a:Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
     invoke-virtual {v0, p2, p0}, Lcom/android/camera/ui/ModeSelectView;->j(ZLcom/android/camera/ui/StrokeAdaptiveTextView;)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method

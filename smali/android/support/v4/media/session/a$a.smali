@@ -144,7 +144,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-interface {p0, p1}, Landroid/support/v4/media/session/a;->H(Landroid/support/v4/media/session/ParcelableVolumeInfo;)V
+    invoke-interface {p0, p1}, Landroid/support/v4/media/session/a;->C(Landroid/support/v4/media/session/ParcelableVolumeInfo;)V
 
     return v1
 
@@ -166,7 +166,7 @@
     check-cast p1, Landroid/os/Bundle;
 
     :cond_1
-    invoke-interface {p0}, Landroid/support/v4/media/session/a;->z()V
+    invoke-interface {p0}, Landroid/support/v4/media/session/a;->w()V
 
     return v1
 
@@ -188,7 +188,7 @@
     check-cast p1, Ljava/lang/CharSequence;
 
     :cond_2
-    invoke-interface {p0}, Landroid/support/v4/media/session/a;->d0()V
+    invoke-interface {p0}, Landroid/support/v4/media/session/a;->Z()V
 
     return v1
 
@@ -199,7 +199,7 @@
 
     invoke-virtual {p2, p1}, Landroid/os/Parcel;->createTypedArrayList(Landroid/os/Parcelable$Creator;)Ljava/util/ArrayList;
 
-    invoke-interface {p0}, Landroid/support/v4/media/session/a;->a0()V
+    invoke-interface {p0}, Landroid/support/v4/media/session/a;->V()V
 
     return v1
 
@@ -258,7 +258,7 @@
     :pswitch_b
     invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    invoke-interface {p0}, Landroid/support/v4/media/session/a;->N()V
+    invoke-interface {p0}, Landroid/support/v4/media/session/a;->J()V
 
     return v1
 

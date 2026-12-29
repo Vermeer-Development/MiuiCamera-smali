@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:layout_gravity="bottom|center" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <com.android.camera.ui.CombineSlideView android:id="@id/manually_extra_combineslideview" android:layout_width="fill_parent" android:layout_height="@dimen/dm9" />
-</FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/parameter_description_multi_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dah">
+        <TextView android:gravity="center_vertical" android:id="@id/parameter_description_multi_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dau" android:fallbackLineSpacing="false" style="@style/hb4" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/parameter_description_list" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/dan" />
+</LinearLayout>

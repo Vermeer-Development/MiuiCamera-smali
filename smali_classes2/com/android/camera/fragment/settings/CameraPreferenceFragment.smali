@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LN3/c;
+.implements LP3/c;
 
 
 # static fields
@@ -71,180 +71,6 @@
 
 
 # virtual methods
-.method public E6(Ljava/lang/String;)V
-    .locals 11
-
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
-
-    if-eqz v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-static {}, Lt6/g;->d()Z
-
-    move-result v0
-
-    const v1, 0x7f140599
-
-    const-string v2, "pref_earphone_key"
-
-    if-eqz v0, :cond_2
-
-    invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_1
-
-    const p1, 0x7f1402d9
-
-    goto :goto_0
-
-    :cond_1
-    const p1, 0x7f14080f
-
-    :goto_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p1
-
-    const v0, 0x7f140824
-
-    invoke-virtual {p1, v0}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    new-instance v6, LA2/b;
-
-    const/16 p1, 0x1c
-
-    invoke-direct {v6, p0, p1}, LA2/b;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p1
-
-    invoke-virtual {p1, v1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
-
-    move-result-object v9
-
-    new-instance v10, Li2/g;
-
-    const/4 p1, 0x7
-
-    invoke-direct {v10, p0, p1}, Li2/g;-><init>(Ljava/lang/Object;I)V
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x0
-
-    const/4 v3, 0x0
-
-    invoke-static/range {v2 .. v10}, Ljc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
-
-    goto :goto_2
-
-    :cond_2
-    invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_3
-
-    const p1, 0x7f1402db
-
-    goto :goto_1
-
-    :cond_3
-    const p1, 0x7f140811
-
-    :goto_1
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object v4
-
-    const p1, 0x7f140822
-
-    invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    new-instance v6, LJ1/c;
-
-    const/16 p1, 0x18
-
-    invoke-direct {v6, p0, p1}, LJ1/c;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object v9
-
-    new-instance v10, Lu2/e;
-
-    const/4 p1, 0x0
-
-    invoke-direct {v10, p0, p1}, Lu2/e;-><init>(Ljava/lang/Object;I)V
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x0
-
-    const/4 v3, 0x0
-
-    invoke-static/range {v2 .. v10}, Ljc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
-
-    :goto_2
-    iget-object p0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
-
-    const/4 p1, 0x0
-
-    invoke-virtual {p0, p1}, Lmiuix/appcompat/app/AlertDialog;->setCanceledOnTouchOutside(Z)V
-
-    return-void
-.end method
-
-.method public Ki()V
-    .locals 1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
-
-    :cond_0
-    return-void
-.end method
-
 .method public final Lg(Landroidx/preference/PreferenceGroup;Landroidx/preference/Preference$OnPreferenceChangeListener;)V
     .locals 4
 
@@ -292,7 +118,181 @@
     return-void
 .end method
 
-.method public Mi(Ljava/lang/String;)Z
+.method public Li()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
+
+    :cond_0
+    return-void
+.end method
+
+.method public M6(Ljava/lang/String;)V
+    .locals 11
+
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-static {}, Lv6/g;->c()Z
+
+    move-result v0
+
+    const v1, 0x7f1405e2
+
+    const-string v2, "pref_earphone_key"
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    const p1, 0x7f1402df
+
+    goto :goto_0
+
+    :cond_1
+    const p1, 0x7f1408d9
+
+    :goto_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p1
+
+    const v0, 0x7f1408ee
+
+    invoke-virtual {p1, v0}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    new-instance v6, LC/z1;
+
+    const/16 p1, 0x1a
+
+    invoke-direct {v6, p0, p1}, LC/z1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v9
+
+    new-instance v10, Lve/j;
+
+    const/4 p1, 0x1
+
+    invoke-direct {v10, p0, p1}, Lve/j;-><init>(Ljava/lang/Object;I)V
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-static/range {v2 .. v10}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
+
+    goto :goto_2
+
+    :cond_2
+    invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    const p1, 0x7f1402e1
+
+    goto :goto_1
+
+    :cond_3
+    const p1, 0x7f1408db
+
+    :goto_1
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    const p1, 0x7f1408ec
+
+    invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    new-instance v6, Lgd/d;
+
+    const/16 p1, 0x9
+
+    invoke-direct {v6, p0, p1}, Lgd/d;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v9
+
+    new-instance v10, LC3/V1;
+
+    const/16 p1, 0x1b
+
+    invoke-direct {v10, p0, p1}, LC3/V1;-><init>(Ljava/lang/Object;I)V
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-static/range {v2 .. v10}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
+
+    :goto_2
+    iget-object p0, p0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Q:Lmiuix/appcompat/app/AlertDialog;
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1}, Lmiuix/appcompat/app/AlertDialog;->setCanceledOnTouchOutside(Z)V
+
+    return-void
+.end method
+
+.method public Ni(Ljava/lang/String;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -300,7 +300,7 @@
     return p0
 .end method
 
-.method public Ni(Landroidx/preference/CheckBoxPreference;Ljava/lang/String;ZLandroid/content/SharedPreferences;)V
+.method public Oi(Landroidx/preference/CheckBoxPreference;Ljava/lang/String;ZLandroid/content/SharedPreferences;)V
     .locals 1
 
     const-string v0, "pref_camera_movie_solid_key"
@@ -311,17 +311,17 @@
 
     if-eqz v0, :cond_1
 
-    iget-object p2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object p2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
-    iget p2, p2, Lu2/f;->a:I
+    iget p2, p2, Lw2/e;->a:I
 
     invoke-static {p2}, Lcom/android/camera/data/data/j;->E(I)Ljava/lang/String;
 
     move-result-object p2
 
-    iget-object p0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object p0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
-    iget p0, p0, Lu2/f;->a:I
+    iget p0, p0, Lw2/e;->a:I
 
     invoke-static {p0}, Lcom/android/camera/data/data/j;->E(I)Ljava/lang/String;
 
@@ -337,24 +337,24 @@
 
     if-eqz p0, :cond_0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    instance-of p0, p0, L緌緀緂綁緂緆綁緋緊緙緆緌緊綁緗緆緎緀緂緆綁緬緀緂緂緀緁緻緎緍緃緊緛;
+    instance-of p0, p0, L溝溑溓滐溓溗滐溚溛溈溗溝溛滐溆溗溟溑溓溗滐溽溑溓溓溑源溪溟溜溒溛溊;
 
     xor-int/2addr p3, p0
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0, p2, p3}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {p0, p2, p3}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -377,7 +377,7 @@
     return-void
 .end method
 
-.method public Oi(Lcom/android/camera/ui/ValuePreference;)V
+.method public Pi(Lcom/android/camera/ui/ValuePreference;)V
     .locals 4
 
     invoke-virtual {p1}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
@@ -386,7 +386,7 @@
 
     const-string/jumbo v0, "updateValuePreference: key is "
 
-    invoke-static {v0, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -406,11 +406,11 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {p0}, Lu2/g;->a(Ljava/lang/String;)Lu2/h;
+    invoke-static {p0}, Lw2/f;->a(Ljava/lang/String;)Lw2/g;
 
     move-result-object v0
 
-    iget-object v1, v0, Lu2/h;->e:Ljava/lang/String;
+    iget-object v1, v0, Lw2/g;->e:Ljava/lang/String;
 
     invoke-static {p0, v1}, Lcom/android/camera/data/data/j;->M(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -420,15 +420,15 @@
 
     invoke-static {p0, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v2, v0, Lu2/h;->c:[Ljava/lang/String;
+    iget-object v2, v0, Lw2/g;->c:[Ljava/lang/String;
 
-    invoke-static {v2, p0}, Llf/k;->J([Ljava/lang/Object;Ljava/lang/Object;)I
+    invoke-static {v2, p0}, Lof/l;->R([Ljava/lang/Object;Ljava/lang/Object;)I
 
     move-result p0
 
     const/4 v3, -0x1
 
-    iget-object v0, v0, Lu2/h;->b:[Ljava/lang/String;
+    iget-object v0, v0, Lw2/g;->b:[Ljava/lang/String;
 
     if-eq p0, v3, :cond_0
 
@@ -437,7 +437,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v2, v1}, Llf/k;->J([Ljava/lang/Object;Ljava/lang/Object;)I
+    invoke-static {v2, v1}, Lof/l;->R([Ljava/lang/Object;Ljava/lang/Object;)I
 
     move-result p0
 
@@ -450,7 +450,7 @@
     return-void
 .end method
 
-.method public Ug()V
+.method public fh()V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -460,121 +460,9 @@
     return-void
 .end method
 
-.method public Wc()V
+.method public id()V
     .locals 0
 
-    return-void
-.end method
-
-.method public nh(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
-    .locals 6
-
-    if-nez p1, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p1}, Landroidx/preference/PreferenceGroup;->getPreferenceCount()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    move v2, v1
-
-    :goto_0
-    if-ge v2, v0, :cond_5
-
-    invoke-virtual {p1, v2}, Landroidx/preference/PreferenceGroup;->getPreference(I)Landroidx/preference/Preference;
-
-    move-result-object v3
-
-    instance-of v4, v3, Lcom/android/camera/ui/PreviewListPreference;
-
-    if-eqz v4, :cond_1
-
-    move-object v4, v3
-
-    check-cast v4, Lcom/android/camera/ui/PreviewListPreference;
-
-    invoke-static {v4, p2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Fe(Lcom/android/camera/ui/PreviewListPreference;Landroid/content/SharedPreferences;)Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Lmiuix/preference/DropDownPreference;->setValue(Ljava/lang/String;)V
-
-    invoke-virtual {v3, v1}, Landroidx/preference/Preference;->setPersistent(Z)V
-
-    goto :goto_1
-
-    :cond_1
-    instance-of v4, v3, Landroidx/preference/CheckBoxPreference;
-
-    if-eqz v4, :cond_2
-
-    check-cast v3, Landroidx/preference/CheckBoxPreference;
-
-    invoke-virtual {v3}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v3}, Landroidx/preference/TwoStatePreference;->isChecked()Z
-
-    move-result v5
-
-    invoke-virtual {p0, v3, v4, v5, p2}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Ni(Landroidx/preference/CheckBoxPreference;Ljava/lang/String;ZLandroid/content/SharedPreferences;)V
-
-    goto :goto_1
-
-    :cond_2
-    instance-of v4, v3, Lcom/android/camera/ui/ValuePreference;
-
-    if-eqz v4, :cond_3
-
-    check-cast v3, Lcom/android/camera/ui/ValuePreference;
-
-    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Oi(Lcom/android/camera/ui/ValuePreference;)V
-
-    goto :goto_1
-
-    :cond_3
-    instance-of v4, v3, Landroidx/preference/PreferenceGroup;
-
-    if-eqz v4, :cond_4
-
-    check-cast v3, Landroidx/preference/PreferenceGroup;
-
-    invoke-virtual {p0, v3, p2}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->nh(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
-
-    goto :goto_1
-
-    :cond_4
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    const-string v5, "no need update preference for "
-
-    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v4, "CameraPreferenceFragment"
-
-    invoke-static {v4, v3}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
-
-    :goto_1
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    :cond_5
     return-void
 .end method
 
@@ -585,11 +473,11 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LA/i4;->u(Landroid/content/Context;)V
+    invoke-static {v0}, LVg/I;->s(Landroid/content/Context;)V
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->onCreate(Landroid/os/Bundle;)V
 
-    invoke-static {}, Lt6/g;->d()Z
+    invoke-static {}, Lv6/g;->c()Z
 
     move-result p1
 
@@ -680,7 +568,7 @@
 
     invoke-static {v1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Mi(Ljava/lang/String;)Z
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Ni(Ljava/lang/String;)Z
 
     move-result p0
 
@@ -698,7 +586,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->C:Ljava/lang/String;
 
-    invoke-virtual {p0, v0}, Lmiuix/preference/PreferenceFragment;->Ha(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Lmiuix/preference/PreferenceFragment;->Na(Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -709,16 +597,16 @@
 
     invoke-super {p0}, Lmiuix/preference/PreferenceFragment;->onStop()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Ki()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Li()V
 
-    sget-object p0, Lfc/h;->a:Lio/reactivex/disposables/Disposable;
+    sget-object p0, Lhc/h;->a:Lio/reactivex/disposables/Disposable;
 
     if-eqz p0, :cond_0
 
     invoke-interface {p0}, Lio/reactivex/disposables/Disposable;->dispose()V
 
     :cond_0
-    sget-object p0, Lfc/h;->b:Lcom/xiaomi/camera/upgrade/fragment/UpdateDialogFragment;
+    sget-object p0, Lhc/h;->b:Lcom/xiaomi/camera/upgrade/fragment/UpdateDialogFragment;
 
     if-eqz p0, :cond_2
 
@@ -733,21 +621,134 @@
     invoke-virtual {v0}, Ljava/util/LinkedList;->clear()V
 
     :cond_1
-    invoke-virtual {p0}, Lcom/xiaomi/camera/upgrade/fragment/UpdateDialogFragment;->J9()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/upgrade/fragment/UpdateDialogFragment;->V9()V
 
     :cond_2
     return-void
 .end method
 
-.method public sf()I
+.method public th(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
+    .locals 6
+
+    if-nez p1, :cond_0
+
+    goto :goto_2
+
+    :cond_0
+    invoke-virtual {p1}, Landroidx/preference/PreferenceGroup;->getPreferenceCount()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    move v2, v1
+
+    :goto_0
+    if-ge v2, v0, :cond_5
+
+    invoke-virtual {p1, v2}, Landroidx/preference/PreferenceGroup;->getPreference(I)Landroidx/preference/Preference;
+
+    move-result-object v3
+
+    instance-of v4, v3, Lcom/android/camera/ui/PreviewListPreference;
+
+    if-eqz v4, :cond_1
+
+    move-object v4, v3
+
+    check-cast v4, Lcom/android/camera/ui/PreviewListPreference;
+
+    invoke-static {v4, p2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Je(Lcom/android/camera/ui/PreviewListPreference;Landroid/content/SharedPreferences;)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Lmiuix/preference/DropDownPreference;->setValue(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Landroidx/preference/Preference;->setPersistent(Z)V
+
+    goto :goto_1
+
+    :cond_1
+    instance-of v4, v3, Landroidx/preference/CheckBoxPreference;
+
+    if-eqz v4, :cond_2
+
+    check-cast v3, Landroidx/preference/CheckBoxPreference;
+
+    invoke-virtual {v3}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3}, Landroidx/preference/TwoStatePreference;->isChecked()Z
+
+    move-result v5
+
+    invoke-virtual {p0, v3, v4, v5, p2}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Oi(Landroidx/preference/CheckBoxPreference;Ljava/lang/String;ZLandroid/content/SharedPreferences;)V
+
+    goto :goto_1
+
+    :cond_2
+    instance-of v4, v3, Lcom/android/camera/ui/ValuePreference;
+
+    if-eqz v4, :cond_3
+
+    check-cast v3, Lcom/android/camera/ui/ValuePreference;
+
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Pi(Lcom/android/camera/ui/ValuePreference;)V
+
+    goto :goto_1
+
+    :cond_3
+    instance-of v4, v3, Landroidx/preference/PreferenceGroup;
+
+    if-eqz v4, :cond_4
+
+    check-cast v3, Landroidx/preference/PreferenceGroup;
+
+    invoke-virtual {p0, v3, p2}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->th(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
+
+    goto :goto_1
+
+    :cond_4
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "no need update preference for "
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "CameraPreferenceFragment"
+
+    invoke-static {v4, v3}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    :goto_1
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_5
+    :goto_2
+    return-void
+.end method
+
+.method public uf()I
     .locals 0
 
-    const p0, 0x7f140d14
+    const p0, 0x7f140dfd
 
     return p0
 .end method
 
-.method public final ui()V
+.method public final vi()V
     .locals 1
 
     iget-object p0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -764,7 +765,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/preference/TwoStatePreference;->setChecked(Z)V
 
-    invoke-static {v0}, Lcom/android/camera/data/data/s;->F0(Z)V
+    invoke-static {v0}, Lcom/android/camera/data/data/s;->I0(Z)V
 
     return-void
 .end method

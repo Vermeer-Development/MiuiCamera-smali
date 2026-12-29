@@ -41,9 +41,6 @@
 .field private final zam:Lcom/google/android/gms/common/api/internal/zabh;
 
 .field private volatile zan:Lcom/google/android/gms/common/api/internal/zabf;
-    .annotation runtime Lorg/checkerframework/checker/initialization/qual/NotOnlyInitialized;
-    .end annotation
-.end field
 
 .field private zao:Lcom/google/android/gms/common/ConnectionResult;
     .annotation build Landroidx/annotation/Nullable;
@@ -577,7 +574,7 @@
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->lock()V
 
     :try_start_0
-    new-instance v0, Lcom/google/android/gms/common/api/internal/zaaw;
+    new-instance v1, Lcom/google/android/gms/common/api/internal/zaaw;
 
     iget-object v3, p0, Lcom/google/android/gms/common/api/internal/zabi;->zac:Lcom/google/android/gms/common/internal/ClientSettings;
 
@@ -590,26 +587,27 @@
     iget-object v7, p0, Lcom/google/android/gms/common/api/internal/zabi;->zai:Ljava/util/concurrent/locks/Lock;
 
     iget-object v8, p0, Lcom/google/android/gms/common/api/internal/zabi;->zak:Landroid/content/Context;
-
-    move-object v1, v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     move-object v2, p0
 
+    :try_start_1
     invoke-direct/range {v1 .. v8}, Lcom/google/android/gms/common/api/internal/zaaw;-><init>(Lcom/google/android/gms/common/api/internal/zabi;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/util/Map;Lcom/google/android/gms/common/GoogleApiAvailabilityLight;Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;Ljava/util/concurrent/locks/Lock;Landroid/content/Context;)V
 
-    iput-object v0, p0, Lcom/google/android/gms/common/api/internal/zabi;->zan:Lcom/google/android/gms/common/api/internal/zabf;
+    iput-object v1, v2, Lcom/google/android/gms/common/api/internal/zabi;->zan:Lcom/google/android/gms/common/api/internal/zabf;
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/internal/zabi;->zan:Lcom/google/android/gms/common/api/internal/zabf;
+    iget-object p0, v2, Lcom/google/android/gms/common/api/internal/zabi;->zan:Lcom/google/android/gms/common/api/internal/zabf;
 
-    invoke-interface {v0}, Lcom/google/android/gms/common/api/internal/zabf;->zad()V
+    invoke-interface {p0}, Lcom/google/android/gms/common/api/internal/zabf;->zad()V
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/internal/zabi;->zaj:Ljava/util/concurrent/locks/Condition;
+    iget-object p0, v2, Lcom/google/android/gms/common/api/internal/zabi;->zaj:Ljava/util/concurrent/locks/Condition;
 
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Condition;->signalAll()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-interface {p0}, Ljava/util/concurrent/locks/Condition;->signalAll()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    iget-object p0, p0, Lcom/google/android/gms/common/api/internal/zabi;->zai:Ljava/util/concurrent/locks/Lock;
+    iget-object p0, v2, Lcom/google/android/gms/common/api/internal/zabi;->zai:Ljava/util/concurrent/locks/Lock;
 
     invoke-interface {p0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
@@ -618,11 +616,24 @@
     :catchall_0
     move-exception v0
 
-    iget-object p0, p0, Lcom/google/android/gms/common/api/internal/zabi;->zai:Ljava/util/concurrent/locks/Lock;
+    :goto_0
+    move-object p0, v0
 
-    invoke-interface {p0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    goto :goto_1
 
-    throw v0
+    :catchall_1
+    move-exception v0
+
+    move-object v2, p0
+
+    goto :goto_0
+
+    :goto_1
+    iget-object v0, v2, Lcom/google/android/gms/common/api/internal/zabi;->zai:Ljava/util/concurrent/locks/Lock;
+
+    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+
+    throw p0
 .end method
 
 .method public final zak(Lcom/google/android/gms/common/ConnectionResult;)V

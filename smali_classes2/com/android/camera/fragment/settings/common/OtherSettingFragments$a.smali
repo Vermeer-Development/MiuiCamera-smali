@@ -37,7 +37,7 @@
 .method public final onDismiss(Landroid/content/DialogInterface;)V
     .locals 0
 
-    sget-object p1, Lcom/android/camera/fragment/settings/common/OtherSettingFragments;->f0:Ljava/util/ArrayList;
+    sget-object p1, Lcom/android/camera/fragment/settings/common/OtherSettingFragments;->e0:Ljava/util/ArrayList;
 
     iget-object p0, p0, Lcom/android/camera/fragment/settings/common/OtherSettingFragments$a;->a:Lcom/android/camera/fragment/settings/common/OtherSettingFragments;
 

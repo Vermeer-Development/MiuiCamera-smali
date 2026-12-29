@@ -674,11 +674,10 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     invoke-virtual {p1}, Landroid/widget/ImageView;->clearColorFilter()V
 
-    :goto_2
     return-void
 .end method

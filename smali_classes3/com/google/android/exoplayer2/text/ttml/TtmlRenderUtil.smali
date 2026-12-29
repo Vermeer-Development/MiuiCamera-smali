@@ -350,7 +350,7 @@
 
     if-eq p4, v3, :cond_13
 
-    goto :goto_5
+    return-void
 
     :cond_13
     new-instance p4, Landroid/text/style/RelativeSizeSpan;
@@ -367,7 +367,7 @@
 
     invoke-static {p0, p4, p1, p2, v1}, Lcom/google/android/exoplayer2/text/span/SpanUtil;->addOrReplaceSpan(Landroid/text/Spannable;Ljava/lang/Object;III)V
 
-    goto :goto_5
+    return-void
 
     :cond_14
     new-instance p4, Landroid/text/style/RelativeSizeSpan;
@@ -380,7 +380,7 @@
 
     invoke-static {p0, p4, p1, p2, v1}, Lcom/google/android/exoplayer2/text/span/SpanUtil;->addOrReplaceSpan(Landroid/text/Spannable;Ljava/lang/Object;III)V
 
-    goto :goto_5
+    return-void
 
     :cond_15
     new-instance p4, Landroid/text/style/AbsoluteSizeSpan;
@@ -395,7 +395,6 @@
 
     invoke-static {p0, p4, p1, p2, v1}, Lcom/google/android/exoplayer2/text/span/SpanUtil;->addOrReplaceSpan(Landroid/text/Spannable;Ljava/lang/Object;III)V
 
-    :goto_5
     return-void
 .end method
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LQ3/a;
+.implements LS3/a;
 
 
 # instance fields
@@ -11,10 +11,10 @@
 
 
 # virtual methods
-.method public final overlayRect(ILandroid/graphics/Rect;)Landroid/graphics/Rect;
+.method public overlayRect(ILandroid/graphics/Rect;)Landroid/graphics/Rect;
     .locals 4
 
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     iget p0, p0, Lcom/android/camera/features/mode/equipstreet/c;->a:I
 
@@ -24,7 +24,7 @@
 
     div-int/2addr v0, v1
 
-    sget v2, Ls0/e;->f:I
+    sget v2, Lu0/d;->f:I
 
     int-to-float v2, v2
 
@@ -36,7 +36,7 @@
 
     move-result v2
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v3
 

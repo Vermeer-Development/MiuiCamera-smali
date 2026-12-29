@@ -3,14 +3,14 @@
 .source "SourceFile"
 
 # interfaces
-.implements LCf/b;
+.implements LFf/b;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LCf/b<",
+        "LFf/b<",
         "Landroid/content/Context;",
         "Landroidx/datastore/core/DataStore<",
         "Landroidx/datastore/preferences/core/Preferences;",
@@ -24,7 +24,7 @@
     }
     d2 = {
         "Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;",
-        "LCf/b;",
+        "LFf/b;",
         "Landroid/content/Context;",
         "Landroidx/datastore/core/DataStore;",
         "Landroidx/datastore/preferences/core/Preferences;",
@@ -36,19 +36,19 @@
         "",
         "Landroidx/datastore/core/DataMigration;",
         "produceMigrations",
-        "LSg/E;",
+        "LVg/E;",
         "scope",
         "<init>",
-        "(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)V",
+        "(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)V",
         "thisRef",
-        "LGf/k;",
+        "LJf/k;",
         "property",
         "getValue",
-        "(Landroid/content/Context;LGf/k;)Landroidx/datastore/core/DataStore;",
+        "(Landroid/content/Context;LJf/k;)Landroidx/datastore/core/DataStore;",
         "Ljava/lang/String;",
         "Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;",
-        "Lzf/l;",
-        "LSg/E;",
+        "LCf/l;",
+        "LVg/E;",
         "",
         "lock",
         "Ljava/lang/Object;",
@@ -95,10 +95,10 @@
 
 .field private final name:Ljava/lang/String;
 
-.field private final produceMigrations:Lzf/l;
+.field private final produceMigrations:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/content/Context;",
             "Ljava/util/List<",
             "Landroidx/datastore/core/DataMigration<",
@@ -108,11 +108,11 @@
     .end annotation
 .end field
 
-.field private final scope:LSg/E;
+.field private final scope:LVg/E;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)V
+.method public constructor <init>(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -121,7 +121,7 @@
             "Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler<",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/Context;",
             "+",
@@ -130,7 +130,7 @@
             "Landroidx/datastore/core/DataMigration<",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;>;>;",
-            "LSg/E;",
+            "LVg/E;",
             ")V"
         }
     .end annotation
@@ -153,9 +153,9 @@
 
     iput-object p2, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->corruptionHandler:Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;
 
-    iput-object p3, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->produceMigrations:Lzf/l;
+    iput-object p3, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->produceMigrations:LCf/l;
 
-    iput-object p4, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->scope:LSg/E;
+    iput-object p4, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->scope:LVg/E;
 
     new-instance p1, Ljava/lang/Object;
 
@@ -176,13 +176,13 @@
 
 
 # virtual methods
-.method public getValue(Landroid/content/Context;LGf/k;)Landroidx/datastore/core/DataStore;
+.method public getValue(Landroid/content/Context;LJf/k;)Landroidx/datastore/core/DataStore;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/content/Context;",
-            "LGf/k<",
+            "LJf/k<",
             "*>;)",
             "Landroidx/datastore/core/DataStore<",
             "Landroidx/datastore/preferences/core/Preferences;",
@@ -225,27 +225,27 @@
     iget-object v1, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->corruptionHandler:Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;
 
     .line 7
-    iget-object v2, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->produceMigrations:Lzf/l;
+    iget-object v2, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->produceMigrations:LCf/l;
 
     const-string v3, "applicationContext"
 
     invoke-static {p1, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v2, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Ljava/util/List;
 
     .line 8
-    iget-object v3, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->scope:LSg/E;
+    iget-object v3, p0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->scope:LVg/E;
 
     .line 9
     new-instance v4, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate$getValue$1$1;
 
     invoke-direct {v4, p1, p0}, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate$getValue$1$1;-><init>(Landroid/content/Context;Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;)V
 
-    invoke-virtual {v0, v1, v2, v3, v4}, Landroidx/datastore/preferences/core/PreferenceDataStoreFactory;->create(Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;)Landroidx/datastore/core/DataStore;
+    invoke-virtual {v0, v1, v2, v3, v4}, Landroidx/datastore/preferences/core/PreferenceDataStoreFactory;->create(Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;)Landroidx/datastore/core/DataStore;
 
     move-result-object p1
 
@@ -270,9 +270,7 @@
     .line 11
     monitor-exit p2
 
-    move-object p2, p0
-
-    goto :goto_2
+    return-object p0
 
     :goto_1
     monitor-exit p2
@@ -280,17 +278,16 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object p2
 .end method
 
-.method public bridge synthetic getValue(Ljava/lang/Object;LGf/k;)Ljava/lang/Object;
+.method public bridge synthetic getValue(Ljava/lang/Object;LJf/k;)Ljava/lang/Object;
     .locals 0
 
     .line 1
     check-cast p1, Landroid/content/Context;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->getValue(Landroid/content/Context;LGf/k;)Landroidx/datastore/core/DataStore;
+    invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;->getValue(Landroid/content/Context;LJf/k;)Landroidx/datastore/core/DataStore;
 
     move-result-object p0
 

@@ -94,11 +94,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem;->EMPTY:Lcom/google/android/exoplayer2/MediaItem;
 
-    new-instance v0, LA/y3;
+    new-instance v0, LAc/u;
 
-    const/16 v1, 0xb
+    const/16 v1, 0x9
 
-    invoke-direct {v0, v1}, LA/y3;-><init>(I)V
+    invoke-direct {v0, v1}, LAc/u;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -308,15 +308,13 @@
     goto :goto_6
 
     :goto_7
-    new-instance p0, Lcom/google/android/exoplayer2/MediaItem;
+    new-instance v1, Lcom/google/android/exoplayer2/MediaItem;
 
     const/4 v4, 0x0
 
-    move-object v1, p0
-
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/MediaItem;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/MediaItem$ClippingProperties;Lcom/google/android/exoplayer2/MediaItem$PlaybackProperties;Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;Lcom/google/android/exoplayer2/MediaMetadata;Lcom/google/android/exoplayer2/MediaItem$RequestMetadata;)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public static fromUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/MediaItem;
@@ -468,13 +466,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I

@@ -92,7 +92,7 @@
 
     invoke-interface {v0, v1}, Landroidx/emoji2/text/EmojiCompat$MetadataRepoLoader;->load(Landroidx/emoji2/text/EmojiCompat$MetadataRepoLoaderCallback;)V
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -115,7 +115,6 @@
 
     invoke-virtual {p2}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
 
-    :goto_1
     return-void
 .end method
 

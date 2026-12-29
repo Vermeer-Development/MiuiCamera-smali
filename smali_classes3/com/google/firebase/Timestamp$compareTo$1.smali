@@ -50,7 +50,7 @@
 
     const-class v2, Lcom/google/firebase/Timestamp;
 
-    const-string/jumbo v3, "seconds"
+    const-string v3, "seconds"
 
     invoke-direct {p0, v2, v3, v0, v1}, Lkotlin/jvm/internal/v;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 

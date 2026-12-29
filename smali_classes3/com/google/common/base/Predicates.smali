@@ -269,6 +269,9 @@
         value = "java.util.regex.Pattern"
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -294,6 +297,9 @@
 .method public static containsPattern(Ljava/lang/String;)Lcom/google/common/base/Predicate;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -408,7 +414,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/base/Predicates$IsEqualToPredicate;
@@ -421,7 +427,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -650,10 +655,10 @@
 
 .method public static subtypeOf(Ljava/lang/Class;)Lcom/google/common/base/Predicate;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;

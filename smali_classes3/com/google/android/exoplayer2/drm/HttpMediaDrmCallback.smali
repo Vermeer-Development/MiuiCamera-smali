@@ -101,7 +101,7 @@
 .end method
 
 .method private static executePost(Lcom/google/android/exoplayer2/upstream/DataSource$Factory;Ljava/lang/String;[BLjava/util/Map;)[B
-    .locals 8
+    .locals 9
     .param p2    # [B
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -125,13 +125,13 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/android/exoplayer2/upstream/StatsDataSource;
+    new-instance v1, Lcom/google/android/exoplayer2/upstream/StatsDataSource;
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/upstream/DataSource$Factory;->createDataSource()Lcom/google/android/exoplayer2/upstream/DataSource;
 
     move-result-object p0
 
-    invoke-direct {v0, p0}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;)V
+    invoke-direct {v1, p0}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;)V
 
     new-instance p0, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
@@ -163,17 +163,17 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    move-result-object v2
+    move-result-object v3
 
     const/4 p0, 0x0
 
-    move-object p1, v2
+    move-object p1, v3
 
     :goto_0
     :try_start_0
     new-instance p2, Lcom/google/android/exoplayer2/upstream/DataSourceInputStream;
 
-    invoke-direct {p2, v0, p1}, Lcom/google/android/exoplayer2/upstream/DataSourceInputStream;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;)V
+    invoke-direct {p2, v1, p1}, Lcom/google/android/exoplayer2/upstream/DataSourceInputStream;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -193,26 +193,32 @@
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
 
-    move-object v7, p0
+    move-object p0, v0
+
+    move-object v8, p0
 
     goto :goto_2
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :catch_1
-    move-exception p3
+    move-exception v0
+
+    move-object p3, v0
 
     :try_start_3
     invoke-static {p3, p0}, Lcom/google/android/exoplayer2/drm/HttpMediaDrmCallback;->getRedirectUrl(Lcom/google/android/exoplayer2/upstream/HttpDataSource$InvalidResponseCodeException;I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     add-int/lit8 p0, p0, 0x1
 
@@ -220,7 +226,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p1, v1}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Ljava/lang/String;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Ljava/lang/String;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
     move-result-object p1
 
@@ -252,33 +258,31 @@
     .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_0
 
     :goto_2
-    new-instance p0, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;
+    new-instance v2, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;->getLastOpenedUri()Landroid/net/Uri;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;->getLastOpenedUri()Landroid/net/Uri;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-static {p1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    move-object v3, p1
+    move-object v4, p0
 
-    check-cast v3, Landroid/net/Uri;
+    check-cast v4, Landroid/net/Uri;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;->getResponseHeaders()Ljava/util/Map;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;->getResponseHeaders()Ljava/util/Map;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;->getBytesRead()J
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/upstream/StatsDataSource;->getBytesRead()J
 
-    move-result-wide v5
+    move-result-wide v6
 
-    move-object v1, p0
+    invoke-direct/range {v2 .. v8}, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;-><init>(Lcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JLjava/lang/Throwable;)V
 
-    invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;-><init>(Lcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JLjava/lang/Throwable;)V
-
-    throw p0
+    throw v2
 .end method
 
 .method private static getRedirectUrl(Lcom/google/android/exoplayer2/upstream/HttpDataSource$InvalidResponseCodeException;I)Ljava/lang/String;
@@ -501,7 +505,9 @@
     return-object p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     :try_start_1
     monitor-exit p1
@@ -511,19 +517,19 @@
     throw p0
 
     :cond_5
-    new-instance p0, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;
+    new-instance v0, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;
 
-    new-instance p1, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    new-instance p0, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    invoke-direct {p1}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;-><init>()V
 
     sget-object v2, Landroid/net/Uri;->EMPTY:Landroid/net/Uri;
 
-    invoke-virtual {p1, v2}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {p0, v2}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     move-result-object v1
 
@@ -533,17 +539,15 @@
 
     new-instance v6, Ljava/lang/IllegalStateException;
 
-    const-string p1, "No license URL"
+    const-string p0, "No license URL"
 
-    invoke-direct {v6, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v6, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     const-wide/16 v4, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;-><init>(Lcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JLjava/lang/Throwable;)V
 
-    throw p0
+    throw v0
 .end method
 
 .method public executeProvisionRequest(Ljava/util/UUID;Lcom/google/android/exoplayer2/drm/ExoMediaDrm$ProvisionRequest;)[B
@@ -586,9 +590,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     invoke-static {p0, p1, p2, v0}, Lcom/google/android/exoplayer2/drm/HttpMediaDrmCallback;->executePost(Lcom/google/android/exoplayer2/upstream/DataSource$Factory;Ljava/lang/String;[BLjava/util/Map;)[B
 

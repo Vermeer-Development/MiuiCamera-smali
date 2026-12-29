@@ -82,13 +82,11 @@
 
     if-nez v1, :cond_0
 
-    new-instance v1, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;
+    new-instance v2, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;
 
     new-instance v4, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSessionManagerImpl;
 
     invoke-direct {v4, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSessionManagerImpl;-><init>(Landroid/content/Context;)V
-
-    move-object v2, v1
 
     move-object v3, p0
 
@@ -100,7 +98,7 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;-><init>(Landroid/content/Context;Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSessionManager;Lcom/iqiyi/android/qigsaw/core/splitdownload/Downloader;Ljava/lang/Class;Z)V
 
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+    invoke-virtual {v0, v2}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
 
     :cond_0
     return-void

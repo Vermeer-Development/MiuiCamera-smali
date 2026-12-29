@@ -10,7 +10,9 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p1}, Lcom/google/android/exoplayer2/source/SpannedData;->a(Ljava/lang/Object;)V
+    check-cast p1, Lcom/google/android/exoplayer2/source/SampleQueue$SharedSampleMetadata;
+
+    invoke-static {p1}, Lcom/google/android/exoplayer2/source/SampleQueue;->a(Lcom/google/android/exoplayer2/source/SampleQueue$SharedSampleMetadata;)V
 
     return-void
 .end method

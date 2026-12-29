@@ -3,38 +3,38 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/BiFunction;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/uber/rxdogtag/RxDogTag$Configuration;
+.field public final synthetic a:Lcom/uber/rxdogtag/DogTagSingleObserver;
+
+.field public final synthetic b:Ljava/lang/Throwable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;)V
+.method public synthetic constructor <init>(Lcom/uber/rxdogtag/DogTagSingleObserver;Ljava/lang/Throwable;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/uber/rxdogtag/u;->a:Lcom/uber/rxdogtag/RxDogTag$Configuration;
+    iput-object p1, p0, Lcom/uber/rxdogtag/u;->a:Lcom/uber/rxdogtag/DogTagSingleObserver;
+
+    iput-object p2, p0, Lcom/uber/rxdogtag/u;->b:Ljava/lang/Throwable;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public final run()V
+    .locals 1
 
-    check-cast p1, Lio/reactivex/Flowable;
+    iget-object v0, p0, Lcom/uber/rxdogtag/u;->a:Lcom/uber/rxdogtag/DogTagSingleObserver;
 
-    check-cast p2, LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/u;->b:Ljava/lang/Throwable;
 
-    iget-object p0, p0, Lcom/uber/rxdogtag/u;->a:Lcom/uber/rxdogtag/RxDogTag$Configuration;
+    invoke-static {v0, p0}, Lcom/uber/rxdogtag/DogTagSingleObserver;->a(Lcom/uber/rxdogtag/DogTagSingleObserver;Ljava/lang/Throwable;)V
 
-    invoke-static {p0, p1, p2}, Lcom/uber/rxdogtag/RxDogTag;->e(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LHj/c;)LHj/c;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

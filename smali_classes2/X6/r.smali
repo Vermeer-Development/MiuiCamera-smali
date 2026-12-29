@@ -3,74 +3,100 @@
 .source "SourceFile"
 
 # interfaces
-.implements LW6/r;
 .implements Ljava/io/Serializable;
 
 
+# static fields
+.field public static final d:[Lj7/p;
+
+.field public static final e:[Lj7/g;
+
+
 # instance fields
-.field public final a:LT6/x;
+.field public final a:[Lj7/p;
+
+.field public final b:[Lj7/p;
+
+.field public final c:[Lj7/g;
 
 
 # direct methods
-.method public constructor <init>(LT6/x;LT6/i;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    new-array v1, v0, [Lj7/p;
+
+    sput-object v1, LX6/r;->d:[Lj7/p;
+
+    new-array v0, v0, [Lj7/g;
+
+    sput-object v0, LX6/r;->e:[Lj7/g;
+
+    return-void
+.end method
+
+.method public constructor <init>([Lj7/p;[Lj7/p;[Lj7/g;)V
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LX6/r;->a:LT6/x;
+    sget-object v0, LX6/r;->d:[Lj7/p;
+
+    if-nez p1, :cond_0
+
+    move-object p1, v0
+
+    :cond_0
+    iput-object p1, p0, LX6/r;->a:[Lj7/p;
+
+    if-nez p2, :cond_1
+
+    move-object p2, v0
+
+    :cond_1
+    iput-object p2, p0, LX6/r;->b:[Lj7/p;
+
+    if-nez p3, :cond_2
+
+    sget-object p3, LX6/r;->e:[Lj7/g;
+
+    :cond_2
+    iput-object p3, p0, LX6/r;->c:[Lj7/g;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(LT6/g;)Ljava/lang/Object;
-    .locals 2
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            LT6/k;
-        }
-    .end annotation
+.method public final a()Z
+    .locals 0
 
-    sget v0, LZ6/d;->e:I
+    iget-object p0, p0, LX6/r;->c:[Lj7/g;
 
-    sget-object v0, Ll7/i;->a:[Ljava/lang/annotation/Annotation;
+    array-length p0, p0
 
-    iget-object p0, p0, LX6/r;->a:LT6/x;
+    if-lez p0, :cond_0
 
-    if-nez p0, :cond_0
+    const/4 p0, 0x1
 
-    const-string p0, "<UNKNOWN>"
-
-    goto :goto_0
+    return p0
 
     :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
+    const/4 p0, 0x0
 
-    const-string v1, "\""
+    return p0
+.end method
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+.method public final b()Ln7/e;
+    .locals 1
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    new-instance v0, Ln7/e;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p0, p0, LX6/r;->c:[Lj7/g;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {v0, p0}, Ln7/e;-><init>([Ljava/lang/Object;)V
 
-    move-result-object p0
-
-    :goto_0
-    const-string v0, "Invalid `null` value encountered for property "
-
-    invoke-virtual {v0, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-instance v0, LZ6/d;
-
-    iget-object p1, p1, LT6/g;->f:LJ6/i;
-
-    invoke-direct {v0, p1, p0}, LZ6/f;-><init>(LJ6/i;Ljava/lang/String;)V
-
-    throw v0
+    return-object v0
 .end method

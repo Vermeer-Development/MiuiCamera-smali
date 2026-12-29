@@ -231,7 +231,7 @@
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;-><init>()V
 
-    sget v0, Lic/g;->a:F
+    sget v0, Lkc/g;->a:F
 
     invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -464,7 +464,7 @@
 
     move-result v1
 
-    invoke-static {v1}, LF3/f;->h0(I)Z
+    invoke-static {v1}, LH3/f;->h0(I)Z
 
     move-result v2
 
@@ -502,7 +502,7 @@
 
     move-result v2
 
-    invoke-static {v2}, LGg/s;->r(F)F
+    invoke-static {v2}, LC/r2;->u(F)F
 
     move-result v2
 
@@ -531,7 +531,7 @@
     goto/16 :goto_2
 
     :cond_0
-    invoke-static {v1}, LF3/f;->e0(I)Z
+    invoke-static {v1}, LH3/f;->e0(I)Z
 
     move-result v2
 
@@ -567,7 +567,7 @@
 
     move-result v2
 
-    invoke-static {v2}, LGg/s;->r(F)F
+    invoke-static {v2}, LC/r2;->u(F)F
 
     move-result v2
 
@@ -596,7 +596,7 @@
     goto/16 :goto_2
 
     :cond_1
-    invoke-static {v1}, LF3/f;->b0(I)Z
+    invoke-static {v1}, LH3/f;->b0(I)Z
 
     move-result v2
 
@@ -606,7 +606,7 @@
 
     move-result v1
 
-    invoke-static {}, Lic/g;->d()F
+    invoke-static {}, Lkc/g;->d()F
 
     move-result v2
 
@@ -689,7 +689,7 @@
 
     move-result v2
 
-    invoke-static {v2}, LGg/s;->r(F)F
+    invoke-static {v2}, LC/r2;->u(F)F
 
     move-result v2
 
@@ -719,7 +719,7 @@
     goto/16 :goto_2
 
     :cond_3
-    invoke-static {v1}, LF3/f;->g0(I)Z
+    invoke-static {v1}, LH3/f;->g0(I)Z
 
     move-result v2
 
@@ -729,7 +729,7 @@
 
     move-result v1
 
-    invoke-static {}, Lic/g;->e()F
+    invoke-static {}, Lkc/g;->e()F
 
     move-result v2
 
@@ -757,7 +757,7 @@
 
     move-result v2
 
-    invoke-static {v2}, LGg/s;->r(F)F
+    invoke-static {v2}, LC/r2;->u(F)F
 
     move-result v2
 
@@ -786,31 +786,31 @@
     goto/16 :goto_2
 
     :cond_4
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
     iget v6, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mCurrentMode:I
 
-    invoke-virtual {v2, v6}, LG7/b;->G(I)Z
+    invoke-virtual {v2, v6}, LI7/c;->G(I)Z
 
     move-result v2
 
     if-eqz v2, :cond_6
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Le0/o;->K()Z
+    invoke-virtual {v2}, Lg0/s;->K()Z
 
     move-result v2
 
     if-eqz v2, :cond_6
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v2
 
-    invoke-virtual {v2}, LF3/f;->j()I
+    invoke-virtual {v2}, LH3/f;->j()I
 
     move-result v2
 
@@ -846,7 +846,7 @@
 
     move-result v2
 
-    invoke-static {v2}, LGg/s;->r(F)F
+    invoke-static {v2}, LC/r2;->u(F)F
 
     move-result v2
 
@@ -875,11 +875,11 @@
     goto :goto_2
 
     :cond_5
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v2
 
-    invoke-virtual {v2}, LF3/f;->g()I
+    invoke-virtual {v2}, LH3/f;->g()I
 
     move-result v2
 
@@ -913,7 +913,7 @@
 
     move-result v2
 
-    invoke-static {v2}, LGg/s;->r(F)F
+    invoke-static {v2}, LC/r2;->u(F)F
 
     move-result v2
 
@@ -952,57 +952,56 @@
 .method private getRulerEndZoom()F
     .locals 1
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->V0()Z
+    invoke-virtual {p0}, LI7/c;->U0()Z
 
     move-result v0
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LF3/f;->e()I
+    invoke-virtual {v0}, LH3/f;->e()I
 
     move-result v0
 
     if-ltz v0, :cond_0
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->J5()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->L5()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Lic/g;->d()F
+    invoke-static {}, Lkc/g;->d()F
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->J5()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->L5()Z
 
     move-result p0
 
     if-eqz p0, :cond_1
 
-    invoke-static {}, Lic/g;->e()F
+    invoke-static {}, Lkc/g;->e()F
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/high16 p0, 0x40000000    # 2.0f
 
-    :goto_0
     return p0
 .end method
 
@@ -1019,35 +1018,35 @@
 
     invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v2, Lf0/i0;
+    const-class v2, Lh0/n0;
 
-    invoke-virtual {v0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/i0;
+    check-cast v0, Lh0/n0;
 
-    invoke-virtual {v0}, Lf0/i0;->m()Ljava/util/ArrayList;
+    invoke-virtual {v0}, Lh0/n0;->m()Ljava/util/ArrayList;
 
     move-result-object v2
 
     iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mCurrentMode:I
 
-    invoke-virtual {v0, v3}, Lf0/i0;->isSupportMode(I)Z
+    invoke-virtual {v0, v3}, Lh0/n0;->isSupportMode(I)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->I()Z
+    invoke-virtual {v0}, Lg0/s;->I()Z
 
     move-result v0
 
@@ -1834,31 +1833,31 @@
 .method private initStopPoints()V
     .locals 12
 
-    invoke-static {}, Lic/g;->d()F
+    invoke-static {}, Lkc/g;->d()F
 
     move-result v0
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->J5()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->L5()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v1
 
-    invoke-virtual {v1}, LF3/f;->e()I
+    invoke-virtual {v1}, LH3/f;->e()I
 
     move-result v1
 
     if-gez v1, :cond_0
 
-    invoke-static {}, Lic/g;->e()F
+    invoke-static {}, Lkc/g;->e()F
 
     move-result v0
 
@@ -2094,19 +2093,19 @@
 
     if-nez v3, :cond_7
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v3}, LG7/b;->V0()Z
+    invoke-virtual {v3}, LI7/c;->U0()Z
 
     move-result v3
 
     if-eqz v3, :cond_7
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v3
 
-    invoke-virtual {v3}, LF3/f;->e()I
+    invoke-virtual {v3}, LH3/f;->e()I
 
     move-result v3
 
@@ -2116,7 +2115,7 @@
 
     invoke-direct {v3, p0}, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter$ZoomStopPoint;-><init>(Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;)V
 
-    invoke-static {}, Lic/g;->d()F
+    invoke-static {}, Lkc/g;->d()F
 
     move-result v5
 
@@ -2148,17 +2147,17 @@
 
     if-nez v3, :cond_8
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    iget-object v3, v3, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v3, v3, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v3}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->J5()Z
+    invoke-virtual {v3}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->L5()Z
 
     move-result v3
 
     if-eqz v3, :cond_8
 
-    invoke-static {}, Lic/g;->e()F
+    invoke-static {}, Lkc/g;->e()F
 
     move-result v3
 
@@ -2280,7 +2279,7 @@
     :cond_b
     iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mZoomStopPoints:Landroid/util/SparseArray;
 
-    invoke-static {v5, v4}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {v5, v4}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result v5
 
@@ -2569,13 +2568,13 @@
 .method private parseFocalLensZooms(IZZ)[Ljava/lang/Float;
     .locals 1
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
     if-eqz p3, :cond_0
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -2584,11 +2583,11 @@
     goto :goto_0
 
     :cond_0
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->q1()Landroid/util/SparseArray;
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->q1()Landroid/util/SparseArray;
 
     move-result-object p0
 
@@ -2597,7 +2596,7 @@
 
     if-eqz p0, :cond_3
 
-    invoke-static {p0, p1}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {p0, p1}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result v0
 
@@ -2791,7 +2790,9 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter$ZoomStopPoint;->getFocalLens()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -2858,12 +2859,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2997,7 +2997,7 @@
 .method public getScaleLineViewCirclePoint()[I
     .locals 1
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -3025,7 +3025,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mZoomStopPoints:Landroid/util/SparseArray;
 
-    invoke-static {v0, p1}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {v0, p1}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result v0
 
@@ -3067,7 +3067,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter$ZoomStopPoint;->getZoomRatio()F
@@ -3078,12 +3078,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -3128,7 +3127,7 @@
 
     cmpl-float v1, p2, v0
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_7
 
     :cond_0
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mTotalAngle:F
@@ -3137,18 +3136,17 @@
 
     cmpl-float v1, p1, v1
 
-    if-nez v1, :cond_2
+    if-nez v1, :cond_1
 
     neg-float p0, p0
 
     cmpl-float p0, p2, p0
 
-    if-nez p0, :cond_2
+    if-nez p0, :cond_1
+
+    goto/16 :goto_2
 
     :cond_1
-    return p2
-
-    :cond_2
     new-instance p0, Ljava/util/ArrayList;
 
     invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
@@ -3159,13 +3157,13 @@
 
     const/4 v1, 0x0
 
-    if-lez v0, :cond_3
+    if-lez v0, :cond_2
 
     const/4 v0, 0x1
 
     goto :goto_0
 
-    :cond_3
+    :cond_2
     move v0, v1
 
     :goto_0
@@ -3173,9 +3171,9 @@
 
     move-result v2
 
-    if-ge v1, v2, :cond_6
+    if-ge v1, v2, :cond_5
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_3
 
     invoke-interface {p3, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -3189,7 +3187,7 @@
 
     cmpl-float v2, p1, v2
 
-    if-ltz v2, :cond_5
+    if-ltz v2, :cond_4
 
     invoke-interface {p3, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -3203,7 +3201,7 @@
 
     cmpg-float v2, p2, v2
 
-    if-gtz v2, :cond_5
+    if-gtz v2, :cond_4
 
     invoke-interface {p3, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -3215,7 +3213,7 @@
 
     goto :goto_1
 
-    :cond_4
+    :cond_3
     invoke-interface {p3, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v2
@@ -3228,7 +3226,7 @@
 
     cmpg-float v2, p1, v2
 
-    if-gtz v2, :cond_5
+    if-gtz v2, :cond_4
 
     invoke-interface {p3, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -3242,7 +3240,7 @@
 
     cmpl-float v2, p2, v2
 
-    if-ltz v2, :cond_5
+    if-ltz v2, :cond_4
 
     invoke-interface {p3, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -3252,20 +3250,20 @@
 
     invoke-virtual {p0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :cond_5
+    :cond_4
     :goto_1
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     move-result p1
 
-    if-lez p1, :cond_8
+    if-lez p1, :cond_7
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_6
 
     invoke-static {p0}, Ljava/util/Collections;->min(Ljava/util/Collection;)Ljava/lang/Object;
 
@@ -3275,11 +3273,11 @@
 
     invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
 
-    move-result p2
+    move-result p0
 
-    goto :goto_2
+    return p0
 
-    :cond_7
+    :cond_6
     invoke-static {p0}, Ljava/util/Collections;->max(Ljava/util/Collection;)Ljava/lang/Object;
 
     move-result-object p0
@@ -3288,9 +3286,11 @@
 
     invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
 
-    move-result p2
+    move-result p0
 
-    :cond_8
+    return p0
+
+    :cond_7
     :goto_2
     return p2
 .end method
@@ -3325,11 +3325,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Le0/o;->K()Z
+    invoke-virtual {p1}, Lg0/s;->K()Z
 
     move-result p1
 
@@ -3344,11 +3344,11 @@
     goto :goto_1
 
     :cond_2
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Le0/o;->K()Z
+    invoke-virtual {p1}, Lg0/s;->K()Z
 
     move-result p1
 
@@ -3396,11 +3396,11 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Le0/o;->K()Z
+    invoke-virtual {p1}, Lg0/s;->K()Z
 
     move-result p1
 
@@ -3412,11 +3412,11 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Le0/o;->K()Z
+    invoke-virtual {p1}, Lg0/s;->K()Z
 
     move-result p1
 
@@ -3440,11 +3440,11 @@
 .method public getSupportedZoomInnerValues()V
     .locals 4
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->I()Z
+    invoke-virtual {v0}, Lg0/s;->I()Z
 
     move-result v0
 
@@ -3474,7 +3474,7 @@
 
     iget-boolean v2, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mIsSuperMoon:Z
 
-    sget-object v3, Lic/g;->b:[Ljava/lang/Float;
+    sget-object v3, Lkc/g;->b:[Ljava/lang/Float;
 
     invoke-static {v2, v0, v3}, Lcom/android/camera/data/data/j;->S(ZZ[Ljava/lang/Float;)Ljava/util/ArrayList;
 
@@ -3485,11 +3485,11 @@
     goto :goto_1
 
     :cond_1
-    sget-object v0, Lic/g;->b:[Ljava/lang/Float;
+    sget-object v0, Lkc/g;->b:[Ljava/lang/Float;
 
     const/16 v2, 0xa3
 
-    invoke-static {v1, v2, v1, v0}, Lic/g;->l(ZIZ[Ljava/lang/Float;)[Ljava/lang/Float;
+    invoke-static {v1, v2, v1, v0}, Lkc/g;->l(ZIZ[Ljava/lang/Float;)[Ljava/lang/Float;
 
     move-result-object v0
 
@@ -3538,7 +3538,7 @@
 
     move-result v0
 
-    invoke-static {v0}, LGg/s;->r(F)F
+    invoke-static {v0}, LC/r2;->u(F)F
 
     move-result v0
 
@@ -3609,7 +3609,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mZoomStopPoints:Landroid/util/SparseArray;
 
-    invoke-static {v0, p1}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {v0, p1}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result v0
 
@@ -3664,7 +3664,7 @@
     :goto_0
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mFocalLensAnimeZoomIndex:Landroid/util/SparseArray;
 
-    invoke-static {v3, p1}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {v3, p1}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result v3
 
@@ -3698,17 +3698,18 @@
 
     float-to-int p0, p0
 
-    int-to-float v0, p0
+    int-to-float p0, p0
 
-    goto :goto_1
+    return p0
 
     :cond_2
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter$ZoomStopPoint;->getZoomRatio()F
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_3
-    :goto_1
     return v0
 .end method
 
@@ -3868,7 +3869,7 @@
 
     const/4 v4, 0x1
 
-    invoke-static {v4, v0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v4, v0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -3884,7 +3885,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mIndexs:Ljava/util/List;
 
-    invoke-static {v4, v0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v4, v0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -4277,7 +4278,7 @@
 
     const-string v1, "]"
 
-    invoke-static {p1, v1, v0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {p1, v1, v0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p1
 
@@ -4313,7 +4314,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mZoomStopPoints:Landroid/util/SparseArray;
 
-    invoke-static {v0, p1}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {v0, p1}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result v0
 
@@ -4333,7 +4334,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mFocalLensAnimeZoomIndex:Landroid/util/SparseArray;
 
-    invoke-static {p0, p1}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {p0, p1}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result p0
 
@@ -4344,13 +4345,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -4431,12 +4431,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -4445,7 +4444,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mZoomStopPoints:Landroid/util/SparseArray;
 
-    invoke-static {p0, p1}, LA/x0;->e(Landroid/util/SparseArray;I)Z
+    invoke-static {p0, p1}, Landroidx/core/view/r;->d(Landroid/util/SparseArray;I)Z
 
     move-result p0
 
@@ -4755,7 +4754,7 @@
 
     const-string v8, ", extraUnit = "
 
-    invoke-static {v6, v0, v7, v1, v8}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v6, v0, v7, v1, v8}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -4822,7 +4821,9 @@
 
     invoke-static {p0}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_3
     return-object p1
@@ -4916,7 +4917,7 @@
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mZoomIndexs:Ljava/util/List;
 
-    invoke-static {v4, v3}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v4, v3}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -5313,7 +5314,7 @@
 
     if-gtz v0, :cond_6
 
-    invoke-static {p1, v4, v4, v3}, LA/X;->d(FFFF)F
+    invoke-static {p1, v4, v4, v3}, LC3/A2;->a(FFFF)F
 
     move-result p1
 
@@ -5335,7 +5336,7 @@
     :goto_3
     const-string p1, "mapValueToAngle angle = "
 
-    invoke-static {p1, p0}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p1
 
@@ -5422,7 +5423,7 @@
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mZoomIndexs:Ljava/util/List;
 
-    invoke-static {v0, v3}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, v3}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -5604,7 +5605,7 @@
 
     const-string v5, ", mCurrentValue = "
 
-    invoke-static {v1, p1, v5}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p1, v5}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -5653,18 +5654,24 @@
 
     move v8, v4
 
+    move-object v3, p0
+
+    move v5, p3
+
+    move-object v4, p1
+
     goto :goto_1
 
     :cond_3
     move v8, v3
 
-    :goto_1
-    move-object v3, p0
-
     move-object v4, p1
 
     move v5, p3
 
+    move-object v3, p0
+
+    :goto_1
     invoke-interface/range {v3 .. v8}, Lcom/android/camera2/compat/theme/custom/mm/StopPointValueListener;->onZoomDataChanged(Ljava/lang/String;IZZZ)V
 
     :cond_4
@@ -5787,15 +5794,15 @@
 
     if-lez v2, :cond_6
 
-    invoke-static {}, La4/c;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/c;->impl()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v4, LA3/I0;
+    new-instance v4, LC/B;
 
-    const/16 v6, 0xd
+    const/16 v6, 0x9
 
-    invoke-direct {v4, v6}, LA3/I0;-><init>(I)V
+    invoke-direct {v4, v6}, LC/B;-><init>(I)V
 
     invoke-virtual {v2, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -6025,23 +6032,23 @@
 
     move-result-object v8
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v11
 
-    invoke-virtual {v11}, Le0/o;->K()Z
+    invoke-virtual {v11}, Lg0/s;->K()Z
 
     move-result v11
 
     if-eqz v11, :cond_3
 
-    sget-boolean v11, LG7/b;->i:Z
+    sget-boolean v11, LI7/c;->i:Z
 
-    sget-object v11, LG7/b$b;->a:LG7/b;
+    sget-object v11, LI7/c$b;->a:LI7/c;
 
     iget v12, p0, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->mCurrentMode:I
 
-    invoke-virtual {v11, v12}, LG7/b;->G(I)Z
+    invoke-virtual {v11, v12}, LI7/c;->G(I)Z
 
     move-result v11
 
@@ -6051,7 +6058,7 @@
 
     move-result v8
 
-    invoke-static {v8}, Lcom/android/camera/data/data/A;->j(F)F
+    invoke-static {v8}, Lcom/android/camera/data/data/z;->j(F)F
 
     move-result v8
 
@@ -6142,19 +6149,19 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;->initValue(Z)V
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    iget-object v0, v0, LF3/f;->a:LF3/b;
+    iget-object v0, v0, LH3/f;->a:LH3/b;
 
-    iget v0, v0, LF3/b;->a:I
+    iget v0, v0, LH3/b;->a:I
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v1
 
-    invoke-virtual {v1}, LF3/f;->w()I
+    invoke-virtual {v1}, LH3/f;->w()I
 
     move-result v1
 
@@ -6170,11 +6177,11 @@
     move v0, v2
 
     :goto_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Le0/o;->K()Z
+    invoke-virtual {v1}, Lg0/s;->K()Z
 
     move-result v1
 

@@ -648,24 +648,18 @@
 
     invoke-interface/range {v2 .. v7}, Landroidx/datastore/preferences/protobuf/Schema;->mergeFrom(Ljava/lang/Object;[BIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)V
     :try_end_0
-    .catch Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
+    move-object p0, v0
 
     .line 12
-    :goto_0
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string p2, "Reading from byte array should not throw IOException."
@@ -675,15 +669,19 @@
     throw p1
 
     .line 13
-    :catch_2
+    :catch_1
     invoke-static {}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->truncatedMessage()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
     throw p0
 
+    :catch_2
+    move-exception v0
+
+    move-object p0, v0
+
     .line 14
-    :goto_1
     throw p0
 .end method
 

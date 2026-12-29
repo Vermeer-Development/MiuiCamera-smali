@@ -126,7 +126,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Llf/n;->z()V
+    invoke-static {}, Lof/o;->B()V
 
     const/4 p0, 0x0
 

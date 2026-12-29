@@ -210,28 +210,26 @@
     :cond_f
     if-lt p3, p4, :cond_10
 
-    goto/16 :goto_7
+    return v2
 
     :cond_10
     :goto_5
     if-lt p3, p4, :cond_11
 
-    goto/16 :goto_7
+    return v2
 
     :cond_11
     add-int/lit8 p1, p3, 0x1
 
     aget-byte v7, p2, p3
 
-    if-gez v7, :cond_1a
+    if-gez v7, :cond_1e
 
     if-ge v7, v4, :cond_14
 
     if-lt p1, p4, :cond_12
 
-    move v2, v7
-
-    goto :goto_7
+    return v7
 
     :cond_12
     if-lt v7, v1, :cond_13
@@ -243,13 +241,10 @@
     if-le p1, v5, :cond_10
 
     :cond_13
-    :goto_6
-    move v2, v6
-
-    goto :goto_7
+    return v6
 
     :cond_14
-    if-ge v7, v0, :cond_18
+    if-ge v7, v0, :cond_1b
 
     add-int/lit8 v8, p4, -0x1
 
@@ -257,52 +252,65 @@
 
     invoke-static {p2, p1, p4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhe;->zzc([BII)I
 
-    move-result v2
+    move-result p0
 
-    goto :goto_7
+    return p0
 
     :cond_15
     add-int/lit8 v8, p3, 0x2
 
     aget-byte p1, p2, p1
 
-    if-gt p1, v5, :cond_13
+    if-gt p1, v5, :cond_1a
 
-    if-ne v7, v4, :cond_16
+    if-ne v7, v4, :cond_17
 
-    if-lt p1, v3, :cond_13
+    if-lt p1, v3, :cond_16
+
+    goto :goto_6
 
     :cond_16
-    if-ne v7, p0, :cond_17
-
-    if-ge p1, v3, :cond_13
+    return v6
 
     :cond_17
+    :goto_6
+    if-ne v7, p0, :cond_19
+
+    if-ge p1, v3, :cond_18
+
+    goto :goto_7
+
+    :cond_18
+    return v6
+
+    :cond_19
+    :goto_7
     add-int/lit8 p3, p3, 0x3
 
     aget-byte p1, p2, v8
 
     if-le p1, v5, :cond_10
 
-    goto :goto_6
+    :cond_1a
+    return v6
 
-    :cond_18
+    :cond_1b
     add-int/lit8 v8, p4, -0x2
 
-    if-lt p1, v8, :cond_19
+    if-lt p1, v8, :cond_1c
 
     invoke-static {p2, p1, p4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhe;->zzc([BII)I
 
-    move-result v2
+    move-result p0
 
-    goto :goto_7
+    return p0
 
-    :cond_19
+    :cond_1c
     add-int/lit8 v8, p3, 0x2
 
     aget-byte p1, p2, p1
 
-    if-gt p1, v5, :cond_13
+    if-gt p1, v5, :cond_1d
 
     shl-int/lit8 v7, v7, 0x1c
 
@@ -312,13 +320,13 @@
 
     shr-int/lit8 p1, p1, 0x1e
 
-    if-nez p1, :cond_13
+    if-nez p1, :cond_1d
 
     add-int/lit8 p1, p3, 0x3
 
     aget-byte v7, p2, v8
 
-    if-gt v7, v5, :cond_13
+    if-gt v7, v5, :cond_1d
 
     add-int/lit8 p3, p3, 0x4
 
@@ -326,12 +334,10 @@
 
     if-le p1, v5, :cond_10
 
-    goto :goto_6
+    :cond_1d
+    return v6
 
-    :goto_7
-    return v2
-
-    :cond_1a
+    :cond_1e
     move p3, p1
 
     goto :goto_5

@@ -1,297 +1,453 @@
-.class public final synthetic LZ5/y;
-.super Ljava/lang/Object;
+.class public final LZ5/y;
+.super LZ5/p;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Consumer;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:LZ5/H;
-
-
-# direct methods
-.method public synthetic constructor <init>(LZ5/H;I)V
-    .locals 0
-
-    iput p2, p0, LZ5/y;->a:I
-
-    iput-object p1, p0, LZ5/y;->b:LZ5/H;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 4
+.method public final M6(FFI)Z
+    .locals 2
 
-    iget-object v0, p0, LZ5/y;->b:LZ5/H;
-
-    iget p0, p0, LZ5/y;->a:I
-
-    check-cast p1, LZ5/a;
-
-    packed-switch p0, :pswitch_data_0
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    invoke-static {}, Lc4/b;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    iget-object v1, v0, LZ5/H;->a:LZ5/I;
+    new-instance v0, LC/Y0;
 
-    invoke-static {p1, v1, p0}, LZ5/L;->H0(LZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
+    const/16 v1, 0x9
 
-    iget-object p0, v0, LZ5/H;->b:LZ5/Z0;
+    invoke-direct {v0, v1}, LC/Y0;-><init>(I)V
 
-    sget-object p1, Ln6/l;->h1:Ln6/K;
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    iget-boolean v0, v0, LZ5/I;->B0:Z
-
-    invoke-static {v0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    move-result-object v0
-
-    invoke-virtual {p0, p1, v0}, LZ5/Z0;->a(Ln6/K;Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_0
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p1
 
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    sget-object v1, LZ5/L;->a:[Landroid/hardware/camera2/params/MeteringRectangle;
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-nez p0, :cond_0
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    if-eqz p1, :cond_1
-
-    sget-object v1, Ln6/l;->Z:Ln6/K;
-
-    invoke-virtual {v1}, Ln6/K;->b()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v1}, LZ5/d;->B0(Ljava/lang/String;)Z
+    invoke-static {}, Lb4/a;->i()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    iget-boolean p1, v0, LZ5/I;->m1:Z
+    goto :goto_0
 
-    invoke-static {}, Lcom/android/camera2/compat/MiCameraCompat;->instance()Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
+    :cond_1
+    const/4 p1, 0x2
+
+    if-eq p3, p1, :cond_3
+
+    const/4 p1, 0x1
+
+    if-ne p3, p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    iget-object p0, p0, LY5/f;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/android/camera/module/H;
+
+    invoke-interface {p1}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Lu3/k;->v0()Lb6/a;
+
+    move-result-object p1
+
+    iget p1, p1, Lb6/a;->a:I
+
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/android/camera/module/H;
+
+    invoke-static {p2, p3, p1, p0}, LY5/f;->j7(FIILcom/android/camera/module/H;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_3
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final X9(F)V
+    .locals 4
+
+    iget v0, p0, LY5/f;->j:F
+
+    invoke-static {v0, p1}, LY5/f;->l(FF)F
+
+    move-result p1
+
+    iget-object v0, p0, LY5/f;->i:Landroid/util/Range;
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->a0()Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_0
+
+    sget-boolean v1, LI7/c;->i:Z
+
+    sget-object v1, LI7/c$b;->a:LI7/c;
+
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->e5()Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    invoke-static {}, Lb6/d;->l2()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0, p1}, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;->applyCameraAi30Enable(Landroid/hardware/camera2/CaptureRequest$Builder;Z)V
+    invoke-virtual {v0}, LH3/f;->R()Lb6/c;
 
-    :cond_1
-    :goto_0
-    return-void
+    move-result-object v0
 
-    :pswitch_1
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {v0}, Lb6/d;->B(Lb6/c;)[F
 
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    move-result-object v0
 
-    move-result-object p0
+    new-instance v1, Landroid/util/Range;
 
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    const/4 v3, 0x0
 
-    move-result-object p1
+    aget v3, v0, v3
 
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    const/4 v1, 0x1
-
-    invoke-static {v1, p1, v0, p0}, LZ5/L;->Q(ILZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
-
-    return-void
-
-    :pswitch_2
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
-
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    sget-object v1, LZ5/L;->a:[Landroid/hardware/camera2/params/MeteringRectangle;
-
-    if-eqz p0, :cond_2
-
-    if-eqz p1, :cond_2
-
-    sget-object v1, Ln6/l;->s:Ln6/K;
-
-    invoke-virtual {v1}, Ln6/K;->b()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v1}, LZ5/d;->B0(Ljava/lang/String;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_2
-
-    invoke-static {}, Lcom/android/camera2/compat/MiCameraCompat;->instance()Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
-
-    move-result-object p1
-
-    iget v0, v0, LZ5/I;->x2:I
-
-    invoke-virtual {p1, p0, v0}, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;->applyHDRMode(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
-
-    :cond_2
-    return-void
-
-    :pswitch_3
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v1, "isMotionDetectionEnable  changed: "
-
-    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object v1, v0, LZ5/H;->a:LZ5/I;
-
-    iget-boolean v1, v1, LZ5/I;->b3:Z
-
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string v3, "CameraConfigManager"
-
-    invoke-static {v3, p0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
-
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    sget-object v2, LZ5/L;->a:[Landroid/hardware/camera2/params/MeteringRectangle;
-
-    const-string v2, "CaptureRequestBuilder"
-
-    if-eqz p0, :cond_4
-
-    if-eqz p1, :cond_4
-
-    if-nez v0, :cond_3
-
-    goto :goto_1
-
-    :cond_3
-    sget-object v3, Ln6/l;->t3:Ln6/K;
-
-    invoke-virtual {v3}, Ln6/K;->b()Ljava/lang/String;
+    invoke-static {v3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object v3
 
-    invoke-virtual {p1, v3}, LZ5/d;->B0(Ljava/lang/String;)Z
+    aget v0, v0, v2
 
-    move-result p1
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    if-eqz p1, :cond_5
+    move-result-object v0
 
-    sget-boolean p1, LG7/b;->i:Z
+    invoke-direct {v1, v3, v0}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    move-object v0, v1
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
-
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->H0()S
-
-    move-result p1
-
-    sget-object v3, L瓴瓸瓺璹瓺瓾璹瓴瓸瓹瓱瓾瓰瓳瓶瓣瓶璹瓄瓻瓸瓠瓚瓸瓣瓾瓸瓹瓒瓹瓢瓺;->g:L瓴瓸瓺璹瓺瓾璹瓴瓸瓹瓱瓾瓰瓳瓶瓣瓶璹瓄瓻瓸瓠瓚瓸瓣瓾瓸瓹瓒瓹瓢瓺;
-
-    iget-short v3, v3, L瓴瓸瓺璹瓺瓾璹瓴瓸瓹瓱瓾瓰瓳瓶瓣瓶璹瓄瓻瓸瓠瓚瓸瓣瓾瓸瓹瓒瓹瓢瓺;->a:S
-
-    if-ne p1, v3, :cond_5
-
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    const-string v3, "applyMotionDetectionEnable   enable: "
-
-    invoke-direct {p1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-boolean v3, v0, LZ5/I;->b3:Z
-
-    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object p1
 
-    new-array v1, v1, [Ljava/lang/Object;
-
-    invoke-static {v2, p1, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {}, Lcom/android/camera2/compat/MiCameraCompat;->instance()Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
+    invoke-virtual {v0, p1}, Landroid/util/Range;->clamp(Ljava/lang/Comparable;)Ljava/lang/Comparable;
 
     move-result-object p1
 
-    iget-boolean v0, v0, LZ5/I;->b3:Z
+    check-cast p1, Ljava/lang/Float;
 
-    invoke-virtual {p1, p0, v0}, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;->applyMotionDetectionEnable(Landroid/hardware/camera2/CaptureRequest$Builder;Z)V
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
-    goto :goto_2
+    move-result p1
 
-    :cond_4
-    :goto_1
-    const-string p0, " applyMotionDetectionEnable something is null"
+    invoke-virtual {p0, p1, v2}, LZ5/p;->l0(FI)Z
 
-    new-array p1, v1, [Ljava/lang/Object;
-
-    invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_5
-    :goto_2
     return-void
+.end method
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+.method public final d5()Landroid/util/Range;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+
+    invoke-static {}, LD9/b;->b()Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    sget-object v0, LX5/b;->a:Landroid/util/Range;
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Integer;
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v2
+
+    const/4 v3, -0x1
+
+    if-eq v2, v3, :cond_0
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    invoke-static {v1}, LY5/f;->h5(I)Landroid/util/Range;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Float;
+
+    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
+
+    move-result v2
+
+    invoke-virtual {v0}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Float;
+
+    invoke-virtual {v3}, Ljava/lang/Float;->floatValue()F
+
+    move-result v3
+
+    cmpg-float v2, v2, v3
+
+    if-gez v2, :cond_1
+
+    new-instance v2, Landroid/util/Range;
+
+    invoke-virtual {v1}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Float;
+
+    invoke-virtual {v0}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Float;
+
+    invoke-direct {v2, v3, v0}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
+
+    move-object v0, v2
+
+    :cond_1
+    invoke-virtual {v1}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Float;
+
+    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
+
+    move-result v2
+
+    invoke-virtual {v0}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Float;
+
+    invoke-virtual {v3}, Ljava/lang/Float;->floatValue()F
+
+    move-result v3
+
+    cmpl-float v2, v2, v3
+
+    if-lez v2, :cond_0
+
+    new-instance v2, Landroid/util/Range;
+
+    invoke-virtual {v0}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-direct {v2, v0, v1}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
+
+    move-object v0, v2
+
+    goto :goto_0
+
+    :cond_2
+    return-object v0
+.end method
+
+.method public final q2(I)F
+    .locals 1
+
+    invoke-super {p0, p1}, LY5/f;->q2(I)F
+
+    move-result p1
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->a0()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return p1
+
+    :cond_0
+    iget-object p0, p0, LY5/f;->i:Landroid/util/Range;
+
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Landroid/util/Range;->clamp(Ljava/lang/Comparable;)Ljava/lang/Comparable;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Float;
+
+    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final s7(F)V
+    .locals 4
+
+    iget v0, p0, LY5/f;->j:F
+
+    neg-float p1, p1
+
+    invoke-static {v0, p1}, LY5/f;->l(FF)F
+
+    move-result p1
+
+    iget-object v0, p0, LY5/f;->i:Landroid/util/Range;
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->a0()Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_0
+
+    sget-boolean v1, LI7/c;->i:Z
+
+    sget-object v1, LI7/c$b;->a:LI7/c;
+
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->e5()Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    invoke-static {}, Lb6/d;->l2()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-static {}, LH3/f;->V()LH3/f;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LH3/f;->R()Lb6/c;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lb6/d;->B(Lb6/c;)[F
+
+    move-result-object v0
+
+    new-instance v1, Landroid/util/Range;
+
+    const/4 v3, 0x0
+
+    aget v3, v0, v3
+
+    invoke-static {v3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v3
+
+    aget v0, v0, v2
+
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v0
+
+    invoke-direct {v1, v3, v0}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
+
+    move-object v0, v1
+
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/util/Range;->clamp(Ljava/lang/Comparable;)Ljava/lang/Comparable;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Float;
+
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    move-result p1
+
+    invoke-virtual {p0, p1, v2}, LZ5/p;->l0(FI)Z
+
+    return-void
 .end method

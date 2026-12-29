@@ -161,33 +161,24 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p1
 
     :catch_1
     move-exception p0
 
-    goto :goto_1
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p1
 
     :catch_2
     move-exception p0
 
-    goto :goto_2
-
-    :goto_0
-    new-instance p1, Ljava/lang/RuntimeException;
-
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p1
-
-    :goto_1
-    new-instance p1, Ljava/lang/RuntimeException;
-
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p1
-
-    :goto_2
     new-instance p1, Ljava/lang/RuntimeException;
 
     invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
@@ -225,11 +216,6 @@
     move-result-object p0
 
     goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
 
     :cond_0
     const-string p0, ""
@@ -326,9 +312,12 @@
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_4
+    :cond_3
+    return-object p0
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
@@ -338,8 +327,6 @@
     :catch_1
     const/4 p0, 0x0
 
-    :cond_3
-    :goto_4
     return-object p0
 .end method
 
@@ -354,7 +341,7 @@
 
     const-string v1, "_"
 
-    invoke-static {p0, v0, v1}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -429,12 +416,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -610,7 +596,7 @@
 
     sget-object p0, Landroidx/lifecycle/Lifecycling;->classToAdapters:Ljava/util/Map;
 
-    invoke-static {v0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
 

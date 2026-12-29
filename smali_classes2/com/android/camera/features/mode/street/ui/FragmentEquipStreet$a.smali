@@ -28,11 +28,11 @@
 
     if-ne p1, p0, :cond_0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->j()V
+    invoke-virtual {p0}, Lqc/c;->h()V
 
     :cond_0
     return-void

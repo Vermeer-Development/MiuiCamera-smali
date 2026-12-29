@@ -43,9 +43,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-interface {p1}, Ljava/util/Deque;->getFirst()Ljava/lang/Object;
 
     move-result-object p0

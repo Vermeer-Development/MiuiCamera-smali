@@ -274,7 +274,9 @@
 
     invoke-static {v2, p1}, Lcom/google/zxing/qrcode/detector/AlignmentPatternFinder;->centerFromEnd([II)F
 
-    move-result v7
+    move-result p0
+
+    return p0
 
     :cond_9
     :goto_4

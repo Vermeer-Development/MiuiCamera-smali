@@ -73,12 +73,11 @@
 
     invoke-virtual {v0}, Landroid/os/PowerManager$WakeLock;->acquire()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v0}, Landroid/os/PowerManager$WakeLock;->release()V
 
-    :goto_0
     return-void
 .end method
 

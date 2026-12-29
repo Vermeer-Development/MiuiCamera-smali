@@ -51,7 +51,7 @@
     :try_end_0
     .catch Ljava/lang/NoSuchMethodError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     const/4 p0, 0x0
@@ -59,6 +59,5 @@
     sput-boolean p0, Landroidx/transition/ViewUtilsApi23;->sTryHiddenSetTransitionVisibility:Z
 
     :cond_0
-    :goto_0
     return-void
 .end method

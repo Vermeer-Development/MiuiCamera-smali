@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
     emulated = true
 .end annotation
@@ -93,7 +90,7 @@
     .line 2
     check-cast p0, Lcom/google/common/util/concurrent/FluentFuture;
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -101,10 +98,7 @@
 
     invoke-direct {v0, p0}, Lcom/google/common/util/concurrent/ForwardingFluentFuture;-><init>(Lcom/google/common/util/concurrent/ListenableFuture;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 
@@ -128,6 +122,9 @@
 
 .method public final catching(Ljava/lang/Class;Lcom/google/common/base/Function;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/FluentFuture;
     .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation build Lcom/google/common/util/concurrent/Partially$GwtIncompatible;
         value = "AVAILABLE but requires exceptionType to be Throwable.class"
     .end annotation
@@ -159,6 +156,9 @@
 
 .method public final catchingAsync(Ljava/lang/Class;Lcom/google/common/util/concurrent/AsyncFunction;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/FluentFuture;
     .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation build Lcom/google/common/util/concurrent/Partially$GwtIncompatible;
         value = "AVAILABLE but requires exceptionType to be Throwable.class"
     .end annotation
@@ -241,6 +241,9 @@
 .method public final withTimeout(JLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/ScheduledExecutorService;)Lcom/google/common/util/concurrent/FluentFuture;
     .locals 0
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;

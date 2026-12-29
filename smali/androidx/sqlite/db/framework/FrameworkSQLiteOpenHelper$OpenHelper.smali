@@ -53,7 +53,7 @@
         "Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;",
         "getWrappedDb",
         "(Landroid/database/sqlite/SQLiteDatabase;)Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCreate",
         "(Landroid/database/sqlite/SQLiteDatabase;)V",
         "",
@@ -165,40 +165,45 @@
 
     invoke-direct/range {v1 .. v6}, Landroid/database/sqlite/SQLiteOpenHelper;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/database/sqlite/SQLiteDatabase$CursorFactory;ILandroid/database/DatabaseErrorHandler;)V
 
-    iput-object p1, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->context:Landroid/content/Context;
+    iput-object v2, v1, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->context:Landroid/content/Context;
 
-    iput-object p3, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->dbRef:Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$DBRefHolder;
+    iput-object p3, v1, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->dbRef:Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$DBRefHolder;
 
-    iput-object p4, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->callback:Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;
+    iput-object p4, v1, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->callback:Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;
 
-    iput-boolean p5, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->allowDataLossOnRecovery:Z
+    iput-boolean p5, v1, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->allowDataLossOnRecovery:Z
 
-    new-instance p3, Landroidx/sqlite/util/ProcessLock;
+    new-instance p0, Landroidx/sqlite/util/ProcessLock;
 
-    if-nez p2, :cond_0
+    if-nez v3, :cond_0
 
     invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
 
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
     move-result-object p2
 
-    invoke-virtual {p2}, Ljava/util/UUID;->toString()Ljava/lang/String;
+    const-string/jumbo p1, "randomUUID().toString()"
 
-    move-result-object p2
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p4, "randomUUID().toString()"
-
-    invoke-static {p2, p4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p1}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+    move-object p2, v3
+
+    :goto_0
+    invoke-virtual {v2}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
 
     move-result-object p1
 
-    const/4 p4, 0x0
+    const/4 p3, 0x0
 
-    invoke-direct {p3, p2, p1, p4}, Landroidx/sqlite/util/ProcessLock;-><init>(Ljava/lang/String;Ljava/io/File;Z)V
+    invoke-direct {p0, p2, p1, p3}, Landroidx/sqlite/util/ProcessLock;-><init>(Ljava/lang/String;Ljava/io/File;Z)V
 
-    iput-object p3, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->lock:Landroidx/sqlite/util/ProcessLock;
+    iput-object p0, v1, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->lock:Landroidx/sqlite/util/ProcessLock;
 
     return-void
 .end method
@@ -250,7 +255,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getReadableDatabase()Landroid/database/sqlite/SQLiteDatabase;
@@ -259,7 +264,6 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -537,7 +541,7 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     move v1, v2
@@ -563,6 +567,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     iget-object p0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->lock:Landroidx/sqlite/util/ProcessLock;
 
     invoke-virtual {p0}, Landroidx/sqlite/util/ProcessLock;->unlock()V
@@ -577,13 +582,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    iget-object p0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->lock:Landroidx/sqlite/util/ProcessLock;
+    goto :goto_1
 
-    invoke-virtual {p0}, Landroidx/sqlite/util/ProcessLock;->unlock()V
-
-    return-object p1
-
-    :goto_1
+    :goto_2
     iget-object p0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;->lock:Landroidx/sqlite/util/ProcessLock;
 
     invoke-virtual {p0}, Landroidx/sqlite/util/ProcessLock;->unlock()V

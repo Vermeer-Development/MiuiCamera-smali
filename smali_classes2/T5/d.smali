@@ -3,315 +3,406 @@
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LT5/d$c;,
-        LT5/d$b;,
-        LT5/d$d;
-    }
-.end annotation
-
-
-# instance fields
-.field public final A:LT5/d$b;
-
-.field public final a:Landroid/content/Context;
-
-.field public final b:I
-
-.field public c:I
-
-.field public d:I
-
-.field public e:I
-
-.field public final f:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public g:I
-
-.field public h:I
-
-.field public i:I
-
-.field public j:I
-
-.field public k:Landroid/util/SizeF;
-
-.field public l:I
-
-.field public m:I
-
-.field public final n:I
-
-.field public o:Landroid/graphics/Rect;
-
-.field public final p:Landroid/hardware/SensorManager;
-
-.field public final q:Landroid/hardware/Sensor;
-
-.field public final r:Ljava/lang/ref/WeakReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/ref/WeakReference<",
-            "LT5/d$d;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public volatile s:Z
-
-.field public volatile t:Z
-
-.field public u:Z
-
-.field public v:Landroid/os/HandlerThread;
-
-.field public final w:LT5/c;
-
-.field public x:Z
-
-.field public final y:LT5/d$c;
-
-.field public final z:LT5/d$a;
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "HandlerLeak"
-        }
-    .end annotation
-.end field
-
-
 # direct methods
-.method public constructor <init>(Landroid/content/Context;ILcom/android/camera/module/WideSelfieModule;)V
-    .locals 3
+.method public static a(Landroid/graphics/RectF;Landroid/util/Size;)Landroid/graphics/RectF;
+    .locals 5
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    if-eqz p1, :cond_1
 
-    const/4 v0, 0x0
-
-    iput-object v0, p0, LT5/d;->a:Landroid/content/Context;
-
-    const/16 v0, 0x5a
-
-    iput v0, p0, LT5/d;->c:I
-
-    const/4 v0, 0x0
-
-    iput v0, p0, LT5/d;->e:I
-
-    new-instance v1, Ljava/util/concurrent/atomic/AtomicInteger;
-
-    const/16 v2, 0x2001
-
-    invoke-direct {v1, v2}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-
-    iput-object v1, p0, LT5/d;->f:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    iput v0, p0, LT5/d;->g:I
-
-    iput v0, p0, LT5/d;->h:I
-
-    iput v0, p0, LT5/d;->i:I
-
-    iput v0, p0, LT5/d;->j:I
-
-    iput v0, p0, LT5/d;->l:I
-
-    iput v0, p0, LT5/d;->m:I
-
-    iput-boolean v0, p0, LT5/d;->s:Z
-
-    iput-boolean v0, p0, LT5/d;->t:Z
-
-    iput-boolean v0, p0, LT5/d;->u:Z
-
-    new-instance v0, LT5/d$c;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, Ljava/lang/ref/WeakReference;
-
-    invoke-direct {v1, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iput-object v1, v0, LT5/d$c;->a:Ljava/lang/ref/WeakReference;
-
-    iput-object v0, p0, LT5/d;->y:LT5/d$c;
-
-    new-instance v0, LT5/d$a;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v1
-
-    invoke-direct {v0, p0, v1}, LT5/d$a;-><init>(LT5/d;Landroid/os/Looper;)V
-
-    iput-object v0, p0, LT5/d;->z:LT5/d$a;
-
-    new-instance v0, LT5/d$b;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    iput-object v0, p0, LT5/d;->A:LT5/d$b;
-
-    iput-object p1, p0, LT5/d;->a:Landroid/content/Context;
-
-    iput p2, p0, LT5/d;->b:I
-
-    new-instance p2, Ljava/lang/ref/WeakReference;
-
-    invoke-direct {p2, p3}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iput-object p2, p0, LT5/d;->r:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object p2
-
-    const-string p3, "sensor"
-
-    invoke-virtual {p2, p3}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Landroid/hardware/SensorManager;
-
-    iput-object p2, p0, LT5/d;->p:Landroid/hardware/SensorManager;
-
-    const/4 p3, 0x4
-
-    invoke-virtual {p2, p3}, Landroid/hardware/SensorManager;->getDefaultSensor(I)Landroid/hardware/Sensor;
-
-    move-result-object p2
-
-    iput-object p2, p0, LT5/d;->q:Landroid/hardware/Sensor;
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p1
-
-    const p2, 0x7f071674
-
-    invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result p1
-
-    iput p1, p0, LT5/d;->n:I
-
-    new-instance p1, Landroid/os/HandlerThread;
-
-    const-string p2, "WideSelfieThread"
-
-    invoke-direct {p1, p2}, Landroid/os/HandlerThread;-><init>(Ljava/lang/String;)V
-
-    iput-object p1, p0, LT5/d;->v:Landroid/os/HandlerThread;
-
-    invoke-virtual {p1}, Ljava/lang/Thread;->start()V
-
-    new-instance p1, LT5/c;
-
-    iget-object p2, p0, LT5/d;->v:Landroid/os/HandlerThread;
-
-    invoke-virtual {p2}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
-
-    move-result-object p2
-
-    invoke-direct {p1, p0, p2}, LT5/c;-><init>(LT5/d;Landroid/os/Looper;)V
-
-    iput-object p1, p0, LT5/d;->w:LT5/c;
-
-    return-void
-.end method
-
-.method public static a(Landroid/hardware/camera2/CameraCharacteristics;)Landroid/util/SizeF;
-    .locals 9
-
-    sget-object v0, Landroid/hardware/camera2/CameraCharacteristics;->SENSOR_INFO_PHYSICAL_SIZE:Landroid/hardware/camera2/CameraCharacteristics$Key;
-
-    invoke-virtual {p0, v0}, Landroid/hardware/camera2/CameraCharacteristics;->get(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/util/SizeF;
-
-    sget-object v1, Landroid/hardware/camera2/CameraCharacteristics;->LENS_INFO_AVAILABLE_FOCAL_LENGTHS:Landroid/hardware/camera2/CameraCharacteristics$Key;
-
-    invoke-virtual {p0, v1}, Landroid/hardware/camera2/CameraCharacteristics;->get(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, [F
-
-    if-eqz p0, :cond_0
-
-    array-length v1, p0
-
-    if-lez v1, :cond_0
-
-    invoke-virtual {v0}, Landroid/util/SizeF;->getWidth()F
-
-    move-result v1
-
-    const/4 v2, 0x0
-
-    aget v3, p0, v2
-
-    const/high16 v4, 0x40000000    # 2.0f
-
-    mul-float/2addr v3, v4
-
-    div-float/2addr v1, v3
-
-    float-to-double v5, v1
-
-    invoke-static {v5, v6}, Ljava/lang/StrictMath;->atan(D)D
-
-    move-result-wide v5
-
-    const-wide/high16 v7, 0x4000000000000000L    # 2.0
-
-    mul-double/2addr v5, v7
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->toDegrees(D)D
-
-    move-result-wide v5
-
-    double-to-float v1, v5
-
-    invoke-virtual {v0}, Landroid/util/SizeF;->getHeight()F
+    invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
 
     move-result v0
 
-    aget p0, p0, v2
+    int-to-float v0, v0
 
-    mul-float/2addr p0, v4
+    invoke-virtual {p1}, Landroid/util/Size;->getHeight()I
 
-    div-float/2addr v0, p0
+    move-result p1
 
-    float-to-double v2, v0
+    int-to-float p1, p1
 
-    invoke-static {v2, v3}, Ljava/lang/StrictMath;->atan(D)D
+    const/4 v1, 0x0
 
-    move-result-wide v2
+    cmpg-float v2, v0, v1
 
-    mul-double/2addr v2, v7
+    if-lez v2, :cond_0
 
-    invoke-static {v2, v3}, Ljava/lang/Math;->toDegrees(D)D
+    cmpg-float v1, p1, v1
 
-    move-result-wide v2
+    if-lez v1, :cond_0
 
-    double-to-float p0, v2
+    new-instance v1, Landroid/graphics/RectF;
 
-    new-instance v0, Landroid/util/SizeF;
+    iget v2, p0, Landroid/graphics/RectF;->left:F
 
-    invoke-direct {v0, v1, p0}, Landroid/util/SizeF;-><init>(FF)V
+    div-float/2addr v2, v0
 
-    goto :goto_0
+    iget v3, p0, Landroid/graphics/RectF;->top:F
+
+    div-float/2addr v3, p1
+
+    iget v4, p0, Landroid/graphics/RectF;->right:F
+
+    div-float/2addr v4, v0
+
+    iget p0, p0, Landroid/graphics/RectF;->bottom:F
+
+    div-float/2addr p0, p1
+
+    invoke-direct {v1, v2, v3, v4, p0}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    return-object v1
 
     :cond_0
-    const/4 v0, 0x0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string p1, "size width/height must be > 0"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string p1, "rect or size cannot be null"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static b(Landroid/util/Size;LU5/a;Z)Ljava/util/ArrayList;
+    .locals 18
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "AndroidLog"
+        }
+    .end annotation
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    iget-object v1, v1, LU5/a;->d:Ljava/lang/Object;
+
+    check-cast v1, Ljava/util/ArrayList;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return-object v2
+
+    :cond_0
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    const/4 v5, 0x0
+
+    move v6, v5
 
     :goto_0
-    return-object v0
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_a
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, LU5/e;
+
+    instance-of v8, v7, LU5/d;
+
+    const-string v9, "foreground"
+
+    const-string v10, "background"
+
+    if-eqz v8, :cond_3
+
+    if-eqz p2, :cond_3
+
+    move-object v8, v7
+
+    check-cast v8, LU5/d;
+
+    iget-object v11, v8, LU5/d;->c:Ljava/lang/String;
+
+    invoke-virtual {v11}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v12
+
+    if-nez v12, :cond_1
+
+    invoke-static {v11}, LT5/b;->e(Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object v11
+
+    goto :goto_1
+
+    :cond_1
+    move-object v11, v2
+
+    :goto_1
+    if-eqz v11, :cond_3
+
+    new-instance v12, LN5/a;
+
+    invoke-direct {v12}, LN5/a;-><init>()V
+
+    iput-object v11, v12, LN5/a;->d:Landroid/graphics/Bitmap;
+
+    invoke-virtual {v1, v7}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    iput v5, v12, LN5/a;->g:I
+
+    iget-object v13, v7, LU5/e;->b:Landroid/graphics/Rect;
+
+    new-instance v14, Landroid/graphics/RectF;
+
+    iget v15, v13, Landroid/graphics/Rect;->left:I
+
+    int-to-float v2, v15
+
+    iget v5, v13, Landroid/graphics/Rect;->top:I
+
+    move-object/from16 v16, v4
+
+    int-to-float v4, v5
+
+    move/from16 v17, v5
+
+    iget v5, v13, Landroid/graphics/Rect;->right:I
+
+    add-int/2addr v15, v5
+
+    int-to-float v5, v15
+
+    iget v13, v13, Landroid/graphics/Rect;->bottom:I
+
+    add-int v13, v17, v13
+
+    int-to-float v13, v13
+
+    invoke-direct {v14, v2, v4, v5, v13}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    invoke-static {v14, v0}, LT5/d;->a(Landroid/graphics/RectF;Landroid/util/Size;)Landroid/graphics/RectF;
+
+    move-result-object v2
+
+    iput-object v2, v12, LN5/a;->b:Landroid/graphics/RectF;
+
+    if-nez v6, :cond_2
+
+    iput-object v10, v12, LN5/a;->c:Ljava/lang/String;
+
+    goto :goto_2
+
+    :cond_2
+    iput-object v9, v12, LN5/a;->c:Ljava/lang/String;
+
+    :goto_2
+    iget-object v2, v8, LU5/d;->d:Landroid/util/Size;
+
+    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
+
+    move-result v4
+
+    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
+
+    move-result v5
+
+    mul-int/2addr v5, v4
+
+    iput v5, v12, LN5/a;->a:I
+
+    invoke-virtual {v11}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v4
+
+    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
+
+    move-result v5
+
+    div-int/2addr v4, v5
+
+    iput v4, v12, LN5/a;->e:I
+
+    invoke-virtual {v11}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v4
+
+    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
+
+    move-result v2
+
+    div-int/2addr v4, v2
+
+    iput v4, v12, LN5/a;->f:I
+
+    invoke-virtual {v3, v12}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_3
+
+    :cond_3
+    move-object/from16 v16, v4
+
+    :goto_3
+    instance-of v2, v7, LU5/b;
+
+    if-eqz v2, :cond_5
+
+    if-nez p2, :cond_5
+
+    new-instance v2, LN5/a;
+
+    invoke-direct {v2}, LN5/a;-><init>()V
+
+    move-object v4, v7
+
+    check-cast v4, LU5/b;
+
+    iget-object v4, v4, LU5/b;->c:Landroid/graphics/Bitmap;
+
+    iput-object v4, v2, LN5/a;->d:Landroid/graphics/Bitmap;
+
+    invoke-virtual {v1, v7}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    if-nez v6, :cond_4
+
+    iput-object v10, v2, LN5/a;->c:Ljava/lang/String;
+
+    goto :goto_4
+
+    :cond_4
+    iput-object v9, v2, LN5/a;->c:Ljava/lang/String;
+
+    :goto_4
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_5
+    instance-of v2, v7, LU5/f;
+
+    const/4 v4, 0x1
+
+    if-eqz v2, :cond_8
+
+    if-eqz p2, :cond_8
+
+    move-object v2, v7
+
+    check-cast v2, LU5/f;
+
+    iget-object v2, v2, LU5/f;->c:Ljava/lang/String;
+
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    invoke-static {v2}, LT5/b;->e(Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    goto :goto_5
+
+    :cond_6
+    const/4 v2, 0x0
+
+    :goto_5
+    if-eqz v2, :cond_8
+
+    new-instance v5, LN5/a;
+
+    invoke-direct {v5}, LN5/a;-><init>()V
+
+    iput-object v2, v5, LN5/a;->d:Landroid/graphics/Bitmap;
+
+    if-nez v6, :cond_7
+
+    iput-object v10, v5, LN5/a;->c:Ljava/lang/String;
+
+    goto :goto_6
+
+    :cond_7
+    iput-object v9, v5, LN5/a;->c:Ljava/lang/String;
+
+    :goto_6
+    iget-object v8, v7, LU5/e;->b:Landroid/graphics/Rect;
+
+    iput v4, v5, LN5/a;->a:I
+
+    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v9
+
+    iput v9, v5, LN5/a;->e:I
+
+    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v2
+
+    iput v2, v5, LN5/a;->f:I
+
+    invoke-virtual {v1, v7}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    new-instance v2, Landroid/graphics/RectF;
+
+    iget v9, v8, Landroid/graphics/Rect;->left:I
+
+    int-to-float v10, v9
+
+    iget v11, v8, Landroid/graphics/Rect;->top:I
+
+    int-to-float v12, v11
+
+    iget v13, v8, Landroid/graphics/Rect;->right:I
+
+    add-int/2addr v9, v13
+
+    int-to-float v9, v9
+
+    iget v8, v8, Landroid/graphics/Rect;->bottom:I
+
+    add-int/2addr v11, v8
+
+    int-to-float v8, v11
+
+    invoke-direct {v2, v10, v12, v9, v8}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    invoke-static {v2, v0}, LT5/d;->a(Landroid/graphics/RectF;Landroid/util/Size;)Landroid/graphics/RectF;
+
+    move-result-object v2
+
+    iput-object v2, v5, LN5/a;->b:Landroid/graphics/RectF;
+
+    invoke-virtual {v3, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_8
+    instance-of v2, v7, LU5/g;
+
+    if-eqz v2, :cond_9
+
+    move v6, v4
+
+    :cond_9
+    move-object/from16 v4, v16
+
+    const/4 v2, 0x0
+
+    const/4 v5, 0x0
+
+    goto/16 :goto_0
+
+    :cond_a
+    return-object v3
 .end method

@@ -47,13 +47,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Lcom/bumptech/glide/request/RequestOptions;
 
     invoke-direct {p0}, Lcom/bumptech/glide/request/RequestOptions;-><init>()V
 
-    :goto_0
     return-object p0
 .end method

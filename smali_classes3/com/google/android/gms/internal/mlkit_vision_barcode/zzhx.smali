@@ -30,7 +30,7 @@
 
     const-string v2, "imageInfo"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -38,7 +38,7 @@
 
     const-string v2, "isColdCall"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -46,13 +46,13 @@
 
     const-string v2, "detectorOptions"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x4
 
-    invoke-static {v1, v0}, LA/Q;->n(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LAc/d0;->l(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

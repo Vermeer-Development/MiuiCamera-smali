@@ -480,7 +480,7 @@
 .end method
 
 .method public animateChange(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIII)Z
-    .locals 8
+    .locals 6
 
     if-ne p1, p2, :cond_0
 
@@ -503,11 +503,13 @@
     return p0
 
     :cond_0
-    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    move-object v0, p0
 
-    invoke-virtual {v0}, Landroid/view/View;->getTranslationX()F
+    iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    move-result v0
+    invoke-virtual {p0}, Landroid/view/View;->getTranslationX()F
+
+    move-result p0
 
     iget-object v1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
@@ -521,13 +523,13 @@
 
     move-result v2
 
-    invoke-direct {p0, p1}, Landroidx/recyclerview/widget/DefaultItemAnimator;->resetAnimation(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    invoke-direct {v0, p1}, Landroidx/recyclerview/widget/DefaultItemAnimator;->resetAnimation(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
     sub-int v3, p5, p3
 
     int-to-float v3, v3
 
-    sub-float/2addr v3, v0
+    sub-float/2addr v3, p0
 
     float-to-int v3, v3
 
@@ -541,64 +543,50 @@
 
     iget-object v5, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {v5, v0}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {v5, p0}, Landroid/view/View;->setTranslationX(F)V
 
-    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {p0, v1}, Landroid/view/View;->setTranslationY(F)V
 
-    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {v0, v2}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p0, v2}, Landroid/view/View;->setAlpha(F)V
 
     if-eqz p2, :cond_1
 
-    invoke-direct {p0, p2}, Landroidx/recyclerview/widget/DefaultItemAnimator;->resetAnimation(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    invoke-direct {v0, p2}, Landroidx/recyclerview/widget/DefaultItemAnimator;->resetAnimation(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    iget-object v0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     neg-int v1, v3
 
     int-to-float v1, v1
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {p0, v1}, Landroid/view/View;->setTranslationX(F)V
 
-    iget-object v0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     neg-int v1, v4
 
     int-to-float v1, v1
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {p0, v1}, Landroid/view/View;->setTranslationY(F)V
 
-    iget-object v0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p0, v1}, Landroid/view/View;->setAlpha(F)V
 
     :cond_1
-    iget-object p0, p0, Landroidx/recyclerview/widget/DefaultItemAnimator;->mPendingChanges:Ljava/util/ArrayList;
+    iget-object v0, v0, Landroidx/recyclerview/widget/DefaultItemAnimator;->mPendingChanges:Ljava/util/ArrayList;
 
-    new-instance v7, Landroidx/recyclerview/widget/DefaultItemAnimator$ChangeInfo;
+    new-instance p0, Landroidx/recyclerview/widget/DefaultItemAnimator$ChangeInfo;
 
-    move-object v0, v7
+    invoke-direct/range {p0 .. p6}, Landroidx/recyclerview/widget/DefaultItemAnimator$ChangeInfo;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIII)V
 
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move v5, p5
-
-    move v6, p6
-
-    invoke-direct/range {v0 .. v6}, Landroidx/recyclerview/widget/DefaultItemAnimator$ChangeInfo;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIII)V
-
-    invoke-virtual {p0, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     const/4 p0, 0x1
 
@@ -735,7 +723,7 @@
 .end method
 
 .method public animateMove(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIII)Z
-    .locals 8
+    .locals 3
 
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
@@ -745,27 +733,27 @@
 
     float-to-int v1, v1
 
-    add-int v4, p2, v1
+    add-int/2addr p2, v1
 
-    iget-object p2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object v1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {p2}, Landroid/view/View;->getTranslationY()F
+    invoke-virtual {v1}, Landroid/view/View;->getTranslationY()F
 
-    move-result p2
+    move-result v1
 
-    float-to-int p2, p2
+    float-to-int v1, v1
 
-    add-int v5, p3, p2
+    add-int/2addr p3, v1
 
     invoke-direct {p0, p1}, Landroidx/recyclerview/widget/DefaultItemAnimator;->resetAnimation(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    sub-int p2, p4, v4
+    sub-int v1, p4, p2
 
-    sub-int p3, p5, v5
+    sub-int v2, p5, p3
 
-    if-nez p2, :cond_0
+    if-nez v1, :cond_0
 
-    if-nez p3, :cond_0
+    if-nez v2, :cond_0
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchMoveFinished(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
@@ -774,39 +762,31 @@
     return p0
 
     :cond_0
-    if-eqz p2, :cond_1
+    if-eqz v1, :cond_1
 
-    neg-int p2, p2
+    neg-int v1, v1
 
-    int-to-float p2, p2
+    int-to-float v1, v1
 
-    invoke-virtual {v0, p2}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationX(F)V
 
     :cond_1
-    if-eqz p3, :cond_2
+    if-eqz v2, :cond_2
 
-    neg-int p2, p3
+    neg-int v1, v2
 
-    int-to-float p2, p2
+    int-to-float v1, v1
 
-    invoke-virtual {v0, p2}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationY(F)V
 
     :cond_2
-    iget-object p0, p0, Landroidx/recyclerview/widget/DefaultItemAnimator;->mPendingMoves:Ljava/util/ArrayList;
+    iget-object v0, p0, Landroidx/recyclerview/widget/DefaultItemAnimator;->mPendingMoves:Ljava/util/ArrayList;
 
-    new-instance p2, Landroidx/recyclerview/widget/DefaultItemAnimator$MoveInfo;
+    new-instance p0, Landroidx/recyclerview/widget/DefaultItemAnimator$MoveInfo;
 
-    move-object v2, p2
+    invoke-direct/range {p0 .. p5}, Landroidx/recyclerview/widget/DefaultItemAnimator$MoveInfo;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIII)V
 
-    move-object v3, p1
-
-    move v6, p4
-
-    move v7, p5
-
-    invoke-direct/range {v2 .. v7}, Landroidx/recyclerview/widget/DefaultItemAnimator$MoveInfo;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIII)V
-
-    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     const/4 p0, 0x1
 
@@ -858,9 +838,7 @@
 
     move-result-object p2
 
-    new-instance p3, Landroidx/recyclerview/widget/DefaultItemAnimator$6;
-
-    move-object v0, p3
+    new-instance v0, Landroidx/recyclerview/widget/DefaultItemAnimator$6;
 
     move-object v1, p0
 
@@ -868,7 +846,7 @@
 
     invoke-direct/range {v0 .. v6}, Landroidx/recyclerview/widget/DefaultItemAnimator$6;-><init>(Landroidx/recyclerview/widget/DefaultItemAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
 
-    invoke-virtual {p2, p3}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {p2, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
     move-result-object p0
 
@@ -928,13 +906,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1708,13 +1685,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1753,7 +1729,7 @@
 
     if-eqz v2, :cond_0
 
-    return-void
+    goto/16 :goto_6
 
     :cond_0
     iget-object v4, p0, Landroidx/recyclerview/widget/DefaultItemAnimator;->mPendingRemovals:Ljava/util/ArrayList;
@@ -1913,7 +1889,7 @@
     :cond_6
     invoke-interface {v5}, Ljava/lang/Runnable;->run()V
 
-    goto :goto_6
+    return-void
 
     :cond_7
     :goto_3

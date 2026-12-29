@@ -24,7 +24,7 @@
         "",
         "Lkotlin/collections/LinkedHashMap;",
         "referenceMap",
-        "Lkf/A;",
+        "Lnf/x;",
         "analyzeModel",
         "(Lcom/faceunity/core/entity/FUFeaturesData;Ljava/util/HashMap;Ljava/util/LinkedHashMap;)V",
         "removeMap",
@@ -308,7 +308,6 @@
 
     move-result-object p1
 
-    :cond_0
     :goto_0
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -350,9 +349,21 @@
 
     invoke-virtual {v0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
 
-    invoke-interface {p2, v1, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_1
+
+    :cond_0
+    move-object v2, p0
+
+    move-object v3, p3
+
+    :goto_1
+    move-object p0, v2
+
+    move-object p3, v3
 
     goto :goto_0
 

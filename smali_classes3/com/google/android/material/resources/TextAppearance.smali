@@ -370,13 +370,12 @@
     :goto_0
     if-eqz p0, :cond_2
 
-    goto :goto_1
+    return v1
 
     :cond_2
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_1
-    return v1
+    return p0
 .end method
 
 
@@ -575,7 +574,7 @@
     .catch Landroid/content/res/Resources$NotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p1
@@ -755,12 +754,11 @@
 
     invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/resources/TextAppearance;->updateTextPaintMeasureState(Landroid/content/Context;Landroid/text/TextPaint;Landroid/graphics/Typeface;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/resources/TextAppearance;->getFontAsync(Landroid/content/Context;Landroid/text/TextPaint;Lcom/google/android/material/resources/TextAppearanceFontCallback;)V
 
-    :goto_0
     return-void
 .end method
 

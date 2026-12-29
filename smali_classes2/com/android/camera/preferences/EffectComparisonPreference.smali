@@ -49,7 +49,7 @@
 
 
 # virtual methods
-.method public final i(Landroid/widget/VideoView;Landroid/view/View;I)V
+.method public final h(Landroid/widget/VideoView;Landroid/view/View;I)V
     .locals 2
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -84,9 +84,9 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/VideoView;->setVideoURI(Landroid/net/Uri;)V
 
-    new-instance p0, LO3/b;
+    new-instance p0, LQ3/b;
 
-    invoke-direct {p0, p1, p2}, LO3/b;-><init>(Landroid/widget/VideoView;Landroid/view/View;)V
+    invoke-direct {p0, p1, p2}, LQ3/b;-><init>(Landroid/widget/VideoView;Landroid/view/View;)V
 
     invoke-virtual {p1, p0}, Landroid/widget/VideoView;->setOnPreparedListener(Landroid/media/MediaPlayer$OnPreparedListener;)V
 
@@ -96,13 +96,13 @@
 .method public final j()V
     .locals 3
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LD/a;->b()Z
+    invoke-static {}, LF/a;->b()Z
 
     move-result v1
 
@@ -110,7 +110,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, Lj4/a;->e()Z
+    invoke-static {}, Ll4/a;->e()Z
 
     move-result v0
 
@@ -125,7 +125,7 @@
 
     const v2, 0x7f130041
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->i(Landroid/widget/VideoView;Landroid/view/View;I)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->h(Landroid/widget/VideoView;Landroid/view/View;I)V
 
     iget-object v0, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->h:Landroid/widget/VideoView;
 
@@ -133,9 +133,9 @@
 
     const v2, 0x7f130042
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->i(Landroid/widget/VideoView;Landroid/view/View;I)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->h(Landroid/widget/VideoView;Landroid/view/View;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -145,7 +145,7 @@
 
     const v2, 0x7f13003f
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->i(Landroid/widget/VideoView;Landroid/view/View;I)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->h(Landroid/widget/VideoView;Landroid/view/View;I)V
 
     iget-object v0, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->h:Landroid/widget/VideoView;
 
@@ -153,9 +153,8 @@
 
     const v2, 0x7f130040
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->i(Landroid/widget/VideoView;Landroid/view/View;I)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/preferences/EffectComparisonPreference;->h(Landroid/widget/VideoView;Landroid/view/View;I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -262,7 +261,7 @@
 
     move-result-object v1
 
-    const v2, 0x7f140de7
+    const v2, 0x7f140ef0
 
     invoke-virtual {v1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -274,7 +273,7 @@
 
     move-result-object v1
 
-    const v2, 0x7f140e01
+    const v2, 0x7f140f10
 
     invoke-virtual {v1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -282,9 +281,9 @@
 
     invoke-virtual {p1, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    invoke-static {v0}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->i(Landroid/view/View;)V
 
-    invoke-static {p1}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->i(Landroid/view/View;)V
 
     invoke-virtual {p0}, Lcom/android/camera/preferences/EffectComparisonPreference;->j()V
 
@@ -313,7 +312,7 @@
 
     packed-switch p1, :pswitch_data_0
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_0
     iget-boolean p1, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->m:Z
@@ -356,9 +355,9 @@
 
     move-result-object p0
 
-    invoke-static {p0, v0}, LG4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LI4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->g:Landroid/widget/VideoView;
@@ -383,7 +382,7 @@
 
     iput-boolean v3, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->m:Z
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     iget-boolean p1, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->n:Z
@@ -426,9 +425,9 @@
 
     move-result-object p0
 
-    invoke-static {p0, v0}, LG4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LI4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->h:Landroid/widget/VideoView;
@@ -453,10 +452,7 @@
 
     iput-boolean v3, p0, Lcom/android/camera/preferences/EffectComparisonPreference;->n:Z
 
-    :goto_0
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x7f0b0145

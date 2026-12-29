@@ -29,7 +29,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/view/View;Landroidx/core/view/DragStartHelper$OnDragStartListener;)V
-    .locals 2
+    .locals 1
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -41,17 +41,15 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Landroidx/core/view/m;
+    new-instance v0, Landroidx/core/view/c;
 
-    invoke-direct {v0, p0}, Landroidx/core/view/m;-><init>(Landroidx/core/view/DragStartHelper;)V
+    invoke-direct {v0, p0}, Landroidx/core/view/c;-><init>(Landroidx/core/view/DragStartHelper;)V
 
     iput-object v0, p0, Landroidx/core/view/DragStartHelper;->mLongClickListener:Landroid/view/View$OnLongClickListener;
 
-    new-instance v0, Landroidx/core/view/n;
+    new-instance v0, Landroidx/core/view/d;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p0, v1}, Landroidx/core/view/n;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0}, Landroidx/core/view/d;-><init>(Landroidx/core/view/DragStartHelper;)V
 
     iput-object v0, p0, Landroidx/core/view/DragStartHelper;->mTouchListener:Landroid/view/View$OnTouchListener;
 

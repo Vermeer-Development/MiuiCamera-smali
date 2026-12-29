@@ -3,128 +3,126 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/widget/AdapterView$OnItemClickListener;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicInteger;
+
+.field public final synthetic c:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;Ljava/util/concurrent/atomic/AtomicInteger;I)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/fragment/beauty/C;->a:I
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/C;->b:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/C;->a:Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;
+
+    iput-object p2, p0, Lcom/android/camera/fragment/beauty/C;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    iput p3, p0, Lcom/android/camera/fragment/beauty/C;->c:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 0
+.method public final accept(Ljava/lang/Object;)V
+    .locals 6
 
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/C;->b:Ljava/lang/Object;
+    check-cast p1, Lcom/android/camera/fragment/beauty/E;
 
-    iget p0, p0, Lcom/android/camera/fragment/beauty/C;->a:I
+    sget v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->m:I
 
-    packed-switch p0, :pswitch_data_0
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/C;->a:Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;
 
-    check-cast p1, LRh/m$a;
+    new-instance v1, Lcom/android/camera/ui/ColorImageView;
 
-    iget-object p0, p1, Lpi/m;->i0:Lpi/j;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    iget-object p0, p0, Lpi/j;->b:Ljava/util/ArrayList;
+    move-result-object v2
 
-    invoke-virtual {p0, p3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v2}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object p0
+    move-result-object v2
 
-    check-cast p0, Landroid/view/MenuItem;
+    invoke-direct {v1, v2}, Lcom/android/camera/ui/ColorImageView;-><init>(Landroid/content/Context;)V
 
-    invoke-interface {p0}, Landroid/view/MenuItem;->hasSubMenu()Z
+    invoke-static {v1}, LO/h;->n(Landroid/view/View;)V
 
-    move-result p2
+    iget v2, p1, Lcom/android/camera/fragment/beauty/E;->b:I
 
-    if-eqz p2, :cond_0
+    invoke-virtual {v1, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
-    invoke-interface {p0}, Landroid/view/MenuItem;->getSubMenu()Landroid/view/SubMenu;
+    iget-object v2, p0, Lcom/android/camera/fragment/beauty/C;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    move-result-object p0
+    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
 
-    new-instance p2, Lpi/l;
+    move-result v2
 
-    invoke-direct {p2, p1, p0}, Lpi/l;-><init>(LRh/m$a;Landroid/view/SubMenu;)V
+    invoke-virtual {v1, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    iput-object p2, p1, LIi/l;->u:Landroid/widget/PopupWindow$OnDismissListener;
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    iget-boolean v3, p1, Lcom/android/camera/fragment/beauty/E;->c:Z
+
+    const/4 v4, 0x0
+
+    if-eqz v3, :cond_1
+
+    iget-object v3, v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a:Lcom/android/camera/fragment/beauty/o;
+
+    if-eqz v3, :cond_0
+
+    const/4 v5, 0x3
+
+    check-cast v3, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;
+
+    invoke-virtual {v3, p1, v5}, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->Xi(Lcom/android/camera/fragment/beauty/E;I)V
+
+    :cond_0
+    const/4 v3, 0x1
+
+    invoke-virtual {v0, v2, v4, v3}, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->c(IZZ)V
+
+    iget p1, p1, Lcom/android/camera/fragment/beauty/E;->d:I
+
+    invoke-virtual {v0, v1, p1, v3}, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a(Lcom/android/camera/ui/ColorImageView;IZ)V
 
     goto :goto_0
 
-    :cond_0
-    iget-object p2, p1, LRh/m$a;->k0:LRh/m;
-
-    iget-object p2, p2, LRh/m;->e:LRh/m$b;
-
-    if-eqz p2, :cond_1
-
-    invoke-interface {p2, p0}, LRh/m$b;->onMenuItemClick(Landroid/view/MenuItem;)V
-
     :cond_1
+    iget p1, p1, Lcom/android/camera/fragment/beauty/E;->d:I
+
+    invoke-virtual {v0, v1, p1, v4}, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a(Lcom/android/camera/ui/ColorImageView;IZ)V
+
     :goto_0
-    invoke-virtual {p1}, LIi/l;->dismiss()V
+    invoke-virtual {v1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    return-void
-
-    :pswitch_0
-    sget-object p0, Lcom/android/camera/fragment/beauty/RemodelingParamsFragment;->y:Ljava/util/List;
-
-    check-cast p1, Lcom/android/camera/fragment/beauty/RemodelingParamsFragment;
-
-    iget-object p0, p1, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->c:Ljava/util/List;
-
-    invoke-interface {p0, p3}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Lcom/android/camera/data/data/B;
-
-    iget-object p0, p0, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
-
-    invoke-static {}, LV3/r0;->a()LV3/r0;
-
-    move-result-object p2
-
-    if-eqz p2, :cond_2
-
-    iget-object p1, p1, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->c:Ljava/util/List;
-
-    invoke-interface {p1, p3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object p1
 
-    check-cast p1, Lcom/android/camera/data/data/B;
+    check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget p1, p1, Lcom/android/camera/data/data/B;->b:I
+    if-eqz p1, :cond_2
 
-    const/4 p3, 0x1
+    if-eqz v2, :cond_2
 
-    const-string p4, "4"
+    iget v0, v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->i:I
 
-    invoke-interface {p2, p1, p4, p0, p3}, LV3/r0;->ea(ILjava/lang/String;Ljava/lang/String;Z)V
-
-    invoke-static {p4, p0}, Lv4/a;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
     :cond_2
-    return-void
+    iget p0, p0, Lcom/android/camera/fragment/beauty/C;->c:I
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    int-to-float p0, p0
+
+    invoke-virtual {v1, p0}, Landroid/view/View;->setRotation(F)V
+
+    return-void
 .end method

@@ -71,7 +71,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
@@ -274,6 +274,7 @@
     goto/16 :goto_0
 
     :cond_4
+    :goto_4
     return-void
 .end method
 
@@ -286,7 +287,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
@@ -489,6 +490,7 @@
     goto/16 :goto_0
 
     :cond_4
+    :goto_4
     return-void
 .end method
 
@@ -558,7 +560,7 @@
     return p3
 
     :cond_2
-    invoke-static {v1, p2}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, p2}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -570,13 +572,10 @@
 
     if-ne p0, p1, :cond_3
 
-    goto :goto_0
+    return v1
 
     :cond_3
-    move v1, p3
-
-    :goto_0
-    return v1
+    return p3
 .end method
 
 .method private needsHorizontalDecoration()Z
@@ -590,13 +589,12 @@
 
     if-lez p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private needsVerticalDecoration()Z
@@ -610,12 +608,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -639,7 +636,7 @@
 
     if-nez p4, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p3, p2}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getPositionToFlexLineIndex(I)I
@@ -648,7 +645,7 @@
 
     if-nez p2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-virtual {p3}, Lcom/google/android/flexbox/FlexboxLayoutManager;->isMainAxisDirectionHorizontal()Z
@@ -682,7 +679,7 @@
 
     iput p4, p1, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-direct {p0}, Lcom/google/android/flexbox/FlexboxItemDecoration;->needsVerticalDecoration()Z
@@ -691,6 +688,7 @@
 
     if-nez p2, :cond_4
 
+    :goto_0
     return-void
 
     :cond_4
@@ -710,7 +708,7 @@
 
     iput p4, p1, Landroid/graphics/Rect;->left:I
 
-    goto :goto_0
+    return-void
 
     :cond_5
     iget-object p0, p0, Lcom/google/android/flexbox/FlexboxItemDecoration;->mDrawable:Landroid/graphics/drawable/Drawable;
@@ -723,7 +721,6 @@
 
     iput p4, p1, Landroid/graphics/Rect;->right:I
 
-    :goto_0
     return-void
 .end method
 
@@ -787,7 +784,7 @@
 
     iput p4, p1, Landroid/graphics/Rect;->left:I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/google/android/flexbox/FlexboxItemDecoration;->mDrawable:Landroid/graphics/drawable/Drawable;
@@ -800,7 +797,7 @@
 
     iput p4, p1, Landroid/graphics/Rect;->right:I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-direct {p0}, Lcom/google/android/flexbox/FlexboxItemDecoration;->needsHorizontalDecoration()Z
@@ -830,7 +827,7 @@
 
     iput p4, p1, Landroid/graphics/Rect;->top:I
 
-    goto :goto_0
+    return-void
 
     :cond_5
     iget-object p0, p0, Lcom/google/android/flexbox/FlexboxItemDecoration;->mDrawable:Landroid/graphics/drawable/Drawable;
@@ -843,7 +840,6 @@
 
     iput p4, p1, Landroid/graphics/Rect;->bottom:I
 
-    :goto_0
     return-void
 .end method
 
@@ -866,24 +862,24 @@
 
     invoke-virtual {p3, p2}, Landroidx/recyclerview/widget/RecyclerView;->getChildAdapterPosition(Landroid/view/View;)I
 
-    move-result p2
+    move-result v2
 
-    if-nez p2, :cond_0
+    if-nez v2, :cond_0
 
     return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/flexbox/FlexboxItemDecoration;->needsHorizontalDecoration()Z
 
-    move-result p4
+    move-result p2
 
-    if-nez p4, :cond_1
+    if-nez p2, :cond_1
 
     invoke-direct {p0}, Lcom/google/android/flexbox/FlexboxItemDecoration;->needsVerticalDecoration()Z
 
-    move-result p4
+    move-result p2
 
-    if-nez p4, :cond_1
+    if-nez p2, :cond_1
 
     const/4 p0, 0x0
 
@@ -894,15 +890,17 @@
     :cond_1
     invoke-virtual {p3}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    move-result-object p3
+    move-result-object p2
 
-    check-cast p3, Lcom/google/android/flexbox/FlexboxLayoutManager;
+    move-object v3, p2
 
-    invoke-virtual {p3}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexLines()Ljava/util/List;
+    check-cast v3, Lcom/google/android/flexbox/FlexboxLayoutManager;
 
-    move-result-object p4
+    invoke-virtual {v3}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexLines()Ljava/util/List;
 
-    invoke-virtual {p3}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexDirection()I
+    move-result-object v4
+
+    invoke-virtual {v3}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexDirection()I
 
     move-result v5
 
@@ -910,15 +908,9 @@
 
     move-object v1, p1
 
-    move v2, p2
-
-    move-object v3, p3
-
-    move-object v4, p4
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/flexbox/FlexboxItemDecoration;->setOffsetAlongMainAxis(Landroid/graphics/Rect;ILcom/google/android/flexbox/FlexboxLayoutManager;Ljava/util/List;I)V
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/google/android/flexbox/FlexboxItemDecoration;->setOffsetAlongCrossAxis(Landroid/graphics/Rect;ILcom/google/android/flexbox/FlexboxLayoutManager;Ljava/util/List;)V
+    invoke-direct {v0, v1, v2, v3, v4}, Lcom/google/android/flexbox/FlexboxItemDecoration;->setOffsetAlongCrossAxis(Landroid/graphics/Rect;ILcom/google/android/flexbox/FlexboxLayoutManager;Ljava/util/List;)V
 
     return-void
 .end method

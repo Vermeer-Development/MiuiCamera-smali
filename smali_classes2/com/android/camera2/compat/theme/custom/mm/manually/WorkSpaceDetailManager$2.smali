@@ -34,11 +34,11 @@
 .method public getSpanSize(I)I
     .locals 6
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->s1()Z
+    invoke-virtual {v0}, LI7/c;->s1()Z
 
     move-result v0
 
@@ -52,11 +52,11 @@
 
     if-nez v0, :cond_4
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    iget-boolean p0, p0, Lf0/q0;->F:Z
+    iget-boolean p0, p0, Lh0/w0;->F:Z
 
     if-eqz p0, :cond_2
 
@@ -83,19 +83,19 @@
     return v2
 
     :cond_4
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v5, Lb0/p0;
+    const-class v5, Ld0/o0;
 
-    invoke-virtual {v0, v5}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/p0;
+    check-cast v0, Ld0/o0;
 
-    iget-boolean v0, v0, Lf0/j;->e0:Z
+    iget-boolean v0, v0, Lh0/k;->d0:Z
 
     const/16 v5, 0xf
 
@@ -121,17 +121,17 @@
 
     if-nez p0, :cond_7
 
-    move v1, v5
+    return v5
 
     :cond_7
     return v1
 
     :cond_8
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lf0/q0;->H()Z
+    invoke-virtual {p0}, Lh0/w0;->H()Z
 
     move-result p0
 

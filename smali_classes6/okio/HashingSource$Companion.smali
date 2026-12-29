@@ -69,7 +69,7 @@
 .method public final hmacSha1(Lokio/Source;Lokio/ByteString;)Lokio/HashingSource;
     .locals 1
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -89,7 +89,7 @@
 .method public final hmacSha256(Lokio/Source;Lokio/ByteString;)Lokio/HashingSource;
     .locals 1
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -109,7 +109,7 @@
 .method public final hmacSha512(Lokio/Source;Lokio/ByteString;)Lokio/HashingSource;
     .locals 1
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -129,7 +129,7 @@
 .method public final md5(Lokio/Source;)Lokio/HashingSource;
     .locals 1
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -145,7 +145,7 @@
 .method public final sha1(Lokio/Source;)Lokio/HashingSource;
     .locals 1
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -161,7 +161,7 @@
 .method public final sha256(Lokio/Source;)Lokio/HashingSource;
     .locals 1
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -177,7 +177,7 @@
 .method public final sha512(Lokio/Source;)Lokio/HashingSource;
     .locals 1
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

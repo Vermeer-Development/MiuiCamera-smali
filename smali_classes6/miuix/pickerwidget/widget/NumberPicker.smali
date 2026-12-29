@@ -22,39 +22,39 @@
 
 
 # static fields
-.field public static final U0:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public static final T0:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field public static final V0:Lmiuix/pickerwidget/widget/NumberPicker$e;
+.field public static final U0:Lmiuix/pickerwidget/widget/NumberPicker$e;
 
-.field public static final W0:[C
+.field public static final V0:[C
 
 
 # instance fields
 .field public A:I
 
-.field public final A0:I
+.field public A0:Ljava/lang/String;
 
-.field public B0:Ljava/lang/String;
+.field public B0:F
 
 .field public C:I
 
-.field public C0:F
+.field public C0:I
 
 .field public D0:I
 
-.field public E0:I
+.field public E0:F
 
-.field public F0:F
+.field public F0:I
 
-.field public G0:I
+.field public final G0:I
 
 .field public final H:Landroid/widget/Scroller;
 
-.field public final H0:I
+.field public H0:F
 
 .field public I0:F
 
-.field public J0:F
+.field public final J0:I
 
 .field public final K0:I
 
@@ -66,19 +66,17 @@
 
 .field public final N0:I
 
-.field public final O0:I
+.field public O0:Ljava/lang/CharSequence;
 
-.field public P0:Ljava/lang/CharSequence;
+.field public P0:F
 
 .field public Q:I
 
-.field public Q0:F
+.field public Q0:Ljava/lang/String;
 
 .field public R0:Ljava/lang/String;
 
-.field public S0:Ljava/lang/String;
-
-.field public T0:Z
+.field public S0:Z
 
 .field public final a:I
 
@@ -86,33 +84,35 @@
 
 .field public final c:I
 
+.field public c0:Lmiuix/pickerwidget/widget/NumberPicker$i;
+
 .field public d:Lmiuix/pickerwidget/widget/NumberPicker$j;
 
-.field public d0:Lmiuix/pickerwidget/widget/NumberPicker$i;
+.field public d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
 .field public final e:Landroid/widget/EditText;
 
-.field public e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+.field public e0:Lmiuix/pickerwidget/widget/NumberPicker$a;
 
 .field public final f:I
 
-.field public f0:Lmiuix/pickerwidget/widget/NumberPicker$a;
+.field public f0:F
 
 .field public final g:I
 
-.field public g0:F
+.field public g0:J
 
 .field public final h:I
 
-.field public h0:J
+.field public h0:F
 
 .field public final i:I
 
-.field public i0:F
+.field public i0:Landroid/view/VelocityTracker;
 
 .field public j:I
 
-.field public j0:Landroid/view/VelocityTracker;
+.field public final j0:I
 
 .field public final k:Z
 
@@ -124,23 +124,23 @@
 
 .field public m:I
 
-.field public final m0:I
+.field public m0:Z
 
 .field public n:[Ljava/lang/String;
 
-.field public n0:Z
+.field public final n0:Z
 
 .field public o:I
 
-.field public final o0:Z
+.field public final o0:I
 
 .field public p:I
 
-.field public final p0:I
+.field public p0:I
 
 .field public q:I
 
-.field public q0:I
+.field public q0:Z
 
 .field public r:Lmiuix/pickerwidget/widget/NumberPicker$g;
 
@@ -148,7 +148,7 @@
 
 .field public s:Lmiuix/pickerwidget/widget/NumberPicker$c;
 
-.field public s0:Z
+.field public s0:I
 
 .field public t:J
 
@@ -164,23 +164,23 @@
     .end annotation
 .end field
 
-.field public u0:I
+.field public u0:Z
 
 .field public v0:Z
 
 .field public final w:[I
 
-.field public w0:Z
+.field public final w0:Lmiuix/pickerwidget/widget/NumberPicker$h;
 
 .field public final x:Landroid/graphics/Paint;
 
-.field public final x0:Lmiuix/pickerwidget/widget/NumberPicker$h;
+.field public x0:I
 
 .field public y:I
 
-.field public y0:I
+.field public final y0:Landroid/graphics/Paint;
 
-.field public final z0:Landroid/graphics/Paint;
+.field public final z0:I
 
 
 # direct methods
@@ -193,13 +193,13 @@
 
     invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
 
-    sput-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->U0:Ljava/util/concurrent/atomic/AtomicInteger;
+    sput-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->T0:Ljava/util/concurrent/atomic/AtomicInteger;
 
     new-instance v0, Lmiuix/pickerwidget/widget/NumberPicker$e;
 
     invoke-direct {v0, v1}, Lmiuix/pickerwidget/widget/NumberPicker$e;-><init>(I)V
 
-    sput-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->V0:Lmiuix/pickerwidget/widget/NumberPicker$e;
+    sput-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->U0:Lmiuix/pickerwidget/widget/NumberPicker$e;
 
     const/16 v0, 0xa
 
@@ -207,7 +207,7 @@
 
     fill-array-data v0, :array_0
 
-    sput-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->W0:[C
+    sput-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->V0:[C
 
     return-void
 
@@ -235,11 +235,11 @@
 
     const/4 v1, 0x1
 
-    sget v2, Lzi/b;->numberPickerStyle:I
+    sget v2, LDi/b;->numberPickerStyle:I
 
     invoke-direct {p0, p1, p2, v2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    sget-object v3, Lmiuix/pickerwidget/widget/NumberPicker;->U0:Ljava/util/concurrent/atomic/AtomicInteger;
+    sget-object v3, Lmiuix/pickerwidget/widget/NumberPicker;->T0:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
@@ -277,21 +277,21 @@
 
     iput v4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->A:I
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
 
     const/4 v4, -0x1
 
-    iput v4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:I
+    iput v4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:I
 
     const v5, 0x3f4ccccd    # 0.8f
 
-    iput v5, p0, Lmiuix/pickerwidget/widget/NumberPicker;->J0:F
+    iput v5, p0, Lmiuix/pickerwidget/widget/NumberPicker;->I0:F
 
     const/high16 v5, 0x3f800000    # 1.0f
 
-    iput v5, p0, Lmiuix/pickerwidget/widget/NumberPicker;->Q0:F
+    iput v5, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:F
 
-    iput-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->T0:Z
+    iput-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->S0:Z
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
@@ -307,7 +307,7 @@
 
     move-result-object v6
 
-    sget v7, Lzi/d;->miuix_appcompat_number_picker_label_margin_left:I
+    sget v7, LDi/d;->miuix_appcompat_number_picker_label_margin_left:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -319,7 +319,7 @@
 
     move-result-object v6
 
-    sget v7, Lzi/d;->miuix_appcompat_number_picker_label_margin_top:I
+    sget v7, LDi/d;->miuix_appcompat_number_picker_label_margin_top:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -335,25 +335,39 @@
 
     move-result-object v7
 
-    sget-object v8, Lzi/j;->NumberPicker:[I
+    sget-object v8, LDi/j;->NumberPicker:[I
 
-    sget v9, Lzi/i;->Widget_NumberPicker_DayNight:I
+    sget v9, LDi/i;->Widget_NumberPicker_DayNight:I
 
     invoke-virtual {v7, p2, v8, v2, v9}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v2, Lzi/j;->NumberPicker_android_text:I
+    sget v2, LDi/j;->NumberPicker_android_text:I
 
     invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
     move-result-object v2
 
-    iput-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iput-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
-    sget v2, Lzi/j;->NumberPicker_textSizeHighlight:I
+    sget v2, LDi/j;->NumberPicker_textSizeHighlight:I
 
-    sget v7, Lzi/d;->miuix_appcompat_number_picker_text_size_highlight_normal:I
+    sget v7, LDi/d;->miuix_appcompat_number_picker_text_size_highlight_normal:I
+
+    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result v7
+
+    invoke-virtual {p2, v2, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+
+    move-result v2
+
+    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
+
+    sget v2, LDi/j;->NumberPicker_textSizeHint:I
+
+    sget v7, LDi/d;->miuix_appcompat_number_picker_text_size_hint_normal:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -365,23 +379,9 @@
 
     iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
 
-    sget v2, Lzi/j;->NumberPicker_textSizeHint:I
+    sget v2, LDi/j;->NumberPicker_android_labelTextSize:I
 
-    sget v7, Lzi/d;->miuix_appcompat_number_picker_text_size_hint_normal:I
-
-    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
-
-    move-result v7
-
-    invoke-virtual {p2, v2, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
-
-    move-result v2
-
-    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->E0:I
-
-    sget v2, Lzi/j;->NumberPicker_android_labelTextSize:I
-
-    sget v7, Lzi/d;->miuix_appcompat_number_picker_label_text_size:I
+    sget v7, LDi/d;->miuix_appcompat_number_picker_label_text_size:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -391,11 +391,25 @@
 
     move-result v2
 
-    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:I
 
-    sget v2, Lzi/j;->NumberPicker_android_textColorHighlight:I
+    sget v2, LDi/j;->NumberPicker_android_textColorHighlight:I
 
-    sget v7, Lzi/c;->miuix_appcompat_default_number_picker_highlight_color:I
+    sget v7, LDi/c;->miuix_appcompat_default_number_picker_highlight_color:I
+
+    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getColor(I)I
+
+    move-result v7
+
+    invoke-virtual {p2, v2, v7}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    move-result v2
+
+    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->L0:I
+
+    sget v2, LDi/j;->NumberPicker_android_textColorHint:I
+
+    sget v7, LDi/c;->miuix_appcompat_default_number_picker_hint_color:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -407,9 +421,9 @@
 
     iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->M0:I
 
-    sget v2, Lzi/j;->NumberPicker_android_textColorHint:I
+    sget v2, LDi/j;->NumberPicker_labelTextColor:I
 
-    sget v7, Lzi/c;->miuix_appcompat_default_number_picker_hint_color:I
+    sget v7, LDi/c;->miuix_appcompat_number_picker_label_color:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -421,23 +435,9 @@
 
     iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->N0:I
 
-    sget v2, Lzi/j;->NumberPicker_labelTextColor:I
+    sget v2, LDi/j;->NumberPicker_labelPadding:I
 
-    sget v7, Lzi/c;->miuix_appcompat_number_picker_label_color:I
-
-    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getColor(I)I
-
-    move-result v7
-
-    invoke-virtual {p2, v2, v7}, Landroid/content/res/TypedArray;->getColor(II)I
-
-    move-result v2
-
-    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:I
-
-    sget v2, Lzi/j;->NumberPicker_labelPadding:I
-
-    sget v7, Lzi/d;->miuix_appcompat_number_picker_label_padding:I
+    sget v7, LDi/d;->miuix_appcompat_number_picker_label_padding:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -447,25 +447,25 @@
 
     move-result v2
 
-    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->A0:I
+    iput v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:I
 
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
-    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:I
 
-    iput p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H0:I
+    iput p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+
+    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
+
+    iput p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->J0:I
 
     iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
 
     iput p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->K0:I
 
-    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->E0:I
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->g()V
 
-    iput p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->L0:I
-
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->h()V
-
-    iput-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iput-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
@@ -483,7 +483,7 @@
 
     float-to-int p2, p2
 
-    iput p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
+    iput p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:I
 
     const/high16 p2, 0x42340000    # 45.0f
 
@@ -513,7 +513,7 @@
 
     invoke-direct {p2, p0}, Lmiuix/pickerwidget/widget/NumberPicker$h;-><init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
 
-    iput-object p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:Lmiuix/pickerwidget/widget/NumberPicker$h;
+    iput-object p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Lmiuix/pickerwidget/widget/NumberPicker$h;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setWillNotDraw(Z)V
 
@@ -529,11 +529,11 @@
 
     check-cast p2, Landroid/view/LayoutInflater;
 
-    sget v2, Lzi/f;->miuix_appcompat_number_picker_layout:I
+    sget v2, LDi/f;->miuix_appcompat_number_picker_layout:I
 
     invoke-virtual {p2, v2, p0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    sget p2, Lzi/e;->number_picker_input:I
+    sget p2, LDi/e;->number_picker_input:I
 
     invoke-virtual {p0, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -543,9 +543,9 @@
 
     iput-object p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e:Landroid/widget/EditText;
 
-    new-instance v2, LDi/a;
+    new-instance v2, LHi/a;
 
-    invoke-direct {v2, p0}, LDi/a;-><init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
+    invoke-direct {v2, p0}, LHi/a;-><init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
 
     invoke-virtual {p2, v2}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
 
@@ -579,13 +579,13 @@
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setSaveEnabled(Z)V
 
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->A0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:I
 
     invoke-virtual {p2}, Landroid/view/View;->getPaddingTop()I
 
     move-result v2
 
-    iget v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->A0:I
+    iget v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:I
 
     invoke-virtual {p2}, Landroid/view/View;->getPaddingRight()I
 
@@ -593,7 +593,7 @@
 
     invoke-virtual {p2, v0, v2, v3, v5}, Landroid/view/View;->setPadding(IIII)V
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->i()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->h()V
 
     invoke-static {p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
 
@@ -603,13 +603,13 @@
 
     move-result v0
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->k0:I
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:I
 
     invoke-virtual {p1}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
 
     move-result v0
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->l0:I
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->k0:I
 
     invoke-virtual {p1}, Landroid/view/ViewConfiguration;->getScaledMaximumFlingVelocity()I
 
@@ -617,7 +617,7 @@
 
     div-int/lit8 p1, p1, 0x8
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:I
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->l0:I
 
     invoke-virtual {p2}, Landroid/widget/TextView;->getTextSize()F
 
@@ -637,7 +637,7 @@
 
     invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
 
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
 
     int-to-float v0, v0
 
@@ -667,23 +667,23 @@
 
     invoke-direct {p1}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
     invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
     invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setFakeBoldText(Z)V
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
-    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:I
+    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->N0:I
 
     invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
-    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:I
 
     int-to-float p2, p2
 
@@ -717,7 +717,7 @@
 
     iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->M:Landroid/widget/Scroller;
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
 
     invoke-virtual {p0}, Landroid/view/View;->getImportantForAccessibility()I
 
@@ -731,7 +731,7 @@
     return-void
 .end method
 
-.method public static e(FIZ)I
+.method public static d(FIZ)I
     .locals 1
 
     const/high16 v0, 0x3f800000    # 1.0f
@@ -791,14 +791,14 @@
     return p0
 .end method
 
-.method public static m(II)I
+.method public static l(II)I
     .locals 4
 
     const/4 v0, -0x1
 
     if-ne p1, v0, :cond_0
 
-    return p0
+    goto :goto_0
 
     :cond_0
     invoke-static {p0}, Landroid/view/View$MeasureSpec;->getSize(I)I
@@ -819,6 +819,7 @@
 
     if-ne v1, v3, :cond_1
 
+    :goto_0
     return p0
 
     :cond_1
@@ -826,7 +827,7 @@
 
     const-string p1, "Unknown measure mode: "
 
-    invoke-static {v1, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -858,7 +859,7 @@
 .method public final a(Z)V
     .locals 8
 
-    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     if-eqz v0, :cond_2
 
@@ -870,7 +871,7 @@
 
     iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H:Landroid/widget/Scroller;
 
-    invoke-virtual {p0, v2}, Lmiuix/pickerwidget/widget/NumberPicker;->n(Landroid/widget/Scroller;)Z
+    invoke-virtual {p0, v2}, Lmiuix/pickerwidget/widget/NumberPicker;->m(Landroid/widget/Scroller;)Z
 
     move-result v0
 
@@ -878,7 +879,7 @@
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->M:Landroid/widget/Scroller;
 
-    invoke-virtual {p0, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->n(Landroid/widget/Scroller;)Z
+    invoke-virtual {p0, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->m(Landroid/widget/Scroller;)Z
 
     :cond_0
     const/4 v0, 0x0
@@ -919,7 +920,7 @@
     :goto_0
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     const/4 v0, 0x1
@@ -930,18 +931,17 @@
 
     add-int/2addr p1, v0
 
-    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->q(IZ)V
+    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->p(IZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
 
     sub-int/2addr p1, v0
 
-    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->q(IZ)V
+    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->p(IZ)V
 
-    :goto_1
     return-void
 .end method
 
@@ -963,7 +963,7 @@
     :cond_0
     iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o:I
 
-    if-lt p1, v1, :cond_3
+    if-lt p1, v1, :cond_4
 
     iget v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p:I
 
@@ -983,13 +983,30 @@
     goto :goto_1
 
     :cond_2
-    invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->d(I)Ljava/lang/String;
+    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s:Lmiuix/pickerwidget/widget/NumberPicker$c;
+
+    if-eqz p0, :cond_3
+
+    check-cast p0, Lmiuix/pickerwidget/widget/NumberPicker$e;
+
+    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker$e;->a:I
+
+    invoke-static {p0, p1}, LFi/a;->a(II)Ljava/lang/String;
 
     move-result-object p0
 
     goto :goto_1
 
     :cond_3
+    const/4 p0, -0x1
+
+    invoke-static {p0, p1}, LFi/a;->a(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_1
+
+    :cond_4
     :goto_0
     const-string p0, ""
 
@@ -1075,7 +1092,7 @@
 
     if-eqz v2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_0
     move-object v1, v0
@@ -1112,7 +1129,7 @@
 
     move-result v2
 
-    if-eqz v2, :cond_5
+    if-eqz v2, :cond_6
 
     if-ne v1, v0, :cond_4
 
@@ -1122,58 +1139,30 @@
 
     if-nez v0, :cond_3
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
 
     :cond_3
-    invoke-virtual {p0, v4}, Lmiuix/pickerwidget/widget/NumberPicker;->o(I)V
+    invoke-virtual {p0, v4}, Lmiuix/pickerwidget/widget/NumberPicker;->n(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
 
     const/4 v1, 0x1
 
-    if-eq v0, v1, :cond_6
+    if-eq v0, v1, :cond_5
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
-
-    goto :goto_0
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
 
     :cond_5
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    :cond_6
     :goto_0
     return-void
-.end method
 
-.method public final d(I)Ljava/lang/String;
-    .locals 0
+    :cond_6
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s:Lmiuix/pickerwidget/widget/NumberPicker$c;
-
-    if-eqz p0, :cond_0
-
-    check-cast p0, Lmiuix/pickerwidget/widget/NumberPicker$e;
-
-    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker$e;->a:I
-
-    invoke-static {p0, p1}, LBi/a;->a(II)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, -0x1
-
-    invoke-static {p0, p1}, LBi/a;->a(II)Ljava/lang/String;
-
-    move-result-object p0
-
-    :goto_0
-    return-object p0
+    return-void
 .end method
 
 .method public final dispatchKeyEvent(Landroid/view/KeyEvent;)Z
@@ -1202,12 +1191,12 @@
     goto :goto_3
 
     :cond_0
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->p()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->o()V
 
     goto :goto_3
 
     :cond_1
-    iget-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iget-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     if-nez v1, :cond_2
 
@@ -1227,18 +1216,18 @@
     goto :goto_3
 
     :cond_3
-    iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:I
+    iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:I
 
     if-ne v1, v0, :cond_9
 
     const/4 p1, -0x1
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:I
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:I
 
     return v3
 
     :cond_4
-    iget-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-nez v1, :cond_6
 
@@ -1274,9 +1263,9 @@
     :goto_1
     invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:I
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:I
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->p()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->o()V
 
     iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H:Landroid/widget/Scroller;
 
@@ -1334,7 +1323,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->p()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->o()V
 
     :goto_0
     invoke-super {p0, p1}, Landroid/view/View;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
@@ -1362,7 +1351,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->p()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->o()V
 
     :goto_0
     invoke-super {p0, p1}, Landroid/view/View;->dispatchTrackballEvent(Landroid/view/MotionEvent;)Z
@@ -1377,12 +1366,12 @@
 
     invoke-super {p0}, Landroid/view/View;->drawableStateChanged()V
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->q()V
 
     return-void
 .end method
 
-.method public final f(Ljava/lang/String;)I
+.method public final e(Ljava/lang/String;)I
     .locals 2
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n:[Ljava/lang/String;
@@ -1453,7 +1442,7 @@
     return p0
 .end method
 
-.method public final g(I)I
+.method public final f(I)I
     .locals 1
 
     iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p:I
@@ -1495,6 +1484,103 @@
     return p1
 .end method
 
+.method public final g()V
+    .locals 4
+
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
+
+    if-nez v0, :cond_1
+
+    const-string v0, "NumberPicker_sound_play"
+
+    sget-object v1, LGi/a;->a:Landroid/util/ArrayMap;
+
+    const-class v1, LGi/a;
+
+    monitor-enter v1
+
+    :try_start_0
+    sget-object v2, LGi/a;->a:Landroid/util/ArrayMap;
+
+    invoke-virtual {v2, v0}, Landroid/util/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, LGi/a$a;
+
+    if-nez v3, :cond_0
+
+    new-instance v3, LGi/a$a;
+
+    invoke-direct {v3}, LGi/a$a;-><init>()V
+
+    invoke-virtual {v2, v0, v3}, Landroid/util/ArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_0
+    iget v0, v3, LGi/a$a;->b:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    iput v0, v3, LGi/a$a;->b:I
+
+    :goto_0
+    iget-object v0, v3, LGi/a$a;->a:Landroid/os/HandlerThread;
+
+    invoke-virtual {v0}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v1
+
+    new-instance v1, Lmiuix/pickerwidget/widget/NumberPicker$j;
+
+    invoke-direct {v1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    iput-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->a:I
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2, p0, v2}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
+
+    move-result-object p0
+
+    iput-object v0, p0, Landroid/os/Message;->obj:Ljava/lang/Object;
+
+    invoke-virtual {v1, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
+
+    return-void
+
+    :goto_1
+    :try_start_1
+    monitor-exit v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p0
+
+    :cond_1
+    return-void
+.end method
+
 .method public getAccessibilityClassName()Ljava/lang/CharSequence;
     .locals 0
 
@@ -1518,7 +1604,7 @@
 .method public getDisplayedMaxText()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:Ljava/lang/String;
+    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->A0:Ljava/lang/String;
 
     if-nez p0, :cond_0
 
@@ -1537,7 +1623,7 @@
 
     move-result v1
 
-    iget v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->K0:I
+    iget v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->J0:I
 
     int-to-float v2, v2
 
@@ -1567,7 +1653,7 @@
 .method public getLabelWidth()F
     .locals 1
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -1575,15 +1661,15 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->l()Z
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-interface {p0}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
 
@@ -1628,7 +1714,7 @@
 .method public getOriginTextSizeHighlight()I
     .locals 0
 
-    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->K0:I
+    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->J0:I
 
     return p0
 .end method
@@ -1636,7 +1722,7 @@
 .method public getOriginTextSizeHint()I
     .locals 0
 
-    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->L0:I
+    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->K0:I
 
     return p0
 .end method
@@ -1644,7 +1730,7 @@
 .method public getOriginalLabelWidth()F
     .locals 3
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -1652,29 +1738,29 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->l()Z
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
     invoke-virtual {v0}, Landroid/graphics/Paint;->getTextSize()F
 
     move-result v0
 
-    iget-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
-    iget v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H0:I
+    iget v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
 
     int-to-float v2, v2
 
     invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    iget-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
-    iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-interface {v2}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
 
@@ -1684,7 +1770,7 @@
 
     move-result v1
 
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
     invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setTextSize(F)V
 
@@ -1699,7 +1785,7 @@
 .method public getTextSizeHighlight()I
     .locals 0
 
-    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
+    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
 
     return p0
 .end method
@@ -1707,7 +1793,7 @@
 .method public getTextSizeHint()I
     .locals 0
 
-    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->E0:I
+    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
 
     return p0
 .end method
@@ -1731,110 +1817,12 @@
 .method public getWrapSelectorWheel()Z
     .locals 0
 
-    iget-boolean p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     return p0
 .end method
 
 .method public final h()V
-    .locals 4
-
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
-
-    if-nez v0, :cond_1
-
-    const-string v0, "NumberPicker_sound_play"
-
-    sget-object v1, LCi/a;->a:Landroid/util/ArrayMap;
-
-    const-class v1, LCi/a;
-
-    monitor-enter v1
-
-    :try_start_0
-    sget-object v2, LCi/a;->a:Landroid/util/ArrayMap;
-
-    invoke-virtual {v2, v0}, Landroid/util/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, LCi/a$a;
-
-    if-nez v3, :cond_0
-
-    new-instance v3, LCi/a$a;
-
-    invoke-direct {v3}, LCi/a$a;-><init>()V
-
-    invoke-virtual {v2, v0, v3}, Landroid/util/ArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    iget v0, v3, LCi/a$a;->b:I
-
-    add-int/lit8 v0, v0, 0x1
-
-    iput v0, v3, LCi/a$a;->b:I
-
-    :goto_0
-    iget-object v0, v3, LCi/a$a;->a:Landroid/os/HandlerThread;
-
-    invoke-virtual {v0}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
-
-    move-result-object v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit v1
-
-    new-instance v1, Lmiuix/pickerwidget/widget/NumberPicker$j;
-
-    invoke-direct {v1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    iput-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
-
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->a:I
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v1, v2, p0, v2}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
-
-    move-result-object p0
-
-    iput-object v0, p0, Landroid/os/Message;->obj:Ljava/lang/Object;
-
-    invoke-virtual {v1, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
-
-    goto :goto_2
-
-    :goto_1
-    :try_start_1
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw p0
-
-    :cond_1
-    :goto_2
-    return-void
-.end method
-
-.method public final i()V
     .locals 2
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -1845,7 +1833,7 @@
 
     move-result-object v0
 
-    sget v1, Lzi/d;->miuix_label_text_size_small:I
+    sget v1, LDi/d;->miuix_label_text_size_small:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -1853,7 +1841,7 @@
 
     int-to-float v0, v0
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->I0:F
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H0:F
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -1863,7 +1851,7 @@
 
     move-result-object v0
 
-    sget v1, Lzi/d;->miuix_text_size_small:I
+    sget v1, LDi/d;->miuix_text_size_small:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -1871,15 +1859,15 @@
 
     int-to-float v0, v0
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:F
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->E0:F
 
     return-void
 .end method
 
-.method public final j()V
+.method public final i()V
     .locals 5
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->w:[I
 
@@ -1950,12 +1938,12 @@
 
     iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C:I
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
 
     return-void
 .end method
 
-.method public final k()V
+.method public final j()V
     .locals 5
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->u:Landroid/util/SparseArray;
@@ -1979,11 +1967,11 @@
 
     add-int/2addr v3, v0
 
-    iget-boolean v4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean v4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {p0, v3}, Lmiuix/pickerwidget/widget/NumberPicker;->g(I)I
+    invoke-virtual {p0, v3}, Lmiuix/pickerwidget/widget/NumberPicker;->f(I)I
 
     move-result v3
 
@@ -2000,10 +1988,10 @@
     return-void
 .end method
 
-.method public final l()Z
+.method public final k()Z
     .locals 4
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->S0:Ljava/lang/String;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->R0:Ljava/lang/String;
 
     if-nez v0, :cond_0
 
@@ -2050,16 +2038,16 @@
 
     const-string v3, "get"
 
-    invoke-static {v0, v3, v1, v2}, LE2/w;->c(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0, v3, v1, v2}, LIg/u;->g(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Ljava/lang/String;
 
-    iput-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->S0:Ljava/lang/String;
+    iput-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->R0:Ljava/lang/String;
 
     :cond_0
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->S0:Ljava/lang/String;
+    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->R0:Ljava/lang/String;
 
     const-string v0, "_global"
 
@@ -2070,7 +2058,7 @@
     return p0
 .end method
 
-.method public final n(Landroid/widget/Scroller;)Z
+.method public final m(Landroid/widget/Scroller;)Z
     .locals 6
 
     const/4 v0, 0x1
@@ -2134,10 +2122,10 @@
     return p1
 .end method
 
-.method public final o(I)V
+.method public final n(I)V
     .locals 3
 
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
 
     if-ne v0, p1, :cond_0
 
@@ -2146,7 +2134,7 @@
     :cond_0
     if-nez p1, :cond_2
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->R0:Ljava/lang/String;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->Q0:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
@@ -2166,14 +2154,14 @@
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->R0:Ljava/lang/String;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->Q0:Ljava/lang/String;
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_1
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->R0:Ljava/lang/String;
+    iput-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->Q0:Ljava/lang/String;
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
 
@@ -2184,7 +2172,38 @@
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
 
     :cond_2
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
+
+    return-void
+.end method
+
+.method public final o()V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    :cond_0
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->c0:Lmiuix/pickerwidget/widget/NumberPicker$i;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    :cond_1
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$a;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    :cond_2
+    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Lmiuix/pickerwidget/widget/NumberPicker$h;
+
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker$h;->a()V
 
     return-void
 .end method
@@ -2194,7 +2213,7 @@
 
     invoke-super {p0}, Landroid/view/View;->onAttachedToWindow()V
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->h()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->g()V
 
     return-void
 .end method
@@ -2204,7 +2223,7 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onConfigurationChanged(Landroid/content/res/Configuration;)V
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->i()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->h()V
 
     return-void
 .end method
@@ -2235,38 +2254,38 @@
     iput-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
 
     :cond_0
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->p()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->o()V
 
     const-string p0, "NumberPicker_sound_play"
 
-    sget-object v0, LCi/a;->a:Landroid/util/ArrayMap;
+    sget-object v0, LGi/a;->a:Landroid/util/ArrayMap;
 
-    const-class v0, LCi/a;
+    const-class v0, LGi/a;
 
     monitor-enter v0
 
     :try_start_0
-    sget-object v1, LCi/a;->a:Landroid/util/ArrayMap;
+    sget-object v1, LGi/a;->a:Landroid/util/ArrayMap;
 
     invoke-virtual {v1, p0}, Landroid/util/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, LCi/a$a;
+    check-cast v2, LGi/a$a;
 
     if-eqz v2, :cond_1
 
-    iget v3, v2, LCi/a$a;->b:I
+    iget v3, v2, LGi/a$a;->b:I
 
     add-int/lit8 v3, v3, -0x1
 
-    iput v3, v2, LCi/a$a;->b:I
+    iput v3, v2, LGi/a$a;->b:I
 
     if-nez v3, :cond_1
 
     invoke-virtual {v1, p0}, Landroid/util/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object p0, v2, LCi/a$a;->a:Landroid/os/HandlerThread;
+    iget-object p0, v2, LGi/a$a;->a:Landroid/os/HandlerThread;
 
     invoke-virtual {p0}, Landroid/os/HandlerThread;->quitSafely()Z
     :try_end_0
@@ -2295,13 +2314,13 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 18
+    .locals 19
 
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
 
-    iget-boolean v2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iget-boolean v2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     if-nez v2, :cond_0
 
@@ -2310,19 +2329,19 @@
     return-void
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getRight()I
 
     move-result v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getLeft()I
 
     move-result v5
 
@@ -2379,17 +2398,17 @@
 
     div-float/2addr v12, v13
 
-    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
+    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
 
     int-to-float v14, v13
 
-    iget v15, v0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:F
+    iget v15, v0, Lmiuix/pickerwidget/widget/NumberPicker;->E0:F
 
     cmpl-float v14, v14, v15
 
     iget-object v10, v0, Lmiuix/pickerwidget/widget/NumberPicker;->x:Landroid/graphics/Paint;
 
-    const/high16 v16, 0x3f800000    # 1.0f
+    const/high16 v17, 0x3f800000    # 1.0f
 
     if-lez v14, :cond_1
 
@@ -2398,7 +2417,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v14
 
@@ -2410,11 +2429,11 @@
 
     div-float/2addr v14, v15
 
-    cmpg-float v15, v14, v16
+    cmpg-float v15, v14, v17
 
     if-gez v15, :cond_2
 
-    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
+    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
 
     int-to-float v13, v13
 
@@ -2424,13 +2443,13 @@
 
     :cond_2
     :goto_1
-    iget v14, v0, Lmiuix/pickerwidget/widget/NumberPicker;->E0:I
+    iget v14, v0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
 
     int-to-float v15, v13
 
-    const v17, 0x3f59999a    # 0.85f
+    const v18, 0x3f59999a    # 0.85f
 
-    mul-float v8, v15, v17
+    mul-float v8, v15, v18
 
     float-to-int v8, v8
 
@@ -2439,7 +2458,7 @@
     move v14, v8
 
     :cond_3
-    cmpl-float v8, v12, v16
+    cmpl-float v8, v12, v17
 
     if-ltz v8, :cond_4
 
@@ -2459,11 +2478,11 @@
     :goto_2
     invoke-virtual {v10, v8}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->N0:I
+    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->M0:I
 
     const/4 v15, 0x0
 
-    invoke-static {v12, v13, v15}, Lmiuix/pickerwidget/widget/NumberPicker;->e(FIZ)I
+    invoke-static {v12, v13, v15}, Lmiuix/pickerwidget/widget/NumberPicker;->d(FIZ)I
 
     move-result v13
 
@@ -2473,21 +2492,21 @@
 
     const/high16 v14, 0x40000000    # 2.0f
 
-    invoke-static {v8, v13, v14, v4}, LA/X;->d(FFFF)F
+    invoke-static {v8, v13, v14, v4}, LC3/A2;->a(FFFF)F
 
     move-result v8
 
     invoke-virtual {v1, v11, v2, v8, v10}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    cmpg-float v13, v12, v16
+    cmpg-float v13, v12, v17
 
     if-gez v13, :cond_5
 
-    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->M0:I
+    iget v13, v0, Lmiuix/pickerwidget/widget/NumberPicker;->L0:I
 
     const/4 v14, 0x1
 
-    invoke-static {v12, v13, v14}, Lmiuix/pickerwidget/widget/NumberPicker;->e(FIZ)I
+    invoke-static {v12, v13, v14}, Lmiuix/pickerwidget/widget/NumberPicker;->d(FIZ)I
 
     move-result v12
 
@@ -2507,7 +2526,7 @@
     goto :goto_0
 
     :cond_6
-    iget-object v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -2515,15 +2534,15 @@
 
     if-nez v4, :cond_8
 
-    invoke-virtual/range {p0 .. p0}, Lmiuix/pickerwidget/widget/NumberPicker;->l()Z
+    invoke-virtual {v0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()Z
 
     move-result v4
 
     if-nez v4, :cond_8
 
-    iget-object v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
-    iget-object v5, v0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v5, v0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-interface {v5}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
 
@@ -2533,7 +2552,7 @@
 
     move-result v4
 
-    invoke-static/range {p0 .. p0}, Landroidx/appcompat/widget/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
+    invoke-static {v0}, Landroidx/appcompat/widget/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
 
     move-result v5
 
@@ -2541,11 +2560,11 @@
 
     if-eqz v5, :cond_7
 
-    iget v5, v0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:F
+    iget v5, v0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:F
 
-    const/high16 v7, 0x40000000    # 2.0f
+    const/high16 v16, 0x40000000    # 2.0f
 
-    div-float/2addr v5, v7
+    div-float v5, v5, v16
 
     sub-float/2addr v2, v5
 
@@ -2564,11 +2583,11 @@
     goto :goto_3
 
     :cond_7
-    const/high16 v7, 0x40000000    # 2.0f
+    const/high16 v16, 0x40000000    # 2.0f
 
-    iget v5, v0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:F
+    iget v5, v0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:F
 
-    div-float/2addr v5, v7
+    div-float v5, v5, v16
 
     add-float/2addr v5, v2
 
@@ -2576,7 +2595,7 @@
 
     add-float/2addr v5, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v2
 
@@ -2589,19 +2608,19 @@
     move-result v2
 
     :goto_3
-    iget v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
+    iget v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
 
     int-to-float v4, v4
 
-    div-float/2addr v4, v7
+    div-float v4, v4, v16
 
     sub-float/2addr v3, v4
 
-    iget v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+    iget v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:I
 
     int-to-float v4, v4
 
-    div-float/2addr v4, v7
+    div-float v4, v4, v16
 
     add-float/2addr v4, v3
 
@@ -2611,13 +2630,13 @@
 
     add-float/2addr v4, v3
 
-    iget-object v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-interface {v3}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
 
     move-result-object v3
 
-    iget-object v0, v0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object v0, v0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
     invoke-virtual {v1, v3, v2, v4, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
@@ -2634,7 +2653,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     const/4 v0, 0x1
 
@@ -2684,17 +2703,34 @@
 
     iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n:[Ljava/lang/String;
 
-    if-nez v2, :cond_0
+    if-nez v2, :cond_1
 
     iget v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
 
-    invoke-virtual {p0, v2}, Lmiuix/pickerwidget/widget/NumberPicker;->d(I)Ljava/lang/String;
+    iget-object v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s:Lmiuix/pickerwidget/widget/NumberPicker$c;
+
+    if-eqz v3, :cond_0
+
+    check-cast v3, Lmiuix/pickerwidget/widget/NumberPicker$e;
+
+    iget v3, v3, Lmiuix/pickerwidget/widget/NumberPicker$e;->a:I
+
+    invoke-static {v3, v2}, LFi/a;->a(II)Ljava/lang/String;
 
     move-result-object v2
 
     goto :goto_0
 
     :cond_0
+    const/4 v3, -0x1
+
+    invoke-static {v3, v2}, LFi/a;->a(II)Ljava/lang/String;
+
+    move-result-object v2
+
+    goto :goto_0
+
+    :cond_1
     iget v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
 
     iget v4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o:I
@@ -2706,20 +2742,20 @@
     :goto_0
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v2
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     const-string v2, ""
 
     goto :goto_1
 
-    :cond_1
-    iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    :cond_2
+    iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     :goto_1
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
@@ -2732,28 +2768,28 @@
 
     const/16 v0, 0x1e
 
-    if-lt v1, v0, :cond_2
+    if-lt v1, v0, :cond_3
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p0
 
-    sget v0, Lzi/h;->miuix_access_state_desc:I
+    sget v0, LDi/h;->miuix_access_state_desc:I
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, LSh/e;->g(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Landroidx/core/view/u;->d(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
 
-    :cond_2
+    :cond_3
     return-void
 .end method
 
 .method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 6
 
-    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     const/4 v1, 0x0
 
@@ -2765,7 +2801,7 @@
 
     if-nez v0, :cond_0
 
-    goto/16 :goto_5
+    goto/16 :goto_4
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
@@ -2774,10 +2810,10 @@
 
     if-eqz v0, :cond_1
 
-    return v1
+    goto/16 :goto_4
 
     :cond_1
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->p()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->o()V
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e:Landroid/widget/EditText;
 
@@ -2789,23 +2825,23 @@
 
     move-result v0
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->g0:F
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:F
 
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:F
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->h0:F
 
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getEventTime()J
 
     move-result-wide v2
 
-    iput-wide v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->h0:J
+    iput-wide v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->g0:J
+
+    iput-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:Z
 
     iput-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->r0:Z
 
-    iput-boolean v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s0:Z
+    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:F
 
-    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->g0:F
-
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s0:I
 
     int-to-float v0, v0
 
@@ -2813,11 +2849,11 @@
 
     const/4 v2, 0x1
 
-    iget-object v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:Lmiuix/pickerwidget/widget/NumberPicker$h;
+    iget-object v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Lmiuix/pickerwidget/widget/NumberPicker$h;
 
     if-gez v0, :cond_2
 
-    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
 
     if-nez p1, :cond_3
 
@@ -2842,7 +2878,7 @@
     goto :goto_0
 
     :cond_2
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->u0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
 
     int-to-float v0, v0
 
@@ -2850,7 +2886,7 @@
 
     if-lez p1, :cond_3
 
-    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
 
     if-nez p1, :cond_3
 
@@ -2886,9 +2922,9 @@
 
     invoke-virtual {v3, v2}, Landroid/widget/Scroller;->forceFinished(Z)V
 
-    invoke-virtual {p0, v1}, Lmiuix/pickerwidget/widget/NumberPicker;->o(I)V
+    invoke-virtual {p0, v1}, Lmiuix/pickerwidget/widget/NumberPicker;->n(I)V
 
-    goto/16 :goto_4
+    return v2
 
     :cond_4
     invoke-virtual {v3}, Landroid/widget/Scroller;->isFinished()Z
@@ -2901,12 +2937,12 @@
 
     invoke-virtual {v3, v2}, Landroid/widget/Scroller;->forceFinished(Z)V
 
-    goto :goto_4
+    return v2
 
     :cond_5
-    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->g0:F
+    iget p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:F
 
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s0:I
 
     int-to-float v0, v0
 
@@ -2920,7 +2956,7 @@
 
     int-to-long v3, p1
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
     if-nez p1, :cond_6
 
@@ -2928,7 +2964,7 @@
 
     invoke-direct {p1, p0}, Lmiuix/pickerwidget/widget/NumberPicker$b;-><init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
 
-    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
     goto :goto_1
 
@@ -2936,16 +2972,16 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :goto_1
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
     iput-boolean v1, p1, Lmiuix/pickerwidget/widget/NumberPicker$b;->a:Z
 
     invoke-virtual {p0, p1, v3, v4}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_4
+    return v2
 
     :cond_7
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->u0:I
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
 
     int-to-float v0, v0
 
@@ -2959,7 +2995,7 @@
 
     int-to-long v0, p1
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
     if-nez p1, :cond_8
 
@@ -2967,7 +3003,7 @@
 
     invoke-direct {p1, p0}, Lmiuix/pickerwidget/widget/NumberPicker$b;-><init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
 
-    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
     goto :goto_2
 
@@ -2975,18 +3011,18 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :goto_2
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
     iput-boolean v2, p1, Lmiuix/pickerwidget/widget/NumberPicker$b;->a:Z
 
     invoke-virtual {p0, p1, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_4
+    return v2
 
     :cond_9
-    iput-boolean v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s0:Z
+    iput-boolean v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->r0:Z
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:Lmiuix/pickerwidget/widget/NumberPicker$a;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$a;
 
     if-nez p1, :cond_a
 
@@ -2994,7 +3030,7 @@
 
     invoke-direct {p1, p0}, Lmiuix/pickerwidget/widget/NumberPicker$a;-><init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
 
-    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:Lmiuix/pickerwidget/widget/NumberPicker$a;
+    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$a;
 
     goto :goto_3
 
@@ -3002,7 +3038,7 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :goto_3
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:Lmiuix/pickerwidget/widget/NumberPicker$a;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$a;
 
     invoke-static {}, Landroid/view/ViewConfiguration;->getLongPressTimeout()I
 
@@ -3012,18 +3048,17 @@
 
     invoke-virtual {p0, p1, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    :goto_4
     return v2
 
     :cond_b
-    :goto_5
+    :goto_4
     return v1
 .end method
 
 .method public final onLayout(ZIIII)V
     .locals 6
 
-    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     if-nez v0, :cond_0
 
@@ -3068,7 +3103,7 @@
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->i()V
 
     const/4 p1, 0x1
 
@@ -3102,17 +3137,17 @@
 
     div-int/2addr p1, v1
 
-    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
+    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:I
 
     sub-int/2addr p1, p3
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s0:I
 
-    invoke-static {p3, v1, p1, p2}, LA/y3;->b(IIII)I
+    invoke-static {p3, v1, p1, p2}, LC/s2;->c(IIII)I
 
     move-result p1
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->u0:I
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getRight()I
@@ -3153,18 +3188,18 @@
 
     if-lez p3, :cond_2
 
-    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H0:I
+    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
 
-    iput p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+    iput p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:I
 
-    iget-object p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
     int-to-float p3, p3
 
     invoke-virtual {p4, p3}, Landroid/graphics/Paint;->setTextSize(F)V
 
     :goto_0
-    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:F
+    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:F
 
     div-float/2addr p3, p2
 
@@ -3192,25 +3227,25 @@
 
     if-lez p3, :cond_2
 
-    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+    iget p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:I
 
     int-to-float p3, p3
 
-    iget p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->I0:F
+    iget p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H0:F
 
     cmpl-float p4, p3, p4
 
     if-lez p4, :cond_2
 
-    iget p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->J0:F
+    iget p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->I0:F
 
     mul-float/2addr p3, p4
 
     float-to-int p3, p3
 
-    iput p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->G0:I
+    iput p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->F0:I
 
-    iget-object p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->z0:Landroid/graphics/Paint;
+    iget-object p4, p0, Lmiuix/pickerwidget/widget/NumberPicker;->y0:Landroid/graphics/Paint;
 
     int-to-float p3, p3
 
@@ -3227,7 +3262,7 @@
 
     add-int/lit8 p2, p2, 0x14
 
-    iget-boolean p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->T0:Z
+    iget-boolean p3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->S0:Z
 
     if-eqz p3, :cond_6
 
@@ -3320,7 +3355,7 @@
 .method public final onMeasure(II)V
     .locals 4
 
-    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     if-nez v0, :cond_0
 
@@ -3331,13 +3366,13 @@
     :cond_0
     iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->j:I
 
-    invoke-static {p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->m(II)I
+    invoke-static {p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->l(II)I
 
     move-result v0
 
     iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->h:I
 
-    invoke-static {p2, v1}, Lmiuix/pickerwidget/widget/NumberPicker;->m(II)I
+    invoke-static {p2, v1}, Lmiuix/pickerwidget/widget/NumberPicker;->l(II)I
 
     move-result v1
 
@@ -3391,7 +3426,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->isEnabled()Z
+    invoke-virtual {v0}, Landroid/view/View;->isEnabled()Z
 
     move-result v1
 
@@ -3399,14 +3434,14 @@
 
     if-eqz v1, :cond_10
 
-    iget-boolean v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->o0:Z
+    iget-boolean v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
 
     if-nez v1, :cond_0
 
     goto/16 :goto_5
 
     :cond_0
-    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:Landroid/view/VelocityTracker;
+    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:Landroid/view/VelocityTracker;
 
     if-nez v1, :cond_1
 
@@ -3414,20 +3449,20 @@
 
     move-result-object v1
 
-    iput-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:Landroid/view/VelocityTracker;
+    iput-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:Landroid/view/VelocityTracker;
 
     :cond_1
-    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:Landroid/view/VelocityTracker;
+    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:Landroid/view/VelocityTracker;
 
     move-object/from16 v3, p1
 
     invoke-virtual {v1, v3}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getActionMasked()I
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v1
 
-    iget v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->k0:I
+    iget v4, v0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:I
 
     const/4 v5, 0x2
 
@@ -3441,25 +3476,26 @@
 
     if-eq v1, v7, :cond_6
 
-    goto/16 :goto_4
+    goto :goto_0
 
     :cond_2
-    iget-boolean v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->r0:Z
+    iget-boolean v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:Z
 
     if-eqz v1, :cond_3
 
-    goto/16 :goto_4
+    :goto_0
+    return v6
 
     :cond_3
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getY()F
 
     move-result v1
 
-    iget v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iget v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
 
     if-eq v3, v6, :cond_4
 
-    iget v2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->g0:F
+    iget v2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:F
 
     sub-float v2, v1, v2
 
@@ -3471,14 +3507,14 @@
 
     if-le v2, v4, :cond_5
 
-    invoke-virtual/range {p0 .. p0}, Lmiuix/pickerwidget/widget/NumberPicker;->p()V
+    invoke-virtual {v0}, Lmiuix/pickerwidget/widget/NumberPicker;->o()V
 
-    invoke-virtual {v0, v6}, Lmiuix/pickerwidget/widget/NumberPicker;->o(I)V
+    invoke-virtual {v0, v6}, Lmiuix/pickerwidget/widget/NumberPicker;->n(I)V
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
-    iget v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:F
+    iget v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->h0:F
 
     sub-float v3, v1, v3
 
@@ -3486,36 +3522,36 @@
 
     invoke-virtual {v0, v2, v3}, Lmiuix/pickerwidget/widget/NumberPicker;->scrollBy(II)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     :cond_5
-    :goto_0
-    iput v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:F
+    :goto_1
+    iput v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->h0:F
 
-    goto/16 :goto_4
+    return v6
 
     :cond_6
-    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:Lmiuix/pickerwidget/widget/NumberPicker$a;
+    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$a;
 
     if-eqz v1, :cond_7
 
     invoke-virtual {v0, v1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_7
-    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$b;
 
     if-eqz v1, :cond_8
 
     invoke-virtual {v0, v1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_8
-    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:Lmiuix/pickerwidget/widget/NumberPicker$h;
+    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Lmiuix/pickerwidget/widget/NumberPicker$h;
 
     invoke-virtual {v1}, Lmiuix/pickerwidget/widget/NumberPicker$h;->a()V
 
-    iget-object v7, v0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:Landroid/view/VelocityTracker;
+    iget-object v7, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:Landroid/view/VelocityTracker;
 
-    iget v8, v0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:I
+    iget v8, v0, Lmiuix/pickerwidget/widget/NumberPicker;->l0:I
 
     int-to-float v9, v8
 
@@ -3541,7 +3577,7 @@
 
     int-to-float v7, v7
 
-    iget v8, v0, Lmiuix/pickerwidget/widget/NumberPicker;->Q0:F
+    iget v8, v0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:F
 
     mul-float/2addr v7, v8
 
@@ -3554,7 +3590,7 @@
 
     move-result v7
 
-    iget v8, v0, Lmiuix/pickerwidget/widget/NumberPicker;->l0:I
+    iget v8, v0, Lmiuix/pickerwidget/widget/NumberPicker;->k0:I
 
     if-le v7, v8, :cond_b
 
@@ -3580,7 +3616,7 @@
 
     invoke-virtual/range {v8 .. v16}, Landroid/widget/Scroller;->fling(IIIIIIII)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_a
     const/4 v15, 0x0
@@ -3599,15 +3635,15 @@
 
     invoke-virtual/range {v8 .. v16}, Landroid/widget/Scroller;->fling(IIIIIIII)V
 
-    :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    :goto_2
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
-    invoke-virtual {v0, v5}, Lmiuix/pickerwidget/widget/NumberPicker;->o(I)V
+    invoke-virtual {v0, v5}, Lmiuix/pickerwidget/widget/NumberPicker;->n(I)V
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_b
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getY()F
 
     move-result v7
 
@@ -3615,7 +3651,7 @@
 
     int-to-float v8, v7
 
-    iget v9, v0, Lmiuix/pickerwidget/widget/NumberPicker;->g0:F
+    iget v9, v0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:F
 
     sub-float/2addr v8, v9
 
@@ -3625,11 +3661,11 @@
 
     float-to-int v8, v8
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getEventTime()J
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getEventTime()J
 
     move-result-wide v9
 
-    iget-wide v11, v0, Lmiuix/pickerwidget/widget/NumberPicker;->h0:J
+    iget-wide v11, v0, Lmiuix/pickerwidget/widget/NumberPicker;->g0:J
 
     sub-long/2addr v9, v11
 
@@ -3645,13 +3681,13 @@
 
     if-gez v3, :cond_f
 
-    iget-boolean v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->s0:Z
+    iget-boolean v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->r0:Z
 
     if-eqz v3, :cond_c
 
-    iput-boolean v2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->s0:Z
+    iput-boolean v2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->r0:Z
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_c
     iget v3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->y:I
@@ -3674,7 +3710,7 @@
 
     invoke-virtual {v3, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_d
     if-gez v7, :cond_e
@@ -3689,29 +3725,28 @@
 
     invoke-virtual {v3, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_e
-    invoke-virtual/range {p0 .. p0}, Lmiuix/pickerwidget/widget/NumberPicker;->c()Z
+    invoke-virtual {v0}, Lmiuix/pickerwidget/widget/NumberPicker;->c()Z
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_f
-    invoke-virtual/range {p0 .. p0}, Lmiuix/pickerwidget/widget/NumberPicker;->c()Z
-
-    :goto_2
-    invoke-virtual {v0, v2}, Lmiuix/pickerwidget/widget/NumberPicker;->o(I)V
+    invoke-virtual {v0}, Lmiuix/pickerwidget/widget/NumberPicker;->c()Z
 
     :goto_3
-    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:Landroid/view/VelocityTracker;
+    invoke-virtual {v0, v2}, Lmiuix/pickerwidget/widget/NumberPicker;->n(I)V
+
+    :goto_4
+    iget-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:Landroid/view/VelocityTracker;
 
     invoke-virtual {v1}, Landroid/view/VelocityTracker;->recycle()V
 
     const/4 v1, 0x0
 
-    iput-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->j0:Landroid/view/VelocityTracker;
+    iput-object v1, v0, Lmiuix/pickerwidget/widget/NumberPicker;->i0:Landroid/view/VelocityTracker;
 
-    :goto_4
     return v6
 
     :cond_10
@@ -3719,33 +3754,81 @@
     return v2
 .end method
 
-.method public final p()V
+.method public final p(IZ)V
     .locals 1
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e0:Lmiuix/pickerwidget/widget/NumberPicker$b;
+    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+    invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->f(I)I
+
+    move-result p1
+
+    goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$i;
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o:I
 
-    if-eqz v0, :cond_1
+    invoke-static {p1, v0}, Ljava/lang/Math;->max(II)I
 
-    invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+    move-result p1
+
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p:I
+
+    invoke-static {p1, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result p1
+
+    :goto_0
+    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
+
+    if-ne v0, p1, :cond_1
+
+    return-void
 
     :cond_1
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->f0:Lmiuix/pickerwidget/widget/NumberPicker$a;
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
 
-    if-eqz v0, :cond_2
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
 
-    invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+    if-eqz p2, :cond_3
+
+    const/4 p1, 0x4
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->sendAccessibilityEvent(I)V
+
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
+
+    if-eqz p1, :cond_2
+
+    const/4 p2, 0x1
+
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
     :cond_2
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x0:Lmiuix/pickerwidget/widget/NumberPicker$h;
+    sget p1, Lmiuix/view/g;->C:I
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker$h;->a()V
+    sget p2, Lmiuix/view/g;->k:I
+
+    invoke-static {p1, p0, p2}, Lmiuix/view/HapticCompat;->d(ILandroid/view/View;I)V
+
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->r:Lmiuix/pickerwidget/widget/NumberPicker$g;
+
+    if-eqz p1, :cond_3
+
+    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
+
+    invoke-interface {p1, p0, v0, p2}, Lmiuix/pickerwidget/widget/NumberPicker$g;->a(Lmiuix/pickerwidget/widget/NumberPicker;II)V
+
+    :cond_3
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     return-void
 .end method
@@ -3796,98 +3879,19 @@
     return v0
 .end method
 
-.method public final q(IZ)V
-    .locals 1
-
-    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->g(I)I
-
-    move-result p1
-
-    goto :goto_0
-
-    :cond_0
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->o:I
-
-    invoke-static {p1, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result p1
-
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p:I
-
-    invoke-static {p1, v0}, Ljava/lang/Math;->min(II)I
-
-    move-result p1
-
-    :goto_0
-    iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
-
-    if-ne v0, p1, :cond_1
-
-    return-void
-
-    :cond_1
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
-
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
-
-    if-eqz p2, :cond_3
-
-    const/4 p1, 0x4
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->sendAccessibilityEvent(I)V
-
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->d:Lmiuix/pickerwidget/widget/NumberPicker$j;
-
-    if-eqz p1, :cond_2
-
-    const/4 p2, 0x1
-
-    invoke-virtual {p1, p2}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
-
-    move-result-object p2
-
-    invoke-virtual {p1, p2}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
-
-    :cond_2
-    sget p1, Lmiuix/view/g;->C:I
-
-    sget p2, Lmiuix/view/g;->k:I
-
-    invoke-static {p1, p0, p2}, Lmiuix/view/HapticCompat;->d(ILandroid/view/View;I)V
-
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->r:Lmiuix/pickerwidget/widget/NumberPicker$g;
-
-    if-eqz p1, :cond_3
-
-    iget p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q:I
-
-    invoke-interface {p1, p0, v0, p2}, Lmiuix/pickerwidget/widget/NumberPicker$g;->a(Lmiuix/pickerwidget/widget/NumberPicker;II)V
-
-    :cond_3
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()V
-
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    return-void
-.end method
-
-.method public final r()V
+.method public final q()V
     .locals 8
 
     iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->k:Z
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x:Landroid/graphics/Paint;
 
-    iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
+    iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
 
     int-to-float v1, v1
 
@@ -3897,7 +3901,7 @@
 
     const/4 v2, 0x0
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_4
 
     const/4 v1, 0x0
 
@@ -3932,10 +3936,28 @@
     :cond_2
     iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p:I
 
-    invoke-virtual {p0, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->d(I)Ljava/lang/String;
+    iget-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s:Lmiuix/pickerwidget/widget/NumberPicker$c;
+
+    if-eqz v2, :cond_3
+
+    check-cast v2, Lmiuix/pickerwidget/widget/NumberPicker$e;
+
+    iget v2, v2, Lmiuix/pickerwidget/widget/NumberPicker$e;->a:I
+
+    invoke-static {v2, v0}, LFi/a;->a(II)Ljava/lang/String;
 
     move-result-object v0
 
+    goto :goto_1
+
+    :cond_3
+    const/4 v2, -0x1
+
+    invoke-static {v2, v0}, LFi/a;->a(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_1
     invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v0
@@ -3960,17 +3982,17 @@
 
     invoke-direct {v2, v0}, Ljava/lang/String;-><init>([C)V
 
-    goto :goto_2
+    goto :goto_3
 
-    :cond_3
+    :cond_4
     array-length v1, v1
 
     const/4 v3, 0x0
 
     const/high16 v4, -0x40800000    # -1.0f
 
-    :goto_1
-    if-ge v2, v1, :cond_5
+    :goto_2
+    if-ge v2, v1, :cond_6
 
     iget-object v5, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n:[Ljava/lang/String;
 
@@ -3982,26 +4004,26 @@
 
     cmpl-float v7, v6, v4
 
-    if-lez v7, :cond_4
+    if-lez v7, :cond_5
 
     move-object v3, v5
 
     move v4, v6
 
-    :cond_4
+    :cond_5
     add-int/lit8 v2, v2, 0x1
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_5
+    :cond_6
     move-object v2, v3
 
     move v1, v4
 
-    :goto_2
-    iput v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:F
+    :goto_3
+    iput v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:F
 
-    iput-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:Ljava/lang/String;
+    iput-object v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->A0:Ljava/lang/String;
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e:Landroid/widget/EditText;
 
@@ -4041,7 +4063,7 @@
 
     cmpl-float v0, v0, v1
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_8
 
     iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->i:I
 
@@ -4049,23 +4071,23 @@
 
     cmpl-float v2, v1, v2
 
-    if-lez v2, :cond_6
+    if-lez v2, :cond_7
 
     float-to-int v0, v1
 
     iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->j:I
 
-    goto :goto_3
-
-    :cond_6
-    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->j:I
+    return-void
 
     :cond_7
-    :goto_3
+    iput v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->j:I
+
+    :cond_8
+    :goto_4
     return-void
 .end method
 
-.method public final s()V
+.method public final r()V
     .locals 2
 
     invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->getDisplayedMaxText()Ljava/lang/String;
@@ -4078,11 +4100,11 @@
 
     if-nez v1, :cond_1
 
-    iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:I
+    iget v1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->p0:I
 
     if-eqz v1, :cond_0
 
-    iput-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->R0:Ljava/lang/String;
+    iput-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->Q0:Ljava/lang/String;
 
     goto :goto_0
 
@@ -4113,7 +4135,7 @@
 .method public final scrollBy(II)V
     .locals 5
 
-    iget-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     const/4 v0, 0x1
 
@@ -4198,7 +4220,7 @@
 
     sub-int/2addr v2, v0
 
-    iget-boolean v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-eqz v3, :cond_4
 
@@ -4215,9 +4237,9 @@
 
     aget p1, v1, v0
 
-    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->q(IZ)V
+    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->p(IZ)V
 
-    iget-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-nez p1, :cond_2
 
@@ -4276,7 +4298,7 @@
 
     add-int/2addr v2, v0
 
-    iget-boolean v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean v3, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-eqz v3, :cond_7
 
@@ -4297,9 +4319,9 @@
 
     aget v2, v1, v0
 
-    invoke-virtual {p0, v2, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->q(IZ)V
+    invoke-virtual {p0, v2, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->p(IZ)V
 
-    iget-boolean v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean v2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-nez v2, :cond_5
 
@@ -4347,11 +4369,11 @@
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setRawInputType(I)V
 
     :goto_0
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
-
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()V
-
     invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
+
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
+
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->q()V
 
     return-void
 .end method
@@ -4368,9 +4390,9 @@
     :cond_0
     iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->s:Lmiuix/pickerwidget/widget/NumberPicker$c;
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
 
     return-void
 .end method
@@ -4378,7 +4400,7 @@
 .method public setLabel(Ljava/lang/String;)V
     .locals 1
 
-    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     if-nez v0, :cond_0
 
@@ -4394,7 +4416,7 @@
     if-nez v0, :cond_2
 
     :cond_1
-    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->O0:Ljava/lang/CharSequence;
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -4411,7 +4433,7 @@
 
     move-result p1
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->I0:F
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->H0:F
 
     return-void
 .end method
@@ -4431,7 +4453,7 @@
 
     if-gez v0, :cond_0
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->J0:F
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->I0:F
 
     :cond_0
     return-void
@@ -4446,7 +4468,7 @@
 
     if-ltz v0, :cond_0
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->Q0:F
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->P0:F
 
     :cond_0
     return-void
@@ -4493,11 +4515,11 @@
     :goto_0
     invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->setWrapSelectorWheel(Z)V
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()V
-
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
 
     invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
+
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->q()V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -4516,7 +4538,7 @@
 .method public setMeasureBackgroundEnabled(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->T0:Z
+    iput-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->S0:Z
 
     return-void
 .end method
@@ -4562,11 +4584,11 @@
     :goto_0
     invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->setWrapSelectorWheel(Z)V
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()V
-
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
 
     invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->r()V
+
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->q()V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -4607,7 +4629,7 @@
 .method public setTextSizeHighlight(I)V
     .locals 1
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:I
 
     iget-object v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->x:Landroid/graphics/Paint;
 
@@ -4615,15 +4637,15 @@
 
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:Ljava/lang/String;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->A0:Ljava/lang/String;
 
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
 
     move-result p1
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->C0:F
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->B0:F
 
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->i()V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -4633,7 +4655,7 @@
 .method public setTextSizeHint(I)V
     .locals 0
 
-    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->E0:I
+    iput p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->D0:I
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -4651,7 +4673,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->q(IZ)V
+    invoke-virtual {p0, p1, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->p(IZ)V
 
     return-void
 .end method
@@ -4684,14 +4706,14 @@
     if-eqz v0, :cond_2
 
     :cond_1
-    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     if-eq p1, v0, :cond_2
 
-    iput-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->n0:Z
+    iput-boolean p1, p0, Lmiuix/pickerwidget/widget/NumberPicker;->m0:Z
 
     :cond_2
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->k()V
+    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->j()V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 

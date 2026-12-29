@@ -72,7 +72,7 @@
 
     const-string p0, "failed to start recording: "
 
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -136,7 +136,7 @@
 
     const-string p0, "failed to stop recording: "
 
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -202,7 +202,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LA/g4;->d(Landroid/content/Context;Ljava/lang/String;Z)V
+    invoke-static {p0, p1, v0}, LC/E3;->e(Landroid/content/Context;Ljava/lang/String;Z)V
 
     return-void
 .end method
@@ -226,7 +226,7 @@
 
     if-eq v0, v2, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -235,7 +235,7 @@
 
     invoke-direct {p0, p1, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter$RequestHandler;->handleStopRecordingRequest(Ljava/lang/String;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -244,7 +244,6 @@
 
     invoke-direct {p0, p1, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter$RequestHandler;->handleStartRecordingRequest(Ljava/lang/String;I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -259,19 +258,22 @@
 
     const/4 v2, 0x1
 
-    if-nez v1, :cond_0
+    if-nez v1, :cond_1
 
     invoke-virtual {p0, v2}, Landroid/os/Handler;->hasMessages(I)Z
 
     move-result p0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    move v0, v2
+    return v0
 
     :cond_1
-    return v0
+    :goto_0
+    return v2
 .end method
 
 .method public removeAllPendingRequest()V

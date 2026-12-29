@@ -3,58 +3,36 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/FlowableOnSubscribe;
+.implements Ljava/util/function/BiConsumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;
-
-.field public final synthetic b:Landroid/hardware/camera2/CameraCaptureSession;
-
-.field public final synthetic c:Ljava/util/List;
-
-.field public final synthetic d:Ljava/util/concurrent/Executor;
-
-.field public final synthetic e:J
+.field public final synthetic a:Ljava/util/concurrent/atomic/AtomicInteger;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;Landroid/hardware/camera2/CameraCaptureSession;Ljava/util/List;Ljava/util/concurrent/Executor;J)V
+.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicInteger;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mivi/mtk/d;->a:Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;
-
-    iput-object p2, p0, Lcom/xiaomi/camera/mivi/mtk/d;->b:Landroid/hardware/camera2/CameraCaptureSession;
-
-    iput-object p3, p0, Lcom/xiaomi/camera/mivi/mtk/d;->c:Ljava/util/List;
-
-    iput-object p4, p0, Lcom/xiaomi/camera/mivi/mtk/d;->d:Ljava/util/concurrent/Executor;
-
-    iput-wide p5, p0, Lcom/xiaomi/camera/mivi/mtk/d;->e:J
+    iput-object p1, p0, Lcom/xiaomi/camera/mivi/mtk/d;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final subscribe(Lio/reactivex/FlowableEmitter;)V
-    .locals 7
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
 
-    iget-object v1, p0, Lcom/xiaomi/camera/mivi/mtk/d;->b:Landroid/hardware/camera2/CameraCaptureSession;
+    check-cast p1, Ljava/lang/Long;
 
-    iget-object v2, p0, Lcom/xiaomi/camera/mivi/mtk/d;->c:Ljava/util/List;
+    check-cast p2, Lca/n;
 
-    iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/d;->a:Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;
+    iget-object p0, p0, Lcom/xiaomi/camera/mivi/mtk/d;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    iget-object v3, p0, Lcom/xiaomi/camera/mivi/mtk/d;->d:Ljava/util/concurrent/Executor;
-
-    iget-wide v4, p0, Lcom/xiaomi/camera/mivi/mtk/d;->e:J
-
-    move-object v6, p1
-
-    invoke-static/range {v0 .. v6}, Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;->b(Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;Landroid/hardware/camera2/CameraCaptureSession;Ljava/util/List;Ljava/util/concurrent/Executor;JLio/reactivex/FlowableEmitter;)V
+    invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->a(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/Long;Lca/n;)V
 
     return-void
 .end method

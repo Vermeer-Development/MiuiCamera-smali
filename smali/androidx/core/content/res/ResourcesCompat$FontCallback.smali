@@ -87,7 +87,7 @@
 
 # virtual methods
 .method public final callbackFailAsync(ILandroid/os/Handler;)V
-    .locals 1
+    .locals 2
     .param p2    # Landroid/os/Handler;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -102,9 +102,11 @@
 
     move-result-object p2
 
-    new-instance v0, Landroidx/core/content/res/a;
+    new-instance v0, LC/v0;
 
-    invoke-direct {v0, p0, p1}, Landroidx/core/content/res/a;-><init>(Landroidx/core/content/res/ResourcesCompat$FontCallback;I)V
+    const/4 v1, 0x2
+
+    invoke-direct {v0, p0, p1, v1}, LC/v0;-><init>(Ljava/lang/Object;II)V
 
     invoke-virtual {p2, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -131,11 +133,11 @@
 
     move-result-object p2
 
-    new-instance v0, LN2/e;
+    new-instance v0, LC/m1;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x6
 
-    invoke-direct {v0, v1, p0, p1}, LN2/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p1}, LC/m1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p2, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

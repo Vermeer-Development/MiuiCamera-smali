@@ -985,7 +985,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/appcompat/app/WindowDecorActionBar;->doShow(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-boolean v0, p0, Landroidx/appcompat/app/WindowDecorActionBar;->mNowShowing:Z
@@ -999,7 +999,6 @@
     invoke-virtual {p0, p1}, Landroidx/appcompat/app/WindowDecorActionBar;->doHide(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1170,7 +1169,7 @@
 
     invoke-virtual {v0}, Landroidx/appcompat/view/ViewPropertyAnimatorCompatSet;->start()V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     if-eqz p1, :cond_3
@@ -1183,7 +1182,7 @@
 
     invoke-virtual {p0, v3}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iget-object p1, p0, Landroidx/appcompat/app/WindowDecorActionBar;->mDecorToolbar:Landroidx/appcompat/widget/DecorToolbar;
@@ -1194,7 +1193,6 @@
 
     invoke-virtual {p0, v1}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
 
-    :goto_2
     return-void
 .end method
 
@@ -1253,7 +1251,7 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iput-boolean p1, p0, Landroidx/appcompat/app/WindowDecorActionBar;->mLastMenuVisibility:Z
@@ -1284,6 +1282,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -1404,7 +1403,7 @@
 
     invoke-virtual {v0}, Landroidx/appcompat/view/ViewPropertyAnimatorCompatSet;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-object p0, p0, Landroidx/appcompat/app/WindowDecorActionBar;->mHideListener:Landroidx/core/view/ViewPropertyAnimatorListener;
@@ -1413,7 +1412,6 @@
 
     invoke-interface {p0, p1}, Landroidx/core/view/ViewPropertyAnimatorListener;->onAnimationEnd(Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1731,7 +1729,9 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/app/WindowDecorActionBar$TabImpl;->getPosition()I
 
-    move-result v2
+    move-result p0
+
+    return p0
 
     :cond_1
     return v2
@@ -1947,12 +1947,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1971,12 +1970,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2136,7 +2134,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/app/WindowDecorActionBar;->mSelectedTab:Landroidx/appcompat/app/WindowDecorActionBar$TabImpl;
@@ -2233,6 +2231,7 @@
     invoke-virtual {p0, p1}, Landroidx/appcompat/app/WindowDecorActionBar;->selectTab(Landroidx/appcompat/app/ActionBar$Tab;)V
 
     :cond_5
+    :goto_3
     return-void
 .end method
 
@@ -2963,7 +2962,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/appcompat/app/WindowDecorActionBar;->selectTab(Landroidx/appcompat/app/ActionBar$Tab;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -2979,7 +2978,6 @@
 
     invoke-interface {p0, p1}, Landroidx/appcompat/widget/DecorToolbar;->setDropdownSelectedPosition(I)V
 
-    :goto_0
     return-void
 .end method
 

@@ -80,7 +80,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     instance-of v0, p0, Ljava/io/Serializable;
@@ -91,18 +91,16 @@
 
     invoke-direct {v0, p0}, Lcom/google/common/base/Suppliers$MemoizingSupplier;-><init>(Lcom/google/common/base/Supplier;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     new-instance v0, Lcom/google/common/base/Suppliers$NonSerializableMemoizingSupplier;
 
     invoke-direct {v0, p0}, Lcom/google/common/base/Suppliers$NonSerializableMemoizingSupplier;-><init>(Lcom/google/common/base/Supplier;)V
 
-    :goto_0
     return-object v0
 
     :cond_2
-    :goto_1
     return-object p0
 .end method
 

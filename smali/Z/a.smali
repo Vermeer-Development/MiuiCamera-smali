@@ -3,198 +3,146 @@
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LZ/a$a;
-    }
-.end annotation
+# static fields
+.field public static final a:[B
 
+.field public static final b:Ljava/lang/String;
 
-# instance fields
-.field public a:LUf/d;
+.field public static final c:[F
 
-.field public b:Lj0/a;
+.field public static final d:Ljava/lang/String;
 
-.field public c:Lh0/a;
+.field public static final e:Ljava/lang/String;
+
+.field public static final f:[F
+
+.field public static final g:[F
+
+.field public static final h:[B
 
 
 # direct methods
-.method public static a()Lb0/a1;
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 5
 
-    invoke-static {}, LZ/a;->i()Lha/a;
+    const/4 v0, 0x2
 
-    move-result-object v0
+    new-array v1, v0, [B
 
-    check-cast v0, Lj0/a$a;
+    fill-array-data v1, :array_0
 
-    invoke-virtual {v0}, Lj0/a$a;->a()Lb0/a1;
+    sput-object v1, LZ/a;->a:[B
 
-    move-result-object v0
+    const/high16 v1, -0x40800000    # -1.0f
 
-    return-object v0
-.end method
+    invoke-static {v1}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
-.method public static b()Lb0/a1;
-    .locals 1
-    .annotation runtime Ljava/lang/Deprecated;
-    .end annotation
+    move-result-object v1
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    sput-object v1, LZ/a;->b:Ljava/lang/String;
 
-    move-result-object v0
+    const v1, 0x3ff33333    # 1.9f
 
-    return-object v0
-.end method
+    const/high16 v2, 0x40800000    # 4.0f
 
-.method public static c()Le0/o;
-    .locals 1
-    .annotation runtime Ljava/lang/Deprecated;
-    .end annotation
+    new-array v0, v0, [F
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    fill-array-data v0, :array_1
+
+    sput-object v0, LZ/a;->c:[F
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
     move-result-object v0
 
-    return-object v0
-.end method
+    sput-object v0, LZ/a;->d:Ljava/lang/String;
 
-.method public static d()Ld0/j;
-    .locals 1
-    .annotation runtime Ljava/lang/Deprecated;
-    .end annotation
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {v2}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
     move-result-object v0
 
-    return-object v0
-.end method
+    sput-object v0, LZ/a;->e:Ljava/lang/String;
 
-.method public static e()Lh0/a;
-    .locals 2
+    const v0, 0x3fb5c28f    # 1.42f
 
-    sget-object v0, LZ/a$a;->a:LZ/a;
+    const/high16 v1, 0x40000000    # 2.0f
 
-    iget-object v1, v0, LZ/a;->c:Lh0/a;
+    const v3, 0x40333333    # 2.8f
 
-    if-nez v1, :cond_0
+    const/4 v4, 0x4
 
-    new-instance v1, Lh0/a;
+    new-array v4, v4, [F
 
-    invoke-direct {v1}, Lh0/a;-><init>()V
+    fill-array-data v4, :array_2
 
-    iput-object v1, v0, LZ/a;->c:Lh0/a;
+    sput-object v4, LZ/a;->f:[F
 
-    :cond_0
-    iget-object v0, v0, LZ/a;->c:Lh0/a;
+    const/16 v4, 0xa
 
-    return-object v0
-.end method
+    new-array v4, v4, [F
 
-.method public static f()Lf0/q0;
-    .locals 1
-    .annotation runtime Ljava/lang/Deprecated;
-    .end annotation
+    fill-array-data v4, :array_3
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    sput-object v4, LZ/a;->g:[F
 
-    move-result-object v0
+    invoke-static {v0}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
-    return-object v0
-.end method
+    invoke-static {v1}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
-.method public static g()Le0/o;
-    .locals 1
+    invoke-static {v3}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
-    invoke-static {}, LZ/a;->i()Lha/a;
+    invoke-static {v2}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
-    move-result-object v0
+    const/4 v0, 0x3
 
-    check-cast v0, Lj0/a$a;
+    new-array v0, v0, [B
 
-    iget-object v0, v0, Lj0/a$a;->b:Le0/o;
+    fill-array-data v0, :array_4
 
-    return-object v0
-.end method
+    sput-object v0, LZ/a;->h:[B
 
-.method public static h()Ld0/j;
-    .locals 3
+    return-void
 
-    invoke-static {}, LZ/a;->i()Lha/a;
+    :array_0
+    .array-data 1
+        0x0t
+        0x1t
+    .end array-data
 
-    move-result-object v0
+    nop
 
-    check-cast v0, Lj0/a$a;
+    :array_1
+    .array-data 4
+        0x3ff33333    # 1.9f
+        0x40800000    # 4.0f
+    .end array-data
 
-    iget-object v1, v0, Lj0/a$a;->d:Ld0/j;
+    :array_2
+    .array-data 4
+        0x3fb5c28f    # 1.42f
+        0x40000000    # 2.0f
+        0x40333333    # 2.8f
+        0x40800000    # 4.0f
+    .end array-data
 
-    if-nez v1, :cond_0
+    :array_3
+    .array-data 4
+        0x3fb5c28f    # 1.42f
+        0x3fcccccd    # 1.6f
+        0x3fe66666    # 1.8f
+        0x40000000    # 2.0f
+        0x40133333    # 2.3f
+        0x40200000    # 2.5f
+        0x40333333    # 2.8f
+        0x40400000    # 3.0f
+        0x40600000    # 3.5f
+        0x40800000    # 4.0f
+    .end array-data
 
-    new-instance v1, Ld0/j;
-
-    sget-object v2, Lj0/a;->b:Li0/c;
-
-    invoke-direct {v1, v2}, Ld0/j;-><init>(Li0/c;)V
-
-    iput-object v1, v0, Lj0/a$a;->d:Ld0/j;
-
-    :cond_0
-    iget-object v0, v0, Lj0/a$a;->d:Ld0/j;
-
-    return-object v0
-.end method
-
-.method public static i()Lha/a;
-    .locals 1
-
-    sget-object v0, LZ/a$a;->a:LZ/a;
-
-    iget-object v0, v0, LZ/a;->b:Lj0/a;
-
-    iget-object v0, v0, Lj0/a;->a:Lj0/a$a;
-
-    return-object v0
-.end method
-
-.method public static j()Lf0/q0;
-    .locals 1
-
-    invoke-static {}, LZ/a;->i()Lha/a;
-
-    move-result-object v0
-
-    check-cast v0, Lj0/a$a;
-
-    iget-object v0, v0, Lj0/a$a;->c:Lf0/q0;
-
-    return-object v0
-.end method
-
-.method public static k()Lg0/b;
-    .locals 3
-
-    invoke-static {}, LZ/a;->i()Lha/a;
-
-    move-result-object v0
-
-    check-cast v0, Lj0/a$a;
-
-    iget-object v1, v0, Lj0/a$a;->e:Lg0/b;
-
-    if-nez v1, :cond_0
-
-    new-instance v1, Lg0/b;
-
-    sget-object v2, Lj0/a;->f:Li0/e;
-
-    invoke-direct {v1, v2}, Lea/b;-><init>(LFg/l;)V
-
-    iput-object v1, v0, Lj0/a$a;->e:Lg0/b;
-
-    :cond_0
-    iget-object v0, v0, Lj0/a$a;->e:Lg0/b;
-
-    return-object v0
+    :array_4
+    .array-data 1
+        0x0t
+        0x1t
+        0x2t
+    .end array-data
 .end method

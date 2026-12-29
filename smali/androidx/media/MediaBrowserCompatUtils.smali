@@ -52,13 +52,10 @@
 
     if-ne p0, v4, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 
     :cond_2
     if-nez p1, :cond_4
@@ -75,13 +72,10 @@
 
     if-ne p0, v4, :cond_3
 
-    goto :goto_1
+    return v0
 
     :cond_3
-    move v0, v1
-
-    :goto_1
-    return v0
+    return v1
 
     :cond_4
     invoke-virtual {p0, v3, v4}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
@@ -104,13 +98,10 @@
 
     if-ne p0, p1, :cond_5
 
-    goto :goto_2
+    return v0
 
     :cond_5
-    move v0, v1
-
-    :goto_2
-    return v0
+    return v1
 .end method
 
 .method public static hasDuplicatedItems(Landroid/os/Bundle;Landroid/os/Bundle;)Z
@@ -222,7 +213,7 @@
 
     if-lt v3, v2, :cond_8
 
-    move v4, v5
+    return v5
 
     :cond_8
     return v4

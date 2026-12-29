@@ -39,7 +39,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$m;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/a;->e0:Landroid/view/View$OnClickListener;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/a;->d0:Landroid/view/View$OnClickListener;
 
     if-eqz p0, :cond_0
 

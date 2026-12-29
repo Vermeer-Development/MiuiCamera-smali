@@ -1,134 +1,40 @@
-.class public final synthetic LC1/b;
-.super Ljava/lang/Object;
+.class public final LC1/b;
+.super LX1/d;
 .source "SourceFile"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
-
-
-# instance fields
-.field public final synthetic a:I
-
-
-# direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    iput p1, p0, LC1/b;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final c(Le1/j;)LX1/b;
+    .locals 0
+    .param p1    # Le1/j;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
 
-    iget p0, p0, LC1/b;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->q1(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_0
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->l5(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_1
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->j1(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_2
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->E2(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_3
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->h1(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_4
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->X(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_5
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->L6(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_6
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->p(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_7
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->a0(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_8
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->f(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_9
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->o0(Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_a
-    sget-object p0, LA/t2;->f:LA/t2;
-
-    iget-boolean p0, p0, LA/t2;->d:Z
-
-    if-eqz p0, :cond_0
-
-    if-eqz p1, :cond_0
-
-    new-instance p0, LC1/c;
-
-    const/4 v0, 0x0
-
-    invoke-direct {p0, p1, v0}, LC1/c;-><init>(Landroid/view/View;I)V
-
-    const-wide/16 v0, 0x190
-
-    invoke-virtual {p1, p0, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    :cond_0
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-super {p0, p1}, LX1/d;->c(Le1/j;)LX1/b;
 
     move-result-object p0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
 
-    const/16 p1, 0xa9
+    new-instance p0, LX1/u$a;
 
-    invoke-interface {p0, p1}, LV3/B;->b4(I)V
+    invoke-direct {p0}, LX1/u$a;-><init>()V
 
-    :cond_1
-    return-void
+    const p1, 0x7f0b012a
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    iput p1, p0, LX1/u$a;->c:I
+
+    invoke-virtual {p0}, LX1/u$a;->a()LX1/u;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method

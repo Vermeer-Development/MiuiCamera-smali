@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/guide/FragmentNewBieGuide;->Ce()V
+    value = Lcom/android/camera/guide/FragmentNewBieGuide;->Ge()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -46,13 +46,13 @@
 
     if-ne p1, p2, :cond_0
 
-    invoke-static {}, Lcom/android/camera/guide/FragmentNewBieGuide;->uf()Z
+    invoke-static {}, Lcom/android/camera/guide/FragmentNewBieGuide;->wf()Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->me(Lcom/android/camera/guide/FragmentNewBieGuide;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->qe(Lcom/android/camera/guide/FragmentNewBieGuide;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -72,14 +72,13 @@
 
     iput p1, p0, Lcom/android/camera/guide/FragmentNewBieGuide;->f:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput v0, p0, Lcom/android/camera/guide/FragmentNewBieGuide;->f:I
 
-    invoke-static {}, Ld3/i;->e()V
+    invoke-static {}, Lf3/i;->e()V
 
-    :goto_0
     return-void
 .end method
 
@@ -96,11 +95,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object p0, p0, Lcom/android/camera/guide/FragmentNewBieGuide;->e:Lcom/android/camera/ui/TextureVideoView;
 
-    invoke-direct {v0, p0}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p0}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -117,9 +116,9 @@
 
     iget-object p0, p0, Lcom/android/camera/guide/FragmentNewBieGuide$b;->a:Lcom/android/camera/guide/FragmentNewBieGuide;
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->Df()V
+    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->Ef()V
 
-    invoke-static {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->fe(Lcom/android/camera/guide/FragmentNewBieGuide;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->je(Lcom/android/camera/guide/FragmentNewBieGuide;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -139,7 +138,7 @@
 
     iget-object p0, p0, Lcom/android/camera/guide/FragmentNewBieGuide$b;->a:Lcom/android/camera/guide/FragmentNewBieGuide;
 
-    invoke-static {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->Pd(Lcom/android/camera/guide/FragmentNewBieGuide;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->Rd(Lcom/android/camera/guide/FragmentNewBieGuide;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -147,7 +146,7 @@
 
     const-string v2, ", extra = "
 
-    invoke-static {p1, p2, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -157,9 +156,9 @@
 
     invoke-static {v0, p1, p2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ld3/i;->e()V
+    invoke-static {}, Lf3/i;->e()V
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->Df()V
+    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentNewBieGuide;->Ef()V
 
     return-void
 .end method

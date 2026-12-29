@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/primitives/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -302,9 +305,6 @@
 
 .method public static parseUnsignedByte(Ljava/lang/String;)B
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -319,10 +319,7 @@
 .end method
 
 .method public static parseUnsignedByte(Ljava/lang/String;I)B
-    .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
+    .locals 1
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -349,12 +346,10 @@
     :cond_0
     new-instance p1, Ljava/lang/NumberFormatException;
 
-    const/16 v0, 0x19
-
-    const-string v1, "out of range: "
+    const-string v0, "out of range: "
 
     .line 4
-    invoke-static {v0, p0, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -548,8 +543,6 @@
 
 .method public static toString(B)Ljava/lang/String;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const/16 v0, 0xa
 
@@ -563,8 +556,6 @@
 
 .method public static toString(BI)Ljava/lang/String;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const/4 v0, 0x2
 

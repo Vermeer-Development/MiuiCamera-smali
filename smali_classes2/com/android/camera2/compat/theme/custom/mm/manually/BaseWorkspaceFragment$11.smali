@@ -45,31 +45,31 @@
     return-void
 .end method
 
-.method public static synthetic a(LV3/d0;)V
+.method public static synthetic a(LX3/d0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$11;->lambda$onDismiss$0(LV3/d0;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$11;->lambda$onDismiss$0(LX3/d0;)V
 
     return-void
 .end method
 
-.method public static synthetic b(LV3/o;)V
+.method public static synthetic b(LX3/o;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$11;->lambda$onDismiss$1(LV3/o;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$11;->lambda$onDismiss$1(LX3/o;)V
 
     return-void
 .end method
 
-.method public static synthetic c(LV3/n;)V
+.method public static synthetic c(LX3/n;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$11;->lambda$onDismiss$2(LV3/n;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$11;->lambda$onDismiss$2(LX3/n;)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onDismiss$0(LV3/d0;)V
+.method private static synthetic lambda$onDismiss$0(LX3/d0;)V
     .locals 3
 
     const/4 v0, 0x1
@@ -78,23 +78,23 @@
 
     const/16 v2, 0x9
 
-    invoke-interface {p0, v2, v0, v1}, LV3/d0;->Na(III)V
+    invoke-interface {p0, v2, v0, v1}, LX3/d0;->La(III)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onDismiss$1(LV3/o;)V
+.method private static synthetic lambda$onDismiss$1(LX3/o;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/o;->lc()V
+    invoke-interface {p0}, LX3/o;->nc()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onDismiss$2(LV3/n;)V
+.method private static synthetic lambda$onDismiss$2(LX3/n;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/n;->F7()V
+    invoke-interface {p0}, LX3/n;->E7()V
 
     return-void
 .end method
@@ -121,7 +121,7 @@
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
     :cond_0
-    invoke-static {}, Ls0/b;->W()Z
+    invoke-static {}, Lu0/b;->W()Z
 
     move-result v0
 
@@ -139,34 +139,36 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/manually/j;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/manually/m;
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2}, Lcom/android/camera2/compat/theme/custom/mm/manually/m;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_1
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/manually/k;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/manually/n;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v2}, Lcom/android/camera2/compat/theme/custom/mm/manually/k;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera2/compat/theme/custom/mm/manually/n;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/n;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/n;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/manually/l;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/manually/o;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -180,15 +182,15 @@
 
     if-nez p0, :cond_2
 
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA3/z;
+    new-instance v0, LB2/p;
 
-    const/16 v1, 0x13
+    const/16 v1, 0x1d
 
-    invoke-direct {v0, v1}, LA3/z;-><init>(I)V
+    invoke-direct {v0, v1}, LB2/p;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

@@ -7,16 +7,20 @@
 
 
 # instance fields
-.field public final synthetic a:LVg/C;
+.field public final synthetic a:Landroidx/lifecycle/LifecycleController;
+
+.field public final synthetic b:LVg/l0;
 
 
 # direct methods
-.method public synthetic constructor <init>(LVg/C;)V
+.method public synthetic constructor <init>(Landroidx/lifecycle/LifecycleController;LVg/l0;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/lifecycle/b;->a:LVg/C;
+    iput-object p1, p0, Landroidx/lifecycle/b;->a:Landroidx/lifecycle/LifecycleController;
+
+    iput-object p2, p0, Landroidx/lifecycle/b;->b:LVg/l0;
 
     return-void
 .end method
@@ -24,11 +28,13 @@
 
 # virtual methods
 .method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
-    .locals 0
+    .locals 1
 
-    iget-object p0, p0, Landroidx/lifecycle/b;->a:LVg/C;
+    iget-object v0, p0, Landroidx/lifecycle/b;->a:Landroidx/lifecycle/LifecycleController;
 
-    invoke-static {p0, p1, p2}, Landroidx/lifecycle/Lifecycle;->a(LVg/C;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    iget-object p0, p0, Landroidx/lifecycle/b;->b:LVg/l0;
+
+    invoke-static {v0, p0, p1, p2}, Landroidx/lifecycle/LifecycleController;->a(Landroidx/lifecycle/LifecycleController;LVg/l0;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
 
     return-void
 .end method

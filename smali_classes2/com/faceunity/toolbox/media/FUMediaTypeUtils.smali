@@ -24,7 +24,7 @@
         "",
         "fileType",
         "mimeType",
-        "Lkf/A;",
+        "Lnf/x;",
         "addFileType",
         "(Ljava/lang/String;ILjava/lang/String;)V",
         "",
@@ -501,7 +501,7 @@
 
     const-string v0, "."
 
-    invoke-static {p0, p1, v0}, LQg/p;->S(ILjava/lang/String;Ljava/lang/String;)I
+    invoke-static {p0, p1, v0}, LTg/p;->H(ILjava/lang/String;Ljava/lang/String;)I
 
     move-result p0
 
@@ -509,7 +509,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lcom/faceunity/toolbox/media/FUMediaTypeUtils;->sFileTypeMap:Ljava/util/HashMap;
@@ -540,11 +540,10 @@
 
     check-cast p0, Lcom/faceunity/toolbox/media/FUMediaTypeUtils$MediaFileType;
 
-    :goto_0
     return-object p0
 
     :cond_1
-    new-instance p0, Lkf/p;
+    new-instance p0, Lnf/n;
 
     const-string p1, "null cannot be cast to non-null type java.lang.String"
 
@@ -570,12 +569,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -589,7 +587,7 @@
 
     const/4 v0, 0x7
 
-    if-ge v0, p1, :cond_3
+    if-ge v0, p1, :cond_2
 
     :cond_0
     const/16 v0, 0xb
@@ -601,16 +599,15 @@
     :cond_1
     const/16 v0, 0xd
 
-    if-lt v0, p1, :cond_2
-
-    goto :goto_1
+    if-lt v0, p1, :cond_3
 
     :cond_2
+    return p0
+
+    :cond_3
     :goto_0
     const/4 p0, 0x0
 
-    :cond_3
-    :goto_1
     return p0
 .end method
 
@@ -639,12 +636,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -665,13 +661,12 @@
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -700,12 +695,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -725,13 +719,12 @@
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -752,13 +745,12 @@
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -787,12 +779,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

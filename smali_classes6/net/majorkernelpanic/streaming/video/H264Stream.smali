@@ -179,7 +179,7 @@
 
     const-string v1, "mime"
 
-    const-string/jumbo v2, "video/avc"
+    const-string v2, "video/avc"
 
     invoke-virtual {v0, v1, v2}, Landroid/media/MediaFormat;->setString(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -187,7 +187,7 @@
 
     iget v1, v1, Lnet/majorkernelpanic/streaming/video/VideoQuality;->resX:I
 
-    const-string/jumbo v2, "width"
+    const-string v2, "width"
 
     invoke-virtual {v0, v2, v1}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
 

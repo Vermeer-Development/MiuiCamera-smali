@@ -94,7 +94,7 @@
 
     if-nez p2, :cond_2
 
-    return-void
+    goto/16 :goto_5
 
     :cond_2
     iput-boolean v1, p0, Lcom/google/android/exoplayer2/extractor/ts/SectionReader;->waitingForPayloadStart:Z
@@ -341,6 +341,7 @@
     goto/16 :goto_2
 
     :cond_9
+    :goto_5
     return-void
 .end method
 

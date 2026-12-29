@@ -128,13 +128,10 @@
 
     if-gez p0, :cond_0
 
-    goto :goto_1
+    return v1
 
     :cond_0
-    move v1, v2
-
-    :goto_1
-    return v1
+    return v2
 
     :cond_1
     add-int/lit8 v0, v0, 0x1
@@ -156,13 +153,10 @@
 
     if-ge p0, p1, :cond_3
 
-    goto :goto_2
+    return v1
 
     :cond_3
-    move v1, v2
-
-    :goto_2
-    return v1
+    return v2
 
     :cond_4
     const/4 p0, 0x0

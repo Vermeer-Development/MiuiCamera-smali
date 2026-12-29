@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/FragmentBottomIntentDone;->K(Landroid/graphics/Bitmap;)V
+    value = Lcom/android/camera/fragment/FragmentBottomIntentDone;->J(Landroid/graphics/Bitmap;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -51,11 +51,11 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/FragmentBottomIntentDone;->n:Landroid/os/Handler;
 
-    new-instance v1, LA/a0;
+    new-instance v1, LC/B2;
 
-    const/16 v2, 0xd
+    const/16 v2, 0xa
 
-    invoke-direct {v1, p0, v2}, LA/a0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

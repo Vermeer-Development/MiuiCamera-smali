@@ -90,7 +90,7 @@
 
     aget v1, v1, p2
 
-    invoke-static {v0, v1, p1, v1}, LA/y3;->a(FFFF)F
+    invoke-static {v0, v1, p1, v1}, LA2/l;->c(FFFF)F
 
     move-result v0
 

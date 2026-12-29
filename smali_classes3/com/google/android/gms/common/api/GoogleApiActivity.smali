@@ -74,47 +74,49 @@
 
     invoke-virtual {v0}, Landroid/content/Intent;->getExtras()Landroid/os/Bundle;
 
-    move-result-object v0
+    move-result-object v1
 
-    const-string v1, "GoogleApiActivity"
+    const-string v2, "GoogleApiActivity"
 
-    if-nez v0, :cond_0
+    if-nez v1, :cond_0
 
     const-string v0, "Activity started without extras"
 
-    invoke-static {v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
     return-void
 
     :cond_0
-    const-string v2, "pending_intent"
+    const-string v0, "pending_intent"
 
-    invoke-virtual {v0, v2}, Landroid/os/Bundle;->get(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Landroid/os/Bundle;->get(Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v0
 
-    check-cast v2, Landroid/app/PendingIntent;
+    move-object v3, v0
 
-    const-string v3, "error_code"
+    check-cast v3, Landroid/app/PendingIntent;
 
-    invoke-virtual {v0, v3}, Landroid/os/Bundle;->get(Ljava/lang/String;)Ljava/lang/Object;
+    const-string v0, "error_code"
 
-    move-result-object v3
+    invoke-virtual {v1, v0}, Landroid/os/Bundle;->get(Ljava/lang/String;)Ljava/lang/Object;
 
-    check-cast v3, Ljava/lang/Integer;
+    move-result-object v0
 
-    if-nez v2, :cond_2
+    check-cast v0, Ljava/lang/Integer;
 
-    if-eqz v3, :cond_1
+    if-nez v3, :cond_2
+
+    if-eqz v0, :cond_1
 
     goto :goto_0
 
     :cond_1
     const-string v0, "Activity started without resolution"
 
-    invoke-static {v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
@@ -124,12 +126,15 @@
     :goto_0
     const/4 v4, 0x1
 
-    if-eqz v2, :cond_5
+    if-eqz v3, :cond_5
 
     :try_start_0
-    invoke-virtual {v2}, Landroid/app/PendingIntent;->getIntentSender()Landroid/content/IntentSender;
+    invoke-virtual {v3}, Landroid/app/PendingIntent;->getIntentSender()Landroid/content/IntentSender;
 
     move-result-object v6
+    :try_end_0
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Landroid/content/IntentSender$SendIntentException; {:try_start_0 .. :try_end_0} :catch_2
 
     const/4 v10, 0x0
 
@@ -143,130 +148,153 @@
 
     move-object v5, p0
 
+    :try_start_1
     invoke-virtual/range {v5 .. v11}, Landroid/app/Activity;->startIntentSenderForResult(Landroid/content/IntentSender;ILandroid/content/Intent;III)V
 
-    iput v4, p0, Lcom/google/android/gms/common/api/GoogleApiActivity;->zaa:I
-    :try_end_0
-    .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Landroid/content/IntentSender$SendIntentException; {:try_start_0 .. :try_end_0} :catch_0
+    iput v4, v5, Lcom/google/android/gms/common/api/GoogleApiActivity;->zaa:I
+    :try_end_1
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Landroid/content/IntentSender$SendIntentException; {:try_start_1 .. :try_end_1} :catch_0
 
     return-void
 
     :catch_0
     move-exception v0
 
-    goto :goto_1
+    :goto_1
+    move-object p0, v0
+
+    goto :goto_3
 
     :catch_1
-    move-exception v3
+    move-exception v0
 
-    goto :goto_2
+    :goto_2
+    move-object p0, v0
 
-    :goto_1
-    const-string v2, "Failed to launch pendingIntent"
+    goto :goto_4
 
-    invoke-static {v1, v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    :catch_2
+    move-exception v0
 
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    move-object v5, p0
+
+    goto :goto_1
+
+    :goto_3
+    const-string v0, "Failed to launch pendingIntent"
+
+    invoke-static {v2, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    invoke-virtual {v5}, Landroid/app/Activity;->finish()V
 
     return-void
 
-    :goto_2
-    const-string v5, "notify_manager"
+    :catch_3
+    move-exception v0
 
-    invoke-virtual {v0, v5, v4}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;Z)Z
+    move-object v5, p0
+
+    goto :goto_2
+
+    :goto_4
+    const-string v0, "notify_manager"
+
+    invoke-virtual {v1, v0, v4}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
-    invoke-static {p0}, Lcom/google/android/gms/common/api/internal/GoogleApiManager;->zak(Landroid/content/Context;)Lcom/google/android/gms/common/api/internal/GoogleApiManager;
+    invoke-static {v5}, Lcom/google/android/gms/common/api/internal/GoogleApiManager;->zak(Landroid/content/Context;)Lcom/google/android/gms/common/api/internal/GoogleApiManager;
 
-    move-result-object v0
+    move-result-object p0
 
-    new-instance v1, Lcom/google/android/gms/common/ConnectionResult;
+    new-instance v0, Lcom/google/android/gms/common/ConnectionResult;
 
-    const/16 v2, 0x16
+    const/16 v1, 0x16
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    invoke-direct {v1, v2, v3}, Lcom/google/android/gms/common/ConnectionResult;-><init>(ILandroid/app/PendingIntent;)V
+    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/common/ConnectionResult;-><init>(ILandroid/app/PendingIntent;)V
 
-    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    invoke-virtual {v5}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
-    move-result-object v2
+    move-result-object v1
 
-    const-string v3, "failing_client_id"
+    const-string v2, "failing_client_id"
 
-    const/4 v5, -0x1
+    const/4 v3, -0x1
 
-    invoke-virtual {v2, v3, v5}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    move-result v2
+    move-result v1
 
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/common/api/internal/GoogleApiManager;->zax(Lcom/google/android/gms/common/ConnectionResult;I)V
+    invoke-virtual {p0, v0, v1}, Lcom/google/android/gms/common/api/internal/GoogleApiManager;->zax(Lcom/google/android/gms/common/ConnectionResult;I)V
 
-    goto :goto_3
+    goto :goto_5
 
     :cond_3
-    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v2, "Activity not found while launching "
+    const-string v1, "Activity not found while launching "
 
-    const-string v5, "."
+    const-string v3, "."
 
-    invoke-static {v2, v0, v5}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    sget-object v2, Landroid/os/Build;->FINGERPRINT:Ljava/lang/String;
+    sget-object v1, Landroid/os/Build;->FINGERPRINT:Ljava/lang/String;
 
-    const-string v5, "generic"
+    const-string v3, "generic"
 
-    invoke-virtual {v2, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
-    move-result v2
+    move-result v1
 
-    if-eqz v2, :cond_4
+    if-eqz v1, :cond_4
 
-    const-string v2, " This may occur when resolving Google Play services connection issues on emulators with Google APIs but not Google Play Store."
+    const-string v1, " This may occur when resolving Google Play services connection issues on emulators with Google APIs but not Google Play Store."
 
-    invoke-virtual {v0, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     :cond_4
-    invoke-static {v1, v0, v3}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v2, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_3
-    iput v4, p0, Lcom/google/android/gms/common/api/GoogleApiActivity;->zaa:I
+    :goto_5
+    iput v4, v5, Lcom/google/android/gms/common/api/GoogleApiActivity;->zaa:I
 
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    invoke-virtual {v5}, Landroid/app/Activity;->finish()V
 
     return-void
 
     :cond_5
-    invoke-static {v3}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    move-object v5, p0
 
-    move-result-object v0
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    check-cast v0, Ljava/lang/Integer;
+    move-result-object p0
 
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+    check-cast p0, Ljava/lang/Integer;
 
-    move-result v0
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
 
     invoke-static {}, Lcom/google/android/gms/common/GoogleApiAvailability;->getInstance()Lcom/google/android/gms/common/GoogleApiAvailability;
 
-    move-result-object v1
+    move-result-object v0
 
-    const/4 v2, 0x2
+    const/4 v1, 0x2
 
-    invoke-virtual {v1, p0, v0, v2, p0}, Lcom/google/android/gms/common/GoogleApiAvailability;->showErrorDialogFragment(Landroid/app/Activity;IILandroid/content/DialogInterface$OnCancelListener;)Z
+    invoke-virtual {v0, v5, p0, v1, v5}, Lcom/google/android/gms/common/GoogleApiAvailability;->showErrorDialogFragment(Landroid/app/Activity;IILandroid/content/DialogInterface$OnCancelListener;)Z
 
-    iput v4, p0, Lcom/google/android/gms/common/api/GoogleApiActivity;->zaa:I
+    iput v4, v5, Lcom/google/android/gms/common/api/GoogleApiActivity;->zaa:I
 
     return-void
 .end method
@@ -389,7 +417,7 @@
 
     if-eqz p1, :cond_0
 
-    const-string/jumbo v0, "resolution"
+    const-string v0, "resolution"
 
     invoke-virtual {p1, v0}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
 
@@ -417,7 +445,7 @@
         .end annotation
     .end param
 
-    const-string/jumbo v0, "resolution"
+    const-string v0, "resolution"
 
     iget v1, p0, Lcom/google/android/gms/common/api/GoogleApiActivity;->zaa:I
 

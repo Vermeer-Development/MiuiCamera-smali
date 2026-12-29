@@ -23,7 +23,7 @@
         "executor",
         "<init>",
         "(Landroid/content/Context;Ljava/lang/String;Landroid/content/Intent;Landroidx/room/InvalidationTracker;Ljava/util/concurrent/Executor;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "stop",
         "()V",
         "Ljava/lang/String;",
@@ -177,19 +177,19 @@
 
     iput-object p2, p0, Landroidx/room/MultiInstanceInvalidationClient;->serviceConnection:Landroid/content/ServiceConnection;
 
-    new-instance v0, LA/C2;
+    new-instance v0, LC3/u2;
 
-    const/16 v1, 0xf
+    const/4 v1, 0x7
 
-    invoke-direct {v0, p0, v1}, LA/C2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationClient;->setUpRunnable:Ljava/lang/Runnable;
 
-    new-instance v0, LA/q0;
+    new-instance v0, LC/s1;
 
-    const/16 v1, 0xb
+    const/16 v1, 0x8
 
-    invoke-direct {v0, p0, v1}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationClient;->removeObserverRunnable:Ljava/lang/Runnable;
 
@@ -288,7 +288,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -300,7 +300,6 @@
     invoke-static {v0, v1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -356,7 +355,7 @@
     return-object p0
 
     :cond_0
-    const-string p0, "observer"
+    const-string/jumbo p0, "observer"
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 

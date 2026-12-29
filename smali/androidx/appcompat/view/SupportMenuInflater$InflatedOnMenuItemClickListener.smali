@@ -83,7 +83,7 @@
 
     const-string v2, " in class "
 
-    invoke-static {v1, p2, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p2, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -140,11 +140,6 @@
 
     return p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/view/SupportMenuInflater$InflatedOnMenuItemClickListener;->mMethod:Ljava/lang/reflect/Method;
 
@@ -162,7 +157,9 @@
 
     return p0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V

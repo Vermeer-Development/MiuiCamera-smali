@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+<FrameLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <com.xiaomi.camera.mode.doc.ui.widgets.PrivacyWatermarkView android:id="@id/privacy_watermark_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <com.xiaomi.camera.mode.doc.ui.widgets.IDCardView android:orientation="horizontal" android:id="@id/id_card_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <TextView android:textSize="@dimen/c1t" android:textColor="@color/white" android:id="@id/hint" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/c1s" android:text="@string/fud" android:textAlignment="center" />
-    <include android:id="@id/eqa" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/eqa" />
+    <FrameLayout android:id="@id/gallery_content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/byg">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/list_item_recycler" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layoutDirection="ltr" />
+        <TextView android:textSize="@dimen/byn" android:textColor="@color/gallery2_text_color" android:layout_gravity="center_horizontal" android:id="@id/gallery2_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/byl" android:text="@string/ftr" android:drawableTop="@drawable/gallery2_empty" />
+    </FrameLayout>
+    <micamx.compat.ui.widget.bar.MixBar android:textSize="@dimen/byf" android:textColor="@color/white" android:id="@id/action_bar" android:layout_marginTop="@dimen/byd" android:layout_marginHorizontal="@dimen/bye" style="@style/i15" />
 </FrameLayout>

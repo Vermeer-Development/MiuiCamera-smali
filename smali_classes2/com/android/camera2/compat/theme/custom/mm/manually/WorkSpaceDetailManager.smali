@@ -49,7 +49,7 @@
 
     const-string p1, "fillDetail selectedItem is null. currentMode is "
 
-    invoke-static {p0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -68,7 +68,7 @@
 
     const-string p1, "fillDetail list is null. currentMode is "
 
-    invoke-static {p0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -91,7 +91,7 @@
 
     if-eq p0, v1, :cond_2
 
-    goto :goto_0
+    return-void
 
     :cond_2
     new-instance p0, Lcom/xiaomi/mimoji/common/widget/baseview/BaseNoScrollGridLayoutManager;
@@ -134,7 +134,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     new-instance p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;
@@ -177,6 +177,5 @@
 
     invoke-virtual {p2, p0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    :goto_0
     return-void
 .end method

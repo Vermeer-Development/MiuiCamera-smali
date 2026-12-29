@@ -17,15 +17,17 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 10
+    .locals 9
 
-    new-instance v7, Lr3/b;
+    new-instance v7, LOb/c;
 
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x1
+
+    invoke-direct {v7, v0}, LOb/c;-><init>(I)V
 
     sput-object v7, Lcom/android/camera/log/FileLogger;->sThreadFactory:Ljava/util/concurrent/ThreadFactory;
 
-    new-instance v9, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v5, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -33,7 +35,7 @@
 
     invoke-direct {v6}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>()V
 
-    new-instance v8, Lr3/c;
+    new-instance v8, Lt3/c;
 
     invoke-direct {v8}, Ljava/lang/Object;-><init>()V
 
@@ -43,11 +45,9 @@
 
     const-wide/16 v3, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;Ljava/util/concurrent/RejectedExecutionHandler;)V
 
-    sput-object v9, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
+    sput-object v0, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -108,6 +108,45 @@
 .end method
 
 .method public static c(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 3
+
+    .line 2
+    invoke-static {p1}, Lcom/android/camera/log/FileLogger;->isIllegal(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    .line 3
+    :cond_0
+    invoke-static {}, Landroid/os/Process;->myTid()I
+
+    move-result v0
+
+    .line 4
+    sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
+
+    new-instance v2, Lt0/a;
+
+    invoke-direct {v2, p0, v0, p1}, Lt0/a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public static synthetic d(Ljava/lang/Runnable;Ljava/util/concurrent/ThreadPoolExecutor;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lcom/android/camera/log/FileLogger;->lambda$static$1(Ljava/lang/Runnable;Ljava/util/concurrent/ThreadPoolExecutor;)V
+
+    return-void
+.end method
+
+.method public static d(Ljava/lang/String;Ljava/lang/String;)V
     .locals 4
 
     .line 2
@@ -128,50 +167,11 @@
     .line 4
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Landroidx/activity/h;
+    new-instance v2, LFb/g;
 
-    const/4 v3, 0x2
+    const/4 v3, 0x1
 
-    invoke-direct {v2, p0, v0, p1, v3}, Landroidx/activity/h;-><init>(Ljava/lang/Object;ILjava/io/Serializable;I)V
-
-    invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
-    return-void
-.end method
-
-.method public static synthetic d(Ljava/lang/Runnable;Ljava/util/concurrent/ThreadPoolExecutor;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Lcom/android/camera/log/FileLogger;->lambda$static$1(Ljava/lang/Runnable;Ljava/util/concurrent/ThreadPoolExecutor;)V
-
-    return-void
-.end method
-
-.method public static d(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 3
-
-    .line 2
-    invoke-static {p1}, Lcom/android/camera/log/FileLogger;->isIllegal(Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    return-void
-
-    .line 3
-    :cond_0
-    invoke-static {}, Landroid/os/Process;->myTid()I
-
-    move-result v0
-
-    .line 4
-    sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
-
-    new-instance v2, Lr3/d;
-
-    invoke-direct {v2, p0, v0, p1}, Lr3/d;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v2, p0, p1, v0, v3}, LFb/g;-><init>(Ljava/lang/Object;Ljava/lang/String;II)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -188,7 +188,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 8
     :cond_0
@@ -203,6 +203,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     .line 10
@@ -214,9 +215,9 @@
     .line 11
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lr3/f;
+    new-instance v2, Lt3/e;
 
-    invoke-direct {v2, p0, v0, p1, p2}, Lr3/f;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v2, p0, v0, p1, p2}, Lt3/e;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -249,7 +250,7 @@
 .end method
 
 .method public static e(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 4
+    .locals 3
 
     .line 2
     invoke-static {p1}, Lcom/android/camera/log/FileLogger;->isIllegal(Ljava/lang/String;)Z
@@ -269,11 +270,9 @@
     .line 4
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lqe/n;
+    new-instance v2, Lcom/xiaomi/continuity/channel/e;
 
-    const/4 v3, 0x1
-
-    invoke-direct {v2, p0, v0, v3, p1}, Lqe/n;-><init>(Ljava/lang/Object;IILjava/lang/Object;)V
+    invoke-direct {v2, p0, v0, p1}, Lcom/xiaomi/continuity/channel/e;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -290,7 +289,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 8
     :cond_0
@@ -305,6 +304,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     .line 10
@@ -316,9 +316,9 @@
     .line 11
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lr3/e;
+    new-instance v2, Lt3/d;
 
-    invoke-direct {v2, p0, v0, p1, p2}, Lr3/e;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v2, p0, v0, p1, p2}, Lt3/d;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -412,9 +412,9 @@
     .line 4
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lcom/google/android/exoplayer2/drm/f;
+    new-instance v2, Lt3/a;
 
-    invoke-direct {v2, p0, v0, p1}, Lcom/google/android/exoplayer2/drm/f;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v2, p0, v0, p1}, Lt3/a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -431,7 +431,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 6
     :cond_0
@@ -446,6 +446,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     .line 8
@@ -457,9 +458,9 @@
     .line 9
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lr3/a;
+    new-instance v2, Lt3/b;
 
-    invoke-direct {v2, p0, v0, p1, p2}, Lr3/a;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v2, p0, v0, p1, p2}, Lt3/b;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -469,24 +470,24 @@
 .method public static init(Landroid/content/Context;)V
     .locals 2
 
-    sget-object v0, Lhj/b;->a:Lhj/b;
+    sget-object v0, Llj/b;->a:Llj/b;
 
     if-nez v0, :cond_1
 
-    const-class v0, Lhj/b;
+    const-class v0, Llj/b;
 
     monitor-enter v0
 
     :try_start_0
-    sget-object v1, Lhj/b;->a:Lhj/b;
+    sget-object v1, Llj/b;->a:Llj/b;
 
     if-nez v1, :cond_0
 
-    new-instance v1, Lhj/b;
+    new-instance v1, Llj/b;
 
-    invoke-direct {v1, p0}, Lhj/b;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p0}, Llj/b;-><init>(Landroid/content/Context;)V
 
-    sput-object v1, Lhj/b;->a:Lhj/b;
+    sput-object v1, Llj/b;->a:Llj/b;
 
     goto :goto_0
 
@@ -510,7 +511,7 @@
 
     :cond_1
     :goto_2
-    sget-object p0, Lhj/b;->b:Lmiuix/util/Log$Facade;
+    sget-object p0, Llj/b;->b:Lmiuix/util/Log$Facade;
 
     sput-object p0, Lcom/android/camera/log/FileLogger;->mLogger:Lmiuix/util/Log$Facade;
 
@@ -536,13 +537,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -567,13 +567,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -592,13 +591,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -610,10 +608,10 @@
     return-void
 .end method
 
-.method public static synthetic k(Ljava/lang/String;ILjava/lang/Throwable;)V
+.method public static synthetic k(ILjava/lang/String;Ljava/lang/Throwable;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera/log/FileLogger;->lambda$w$11(Ljava/lang/String;ILjava/lang/Throwable;)V
+    invoke-static {p1, p0, p2}, Lcom/android/camera/log/FileLogger;->lambda$w$11(Ljava/lang/String;ILjava/lang/Throwable;)V
 
     return-void
 .end method
@@ -635,11 +633,11 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->a:Lhi/a;
+    sget-object p1, Lli/a;->a:Lli/a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -653,11 +651,11 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->b:Lhi/a;
+    sget-object p1, Lli/a;->b:Lli/a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -671,9 +669,9 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->b:Lhi/a;
+    sget-object p1, Lli/a;->b:Lli/a;
 
-    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -687,11 +685,11 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->d:Lhi/a;
+    sget-object p1, Lli/a;->d:Lli/a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -705,9 +703,9 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->d:Lhi/a;
+    sget-object p1, Lli/a;->d:Lli/a;
 
-    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -721,11 +719,11 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->b:Lhi/a;
+    sget-object p1, Lli/a;->b:Lli/a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -739,9 +737,9 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->b:Lhi/a;
+    sget-object p1, Lli/a;->b:Lli/a;
 
-    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -797,11 +795,11 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->b:Lhi/a;
+    sget-object p1, Lli/a;->b:Lli/a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -815,9 +813,9 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->b:Lhi/a;
+    sget-object p1, Lli/a;->b:Lli/a;
 
-    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -831,9 +829,9 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->c:Lhi/a;
+    sget-object p1, Lli/a;->c:Lli/a;
 
-    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, p3}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -847,11 +845,11 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->c:Lhi/a;
+    sget-object p1, Lli/a;->c:Lli/a;
 
     const-string v1, ""
 
-    invoke-virtual {v0, p1, p0, v1, p2}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, v1, p2}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -865,11 +863,11 @@
 
     move-result-object p0
 
-    sget-object p1, Lhi/a;->c:Lhi/a;
+    sget-object p1, Lli/a;->c:Lli/a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p1, p0, p2, v1}, Lmiuix/util/Log$Facade;->a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -890,32 +888,31 @@
 
     invoke-static {p1, p2}, Lcom/android/camera/log/FileLogger;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_0
     invoke-static {p1, p2}, Lcom/android/camera/log/FileLogger;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     invoke-static {p1, p2}, Lcom/android/camera/log/FileLogger;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     invoke-static {p1, p2}, Lcom/android/camera/log/FileLogger;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
     invoke-static {p1, p2}, Lcom/android/camera/log/FileLogger;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_4
     invoke-static {p1, p2}, Lcom/android/camera/log/FileLogger;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 
     :pswitch_data_0
@@ -966,11 +963,11 @@
     .line 3
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, LW1/g;
+    new-instance v2, LY1/h;
 
     const/4 v3, 0x1
 
-    invoke-direct {v2, p0, v0, v3, p1}, LW1/g;-><init>(Ljava/lang/Object;IILjava/lang/Object;)V
+    invoke-direct {v2, p0, v0, p1, v3}, LY1/h;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -998,9 +995,9 @@
     .line 6
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lr3/h;
+    new-instance v2, Lt3/g;
 
-    invoke-direct {v2, p0, v0, p1, p2}, Lr3/h;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v2, p0, v0, p1, p2}, Lt3/g;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -1028,9 +1025,9 @@
     .line 3
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, LDb/i;
+    new-instance v2, Lcom/xiaomi/idm/api/d;
 
-    invoke-direct {v2, p0, v0, p1}, LDb/i;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v2, p0, v0, p1}, Lcom/xiaomi/idm/api/d;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -1047,7 +1044,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 7
     :cond_0
@@ -1062,6 +1059,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     .line 9
@@ -1073,9 +1071,9 @@
     .line 10
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lr3/g;
+    new-instance v2, Lt3/f;
 
-    invoke-direct {v2, p0, v0, p1, p2}, Lr3/g;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v2, p0, v0, p1, p2}, Lt3/f;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -1097,7 +1095,7 @@
 .end method
 
 .method public static w(Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 4
+    .locals 3
 
     .line 11
     invoke-static {p1}, Lcom/android/camera/log/FileLogger;->isIllegal(Ljava/lang/Throwable;)Z
@@ -1117,11 +1115,9 @@
     .line 13
     sget-object v1, Lcom/android/camera/log/FileLogger;->mExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lm3/m;
+    new-instance v2, LFb/i;
 
-    const/4 v3, 0x1
-
-    invoke-direct {v2, p0, v0, v3, p1}, Lm3/m;-><init>(Ljava/lang/Object;IILjava/lang/Object;)V
+    invoke-direct {v2, p0, v0, p1}, LFb/i;-><init>(Ljava/lang/String;ILjava/lang/Throwable;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

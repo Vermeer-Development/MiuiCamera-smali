@@ -20,7 +20,7 @@
 .method public getExtraTopBarItemOffsets(Landroid/content/Context;)Landroid/graphics/Rect;
     .locals 5
 
-    sget-boolean p0, Ls0/e;->n:Z
+    sget-boolean p0, Lu0/d;->n:Z
 
     const/4 v0, 0x0
 
@@ -28,7 +28,7 @@
 
     const/4 p0, 0x4
 
-    invoke-static {p0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -37,14 +37,14 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p0
 
     iget p0, p0, Landroid/graphics/Rect;->left:I
 
     :goto_0
-    invoke-static {}, Lr5/c;->i()I
+    invoke-static {}, Lt5/c;->i()I
 
     move-result v1
 
@@ -72,9 +72,9 @@
 
     sub-int/2addr p0, v2
 
-    sget v2, Ls0/e;->g:I
+    sget v2, Lu0/d;->g:I
 
-    invoke-static {p1}, Ls0/b;->F(Landroid/content/Context;)I
+    invoke-static {p1}, Lu0/b;->F(Landroid/content/Context;)I
 
     move-result v4
 

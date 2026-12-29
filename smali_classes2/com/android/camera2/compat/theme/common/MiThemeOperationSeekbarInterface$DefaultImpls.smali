@@ -61,7 +61,7 @@
     return p0
 .end method
 
-.method public static setSeekbarButtonBackground(Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;Lcom/android/camera/ui/ColorImageView;Ls5/a;)V
+.method public static setSeekbarButtonBackground(Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;Lcom/android/camera/ui/ColorImageView;Lu5/a;)V
     .locals 1
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
@@ -74,7 +74,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->access$setSeekbarButtonBackground$jd(Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;Lcom/android/camera/ui/ColorImageView;Ls5/a;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->access$setSeekbarButtonBackground$jd(Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;Lcom/android/camera/ui/ColorImageView;Lu5/a;)V
 
     return-void
 .end method

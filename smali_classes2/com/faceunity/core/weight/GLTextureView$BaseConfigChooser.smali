@@ -98,7 +98,7 @@
     const/4 v6, 0x1
 
     .line 2
-    new-array v0, v6, [Landroid/opengl/EGLConfig;
+    new-array v4, v6, [Landroid/opengl/EGLConfig;
 
     .line 3
     iget-object v2, p0, Lcom/faceunity/core/weight/GLTextureView$BaseConfigChooser;->mConfigSpec:[I
@@ -111,16 +111,14 @@
 
     move-object v1, p1
 
-    move-object v4, v0
-
     invoke-static/range {v1 .. v8}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_1
+    if-eqz p1, :cond_1
 
     .line 4
-    invoke-virtual {p0, p1, v0}, Lcom/faceunity/core/weight/GLTextureView$BaseConfigChooser;->chooseConfig(Landroid/opengl/EGLDisplay;[Landroid/opengl/EGLConfig;)Landroid/opengl/EGLConfig;
+    invoke-virtual {p0, v1, v4}, Lcom/faceunity/core/weight/GLTextureView$BaseConfigChooser;->chooseConfig(Landroid/opengl/EGLDisplay;[Landroid/opengl/EGLConfig;)Landroid/opengl/EGLConfig;
 
     move-result-object p0
 

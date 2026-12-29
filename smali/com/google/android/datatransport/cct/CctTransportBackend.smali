@@ -624,12 +624,11 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -889,7 +888,7 @@
 
     move-result-object v5
 
-    const-string v6, "os-uild"
+    const-string/jumbo v6, "os-uild"
 
     invoke-virtual {v2, v6}, Lcom/google/android/datatransport/runtime/EventInternal;->get(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1312,7 +1311,7 @@
 .method private static getTelephonyManager(Landroid/content/Context;)Landroid/telephony/TelephonyManager;
     .locals 1
 
-    const-string v0, "phone"
+    const-string/jumbo v0, "phone"
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
@@ -1425,7 +1424,7 @@
 
     const-string v2, "Invalid url: "
 
-    invoke-static {v2, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1489,7 +1488,7 @@
 
     move-result-object p1
 
-    const-string v1, "os-uild"
+    const-string/jumbo v1, "os-uild"
 
     sget-object v2, Landroid/os/Build;->ID:Ljava/lang/String;
 
@@ -1705,11 +1704,6 @@
 
     return-object p0
 
-    :catch_1
-    move-exception p0
-
-    goto :goto_2
-
     :cond_2
     const/16 p0, 0x1f4
 
@@ -1749,7 +1743,9 @@
 
     return-object p0
 
-    :goto_2
+    :catch_1
+    move-exception p0
+
     const-string p1, "CctTransportBackend"
 
     const-string v0, "Could not make request to the backend"

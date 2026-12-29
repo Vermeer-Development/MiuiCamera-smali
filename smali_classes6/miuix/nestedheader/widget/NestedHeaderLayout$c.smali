@@ -57,7 +57,7 @@
 
     iget-object p0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout$c;->b:Lmiuix/nestedheader/widget/NestedHeaderLayout;
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->H0:Ljava/lang/String;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->G0:Ljava/lang/String;
 
     invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

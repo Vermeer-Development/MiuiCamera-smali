@@ -48,7 +48,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;->Oi(Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;Z)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;->Pi(Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;Z)V
 
     return-void
 .end method

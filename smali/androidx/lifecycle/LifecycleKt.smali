@@ -14,10 +14,10 @@
         "getCoroutineScope",
         "(Landroidx/lifecycle/Lifecycle;)Landroidx/lifecycle/LifecycleCoroutineScope;",
         "coroutineScope",
-        "LVg/e;",
+        "LYg/f;",
         "Landroidx/lifecycle/Lifecycle$Event;",
         "getEventFlow",
-        "(Landroidx/lifecycle/Lifecycle;)LVg/e;",
+        "(Landroidx/lifecycle/Lifecycle;)LYg/f;",
         "eventFlow",
         "lifecycle-common"
     }
@@ -57,23 +57,23 @@
     :cond_0
     new-instance v0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;
 
-    invoke-static {}, LF0/j;->b()LSg/D0;
+    invoke-static {}, Lpc/e;->a()LVg/B0;
 
     move-result-object v1
 
-    sget-object v2, LSg/V;->a:LZg/c;
+    sget-object v2, LVg/T;->a:Ldh/c;
 
-    sget-object v2, LXg/o;->a:LTg/f;
+    sget-object v2, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v2}, LTg/f;->k()LTg/f;
+    invoke-virtual {v2}, LWg/f;->h()LWg/f;
 
     move-result-object v2
 
-    invoke-static {v1, v2}, Lof/h$a$a;->d(Lof/h$a;Lof/h;)Lof/h;
+    invoke-static {v1, v2}, Lrf/g$a$a;->d(Lrf/g$a;Lrf/g;)Lrf/g;
 
     move-result-object v1
 
-    invoke-direct {v0, p0, v1}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;-><init>(Landroidx/lifecycle/Lifecycle;Lof/h;)V
+    invoke-direct {v0, p0, v1}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;-><init>(Landroidx/lifecycle/Lifecycle;Lrf/g;)V
 
     invoke-virtual {p0}, Landroidx/lifecycle/Lifecycle;->getInternalScopeRef()Ljava/util/concurrent/atomic/AtomicReference;
 
@@ -102,14 +102,14 @@
     goto :goto_0
 .end method
 
-.method public static final getEventFlow(Landroidx/lifecycle/Lifecycle;)LVg/e;
+.method public static final getEventFlow(Landroidx/lifecycle/Lifecycle;)LYg/f;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/Lifecycle;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/lifecycle/Lifecycle$Event;",
             ">;"
         }
@@ -123,21 +123,21 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Landroidx/lifecycle/LifecycleKt$eventFlow$1;-><init>(Landroidx/lifecycle/Lifecycle;Lof/e;)V
+    invoke-direct {v0, p0, v1}, Landroidx/lifecycle/LifecycleKt$eventFlow$1;-><init>(Landroidx/lifecycle/Lifecycle;Lrf/e;)V
 
-    invoke-static {v0}, LHh/c;->d(Lzf/p;)LVg/b;
+    invoke-static {v0}, LC3/Y1;->f(LCf/p;)LYg/b;
 
     move-result-object p0
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
-    invoke-static {p0, v0}, LHh/c;->m(LVg/e;LSg/B;)LVg/e;
+    invoke-static {p0, v0}, LC3/Y1;->q(LYg/f;LVg/B;)LYg/f;
 
     move-result-object p0
 

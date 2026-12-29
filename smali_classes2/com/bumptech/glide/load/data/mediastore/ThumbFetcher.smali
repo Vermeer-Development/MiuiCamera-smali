@@ -165,7 +165,7 @@
 
     invoke-direct {v1, v0, p0}, Lcom/bumptech/glide/load/data/ExifOrientationStream;-><init>(Ljava/io/InputStream;I)V
 
-    move-object v0, v1
+    return-object v1
 
     :cond_1
     return-object v0

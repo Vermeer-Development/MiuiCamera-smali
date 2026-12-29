@@ -138,7 +138,7 @@
     :cond_3
     sget-object v5, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzis;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzel;
 
-    sget-object v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzit;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzel;
+    sget-object v12, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzit;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzel;
 
     const-string/jumbo v13, "zzn"
 
@@ -164,7 +164,7 @@
 
     const-string/jumbo v11, "zzm"
 
-    move-object v12, v14
+    move-object v14, v12
 
     filled-new-array/range {v1 .. v15}, [Ljava/lang/Object;
 

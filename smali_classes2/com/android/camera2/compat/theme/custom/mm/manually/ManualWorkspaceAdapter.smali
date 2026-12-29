@@ -100,7 +100,7 @@
 
     move-result-object v1
 
-    invoke-static {p0, v1}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p0, v1}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -114,7 +114,7 @@
 
     move-result-object v1
 
-    invoke-static {p1, v1}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p1, v1}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     iget-object v1, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mValueName:Ljava/lang/String;
 

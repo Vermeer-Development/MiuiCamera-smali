@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public Q:LLa/i;
+.field public Q:LE5/b;
 
 
 # direct methods
@@ -22,7 +22,7 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -32,14 +32,14 @@
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 4
 
     const-string v0, "category_smart_guide"
 
     const/4 v1, -0x1
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
     move-result-object v0
 
@@ -47,24 +47,24 @@
 
     invoke-virtual {v1, v0}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
 
-    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
-    invoke-static {v1}, Lw2/a;->a(Lu2/f;)Ljava/util/ArrayList;
+    invoke-static {v1}, Ly2/a;->a(Lw2/e;)Ljava/util/ArrayList;
 
     move-result-object v1
 
-    new-instance v2, Lb0/Z0;
+    new-instance v2, LC3/t;
 
-    const/4 v3, 0x4
+    const/4 v3, 0x1
 
-    invoke-direct {v2, v3, p0, v0}, Lb0/Z0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, p0, v0, v3}, LC3/t;-><init>(Ljava/lang/Object;Ljava/lang/Comparable;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method public final gh()V
+.method public final oh()V
     .locals 0
 
     return-void
@@ -169,15 +169,15 @@
     goto/16 :goto_1
 
     :pswitch_0
-    new-instance v1, LUb/h;
+    new-instance v1, LWb/h;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     const-string v2, "key_common"
 
-    iput-object v2, v1, LUb/h;->a:Ljava/lang/String;
+    iput-object v2, v1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v2, LUb/f;
+    new-instance v2, LWb/f;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
@@ -185,27 +185,27 @@
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v3, Ljava/util/LinkedHashMap;
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v3, Ljava/util/LinkedHashMap;
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v2, v1, LUb/h;->b:LUb/f;
+    iput-object v2, v1, LWb/h;->b:LWb/f;
 
     const-string v2, "attr_feature_name"
 
     const-string v3, "attr_ocr"
 
-    invoke-virtual {v1, v3, v2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v1, v3, v2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-static {}, Lcom/android/camera/data/data/s;->S()Z
 
@@ -217,7 +217,7 @@
 
     const-string v3, "attr_value"
 
-    invoke-virtual {v1, v2, v3}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v1, v2, v3}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v2, "attr_trigger_mode"
 
@@ -225,9 +225,9 @@
 
     const-string v4, "attr_menu_place"
 
-    const-string/jumbo v5, "setting"
+    const-string v5, "setting"
 
-    invoke-static {v1, v2, v3, v4, v5}, LA3/E2;->g(LUb/h;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2, v3, v4, v5}, LA2/l;->o(LWb/h;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_1
 
@@ -240,11 +240,11 @@
 
     if-eqz v2, :cond_3
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v2}, LG7/b;->G0()Z
+    invoke-virtual {v2}, LI7/c;->F0()Z
 
     move-result v2
 
@@ -254,7 +254,7 @@
 
     move-result-object v2
 
-    const v4, 0x7f140e02
+    const v4, 0x7f140f11
 
     invoke-virtual {v2, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -262,7 +262,7 @@
 
     const-string v4, "pref_camera_image_format_key"
 
-    invoke-virtual {p0, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->sh(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Th(Ljava/lang/Object;Ljava/lang/String;)V
 
     :cond_3
     invoke-virtual {v1, p2}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
@@ -271,9 +271,9 @@
 
     if-eqz v1, :cond_4
 
-    sget-object v1, Lx9/H;->a:Lx9/H;
+    sget-object v1, Ly9/I;->m:Ly9/I;
 
-    invoke-static {v3}, Lx9/H;->b(Z)V
+    invoke-virtual {v1, v3}, Ly9/H;->b(Z)V
 
     goto :goto_1
 
@@ -286,11 +286,11 @@
 
     if-eqz v1, :cond_4
 
-    iget-object v1, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LLa/i;
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LE5/b;
 
     if-eqz v1, :cond_4
 
-    invoke-virtual {v1}, LLa/i;->c()V
+    invoke-virtual {v1}, LE5/b;->a()V
 
     :cond_4
     :goto_1
@@ -298,11 +298,9 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p2, p1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->sh(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, p2, p1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Th(Ljava/lang/Object;Ljava/lang/String;)V
 
     return v0
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -362,11 +360,11 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LLa/i;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LE5/b;
 
     if-nez v0, :cond_1
 
-    new-instance v0, LLa/i;
+    new-instance v0, LE5/b;
 
     iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
@@ -378,14 +376,14 @@
 
     check-cast v2, Landroidx/preference/CheckBoxPreference;
 
-    invoke-direct {v0, v2}, LLa/i;-><init>(Landroidx/preference/CheckBoxPreference;)V
+    invoke-direct {v0, v2}, LE5/b;-><init>(Landroidx/preference/CheckBoxPreference;)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LLa/i;
+    iput-object v0, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LE5/b;
 
     :cond_1
-    iget-object p0, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LLa/i;
+    iget-object p0, p0, Lcom/android/camera/fragment/settings/capture/SmartGuideFragment;->Q:LE5/b;
 
-    iget-object p0, p0, LLa/i;->a:Ljava/lang/Object;
+    iget-object p0, p0, LE5/b;->a:Ljava/lang/Object;
 
     check-cast p0, Landroidx/preference/CheckBoxPreference;
 
@@ -399,36 +397,70 @@
 
     const-string v2, "com.xiaomi.scanner"
 
-    invoke-static {v0, v2}, LHh/c;->r(Landroid/content/Context;Ljava/lang/String;)Z
+    invoke-static {v0, v2}, LBf/a;->p(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_4
 
-    sget-boolean v0, LG7/c;->m:Z
+    sget-boolean v0, LI7/d;->m:Z
+
+    if-eqz v0, :cond_3
+
+    sget-object v0, Lv6/g;->a:Lv6/g;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, Lv6/g;->b:[LJf/k;
+
+    aget-object v0, v0, v1
+
+    sget-object v2, Lv6/g;->c:Lnc/a;
+
+    invoke-virtual {v2, v0}, Lnc/a;->a(LJf/k;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/os/UserManager;
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, Lt6/g;->c()Z
+    invoke-virtual {v0}, Landroid/os/UserManager;->isManagedProfile()Z
 
     move-result v0
-
-    if-eqz v0, :cond_2
 
     goto :goto_1
 
     :cond_2
-    invoke-virtual {p0, v1}, Landroidx/preference/TwoStatePreference;->setChecked(Z)V
+    move v0, v1
+
+    :goto_1
+    if-eqz v0, :cond_3
+
+    goto :goto_2
 
     :cond_3
-    :goto_1
+    move v0, v1
+
+    goto :goto_3
+
+    :cond_4
+    :goto_2
+    const/4 v0, 0x1
+
+    :goto_3
+    if-nez v0, :cond_5
+
+    invoke-virtual {p0, v1}, Landroidx/preference/TwoStatePreference;->setChecked(Z)V
+
+    :cond_5
     return-void
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140b56
+    const p0, 0x7f140c30
 
     return p0
 .end method

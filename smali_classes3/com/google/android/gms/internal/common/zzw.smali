@@ -50,8 +50,6 @@
 # virtual methods
 .method public final bridge synthetic zza()Ljava/lang/Object;
     .locals 5
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     iget v0, p0, Lcom/google/android/gms/internal/common/zzw;->zze:I
 
@@ -176,14 +174,13 @@
 
     move-result-object p0
 
-    goto :goto_3
+    return-object p0
 
     :cond_8
     invoke-virtual {p0}, Lcom/google/android/gms/internal/common/zzj;->zzb()Ljava/lang/Object;
 
     const/4 p0, 0x0
 
-    :goto_3
     return-object p0
 .end method
 

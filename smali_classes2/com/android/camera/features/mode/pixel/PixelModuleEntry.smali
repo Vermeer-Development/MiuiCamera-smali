@@ -28,67 +28,67 @@
     return-object p0
 .end method
 
-.method public getModeItem()Lo2/a;
+.method public getModeItem()Lq2/a;
     .locals 4
 
-    const v0, 0x7f080c9e
+    const v0, 0x7f080ca2
 
-    const v1, 0x7f080c9d
+    const v1, 0x7f080ca1
 
-    const v2, 0x7f080559
+    const v2, 0x7f08055a
 
-    const v3, 0x7f080c9f
+    const v3, 0x7f080ca3
 
     filled-new-array {v2, v3, v0, v1}, [I
 
     move-result-object v0
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    const-class v2, Lb0/h0;
+    const-class v2, Ld0/f0;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lb0/h0;
+    check-cast v1, Ld0/f0;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget v1, LZ9/f;->module_name_pixel:I
+    sget v1, Lba/f;->module_name_pixel:I
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/module/entry/BaseModuleEntry;->createComponentDataItem([II)Lcom/android/camera/data/data/d;
 
     move-result-object p0
 
-    new-instance v0, Lo2/a$a;
+    new-instance v0, Lq2/a$a;
 
-    invoke-direct {v0}, Lo2/a$a;-><init>()V
+    invoke-direct {v0}, Lq2/a$a;-><init>()V
 
-    iput-object p0, v0, Lo2/a$a;->a:Lcom/android/camera/data/data/d;
+    iput-object p0, v0, Lq2/a$a;->a:Lcom/android/camera/data/data/d;
 
-    invoke-virtual {v0}, Lo2/a$a;->a()Lo2/a;
+    invoke-virtual {v0}, Lq2/a$a;->a()Lq2/a;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public getModeUI()Lc1/n;
+.method public getModeUI()Le1/l;
     .locals 1
 
-    new-instance v0, LE1/a;
+    new-instance v0, LG1/a;
 
     iget-object p0, p0, Lcom/android/camera/module/entry/BaseModuleEntry;->mContext:Landroid/content/Context;
 
-    invoke-direct {v0, p0}, Lc1/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Le1/c;-><init>(Landroid/content/Context;)V
 
     return-object v0
 .end method
 
-.method public getModule()Lcom/android/camera/module/M;
+.method public getModule()Lcom/android/camera/module/H;
     .locals 0
 
     new-instance p0, Lcom/android/camera/features/mode/pixel/PixelModule;
@@ -98,14 +98,14 @@
     return-object p0
 .end method
 
-.method public getModuleDevice()Lc1/o;
+.method public getModuleDevice()Le1/m;
     .locals 1
 
-    new-instance p0, LE1/c;
+    new-instance p0, LG1/c;
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, v0}, Lc1/a;-><init>(I)V
+    invoke-direct {p0, v0}, Le1/a;-><init>(I)V
 
     return-object p0
 .end method
@@ -123,13 +123,13 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->J0()Ljava/lang/String;
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->J0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -167,9 +167,11 @@
     :goto_0
     if-lez v0, :cond_1
 
-    invoke-virtual {p0}, LG7/b;->y()V
+    invoke-virtual {p0}, LI7/c;->y()V
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v2

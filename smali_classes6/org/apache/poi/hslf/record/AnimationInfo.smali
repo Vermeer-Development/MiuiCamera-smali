@@ -114,7 +114,7 @@
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/AnimationInfo;->animationAtom:Lorg/apache/poi/hslf/record/AnimationInfoAtom;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lorg/apache/poi/hslf/record/Record;->logger:Lorg/apache/poi/util/POILogger;
@@ -143,7 +143,6 @@
 
     invoke-virtual {v0, v1, p0}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 

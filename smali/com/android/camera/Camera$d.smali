@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/Camera;->uk(Z)V
+    value = Lcom/android/camera/Camera;->vk(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -38,11 +38,11 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/Camera;->W(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/Camera;->Y(Z)V
 
-    iput-boolean v0, p0, Lcom/android/camera/ActivityBase;->t0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ActivityBase;->s0:Z
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
@@ -50,41 +50,41 @@
 
     move-result-object v0
 
-    new-instance v1, LA/u1;
+    new-instance v1, LC/r;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2}, LA/u1;-><init>(I)V
+    invoke-direct {v1, v2}, LC/r;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/C;
+    new-instance v1, LC/x;
 
     const/4 v2, 0x2
 
-    invoke-direct {v1, v2}, LA/C;-><init>(I)V
+    invoke-direct {v1, v2}, LC/x;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-object v0, p0, Lcom/android/camera/Camera;->d1:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
+    iget-object v0, p0, Lcom/android/camera/Camera;->c1:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->v9()I
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->q9()I
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/Camera;->d1:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
+    iget-object v1, p0, Lcom/android/camera/Camera;->c1:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
 
-    invoke-static {v0}, Lcom/android/camera/data/data/s;->i0(I)Z
+    invoke-static {v0}, Lcom/android/camera/data/data/s;->j0(I)Z
 
     move-result v2
 
     invoke-virtual {v1, v0, v2}, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->c(IZ)V
 
-    iget-object p0, p0, Lcom/android/camera/Camera;->d1:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
+    iget-object p0, p0, Lcom/android/camera/Camera;->c1:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
 
     const/4 v0, 0x1
 

@@ -83,12 +83,11 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Landroidx/core/view/inputmethod/EditorInfoCompat;->EMPTY_STRING_ARRAY:[Ljava/lang/String;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -169,7 +168,7 @@
 
     if-eq v0, v2, :cond_2
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     iget-object p0, p0, Landroid/view/inputmethod/EditorInfo;->extras:Landroid/os/Bundle;
@@ -193,18 +192,17 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_4
     invoke-static {p0, v3, v4}, Landroid/text/TextUtils;->substring(Ljava/lang/CharSequence;II)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     :cond_5
-    :goto_1
+    :goto_0
     return-object v1
 .end method
 
@@ -278,7 +276,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     add-int/2addr p1, p0
@@ -287,7 +285,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -355,7 +352,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     sub-int p1, p0, p1
@@ -364,7 +361,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -434,13 +430,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -604,12 +599,11 @@
 
     invoke-static {p0, p1, v2}, Landroidx/core/view/inputmethod/EditorInfoCompat$Api30Impl;->setInitialSurroundingSubText(Landroid/view/inputmethod/EditorInfo;Ljava/lang/CharSequence;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0, p1, v2}, Landroidx/core/view/inputmethod/EditorInfoCompat;->setInitialSurroundingSubText(Landroid/view/inputmethod/EditorInfo;Ljava/lang/CharSequence;I)V
 
-    :goto_0
     return-void
 .end method
 

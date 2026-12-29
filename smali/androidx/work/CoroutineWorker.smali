@@ -28,26 +28,26 @@
         "startWork",
         "()Lcom/google/common/util/concurrent/ListenableFuture;",
         "doWork",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "Landroidx/work/ForegroundInfo;",
         "getForegroundInfo",
         "Landroidx/work/Data;",
         "data",
-        "Lkf/A;",
+        "Lnf/x;",
         "setProgress",
-        "(Landroidx/work/Data;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/work/Data;Lrf/e;)Ljava/lang/Object;",
         "foregroundInfo",
         "setForeground",
-        "(Landroidx/work/ForegroundInfo;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/work/ForegroundInfo;Lrf/e;)Ljava/lang/Object;",
         "getForegroundInfoAsync",
         "onStopped",
         "()V",
         "Landroidx/work/WorkerParameters;",
-        "LSg/B;",
+        "LVg/B;",
         "coroutineContext",
-        "LSg/B;",
+        "LVg/B;",
         "getCoroutineContext",
-        "()LSg/B;",
+        "()LVg/B;",
         "getCoroutineContext$annotations",
         "DeprecatedDispatcher",
         "work-runtime_release"
@@ -63,7 +63,7 @@
 
 
 # instance fields
-.field private final coroutineContext:LSg/B;
+.field private final coroutineContext:LVg/B;
 
 .field private final params:Landroidx/work/WorkerParameters;
 
@@ -76,7 +76,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "params"
+    const-string/jumbo v0, "params"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -86,7 +86,7 @@
 
     sget-object p1, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->INSTANCE:Landroidx/work/CoroutineWorker$DeprecatedDispatcher;
 
-    iput-object p1, p0, Landroidx/work/CoroutineWorker;->coroutineContext:LSg/B;
+    iput-object p1, p0, Landroidx/work/CoroutineWorker;->coroutineContext:LVg/B;
 
     return-void
 .end method
@@ -97,13 +97,13 @@
     return-void
 .end method
 
-.method public static synthetic getForegroundInfo$suspendImpl(Landroidx/work/CoroutineWorker;Lof/e;)Ljava/lang/Object;
+.method public static synthetic getForegroundInfo$suspendImpl(Landroidx/work/CoroutineWorker;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/CoroutineWorker;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/ForegroundInfo;",
             ">;)",
@@ -122,11 +122,11 @@
 
 
 # virtual methods
-.method public abstract doWork(Lof/e;)Ljava/lang/Object;
+.method public abstract doWork(Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/ListenableWorker$Result;",
             ">;)",
@@ -135,20 +135,20 @@
     .end annotation
 .end method
 
-.method public getCoroutineContext()LSg/B;
+.method public getCoroutineContext()LVg/B;
     .locals 0
 
-    iget-object p0, p0, Landroidx/work/CoroutineWorker;->coroutineContext:LSg/B;
+    iget-object p0, p0, Landroidx/work/CoroutineWorker;->coroutineContext:LVg/B;
 
     return-object p0
 .end method
 
-.method public getForegroundInfo(Lof/e;)Ljava/lang/Object;
+.method public getForegroundInfo(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/ForegroundInfo;",
             ">;)",
@@ -156,7 +156,7 @@
         }
     .end annotation
 
-    invoke-static {p0, p1}, Landroidx/work/CoroutineWorker;->getForegroundInfo$suspendImpl(Landroidx/work/CoroutineWorker;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Landroidx/work/CoroutineWorker;->getForegroundInfo$suspendImpl(Landroidx/work/CoroutineWorker;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -174,15 +174,15 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Landroidx/work/CoroutineWorker;->getCoroutineContext()LSg/B;
+    invoke-virtual {p0}, Landroidx/work/CoroutineWorker;->getCoroutineContext()LVg/B;
 
     move-result-object v0
 
-    invoke-static {}, LSg/l;->a()LSg/p0;
+    invoke-static {}, Lca/A;->c()LVg/n0;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lof/a;->plus(Lof/h;)Lof/h;
+    invoke-virtual {v0, v1}, Lrf/a;->plus(Lrf/g;)Lrf/g;
 
     move-result-object v0
 
@@ -190,11 +190,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/work/CoroutineWorker$getForegroundInfoAsync$1;-><init>(Landroidx/work/CoroutineWorker;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Landroidx/work/CoroutineWorker$getForegroundInfoAsync$1;-><init>(Landroidx/work/CoroutineWorker;Lrf/e;)V
 
     const/4 p0, 0x2
 
-    invoke-static {v0, v2, v1, p0, v2}, Landroidx/work/ListenableFutureKt;->launchFuture$default(Lof/h;LSg/G;Lzf/p;ILjava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {v0, v2, v1, p0, v2}, Landroidx/work/ListenableFutureKt;->launchFuture$default(Lrf/g;LVg/G;LCf/p;ILjava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -209,15 +209,15 @@
     return-void
 .end method
 
-.method public final setForeground(Landroidx/work/ForegroundInfo;Lof/e;)Ljava/lang/Object;
+.method public final setForeground(Landroidx/work/ForegroundInfo;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/ForegroundInfo;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -231,31 +231,31 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0, p2}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p2}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public final setProgress(Landroidx/work/Data;Lof/e;)Ljava/lang/Object;
+.method public final setProgress(Landroidx/work/Data;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/Data;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -269,18 +269,18 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0, p2}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p2}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -296,7 +296,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Landroidx/work/CoroutineWorker;->getCoroutineContext()LSg/B;
+    invoke-virtual {p0}, Landroidx/work/CoroutineWorker;->getCoroutineContext()LVg/B;
 
     move-result-object v0
 
@@ -308,7 +308,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Landroidx/work/CoroutineWorker;->getCoroutineContext()LSg/B;
+    invoke-virtual {p0}, Landroidx/work/CoroutineWorker;->getCoroutineContext()LVg/B;
 
     move-result-object v0
 
@@ -317,7 +317,7 @@
     :cond_0
     iget-object v0, p0, Landroidx/work/CoroutineWorker;->params:Landroidx/work/WorkerParameters;
 
-    invoke-virtual {v0}, Landroidx/work/WorkerParameters;->getWorkerContext()Lof/h;
+    invoke-virtual {v0}, Landroidx/work/WorkerParameters;->getWorkerContext()Lrf/g;
 
     move-result-object v0
 
@@ -326,11 +326,11 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LSg/l;->a()LSg/p0;
+    invoke-static {}, Lca/A;->c()LVg/n0;
 
     move-result-object v1
 
-    invoke-interface {v0, v1}, Lof/h;->plus(Lof/h;)Lof/h;
+    invoke-interface {v0, v1}, Lrf/g;->plus(Lrf/g;)Lrf/g;
 
     move-result-object v0
 
@@ -338,11 +338,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/work/CoroutineWorker$startWork$1;-><init>(Landroidx/work/CoroutineWorker;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Landroidx/work/CoroutineWorker$startWork$1;-><init>(Landroidx/work/CoroutineWorker;Lrf/e;)V
 
     const/4 p0, 0x2
 
-    invoke-static {v0, v2, v1, p0, v2}, Landroidx/work/ListenableFutureKt;->launchFuture$default(Lof/h;LSg/G;Lzf/p;ILjava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {v0, v2, v1, p0, v2}, Landroidx/work/ListenableFutureKt;->launchFuture$default(Lrf/g;LVg/G;LCf/p;ILjava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 

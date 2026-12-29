@@ -84,7 +84,7 @@
 
     if-eq p2, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
@@ -98,11 +98,10 @@
     :cond_1
     invoke-virtual {p0, v0}, Landroidx/appcompat/app/AppCompatDialog;->supportRequestWindowFeature(I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-super {p0, p1, p2}, Landroidx/fragment/app/DialogFragment;->setupDialog(Landroid/app/Dialog;I)V
 
-    :goto_0
     return-void
 .end method

@@ -99,7 +99,7 @@
 
     iput-object p1, p0, Lcom/google/android/material/color/DynamicColorsOptions;->contentBasedSeedColor:Ljava/lang/Integer;
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
@@ -125,7 +125,6 @@
     iput-object p1, p0, Lcom/google/android/material/color/DynamicColorsOptions;->contentBasedSeedColor:Ljava/lang/Integer;
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -155,19 +154,19 @@
 .end method
 
 .method private static extractSeedColorFromImage(Landroid/graphics/Bitmap;)I
-    .locals 9
+    .locals 8
 
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
 
-    move-result v6
+    move-result v3
 
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v7
 
-    mul-int v0, v6, v7
+    mul-int v0, v3, v7
 
-    new-array v8, v0, [I
+    new-array v1, v0, [I
 
     const/4 v4, 0x0
 
@@ -175,17 +174,15 @@
 
     const/4 v2, 0x0
 
+    move v6, v3
+
     move-object v0, p0
-
-    move-object v1, v8
-
-    move v3, v6
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
     const/16 p0, 0x80
 
-    invoke-static {v8, p0}, Lcom/google/android/material/color/utilities/QuantizerCelebi;->quantize([II)Ljava/util/Map;
+    invoke-static {v1, p0}, Lcom/google/android/material/color/utilities/QuantizerCelebi;->quantize([II)Ljava/util/Map;
 
     move-result-object p0
 

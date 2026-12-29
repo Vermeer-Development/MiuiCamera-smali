@@ -150,7 +150,7 @@
 
     if-ge p1, p2, :cond_0
 
-    move p0, p1
+    return p1
 
     :catch_0
     :cond_0
@@ -323,7 +323,7 @@
     :cond_8
     if-ne v2, v5, :cond_9
 
-    move v1, p2
+    return p2
 
     :cond_9
     :goto_2

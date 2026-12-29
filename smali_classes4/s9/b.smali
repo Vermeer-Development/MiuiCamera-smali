@@ -3,131 +3,199 @@
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Ls9/b$a;,
-        Ls9/b$c;,
-        Ls9/b$b;
-    }
-.end annotation
+# static fields
+.field public static final a:Ljava/util/concurrent/ThreadPoolExecutor;
+
+.field public static final b:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+
+.field public static final c:Ljava/util/concurrent/ThreadPoolExecutor;
+
+.field public static d:I
+
+.field public static e:Z
 
 
-# instance fields
-.field public a:Ls9/a;
+# direct methods
+.method static constructor <clinit>()V
+    .locals 17
 
-.field public b:Lw9/d;
+    invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 
-.field public c:I
+    move-result-object v0
 
-.field public d:I
+    invoke-virtual {v0}, Ljava/lang/Runtime;->availableProcessors()I
 
-.field public e:I
+    new-instance v7, Ljava/util/concurrent/LinkedBlockingQueue;
 
+    const/16 v0, 0x80
 
-# virtual methods
-.method public final a(Ljava/lang/String;)V
-    .locals 6
+    invoke-direct {v7, v0}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>(I)V
 
-    const-string v0, "frequency limited, wait until "
+    const v1, 0x7fffffff
 
-    const-class v1, Ls9/b;
+    sput v1, Ls9/b;->d:I
 
-    monitor-enter v1
+    const/4 v1, 0x0
 
-    :try_start_0
-    iget-object v2, p0, Ls9/b;->a:Ls9/a;
+    sput-boolean v1, Ls9/b;->e:Z
 
-    iget-object v2, v2, Ls9/a;->c:LFg/l;
+    new-instance v1, Ljava/util/concurrent/ThreadPoolExecutor;
 
-    const-string v3, "last_horse_race_at"
+    sget-object v6, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
-    invoke-virtual {v2, v3}, LFg/l;->a(Ljava/lang/String;)Ljava/lang/String;
+    new-instance v8, Ls9/d;
 
-    move-result-object v2
+    const-string v2, "GlobalThread-core"
 
-    invoke-static {v2}, Lhj/b;->a(Ljava/lang/String;)Z
+    const/4 v9, 0x5
 
-    move-result v3
+    invoke-direct {v8, v2, v9}, Ls9/d;-><init>(Ljava/lang/String;I)V
 
-    if-nez v3, :cond_0
+    const/16 v3, 0x20
 
-    invoke-static {v2}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+    const-wide/16 v4, 0xa
 
-    move-result-wide v2
+    const/16 v2, 0x10
 
-    iget v4, p0, Ls9/b;->e:I
+    invoke-direct/range {v1 .. v8}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
 
-    mul-int/lit16 v4, v4, 0x3e8
+    const/4 v2, 0x1
 
-    int-to-long v4, v4
+    invoke-virtual {v1, v2}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
 
-    add-long/2addr v2, v4
+    sput-object v1, Ls9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    new-instance v1, Ljava/util/concurrent/ScheduledThreadPoolExecutor;
 
-    move-result-wide v4
+    new-instance v3, Ls9/d;
 
-    cmp-long v4, v4, v2
+    const-string v4, "GlobalThread-delay"
 
-    if-gez v4, :cond_0
+    invoke-direct {v3, v4, v9}, Ls9/d;-><init>(Ljava/lang/String;I)V
 
-    const-string p0, "HorseRace"
+    const/4 v4, 0x2
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    invoke-direct {v1, v4, v3}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;-><init>(ILjava/util/concurrent/ThreadFactory;)V
 
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    sput-object v1, Ls9/b;->b:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
 
-    invoke-virtual {p1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    const-wide/16 v3, 0xa
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1, v3, v4, v6}, Ljava/util/concurrent/ThreadPoolExecutor;->setKeepAliveTime(JLjava/util/concurrent/TimeUnit;)V
 
-    move-result-object p1
+    invoke-virtual {v1, v2}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
 
-    invoke-static {p0, p1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    new-instance v8, Ljava/util/concurrent/ThreadPoolExecutor;
 
-    monitor-exit v1
+    new-instance v14, Ljava/util/concurrent/LinkedBlockingQueue;
+
+    invoke-direct {v14, v0}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>(I)V
+
+    new-instance v15, Ls9/d;
+
+    const-string v0, "GlobalThread-log_upload"
+
+    invoke-direct {v15, v0, v2}, Ls9/d;-><init>(Ljava/lang/String;I)V
+
+    new-instance v16, Ljava/util/concurrent/ThreadPoolExecutor$DiscardOldestPolicy;
+
+    invoke-direct/range {v16 .. v16}, Ljava/util/concurrent/ThreadPoolExecutor$DiscardOldestPolicy;-><init>()V
+
+    const/4 v10, 0x1
+
+    const-wide/16 v11, 0xa
+
+    const/4 v9, 0x1
+
+    move-object v13, v6
+
+    invoke-direct/range {v8 .. v16}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;Ljava/util/concurrent/RejectedExecutionHandler;)V
+
+    invoke-virtual {v8, v2}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
+
+    sput-object v8, Ls9/b;->c:Ljava/util/concurrent/ThreadPoolExecutor;
 
     return-void
+.end method
 
-    :catchall_0
-    move-exception p0
+.method public static a(JLjava/lang/Runnable;)Ljava/util/concurrent/ScheduledFuture;
+    .locals 4
+
+    sget-boolean v0, Ls9/b;->e:Z
+
+    sget-object v1, Ls9/b;->b:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+
+    const-string v2, "GlobalThread"
+
+    if-nez v0, :cond_1
+
+    sget v0, Ls9/b;->d:I
+
+    const/16 v3, 0x15
+
+    if-lt v0, v3, :cond_0
+
+    const/4 v0, 0x1
+
+    invoke-virtual {v1, v0}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;->setRemoveOnCancelPolicy(Z)V
+
+    sput-boolean v0, Ls9/b;->e:Z
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Ls9/b;->a:Ls9/a;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    iget-object v0, v0, Ls9/a;->c:LFg/l;
+    const-string p1, "non-supported android api:"
 
-    const-string v2, "last_horse_race_at"
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    sget p1, Ls9/b;->d:I
 
-    move-result-wide v3
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-static {v3, v4}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object p0
 
-    invoke-virtual {v0, v2, v3}, LFg/l;->f(Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {v2, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget-object v0, Lr9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
+    const/4 p0, 0x0
 
-    new-instance v2, Ls9/b$b;
+    return-object p0
 
-    invoke-direct {v2, p0, p1}, Ls9/b$b;-><init>(Ls9/b;Ljava/lang/String;)V
-
-    invoke-virtual {v0, v2}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
-
-    monitor-exit v1
-
-    return-void
-
+    :cond_1
     :goto_0
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {v1}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;->getQueue()Ljava/util/concurrent/BlockingQueue;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
+
+    move-result v0
+
+    const/16 v3, 0x80
+
+    if-gt v0, v3, :cond_2
+
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v1, p2, p0, p1, v0}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;->schedule(Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_2
+    const-string p0, "queue full .error"
+
+    invoke-static {v2, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance p0, Ljava/util/concurrent/RejectedExecutionException;
+
+    const-string p1, "GlobalThread,queue overflow .error"
+
+    invoke-direct {p0, p1}, Ljava/util/concurrent/RejectedExecutionException;-><init>(Ljava/lang/String;)V
 
     throw p0
 .end method

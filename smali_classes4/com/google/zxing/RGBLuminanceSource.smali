@@ -125,9 +125,9 @@
 
 # virtual methods
 .method public crop(IIII)Lcom/google/zxing/LuminanceSource;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/zxing/RGBLuminanceSource;
+    new-instance v0, Lcom/google/zxing/RGBLuminanceSource;
 
     iget-object v1, p0, Lcom/google/zxing/RGBLuminanceSource;->luminances:[B
 
@@ -135,15 +135,13 @@
 
     iget v3, p0, Lcom/google/zxing/RGBLuminanceSource;->dataHeight:I
 
-    iget v0, p0, Lcom/google/zxing/RGBLuminanceSource;->left:I
+    iget v4, p0, Lcom/google/zxing/RGBLuminanceSource;->left:I
 
-    add-int v4, v0, p1
+    add-int/2addr v4, p1
 
     iget p0, p0, Lcom/google/zxing/RGBLuminanceSource;->top:I
 
     add-int v5, p0, p2
-
-    move-object v0, v8
 
     move v6, p3
 
@@ -151,7 +149,7 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/google/zxing/RGBLuminanceSource;-><init>([BIIIIII)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public getMatrix()[B
@@ -272,7 +270,7 @@
 
     const-string p2, "Requested row is outside the image: "
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

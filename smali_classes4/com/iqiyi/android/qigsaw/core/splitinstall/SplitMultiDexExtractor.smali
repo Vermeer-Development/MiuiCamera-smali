@@ -265,7 +265,7 @@
 
     invoke-static {v1, p0, v0}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_2
+    return-void
 
     :cond_0
     array-length p0, v0
@@ -362,7 +362,6 @@
     goto :goto_0
 
     :cond_2
-    :goto_2
     return-void
 .end method
 
@@ -374,7 +373,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -385,7 +384,6 @@
 
     invoke-static {v0, v1, p0}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -403,7 +401,7 @@
 
     const-string v0, "tmp-"
 
-    invoke-static {v0, p3}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p3}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -763,13 +761,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -899,7 +896,7 @@
 
     const-string v9, "dex.crc."
 
-    invoke-static {v1, v9, v8}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v8, v1, v9}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
@@ -911,7 +908,7 @@
 
     const-string v9, "dex.time."
 
-    invoke-static {v1, v9, v8}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v8, v1, v9}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
@@ -1034,9 +1031,9 @@
     :cond_2
     const-string v0, "Existing secondary dex files loaded"
 
-    const/4 v1, 0x0
+    const/4 v9, 0x0
 
-    new-array v1, v1, [Ljava/lang/Object;
+    new-array v1, v9, [Ljava/lang/Object;
 
     invoke-static {v4, v0, v1}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -1453,7 +1450,7 @@
 
     const-string p3, "crc"
 
-    invoke-static {p2, p1, p3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1502,7 +1499,7 @@
 
     const-string p5, "dex.crc."
 
-    invoke-static {p1, p5, p3}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p3, p1, p5}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p5
 
@@ -1518,7 +1515,7 @@
 
     const-string p6, "dex.time."
 
-    invoke-static {p5, p6, p3}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p5, p6, p3}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p5
 
@@ -1564,7 +1561,7 @@
 .end method
 
 .method public load(Landroid/content/Context;Ljava/lang/String;Z)Ljava/util/List;
-    .locals 11
+    .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1584,177 +1581,173 @@
         }
     .end annotation
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v1, "SplitMultiDexExtractor.load("
+    const-string v4, "SplitMultiDexExtractor.load("
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceApk:Ljava/io/File;
+    iget-object v4, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceApk:Ljava/io/File;
 
-    invoke-virtual {v1}, Ljava/io/File;->getPath()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/io/File;->getPath()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v4
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, ", "
+    const-string v4, ", "
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, p3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, ")"
+    const-string v4, ")"
 
-    invoke-static {v0, p2, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p2, v4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v3
 
-    const/4 v1, 0x0
+    const/4 v8, 0x0
 
-    new-array v2, v1, [Ljava/lang/Object;
+    new-array v4, v8, [Ljava/lang/Object;
 
-    const-string v3, "Split:MultiDexExtractor"
+    const-string v9, "Split:MultiDexExtractor"
 
-    invoke-static {v3, v0, v2}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v9, v3, v4}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->cacheLock:Ljava/nio/channels/FileLock;
+    iget-object v3, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->cacheLock:Ljava/nio/channels/FileLock;
 
-    invoke-virtual {v0}, Ljava/nio/channels/FileLock;->isValid()Z
+    invoke-virtual {v3}, Ljava/nio/channels/FileLock;->isValid()Z
 
-    move-result v0
+    move-result v3
 
-    if-eqz v0, :cond_2
+    if-eqz v3, :cond_2
 
     if-nez p3, :cond_0
 
-    iget-object v0, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceApk:Ljava/io/File;
+    iget-object v3, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceApk:Ljava/io/File;
 
     iget-wide v4, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceCrc:J
 
-    invoke-static {p1, v0, v4, v5, p2}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->isModified(Landroid/content/Context;Ljava/io/File;JLjava/lang/String;)Z
+    invoke-static {p1, v3, v4, v5, p2}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->isModified(Landroid/content/Context;Ljava/io/File;JLjava/lang/String;)Z
 
-    move-result v0
+    move-result v3
 
-    if-nez v0, :cond_0
+    if-nez v3, :cond_0
 
     :try_start_0
-    invoke-direct {p0, p1, p2}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->loadExistingExtractions(Landroid/content/Context;Ljava/lang/String;)Ljava/util/List;
+    invoke-direct/range {p0 .. p2}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->loadExistingExtractions(Landroid/content/Context;Ljava/lang/String;)Ljava/util/List;
 
-    move-result-object p0
+    move-result-object v0
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_2
 
     :catch_0
-    move-exception p3
+    move-exception v0
 
-    const-string v0, "Failed to reload existing extracted secondary dex files, falling back to fresh extraction"
+    const-string v3, "Failed to reload existing extracted secondary dex files, falling back to fresh extraction"
 
-    invoke-static {v3, v0, p3}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v9, v3, v0}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     invoke-direct {p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->performExtractions()Ljava/util/List;
 
-    move-result-object p3
+    move-result-object v7
 
     iget-object v0, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceApk:Ljava/io/File;
 
     invoke-static {v0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->getTimeStamp(Ljava/io/File;)J
 
-    move-result-wide v6
+    move-result-wide v3
 
-    iget-wide v8, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceCrc:J
+    iget-wide v5, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceCrc:J
 
-    move-object v4, p1
+    move-object v1, p1
 
-    move-object v5, p2
+    move-object v2, p2
 
-    move-object v10, p3
-
-    invoke-static/range {v4 .. v10}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->putStoredApkInfo(Landroid/content/Context;Ljava/lang/String;JJLjava/util/List;)V
+    invoke-static/range {v1 .. v7}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->putStoredApkInfo(Landroid/content/Context;Ljava/lang/String;JJLjava/util/List;)V
 
     :goto_0
-    move-object p0, p3
+    move-object v0, v7
 
     goto :goto_2
 
     :cond_0
     if-eqz p3, :cond_1
 
-    const-string p3, "Forced extraction must be performed."
+    const-string v0, "Forced extraction must be performed."
 
-    new-array v0, v1, [Ljava/lang/Object;
+    new-array v2, v8, [Ljava/lang/Object;
 
-    invoke-static {v3, p3, v0}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v9, v0, v2}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_1
-    const-string p3, "Detected that extraction must be performed."
+    const-string v0, "Detected that extraction must be performed."
 
-    new-array v0, v1, [Ljava/lang/Object;
+    new-array v2, v8, [Ljava/lang/Object;
 
-    invoke-static {v3, p3, v0}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v9, v0, v2}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :goto_1
     invoke-direct {p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->performExtractions()Ljava/util/List;
 
-    move-result-object p3
+    move-result-object v7
 
     iget-object v0, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceApk:Ljava/io/File;
 
     invoke-static {v0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->getTimeStamp(Ljava/io/File;)J
 
-    move-result-wide v6
+    move-result-wide v3
 
-    iget-wide v8, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceCrc:J
+    iget-wide v5, p0, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->sourceCrc:J
 
-    move-object v4, p1
+    move-object v1, p1
 
-    move-object v5, p2
+    move-object v2, p2
 
-    move-object v10, p3
-
-    invoke-static/range {v4 .. v10}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->putStoredApkInfo(Landroid/content/Context;Ljava/lang/String;JJLjava/util/List;)V
+    invoke-static/range {v1 .. v7}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitMultiDexExtractor;->putStoredApkInfo(Landroid/content/Context;Ljava/lang/String;JJLjava/util/List;)V
 
     goto :goto_0
 
     :goto_2
-    new-instance p1, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string p2, "load found "
+    const-string v2, "load found "
 
-    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-interface {p0}, Ljava/util/List;->size()I
+    invoke-interface {v0}, Ljava/util/List;->size()I
 
-    move-result p2
+    move-result v2
 
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string p2, " secondary dex files"
+    const-string v2, " secondary dex files"
 
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object v1
 
-    new-array p2, v1, [Ljava/lang/Object;
+    new-array v2, v8, [Ljava/lang/Object;
 
-    invoke-static {v3, p1, p2}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v9, v1, v2}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    return-object p0
+    return-object v0
 
     :cond_2
-    new-instance p0, Ljava/lang/IllegalStateException;
+    new-instance v0, Ljava/lang/IllegalStateException;
 
-    const-string p1, "SplitMultiDexExtractor was closed"
+    const-string v1, "SplitMultiDexExtractor was closed"
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw p0
+    throw v0
 .end method

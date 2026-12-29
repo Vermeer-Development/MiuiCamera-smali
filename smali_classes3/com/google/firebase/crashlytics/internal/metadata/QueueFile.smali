@@ -168,7 +168,7 @@
 .end method
 
 .method private expandIfNecessary(I)V
-    .locals 10
+    .locals 8
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -221,29 +221,27 @@
 
     invoke-virtual {v0}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
 
-    move-result-object v7
+    move-result-object v2
 
     iget v0, p0, Lcom/google/firebase/crashlytics/internal/metadata/QueueFile;->fileLength:I
 
-    int-to-long v2, v0
+    int-to-long v3, v0
 
-    invoke-virtual {v7, v2, v3}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
+    invoke-virtual {v2, v3, v4}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
 
     add-int/lit8 p1, p1, -0x4
 
-    int-to-long v8, p1
+    int-to-long v5, p1
 
     const-wide/16 v3, 0x10
 
-    move-object v2, v7
-
-    move-wide v5, v8
+    move-object v7, v2
 
     invoke-virtual/range {v2 .. v7}, Ljava/nio/channels/FileChannel;->transferTo(JJLjava/nio/channels/WritableByteChannel;)J
 
     move-result-wide v2
 
-    cmp-long p1, v2, v8
+    cmp-long p1, v2, v5
 
     if-nez p1, :cond_2
 
@@ -425,7 +423,7 @@
 
     new-instance v0, Ljava/io/RandomAccessFile;
 
-    const-string/jumbo v1, "rwd"
+    const-string v1, "rwd"
 
     invoke-direct {v0, p0, v1}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
@@ -664,7 +662,7 @@
 
     invoke-virtual {p0, p2, p3, p4}, Ljava/io/RandomAccessFile;->readFully([BII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sub-int/2addr v1, p1
@@ -693,7 +691,6 @@
 
     invoke-virtual {p0, p2, p3, p4}, Ljava/io/RandomAccessFile;->readFully([BII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -725,7 +722,7 @@
 
     invoke-virtual {p0, p2, p3, p4}, Ljava/io/RandomAccessFile;->write([BII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sub-int/2addr v1, p1
@@ -754,7 +751,6 @@
 
     invoke-virtual {p0, p2, p3, p4}, Ljava/io/RandomAccessFile;->write([BII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -792,14 +788,13 @@
 
     if-ge p1, p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
     add-int/lit8 p1, p1, 0x10
 
     sub-int/2addr p1, p0
 
-    :goto_0
     return p1
 .end method
 
@@ -1246,12 +1241,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

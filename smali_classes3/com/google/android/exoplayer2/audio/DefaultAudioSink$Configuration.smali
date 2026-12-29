@@ -96,12 +96,12 @@
 .end method
 
 .method private createAudioTrackV21(ZLcom/google/android/exoplayer2/audio/AudioAttributes;I)Landroid/media/AudioTrack;
-    .locals 7
+    .locals 6
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x15
     .end annotation
 
-    new-instance v6, Landroid/media/AudioTrack;
+    new-instance v0, Landroid/media/AudioTrack;
 
     invoke-static {p2, p1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->getAudioTrackAttributesV21(Lcom/google/android/exoplayer2/audio/AudioAttributes;Z)Landroid/media/AudioAttributes;
 
@@ -111,9 +111,9 @@
 
     iget p2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputChannelConfig:I
 
-    iget v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputEncoding:I
+    iget v2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputEncoding:I
 
-    invoke-static {p1, p2, v0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->access$1600(III)Landroid/media/AudioFormat;
+    invoke-static {p1, p2, v2}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->access$1600(III)Landroid/media/AudioFormat;
 
     move-result-object v2
 
@@ -121,13 +121,11 @@
 
     const/4 v4, 0x1
 
-    move-object v0, v6
-
     move v5, p3
 
     invoke-direct/range {v0 .. v5}, Landroid/media/AudioTrack;-><init>(Landroid/media/AudioAttributes;Landroid/media/AudioFormat;III)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method private createAudioTrackV29(ZLcom/google/android/exoplayer2/audio/AudioAttributes;I)Landroid/media/AudioTrack;
@@ -210,7 +208,7 @@
 
     if-nez p2, :cond_0
 
-    new-instance p1, Landroid/media/AudioTrack;
+    new-instance v0, Landroid/media/AudioTrack;
 
     iget v2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputSampleRate:I
 
@@ -221,15 +219,13 @@
     iget v5, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->bufferSize:I
 
     const/4 v6, 0x1
-
-    move-object v0, p1
 
     invoke-direct/range {v0 .. v6}, Landroid/media/AudioTrack;-><init>(IIIIII)V
 
-    return-object p1
+    return-object v0
 
     :cond_0
-    new-instance p1, Landroid/media/AudioTrack;
+    new-instance v0, Landroid/media/AudioTrack;
 
     iget v2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputSampleRate:I
 
@@ -240,14 +236,12 @@
     iget v5, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->bufferSize:I
 
     const/4 v6, 0x1
-
-    move-object v0, p1
 
     move v7, p2
 
     invoke-direct/range {v0 .. v7}, Landroid/media/AudioTrack;-><init>(IIIIIII)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static getAudioTrackAttributesV21(Lcom/google/android/exoplayer2/audio/AudioAttributes;Z)Landroid/media/AudioAttributes;
@@ -344,7 +338,7 @@
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
     :catch_0
-    new-instance p1, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;
+    new-instance v0, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;
 
     iget v2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputSampleRate:I
 
@@ -360,18 +354,18 @@
 
     const/4 v7, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;-><init>(IIIILcom/google/android/exoplayer2/Format;ZLjava/lang/Exception;)V
 
-    throw p1
+    throw v0
 
     :catch_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     move-object v7, p1
 
-    new-instance p1, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;
+    new-instance v0, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;
 
     iget v2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputSampleRate:I
 
@@ -387,11 +381,9 @@
 
     const/4 v1, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;-><init>(IIIILcom/google/android/exoplayer2/Format;ZLjava/lang/Exception;)V
 
-    throw p1
+    throw v0
 .end method
 
 .method public canReuseAudioTrack(Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;)Z
@@ -429,19 +421,18 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public copyWithBufferSize(I)Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
-    .locals 11
+    .locals 10
 
-    new-instance v10, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
+    new-instance v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->inputFormat:Lcom/google/android/exoplayer2/Format;
 
@@ -459,13 +450,11 @@
 
     iget-object v9, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->availableAudioProcessors:[Lcom/google/android/exoplayer2/audio/AudioProcessor;
 
-    move-object v0, v10
-
     move v8, p1
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;-><init>(Lcom/google/android/exoplayer2/Format;IIIIIII[Lcom/google/android/exoplayer2/audio/AudioProcessor;)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public framesToDurationUs(J)J
@@ -511,11 +500,10 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method

@@ -25,7 +25,7 @@
         "cb",
         "",
         "recursive",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerFragmentLifecycleCallbacks",
         "(Landroidx/fragment/app/FragmentManager$FragmentLifecycleCallbacks;Z)V",
         "unregisterFragmentLifecycleCallbacks",
@@ -129,7 +129,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -214,7 +214,7 @@
 
     move-result-object v1
 
-    const-string v2, "parent.getParentFragmentManager()"
+    const-string/jumbo v2, "parent.getParentFragmentManager()"
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -289,7 +289,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -364,7 +364,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -439,7 +439,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -514,7 +514,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -599,7 +599,7 @@
 
     move-result-object v1
 
-    const-string v2, "parent.getParentFragmentManager()"
+    const-string/jumbo v2, "parent.getParentFragmentManager()"
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -674,7 +674,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -749,7 +749,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -812,7 +812,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "outState"
+    const-string/jumbo v0, "outState"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -828,7 +828,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -903,7 +903,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -978,7 +978,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1057,7 +1057,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1132,7 +1132,7 @@
 
     move-result-object v0
 
-    const-string v1, "parent.getParentFragmentManager()"
+    const-string/jumbo v1, "parent.getParentFragmentManager()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1261,7 +1261,7 @@
 
     :cond_1
     :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

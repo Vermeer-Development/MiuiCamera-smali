@@ -3,62 +3,40 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Predicate;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Ljava/lang/String;
+
+.field public final synthetic b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;->a:I
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;->b:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final test(Ljava/lang/Object;)Z
-    .locals 0
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;->a:I
+    check-cast p1, LX3/U;
 
-    packed-switch p0, :pswitch_data_0
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;->a:Ljava/lang/String;
 
-    check-cast p1, Landroidx/fragment/app/Fragment;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;->b:Ljava/lang/String;
 
-    instance-of p0, p1, LV3/b0;
+    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$2;->a(Ljava/lang/String;Ljava/lang/String;LX3/U;)V
 
-    return p0
-
-    :pswitch_0
-    check-cast p1, Lcom/android/camera/litegallery/a;
-
-    sget-object p0, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
-
-    invoke-virtual {p1}, Lcom/android/camera/litegallery/a;->c()Z
-
-    move-result p0
-
-    return p0
-
-    :pswitch_1
-    check-cast p1, LI0/c;
-
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->a(LI0/c;)Z
-
-    move-result p0
-
-    return p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

@@ -13,12 +13,12 @@
         "tag",
         "Lkotlin/Function0;",
         "block",
-        "Lkf/A;",
+        "Lnf/x;",
         "logd",
-        "(Ljava/lang/String;Lzf/a;)V",
+        "(Ljava/lang/String;LCf/a;)V",
         "",
         "t",
-        "(Ljava/lang/String;Ljava/lang/Throwable;Lzf/a;)V",
+        "(Ljava/lang/String;Ljava/lang/Throwable;LCf/a;)V",
         "logi",
         "loge",
         "work-runtime_release"
@@ -34,54 +34,13 @@
 
 
 # direct methods
-.method public static final logd(Ljava/lang/String;Ljava/lang/Throwable;Lzf/a;)V
+.method public static final logd(Ljava/lang/String;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Ljava/lang/Throwable;",
-            "Lzf/a<",
-            "Ljava/lang/String;",
-            ">;)V"
-        }
-    .end annotation
-
-    const-string/jumbo v0, "tag"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v0, "t"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "block"
-
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 2
-    invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
-
-    move-result-object v0
-
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Ljava/lang/String;
-
-    invoke-virtual {v0, p0, p2, p1}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    return-void
-.end method
-
-.method public static final logd(Ljava/lang/String;Lzf/a;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
@@ -100,7 +59,7 @@
 
     move-result-object v0
 
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
 
@@ -111,14 +70,14 @@
     return-void
 .end method
 
-.method public static final loge(Ljava/lang/String;Ljava/lang/Throwable;Lzf/a;)V
+.method public static final logd(Ljava/lang/String;Ljava/lang/Throwable;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             "Ljava/lang/Throwable;",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
@@ -141,24 +100,24 @@
 
     move-result-object v0
 
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
 
     check-cast p2, Ljava/lang/String;
 
-    invoke-virtual {v0, p0, p2, p1}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p0, p2, p1}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
 
-.method public static final loge(Ljava/lang/String;Lzf/a;)V
+.method public static final loge(Ljava/lang/String;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
@@ -177,7 +136,7 @@
 
     move-result-object v0
 
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
 
@@ -188,14 +147,14 @@
     return-void
 .end method
 
-.method public static final logi(Ljava/lang/String;Ljava/lang/Throwable;Lzf/a;)V
+.method public static final loge(Ljava/lang/String;Ljava/lang/Throwable;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             "Ljava/lang/Throwable;",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
@@ -218,24 +177,24 @@
 
     move-result-object v0
 
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
 
     check-cast p2, Ljava/lang/String;
 
-    invoke-virtual {v0, p0, p2, p1}, Landroidx/work/Logger;->info(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p0, p2, p1}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
 
-.method public static final logi(Ljava/lang/String;Lzf/a;)V
+.method public static final logi(Ljava/lang/String;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
@@ -254,13 +213,54 @@
 
     move-result-object v0
 
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
 
     check-cast p1, Ljava/lang/String;
 
     invoke-virtual {v0, p0, p1}, Landroidx/work/Logger;->info(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static final logi(Ljava/lang/String;Ljava/lang/Throwable;LCf/a;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/Throwable;",
+            "LCf/a<",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string/jumbo v0, "tag"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo v0, "t"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "block"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
+
+    move-result-object v0
+
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ljava/lang/String;
+
+    invoke-virtual {v0, p0, p2, p1}, Landroidx/work/Logger;->info(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method

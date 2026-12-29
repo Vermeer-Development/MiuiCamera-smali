@@ -93,9 +93,9 @@
 
     iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkInitializer;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    new-instance v1, LSc/b;
+    new-instance v1, LC/P2;
 
-    invoke-direct {v1, p0}, LSc/b;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v1, p0}, LC/P2;-><init>(Ljava/lang/Object;)V
 
     invoke-interface {v0, v1}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
@@ -109,11 +109,11 @@
 
     iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkInitializer;->executor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LA/b4;
+    new-instance v1, LC/N;
 
     const/16 v2, 0x18
 
-    invoke-direct {v1, p0, v2}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/N;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

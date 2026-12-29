@@ -341,9 +341,10 @@
 
     if-nez v2, :cond_1
 
-    move v0, v3
+    return v3
 
-    goto :goto_2
+    :cond_1
+    return v0
 
     .line 4
     :goto_1
@@ -353,8 +354,6 @@
 
     invoke-static {v2, v3, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :cond_1
-    :goto_2
     return v0
 .end method
 
@@ -506,12 +505,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -541,7 +539,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
     move-exception p0
@@ -556,10 +554,9 @@
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 3
-    invoke-static {p0, v1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

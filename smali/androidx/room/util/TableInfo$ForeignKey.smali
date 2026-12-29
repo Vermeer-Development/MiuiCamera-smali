@@ -102,11 +102,11 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onDelete"
+    const-string/jumbo v0, "onDelete"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onUpdate"
+    const-string/jumbo v0, "onUpdate"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -205,7 +205,7 @@
 
     if-nez v0, :cond_5
 
-    goto :goto_0
+    return v1
 
     :cond_5
     iget-object p0, p0, Landroidx/room/util/TableInfo$ForeignKey;->referenceColumnNames:Ljava/util/List;
@@ -214,10 +214,9 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result p0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public hashCode()I
@@ -235,25 +234,21 @@
 
     iget-object v2, p0, Landroidx/room/util/TableInfo$ForeignKey;->onDelete:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Landroidx/room/util/TableInfo$ForeignKey;->onUpdate:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Landroidx/room/util/TableInfo$ForeignKey;->columnNames:Ljava/util/List;
 
-    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+    invoke-static {v0, v1, v2}, LC/X2;->a(IILjava/util/List;)I
 
-    move-result v2
-
-    add-int/2addr v2, v0
-
-    mul-int/2addr v2, v1
+    move-result v0
 
     iget-object p0, p0, Landroidx/room/util/TableInfo$ForeignKey;->referenceColumnNames:Ljava/util/List;
 
@@ -261,7 +256,7 @@
 
     move-result p0
 
-    add-int/2addr p0, v2
+    add-int/2addr p0, v0
 
     return p0
 .end method

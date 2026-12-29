@@ -35,7 +35,7 @@
         "(Landroidx/room/RoomDatabase;[Ljava/lang/String;)V",
         "Landroidx/room/AutoCloser;",
         "autoCloser",
-        "Lkf/A;",
+        "Lnf/x;",
         "setAutoCloser$room_runtime_release",
         "(Landroidx/room/AutoCloser;)V",
         "setAutoCloser",
@@ -540,7 +540,7 @@
     .line 23
     iget-object p4, p0, Landroidx/room/InvalidationTracker;->tableIdLookup:Ljava/util/Map;
 
-    invoke-static {p4, p3}, Llf/E;->r(Ljava/util/Map;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p4, p3}, Lof/G;->C(Ljava/util/Map;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p3
 
@@ -576,7 +576,7 @@
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
-    sget-object v0, Llf/w;->a:Llf/w;
+    sget-object v0, Lof/x;->a:Lof/x;
 
     .line 26
     array-length v1, p2
@@ -639,7 +639,7 @@
 
     invoke-interface {p0}, Ljava/io/Closeable;->close()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -665,9 +665,9 @@
 .method private final resolveViews([Ljava/lang/String;)[Ljava/lang/String;
     .locals 9
 
-    new-instance v0, Lmf/g;
+    new-instance v0, Lpf/g;
 
-    invoke-direct {v0}, Lmf/g;-><init>()V
+    invoke-direct {v0}, Lpf/g;-><init>()V
 
     array-length v1, p1
 
@@ -718,12 +718,12 @@
 
     check-cast v4, Ljava/util/Collection;
 
-    invoke-virtual {v0, v4}, Lmf/g;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v0, v4}, Lpf/g;->addAll(Ljava/util/Collection;)Z
 
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v0, v4}, Lmf/g;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v4}, Lpf/g;->add(Ljava/lang/Object;)Z
 
     :goto_1
     add-int/lit8 v3, v3, 0x1
@@ -731,7 +731,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v0}, LF7/a;->g(Lmf/g;)Lmf/g;
+    invoke-static {v0}, LC3/Y1;->d(Lpf/g;)Lpf/g;
 
     move-result-object p0
 
@@ -804,7 +804,7 @@
 
     const-string v6, "` BEGIN UPDATE room_table_modification_log SET invalidated = 1 WHERE table_id = "
 
-    invoke-static {v4, v3, v5, p0, v6}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v4, v3, v5, p0, v6}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v4, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -956,7 +956,7 @@
     .annotation build Landroidx/annotation/WorkerThread;
     .end annotation
 
-    const-string v0, "observer"
+    const-string/jumbo v0, "observer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1027,7 +1027,7 @@
     throw p0
 
     :cond_1
-    invoke-static {v1}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v1}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v1
 
@@ -1089,7 +1089,7 @@
         }
     .end annotation
 
-    const-string v0, "observer"
+    const-string/jumbo v0, "observer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1366,7 +1366,7 @@
 
     iput-boolean p1, p0, Landroidx/room/InvalidationTracker;->initialized:Z
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -1449,7 +1449,7 @@
     goto :goto_1
 
     :cond_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1537,7 +1537,7 @@
     .annotation build Landroidx/annotation/WorkerThread;
     .end annotation
 
-    const-string v0, "observer"
+    const-string/jumbo v0, "observer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1600,11 +1600,11 @@
 
     iput-object p1, p0, Landroidx/room/InvalidationTracker;->autoCloser:Landroidx/room/AutoCloser;
 
-    new-instance v0, LG1/c;
+    new-instance v0, LC/e0;
 
-    const/16 v1, 0x10
+    const/16 v1, 0xe
 
-    invoke-direct {v0, p0, v1}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroidx/room/AutoCloser;->setAutoCloseCallback(Ljava/lang/Runnable;)V
 
@@ -1634,15 +1634,15 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/room/MultiInstanceInvalidationClient;
+    new-instance v1, Landroidx/room/MultiInstanceInvalidationClient;
 
-    iget-object v1, p0, Landroidx/room/InvalidationTracker;->database:Landroidx/room/RoomDatabase;
+    iget-object v0, p0, Landroidx/room/InvalidationTracker;->database:Landroidx/room/RoomDatabase;
 
-    invoke-virtual {v1}, Landroidx/room/RoomDatabase;->getQueryExecutor()Ljava/util/concurrent/Executor;
+    invoke-virtual {v0}, Landroidx/room/RoomDatabase;->getQueryExecutor()Ljava/util/concurrent/Executor;
 
     move-result-object v6
 
-    move-object v1, v0
+    move-object v5, p0
 
     move-object v2, p1
 
@@ -1650,11 +1650,9 @@
 
     move-object v4, p3
 
-    move-object v5, p0
-
     invoke-direct/range {v1 .. v6}, Landroidx/room/MultiInstanceInvalidationClient;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/content/Intent;Landroidx/room/InvalidationTracker;Ljava/util/concurrent/Executor;)V
 
-    iput-object v0, p0, Landroidx/room/InvalidationTracker;->multiInstanceInvalidationClient:Landroidx/room/MultiInstanceInvalidationClient;
+    iput-object v1, v5, Landroidx/room/InvalidationTracker;->multiInstanceInvalidationClient:Landroidx/room/MultiInstanceInvalidationClient;
 
     return-void
 .end method
@@ -1679,7 +1677,7 @@
 .method public final syncTriggers$room_runtime_release()V
     .locals 1
 
-    .line 21
+    .line 20
     iget-object v0, p0, Landroidx/room/InvalidationTracker;->database:Landroidx/room/RoomDatabase;
 
     invoke-virtual {v0}, Landroidx/room/RoomDatabase;->isOpenInternal()Z
@@ -1690,7 +1688,7 @@
 
     return-void
 
-    .line 22
+    .line 21
     :cond_0
     iget-object v0, p0, Landroidx/room/InvalidationTracker;->database:Landroidx/room/RoomDatabase;
 
@@ -1723,7 +1721,7 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto :goto_6
 
     .line 2
     :cond_0
@@ -1765,41 +1763,24 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 6
-    :try_start_4
-    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
-    :try_end_4
-    .catch Ljava/lang/IllegalStateException; {:try_start_4 .. :try_end_4} :catch_1
-    .catch Landroid/database/sqlite/SQLiteException; {:try_start_4 .. :try_end_4} :catch_0
-
-    return-void
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_5
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_6
+    goto :goto_2
 
     :catchall_0
     move-exception p0
 
-    goto :goto_4
+    goto :goto_5
 
-    .line 7
+    .line 6
     :cond_1
-    :try_start_5
+    :try_start_4
     sget-object v4, Landroidx/room/InvalidationTracker;->Companion:Landroidx/room/InvalidationTracker$Companion;
 
     invoke-virtual {v4, p1}, Landroidx/room/InvalidationTracker$Companion;->beginTransactionInternal$room_runtime_release(Landroidx/sqlite/db/SupportSQLiteDatabase;)V
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_2
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
-    .line 8
-    :try_start_6
+    .line 7
+    :try_start_5
     array-length v4, v3
 
     const/4 v5, 0x0
@@ -1821,7 +1802,7 @@
 
     goto :goto_1
 
-    .line 9
+    .line 8
     :cond_2
     invoke-direct {p0, p1, v6}, Landroidx/room/InvalidationTracker;->stopTrackingTable(Landroidx/sqlite/db/SupportSQLiteDatabase;I)V
 
@@ -1830,9 +1811,9 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_2
+    goto :goto_3
 
-    .line 10
+    .line 9
     :cond_3
     invoke-direct {p0, p1, v6}, Landroidx/room/InvalidationTracker;->startTrackingTable(Landroidx/sqlite/db/SupportSQLiteDatabase;I)V
 
@@ -1843,87 +1824,92 @@
 
     goto :goto_0
 
-    .line 11
+    .line 10
     :cond_4
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->setTransactionSuccessful()V
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
-    .line 12
-    :try_start_7
+    .line 11
+    :try_start_6
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->endTransaction()V
 
+    .line 12
+    sget-object p0, Lnf/x;->a:Lnf/x;
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_2
+
     .line 13
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    :try_start_7
+    monitor-exit v2
     :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_2
+    .catchall {:try_start_7 .. :try_end_7} :catchall_0
 
     .line 14
+    :goto_2
     :try_start_8
-    monitor-exit v2
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_0
-
-    .line 15
-    :try_start_9
     invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
-    :try_end_9
-    .catch Ljava/lang/IllegalStateException; {:try_start_9 .. :try_end_9} :catch_1
-    .catch Landroid/database/sqlite/SQLiteException; {:try_start_9 .. :try_end_9} :catch_0
+    :try_end_8
+    .catch Ljava/lang/IllegalStateException; {:try_start_8 .. :try_end_8} :catch_1
+    .catch Landroid/database/sqlite/SQLiteException; {:try_start_8 .. :try_end_8} :catch_0
 
-    goto :goto_7
+    return-void
 
     :catchall_2
     move-exception p0
 
-    goto :goto_3
+    goto :goto_4
 
-    .line 16
-    :goto_2
-    :try_start_a
+    .line 15
+    :goto_3
+    :try_start_9
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->endTransaction()V
 
     throw p0
-    :try_end_a
-    .catchall {:try_start_a .. :try_end_a} :catchall_2
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_2
 
-    .line 17
-    :goto_3
-    :try_start_b
+    .line 16
+    :goto_4
+    :try_start_a
     monitor-exit v2
 
     throw p0
-    :try_end_b
-    .catchall {:try_start_b .. :try_end_b} :catchall_0
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_0
 
-    .line 18
-    :goto_4
-    :try_start_c
+    .line 17
+    :goto_5
+    :try_start_b
     invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0
-    :try_end_c
-    .catch Ljava/lang/IllegalStateException; {:try_start_c .. :try_end_c} :catch_1
-    .catch Landroid/database/sqlite/SQLiteException; {:try_start_c .. :try_end_c} :catch_0
+    :try_end_b
+    .catch Ljava/lang/IllegalStateException; {:try_start_b .. :try_end_b} :catch_1
+    .catch Landroid/database/sqlite/SQLiteException; {:try_start_b .. :try_end_b} :catch_0
+
+    :catch_0
+    move-exception p0
+
+    .line 18
+    const-string p1, "ROOM"
+
+    const-string v0, "Cannot run invalidation tracker. Is the db closed?"
+
+    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    goto :goto_6
+
+    :catch_1
+    move-exception p0
 
     .line 19
-    :goto_5
     const-string p1, "ROOM"
 
     const-string v0, "Cannot run invalidation tracker. Is the db closed?"
 
     invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    goto :goto_7
-
-    .line 20
     :goto_6
-    const-string p1, "ROOM"
-
-    const-string v0, "Cannot run invalidation tracker. Is the db closed?"
-
-    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :goto_7
     return-void
 .end method

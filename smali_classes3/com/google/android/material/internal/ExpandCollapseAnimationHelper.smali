@@ -275,7 +275,9 @@
 
     new-instance v1, Lcom/google/android/material/internal/a;
 
-    invoke-direct {v1, p0, v2}, Lcom/google/android/material/internal/a;-><init>(Lcom/google/android/material/internal/ExpandCollapseAnimationHelper;Landroid/graphics/Rect;)V
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v3, p0, v2}, Lcom/google/android/material/internal/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 

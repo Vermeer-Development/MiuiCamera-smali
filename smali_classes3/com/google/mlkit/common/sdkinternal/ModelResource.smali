@@ -89,7 +89,7 @@
 
 # virtual methods
 .method public callAfterLoad(Ljava/util/concurrent/Executor;Ljava/util/concurrent/Callable;Lcom/google/android/gms/tasks/CancellationToken;)Lcom/google/android/gms/tasks/Task;
-    .locals 9
+    .locals 7
     .param p1    # Ljava/util/concurrent/Executor;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -158,37 +158,33 @@
 
     invoke-direct {v3}, Lcom/google/android/gms/tasks/CancellationTokenSource;-><init>()V
 
-    new-instance v6, Lcom/google/android/gms/tasks/TaskCompletionSource;
+    new-instance v5, Lcom/google/android/gms/tasks/TaskCompletionSource;
 
     invoke-virtual {v3}, Lcom/google/android/gms/tasks/CancellationTokenSource;->getToken()Lcom/google/android/gms/tasks/CancellationToken;
 
     move-result-object v0
 
-    invoke-direct {v6, v0}, Lcom/google/android/gms/tasks/TaskCompletionSource;-><init>(Lcom/google/android/gms/tasks/CancellationToken;)V
+    invoke-direct {v5, v0}, Lcom/google/android/gms/tasks/TaskCompletionSource;-><init>(Lcom/google/android/gms/tasks/CancellationToken;)V
 
-    new-instance v7, Lcom/google/mlkit/common/sdkinternal/zzm;
+    new-instance v6, Lcom/google/mlkit/common/sdkinternal/zzm;
 
-    invoke-direct {v7, p1, p3, v3, v6}, Lcom/google/mlkit/common/sdkinternal/zzm;-><init>(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/CancellationToken;Lcom/google/android/gms/tasks/CancellationTokenSource;Lcom/google/android/gms/tasks/TaskCompletionSource;)V
+    invoke-direct {v6, p1, p3, v3, v5}, Lcom/google/mlkit/common/sdkinternal/zzm;-><init>(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/CancellationToken;Lcom/google/android/gms/tasks/CancellationTokenSource;Lcom/google/android/gms/tasks/TaskCompletionSource;)V
 
     iget-object p1, p0, Lcom/google/mlkit/common/sdkinternal/ModelResource;->taskQueue:Lcom/google/mlkit/common/sdkinternal/TaskQueue;
 
-    new-instance v8, Lcom/google/mlkit/common/sdkinternal/zzn;
-
-    move-object v0, v8
+    new-instance v0, Lcom/google/mlkit/common/sdkinternal/zzn;
 
     move-object v1, p0
 
-    move-object v2, p3
-
     move-object v4, p2
 
-    move-object v5, v6
+    move-object v2, p3
 
     invoke-direct/range {v0 .. v5}, Lcom/google/mlkit/common/sdkinternal/zzn;-><init>(Lcom/google/mlkit/common/sdkinternal/ModelResource;Lcom/google/android/gms/tasks/CancellationToken;Lcom/google/android/gms/tasks/CancellationTokenSource;Ljava/util/concurrent/Callable;Lcom/google/android/gms/tasks/TaskCompletionSource;)V
 
-    invoke-virtual {p1, v7, v8}, Lcom/google/mlkit/common/sdkinternal/TaskQueue;->submit(Ljava/util/concurrent/Executor;Ljava/lang/Runnable;)V
+    invoke-virtual {p1, v6, v0}, Lcom/google/mlkit/common/sdkinternal/TaskQueue;->submit(Ljava/util/concurrent/Executor;Ljava/lang/Runnable;)V
 
-    invoke-virtual {v6}, Lcom/google/android/gms/tasks/TaskCompletionSource;->getTask()Lcom/google/android/gms/tasks/Task;
+    invoke-virtual {v5}, Lcom/google/android/gms/tasks/TaskCompletionSource;->getTask()Lcom/google/android/gms/tasks/Task;
 
     move-result-object p0
 

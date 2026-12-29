@@ -80,7 +80,7 @@
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
 
-    const-string/jumbo v0, "sessionId"
+    const-string v0, "sessionId"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -120,113 +120,78 @@
 .end method
 
 .method public static synthetic copy$default(Lcom/google/firebase/sessions/SessionInfo;Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/google/firebase/sessions/SessionInfo;
-    .locals 9
+    .locals 0
 
-    move-object v0, p0
+    and-int/lit8 p10, p9, 0x1
 
-    and-int/lit8 v1, p9, 0x1
+    if-eqz p10, :cond_0
 
-    if-eqz v1, :cond_0
-
-    iget-object v1, v0, Lcom/google/firebase/sessions/SessionInfo;->sessionId:Ljava/lang/String;
-
-    goto :goto_0
+    iget-object p1, p0, Lcom/google/firebase/sessions/SessionInfo;->sessionId:Ljava/lang/String;
 
     :cond_0
-    move-object v1, p1
+    and-int/lit8 p10, p9, 0x2
 
-    :goto_0
-    and-int/lit8 v2, p9, 0x2
+    if-eqz p10, :cond_1
 
-    if-eqz v2, :cond_1
-
-    iget-object v2, v0, Lcom/google/firebase/sessions/SessionInfo;->firstSessionId:Ljava/lang/String;
-
-    goto :goto_1
+    iget-object p2, p0, Lcom/google/firebase/sessions/SessionInfo;->firstSessionId:Ljava/lang/String;
 
     :cond_1
-    move-object v2, p2
+    and-int/lit8 p10, p9, 0x4
 
-    :goto_1
-    and-int/lit8 v3, p9, 0x4
+    if-eqz p10, :cond_2
 
-    if-eqz v3, :cond_2
-
-    iget v3, v0, Lcom/google/firebase/sessions/SessionInfo;->sessionIndex:I
-
-    goto :goto_2
+    iget p3, p0, Lcom/google/firebase/sessions/SessionInfo;->sessionIndex:I
 
     :cond_2
-    move v3, p3
+    and-int/lit8 p10, p9, 0x8
 
-    :goto_2
-    and-int/lit8 v4, p9, 0x8
+    if-eqz p10, :cond_3
 
-    if-eqz v4, :cond_3
-
-    iget-wide v4, v0, Lcom/google/firebase/sessions/SessionInfo;->eventTimestampUs:J
-
-    goto :goto_3
+    iget-wide p4, p0, Lcom/google/firebase/sessions/SessionInfo;->eventTimestampUs:J
 
     :cond_3
-    move-wide v4, p4
+    and-int/lit8 p10, p9, 0x10
 
-    :goto_3
-    and-int/lit8 v6, p9, 0x10
+    if-eqz p10, :cond_4
 
-    if-eqz v6, :cond_4
-
-    iget-object v6, v0, Lcom/google/firebase/sessions/SessionInfo;->dataCollectionStatus:Lcom/google/firebase/sessions/DataCollectionStatus;
-
-    goto :goto_4
+    iget-object p6, p0, Lcom/google/firebase/sessions/SessionInfo;->dataCollectionStatus:Lcom/google/firebase/sessions/DataCollectionStatus;
 
     :cond_4
-    move-object v6, p6
+    and-int/lit8 p10, p9, 0x20
 
-    :goto_4
-    and-int/lit8 v7, p9, 0x20
+    if-eqz p10, :cond_5
 
-    if-eqz v7, :cond_5
-
-    iget-object v7, v0, Lcom/google/firebase/sessions/SessionInfo;->firebaseInstallationId:Ljava/lang/String;
-
-    goto :goto_5
+    iget-object p7, p0, Lcom/google/firebase/sessions/SessionInfo;->firebaseInstallationId:Ljava/lang/String;
 
     :cond_5
-    move-object/from16 v7, p7
+    and-int/lit8 p9, p9, 0x40
 
-    :goto_5
-    and-int/lit8 v8, p9, 0x40
+    if-eqz p9, :cond_6
 
-    if-eqz v8, :cond_6
-
-    iget-object v8, v0, Lcom/google/firebase/sessions/SessionInfo;->firebaseAuthenticationToken:Ljava/lang/String;
-
-    goto :goto_6
+    iget-object p8, p0, Lcom/google/firebase/sessions/SessionInfo;->firebaseAuthenticationToken:Ljava/lang/String;
 
     :cond_6
-    move-object/from16 v8, p8
+    move-object p9, p7
 
-    :goto_6
-    move-object p1, v1
+    move-object p10, p8
 
-    move-object p2, v2
+    move-object p8, p6
 
-    move p3, v3
+    move-wide p6, p4
 
-    move-wide p4, v4
+    move-object p4, p2
 
-    move-object p6, v6
+    move p5, p3
 
-    move-object/from16 p7, v7
+    move-object p2, p0
 
-    move-object/from16 p8, v8
+    move-object p3, p1
 
-    invoke-virtual/range {p0 .. p8}, Lcom/google/firebase/sessions/SessionInfo;->copy(Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;)Lcom/google/firebase/sessions/SessionInfo;
+    invoke-virtual/range {p2 .. p10}, Lcom/google/firebase/sessions/SessionInfo;->copy(Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;)Lcom/google/firebase/sessions/SessionInfo;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 
@@ -288,47 +253,45 @@
 .end method
 
 .method public final copy(Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;)Lcom/google/firebase/sessions/SessionInfo;
-    .locals 10
+    .locals 9
 
-    const-string/jumbo v0, "sessionId"
+    const-string p0, "sessionId"
 
-    move-object v2, p1
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string p0, "firstSessionId"
 
-    const-string v0, "firstSessionId"
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v3, p2
+    const-string p0, "dataCollectionStatus"
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "dataCollectionStatus"
+    const-string p0, "firebaseInstallationId"
 
-    move-object/from16 v7, p6
+    move-object/from16 v7, p7
 
-    invoke-static {v7, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "firebaseInstallationId"
+    const-string p0, "firebaseAuthenticationToken"
 
-    move-object/from16 v8, p7
+    move-object/from16 v8, p8
 
-    invoke-static {v8, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "firebaseAuthenticationToken"
-
-    move-object/from16 v9, p8
-
-    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lcom/google/firebase/sessions/SessionInfo;
 
-    move-object v1, v0
+    move-object v1, p1
 
-    move v4, p3
+    move-object v2, p2
 
-    move-wide v5, p4
+    move v3, p3
 
-    invoke-direct/range {v1 .. v9}, Lcom/google/firebase/sessions/SessionInfo;-><init>(Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;)V
+    move-wide v4, p4
+
+    move-object v6, p6
+
+    invoke-direct/range {v0 .. v8}, Lcom/google/firebase/sessions/SessionInfo;-><init>(Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
@@ -513,19 +476,19 @@
 
     iget-object v2, p0, Lcom/google/firebase/sessions/SessionInfo;->firstSessionId:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget v2, p0, Lcom/google/firebase/sessions/SessionInfo;->sessionIndex:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget-wide v2, p0, Lcom/google/firebase/sessions/SessionInfo;->eventTimestampUs:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
@@ -541,7 +504,7 @@
 
     iget-object v0, p0, Lcom/google/firebase/sessions/SessionInfo;->firebaseInstallationId:Ljava/lang/String;
 
-    invoke-static {v2, v1, v0}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v2, v1, v0}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
@@ -617,7 +580,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

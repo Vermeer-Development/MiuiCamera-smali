@@ -56,13 +56,10 @@
 
     if-ltz p0, :cond_0
 
-    goto :goto_0
+    return v5
 
     :cond_0
-    move v5, v6
-
-    :goto_0
-    return v5
+    return v6
 
     :cond_1
     cmp-long v2, p3, v2
@@ -86,13 +83,10 @@
 
     if-gtz p0, :cond_3
 
-    goto :goto_1
+    return v5
 
     :cond_3
-    move v5, v6
-
-    :goto_1
-    return v5
+    return v6
 .end method
 
 .method public intersects(JJ)Z
@@ -125,7 +119,7 @@
     goto :goto_0
 
     :cond_0
-    move v3, v4
+    return v4
 
     :cond_1
     :goto_0
@@ -145,7 +139,7 @@
     goto :goto_1
 
     :cond_3
-    move v3, v4
+    return v4
 
     :cond_4
     :goto_1

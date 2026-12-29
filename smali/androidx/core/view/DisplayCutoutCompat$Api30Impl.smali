@@ -28,13 +28,11 @@
 .end method
 
 .method public static createDisplayCutout(Landroid/graphics/Insets;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Insets;)Landroid/view/DisplayCutout;
-    .locals 8
+    .locals 7
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
 
-    new-instance v7, Landroid/view/DisplayCutout;
-
-    move-object v0, v7
+    new-instance v0, Landroid/view/DisplayCutout;
 
     move-object v1, p0
 
@@ -50,7 +48,7 @@
 
     invoke-direct/range {v0 .. v6}, Landroid/view/DisplayCutout;-><init>(Landroid/graphics/Insets;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Insets;)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public static getWaterfallInsets(Landroid/view/DisplayCutout;)Landroid/graphics/Insets;

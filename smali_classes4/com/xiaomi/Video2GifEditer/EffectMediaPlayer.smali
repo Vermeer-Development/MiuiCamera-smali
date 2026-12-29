@@ -369,7 +369,7 @@
     const-string v0, "start preview "
 
     .line 4
-    invoke-static {p1, p2, v0, p0}, Landroidx/appcompat/app/h;->n(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2, v0, p0}, LC/g2;->j(JLjava/lang/String;Ljava/lang/String;)V
 
     .line 5
     invoke-static {p1, p2}, Lcom/xiaomi/Video2GifEditer/EffectMediaPlayer;->StartPreViewSourceidJni(J)V

@@ -34,7 +34,7 @@
         "()V",
         "Landroid/os/CancellationSignal;",
         "cancellationSignal",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "(Landroid/os/CancellationSignal;)V",
         "createCancellationSignal",
@@ -193,7 +193,7 @@
 .end method
 
 .method public static final rawQueryWithFactory(Landroid/database/sqlite/SQLiteDatabase;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroid/os/CancellationSignal;Landroid/database/sqlite/SQLiteDatabase$CursorFactory;)Landroid/database/Cursor;
-    .locals 6
+    .locals 2
     .annotation build Landroidx/annotation/RestrictTo;
         value = {
             .enum Landroidx/annotation/RestrictTo$Scope;->LIBRARY_GROUP:Landroidx/annotation/RestrictTo$Scope;
@@ -220,19 +220,19 @@
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v0, p0
+    move-object v1, p2
 
-    move-object v1, p5
+    move-object p2, p1
 
-    move-object v2, p1
+    move-object p1, p5
 
-    move-object v3, p2
+    move-object p5, p4
 
-    move-object v4, p3
+    move-object p4, p3
 
-    move-object v5, p4
+    move-object p3, v1
 
-    invoke-virtual/range {v0 .. v5}, Landroid/database/sqlite/SQLiteDatabase;->rawQueryWithFactory(Landroid/database/sqlite/SQLiteDatabase$CursorFactory;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroid/os/CancellationSignal;)Landroid/database/Cursor;
+    invoke-virtual/range {p0 .. p5}, Landroid/database/sqlite/SQLiteDatabase;->rawQueryWithFactory(Landroid/database/sqlite/SQLiteDatabase$CursorFactory;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroid/os/CancellationSignal;)Landroid/database/Cursor;
 
     move-result-object p0
 

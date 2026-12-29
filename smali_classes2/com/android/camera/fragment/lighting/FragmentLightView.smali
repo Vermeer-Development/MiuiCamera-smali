@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/i0;
+.implements LX3/i0;
 
 
 # instance fields
@@ -39,7 +39,7 @@
 
 .field public p:F
 
-.field public q:LA/L2;
+.field public q:LC/o2;
 
 
 # direct methods
@@ -77,7 +77,7 @@
 
 
 # virtual methods
-.method public final Ia()V
+.method public final Ha()V
     .locals 2
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -98,30 +98,378 @@
     return-void
 .end method
 
-.method public final Pd()V
+.method public final Rb([Lb6/I;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
+    .locals 9
+
+    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iput-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
+
+    invoke-static {p2, p3}, LC5/b;->y(Landroid/graphics/Rect;Landroid/graphics/Rect;)F
+
+    move-result p2
+
+    iput p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->p:F
+
+    iget-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    iget-object p3, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->n:Landroid/graphics/Matrix;
+
+    invoke-virtual {p3}, Landroid/graphics/Matrix;->reset()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->m:Landroid/graphics/Matrix;
+
+    invoke-virtual {v0}, Landroid/graphics/Matrix;->reset()V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
+
+    iget v2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->p:F
+
+    invoke-static {p3, v1, v2}, LC5/b;->u(Landroid/graphics/Matrix;Landroid/graphics/Rect;F)V
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lg0/s;->z()I
+
+    move-result v1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lu0/d;->f(Landroid/app/Activity;)I
+
+    move-result v2
+
+    invoke-static {v2, v1}, LH7/a;->f(II)I
+
+    move-result v2
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lg0/s;->K()Z
+
+    move-result v1
+
+    iget-object v3, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->q:LC/o2;
+
+    move-object v4, v3
+
+    iget v3, v4, LC/o2;->s:I
+
+    iget v4, v4, LC/o2;->t:I
+
+    invoke-virtual {p2}, Landroid/view/View;->getWidth()I
+
+    move-result v5
+
+    div-int/lit8 v5, v5, 0x2
+
+    invoke-virtual {p2}, Landroid/view/View;->getHeight()I
+
+    move-result p2
+
+    div-int/lit8 v6, p2, 0x2
+
+    iget-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
+
+    invoke-virtual {p2}, Landroid/graphics/Rect;->width()I
+
+    move-result v7
+
+    iget-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
+
+    invoke-virtual {p2}, Landroid/graphics/Rect;->height()I
+
+    move-result v8
+
+    invoke-static/range {v0 .. v8}, LH7/a;->m(Landroid/graphics/Matrix;ZIIIIIII)V
+
+    const/4 p2, 0x5
+
+    if-eqz p1, :cond_c
+
+    array-length v1, p1
+
+    if-nez v1, :cond_1
+
+    goto/16 :goto_4
+
+    :cond_1
+    array-length v1, p1
+
+    const/4 v2, 0x1
+
+    if-le v1, v2, :cond_2
+
+    const/16 p1, 0x8
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/lighting/FragmentLightView;->id(I)V
+
+    return-void
+
+    :cond_2
+    iget-wide v3, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->d:J
+
+    const-wide/16 v5, -0x1
+
+    cmp-long v1, v3, v5
+
+    if-nez v1, :cond_3
+
+    :goto_0
+    return-void
+
+    :cond_3
+    const/4 v1, 0x0
+
+    aget-object p1, p1, v1
+
+    iget-object p1, p1, Lb6/I;->a:Landroid/graphics/Rect;
+
+    iget-object v3, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    invoke-virtual {v3}, Lcom/android/camera/ui/LightingView;->getFaceViewRectF()Landroid/graphics/RectF;
+
+    move-result-object v3
+
+    invoke-virtual {v3, p1}, Landroid/graphics/RectF;->set(Landroid/graphics/Rect;)V
+
+    invoke-virtual {p3, v3}, Landroid/graphics/Matrix;->mapRect(Landroid/graphics/RectF;)Z
+
+    invoke-virtual {v0, v3}, Landroid/graphics/Matrix;->mapRect(Landroid/graphics/RectF;)Z
+
+    iget-object p1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    invoke-virtual {p1}, Lcom/android/camera/ui/LightingView;->getFaceViewRectF()Landroid/graphics/RectF;
+
+    move-result-object p1
+
+    iget-object p3, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    invoke-virtual {p3}, Lcom/android/camera/ui/LightingView;->getFocusRectF()Landroid/graphics/RectF;
+
+    move-result-object p3
+
+    iget v0, p3, Landroid/graphics/RectF;->right:F
+
+    iget v3, p1, Landroid/graphics/RectF;->left:F
+
+    cmpg-float v0, v0, v3
+
+    if-ltz v0, :cond_b
+
+    iget v0, p3, Landroid/graphics/RectF;->left:F
+
+    iget v4, p1, Landroid/graphics/RectF;->right:F
+
+    cmpl-float v4, v0, v4
+
+    if-gtz v4, :cond_b
+
+    iget v4, p3, Landroid/graphics/RectF;->bottom:F
+
+    iget v5, p1, Landroid/graphics/RectF;->top:F
+
+    cmpg-float v4, v4, v5
+
+    if-ltz v4, :cond_b
+
+    iget v4, p3, Landroid/graphics/RectF;->top:F
+
+    iget v5, p1, Landroid/graphics/RectF;->bottom:F
+
+    cmpl-float v4, v4, v5
+
+    if-gtz v4, :cond_b
+
+    invoke-static {v3, v0}, Ljava/lang/Math;->max(FF)F
+
+    move-result v0
+
+    iget v3, p1, Landroid/graphics/RectF;->right:F
+
+    iget v4, p3, Landroid/graphics/RectF;->right:F
+
+    invoke-static {v3, v4}, Ljava/lang/Math;->min(FF)F
+
+    move-result v3
+
+    iget v4, p1, Landroid/graphics/RectF;->top:F
+
+    iget v5, p3, Landroid/graphics/RectF;->top:F
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->max(FF)F
+
+    move-result v4
+
+    iget v5, p1, Landroid/graphics/RectF;->bottom:F
+
+    iget v6, p3, Landroid/graphics/RectF;->bottom:F
+
+    invoke-static {v5, v6}, Ljava/lang/Math;->min(FF)F
+
+    move-result v5
+
+    iget-object v6, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->c:Landroid/graphics/RectF;
+
+    invoke-virtual {v6, v0, v4, v3, v5}, Landroid/graphics/RectF;->set(FFFF)V
+
+    invoke-virtual {p1}, Landroid/graphics/RectF;->width()F
+
+    move-result v0
+
+    invoke-virtual {p1}, Landroid/graphics/RectF;->height()F
+
+    move-result p1
+
+    mul-float/2addr p1, v0
+
+    invoke-virtual {v6}, Landroid/graphics/RectF;->width()F
+
+    move-result v0
+
+    invoke-virtual {v6}, Landroid/graphics/RectF;->height()F
+
+    move-result v3
+
+    mul-float/2addr v3, v0
+
+    invoke-virtual {p3}, Landroid/graphics/RectF;->width()F
+
+    move-result v0
+
+    invoke-virtual {p3}, Landroid/graphics/RectF;->height()F
+
+    move-result p3
+
+    mul-float/2addr p3, v0
+
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    const/16 v4, 0xb8
+
+    if-eq v0, v4, :cond_5
+
+    const/16 v4, 0xcb
+
+    if-ne v0, v4, :cond_4
+
+    goto :goto_1
+
+    :cond_4
+    move v2, v1
+
+    :cond_5
+    :goto_1
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    const/high16 v1, 0x3f000000    # 0.5f
+
+    if-eqz v2, :cond_6
+
+    move v4, v1
+
+    goto :goto_2
+
+    :cond_6
+    move v4, v0
+
+    :goto_2
+    if-eqz v2, :cond_7
+
+    const/high16 v0, 0x3fc00000    # 1.5f
+
+    :cond_7
+    const v2, 0x3e4ccccd    # 0.2f
+
+    mul-float/2addr v2, p3
+
+    mul-float/2addr v2, v4
+
+    mul-float/2addr p3, v1
+
+    mul-float/2addr p3, v0
+
+    mul-float/2addr v1, p1
+
+    cmpg-float v0, v3, v1
+
+    if-gez v0, :cond_8
+
+    goto :goto_3
+
+    :cond_8
+    cmpg-float p2, v3, v2
+
+    if-gez p2, :cond_9
+
+    const/4 p2, 0x4
+
+    goto :goto_3
+
+    :cond_9
+    cmpg-float p2, v3, p3
+
+    if-gez p2, :cond_a
+
+    cmpg-float p1, p1, p3
+
+    if-gez p1, :cond_a
+
+    const/4 p2, 0x6
+
+    goto :goto_3
+
+    :cond_a
+    const/4 p2, 0x3
+
+    :cond_b
+    :goto_3
+    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/lighting/FragmentLightView;->id(I)V
+
+    return-void
+
+    :cond_c
+    :goto_4
+    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/lighting/FragmentLightView;->id(I)V
+
+    return-void
+.end method
+
+.method public final Rd()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->a:Landroid/view/View;
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/s0;
+    const-class v1, Lh0/y0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/s0;
+    check-cast v0, Lh0/y0;
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v0
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -165,354 +513,78 @@
     return-void
 .end method
 
-.method public final Sc([LZ5/K;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
-    .locals 10
+.method public final bd()Z
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMimoji"
+        type = 0x0
+    .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+    iget-boolean p0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->e:Z
 
-    if-nez v0, :cond_0
+    return p0
+.end method
 
-    return-void
+.method public final configFragmentData(LV/b;)V
+    .locals 2
 
-    :cond_0
-    iput-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
-    invoke-static {p2, p3}, Laa/D;->x(Landroid/graphics/Rect;Landroid/graphics/Rect;)F
+    const/4 p0, 0x0
 
-    move-result p2
+    new-array v0, p0, [I
 
-    iput p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->p:F
+    const/4 v1, 0x6
 
-    iget-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
-    iget-object p3, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->n:Landroid/graphics/Matrix;
+    const/4 v0, 0x7
 
-    invoke-virtual {p3}, Landroid/graphics/Matrix;->reset()V
+    new-array p0, p0, [I
 
-    iget-object v9, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->m:Landroid/graphics/Matrix;
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
-    invoke-virtual {v9}, Landroid/graphics/Matrix;->reset()V
+    const/16 p0, 0xf4
 
-    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
+    filled-new-array {p0}, [I
 
-    iget v1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->p:F
+    move-result-object p0
 
-    invoke-static {p3, v0, v1}, Laa/D;->o(Landroid/graphics/Matrix;Landroid/graphics/Rect;F)V
+    const/4 v0, 0x1
 
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Le0/o;->z()I
-
-    move-result v0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v1
-
-    invoke-static {v1}, Ls0/e;->f(Landroid/app/Activity;)I
-
-    move-result v1
-
-    invoke-static {v1, v0}, LBf/a;->h(II)I
-
-    move-result v2
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Le0/o;->K()Z
-
-    move-result v1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->q:LA/L2;
-
-    iget v3, v0, LA/L2;->s:I
-
-    iget v4, v0, LA/L2;->t:I
-
-    invoke-virtual {p2}, Landroid/view/View;->getWidth()I
-
-    move-result v0
-
-    div-int/lit8 v5, v0, 0x2
-
-    invoke-virtual {p2}, Landroid/view/View;->getHeight()I
-
-    move-result p2
-
-    div-int/lit8 v6, p2, 0x2
-
-    iget-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
-
-    invoke-virtual {p2}, Landroid/graphics/Rect;->width()I
-
-    move-result v7
-
-    iget-object p2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->o:Landroid/graphics/Rect;
-
-    invoke-virtual {p2}, Landroid/graphics/Rect;->height()I
-
-    move-result v8
-
-    move-object v0, v9
-
-    invoke-static/range {v0 .. v8}, LFg/C;->w(Landroid/graphics/Matrix;ZIIIIIII)V
-
-    const/4 p2, 0x5
-
-    if-eqz p1, :cond_c
-
-    array-length v0, p1
-
-    if-nez v0, :cond_1
-
-    goto/16 :goto_3
-
-    :cond_1
-    array-length v0, p1
-
-    const/4 v1, 0x1
-
-    if-le v0, v1, :cond_2
-
-    const/16 p1, 0x8
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/lighting/FragmentLightView;->Wc(I)V
-
-    return-void
-
-    :cond_2
-    iget-wide v2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->d:J
-
-    const-wide/16 v4, -0x1
-
-    cmp-long v0, v2, v4
-
-    if-nez v0, :cond_3
-
-    return-void
-
-    :cond_3
-    const/4 v0, 0x0
-
-    aget-object p1, p1, v0
-
-    iget-object p1, p1, LZ5/K;->a:Landroid/graphics/Rect;
-
-    iget-object v2, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
-
-    invoke-virtual {v2}, Lcom/android/camera/ui/LightingView;->getFaceViewRectF()Landroid/graphics/RectF;
-
-    move-result-object v2
-
-    invoke-virtual {v2, p1}, Landroid/graphics/RectF;->set(Landroid/graphics/Rect;)V
-
-    invoke-virtual {p3, v2}, Landroid/graphics/Matrix;->mapRect(Landroid/graphics/RectF;)Z
-
-    invoke-virtual {v9, v2}, Landroid/graphics/Matrix;->mapRect(Landroid/graphics/RectF;)Z
-
-    iget-object p1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
-
-    invoke-virtual {p1}, Lcom/android/camera/ui/LightingView;->getFaceViewRectF()Landroid/graphics/RectF;
-
-    move-result-object p1
-
-    iget-object p3, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
-
-    invoke-virtual {p3}, Lcom/android/camera/ui/LightingView;->getFocusRectF()Landroid/graphics/RectF;
-
-    move-result-object p3
-
-    iget v2, p3, Landroid/graphics/RectF;->right:F
-
-    iget v3, p1, Landroid/graphics/RectF;->left:F
-
-    cmpg-float v2, v2, v3
-
-    if-ltz v2, :cond_b
-
-    iget v2, p3, Landroid/graphics/RectF;->left:F
-
-    iget v4, p1, Landroid/graphics/RectF;->right:F
-
-    cmpl-float v4, v2, v4
-
-    if-gtz v4, :cond_b
-
-    iget v4, p3, Landroid/graphics/RectF;->bottom:F
-
-    iget v5, p1, Landroid/graphics/RectF;->top:F
-
-    cmpg-float v4, v4, v5
-
-    if-ltz v4, :cond_b
-
-    iget v4, p3, Landroid/graphics/RectF;->top:F
-
-    iget v5, p1, Landroid/graphics/RectF;->bottom:F
-
-    cmpl-float v4, v4, v5
-
-    if-gtz v4, :cond_b
-
-    invoke-static {v3, v2}, Ljava/lang/Math;->max(FF)F
-
-    move-result v2
-
-    iget v3, p1, Landroid/graphics/RectF;->right:F
-
-    iget v4, p3, Landroid/graphics/RectF;->right:F
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->min(FF)F
-
-    move-result v3
-
-    iget v4, p1, Landroid/graphics/RectF;->top:F
-
-    iget v5, p3, Landroid/graphics/RectF;->top:F
-
-    invoke-static {v4, v5}, Ljava/lang/Math;->max(FF)F
-
-    move-result v4
-
-    iget v5, p1, Landroid/graphics/RectF;->bottom:F
-
-    iget v6, p3, Landroid/graphics/RectF;->bottom:F
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->min(FF)F
-
-    move-result v5
-
-    iget-object v6, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->c:Landroid/graphics/RectF;
-
-    invoke-virtual {v6, v2, v4, v3, v5}, Landroid/graphics/RectF;->set(FFFF)V
-
-    invoke-virtual {p1}, Landroid/graphics/RectF;->width()F
-
-    move-result v2
-
-    invoke-virtual {p1}, Landroid/graphics/RectF;->height()F
-
-    move-result p1
-
-    mul-float/2addr p1, v2
-
-    invoke-virtual {v6}, Landroid/graphics/RectF;->width()F
-
-    move-result v2
-
-    invoke-virtual {v6}, Landroid/graphics/RectF;->height()F
-
-    move-result v3
-
-    mul-float/2addr v3, v2
-
-    invoke-virtual {p3}, Landroid/graphics/RectF;->width()F
-
-    move-result v2
-
-    invoke-virtual {p3}, Landroid/graphics/RectF;->height()F
-
-    move-result p3
-
-    mul-float/2addr p3, v2
-
-    iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    const/16 v4, 0xb8
-
-    if-eq v2, v4, :cond_5
-
-    const/16 v4, 0xcb
-
-    if-ne v2, v4, :cond_4
-
-    goto :goto_0
-
-    :cond_4
-    move v1, v0
-
-    :cond_5
-    :goto_0
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    const/high16 v2, 0x3f000000    # 0.5f
-
-    if-eqz v1, :cond_6
-
-    move v4, v2
-
-    goto :goto_1
-
-    :cond_6
-    move v4, v0
-
-    :goto_1
-    if-eqz v1, :cond_7
-
-    const/high16 v0, 0x3fc00000    # 1.5f
-
-    :cond_7
-    const v1, 0x3e4ccccd    # 0.2f
-
-    mul-float/2addr v1, p3
-
-    mul-float/2addr v1, v4
-
-    mul-float/2addr p3, v2
-
-    mul-float/2addr p3, v0
-
-    mul-float/2addr v2, p1
-
-    cmpg-float v0, v3, v2
-
-    if-gez v0, :cond_8
-
-    goto :goto_2
-
-    :cond_8
-    cmpg-float p2, v3, v1
-
-    if-gez p2, :cond_9
-
-    const/4 p2, 0x4
-
-    goto :goto_2
-
-    :cond_9
-    cmpg-float p2, v3, p3
-
-    if-gez p2, :cond_a
-
-    cmpg-float p1, p1, p3
-
-    if-gez p1, :cond_a
-
-    const/4 p2, 0x6
-
-    goto :goto_2
-
-    :cond_a
-    const/4 p2, 0x3
-
-    :cond_b
-    :goto_2
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/lighting/FragmentLightView;->Wc(I)V
-
-    return-void
-
-    :cond_c
-    :goto_3
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/lighting/FragmentLightView;->Wc(I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
 
-.method public final Wc(I)V
+.method public final getFragmentId()I
+    .locals 0
+
+    const/16 p0, 0xff8
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    const p0, 0x7f0e00f6
+
+    return p0
+.end method
+
+.method public final getLogTag()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string p0, "FragmentLightView"
+
+    return-object p0
+.end method
+
+.method public final id(I)V
     .locals 4
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -545,7 +617,7 @@
 
     const-string v0, ""
 
-    invoke-static {p1, v0}, LA/T;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LM4/w;->g(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -559,80 +631,9 @@
 
     const/16 v0, 0xa1
 
-    invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/lighting/FragmentLightView;->vd(II)V
+    invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/lighting/FragmentLightView;->yd(II)V
 
     return-void
-.end method
-
-.method public final ad()Z
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportMimoji"
-        type = 0x0
-    .end annotation
-
-    iget-boolean p0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->e:Z
-
-    return p0
-.end method
-
-.method public final configFragmentData(LT/b;)V
-    .locals 2
-
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
-
-    const/4 p0, 0x0
-
-    new-array v0, p0, [I
-
-    const/4 v1, 0x6
-
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
-
-    const/4 v0, 0x7
-
-    new-array p0, p0, [I
-
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
-
-    const/16 p0, 0xf4
-
-    filled-new-array {p0}, [I
-
-    move-result-object p0
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
-
-    return-void
-.end method
-
-.method public final getFragmentId()I
-    .locals 0
-
-    const/16 p0, 0xff8
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    const p0, 0x7f0e00f6
-
-    return p0
-.end method
-
-.method public final getLogTag()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    const-string p0, "FragmentLightView"
-
-    return-object p0
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -672,11 +673,11 @@
 
     check-cast p1, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->R()LA/L2;
+    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->S()LC/o2;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->q:LA/L2;
+    iput-object p1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->q:LC/o2;
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->l:Z
 
@@ -687,23 +688,24 @@
     return-void
 .end method
 
-.method public final n6()V
-    .locals 2
+.method public final nb(Z)V
+    .locals 3
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
         key = "isSupportMimoji"
         type = 0x0
     .end annotation
 
-    iget v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->g:I
+    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
 
-    const/16 v1, 0xa2
+    new-instance v1, LRe/d;
 
-    if-eq v1, v0, :cond_0
+    const/4 v2, 0x3
 
-    iput v1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->g:I
+    invoke-direct {v1, p0, p1, v2}, LRe/d;-><init>(Ljava/lang/Object;ZI)V
 
-    :cond_0
+    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
     return-void
 .end method
 
@@ -734,7 +736,27 @@
 
     if-ne p1, p2, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/lighting/FragmentLightView;->Pd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/lighting/FragmentLightView;->Rd()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final o6()V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMimoji"
+        type = 0x0
+    .end annotation
+
+    iget v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->g:I
+
+    const/16 v1, 0xa2
+
+    if-eq v1, v0, :cond_0
+
+    iput v1, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->g:I
 
     :cond_0
     return-void
@@ -749,15 +771,15 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/BaseFragment;->onAttach(Landroid/content/Context;)V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/o;
+    new-instance p1, Lcom/android/camera/module/k;
 
-    const/16 v0, 0x18
+    const/16 v0, 0x17
 
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/o;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/module/k;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -769,15 +791,15 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onDetach()V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/xiaomi/microfilm/milive/mode/b;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/e;
 
-    const/16 v1, 0x8
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -792,27 +814,6 @@
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->e:Z
-
-    return-void
-.end method
-
-.method public final pb(Z)V
-    .locals 3
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportMimoji"
-        type = 0x0
-    .end annotation
-
-    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
-
-    new-instance v1, Lbd/c;
-
-    const/4 v2, 0x2
-
-    invoke-direct {v1, p0, p1, v2}, Lbd/c;-><init>(Ljava/lang/Object;ZI)V
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
@@ -847,17 +848,17 @@
 
     if-eqz p1, :cond_1
 
-    iget-object p1, p1, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p1, p1, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
     const/4 p2, -0x1
 
-    iput p2, p1, Lk5/h;->p:I
+    iput p2, p1, Lm5/h;->p:I
 
     const/4 p2, 0x0
 
-    iput-boolean p2, p1, Lk5/h;->c:Z
+    iput-boolean p2, p1, Lm5/h;->c:Z
 
-    invoke-virtual {p1}, Lk5/h;->a()V
+    invoke-virtual {p1}, Lm5/h;->a()V
 
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -866,21 +867,21 @@
 
     const/4 p2, 0x5
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/lighting/FragmentLightView;->vd(II)V
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/lighting/FragmentLightView;->yd(II)V
 
     const/4 p0, 0x4
 
     if-ne p3, p0, :cond_2
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lfd/b;
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/k;
 
-    const/4 p2, 0x2
+    const/16 p2, 0x1d
 
-    invoke-direct {p1, p2}, Lfd/b;-><init>(I)V
+    invoke-direct {p1, p2}, Lcom/android/camera/features/mode/cinematic/k;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -888,49 +889,30 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/i0;
+    const-class v0, LX3/i0;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final se(I)V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportMimoji"
-        type = 0x0
-    .end annotation
-
-    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
-
-    new-instance v1, Lcom/android/camera/fragment/lighting/FragmentLightView$a;
-
-    invoke-direct {v1, p0, p1}, Lcom/android/camera/fragment/lighting/FragmentLightView$a;-><init>(Lcom/android/camera/fragment/lighting/FragmentLightView;I)V
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    return-void
-.end method
-
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/i0;
+    const-class v0, LX3/i0;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -944,17 +926,17 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/lighting/FragmentLightView;->Pd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/lighting/FragmentLightView;->Rd()V
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getBaseModule()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LA/K0;
+    new-instance p2, LC/h3;
 
-    const/16 v0, 0x19
+    const/16 v0, 0x16
 
-    invoke-direct {p2, v0}, LA/K0;-><init>(I)V
+    invoke-direct {p2, v0}, LC/h3;-><init>(I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -988,7 +970,39 @@
     return-void
 .end method
 
-.method public final declared-synchronized vd(II)V
+.method public final we(I)V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMimoji"
+        type = 0x0
+    .end annotation
+
+    iget-object v0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    new-instance v1, Lcom/android/camera/fragment/lighting/FragmentLightView$a;
+
+    invoke-direct {v1, p0, p1}, Lcom/android/camera/fragment/lighting/FragmentLightView$a;-><init>(Lcom/android/camera/fragment/lighting/FragmentLightView;I)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method public final xb()Z
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportPortraitLighting"
+        type = 0x2
+    .end annotation
+
+    iget-boolean p0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->l:Z
+
+    return p0
+.end method
+
+.method public final declared-synchronized yd(II)V
     .locals 8
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -1017,7 +1031,7 @@
     :try_start_0
     iget v5, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->i:I
 
-    sget-object v7, Lgd/q;->a:Ljava/lang/String;
+    sget-object v7, Lid/q;->a:Ljava/lang/String;
 
     packed-switch v5, :pswitch_data_0
 
@@ -1027,22 +1041,22 @@
     goto :goto_0
 
     :pswitch_1
-    const v7, 0x7f1408d5
+    const v7, 0x7f1409a1
 
     goto :goto_0
 
     :pswitch_2
-    const v7, 0x7f1408d0
+    const v7, 0x7f14099c
 
     goto :goto_0
 
     :pswitch_3
-    const v7, 0x7f1408d1
+    const v7, 0x7f14099d
 
     goto :goto_0
 
     :pswitch_4
-    const v7, 0x7f1408f7
+    const v7, 0x7f1409c3
 
     :goto_0
     iput v7, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->j:I
@@ -1094,7 +1108,7 @@
     if-ne v3, p1, :cond_1
 
     :try_start_1
-    invoke-static {p2}, Lgd/q;->d(I)I
+    invoke-static {p2}, Lid/q;->d(I)I
 
     move-result v3
 
@@ -1259,17 +1273,4 @@
         :pswitch_2
         :pswitch_1
     .end packed-switch
-.end method
-
-.method public final yb()Z
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportPortraitLighting"
-        type = 0x2
-    .end annotation
-
-    iget-boolean p0, p0, Lcom/android/camera/fragment/lighting/FragmentLightView;->l:Z
-
-    return p0
 .end method

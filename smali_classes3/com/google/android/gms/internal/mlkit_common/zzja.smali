@@ -30,7 +30,7 @@
 
     const-string v2, "imageInfo"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -38,7 +38,7 @@
 
     const-string v2, "detectorOptions"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -46,29 +46,29 @@
 
     const-string v2, "loadDurationMs"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x4
 
-    const-string/jumbo v2, "sessionDurationMs"
+    const-string v2, "sessionDurationMs"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x5
 
-    const-string/jumbo v2, "sessionTotalInferenceDurationMs"
+    const-string v2, "sessionTotalInferenceDurationMs"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x6
 
-    invoke-static {v1, v0}, LA3/h2;->j(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LC3/A2;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

@@ -238,10 +238,14 @@
 
     invoke-direct {p0, p2, p1}, Lorg/apache/poi/hdf/event/EventBridge;->createSectionHdrFtr(II)Lorg/apache/poi/hdf/model/hdftypes/HeaderFooter;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -1306,7 +1310,7 @@
 
     invoke-interface {v1, v0, v2, p1}, Lorg/apache/poi/hdf/event/HDFParsingListener;->tableRowEnd(Lorg/apache/poi/hdf/model/hdftypes/TableProperties;II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v1}, Lorg/apache/poi/hdf/model/hdftypes/definitions/PAPAbstractType;->getIlfo()I
@@ -1329,7 +1333,7 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lorg/apache/poi/hdf/event/EventBridge;->_listener:Lorg/apache/poi/hdf/event/HDFParsingListener;
@@ -1352,7 +1356,6 @@
 
     invoke-interface {v0, v1, v2, p1}, Lorg/apache/poi/hdf/event/HDFParsingListener;->paragraph(Lorg/apache/poi/hdf/model/hdftypes/ParagraphProperties;II)V
 
-    :goto_0
     return-void
 .end method
 

@@ -315,7 +315,7 @@
     return-object p0
 .end method
 
-.method public static final use(Ljava/io/Closeable;Lzf/l;)Ljava/lang/Object;
+.method public static final use(Ljava/io/Closeable;LCf/l;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -324,12 +324,12 @@
             "R:",
             "Ljava/lang/Object;",
             ">(TT;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;+TR;>;)TR;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Lokio/Okio__OkioKt;->use(Ljava/io/Closeable;Lzf/l;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Lokio/Okio__OkioKt;->use(Ljava/io/Closeable;LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 

@@ -125,13 +125,12 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 
@@ -198,7 +197,9 @@
     goto :goto_1
 
     :cond_3
-    const/4 p1, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_4
     :goto_1
@@ -266,7 +267,7 @@
 
     if-eqz p0, :cond_2
 
-    move v2, v6
+    return v6
 
     :cond_2
     return v2

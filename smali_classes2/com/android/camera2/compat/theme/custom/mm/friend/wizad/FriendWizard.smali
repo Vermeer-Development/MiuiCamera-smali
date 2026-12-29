@@ -20,9 +20,9 @@
 
 
 # instance fields
-.field private final eventsIDM:LDb/j;
+.field private final eventsIDM:LFb/j;
 
-.field private final eventsTCP:LAb/l;
+.field private final eventsTCP:LCb/k;
 
 .field private final iCallBack:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$ICallBack;
 
@@ -30,7 +30,7 @@
 
 .field private final mActivity:Lcom/android/camera/ActivityBase;
 
-.field private mClientManager:LDb/g;
+.field private mClientManager:LFb/f;
 
 .field private mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -39,7 +39,7 @@
         value = {
             "Ljava/util/Map<",
             "Ljava/lang/String;",
-            "LI0/c;",
+            "LK0/c;",
             ">;"
         }
     .end annotation
@@ -47,9 +47,9 @@
 
 .field private mSelectedRemoteDeviceId:Ljava/lang/String;
 
-.field private mServerManager:LDb/g;
+.field private mServerManager:LFb/f;
 
-.field private final mSocketManager:LAb/A;
+.field private final mSocketManager:LCb/y;
 
 .field private final mTimerThreadHandler:Landroid/os/Handler;
 
@@ -62,7 +62,7 @@
 
     const-string v0, "FriendWizard"
 
-    invoke-static {v0}, LFb/b;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -108,13 +108,13 @@
 
     invoke-direct {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$1;-><init>(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;)V
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LDb/j;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LFb/j;
 
     new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$2;
 
     invoke-direct {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$2;-><init>(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;)V
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsTCP:LAb/l;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsTCP:LCb/k;
 
     if-eqz p1, :cond_0
 
@@ -122,9 +122,9 @@
 
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->iCallBack:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$ICallBack;
 
-    sget-object p1, LAb/A$b;->a:LAb/A;
+    sget-object p1, LCb/y$b;->a:LCb/y;
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
     return-void
 
@@ -138,10 +138,10 @@
     throw p0
 .end method
 
-.method public static synthetic a(LI0/c;)Z
+.method public static synthetic a(LK0/c;)Z
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->lambda$getRemoteDeviceList$0(LI0/c;)Z
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->lambda$getRemoteDeviceList$0(LK0/c;)Z
 
     move-result p0
 
@@ -187,25 +187,25 @@
 
     const/4 v2, 0x2
 
-    invoke-static {v0, v2, v1}, LDb/g;->o(Landroid/app/Application;IB)LDb/g;
+    invoke-static {v0, v2, v1}, LFb/f;->o(Landroid/app/Application;IB)LFb/f;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LDb/j;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LFb/j;
 
-    invoke-virtual {v0, v1}, LDb/g;->n(LDb/j;)V
+    invoke-virtual {v0, v1}, LFb/f;->n(LFb/j;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
-    invoke-virtual {v0}, LDb/g;->i()V
+    invoke-virtual {v0}, LFb/f;->i()V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
     const v0, 0xbabe
 
-    invoke-virtual {p0, v0}, Lic/e;->e(I)V
+    invoke-virtual {p0, v0}, Lkc/e;->e(I)V
 
     return-void
 .end method
@@ -231,25 +231,25 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v2, v1}, LDb/g;->o(Landroid/app/Application;IB)LDb/g;
+    invoke-static {v0, v2, v1}, LFb/f;->o(Landroid/app/Application;IB)LFb/f;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LDb/j;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LFb/j;
 
-    invoke-virtual {v0, v1}, LDb/g;->n(LDb/j;)V
+    invoke-virtual {v0, v1}, LFb/f;->n(LFb/j;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
-    invoke-virtual {v0}, LDb/g;->i()V
+    invoke-virtual {v0}, LFb/f;->i()V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
     const v0, 0xbabe
 
-    invoke-virtual {p0, v0}, Lic/e;->e(I)V
+    invoke-virtual {p0, v0}, Lkc/e;->e(I)V
 
     return-void
 .end method
@@ -270,10 +270,10 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic f(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;)LAb/A;
+.method public static bridge synthetic f(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;)LCb/y;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
     return-object p0
 .end method
@@ -312,11 +312,11 @@
 
     move-result-object v0
 
-    check-cast v0, LI0/c;
+    check-cast v0, LK0/c;
 
     if-eqz v0, :cond_0
 
-    iget-object v1, v0, LI0/c;->e:Ljava/lang/String;
+    iget-object v1, v0, LK0/c;->e:Ljava/lang/String;
 
     if-eqz v1, :cond_0
 
@@ -326,14 +326,13 @@
 
     if-eqz v1, :cond_0
 
-    iget-object p0, v0, LI0/c;->d:Ljava/lang/String;
+    iget-object p0, v0, LK0/c;->d:Ljava/lang/String;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const-string p0, ""
 
-    :goto_0
     return-object p0
 .end method
 
@@ -367,9 +366,9 @@
 
     move-result-object v0
 
-    check-cast v0, LI0/c;
+    check-cast v0, LK0/c;
 
-    iget-object v1, v0, LI0/c;->b:Ljava/lang/String;
+    iget-object v1, v0, LK0/c;->b:Ljava/lang/String;
 
     invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -377,14 +376,13 @@
 
     if-eqz v1, :cond_0
 
-    iget-object p0, v0, LI0/c;->e:Ljava/lang/String;
+    iget-object p0, v0, LK0/c;->e:Ljava/lang/String;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -399,15 +397,15 @@
 .method private handleWifiLost()V
     .locals 2
 
-    sget-object v0, LAb/A$b;->a:LAb/A;
+    sget-object v0, LCb/y$b;->a:LCb/y;
 
-    invoke-virtual {v0}, LAb/A;->e()Z
+    invoke-virtual {v0}, LCb/y;->e()Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    invoke-virtual {v0}, LAb/A;->d()Z
+    invoke-virtual {v0}, LCb/y;->d()Z
 
     move-result v0
 
@@ -431,22 +429,21 @@
     return-object v0
 .end method
 
-.method private static synthetic lambda$getRemoteDeviceList$0(LI0/c;)Z
+.method private static synthetic lambda$getRemoteDeviceList$0(LK0/c;)Z
     .locals 1
 
-    iget p0, p0, LI0/c;->h:I
+    iget p0, p0, LK0/c;->h:I
 
     const/4 v0, 0x1
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private registerWifiState()V
@@ -497,7 +494,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -506,7 +503,7 @@
 
     const-string v1, "registerWifiState: "
 
-    invoke-static {p0, v1}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -517,7 +514,6 @@
     invoke-static {v0, p0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -532,14 +528,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->TAG:Ljava/lang/String;
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "showDialog: "
+    const-string v2, "showDialog: "
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -597,6 +593,7 @@
     invoke-virtual {v1, p0, v0}, Landroidx/fragment/app/DialogFragment;->show(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -614,7 +611,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -623,7 +620,7 @@
 
     const-string/jumbo v1, "unRegisterWifiState: "
 
-    invoke-static {p0, v1}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -634,7 +631,6 @@
     invoke-static {v0, p0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -676,7 +672,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1}, LFb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1}, LHb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -690,7 +686,7 @@
 
     invoke-static {v3, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -700,7 +696,7 @@
 
     invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1}, LFb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1}, LHb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -716,23 +712,23 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, LAb/A;->c:LAb/c;
+    iget-object v0, p0, LCb/y;->c:LCb/b;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, LAb/c;->a()Z
+    invoke-virtual {v0}, LCb/b;->a()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, LAb/A;->c:LAb/c;
+    iget-object v0, p0, LCb/y;->c:LCb/b;
 
-    iget-object v0, v0, LAb/c;->b:LAb/C;
+    iget-object v0, v0, LCb/b;->b:LCb/A;
 
-    iget-object v0, v0, LAb/C;->c:LAb/C$a;
+    iget-object v0, v0, LCb/A;->c:LCb/A$a;
 
-    iget-object v0, v0, LAb/C$a;->c:Ljava/net/Socket;
+    iget-object v0, v0, LCb/A$a;->c:Ljava/net/Socket;
 
     if-eqz v0, :cond_0
 
@@ -756,7 +752,7 @@
 
     if-eqz v0, :cond_1
 
-    iget-object p1, p0, LAb/A;->c:LAb/c;
+    iget-object p1, p0, LCb/y;->c:LCb/b;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -772,53 +768,53 @@
 
     const-string/jumbo v2, "type"
 
-    invoke-static {v0, v2, v1}, LAb/c;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v0, v2, v1}, LCb/b;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, LAb/c;->e(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, LCb/b;->e(Ljava/lang/String;)V
 
     goto :goto_1
 
     :cond_1
-    new-instance v0, LAb/c;
+    new-instance v0, LCb/b;
 
-    invoke-direct {v0, p0}, LAb/c;-><init>(LAb/l;)V
+    invoke-direct {v0, p0}, LCb/b;-><init>(LCb/k;)V
 
-    iput-object v0, p0, LAb/A;->c:LAb/c;
+    iput-object v0, p0, LCb/y;->c:LCb/b;
 
-    sget-object v2, LAb/c$a;->a:LAb/c$a;
+    sget-object v2, LCb/b$a;->a:LCb/b$a;
 
-    iput-object v2, v0, LAb/c;->d:LAb/c$a;
+    iput-object v2, v0, LCb/b;->d:LCb/b$a;
 
-    iput-boolean v1, v0, LAb/c;->e:Z
+    iput-boolean v1, v0, LCb/b;->e:Z
 
-    new-instance v1, LAb/a;
+    new-instance v1, LCb/a;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v2, v0, p1}, LAb/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LCb/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    iget-object p1, v0, LAb/c;->a:Ljava/util/concurrent/ExecutorService;
+    iget-object p1, v0, LCb/b;->a:Ljava/util/concurrent/ExecutorService;
 
     invoke-interface {p1, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     :goto_1
-    iget-object p1, p0, LAb/A;->c:LAb/c;
+    iget-object p1, p0, LCb/y;->c:LCb/b;
 
-    iput-object p1, p0, LAb/A;->e:LAb/c;
+    iput-object p1, p0, LCb/y;->e:LCb/b;
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "key_multi_link_click"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -826,29 +822,29 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_feature_name"
 
     const-string v0, "click_invitation"
 
-    invoke-virtual {p0, v0, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v0, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method
@@ -864,9 +860,9 @@
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    invoke-virtual {p0}, LAb/A;->b()V
+    invoke-virtual {p0}, LCb/y;->b()V
 
     return-void
 .end method
@@ -916,7 +912,7 @@
     return-object p0
 .end method
 
-.method public getRemoteDeviceById(Ljava/lang/String;)LI0/c;
+.method public getRemoteDeviceById(Ljava/lang/String;)LK0/c;
     .locals 2
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -958,11 +954,11 @@
 
     move-result-object v0
 
-    check-cast v0, LI0/c;
+    check-cast v0, LK0/c;
 
     if-eqz v0, :cond_0
 
-    iget-object v1, v0, LI0/c;->b:Ljava/lang/String;
+    iget-object v1, v0, LK0/c;->b:Ljava/lang/String;
 
     invoke-static {v1, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -970,13 +966,12 @@
 
     if-eqz v1, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public getRemoteDeviceList()Ljava/util/List;
@@ -985,7 +980,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "LI0/c;",
+            "LK0/c;",
             ">;"
         }
     .end annotation
@@ -1000,11 +995,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;
+    new-instance v0, LC/D1;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;-><init>(I)V
+    invoke-direct {v0, v1}, LC/D1;-><init>(I)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
@@ -1131,11 +1126,11 @@
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsTCP:LAb/l;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsTCP:LCb/k;
 
-    invoke-virtual {v0, p0}, LAb/A;->f(LAb/l;)V
+    invoke-virtual {v0, p0}, LCb/y;->f(LCb/k;)V
 
     return-void
 .end method
@@ -1151,11 +1146,11 @@
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsTCP:LAb/l;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsTCP:LCb/k;
 
-    invoke-virtual {v0, p0}, LAb/A;->a(LAb/l;)V
+    invoke-virtual {v0, p0}, LCb/y;->a(LCb/k;)V
 
     return-void
 .end method
@@ -1224,13 +1219,13 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->startTimer(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    iget-object v0, p0, LAb/A;->d:LAb/c;
+    iget-object v0, p0, LCb/y;->d:LCb/b;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, LAb/c;->a()Z
+    invoke-virtual {v0}, LCb/b;->a()Z
 
     move-result v0
 
@@ -1246,9 +1241,9 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, LAb/A;->d:LAb/c;
+    iget-object v0, p0, LCb/y;->d:LCb/b;
 
-    iput-object v0, p0, LAb/A;->e:LAb/c;
+    iput-object v0, p0, LCb/y;->e:LCb/b;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1264,24 +1259,24 @@
 
     const-string/jumbo v2, "type"
 
-    invoke-static {p0, v2, v1}, LAb/c;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {p0, v2, v1}, LCb/b;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-virtual {v0, p0}, LAb/c;->e(Ljava/lang/String;)V
+    invoke-virtual {v0, p0}, LCb/b;->e(Ljava/lang/String;)V
 
     :cond_0
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_multi_link_click"
 
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -1289,29 +1284,29 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p0, LUb/h;->b:LUb/f;
+    iput-object v0, p0, LWb/h;->b:LWb/f;
 
     const-string v0, "attr_feature_name"
 
     const-string v1, "accept"
 
-    invoke-virtual {p0, v1, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v1, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method
@@ -1319,19 +1314,19 @@
 .method public sendCancelConnect()V
     .locals 3
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    iget-object v0, p0, LAb/A;->c:LAb/c;
+    iget-object v0, p0, LCb/y;->c:LCb/b;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, LAb/c;->a()Z
+    invoke-virtual {v0}, LCb/b;->a()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, LAb/A;->c:LAb/c;
+    iget-object p0, p0, LCb/y;->c:LCb/b;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1347,13 +1342,13 @@
 
     const-string/jumbo v2, "type"
 
-    invoke-static {v0, v2, v1}, LAb/c;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v0, v2, v1}, LCb/b;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, LAb/c;->e(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, LCb/b;->e(Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -1362,9 +1357,9 @@
 .method public sendExtendMsg(ILjava/lang/String;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    invoke-virtual {p0, p1, p2}, LAb/A;->h(ILjava/lang/String;)V
+    invoke-virtual {p0, p1, p2}, LCb/y;->h(ILjava/lang/String;)V
 
     return-void
 .end method
@@ -1372,19 +1367,19 @@
 .method public sendLeave()V
     .locals 3
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    iget-object v0, p0, LAb/A;->c:LAb/c;
+    iget-object v0, p0, LCb/y;->c:LCb/b;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, LAb/c;->a()Z
+    invoke-virtual {v0}, LCb/b;->a()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, LAb/A;->c:LAb/c;
+    iget-object p0, p0, LCb/y;->c:LCb/b;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1400,13 +1395,13 @@
 
     const-string/jumbo v2, "type"
 
-    invoke-static {v0, v2, v1}, LAb/c;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v0, v2, v1}, LCb/b;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, LAb/c;->e(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, LCb/b;->e(Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -1415,19 +1410,19 @@
 .method public sendRejectAck()V
     .locals 3
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    iget-object v0, p0, LAb/A;->c:LAb/c;
+    iget-object v0, p0, LCb/y;->c:LCb/b;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, LAb/c;->a()Z
+    invoke-virtual {v0}, LCb/b;->a()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, LAb/A;->c:LAb/c;
+    iget-object p0, p0, LCb/y;->c:LCb/b;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1443,13 +1438,13 @@
 
     const-string/jumbo v2, "type"
 
-    invoke-static {v0, v2, v1}, LAb/c;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v0, v2, v1}, LCb/b;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, LAb/c;->e(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, LCb/b;->e(Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -1462,13 +1457,13 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->stopTimer(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
-    iget-object v1, v0, LAb/A;->d:LAb/c;
+    iget-object v1, v0, LCb/y;->d:LCb/b;
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {v1}, LAb/c;->a()Z
+    invoke-virtual {v1}, LCb/b;->a()Z
 
     move-result v1
 
@@ -1484,21 +1479,21 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, LAb/A;->c:LAb/c;
+    iget-object v1, v0, LCb/y;->c:LCb/b;
 
     if-eqz v1, :cond_0
 
-    iget-boolean v1, v1, LAb/c;->f:Z
+    iget-boolean v1, v1, LCb/b;->f:Z
 
     if-nez v1, :cond_1
 
     :cond_0
-    iget-object v1, v0, LAb/A;->d:LAb/c;
+    iget-object v1, v0, LCb/y;->d:LCb/b;
 
-    iput-object v1, v0, LAb/A;->e:LAb/c;
+    iput-object v1, v0, LCb/y;->e:LCb/b;
 
     :cond_1
-    iget-object v0, v0, LAb/A;->d:LAb/c;
+    iget-object v0, v0, LCb/y;->d:LCb/b;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1514,28 +1509,28 @@
 
     const-string/jumbo v3, "type"
 
-    invoke-static {v1, v3, v2}, LAb/c;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v1, v3, v2}, LCb/b;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     invoke-virtual {v1}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, LAb/c;->e(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, LCb/b;->e(Ljava/lang/String;)V
 
     :cond_2
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->stopServerChannel()V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->createTcpServerChannel()V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_multi_link_click"
 
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -1543,29 +1538,29 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p0, LUb/h;->b:LUb/f;
+    iput-object v0, p0, LWb/h;->b:LWb/f;
 
     const-string v0, "attr_feature_name"
 
     const-string v1, "reject"
 
-    invoke-virtual {p0, v1, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v1, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method
@@ -1696,7 +1691,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
     if-nez v0, :cond_0
 
@@ -1707,7 +1702,7 @@
     :cond_0
     const/16 p0, 0x100
 
-    invoke-virtual {v0, p0}, Lic/e;->e(I)V
+    invoke-virtual {v0, p0}, Lkc/e;->e(I)V
 
     return-void
 .end method
@@ -1715,7 +1710,7 @@
 .method public startFriendShotService()V
     .locals 9
 
-    const v0, 0x7f140727
+    const v0, 0x7f140783
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->showDialog(I)V
 
@@ -1729,7 +1724,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LBb/b;->d(Landroid/content/Context;)Z
+    invoke-static {v0}, LDb/b;->d(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1740,7 +1735,7 @@
     :cond_0
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "startFriendShotService: E"
+    const-string v1, "startFriendShotService: E"
 
     const/4 v2, 0x3
 
@@ -1760,7 +1755,7 @@
 
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSelectedRemoteDeviceId:Ljava/lang/String;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1772,28 +1767,28 @@
 
     invoke-static {v5, v6, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v4, v1, LAb/A;->c:LAb/c;
+    iget-object v4, v1, LCb/y;->c:LCb/b;
 
     const/4 v5, 0x0
 
     if-eqz v4, :cond_1
 
-    new-instance v6, LA/q0;
+    new-instance v6, LC3/u2;
 
-    const/4 v7, 0x3
+    const/4 v7, 0x1
 
-    invoke-direct {v6, v4, v7}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, v4, v7}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
-    iget-object v4, v4, LAb/c;->a:Ljava/util/concurrent/ExecutorService;
+    iget-object v4, v4, LCb/b;->a:Ljava/util/concurrent/ExecutorService;
 
     invoke-interface {v4, v6}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    iput-object v5, v1, LAb/A;->c:LAb/c;
+    iput-object v5, v1, LCb/y;->c:LCb/b;
 
     :cond_1
-    iget-object v4, v1, LAb/A;->f:LAb/k;
+    iget-object v4, v1, LCb/y;->f:LCb/j;
 
-    iget-object v6, v4, LAb/k;->a:LAb/f;
+    iget-object v6, v4, LCb/j;->a:LCb/e;
 
     if-eqz v6, :cond_3
 
@@ -1801,13 +1796,13 @@
 
     const-string v6, "FileChannelSession"
 
-    const-string/jumbo v7, "stopClient: "
+    const-string v7, "stopClient: "
 
     invoke-static {v6, v7, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v3, v4, LAb/k;->a:LAb/f;
+    iget-object v3, v4, LCb/j;->a:LCb/e;
 
-    iget-object v6, v3, LAb/f;->c:Ljava/util/concurrent/ExecutorService;
+    iget-object v6, v3, LCb/e;->c:Ljava/util/concurrent/ExecutorService;
 
     if-eqz v6, :cond_2
 
@@ -1823,19 +1818,19 @@
 
     if-nez v7, :cond_2
 
-    new-instance v7, LA/K1;
+    new-instance v7, LC/g1;
 
-    const/4 v8, 0x2
+    const/4 v8, 0x5
 
-    invoke-direct {v7, v3, v8}, LA/K1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v7, v3, v8}, LC/g1;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v6, v7}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     :cond_2
-    iput-object v5, v4, LAb/k;->a:LAb/f;
+    iput-object v5, v4, LCb/j;->a:LCb/e;
 
     :cond_3
-    invoke-virtual {v1}, LAb/A;->c()V
+    invoke-virtual {v1}, LCb/y;->c()V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->stopIDMServerManager()V
 
@@ -1849,7 +1844,7 @@
 
     invoke-virtual {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->startTimer(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;)V
 
-    const-string/jumbo p0, "startFriendShotService: X"
+    const-string p0, "startFriendShotService: X"
 
     invoke-static {v2, v0, p0}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -1867,7 +1862,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "startTimer: "
+    const-string v2, "startTimer: "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1905,7 +1900,7 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "stopClientChannel: "
+    const-string v2, "stopClientChannel: "
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -1915,32 +1910,32 @@
 
     invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, LAb/A;->c:LAb/c;
+    iget-object v0, p0, LCb/y;->c:LCb/b;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    new-instance v2, LA/q0;
+    new-instance v2, LC3/u2;
 
-    const/4 v3, 0x3
+    const/4 v3, 0x1
 
-    invoke-direct {v2, v0, v3}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
-    iget-object v0, v0, LAb/c;->a:Ljava/util/concurrent/ExecutorService;
+    iget-object v0, v0, LCb/b;->a:Ljava/util/concurrent/ExecutorService;
 
     invoke-interface {v0, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    iput-object v1, p0, LAb/A;->c:LAb/c;
+    iput-object v1, p0, LCb/y;->c:LCb/b;
 
     :cond_0
-    iget-object p0, p0, LAb/A;->f:LAb/k;
+    iget-object p0, p0, LCb/y;->f:LCb/j;
 
-    iget-object v0, p0, LAb/k;->a:LAb/f;
+    iget-object v0, p0, LCb/j;->a:LCb/e;
 
     if-eqz v0, :cond_2
 
@@ -1950,13 +1945,13 @@
 
     const-string v2, "FileChannelSession"
 
-    const-string/jumbo v3, "stopClient: "
+    const-string v3, "stopClient: "
 
     invoke-static {v2, v3, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, LAb/k;->a:LAb/f;
+    iget-object v0, p0, LCb/j;->a:LCb/e;
 
-    iget-object v2, v0, LAb/f;->c:Ljava/util/concurrent/ExecutorService;
+    iget-object v2, v0, LCb/e;->c:Ljava/util/concurrent/ExecutorService;
 
     if-eqz v2, :cond_1
 
@@ -1972,16 +1967,16 @@
 
     if-nez v3, :cond_1
 
-    new-instance v3, LA/K1;
+    new-instance v3, LC/g1;
 
-    const/4 v4, 0x2
+    const/4 v4, 0x5
 
-    invoke-direct {v3, v0, v4}, LA/K1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v0, v4}, LC/g1;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v2, v3}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     :cond_1
-    iput-object v1, p0, LAb/k;->a:LAb/f;
+    iput-object v1, p0, LCb/j;->a:LCb/e;
 
     :cond_2
     return-void
@@ -1990,13 +1985,13 @@
 .method public stopDisDiscovery()V
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
     if-eqz p0, :cond_0
 
     const/16 v0, 0x101
 
-    invoke-virtual {p0, v0}, Lic/e;->e(I)V
+    invoke-virtual {p0, v0}, Lkc/e;->e(I)V
 
     :cond_0
     return-void
@@ -2009,7 +2004,7 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "stopFriendShotService: "
+    const-string v2, "stopFriendShotService: "
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -2035,7 +2030,7 @@
 .method public stopIDMClientManager()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
     if-eqz v0, :cond_0
 
@@ -2043,29 +2038,29 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "stopIDMClientManager"
+    const-string v2, "stopIDMClientManager"
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
     const v1, 0xdead
 
-    invoke-virtual {v0, v1}, Lic/e;->e(I)V
+    invoke-virtual {v0, v1}, Lkc/e;->e(I)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
-    invoke-virtual {v0}, LDb/g;->u()V
+    invoke-virtual {v0}, LFb/f;->u()V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LDb/j;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LFb/j;
 
-    invoke-virtual {v0, v1}, LDb/g;->q(LDb/j;)V
+    invoke-virtual {v0, v1}, LFb/f;->q(LFb/j;)V
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LDb/g;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mClientManager:LFb/f;
 
     :cond_0
     return-void
@@ -2074,7 +2069,7 @@
 .method public stopIDMServerManager()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
     if-eqz v0, :cond_0
 
@@ -2082,29 +2077,29 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "stopIDMServerManager"
+    const-string v2, "stopIDMServerManager"
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
     const v1, 0xdead
 
-    invoke-virtual {v0, v1}, Lic/e;->e(I)V
+    invoke-virtual {v0, v1}, Lkc/e;->e(I)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
-    invoke-virtual {v0}, LDb/g;->u()V
+    invoke-virtual {v0}, LFb/f;->u()V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LDb/j;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->eventsIDM:LFb/j;
 
-    invoke-virtual {v0, v1}, LDb/g;->q(LDb/j;)V
+    invoke-virtual {v0, v1}, LFb/f;->q(LFb/j;)V
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LDb/g;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mServerManager:LFb/f;
 
     :cond_0
     return-void
@@ -2117,15 +2112,15 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "stopServerChannel: "
+    const-string v2, "stopServerChannel: "
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LAb/A;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->mSocketManager:LCb/y;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, LAb/A;->c()V
+    invoke-virtual {p0}, LCb/y;->c()V
 
     :cond_0
     return-void
@@ -2138,7 +2133,7 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "stopTcpChannel: "
+    const-string v2, "stopTcpChannel: "
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -2170,7 +2165,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "stopTimer: "
+    const-string v2, "stopTimer: "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

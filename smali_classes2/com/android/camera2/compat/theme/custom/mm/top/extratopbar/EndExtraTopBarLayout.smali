@@ -25,18 +25,18 @@
     return-void
 .end method
 
-.method public static synthetic a(Ljava/util/ArrayList;Lr2/f;)V
+.method public static synthetic a(Ljava/util/ArrayList;Lt2/e;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/EndExtraTopBarLayout;->lambda$updateData$0(Ljava/util/List;Lr2/f;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/EndExtraTopBarLayout;->lambda$updateData$0(Ljava/util/List;Lt2/e;)V
 
     return-void
 .end method
 
-.method private static lambda$updateData$0(Ljava/util/List;Lr2/f;)V
+.method private static lambda$updateData$0(Ljava/util/List;Lt2/e;)V
     .locals 2
 
-    iget v0, p1, Lr2/f;->a:I
+    iget v0, p1, Lt2/e;->a:I
 
     const v1, 0x800005
 
@@ -175,7 +175,7 @@
         value = {
             "(I",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;",
             "Landroid/view/View$OnClickListener;",
             "Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/IExtraTopBarUIConfig;",
@@ -291,11 +291,11 @@
 
     move-result-object p2
 
-    new-instance v1, LW9/d;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/b1;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2, p4}, LW9/d;-><init>(ILjava/util/ArrayList;)V
+    invoke-direct {v1, p4, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/b1;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p2, v1}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -403,7 +403,7 @@
 
     invoke-virtual {v0, v3, v1, v2, v3}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v1
 
@@ -422,13 +422,13 @@
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
     :cond_0
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v1
 

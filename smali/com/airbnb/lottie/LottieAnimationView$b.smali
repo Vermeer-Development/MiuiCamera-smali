@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lm/n;
+.implements Lo/n;
 
 
 # annotations
@@ -19,8 +19,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lm/n<",
-        "Lm/d;",
+        "Lo/n<",
+        "Lo/d;",
         ">;"
     }
 .end annotation
@@ -46,11 +46,11 @@
 .method public final onResult(Ljava/lang/Object;)V
     .locals 0
 
-    check-cast p1, Lm/d;
+    check-cast p1, Lo/d;
 
     iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView$b;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setComposition(Lm/d;)V
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setComposition(Lo/d;)V
 
     return-void
 .end method

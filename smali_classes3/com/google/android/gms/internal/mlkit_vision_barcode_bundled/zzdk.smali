@@ -787,14 +787,9 @@
     return-void
 
     :catch_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_1
     move-exception v1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     invoke-static {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhe;->zze(Ljava/lang/String;)I
@@ -817,19 +812,21 @@
 
     iput v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdk;->zzd:I
     :try_end_0
-    .catch Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhd; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhd; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
 
     return-void
 
-    :goto_0
+    :catch_1
+    move-exception p0
+
     new-instance p1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdl;
 
     invoke-direct {p1, p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdl;-><init>(Ljava/lang/Throwable;)V
 
     throw p1
 
-    :goto_1
+    :goto_0
     iput v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdk;->zzd:I
 
     invoke-virtual {p0, p1, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdn;->zzD(Ljava/lang/String;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhd;)V

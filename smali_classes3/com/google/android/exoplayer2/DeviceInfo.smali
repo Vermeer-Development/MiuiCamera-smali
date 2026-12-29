@@ -58,11 +58,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/DeviceInfo;->UNKNOWN:Lcom/google/android/exoplayer2/DeviceInfo;
 
-    new-instance v0, LJ/b;
+    new-instance v0, LC/S1;
 
-    const/16 v1, 0xb
+    const/16 v1, 0xc
 
-    invoke-direct {v0, v1}, LJ/b;-><init>(I)V
+    invoke-direct {v0, v1}, LC/S1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/DeviceInfo;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -190,13 +190,10 @@
 
     if-ne p0, p1, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I

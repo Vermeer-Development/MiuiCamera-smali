@@ -10,10 +10,10 @@
     }
     d2 = {
         "T",
-        "Lof/e;",
+        "Lrf/e;",
         "Landroidx/core/util/Consumer;",
         "asAndroidXConsumer",
-        "(Lof/e;)Landroidx/core/util/Consumer;",
+        "(Lrf/e;)Landroidx/core/util/Consumer;",
         "core-ktx_release"
     }
     k = 0x2
@@ -27,14 +27,14 @@
 
 
 # direct methods
-.method public static final asAndroidXConsumer(Lof/e;)Landroidx/core/util/Consumer;
+.method public static final asAndroidXConsumer(Lrf/e;)Landroidx/core/util/Consumer;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Landroidx/core/util/Consumer<",
             "TT;>;"
@@ -43,7 +43,7 @@
 
     new-instance v0, Landroidx/core/util/AndroidXContinuationConsumer;
 
-    invoke-direct {v0, p0}, Landroidx/core/util/AndroidXContinuationConsumer;-><init>(Lof/e;)V
+    invoke-direct {v0, p0}, Landroidx/core/util/AndroidXContinuationConsumer;-><init>(Lrf/e;)V
 
     return-object v0
 .end method

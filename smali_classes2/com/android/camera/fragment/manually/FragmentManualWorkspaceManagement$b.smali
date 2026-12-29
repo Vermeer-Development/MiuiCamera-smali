@@ -168,7 +168,7 @@
 
     move-result-object p3
 
-    invoke-static {p3}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p3}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p3
 
@@ -178,11 +178,10 @@
 
     invoke-virtual {p1, v1, p2, v0, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     invoke-virtual {p1, v0, p2, v1, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_2
     return-void
 .end method

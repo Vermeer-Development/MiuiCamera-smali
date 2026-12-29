@@ -22,7 +22,7 @@
         "O",
         "",
         "result",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActivityResult",
         "(Ljava/lang/Object;)V",
         "activity_release"

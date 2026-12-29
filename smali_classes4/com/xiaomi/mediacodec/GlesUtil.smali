@@ -165,11 +165,11 @@
 
     const-string v3, ", hex:"
 
-    invoke-static {v0, v2, v3}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v2, v3}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    invoke-static {v0, v2}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v2}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -317,19 +317,19 @@
     :cond_0
     const/4 v1, 0x1
 
-    new-array v10, v1, [I
+    new-array v2, v1, [I
 
-    const/4 v11, 0x0
+    const/4 v3, 0x0
 
-    invoke-static {v1, v10, v11}, Landroid/opengl/GLES20;->glGenTextures(I[II)V
+    invoke-static {v1, v2, v3}, Landroid/opengl/GLES20;->glGenTextures(I[II)V
 
-    aget v1, v10, v11
+    aget v1, v2, v3
 
     if-nez v1, :cond_1
 
-    const-string v1, "createFrameTexture: glGenTextures is 0"
+    const-string p0, "createFrameTexture: glGenTextures is 0"
 
-    invoke-static {v1}, Lcom/xiaomi/mediacodec/Logg;->LogE(Ljava/lang/String;)V
+    invoke-static {p0}, Lcom/xiaomi/mediacodec/Logg;->LogE(Ljava/lang/String;)V
 
     return v0
 
@@ -340,9 +340,9 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v12, Landroid/os/Build;->MODEL:Ljava/lang/String;
+    sget-object v1, Landroid/os/Build;->MODEL:Ljava/lang/String;
 
-    invoke-virtual {v0, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -350,110 +350,110 @@
 
     invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    aget v0, v10, v11
+    aget v0, v2, v3
 
-    const/16 v13, 0xde1
+    const/16 v4, 0xde1
 
-    invoke-static {v13, v0}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    invoke-static {v4, v0}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    const/16 v8, 0x1401
+    const/16 v12, 0x1401
 
-    const/4 v9, 0x0
+    const/4 v13, 0x0
 
-    const/16 v1, 0xde1
-
-    const/4 v2, 0x0
-
-    const/16 v3, 0x1908
+    const/16 v5, 0xde1
 
     const/4 v6, 0x0
 
     const/16 v7, 0x1908
 
-    move v4, p0
+    const/4 v10, 0x0
 
-    move v5, p1
+    const/16 v11, 0x1908
 
-    invoke-static/range {v1 .. v9}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
+    move v8, p0
 
-    const/16 v0, 0x2802
+    move v9, p1
 
-    const v1, 0x812f
+    invoke-static/range {v5 .. v13}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
 
-    invoke-static {v13, v0, v1}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+    const/16 p0, 0x2802
 
-    const/16 v0, 0x2803
+    const p1, 0x812f
 
-    invoke-static {v13, v0, v1}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+    invoke-static {v4, p0, p1}, Landroid/opengl/GLES20;->glTexParameteri(III)V
 
-    const/16 v0, 0x2601
+    const/16 p0, 0x2803
 
-    const/16 v1, 0x2801
+    invoke-static {v4, p0, p1}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+
+    const/16 p0, 0x2601
+
+    const/16 p1, 0x2801
 
     if-eqz p2, :cond_2
 
-    const/16 v2, 0x2600
+    const/16 v0, 0x2600
 
-    invoke-static {v13, v1, v2}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+    invoke-static {v4, p1, v0}, Landroid/opengl/GLES20;->glTexParameteri(III)V
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual {v12}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    const-string v3, "redmi note 5a"
+    const-string v5, "redmi note 5a"
 
-    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_3
+    if-eqz v0, :cond_3
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v3, "in "
+    const-string v5, "in "
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v3, " we use gl_linear"
+    const-string v1, " we use gl_linear"
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-static {v2}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    invoke-static {v13, v1, v0}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+    invoke-static {v4, p1, p0}, Landroid/opengl/GLES20;->glTexParameteri(III)V
 
     goto :goto_0
 
     :cond_3
-    const/16 v2, 0x2703
+    const/16 v0, 0x2703
 
-    invoke-static {v13, v1, v2}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+    invoke-static {v4, p1, v0}, Landroid/opengl/GLES20;->glTexParameteri(III)V
 
     :goto_0
-    const/16 v1, 0x2800
+    const/16 p1, 0x2800
 
-    invoke-static {v13, v1, v0}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+    invoke-static {v4, p1, p0}, Landroid/opengl/GLES20;->glTexParameteri(III)V
 
     invoke-static {}, Lcom/xiaomi/mediacodec/GlesUtil;->checkError()V
 
-    aget v0, v10, v11
+    aget p0, v2, v3
 
-    return v0
+    return p0
 
     :cond_4
     :goto_1
-    const-string v1, "createOutputTexture: width or height is 0"
+    const-string p0, "createOutputTexture: width or height is 0"
 
-    invoke-static {v1}, Lcom/xiaomi/mediacodec/Logg;->LogE(Ljava/lang/String;)V
+    invoke-static {p0}, Lcom/xiaomi/mediacodec/Logg;->LogE(Ljava/lang/String;)V
 
     return v0
 .end method

@@ -26,7 +26,7 @@
         "()V",
         "Landroid/graphics/Bitmap;",
         "srcBitmap",
-        "LJe/a;",
+        "LLe/a;",
         "resultPendant",
         "",
         "jpegOrientation",
@@ -35,7 +35,7 @@
         "iccData",
         "Lcom/xiaomi/cam/watermark/WatermarkRemover$b;",
         "processInternal",
-        "(Landroid/graphics/Bitmap;LJe/a;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;",
+        "(Landroid/graphics/Bitmap;LLe/a;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;",
         "Landroid/graphics/Rect;",
         "rect",
         "maxWidth",
@@ -43,11 +43,11 @@
         "makeRectSafe",
         "(Landroid/graphics/Rect;II)Landroid/graphics/Rect;",
         "processExternal",
-        "(LJe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;",
+        "(LLe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;",
         "processWith",
         "pendant",
         "findPendantRect",
-        "(LJe/a;)Landroid/graphics/Rect;",
+        "(LLe/a;)Landroid/graphics/Rect;",
         "bitmap",
         "Landroid/graphics/Bitmap$CompressFormat;",
         "format",
@@ -66,12 +66,12 @@
         "height",
         "safeCropBitmap",
         "(Landroid/graphics/Bitmap;IIII)Landroid/graphics/Bitmap;",
-        "LHc/a;",
+        "LJc/a;",
         "watermarkConfig",
         "",
         "wmDec",
         "getWatermarkData",
-        "(Landroid/graphics/Bitmap;LJe/a;LHc/a;Ljava/lang/String;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;",
+        "(Landroid/graphics/Bitmap;LLe/a;LJc/a;Ljava/lang/String;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;",
         "degrees",
         "rotateBitmap",
         "(Landroid/graphics/Bitmap;I)Landroid/graphics/Bitmap;",
@@ -160,7 +160,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {p3, v2, v4}, LFf/e;->o(III)I
+    invoke-static {p3, v2, v4}, LIf/e;->F(III)I
 
     move-result v4
 
@@ -203,7 +203,7 @@
 
     move-result-object p3
 
-    invoke-static {p2, p3}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p3}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string p2, "jpegData"
 
@@ -213,9 +213,7 @@
 
     move-result-object p0
 
-    move-object v0, p0
-
-    goto :goto_0
+    return-object p0
 
     :cond_2
     const-string p0, "mWmDec"
@@ -227,7 +225,7 @@
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     :cond_3
-    move-object v0, p1
+    return-object p1
 
     :catch_0
     :cond_4
@@ -271,7 +269,7 @@
 
     const-string p0, "ICC_PROFILE"
 
-    sget-object v0, LQg/a;->c:Ljava/nio/charset/Charset;
+    sget-object v0, LTg/a;->c:Ljava/nio/charset/Charset;
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 
@@ -360,7 +358,7 @@
     return-object v0
 .end method
 
-.method private final findPendantRect(LJe/a;)Landroid/graphics/Rect;
+.method private final findPendantRect(LLe/a;)Landroid/graphics/Rect;
     .locals 0
 
     new-instance p0, Landroid/graphics/Rect;
@@ -369,7 +367,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, LJe/a;->e()Landroid/graphics/Rect;
+    invoke-virtual {p1}, LLe/a;->e()Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -442,9 +440,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object p1, p2
-
-    nop
+    return-object p2
 
     :catch_0
     :cond_1
@@ -461,25 +457,25 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1, p2}, LFf/e;->o(III)I
+    invoke-static {v0, v1, p2}, LIf/e;->F(III)I
 
     move-result v0
 
     iget v2, p1, Landroid/graphics/Rect;->top:I
 
-    invoke-static {v2, v1, p3}, LFf/e;->o(III)I
+    invoke-static {v2, v1, p3}, LIf/e;->F(III)I
 
     move-result v2
 
     iget v3, p1, Landroid/graphics/Rect;->right:I
 
-    invoke-static {v3, v1, p2}, LFf/e;->o(III)I
+    invoke-static {v3, v1, p2}, LIf/e;->F(III)I
 
     move-result v3
 
     iget v4, p1, Landroid/graphics/Rect;->bottom:I
 
-    invoke-static {v4, v1, p3}, LFf/e;->o(III)I
+    invoke-static {v4, v1, p3}, LIf/e;->F(III)I
 
     move-result v1
 
@@ -517,12 +513,12 @@
 
     const-string p2, "WatermarkRemover"
 
-    invoke-static {p2, p1}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p1}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object p0
 .end method
 
-.method private final processExternal(LJe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+.method private final processExternal(LLe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
     .locals 7
 
     iget-object v0, p0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
@@ -541,15 +537,15 @@
 
     const-string v3, "WatermarkRemover"
 
-    invoke-static {v3, v0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string/jumbo v0, "src_image_view"
 
-    invoke-virtual {p1, v0}, LJe/a;->c(Ljava/lang/String;)LJe/a;
+    invoke-virtual {p1, v0}, LLe/a;->c(Ljava/lang/String;)LLe/a;
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LJe/a;)Landroid/graphics/Rect;
+    invoke-direct {p0, p1}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LLe/a;)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -589,7 +585,7 @@
 
     move-result-object p0
 
-    invoke-static {v3, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance p0, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
 
@@ -610,476 +606,441 @@
     throw v1
 .end method
 
-.method private final processInternal(Landroid/graphics/Bitmap;LJe/a;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
-    .locals 26
-
-    move-object/from16 v7, p0
-
-    move-object/from16 v0, p2
-
-    move/from16 v6, p3
-
-    iget-object v1, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
-
-    const-string v8, "mWmDec"
-
-    const/4 v9, 0x0
-
-    if-eqz v1, :cond_15
-
-    const-string v2, " processInternal"
-
-    invoke-virtual {v1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v10, "WatermarkRemover"
-
-    invoke-static {v10, v1}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    const-string/jumbo v1, "watermark_container"
-
-    invoke-virtual {v0, v1}, LJe/a;->c(Ljava/lang/String;)LJe/a;
-
-    move-result-object v11
-
-    invoke-direct {v7, v11}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LJe/a;)Landroid/graphics/Rect;
-
-    move-result-object v1
-
-    new-instance v15, Landroid/graphics/Rect;
-
-    iget v2, v1, Landroid/graphics/Rect;->left:I
-
-    add-int/lit8 v2, v2, -0x4
-
-    iget v3, v1, Landroid/graphics/Rect;->top:I
-
-    add-int/lit8 v3, v3, -0x4
-
-    iget v4, v1, Landroid/graphics/Rect;->right:I
-
-    add-int/lit8 v4, v4, 0x4
-
-    iget v1, v1, Landroid/graphics/Rect;->bottom:I
-
-    add-int/lit8 v1, v1, 0x4
-
-    invoke-direct {v15, v2, v3, v4, v1}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    const-string v1, "move_group_1"
-
-    invoke-virtual {v0, v1}, LJe/a;->c(Ljava/lang/String;)LJe/a;
-
-    move-result-object v12
-
-    invoke-direct {v7, v12}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LJe/a;)Landroid/graphics/Rect;
-
-    move-result-object v13
-
-    const-string v1, "move_group_2"
-
-    invoke-virtual {v0, v1}, LJe/a;->c(Ljava/lang/String;)LJe/a;
-
-    move-result-object v14
-
-    invoke-direct {v7, v14}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LJe/a;)Landroid/graphics/Rect;
-
-    move-result-object v5
-
-    iget-object v1, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
-
-    if-eqz v1, :cond_14
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, " jpegOrientation:"
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, " subimagePendantRect:"
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, " movePendant1Rect:"
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, " movePendant2Rect:"
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v10, v1}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget v4, v0, LJe/a;->g:I
-
-    iget v3, v0, LJe/a;->h:I
-
-    iget v2, v15, Landroid/graphics/Rect;->left:I
-
-    iget v1, v15, Landroid/graphics/Rect;->top:I
-
-    invoke-virtual {v15}, Landroid/graphics/Rect;->width()I
-
-    move-result v16
-
-    invoke-virtual {v15}, Landroid/graphics/Rect;->height()I
-
-    move-result v17
+.method private final processInternal(Landroid/graphics/Bitmap;LLe/a;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+    .locals 28
 
     move-object/from16 v0, p0
 
-    move/from16 v18, v1
+    move-object/from16 v1, p2
 
-    move-object/from16 v1, p1
+    move/from16 v6, p3
 
-    move-object/from16 v19, v12
+    iget-object v2, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
-    move v12, v3
+    const-string v7, "mWmDec"
 
-    move/from16 v3, v18
+    if-eqz v2, :cond_15
 
-    move/from16 v23, v4
-
-    move/from16 v4, v16
-
-    move-object/from16 p2, v5
-
-    move/from16 v5, v17
-
-    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->safeCropBitmap(Landroid/graphics/Bitmap;IIII)Landroid/graphics/Bitmap;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_5
-
-    iget-object v2, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
-
-    if-eqz v2, :cond_4
-
-    const-string v3, " safeCropBitmap success"
+    const-string v3, " processInternal"
 
     invoke-virtual {v2, v3}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string v3, "msg"
+    const-string v9, "WatermarkRemover"
 
-    invoke-static {v2, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v2}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string v3, "CCW_"
+    const-string/jumbo v2, "watermark_container"
 
-    invoke-virtual {v3, v10}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v2}, LLe/a;->c(Ljava/lang/String;)LLe/a;
 
-    move-result-object v3
+    move-result-object v10
 
-    invoke-static {v3, v2, v9}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v0, v10}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LLe/a;)Landroid/graphics/Rect;
 
-    rsub-int v2, v6, 0x168
+    move-result-object v2
 
-    invoke-virtual {v7, v0, v2}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->rotateBitmap(Landroid/graphics/Bitmap;I)Landroid/graphics/Bitmap;
+    new-instance v11, Landroid/graphics/Rect;
 
-    move-result-object v0
+    iget v3, v2, Landroid/graphics/Rect;->left:I
 
-    sget-object v2, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
+    add-int/lit8 v3, v3, -0x4
 
-    move/from16 v3, p4
+    iget v4, v2, Landroid/graphics/Rect;->top:I
 
-    move-object/from16 v4, p5
+    add-int/lit8 v4, v4, -0x4
 
-    invoke-direct {v7, v0, v2, v3, v4}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->bitmapToByteArray(Landroid/graphics/Bitmap;Landroid/graphics/Bitmap$CompressFormat;I[B)[B
+    iget v5, v2, Landroid/graphics/Rect;->right:I
 
-    move-result-object v0
+    add-int/lit8 v5, v5, 0x4
 
-    const/16 v2, 0x5a
+    iget v2, v2, Landroid/graphics/Rect;->bottom:I
 
-    const/16 v3, 0xb4
+    add-int/lit8 v2, v2, 0x4
 
-    if-eq v6, v2, :cond_2
+    invoke-direct {v11, v3, v4, v5, v2}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    if-eq v6, v3, :cond_1
+    const-string v2, "move_group_1"
 
-    const/16 v2, 0x10e
+    invoke-virtual {v1, v2}, LLe/a;->c(Ljava/lang/String;)LLe/a;
 
-    if-eq v6, v2, :cond_0
+    move-result-object v12
 
-    iget v2, v15, Landroid/graphics/Rect;->left:I
+    invoke-direct {v0, v12}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LLe/a;)Landroid/graphics/Rect;
 
-    iget v4, v15, Landroid/graphics/Rect;->top:I
+    move-result-object v13
 
-    move/from16 v5, v23
+    const-string v2, "move_group_2"
 
-    :goto_0
-    const/4 v1, 0x0
+    invoke-virtual {v1, v2}, LLe/a;->c(Ljava/lang/String;)LLe/a;
 
-    const/4 v9, 0x0
+    move-result-object v14
 
-    goto :goto_1
+    invoke-direct {v0, v14}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LLe/a;)Landroid/graphics/Rect;
 
-    :cond_0
-    invoke-virtual {v15}, Landroid/graphics/Rect;->height()I
+    move-result-object v15
 
-    move-result v2
+    iget-object v2, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
-    sub-int v2, v12, v2
+    if-eqz v2, :cond_14
 
-    iget v4, v15, Landroid/graphics/Rect;->top:I
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    sub-int/2addr v2, v4
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget v4, v15, Landroid/graphics/Rect;->left:I
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v15}, Landroid/graphics/Rect;->height()I
+    const-string v2, " jpegOrientation:"
 
-    move-result v5
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v15}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result v16
+    const-string v2, " subimagePendantRect:"
 
-    move v1, v5
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move/from16 v9, v16
+    invoke-virtual {v3, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move/from16 v5, v23
+    const-string v2, " movePendant1Rect:"
 
-    goto :goto_1
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :cond_1
-    invoke-virtual {v15}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result v2
+    const-string v2, " movePendant2Rect:"
 
-    move/from16 v5, v23
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sub-int v4, v5, v2
+    invoke-virtual {v3, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    iget v2, v15, Landroid/graphics/Rect;->left:I
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    sub-int v2, v4, v2
+    move-result-object v2
 
-    invoke-virtual {v15}, Landroid/graphics/Rect;->height()I
+    invoke-static {v9, v2}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
+
+    move-object/from16 v16, v13
+
+    iget v13, v1, LLe/a;->h:I
+
+    iget v1, v1, LLe/a;->i:I
+
+    iget v2, v11, Landroid/graphics/Rect;->left:I
+
+    iget v3, v11, Landroid/graphics/Rect;->top:I
+
+    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
 
     move-result v4
 
-    sub-int v4, v12, v4
+    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
 
-    iget v1, v15, Landroid/graphics/Rect;->top:I
+    move-result v5
 
-    sub-int/2addr v4, v1
+    move v8, v1
+
+    const/16 v19, 0x0
+
+    move-object/from16 v1, p1
+
+    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->safeCropBitmap(Landroid/graphics/Bitmap;IIII)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_5
+
+    iget-object v3, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
+
+    if-eqz v3, :cond_4
+
+    const-string v4, " safeCropBitmap success"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v9, v3}, LG2/v;->r(Ljava/lang/String;Ljava/lang/String;)V
+
+    rsub-int v3, v6, 0x168
+
+    invoke-virtual {v0, v2, v3}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->rotateBitmap(Landroid/graphics/Bitmap;I)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    sget-object v3, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
+
+    move/from16 v4, p4
+
+    move-object/from16 v5, p5
+
+    invoke-direct {v0, v2, v3, v4, v5}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->bitmapToByteArray(Landroid/graphics/Bitmap;Landroid/graphics/Bitmap$CompressFormat;I[B)[B
+
+    move-result-object v2
+
+    const/16 v3, 0x5a
+
+    const/16 v4, 0xb4
+
+    if-eq v6, v3, :cond_2
+
+    if-eq v6, v4, :cond_1
+
+    const/16 v3, 0x10e
+
+    if-eq v6, v3, :cond_0
+
+    iget v3, v11, Landroid/graphics/Rect;->left:I
+
+    iget v5, v11, Landroid/graphics/Rect;->top:I
+
+    :goto_0
+    move-object/from16 p4, v2
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    goto :goto_2
+
+    :cond_0
+    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
+
+    move-result v3
+
+    sub-int v3, v8, v3
+
+    iget v5, v11, Landroid/graphics/Rect;->top:I
+
+    sub-int/2addr v3, v5
+
+    iget v5, v11, Landroid/graphics/Rect;->left:I
+
+    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
+
+    move-result v17
+
+    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
+
+    move-result v18
+
+    :goto_1
+    move-object/from16 p4, v2
+
+    move/from16 v1, v17
+
+    move/from16 v2, v18
+
+    goto :goto_2
+
+    :cond_1
+    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
+
+    move-result v3
+
+    sub-int v3, v13, v3
+
+    iget v5, v11, Landroid/graphics/Rect;->left:I
+
+    sub-int/2addr v3, v5
+
+    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
+
+    move-result v5
+
+    sub-int v5, v8, v5
+
+    iget v1, v11, Landroid/graphics/Rect;->top:I
+
+    sub-int/2addr v5, v1
 
     goto :goto_0
 
     :cond_2
-    move/from16 v5, v23
+    iget v3, v11, Landroid/graphics/Rect;->top:I
 
-    iget v2, v15, Landroid/graphics/Rect;->top:I
-
-    invoke-virtual {v15}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
 
     move-result v1
 
-    sub-int v4, v5, v1
+    sub-int v1, v13, v1
 
-    iget v1, v15, Landroid/graphics/Rect;->left:I
+    iget v5, v11, Landroid/graphics/Rect;->left:I
 
-    sub-int/2addr v4, v1
+    sub-int v5, v1, v5
 
-    invoke-virtual {v15}, Landroid/graphics/Rect;->height()I
-
-    move-result v1
-
-    invoke-virtual {v15}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
 
     move-result v17
 
-    move/from16 v9, v17
+    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
 
-    :goto_1
-    rem-int/lit16 v3, v6, 0xb4
+    move-result v18
 
-    if-nez v3, :cond_3
-
-    new-instance v3, Landroid/graphics/Rect;
-
-    invoke-direct {v3, v2, v4, v1, v9}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    invoke-direct {v7, v3, v5, v12}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
-
-    move-result-object v1
-
-    goto :goto_2
-
-    :cond_3
-    new-instance v3, Landroid/graphics/Rect;
-
-    invoke-direct {v3, v2, v4, v1, v9}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    invoke-direct {v7, v3, v12, v5}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
-
-    move-result-object v1
+    goto :goto_1
 
     :goto_2
-    move-object v9, v0
+    rem-int/lit16 v4, v6, 0xb4
 
-    move-object/from16 v24, v1
+    if-nez v4, :cond_3
+
+    new-instance v4, Landroid/graphics/Rect;
+
+    invoke-direct {v4, v3, v5, v1, v2}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    invoke-direct {v0, v4, v13, v8}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
+
+    move-result-object v1
 
     goto :goto_3
 
-    :cond_4
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    :cond_3
+    new-instance v4, Landroid/graphics/Rect;
 
-    const/4 v0, 0x0
+    invoke-direct {v4, v3, v5, v1, v2}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    throw v0
-
-    :cond_5
-    move/from16 v5, v23
-
-    const/4 v9, 0x0
-
-    const/16 v24, 0x0
-
-    :goto_3
-    invoke-virtual {v13}, Landroid/graphics/Rect;->width()I
-
-    move-result v0
-
-    const/4 v1, 0x1
-
-    if-lez v0, :cond_6
-
-    invoke-virtual {v13}, Landroid/graphics/Rect;->height()I
-
-    move-result v0
-
-    if-lez v0, :cond_6
-
-    move v0, v1
-
-    goto :goto_4
-
-    :cond_6
-    const/4 v0, 0x0
-
-    :goto_4
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/Rect;->width()I
-
-    move-result v2
-
-    if-lez v2, :cond_7
-
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/Rect;->height()I
-
-    move-result v2
-
-    if-lez v2, :cond_7
-
-    move/from16 v25, v1
-
-    goto :goto_5
-
-    :cond_7
-    const/16 v25, 0x0
-
-    :goto_5
-    if-nez v0, :cond_c
-
-    if-nez v25, :cond_c
-
-    iget-object v0, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
-
-    if-eqz v0, :cond_b
-
-    const-string v1, " Need to move a watermark"
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v10, v0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v15}, Landroid/graphics/Rect;->width()I
-
-    move-result v0
-
-    if-lez v0, :cond_9
-
-    invoke-virtual {v15}, Landroid/graphics/Rect;->height()I
-
-    move-result v0
-
-    if-lez v0, :cond_9
-
-    if-eqz v11, :cond_8
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getColorSpace()Landroid/graphics/ColorSpace;
-
-    move-result-object v13
-
-    const/4 v0, 0x0
-
-    const/16 v16, 0x0
-
-    const/16 v17, 0x11
-
-    move v6, v12
-
-    move-object v12, v0
-
-    move v14, v5
-
-    move-object v0, v15
-
-    move v15, v6
-
-    invoke-static/range {v11 .. v17}, LJe/a;->j(LJe/a;Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;IILjava/lang/String;I)Landroid/graphics/Bitmap;
+    invoke-direct {v0, v4, v8, v13}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
 
     move-result-object v1
 
-    new-instance v2, Landroid/graphics/Rect;
+    :goto_3
+    move-object/from16 v22, p4
 
-    iget v3, v0, Landroid/graphics/Rect;->left:I
+    move-object/from16 v23, v1
 
-    iget v4, v0, Landroid/graphics/Rect;->top:I
+    goto :goto_4
 
-    sub-int v4, v6, v4
+    :cond_4
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+    throw v19
 
-    move-result v8
+    :cond_5
+    move-object/from16 v22, v19
 
-    sub-int/2addr v4, v8
+    move-object/from16 v23, v22
 
-    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+    :goto_4
+    invoke-virtual/range {v16 .. v16}, Landroid/graphics/Rect;->width()I
 
-    move-result v8
+    move-result v1
 
-    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+    const/4 v2, 0x1
 
-    move-result v0
+    if-lez v1, :cond_6
 
-    invoke-direct {v2, v3, v4, v8, v0}, Landroid/graphics/Rect;-><init>(IIII)V
+    invoke-virtual/range {v16 .. v16}, Landroid/graphics/Rect;->height()I
 
-    invoke-direct {v7, v2, v5, v6}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
+    move-result v1
 
-    move-result-object v8
+    if-lez v1, :cond_6
+
+    move v1, v2
+
+    goto :goto_5
+
+    :cond_6
+    const/4 v1, 0x0
+
+    :goto_5
+    invoke-virtual {v15}, Landroid/graphics/Rect;->width()I
+
+    move-result v3
+
+    if-lez v3, :cond_7
+
+    invoke-virtual {v15}, Landroid/graphics/Rect;->height()I
+
+    move-result v3
+
+    if-lez v3, :cond_7
+
+    move/from16 v20, v2
+
+    goto :goto_6
+
+    :cond_7
+    const/16 v20, 0x0
+
+    :goto_6
+    if-nez v1, :cond_c
+
+    if-nez v20, :cond_c
+
+    iget-object v1, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
+
+    if-eqz v1, :cond_b
+
+    const-string v2, " Need to move a watermark"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v9, v1}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
+
+    move-result v1
+
+    if-lez v1, :cond_9
+
+    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
+
+    move-result v1
+
+    if-lez v1, :cond_9
+
+    if-eqz v10, :cond_8
+
+    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getColorSpace()Landroid/graphics/ColorSpace;
+
+    move-result-object v12
+
+    move-object v1, v11
+
+    const/4 v11, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x11
+
+    move v14, v8
+
+    invoke-static/range {v10 .. v16}, LLe/a;->j(LLe/a;Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;IILjava/lang/String;I)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    new-instance v3, Landroid/graphics/Rect;
+
+    iget v4, v1, Landroid/graphics/Rect;->left:I
+
+    iget v5, v1, Landroid/graphics/Rect;->top:I
+
+    sub-int v5, v8, v5
+
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+
+    move-result v6
+
+    sub-int/2addr v5, v6
+
+    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
+
+    move-result v6
+
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+
+    move-result v1
+
+    invoke-direct {v3, v4, v5, v6, v1}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    invoke-direct {v0, v3, v13, v8}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
+
+    move-result-object v7
+
+    move-object v1, v2
 
     sget-object v2, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
 
@@ -1091,33 +1052,32 @@
 
     const/4 v6, 0x0
 
-    move-object/from16 v0, p0
-
     invoke-static/range {v0 .. v6}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->bitmapToByteArray$default(Lcom/xiaomi/cam/watermark/WatermarkRemover;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap$CompressFormat;I[BILjava/lang/Object;)[B
 
     move-result-object v0
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_8
-    const/4 v0, 0x0
+    move-object/from16 v0, v19
 
-    const/4 v8, 0x0
-
-    :goto_6
-    move-object v5, v0
-
-    move-object v6, v8
+    move-object v7, v0
 
     :goto_7
-    const/4 v7, 0x0
+    move-object/from16 v24, v0
 
-    const/4 v8, 0x0
+    move-object/from16 v25, v7
 
-    goto/16 :goto_b
+    :goto_8
+    move-object/from16 v26, v19
+
+    :goto_9
+    move-object/from16 v27, v26
+
+    goto/16 :goto_d
 
     :cond_9
-    iget-object v0, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
+    iget-object v0, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
     if-eqz v0, :cond_a
 
@@ -1127,94 +1087,108 @@
 
     move-result-object v0
 
-    invoke-static {v10, v0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v9, v0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
-    const/4 v5, 0x0
+    move-object/from16 v24, v19
 
-    const/4 v6, 0x0
+    move-object/from16 v25, v24
 
-    goto :goto_7
+    move-object/from16 v26, v25
+
+    goto :goto_9
 
     :cond_a
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    const/4 v0, 0x0
-
-    throw v0
+    throw v19
 
     :cond_b
-    const/4 v0, 0x0
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
+    throw v19
 
     :cond_c
-    move v6, v12
+    iget-object v2, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
-    iget-object v1, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
+    if-eqz v2, :cond_13
 
-    if-eqz v1, :cond_13
+    const-string v3, " Need to move two watermarks"
 
-    const-string v2, " Need to move two watermarks"
+    invoke-virtual {v2, v3}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-virtual {v1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v2
 
-    move-result-object v1
+    invoke-static {v9, v2}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {v10, v1}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    if-eqz v1, :cond_e
 
-    if-eqz v0, :cond_e
+    if-eqz v12, :cond_d
 
-    if-eqz v19, :cond_d
+    move-object v1, v14
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getColorSpace()Landroid/graphics/ColorSpace;
 
-    move-result-object v18
+    move-result-object v14
+
+    move/from16 v17, v13
+
+    const/4 v13, 0x0
+
+    move-object v2, v15
+
+    move/from16 v15, v17
 
     const/16 v17, 0x0
 
-    const/16 v21, 0x0
+    const/16 v18, 0x11
 
-    const/16 v22, 0x11
+    move v10, v8
 
-    move-object/from16 v16, v19
+    move-object v8, v1
 
-    move/from16 v19, v5
+    move-object/from16 v1, v16
 
-    move/from16 v20, v6
+    move/from16 v16, v10
 
-    invoke-static/range {v16 .. v22}, LJe/a;->j(LJe/a;Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;IILjava/lang/String;I)Landroid/graphics/Bitmap;
+    move-object v10, v2
 
-    move-result-object v1
+    invoke-static/range {v12 .. v18}, LLe/a;->j(LLe/a;Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;IILjava/lang/String;I)Landroid/graphics/Bitmap;
 
-    new-instance v0, Landroid/graphics/Rect;
+    move-result-object v2
 
-    iget v2, v13, Landroid/graphics/Rect;->left:I
+    move v13, v15
 
-    iget v3, v13, Landroid/graphics/Rect;->top:I
+    move/from16 v14, v16
 
-    sub-int v3, v6, v3
+    new-instance v3, Landroid/graphics/Rect;
 
-    invoke-virtual {v13}, Landroid/graphics/Rect;->height()I
+    iget v4, v1, Landroid/graphics/Rect;->left:I
 
-    move-result v4
+    iget v5, v1, Landroid/graphics/Rect;->top:I
 
-    sub-int/2addr v3, v4
+    sub-int v5, v14, v5
 
-    invoke-virtual {v13}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
 
-    move-result v4
+    move-result v6
 
-    invoke-virtual {v13}, Landroid/graphics/Rect;->height()I
+    sub-int/2addr v5, v6
 
-    move-result v11
+    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
-    invoke-direct {v0, v2, v3, v4, v11}, Landroid/graphics/Rect;-><init>(IIII)V
+    move-result v6
 
-    invoke-direct {v7, v0, v5, v6}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+
+    move-result v1
+
+    invoke-direct {v3, v4, v5, v6, v1}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    invoke-direct {v0, v3, v13, v14}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
 
     move-result-object v11
+
+    move-object v1, v2
 
     sget-object v2, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
 
@@ -1222,121 +1196,121 @@
 
     const/4 v4, 0x0
 
-    const/16 v12, 0xc
+    const/16 v5, 0xc
 
-    const/4 v13, 0x0
-
-    move-object/from16 v0, p0
-
-    move v15, v5
-
-    move v5, v12
-
-    move v12, v6
-
-    move-object v6, v13
+    const/4 v6, 0x0
 
     invoke-static/range {v0 .. v6}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->bitmapToByteArray$default(Lcom/xiaomi/cam/watermark/WatermarkRemover;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap$CompressFormat;I[BILjava/lang/Object;)[B
 
-    move-result-object v0
+    move-result-object v1
 
-    goto :goto_8
+    goto :goto_a
 
     :cond_d
-    move v15, v5
+    move-object v10, v14
 
-    move v12, v6
+    move v14, v8
 
-    const/4 v0, 0x0
+    move-object v8, v10
 
-    const/4 v11, 0x0
+    move-object v10, v15
 
-    :goto_8
-    move-object v13, v0
+    move-object/from16 v1, v19
 
-    goto :goto_9
+    move-object v11, v1
+
+    :goto_a
+    move-object v12, v11
+
+    move-object v11, v1
+
+    goto :goto_b
 
     :cond_e
-    move v15, v5
+    move-object v10, v14
 
-    move v12, v6
+    move v14, v8
 
-    iget-object v0, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
+    move-object v8, v10
 
-    if-eqz v0, :cond_12
+    move-object v10, v15
 
-    const-string v1, " moveBitmap1 has no content "
+    iget-object v1, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    if-eqz v1, :cond_12
 
-    move-result-object v0
+    const-string v2, " moveBitmap1 has no content "
 
-    invoke-static {v10, v0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    const/4 v11, 0x0
-
-    const/4 v13, 0x0
-
-    :goto_9
-    if-eqz v25, :cond_10
-
-    if-eqz v14, :cond_f
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getColorSpace()Landroid/graphics/ColorSpace;
-
-    move-result-object v18
-
-    const/16 v17, 0x0
-
-    const/16 v21, 0x0
-
-    const/16 v22, 0x11
-
-    move-object/from16 v16, v14
-
-    move/from16 v19, v15
-
-    move/from16 v20, v12
-
-    invoke-static/range {v16 .. v22}, LJe/a;->j(LJe/a;Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;IILjava/lang/String;I)Landroid/graphics/Bitmap;
+    invoke-virtual {v1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    new-instance v0, Landroid/graphics/Rect;
+    invoke-static {v9, v1}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
-    move-object/from16 v2, p2
+    move-object/from16 v11, v19
 
-    iget v3, v2, Landroid/graphics/Rect;->left:I
+    move-object v12, v11
 
-    sub-int v4, v15, v3
+    :goto_b
+    if-eqz v20, :cond_10
 
-    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+    if-eqz v8, :cond_f
 
-    move-result v3
+    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getColorSpace()Landroid/graphics/ColorSpace;
 
-    sub-int/2addr v4, v3
+    move-result-object v16
 
-    iget v3, v2, Landroid/graphics/Rect;->top:I
+    const/4 v15, 0x0
 
-    sub-int v3, v12, v3
+    const/16 v19, 0x0
 
-    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
+    const/16 v20, 0x11
+
+    move/from16 v17, v13
+
+    move/from16 v18, v14
+
+    move-object v14, v8
+
+    invoke-static/range {v14 .. v20}, LLe/a;->j(LLe/a;Landroid/graphics/Bitmap;Landroid/graphics/ColorSpace;IILjava/lang/String;I)Landroid/graphics/Bitmap;
+
+    move-result-object v1
+
+    move/from16 v14, v18
+
+    new-instance v2, Landroid/graphics/Rect;
+
+    iget v3, v10, Landroid/graphics/Rect;->left:I
+
+    sub-int v3, v13, v3
+
+    invoke-virtual {v10}, Landroid/graphics/Rect;->width()I
+
+    move-result v4
+
+    sub-int/2addr v3, v4
+
+    iget v4, v10, Landroid/graphics/Rect;->top:I
+
+    sub-int v4, v14, v4
+
+    invoke-virtual {v10}, Landroid/graphics/Rect;->height()I
 
     move-result v5
 
-    sub-int/2addr v3, v5
+    sub-int/2addr v4, v5
 
-    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v10}, Landroid/graphics/Rect;->width()I
 
     move-result v5
 
-    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
+    invoke-virtual {v10}, Landroid/graphics/Rect;->height()I
 
-    move-result v2
+    move-result v6
 
-    invoke-direct {v0, v4, v3, v5, v2}, Landroid/graphics/Rect;-><init>(IIII)V
+    invoke-direct {v2, v3, v4, v5, v6}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    invoke-direct {v7, v0, v15, v12}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
+    invoke-direct {v0, v2, v13, v14}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->makeRectSafe(Landroid/graphics/Rect;II)Landroid/graphics/Rect;
 
     move-result-object v8
 
@@ -1350,34 +1324,32 @@
 
     const/4 v6, 0x0
 
-    move-object/from16 v0, p0
-
     invoke-static/range {v0 .. v6}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->bitmapToByteArray$default(Lcom/xiaomi/cam/watermark/WatermarkRemover;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap$CompressFormat;I[BILjava/lang/Object;)[B
 
     move-result-object v0
 
-    move-object/from16 v23, v8
+    move-object/from16 v19, v8
 
-    goto :goto_a
+    move-object v8, v0
+
+    goto :goto_c
 
     :cond_f
-    const/4 v0, 0x0
+    move-object/from16 v8, v19
 
-    const/16 v23, 0x0
+    :goto_c
+    move-object/from16 v26, v8
 
-    :goto_a
-    move-object v7, v0
+    move-object/from16 v24, v11
 
-    move-object v6, v11
+    move-object/from16 v25, v12
 
-    move-object v5, v13
+    move-object/from16 v27, v19
 
-    move-object/from16 v8, v23
-
-    goto :goto_b
+    goto :goto_d
 
     :cond_10
-    iget-object v0, v7, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
+    iget-object v0, v0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
     if-eqz v0, :cond_11
 
@@ -1387,66 +1359,54 @@
 
     move-result-object v0
 
-    invoke-static {v10, v0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v9, v0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
-    move-object v6, v11
+    move-object/from16 v24, v11
 
-    move-object v5, v13
+    move-object/from16 v25, v12
 
-    goto/16 :goto_7
+    goto/16 :goto_8
 
-    :goto_b
-    new-instance v0, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+    :goto_d
+    new-instance v20, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
 
-    const/4 v2, 0x0
+    const/16 v21, 0x0
 
-    move-object v1, v0
+    invoke-direct/range {v20 .. v27}, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;-><init>(Landroid/graphics/Rect;[BLandroid/graphics/Rect;[BLandroid/graphics/Rect;[BLandroid/graphics/Rect;)V
 
-    move-object v3, v9
-
-    move-object/from16 v4, v24
-
-    invoke-direct/range {v1 .. v8}, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;-><init>(Landroid/graphics/Rect;[BLandroid/graphics/Rect;[BLandroid/graphics/Rect;[BLandroid/graphics/Rect;)V
-
-    return-object v0
+    return-object v20
 
     :cond_11
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    const/4 v0, 0x0
-
-    throw v0
+    throw v19
 
     :cond_12
-    const/4 v0, 0x0
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
+    throw v19
 
     :cond_13
-    const/4 v0, 0x0
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
+    throw v19
 
     :cond_14
-    move-object v0, v9
+    const/16 v19, 0x0
 
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    throw v0
+    throw v19
 
     :cond_15
-    move-object v0, v9
+    const/16 v19, 0x0
 
-    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    throw v0
+    throw v19
 .end method
 
-.method private final processWith(LJe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+.method private final processWith(LLe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
     .locals 7
 
     iget-object v0, p0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
@@ -1465,15 +1425,15 @@
 
     const-string v3, "WatermarkRemover"
 
-    invoke-static {v3, v0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string/jumbo v0, "src_image_view"
 
-    invoke-virtual {p1, v0}, LJe/a;->c(Ljava/lang/String;)LJe/a;
+    invoke-virtual {p1, v0}, LLe/a;->c(Ljava/lang/String;)LLe/a;
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LJe/a;)Landroid/graphics/Rect;
+    invoke-direct {p0, p1}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->findPendantRect(LLe/a;)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -1513,7 +1473,7 @@
 
     move-result-object p0
 
-    invoke-static {v3, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance p0, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
 
@@ -1551,7 +1511,7 @@
 
     if-eqz v3, :cond_0
 
-    goto/16 :goto_5
+    goto/16 :goto_4
 
     :cond_0
     const-string v3, ")"
@@ -1560,7 +1520,7 @@
 
     if-gtz p5, :cond_1
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :cond_1
     invoke-virtual {p1}, Landroid/graphics/Bitmap;->getWidth()I
@@ -1575,13 +1535,13 @@
 
     const/4 v7, 0x0
 
-    invoke-static {p2, v7, v6}, LFf/e;->o(III)I
+    invoke-static {p2, v7, v6}, LIf/e;->F(III)I
 
     move-result v6
 
     add-int/lit8 v8, v5, -0x1
 
-    invoke-static {p3, v7, v8}, LFf/e;->o(III)I
+    invoke-static {p3, v7, v8}, LIf/e;->F(III)I
 
     move-result v7
 
@@ -1609,7 +1569,7 @@
 
     if-gtz v5, :cond_4
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_4
     if-ne v6, p2, :cond_5
@@ -1675,17 +1635,17 @@
 
     move-result-object p2
 
-    invoke-static {v1, p2}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p2}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_6
     :try_start_0
     invoke-static {p1, v6, v7, v4, v5}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;IIII)Landroid/graphics/Bitmap;
 
-    move-result-object v2
+    move-result-object p0
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-object p0
 
     :catch_0
     move-exception p1
@@ -1710,9 +1670,8 @@
 
     move-result-object p0
 
-    invoke-static {v1, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_2
     return-object v2
 
     :cond_7
@@ -1726,7 +1685,7 @@
     throw v2
 
     :cond_9
-    :goto_3
+    :goto_2
     iget-object p0, p0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
     if-eqz p0, :cond_a
@@ -1753,7 +1712,7 @@
 
     move-result-object p0
 
-    invoke-static {v1, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v2
 
@@ -1763,7 +1722,7 @@
     throw v2
 
     :cond_b
-    :goto_4
+    :goto_3
     iget-object p0, p0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
     if-eqz p0, :cond_c
@@ -1800,7 +1759,7 @@
 
     move-result-object p0
 
-    invoke-static {v1, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v2
 
@@ -1810,7 +1769,7 @@
     throw v2
 
     :cond_d
-    :goto_5
+    :goto_4
     iget-object p0, p0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
     if-eqz p0, :cond_e
@@ -1821,7 +1780,7 @@
 
     move-result-object p0
 
-    invoke-static {v1, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v2
 
@@ -1833,7 +1792,7 @@
 
 
 # virtual methods
-.method public final getWatermarkData(Landroid/graphics/Bitmap;LJe/a;LHc/a;Ljava/lang/String;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+.method public final getWatermarkData(Landroid/graphics/Bitmap;LLe/a;LJc/a;Ljava/lang/String;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
     .locals 6
 
     const-string/jumbo v0, "srcBitmap"
@@ -1854,9 +1813,11 @@
 
     iput-object p4, p0, Lcom/xiaomi/cam/watermark/WatermarkRemover;->mWmDec:Ljava/lang/String;
 
-    iget-object p3, p3, LHc/a;->c:LKc/a;
+    invoke-virtual {p3}, LJc/a;->w()LMc/a;
 
-    iget-object p3, p3, LKc/a;->q:Ljava/lang/String;
+    move-result-object p3
+
+    iget-object p3, p3, LMc/a;->q:Ljava/lang/String;
 
     const/4 p4, 0x0
 
@@ -1902,14 +1863,14 @@
     goto :goto_0
 
     :cond_1
-    invoke-direct {p0, p2}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->processWith(LJe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+    invoke-direct {p0, p2}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->processWith(LLe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
-    const-string p1, "out"
+    const-string/jumbo p1, "out"
 
     invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1917,11 +1878,11 @@
 
     if-eqz p1, :cond_4
 
-    invoke-direct {p0, p2}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->processExternal(LJe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+    invoke-direct {p0, p2}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->processExternal(LLe/a;)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     const-string v1, "in"
@@ -1956,7 +1917,7 @@
 
     const-string p1, "WatermarkRemover"
 
-    invoke-static {p1, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance p0, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
 
@@ -1964,7 +1925,7 @@
 
     invoke-direct {p0, p1, p4}, Lcom/xiaomi/cam/watermark/WatermarkRemover$b;-><init>(ILandroid/graphics/Rect;)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_5
     const-string p0, "mWmDec"
@@ -1986,15 +1947,14 @@
 
     move-object v5, p7
 
-    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->processInternal(Landroid/graphics/Bitmap;LJe/a;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
+    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/cam/watermark/WatermarkRemover;->processInternal(Landroid/graphics/Bitmap;LLe/a;II[B)Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :cond_7
-    const-string p0, "position"
+    const-string/jumbo p0, "position"
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
@@ -2049,5 +2009,7 @@
     return-object p0
 
     :cond_0
-    return-object p1
+    move-object v0, p1
+
+    return-object v0
 .end method

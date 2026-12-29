@@ -14,7 +14,7 @@
         "Landroidx/core/util/Consumer;",
         "Landroid/content/res/Configuration;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addOnConfigurationChangedListener",
         "(Landroidx/core/util/Consumer;)V",
         "removeOnConfigurationChangedListener",

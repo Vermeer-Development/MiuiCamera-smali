@@ -34,10 +34,10 @@
     d2 = {
         "Landroidx/room/Upsert;",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "entity",
         "<init>",
-        "(LGf/d;)V",
+        "(LJf/d;)V",
         "()Ljava/lang/Class;",
         "room-common"
     }

@@ -22,7 +22,7 @@
         "Lcom/faceunity/core/entity/FUFeaturesData;",
         "oldData",
         "newData",
-        "Lkf/A;",
+        "Lnf/x;",
         "replaceModel",
         "(Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;)V",
         "",
@@ -78,7 +78,7 @@
         "Lkotlin/Function1;",
         "unit",
         "doControllerActionBackground",
-        "(JLzf/l;)V",
+        "(JLCf/l;)V",
         "doControllerActionGL",
         "doControllerActionBackgroundGL",
         "release$lib_core_release",
@@ -109,11 +109,11 @@
         "loadTextureImageFromLocal",
         "Lkotlin/Function0;",
         "doBackgroundAction",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "doGLThreadAction",
         "Lcom/faceunity/core/schedule/FUThreadSchedule;",
         "mThreadSchedule$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMThreadSchedule",
         "()Lcom/faceunity/core/schedule/FUThreadSchedule;",
         "mThreadSchedule",
@@ -153,7 +153,7 @@
 
 
 # instance fields
-.field private final mBundleManager$delegate:Lkf/f;
+.field private final mBundleManager$delegate:Lnf/e;
 
 .field private final mFUTextureImageDataMap:Ljava/util/LinkedHashMap;
     .annotation system Ldalvik/annotation/Signature;
@@ -166,7 +166,7 @@
     .end annotation
 .end field
 
-.field private final mModelDataConverter$delegate:Lkf/f;
+.field private final mModelDataConverter$delegate:Lnf/e;
 
 .field private final mModelIdMap:Ljava/util/concurrent/ConcurrentHashMap;
     .annotation system Ldalvik/annotation/Signature;
@@ -179,7 +179,7 @@
     .end annotation
 .end field
 
-.field private final mThreadSchedule$delegate:Lkf/f;
+.field private final mThreadSchedule$delegate:Lnf/e;
 
 
 # direct methods
@@ -220,27 +220,27 @@
 
     sget-object v0, Lcom/faceunity/core/controller/BaseSingleController$mThreadSchedule$2;->INSTANCE:Lcom/faceunity/core/controller/BaseSingleController$mThreadSchedule$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mThreadSchedule$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mThreadSchedule$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/controller/BaseSingleController$mBundleManager$2;->INSTANCE:Lcom/faceunity/core/controller/BaseSingleController$mBundleManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mBundleManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mBundleManager$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/controller/BaseSingleController$mModelDataConverter$2;->INSTANCE:Lcom/faceunity/core/controller/BaseSingleController$mModelDataConverter$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mModelDataConverter$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mModelDataConverter$delegate:Lnf/e;
 
     new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -285,10 +285,10 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$doGLThreadAction(Lcom/faceunity/core/controller/BaseSingleController;Lzf/a;)V
+.method public static final synthetic access$doGLThreadAction(Lcom/faceunity/core/controller/BaseSingleController;LCf/a;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/faceunity/core/controller/BaseSingleController;->doGLThreadAction(Lzf/a;)V
+    invoke-direct {p0, p1}, Lcom/faceunity/core/controller/BaseSingleController;->doGLThreadAction(LCf/a;)V
 
     return-void
 .end method
@@ -451,7 +451,7 @@
 
     move-result v0
 
-    invoke-static {v2}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v2}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v1
 
@@ -553,7 +553,7 @@
 
     move-result-object p1
 
-    :cond_0
+    :goto_0
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
@@ -594,7 +594,7 @@
 
     check-cast v1, Ljava/lang/Integer;
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_1
 
     invoke-interface {v0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
@@ -604,13 +604,12 @@
 
     move-result-object v0
 
-    :cond_1
-    :goto_0
+    :goto_1
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
 
-    if-eqz v2, :cond_0
+    if-eqz v2, :cond_1
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -640,7 +639,7 @@
 
     check-cast v2, Lcom/faceunity/core/entity/FUTextureImageData;
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_0
 
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
@@ -667,6 +666,21 @@
     move-object v4, p0
 
     invoke-virtual/range {v4 .. v9}, Lcom/faceunity/core/controller/BaseSingleController;->createItemTex(ILjava/lang/String;[BII)V
+
+    goto :goto_2
+
+    :cond_0
+    move-object v4, p0
+
+    :goto_2
+    move-object p0, v4
+
+    goto :goto_1
+
+    :cond_1
+    move-object v4, p0
+
+    move-object p0, v4
 
     goto :goto_0
 
@@ -695,7 +709,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/faceunity/core/controller/BaseSingleController$applyCompData$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Lcom/faceunity/core/entity/FUModelCompareData;)V
 
-    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doGLThreadAction(Lzf/a;)V
+    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doGLThreadAction(LCf/a;)V
 
     invoke-direct {p0, p1}, Lcom/faceunity/core/controller/BaseSingleController;->applyControllerBundleEnable(Lcom/faceunity/core/entity/FUModelCompareData;)V
 
@@ -924,7 +938,7 @@
 
     invoke-direct {v3, v1, p0, p1}, Lcom/faceunity/core/controller/BaseSingleController$applyCreateBundle$$inlined$forEach$lambda$1;-><init>(Ljava/lang/String;Lcom/faceunity/core/controller/BaseSingleController;Ljava/util/concurrent/CountDownLatch;)V
 
-    invoke-virtual {v2, v3}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(Lzf/a;)V
+    invoke-virtual {v2, v3}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(LCf/a;)V
 
     goto :goto_2
 
@@ -978,7 +992,7 @@
 
     invoke-direct {v3, v1, p0, v0}, Lcom/faceunity/core/controller/BaseSingleController$applyCreateTex$$inlined$forEach$lambda$1;-><init>(Ljava/lang/String;Lcom/faceunity/core/controller/BaseSingleController;Ljava/util/concurrent/CountDownLatch;)V
 
-    invoke-virtual {v2, v3}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(Lzf/a;)V
+    invoke-virtual {v2, v3}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(LCf/a;)V
 
     goto :goto_0
 
@@ -1117,9 +1131,9 @@
 
     if-eqz v4, :cond_1
 
-    check-cast v2, Lzf/a;
+    check-cast v2, LCf/a;
 
-    invoke-interface {v2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v2}, LCf/a;->invoke()Ljava/lang/Object;
 
     goto :goto_0
 
@@ -1252,7 +1266,7 @@
 
     move-result v0
 
-    invoke-static {v2}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v2}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v1
 
@@ -1470,13 +1484,13 @@
     return-object v0
 .end method
 
-.method private final doBackgroundAction(Lzf/a;)V
+.method private final doBackgroundAction(LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1485,18 +1499,18 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueBackgroundEvent(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueBackgroundEvent(LCf/a;)V
 
     return-void
 .end method
 
-.method private final doGLThreadAction(Lzf/a;)V
+.method private final doGLThreadAction(LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1505,7 +1519,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(LCf/a;)V
 
     return-void
 .end method
@@ -1513,9 +1527,9 @@
 .method private final getMBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mBundleManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mBundleManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1527,9 +1541,9 @@
 .method private final getMModelDataConverter()Lcom/faceunity/core/controller/base/ModelDataConverter;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mModelDataConverter$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mModelDataConverter$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1674,7 +1688,7 @@
 .end method
 
 .method public final createBundle(Ljava/lang/String;)I
-    .locals 8
+    .locals 7
 
     const-string v0, "path"
 
@@ -1684,7 +1698,7 @@
 
     move-result-object p0
 
-    new-instance v7, Lcom/faceunity/core/entity/FUBundleData;
+    new-instance v0, Lcom/faceunity/core/entity/FUBundleData;
 
     const/16 v5, 0xe
 
@@ -1696,13 +1710,11 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v7
-
     move-object v1, p1
 
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-virtual {p0, v7}, Lcom/faceunity/core/bundle/FUBundleManager;->loadBundle(Lcom/faceunity/core/entity/FUBundleData;)I
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/bundle/FUBundleManager;->loadBundle(Lcom/faceunity/core/entity/FUBundleData;)I
 
     move-result p0
 
@@ -1781,15 +1793,15 @@
     return-void
 .end method
 
-.method public final doControllerActionBackground(JLzf/l;)V
+.method public final doControllerActionBackground(JLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1800,22 +1812,22 @@
 
     new-instance v0, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionBackground$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionBackground$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;JLzf/l;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionBackground$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;JLCf/l;)V
 
-    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(Lzf/a;)V
+    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(LCf/a;)V
 
     return-void
 .end method
 
-.method public final doControllerActionBackgroundGL(JLzf/l;)V
+.method public final doControllerActionBackgroundGL(JLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1826,22 +1838,22 @@
 
     new-instance v0, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionBackgroundGL$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionBackgroundGL$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;JLzf/l;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionBackgroundGL$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;JLCf/l;)V
 
-    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(Lzf/a;)V
+    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(LCf/a;)V
 
     return-void
 .end method
 
-.method public final doControllerActionGL(JLzf/l;)V
+.method public final doControllerActionGL(JLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1852,9 +1864,9 @@
 
     new-instance v0, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionGL$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionGL$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;JLzf/l;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/controller/BaseSingleController$doControllerActionGL$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;JLCf/l;)V
 
-    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doGLThreadAction(Lzf/a;)V
+    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doGLThreadAction(LCf/a;)V
 
     return-void
 .end method
@@ -1897,9 +1909,9 @@
 .method public final getMThreadSchedule()Lcom/faceunity/core/schedule/FUThreadSchedule;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mThreadSchedule$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/controller/BaseSingleController;->mThreadSchedule$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1958,7 +1970,7 @@
 
     invoke-virtual {p0, p1, p2, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;D)I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     instance-of p0, p3, Ljava/lang/String;
@@ -1971,7 +1983,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     instance-of p0, p3, [D
@@ -1984,7 +1996,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;[D)I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     instance-of p0, p3, Ljava/lang/Integer;
@@ -2003,7 +2015,7 @@
 
     invoke-virtual {p0, p1, p2, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;D)I
 
-    goto :goto_0
+    return-void
 
     :cond_4
     instance-of p0, p3, Ljava/lang/Float;
@@ -2023,7 +2035,6 @@
     invoke-virtual {p0, p1, p2, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->itemSetParam(ILjava/lang/String;D)I
 
     :cond_5
-    :goto_0
     return-void
 .end method
 
@@ -2053,7 +2064,7 @@
 
     invoke-direct {v1, p0, v0}, Lcom/faceunity/core/controller/BaseSingleController$release$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Ljava/util/concurrent/CountDownLatch;)V
 
-    invoke-direct {p0, v1}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(Lzf/a;)V
+    invoke-direct {p0, v1}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(LCf/a;)V
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->await()V
 
@@ -2073,7 +2084,7 @@
 
     invoke-direct {v0, p0, p4, p3}, Lcom/faceunity/core/controller/BaseSingleController$replaceChildBundleData$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/entity/FUBundleData;)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLCf/l;)V
 
     return-void
 .end method
@@ -2085,7 +2096,7 @@
 
     invoke-direct {v0, p0, p1, p2}, Lcom/faceunity/core/controller/BaseSingleController$replaceModel$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;)V
 
-    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(Lzf/a;)V
+    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(LCf/a;)V
 
     return-void
 .end method
@@ -2123,7 +2134,7 @@
 
     invoke-direct {v0, p0, p3}, Lcom/faceunity/core/controller/BaseSingleController$setBundleEnable$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Z)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLCf/l;)V
 
     return-void
 .end method
@@ -2173,7 +2184,7 @@
 
     invoke-direct {v0, p0, p3, p4}, Lcom/faceunity/core/controller/BaseSingleController$setItemParam$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLCf/l;)V
 
     return-void
 .end method
@@ -2220,7 +2231,7 @@
 
     invoke-direct {v0, p0, p3}, Lcom/faceunity/core/controller/BaseSingleController$setItemParam$2;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Ljava/util/LinkedHashMap;)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLCf/l;)V
 
     return-void
 .end method
@@ -2262,21 +2273,19 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/controller/BaseSingleController$updateItemTex$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/controller/BaseSingleController$updateItemTex$1;
 
     move-object v2, p0
-
-    move-object v3, p4
 
     move-wide v4, p1
 
     move-object v6, p3
 
+    move-object v3, p4
+
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/controller/BaseSingleController$updateItemTex$1;-><init>(Lcom/faceunity/core/controller/BaseSingleController;Ljava/lang/String;JLjava/lang/String;)V
 
-    invoke-direct {p0, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(Lzf/a;)V
+    invoke-direct {v2, v1}, Lcom/faceunity/core/controller/BaseSingleController;->doBackgroundAction(LCf/a;)V
 
     return-void
 .end method

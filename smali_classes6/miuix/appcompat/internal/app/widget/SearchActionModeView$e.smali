@@ -43,7 +43,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$e;->a:Lmiuix/appcompat/internal/app/widget/SearchActionModeView;
 
-    invoke-static {p0}, Lni/h;->c(Landroid/view/View;)Z
+    invoke-static {p0}, Lri/h;->c(Landroid/view/View;)Z
 
     move-result v2
 
@@ -101,15 +101,15 @@
 
     move-result v1
 
+    iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s0:Z
+
+    if-eqz v2, :cond_2
+
     iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
 
     if-eqz v2, :cond_2
 
-    iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Z
-
-    if-eqz v2, :cond_2
-
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Landroid/graphics/Rect;
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Landroid/graphics/Rect;
 
     iget v2, v2, Landroid/graphics/Rect;->left:I
 
@@ -204,13 +204,13 @@
 
     move-result-object v1
 
-    iget v2, p2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->p0:I
+    iget v2, p2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->o0:I
 
     add-int/2addr v2, v0
 
     iput v2, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    iget v0, p2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->r0:I
+    iget v0, p2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->q0:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$e;->a(FI)V
 
@@ -219,7 +219,7 @@
     return-void
 .end method
 
-.method public final d(Z)V
+.method public final e(Z)V
     .locals 3
 
     if-eqz p1, :cond_0
@@ -234,7 +234,7 @@
     :goto_0
     iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$e;->a:Lmiuix/appcompat/internal/app/widget/SearchActionModeView;
 
-    iget v2, v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->r0:I
+    iget v2, v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->q0:I
 
     invoke-virtual {p0, v0, v2}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$e;->a(FI)V
 
@@ -252,7 +252,7 @@
 
     invoke-virtual {p0, v1}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p0, v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->a:Landroid/widget/EditText;
@@ -267,11 +267,10 @@
 
     invoke-interface {p0}, Landroid/text/Editable;->clear()V
 
-    :goto_1
     return-void
 .end method
 
-.method public final f(Z)V
+.method public final g(Z)V
     .locals 5
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$e;->a:Lmiuix/appcompat/internal/app/widget/SearchActionModeView;
@@ -282,7 +281,7 @@
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->removeTextChangedListener(Landroid/text/TextWatcher;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s:I
@@ -309,13 +308,13 @@
 
     move-result-object v1
 
-    iget v2, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->p0:I
+    iget v2, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->o0:I
 
     add-int/2addr v2, p1
 
     iput v2, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    iget p1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->r0:I
+    iget p1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->q0:I
 
     const/high16 v2, 0x3f800000    # 1.0f
 
@@ -323,6 +322,5 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_0
     return-void
 .end method

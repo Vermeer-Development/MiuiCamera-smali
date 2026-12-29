@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LPa/e;
+.implements LRa/e;
 
 
 # annotations

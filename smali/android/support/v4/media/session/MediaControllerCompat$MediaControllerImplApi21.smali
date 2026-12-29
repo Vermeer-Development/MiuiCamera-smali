@@ -156,7 +156,7 @@
 
     move-result-object v3
 
-    invoke-interface {v3, v4}, Landroid/support/v4/media/session/b;->o(Landroid/support/v4/media/session/MediaControllerCompat$MediaControllerImplApi21$a;)V
+    invoke-interface {v3, v4}, Landroid/support/v4/media/session/b;->m(Landroid/support/v4/media/session/MediaControllerCompat$MediaControllerImplApi21$a;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 

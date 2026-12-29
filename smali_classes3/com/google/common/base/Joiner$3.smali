@@ -49,8 +49,6 @@
 # virtual methods
 .method public get(I)Ljava/lang/Object;
     .locals 1
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     if-eqz p1, :cond_1
 

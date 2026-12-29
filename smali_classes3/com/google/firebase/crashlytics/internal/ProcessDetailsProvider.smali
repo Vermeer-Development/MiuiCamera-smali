@@ -113,7 +113,7 @@
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {}, Landroid/app/Application;->getProcessName()Ljava/lang/String;
@@ -125,7 +125,6 @@
     const-string p0, ""
 
     :cond_1
-    :goto_0
     return-object p0
 .end method
 
@@ -318,12 +317,12 @@
     if-nez p1, :cond_2
 
     :cond_1
-    sget-object p1, Llf/v;->a:Llf/v;
+    sget-object p1, Lof/w;->a:Lof/w;
 
     :cond_2
     check-cast p1, Ljava/lang/Iterable;
 
-    invoke-static {p1}, Llf/t;->N(Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/u;->P(Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -364,7 +363,7 @@
 
     const/16 p1, 0xa
 
-    invoke-static {v1, p1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v1, p1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result p1
 
@@ -499,7 +498,9 @@
 
     invoke-static/range {v1 .. v7}, Lcom/google/firebase/crashlytics/internal/ProcessDetailsProvider;->buildProcessDetails$default(Lcom/google/firebase/crashlytics/internal/ProcessDetailsProvider;Ljava/lang/String;IIZILjava/lang/Object;)Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event$Application$ProcessDetails;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_2
     return-object v0

@@ -116,7 +116,7 @@
 
     iget-object v0, p0, Lcom/google/android/material/color/ColorContrast$ColorContrastActivityLifecycleCallbacks;->contrastChangeListener:Landroid/app/UiModeManager$ContrastChangeListener;
 
-    invoke-static {p1, v0}, Lcom/google/android/material/color/b;->a(Landroid/app/UiModeManager;Landroid/app/UiModeManager$ContrastChangeListener;)V
+    invoke-static {p1, v0}, Landroidx/appsearch/platformstorage/converter/u;->c(Landroid/app/UiModeManager;Landroid/app/UiModeManager$ContrastChangeListener;)V
 
     const/4 p1, 0x0
 
@@ -185,7 +185,7 @@
 
     iget-object v1, p0, Lcom/google/android/material/color/ColorContrast$ColorContrastActivityLifecycleCallbacks;->contrastChangeListener:Landroid/app/UiModeManager$ContrastChangeListener;
 
-    invoke-static {p2, v0, v1}, Lcom/google/android/material/color/c;->a(Landroid/app/UiModeManager;Ljava/util/concurrent/Executor;Landroid/app/UiModeManager$ContrastChangeListener;)V
+    invoke-static {p2, v0, v1}, Landroidx/appsearch/platformstorage/converter/i;->b(Landroid/app/UiModeManager;Ljava/util/concurrent/Executor;Landroid/app/UiModeManager$ContrastChangeListener;)V
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/color/ColorContrast$ColorContrastActivityLifecycleCallbacks;->activitiesInStack:Ljava/util/Set;

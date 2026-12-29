@@ -275,7 +275,7 @@
 
     invoke-virtual {p1, v4}, Landroid/view/View;->setScaleY(F)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     :goto_1
@@ -309,7 +309,6 @@
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setRotation(F)V
 
-    :goto_2
     return-void
 .end method
 
@@ -357,7 +356,7 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -374,7 +373,6 @@
 
     :catch_1
     :cond_0
-    :goto_0
     return-void
 .end method
 

@@ -3,24 +3,24 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:Lt2/a$a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(ILt2/a$a;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->a:I
-
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->b:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->a:I
+
+    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->b:Lt2/a$a;
 
     return-void
 .end method
@@ -30,37 +30,15 @@
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->a:I
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->b:Lt2/a$a;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->b:Ljava/lang/Object;
+    check-cast p1, Ld0/E;
 
-    packed-switch v0, :pswitch_data_0
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;->a:I
 
-    check-cast p0, Lcom/google/firebase/sessions/SessionDataSerializer;
-
-    check-cast p1, Landroidx/datastore/core/CorruptionException;
-
-    invoke-static {p0, p1}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->a(Lcom/google/firebase/sessions/SessionDataSerializer;Landroidx/datastore/core/CorruptionException;)Lcom/google/firebase/sessions/SessionData;
+    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->K7(ILt2/a$a;Ld0/E;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
-
-    :pswitch_0
-    check-cast p0, Landroid/view/View;
-
-    check-cast p1, LV3/h1;
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->T(Landroid/view/View;LV3/h1;)Lkf/A;
-
-    move-result-object p0
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

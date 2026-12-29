@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    sget-object v0, Llf/w;->a:Llf/w;
+    sget-object v0, Lof/x;->a:Lof/x;
 
     invoke-interface {p0, v0}, Lcom/google/firebase/sessions/ProcessDataManager;->updateProcessDataMap(Ljava/util/Map;)Ljava/util/Map;
 

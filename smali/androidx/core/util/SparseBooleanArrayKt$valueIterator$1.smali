@@ -1,11 +1,11 @@
 .class public final Landroidx/core/util/SparseBooleanArrayKt$valueIterator$1;
-.super Llf/m;
+.super Lof/n;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/util/SparseBooleanArrayKt;->valueIterator(Landroid/util/SparseBooleanArray;)Llf/m;
+    value = Landroidx/core/util/SparseBooleanArrayKt;->valueIterator(Landroid/util/SparseBooleanArray;)Lof/n;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
     }
     d2 = {
         "androidx/core/util/SparseBooleanArrayKt$valueIterator$1",
-        "Llf/m;",
+        "Lof/n;",
         "",
         "hasNext",
         "()Z",
@@ -55,7 +55,7 @@
 
     iput-object p1, p0, Landroidx/core/util/SparseBooleanArrayKt$valueIterator$1;->$this_valueIterator:Landroid/util/SparseBooleanArray;
 
-    invoke-direct {p0}, Llf/m;-><init>()V
+    invoke-direct {p0}, Lof/n;-><init>()V
 
     return-void
 .end method
@@ -85,12 +85,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -389,7 +389,7 @@
     const-string v2, " not found in "
 
     .line 7
-    invoke-static {v1, p1, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p1, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -473,7 +473,7 @@
     const-string v2, " with parameters "
 
     .line 19
-    invoke-static {v1, p1, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p1, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -567,7 +567,7 @@
     const-string v2, " with parameters "
 
     .line 7
-    invoke-static {v1, p1, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p1, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -610,7 +610,7 @@
 
     if-gtz p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {p0, p1}, Lcom/iqiyi/android/qigsaw/core/splitload/HiddenApiReflection;->findField(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/reflect/Field;
@@ -629,6 +629,7 @@
 
     if-gtz v1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1

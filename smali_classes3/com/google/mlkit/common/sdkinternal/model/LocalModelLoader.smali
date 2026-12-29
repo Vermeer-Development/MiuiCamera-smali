@@ -102,54 +102,52 @@
 
     invoke-virtual {v0}, Lcom/google/mlkit/common/model/LocalModel;->getUri()Landroid/net/Uri;
 
-    move-result-object v0
+    move-result-object v3
 
-    const-string v3, "r"
+    const-string v0, "r"
 
     const/16 v4, 0xe
 
     if-eqz v1, :cond_2
 
     :try_start_0
-    new-instance v0, Ljava/io/RandomAccessFile;
+    new-instance v2, Ljava/io/RandomAccessFile;
 
-    invoke-direct {v0, v1, v3}, Ljava/io/RandomAccessFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v1, v0}, Ljava/io/RandomAccessFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    invoke-virtual {v0}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
+    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
 
-    move-result-object v1
+    move-result-object v5
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
     sget-object v6, Ljava/nio/channels/FileChannel$MapMode;->READ_ONLY:Ljava/nio/channels/FileChannel$MapMode;
 
-    invoke-virtual {v1}, Ljava/nio/channels/FileChannel;->size()J
+    invoke-virtual {v5}, Ljava/nio/channels/FileChannel;->size()J
 
     move-result-wide v9
 
     const-wide/16 v7, 0x0
 
-    move-object v5, v1
-
     invoke-virtual/range {v5 .. v10}, Ljava/nio/channels/FileChannel;->map(Ljava/nio/channels/FileChannel$MapMode;JJ)Ljava/nio/MappedByteBuffer;
 
-    move-result-object v2
+    move-result-object v0
 
-    iput-object v2, p0, Lcom/google/mlkit/common/sdkinternal/model/LocalModelLoader;->zza:Ljava/nio/MappedByteBuffer;
+    iput-object v0, p0, Lcom/google/mlkit/common/sdkinternal/model/LocalModelLoader;->zza:Ljava/nio/MappedByteBuffer;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     :try_start_3
-    invoke-virtual {v1}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
+    invoke-virtual {v5}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     :try_start_4
-    invoke-virtual {v0}, Ljava/io/RandomAccessFile;->close()V
+    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
@@ -161,37 +159,41 @@
     goto :goto_3
 
     :catchall_0
-    move-exception v1
+    move-exception v0
+
+    move-object v1, v0
 
     goto :goto_1
 
     :catchall_1
-    move-exception v2
+    move-exception v0
 
-    if-eqz v1, :cond_1
+    move-object v1, v0
+
+    if-eqz v5, :cond_1
 
     :try_start_5
-    invoke-virtual {v1}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
+    invoke-virtual {v5}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
     goto :goto_0
 
     :catchall_2
-    move-exception v1
+    move-exception v0
 
     :try_start_6
-    invoke-virtual {v2, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_1
     :goto_0
-    throw v2
+    throw v1
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
     :goto_1
     :try_start_7
-    invoke-virtual {v0}, Ljava/io/RandomAccessFile;->close()V
+    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_3
 
@@ -243,85 +245,89 @@
 
     invoke-virtual {v0, v2}, Landroid/content/res/AssetManager;->openFd(Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
 
-    move-result-object v0
+    move-result-object v1
     :try_end_9
     .catch Ljava/io/IOException; {:try_start_9 .. :try_end_9} :catch_1
 
     :try_start_a
-    new-instance v1, Ljava/io/FileInputStream;
+    new-instance v0, Ljava/io/FileInputStream;
 
-    invoke-virtual {v0}, Landroid/content/res/AssetFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
+    invoke-virtual {v1}, Landroid/content/res/AssetFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
 
     move-result-object v3
 
-    invoke-direct {v1, v3}, Ljava/io/FileInputStream;-><init>(Ljava/io/FileDescriptor;)V
+    invoke-direct {v0, v3}, Ljava/io/FileInputStream;-><init>(Ljava/io/FileDescriptor;)V
 
-    invoke-virtual {v1}, Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;
+    invoke-virtual {v0}, Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;
 
-    move-result-object v1
+    move-result-object v5
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_4
 
     :try_start_b
-    invoke-virtual {v0}, Landroid/content/res/AssetFileDescriptor;->getStartOffset()J
+    invoke-virtual {v1}, Landroid/content/res/AssetFileDescriptor;->getStartOffset()J
 
     move-result-wide v7
 
-    invoke-virtual {v0}, Landroid/content/res/AssetFileDescriptor;->getDeclaredLength()J
+    invoke-virtual {v1}, Landroid/content/res/AssetFileDescriptor;->getDeclaredLength()J
 
     move-result-wide v9
 
     sget-object v6, Ljava/nio/channels/FileChannel$MapMode;->READ_ONLY:Ljava/nio/channels/FileChannel$MapMode;
 
-    move-object v5, v1
-
     invoke-virtual/range {v5 .. v10}, Ljava/nio/channels/FileChannel;->map(Ljava/nio/channels/FileChannel$MapMode;JJ)Ljava/nio/MappedByteBuffer;
 
-    move-result-object v3
+    move-result-object v0
 
-    iput-object v3, p0, Lcom/google/mlkit/common/sdkinternal/model/LocalModelLoader;->zza:Ljava/nio/MappedByteBuffer;
+    iput-object v0, p0, Lcom/google/mlkit/common/sdkinternal/model/LocalModelLoader;->zza:Ljava/nio/MappedByteBuffer;
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_5
 
     :try_start_c
-    invoke-virtual {v1}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
+    invoke-virtual {v5}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_4
 
     :try_start_d
-    invoke-virtual {v0}, Landroid/content/res/AssetFileDescriptor;->close()V
+    invoke-virtual {v1}, Landroid/content/res/AssetFileDescriptor;->close()V
     :try_end_d
     .catch Ljava/io/IOException; {:try_start_d .. :try_end_d} :catch_1
 
     goto :goto_8
 
     :catch_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_7
 
     :catchall_4
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_5
 
     :catchall_5
-    move-exception p0
+    move-exception v0
 
-    if-eqz v1, :cond_3
+    move-object p0, v0
+
+    if-eqz v5, :cond_3
 
     :try_start_e
-    invoke-virtual {v1}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
+    invoke-virtual {v5}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_6
 
     goto :goto_4
 
     :catchall_6
-    move-exception v1
+    move-exception v0
 
     :try_start_f
-    invoke-virtual {p0, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_3
     :goto_4
@@ -330,10 +336,10 @@
     .catchall {:try_start_f .. :try_end_f} :catchall_4
 
     :goto_5
-    if-eqz v0, :cond_4
+    if-eqz v1, :cond_4
 
     :try_start_10
-    invoke-virtual {v0}, Landroid/content/res/AssetFileDescriptor;->close()V
+    invoke-virtual {v1}, Landroid/content/res/AssetFileDescriptor;->close()V
     :try_end_10
     .catchall {:try_start_10 .. :try_end_10} :catchall_7
 
@@ -358,7 +364,7 @@
 
     const-string v3, ". Please double check your asset file name and ensure it\'s not compressed. See documentation for details how to use aaptOptions to skip file compression"
 
-    invoke-static {v1, v2, v3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -367,12 +373,12 @@
     throw v0
 
     :cond_5
-    if-eqz v0, :cond_8
+    if-eqz v3, :cond_8
 
     :try_start_12
     iget-object v1, p0, Lcom/google/mlkit/common/sdkinternal/model/LocalModelLoader;->zzb:Landroid/content/Context;
 
-    invoke-static {v1, v0, v3}, Lcom/google/android/gms/internal/mlkit_common/zzi;->zza(Landroid/content/Context;Landroid/net/Uri;Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
+    invoke-static {v1, v3, v0}, Lcom/google/android/gms/internal/mlkit_common/zzi;->zza(Landroid/content/Context;Landroid/net/Uri;Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
 
     move-result-object v1
     :try_end_12
@@ -381,11 +387,11 @@
     :try_start_13
     invoke-virtual {v1}, Landroid/content/res/AssetFileDescriptor;->createInputStream()Ljava/io/FileInputStream;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-virtual {v2}, Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;
+    invoke-virtual {v0}, Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;
 
-    move-result-object v2
+    move-result-object v5
     :try_end_13
     .catchall {:try_start_13 .. :try_end_13} :catchall_8
 
@@ -400,18 +406,16 @@
 
     sget-object v6, Ljava/nio/channels/FileChannel$MapMode;->READ_ONLY:Ljava/nio/channels/FileChannel$MapMode;
 
-    move-object v5, v2
-
     invoke-virtual/range {v5 .. v10}, Ljava/nio/channels/FileChannel;->map(Ljava/nio/channels/FileChannel$MapMode;JJ)Ljava/nio/MappedByteBuffer;
 
-    move-result-object v3
+    move-result-object v0
 
-    iput-object v3, p0, Lcom/google/mlkit/common/sdkinternal/model/LocalModelLoader;->zza:Ljava/nio/MappedByteBuffer;
+    iput-object v0, p0, Lcom/google/mlkit/common/sdkinternal/model/LocalModelLoader;->zza:Ljava/nio/MappedByteBuffer;
     :try_end_14
     .catchall {:try_start_14 .. :try_end_14} :catchall_9
 
     :try_start_15
-    invoke-virtual {v2}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
+    invoke-virtual {v5}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_15
     .catchall {:try_start_15 .. :try_end_15} :catchall_8
 
@@ -426,32 +430,38 @@
     return-object p0
 
     :catch_2
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_c
 
     :catchall_8
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_a
 
     :catchall_9
-    move-exception p0
+    move-exception v0
 
-    if-eqz v2, :cond_6
+    move-object p0, v0
+
+    if-eqz v5, :cond_6
 
     :try_start_17
-    invoke-virtual {v2}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
+    invoke-virtual {v5}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_17
     .catchall {:try_start_17 .. :try_end_17} :catchall_a
 
     goto :goto_9
 
     :catchall_a
-    move-exception v2
+    move-exception v0
 
     :try_start_18
-    invoke-virtual {p0, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_6
     :goto_9
@@ -470,10 +480,10 @@
     goto :goto_b
 
     :catchall_b
-    move-exception v1
+    move-exception v0
 
     :try_start_1a
-    invoke-virtual {p0, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_7
     :goto_b
@@ -482,21 +492,21 @@
     .catch Ljava/io/IOException; {:try_start_1a .. :try_end_1a} :catch_2
 
     :goto_c
-    new-instance v1, Lcom/google/mlkit/common/MlKitException;
+    new-instance v0, Lcom/google/mlkit/common/MlKitException;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
     const-string v2, "Can not load the file from URI: "
 
-    invoke-virtual {v2, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-direct {v1, v0, v4, p0}, Lcom/google/mlkit/common/MlKitException;-><init>(Ljava/lang/String;ILjava/lang/Throwable;)V
+    invoke-direct {v0, v1, v4, p0}, Lcom/google/mlkit/common/MlKitException;-><init>(Ljava/lang/String;ILjava/lang/Throwable;)V
 
-    throw v1
+    throw v0
 
     :cond_8
     new-instance p0, Lcom/google/mlkit/common/MlKitException;

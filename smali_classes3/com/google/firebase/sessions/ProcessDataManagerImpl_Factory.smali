@@ -28,20 +28,20 @@
 
 
 # instance fields
-.field private final appContextProvider:Ljf/a;
+.field private final appContextProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroid/content/Context;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final uuidGeneratorProvider:Ljf/a;
+.field private final uuidGeneratorProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/UuidGenerator;",
             ">;"
         }
@@ -50,15 +50,15 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroid/content/Context;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/UuidGenerator;",
             ">;)V"
         }
@@ -66,22 +66,22 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->appContextProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->appContextProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->uuidGeneratorProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->uuidGeneratorProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;)Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;
+.method public static create(Lmf/a;Lmf/a;)Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroid/content/Context;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/UuidGenerator;",
             ">;)",
             "Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;"
@@ -90,7 +90,7 @@
 
     new-instance v0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;-><init>(Ljf/a;Ljf/a;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;-><init>(Lmf/a;Lmf/a;)V
 
     return-object v0
 .end method
@@ -111,17 +111,17 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->appContextProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->appContextProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroid/content/Context;
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->uuidGeneratorProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl_Factory;->uuidGeneratorProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

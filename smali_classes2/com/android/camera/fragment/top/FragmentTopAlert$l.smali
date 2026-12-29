@@ -48,7 +48,7 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Rj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Sj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v1
 
@@ -80,7 +80,7 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v2
 
@@ -90,11 +90,11 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v2
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->W()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
 
     move-result v3
 
@@ -102,22 +102,22 @@
 
     if-eqz v3, :cond_0
 
-    sget-object v3, LY/d;->c:LY/d;
+    sget-object v3, La0/d;->c:La0/d;
 
     const v5, 0x7f06005a
 
-    invoke-virtual {v3, v5, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v3, v5, v4}, La0/d;->a(IZ)I
 
     move-result v3
 
     goto :goto_0
 
     :cond_0
-    sget-object v3, LY/d;->c:LY/d;
+    sget-object v3, La0/d;->c:La0/d;
 
     const v5, 0x7f060ac8
 
-    invoke-virtual {v3, v5, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v3, v5, v4}, La0/d;->a(IZ)I
 
     move-result v3
 
@@ -126,7 +126,7 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v2
 
@@ -136,7 +136,7 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v2}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v2
 
@@ -199,7 +199,7 @@
     :cond_1
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v1
 
@@ -229,7 +229,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v0
 
@@ -242,15 +242,15 @@
     :goto_2
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v1
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060aa8
 
-    invoke-virtual {v2, v3, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v4}, La0/d;->a(IZ)I
 
     move-result v2
 
@@ -265,7 +265,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Bj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
+    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Cj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
@@ -284,7 +284,7 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Bj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
+    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Cj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
 
     move-result-object v1
 
@@ -315,7 +315,7 @@
     :cond_6
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Rj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {v1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Sj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object v2
 
@@ -329,7 +329,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$l;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Rj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Sj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
     move-result-object p0
 
@@ -343,11 +343,11 @@
 
     if-eqz v0, :cond_7
 
-    new-instance v0, LA/h0;
+    new-instance v0, LC/s1;
 
-    const/16 v1, 0x14
+    const/16 v1, 0x10
 
-    invoke-direct {v0, p0, v1}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v1, 0xc8
 

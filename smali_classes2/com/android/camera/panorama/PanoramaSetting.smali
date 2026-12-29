@@ -174,7 +174,7 @@
 
     const-string v1, "read key "
 
-    invoke-static {v1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -313,7 +313,7 @@
     goto :goto_2
 
     :sswitch_9
-    const-string/jumbo v1, "shrink_ratio"
+    const-string v1, "shrink_ratio"
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -543,7 +543,7 @@
     :catch_0
     const-string v1, "parse error, name = "
 
-    invoke-static {v1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -557,8 +557,6 @@
     invoke-virtual {p1}, Landroid/util/JsonReader;->endObject()V
 
     return-void
-
-    nop
 
     :sswitch_data_0
     .sparse-switch

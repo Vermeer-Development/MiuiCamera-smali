@@ -37,67 +37,69 @@
 .end method
 
 .method private a(Landroid/database/sqlite/SQLiteDatabase;Ljava/lang/String;ILjava/lang/String;)I
-    .locals 11
+    .locals 12
 
     .line 55
     const-string p0, "count"
 
-    const-string v0, "getEventStatsRecordCount error: "
-
-    const/4 v1, 0x0
+    const-string v1, "getEventStatsRecordCount error: "
 
     const/4 v2, 0x0
 
+    const/4 v3, 0x0
+
     .line 56
     :try_start_0
-    const-string v6, "app_id = ? AND date = ? AND event = ?"
+    const-string v7, "app_id = ? AND date = ? AND event = ?"
 
     .line 57
-    const-string v4, "event_stats"
+    const-string v5, "event_stats"
 
     filled-new-array {p0}, [Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
     .line 58
     invoke-static {p3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object p3
 
-    filled-new-array {p2, p3, p4}, [Ljava/lang/String;
+    move-object/from16 v0, p4
 
-    move-result-object v7
+    filled-new-array {p2, p3, v0}, [Ljava/lang/String;
 
-    const/4 v9, 0x0
+    move-result-object v8
 
     const/4 v10, 0x0
 
-    const/4 v8, 0x0
+    const/4 v11, 0x0
 
-    move-object v3, p1
+    const/4 v9, 0x0
+
+    move-object v4, p1
 
     .line 59
-    invoke-virtual/range {v3 .. v10}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    invoke-virtual/range {v4 .. v11}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
-    move-result-object v1
+    move-result-object v2
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
     .line 60
-    invoke-interface {v1}, Landroid/database/Cursor;->moveToFirst()Z
+    invoke-interface {v2}, Landroid/database/Cursor;->moveToFirst()Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
     .line 61
-    invoke-interface {v1, p0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+    invoke-interface {v2, p0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
 
     move-result p0
 
-    invoke-interface {v1, p0}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {v2, p0}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v2
+    move-result v3
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -105,21 +107,25 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    goto :goto_3
+    move-object p0, v0
+
+    goto :goto_2
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     .line 62
     :cond_0
     :goto_0
-    invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
+    invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
-    goto :goto_2
+    return v3
 
     .line 63
     :goto_1
@@ -128,7 +134,7 @@
 
     new-instance p2, Ljava/lang/StringBuilder;
 
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -144,14 +150,13 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    .line 64
+    invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
+
+    return v3
 
     :goto_2
-    return v2
-
-    .line 64
-    :goto_3
-    invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
+    invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
     .line 65
     throw p0
@@ -161,7 +166,7 @@
     .locals 12
 
     .line 44
-    const-string v0, "count"
+    const-string p0, "count"
 
     const-string v1, "getAppStatsRecordCount error: "
 
@@ -176,22 +181,20 @@
     .line 46
     const-string v5, "app_stats"
 
-    filled-new-array {v0}, [Ljava/lang/String;
+    filled-new-array {p0}, [Ljava/lang/String;
 
     move-result-object v6
 
     .line 47
     invoke-static {p3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object p3
 
-    move-object v8, p2
+    move-object/from16 v0, p4
 
-    move-object/from16 v9, p4
+    move-object/from16 v4, p5
 
-    move-object/from16 v10, p5
-
-    filled-new-array {p2, v4, v9, v10}, [Ljava/lang/String;
+    filled-new-array {p2, p3, v0, v4}, [Ljava/lang/String;
 
     move-result-object v8
 
@@ -213,16 +216,16 @@
     .line 49
     invoke-interface {v2}, Landroid/database/Cursor;->moveToFirst()Z
 
-    move-result v4
+    move-result p1
 
-    if-eqz v4, :cond_0
+    if-eqz p1, :cond_0
 
     .line 50
-    invoke-interface {v2, v0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+    invoke-interface {v2, p0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
 
-    move-result v0
+    move-result p0
 
-    invoke-interface {v2, v0}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {v2, p0}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v3
     :try_end_0
@@ -234,10 +237,14 @@
     :catchall_0
     move-exception v0
 
-    goto :goto_3
+    move-object p0, v0
+
+    goto :goto_2
 
     :catch_0
     move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -246,42 +253,41 @@
     :goto_0
     invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
-    goto :goto_2
+    return v3
 
     .line 52
     :goto_1
     :try_start_1
-    const-string v4, "OTMonitorDBManager"
+    const-string p1, "OTMonitorDBManager"
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance p2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-static {v4, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    .line 53
+    invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
-    :goto_2
     return v3
 
-    .line 53
-    :goto_3
+    :goto_2
     invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
     .line 54
-    throw v0
+    throw p0
 .end method
 
 .method private a(Landroid/database/sqlite/SQLiteDatabase;Landroid/database/Cursor;)Landroid/util/Pair;
@@ -309,7 +315,9 @@
     .line 67
     invoke-direct {p0, p1, p2}, Lcom/xiaomi/onetrack/h/b/b;->c(Landroid/database/sqlite/SQLiteDatabase;Landroid/database/Cursor;)Landroid/util/Pair;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -510,7 +518,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -545,7 +555,7 @@
     const-string p2, "OTMonitorDBManager"
 
     .line 82
-    invoke-static {p0, p1, p2}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_1
     return-object v1
@@ -563,7 +573,7 @@
 .end method
 
 .method private b(Landroid/database/sqlite/SQLiteDatabase;Landroid/database/Cursor;)Landroid/util/Pair;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -582,45 +592,43 @@
 
     const-string p2, "app_id"
 
-    const/4 v0, 0x0
-
     .line 13
     :try_start_0
-    const-string v4, "date < ? "
+    const-string v3, "date < ? "
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     .line 14
-    invoke-static {v1}, Lcom/xiaomi/onetrack/util/ae;->a(I)I
+    invoke-static {v0}, Lcom/xiaomi/onetrack/util/ae;->a(I)I
 
-    move-result v1
+    move-result v0
 
-    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    filled-new-array {v1}, [Ljava/lang/String;
+    filled-new-array {v0}, [Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
     .line 15
-    const-string v2, "app_stats"
+    const-string v1, "app_stats"
 
     filled-new-array {p2, p0}, [Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    const-string v8, "date DESC"
+    const-string v7, "date DESC"
 
-    const-string v9, "1"
+    const-string v8, "1"
+
+    const/4 v5, 0x0
 
     const/4 v6, 0x0
 
-    const/4 v7, 0x0
+    move-object v0, p1
 
-    move-object v1, p1
-
-    invoke-virtual/range {v1 .. v9}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    invoke-virtual/range {v0 .. v8}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
     move-result-object p1
 
@@ -629,9 +637,9 @@
     .line 16
     invoke-interface {p1}, Landroid/database/Cursor;->moveToNext()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     .line 17
     invoke-interface {p1, p2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
@@ -662,12 +670,12 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object v0, p1
-
-    goto :goto_0
+    return-object p1
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 20
     new-instance p1, Ljava/lang/StringBuilder;
@@ -679,15 +687,16 @@
     const-string p2, "OTMonitorDBManager"
 
     .line 21
-    invoke-static {p0, p1, p2}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_0
-    :goto_0
-    return-object v0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 .method private b(Landroid/database/sqlite/SQLiteDatabase;Landroid/database/Cursor;ILjava/lang/String;)Ljava/util/HashMap;
-    .locals 9
+    .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -708,19 +717,19 @@
 
     const-string p2, "event"
 
-    new-instance v0, Ljava/util/HashMap;
+    new-instance v1, Ljava/util/HashMap;
 
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
 
     .line 27
     :try_start_0
-    const-string v2, "event_stats"
+    const-string v3, "event_stats"
 
     filled-new-array {p2, p0}, [Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    const-string v4, "app_id = ? AND date = ?"
+    const-string v5, "app_id = ? AND date = ?"
 
     .line 28
     invoke-static {p3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
@@ -729,18 +738,18 @@
 
     filled-new-array {p4, p3}, [Ljava/lang/String;
 
-    move-result-object v5
-
-    const/4 v7, 0x0
+    move-result-object v6
 
     const/4 v8, 0x0
 
-    const/4 v6, 0x0
+    const/4 v9, 0x0
 
-    move-object v1, p1
+    const/4 v7, 0x0
+
+    move-object v2, p1
 
     .line 29
-    invoke-virtual/range {v1 .. v8}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    invoke-virtual/range {v2 .. v9}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
     move-result-object p1
 
@@ -775,14 +784,16 @@
 
     move-result-object p4
 
-    invoke-virtual {v0, p3, p4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, p3, p4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 34
     new-instance p1, Ljava/lang/StringBuilder;
@@ -794,10 +805,10 @@
     const-string p2, "OTMonitorDBManager"
 
     .line 35
-    invoke-static {p0, p1, p2}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_0
-    return-object v0
+    return-object v1
 .end method
 
 .method public static synthetic b(Lcom/xiaomi/onetrack/h/b/b;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/Cursor;ILjava/lang/String;)Ljava/util/HashMap;
@@ -812,7 +823,7 @@
 .end method
 
 .method private c(Landroid/database/sqlite/SQLiteDatabase;Landroid/database/Cursor;)Landroid/util/Pair;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -831,45 +842,43 @@
 
     const-string p2, "app_id"
 
-    const/4 v0, 0x0
-
     .line 2
     :try_start_0
-    const-string v4, "date < ? "
+    const-string v3, "date < ? "
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     .line 3
-    invoke-static {v1}, Lcom/xiaomi/onetrack/util/ae;->a(I)I
+    invoke-static {v0}, Lcom/xiaomi/onetrack/util/ae;->a(I)I
 
-    move-result v1
+    move-result v0
 
-    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    filled-new-array {v1}, [Ljava/lang/String;
+    filled-new-array {v0}, [Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
     .line 4
-    const-string v2, "event_stats"
+    const-string v1, "event_stats"
 
     filled-new-array {p2, p0}, [Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    const-string v8, "date DESC"
+    const-string v7, "date DESC"
 
-    const-string v9, "1"
+    const-string v8, "1"
+
+    const/4 v5, 0x0
 
     const/4 v6, 0x0
 
-    const/4 v7, 0x0
+    move-object v0, p1
 
-    move-object v1, p1
-
-    invoke-virtual/range {v1 .. v9}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    invoke-virtual/range {v0 .. v8}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
     move-result-object p1
 
@@ -878,9 +887,9 @@
     .line 5
     invoke-interface {p1}, Landroid/database/Cursor;->moveToNext()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     .line 6
     invoke-interface {p1, p2}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
@@ -911,12 +920,12 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object v0, p1
-
-    goto :goto_0
+    return-object p1
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 9
     new-instance p1, Ljava/lang/StringBuilder;
@@ -928,11 +937,12 @@
     const-string p2, "OTMonitorDBManager"
 
     .line 10
-    invoke-static {p0, p1, p2}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_0
-    :goto_0
-    return-object v0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 
@@ -988,7 +998,7 @@
     .line 92
     monitor-exit v0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -1015,9 +1025,8 @@
     invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 94
-    invoke-static {p0, p2, p1}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p2, p1}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1114,7 +1123,7 @@
     :goto_0
     monitor-exit v1
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v1
@@ -1139,9 +1148,8 @@
     invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 39
-    invoke-static {p0, p2, p1}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p2, p1}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -1164,11 +1172,9 @@
 
     invoke-virtual {v2}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
-    move-result-object v2
+    move-result-object v4
 
     move-object v3, p0
-
-    move-object v4, v2
 
     move-object v5, p1
 
@@ -1184,19 +1190,19 @@
     move-result p0
 
     .line 13
-    const-string v3, "OTMonitorDBManager"
+    const-string p1, "OTMonitorDBManager"
 
-    new-instance v4, Ljava/lang/StringBuilder;
+    new-instance p2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p2
 
-    invoke-static {v3, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     if-lez p0, :cond_0
 
@@ -1206,23 +1212,25 @@
     .line 15
     invoke-static {p5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object p5
+    move-result-object p1
 
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    filled-new-array {p5, p1, p2, p3, p4}, [Ljava/lang/Object;
+    filled-new-array {p1, v5, p2, v7, v8}, [Ljava/lang/Object;
 
     move-result-object p1
 
     .line 16
-    invoke-virtual {v2, p0, p1}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v4, p0, p1}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -1231,26 +1239,26 @@
     const-string p0, "INSERT INTO app_stats (app_id, date, stage, reason, count) VALUES (?, ?, ?, ?, ?)"
 
     .line 18
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object p2
+    move-result-object p1
 
     invoke-static {p5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object p5
+    move-result-object p2
 
-    filled-new-array {p1, p2, p3, p4, p5}, [Ljava/lang/Object;
+    filled-new-array {v5, p1, v7, v8, p2}, [Ljava/lang/Object;
 
     move-result-object p1
 
     .line 19
-    invoke-virtual {v2, p0, p1}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v4, p0, p1}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 20
     :goto_0
     monitor-exit v1
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v1
@@ -1263,7 +1271,9 @@
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 21
     const-string p1, "OTMonitorDBManager"
@@ -1275,9 +1285,8 @@
     invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 22
-    invoke-static {p0, p2, p1}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p2, p1}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -1328,7 +1337,7 @@
     const-string v1, "OTMonitorDBManager"
 
     .line 7
-    invoke-static {p0, v0, v1}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_0
     const/4 p0, 0x0

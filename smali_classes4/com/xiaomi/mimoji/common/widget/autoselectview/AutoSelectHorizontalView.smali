@@ -75,7 +75,7 @@
 
     move-result-object p2
 
-    invoke-static {p2}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p2}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p2
 
@@ -176,7 +176,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
@@ -186,6 +186,7 @@
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -204,7 +205,7 @@
 .end method
 
 .method public setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-    .locals 3
+    .locals 4
 
     instance-of v0, p1, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
@@ -237,7 +238,11 @@
 
     invoke-direct {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
 
-    iput-object p1, v0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    move-object v3, p1
+
+    check-cast v3, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
     iput-object v2, v0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->a:Landroid/content/Context;
 

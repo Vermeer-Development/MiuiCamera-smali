@@ -27,7 +27,7 @@
         "()V",
         "Landroidx/savedstate/SavedStateRegistryOwner;",
         "owner",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRecreated",
         "(Landroidx/savedstate/SavedStateRegistryOwner;)V",
         "lifecycle-viewmodel-savedstate_release"
@@ -56,7 +56,7 @@
 .method public onRecreated(Landroidx/savedstate/SavedStateRegistryOwner;)V
     .locals 4
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

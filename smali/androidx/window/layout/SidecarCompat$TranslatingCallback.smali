@@ -27,7 +27,7 @@
         "(Landroidx/window/layout/SidecarCompat;)V",
         "Landroidx/window/sidecar/SidecarDeviceState;",
         "newDeviceState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onDeviceStateChanged",
         "(Landroidx/window/sidecar/SidecarDeviceState;)V",
         "Landroid/os/IBinder;",
@@ -251,11 +251,10 @@
 
     if-nez p0, :cond_3
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-interface {p0, p1, p2}, Landroidx/window/layout/ExtensionInterfaceCompat$ExtensionCallbackInterface;->onWindowLayoutChanged(Landroid/app/Activity;Landroidx/window/layout/WindowLayoutInfo;)V
 
-    :goto_1
     return-void
 .end method

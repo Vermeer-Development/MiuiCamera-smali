@@ -182,7 +182,7 @@
 .end method
 
 .method public varargs computeInPlace([D)Ljava/util/Map;
-    .locals 19
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([D)",
@@ -195,11 +195,11 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v4, p1
 
-    array-length v1, v7
+    array-length v1, v4
 
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
     const/4 v2, 0x1
 
@@ -210,14 +210,14 @@
     goto :goto_0
 
     :cond_0
-    move v1, v8
+    move v1, v7
 
     :goto_0
     const-string v3, "Cannot calculate quantiles of an empty dataset"
 
     invoke-static {v1, v3}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/Object;)V
 
-    invoke-static/range {p1 .. p1}, Lcom/google/common/math/Quantiles;->access$600([D)Z
+    invoke-static {v4}, Lcom/google/common/math/Quantiles;->access$600([D)Z
 
     move-result v1
 
@@ -232,9 +232,9 @@
     array-length v2, v0
 
     :goto_1
-    if-ge v8, v2, :cond_1
+    if-ge v7, v2, :cond_1
 
-    aget v3, v0, v8
+    aget v3, v0, v7
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -248,7 +248,7 @@
 
     invoke-interface {v1, v3, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    add-int/lit8 v8, v8, 0x1
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_1
 
@@ -264,11 +264,11 @@
 
     array-length v3, v1
 
-    new-array v9, v3, [I
+    new-array v8, v3, [I
 
     array-length v3, v1
 
-    new-array v10, v3, [I
+    new-array v9, v3, [I
 
     array-length v1, v1
 
@@ -276,42 +276,42 @@
 
     new-array v1, v1, [I
 
-    move v3, v8
+    move v3, v7
 
-    move v4, v3
+    move v5, v3
 
     :goto_2
-    iget-object v5, v0, Lcom/google/common/math/Quantiles$ScaleAndIndexes;->indexes:[I
+    iget-object v6, v0, Lcom/google/common/math/Quantiles$ScaleAndIndexes;->indexes:[I
 
-    array-length v6, v5
+    array-length v10, v6
 
-    if-ge v3, v6, :cond_4
+    if-ge v3, v10, :cond_4
 
-    aget v5, v5, v3
+    aget v6, v6, v3
 
-    int-to-long v5, v5
+    int-to-long v10, v6
 
-    array-length v11, v7
+    array-length v6, v4
 
-    sub-int/2addr v11, v2
+    sub-int/2addr v6, v2
 
-    int-to-long v11, v11
+    int-to-long v12, v6
 
-    mul-long/2addr v5, v11
+    mul-long/2addr v10, v12
 
-    iget v11, v0, Lcom/google/common/math/Quantiles$ScaleAndIndexes;->scale:I
+    iget v6, v0, Lcom/google/common/math/Quantiles$ScaleAndIndexes;->scale:I
 
-    int-to-long v11, v11
+    int-to-long v12, v6
 
-    sget-object v13, Ljava/math/RoundingMode;->DOWN:Ljava/math/RoundingMode;
+    sget-object v6, Ljava/math/RoundingMode;->DOWN:Ljava/math/RoundingMode;
 
-    invoke-static {v5, v6, v11, v12, v13}, Lcom/google/common/math/LongMath;->divide(JJLjava/math/RoundingMode;)J
+    invoke-static {v10, v11, v12, v13, v6}, Lcom/google/common/math/LongMath;->divide(JJLjava/math/RoundingMode;)J
 
-    move-result-wide v11
+    move-result-wide v12
 
-    long-to-int v11, v11
+    long-to-int v6, v12
 
-    int-to-long v12, v11
+    int-to-long v12, v6
 
     iget v14, v0, Lcom/google/common/math/Quantiles$ScaleAndIndexes;->scale:I
 
@@ -319,30 +319,30 @@
 
     mul-long/2addr v12, v14
 
-    sub-long/2addr v5, v12
+    sub-long/2addr v10, v12
 
-    long-to-int v5, v5
+    long-to-int v10, v10
 
-    aput v11, v9, v3
+    aput v6, v8, v3
 
-    aput v5, v10, v3
+    aput v10, v9, v3
 
-    aput v11, v1, v4
+    aput v6, v1, v5
 
-    add-int/lit8 v6, v4, 0x1
+    add-int/lit8 v11, v5, 0x1
 
-    if-eqz v5, :cond_3
+    if-eqz v10, :cond_3
 
-    add-int/lit8 v11, v11, 0x1
+    add-int/lit8 v6, v6, 0x1
 
-    aput v11, v1, v6
+    aput v6, v1, v11
 
-    add-int/lit8 v4, v4, 0x2
+    add-int/lit8 v5, v5, 0x2
 
     goto :goto_3
 
     :cond_3
-    move v4, v6
+    move v5, v11
 
     :goto_3
     add-int/lit8 v3, v3, 0x1
@@ -350,19 +350,17 @@
     goto :goto_2
 
     :cond_4
-    invoke-static {v1, v8, v4}, Ljava/util/Arrays;->sort([III)V
+    invoke-static {v1, v7, v5}, Ljava/util/Arrays;->sort([III)V
 
-    add-int/lit8 v3, v4, -0x1
+    add-int/lit8 v3, v5, -0x1
 
-    array-length v4, v7
+    array-length v5, v4
 
-    add-int/lit8 v6, v4, -0x1
+    add-int/lit8 v6, v5, -0x1
 
     const/4 v2, 0x0
 
     const/4 v5, 0x0
-
-    move-object/from16 v4, p1
 
     invoke-static/range {v1 .. v6}, Lcom/google/common/math/Quantiles;->access$900([III[DII)V
 
@@ -375,21 +373,21 @@
 
     array-length v3, v2
 
-    if-ge v8, v3, :cond_6
+    if-ge v7, v3, :cond_6
 
-    aget v3, v9, v8
+    aget v3, v8, v7
 
-    aget v4, v10, v8
+    aget v4, v9, v7
 
     if-nez v4, :cond_5
 
-    aget v2, v2, v8
+    aget v2, v2, v7
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    aget-wide v3, v7, v3
+    aget-wide v3, p1, v3
 
     invoke-static {v3, v4}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
@@ -400,29 +398,27 @@
     goto :goto_5
 
     :cond_5
-    aget v2, v2, v8
+    aget v2, v2, v7
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    aget-wide v11, v7, v3
+    aget-wide v10, p1, v3
 
     add-int/lit8 v3, v3, 0x1
 
-    aget-wide v13, v7, v3
+    aget-wide v12, p1, v3
 
-    int-to-double v3, v4
+    int-to-double v14, v4
 
-    iget v5, v0, Lcom/google/common/math/Quantiles$ScaleAndIndexes;->scale:I
+    iget v3, v0, Lcom/google/common/math/Quantiles$ScaleAndIndexes;->scale:I
 
-    int-to-double v5, v5
+    int-to-double v3, v3
 
-    move-wide v15, v3
+    move-wide/from16 v16, v3
 
-    move-wide/from16 v17, v5
-
-    invoke-static/range {v11 .. v18}, Lcom/google/common/math/Quantiles;->access$800(DDDD)D
+    invoke-static/range {v10 .. v17}, Lcom/google/common/math/Quantiles;->access$800(DDDD)D
 
     move-result-wide v3
 
@@ -433,7 +429,7 @@
     invoke-interface {v1, v2, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :goto_5
-    add-int/lit8 v8, v8, 0x1
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_4
 

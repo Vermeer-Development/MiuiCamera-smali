@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;->me()V
+    value = Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;->qe()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -39,7 +39,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature$b;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;->vd(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;->yd(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;)Ljava/lang/String;
 
     move-result-object v0
 

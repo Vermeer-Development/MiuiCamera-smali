@@ -66,7 +66,7 @@
 
     const-string v2, "Failed to load ad group "
 
-    invoke-static {p1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

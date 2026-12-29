@@ -39,7 +39,7 @@
 
 .field public b:I
 
-.field public c:LW2/b$b;
+.field public c:LY2/c$b;
 
 
 # direct methods
@@ -65,7 +65,7 @@
     .end annotation
 .end method
 
-.method public abstract f(Landroid/view/ViewGroup;I)LZ2/c;
+.method public abstract f(Landroid/view/ViewGroup;I)Lb3/c;
 .end method
 
 .method public final onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
@@ -112,15 +112,15 @@
     iput v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;->b:I
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;->c:LW2/b$b;
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;->c:LY2/c$b;
 
-    if-eqz p0, :cond_f
+    if-eqz p0, :cond_10
 
-    iget-object p0, p0, LW2/b$b;->a:LW2/b;
+    iget-object p0, p0, LY2/c$b;->a:LY2/c;
 
-    iput p1, p0, LW2/b;->n:I
+    iput p1, p0, LY2/c;->n:I
 
-    iget-object v0, p0, LW2/b;->l:Ljava/util/ArrayList;
+    iget-object v0, p0, LY2/c;->l:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
@@ -132,9 +132,9 @@
 
     move-result-object v1
 
-    iget-object v2, v0, LZ2/b;->b:Ljava/lang/String;
+    iget-object v2, v0, Lb3/b;->b:Ljava/lang/String;
 
-    iget-object v3, p0, LW2/b;->l:Ljava/util/ArrayList;
+    iget-object v3, p0, LY2/c;->l:Ljava/util/ArrayList;
 
     invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
 
@@ -156,7 +156,7 @@
 
     const-string/jumbo v1, "type_local"
 
-    iget-object v3, v0, LZ2/b;->a:Ljava/lang/String;
+    iget-object v3, v0, Lb3/b;->a:Ljava/lang/String;
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -164,26 +164,26 @@
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {p0, p1}, LW2/b;->g(I)V
+    invoke-virtual {p0, p1}, LY2/c;->g(I)V
 
-    goto/16 :goto_7
+    return-void
 
     :cond_1
     const-string/jumbo v1, "type_extra"
 
-    iget-object v3, v0, LZ2/b;->a:Ljava/lang/String;
+    iget-object v3, v0, Lb3/b;->a:Ljava/lang/String;
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
-    if-eqz v1, :cond_f
+    if-eqz v1, :cond_10
 
     iget v0, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->f:I
 
     const/4 v1, 0x1
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_5
 
     const/4 v3, 0x4
 
@@ -199,28 +199,29 @@
     :cond_3
     const/4 v1, 0x3
 
-    if-ne v0, v1, :cond_f
+    if-ne v0, v1, :cond_4
 
     :goto_0
-    invoke-virtual {p0, p1}, LW2/b;->g(I)V
-
-    goto/16 :goto_7
+    invoke-virtual {p0, p1}, LY2/c;->g(I)V
 
     :cond_4
+    return-void
+
+    :cond_5
     :goto_1
-    invoke-static {}, LK3/a;->s()Z
+    invoke-static {}, Llc/c;->t()Z
 
     move-result v0
 
-    iget-object v3, p0, LW2/b;->f:Landroidx/fragment/app/FragmentActivity;
+    iget-object v3, p0, LY2/c;->f:Landroidx/fragment/app/FragmentActivity;
 
     const/4 v4, 0x0
 
-    if-nez v0, :cond_5
+    if-nez v0, :cond_6
 
-    const p0, 0x7f140afd
+    const p0, 0x7f140bd4
 
-    invoke-static {v3, p0, v4}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {v3, p0, v4}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     const-string p0, "download resource no network"
 
@@ -230,12 +231,12 @@
 
     goto/16 :goto_7
 
-    :cond_5
-    invoke-static {}, LK3/a;->s()Z
+    :cond_6
+    invoke-static {}, Llc/c;->t()Z
 
     move-result v0
 
-    if-eqz v0, :cond_e
+    if-eqz v0, :cond_f
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -249,33 +250,33 @@
 
     check-cast v0, Landroid/net/ConnectivityManager;
 
-    if-nez v0, :cond_6
+    if-nez v0, :cond_7
 
     move v0, v4
 
     goto :goto_2
 
-    :cond_6
+    :cond_7
     invoke-virtual {v0}, Landroid/net/ConnectivityManager;->isActiveNetworkMetered()Z
 
     move-result v0
 
     :goto_2
-    if-eqz v0, :cond_e
+    if-eqz v0, :cond_f
 
-    new-instance v0, LW2/a;
+    new-instance v0, LY2/b;
 
-    invoke-direct {v0, p0, p1}, LW2/a;-><init>(LW2/b;I)V
+    invoke-direct {v0, p0, p1}, LY2/b;-><init>(LY2/c;I)V
 
-    sget-boolean p0, LW2/g;->a:Z
+    sget-boolean p0, LY2/h;->a:Z
 
-    if-eqz p0, :cond_9
+    if-eqz p0, :cond_a
 
-    invoke-static {}, LK3/a;->s()Z
+    invoke-static {}, Llc/c;->t()Z
 
     move-result p0
 
-    if-eqz p0, :cond_8
+    if-eqz p0, :cond_9
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -287,40 +288,40 @@
 
     check-cast p0, Landroid/net/ConnectivityManager;
 
-    if-nez p0, :cond_7
+    if-nez p0, :cond_8
 
     goto :goto_3
 
-    :cond_7
+    :cond_8
     invoke-virtual {p0}, Landroid/net/ConnectivityManager;->isActiveNetworkMetered()Z
 
     move-result v4
 
-    :cond_8
-    :goto_3
-    invoke-virtual {v0, v1}, LW2/a;->b(Z)V
-
-    goto/16 :goto_7
-
     :cond_9
-    if-nez v3, :cond_a
+    :goto_3
+    invoke-virtual {v0, v1}, LY2/b;->a(Z)V
 
     goto/16 :goto_7
 
     :cond_a
-    const p0, 0x7f14112e
+    if-nez v3, :cond_b
+
+    goto/16 :goto_7
+
+    :cond_b
+    const p0, 0x7f1412bd
 
     invoke-virtual {v3, p0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {}, LG7/c;->b()Z
+    invoke-static {}, LI7/d;->b()Z
 
     move-result p1
 
-    if-eqz p1, :cond_b
+    if-eqz p1, :cond_c
 
-    const p1, 0x7f14112d
+    const p1, 0x7f1412bc
 
     :goto_4
     invoke-virtual {v3, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
@@ -329,17 +330,17 @@
 
     goto :goto_5
 
-    :cond_b
-    const p1, 0x7f14112c
+    :cond_c
+    const p1, 0x7f1412bb
 
     goto :goto_4
 
     :goto_5
-    invoke-static {}, LK3/a;->s()Z
+    invoke-static {}, Llc/c;->t()Z
 
     move-result v2
 
-    if-eqz v2, :cond_d
+    if-eqz v2, :cond_e
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -351,23 +352,25 @@
 
     check-cast v2, Landroid/net/ConnectivityManager;
 
-    if-nez v2, :cond_c
+    if-nez v2, :cond_d
 
     goto :goto_6
 
-    :cond_c
+    :cond_d
     invoke-virtual {v2}, Landroid/net/ConnectivityManager;->isActiveNetworkMetered()Z
 
     move-result v4
 
     :goto_6
-    if-eqz v4, :cond_d
+    if-eqz v4, :cond_e
 
-    new-instance v2, LW2/e;
+    new-instance v2, LG2/q;
 
-    invoke-direct {v2, v0}, LW2/e;-><init>(LW2/a;)V
+    const/4 v4, 0x1
 
-    new-instance v0, LW2/f;
+    invoke-direct {v2, v0, v4}, LG2/q;-><init>(Ljava/lang/Object;I)V
+
+    new-instance v0, LY2/g;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -384,11 +387,11 @@
 
     invoke-virtual {v4, v1}, Lmiuix/appcompat/app/AlertDialog$a;->f(Z)V
 
-    const p0, 0x7f14112b
+    const p0, 0x7f1412ba
 
     invoke-virtual {v4, p0, v2}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    const p0, 0x7f14112a
+    const p0, 0x7f1412b9
 
     invoke-virtual {v4, p0, v0}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -407,25 +410,25 @@
 
     const-string p1, "DialogUtil"
 
-    const-string/jumbo v0, "showInfoDialog: "
+    const-string v0, "showInfoDialog: "
 
     invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     goto :goto_7
 
-    :cond_d
-    invoke-virtual {v0, v1}, LW2/a;->b(Z)V
+    :cond_e
+    invoke-virtual {v0, v1}, LY2/b;->a(Z)V
 
     goto :goto_7
 
-    :cond_e
+    :cond_f
     const-string v0, "download resource else"
 
     new-array v1, v4, [Ljava/lang/Object;
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, LW2/b;->l:Ljava/util/ArrayList;
+    iget-object v0, p0, LY2/c;->l:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
@@ -433,11 +436,11 @@
 
     check-cast p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;
 
-    iget-object p0, p0, LW2/b;->g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;
+    iget-object p0, p0, LY2/c;->g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;->b(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;)V
 
-    :cond_f
+    :cond_10
     :goto_7
     return-void
 .end method
@@ -445,7 +448,7 @@
 .method public final onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;->f(Landroid/view/ViewGroup;I)LZ2/c;
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;->f(Landroid/view/ViewGroup;I)Lb3/c;
 
     move-result-object p1
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/android/camera/data/data/n;
+.implements Lcom/android/camera/data/data/m;
 
 
 # static fields
@@ -75,7 +75,7 @@
     return-void
 .end method
 
-.method public static d(Ljava/lang/String;)Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+.method public static e(Ljava/lang/String;)Lcom/xiaomi/microfilm/vlog/vv/VVItem;
     .locals 5
 
     const-string v0, "VVItem"
@@ -89,7 +89,7 @@
 
     invoke-direct {v3, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3}, Ljc/y;->m(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v3}, Llc/x;->m(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object p0
     :try_end_0
@@ -106,7 +106,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v3}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v3}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -143,7 +143,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v0, LX/g;->g:Ljava/lang/String;
+    sget-object v0, LZ/g;->g:Ljava/lang/String;
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -185,13 +185,13 @@
 .method public final clear(Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p0
 
     const-class p1, Lcom/xiaomi/microfilm/vlog/vv/VVItem;
 
-    invoke-virtual {p0, p1}, Lea/b;->s(Ljava/lang/Class;)V
+    invoke-virtual {p0, p1}, Lga/b;->s(Ljava/lang/Class;)V
 
     return-void
 .end method
@@ -278,7 +278,7 @@
 
     const-string v0, "pv/cover.jpg"
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -286,7 +286,7 @@
 
     const-string v0, "pv/preview.mov"
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -294,7 +294,7 @@
 
     const-string v0, "filter.png"
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -302,7 +302,7 @@
 
     const-string v0, "config.json"
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -310,7 +310,7 @@
 
     const-string v0, "compose.json"
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -318,7 +318,7 @@
 
     const-string v0, "bgm.mp3"
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -357,7 +357,7 @@
 
     if-nez v0, :cond_0
 
-    sget-object v0, LG7/c;->a:Ljava/lang/String;
+    sget-object v0, LI7/d;->a:Ljava/lang/String;
 
     invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -382,7 +382,7 @@
 
     if-nez v0, :cond_1
 
-    sget-object v0, LG7/c;->a:Ljava/lang/String;
+    sget-object v0, LI7/d;->a:Ljava/lang/String;
 
     invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -644,7 +644,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->a:Ljava/lang/String;
 
-    goto :goto_5
+    return-void
 
     :cond_7
     :goto_4
@@ -653,7 +653,6 @@
     goto :goto_3
 
     :cond_8
-    :goto_5
     return-void
 .end method
 
@@ -698,12 +697,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

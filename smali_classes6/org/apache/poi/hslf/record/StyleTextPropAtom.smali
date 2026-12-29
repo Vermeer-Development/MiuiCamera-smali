@@ -43,7 +43,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 36
+    .locals 48
 
     new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
@@ -111,6 +111,8 @@
 
     const-string v12, "bullet.color"
 
+    move/from16 v18, v14
+
     const/16 v14, 0x20
 
     invoke-direct {v15, v7, v14, v12}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
@@ -121,7 +123,11 @@
 
     new-instance v14, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string/jumbo v9, "text.offset"
+    move/from16 v20, v9
+
+    const-string v9, "text.offset"
+
+    move/from16 v21, v7
 
     const/16 v7, 0x100
 
@@ -131,501 +137,495 @@
 
     const-string v7, "bullet.offset"
 
-    const/16 v3, 0x400
+    move/from16 v23, v2
 
-    invoke-direct {v9, v5, v3, v7}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    const/16 v2, 0x400
 
-    new-instance v7, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v3, "linespacing"
-
-    const/16 v2, 0x1000
-
-    invoke-direct {v7, v5, v2, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v2, "spacebefore"
-
-    move-object/from16 v18, v7
-
-    const/16 v7, 0x2000
-
-    invoke-direct {v3, v5, v7, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v2, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v7, "spaceafter"
-
-    move-object/from16 v20, v3
-
-    const/16 v3, 0x4000
-
-    invoke-direct {v2, v5, v3, v7}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    invoke-direct {v9, v5, v2, v7}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
     new-instance v7, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string v3, "defaultTabSize"
+    const-string v2, "linespacing"
 
-    move-object/from16 v22, v2
+    move/from16 v25, v3
 
-    const v2, 0x8000
-
-    invoke-direct {v7, v5, v2, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v2, "tabStops"
-
-    move-object/from16 v24, v7
-
-    const/high16 v7, 0x100000
-
-    invoke-direct {v3, v5, v7, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v2, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v7, "fontAlign"
-
-    move-object/from16 v26, v3
-
-    const/high16 v3, 0x10000
-
-    invoke-direct {v2, v5, v3, v7}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v7, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/high16 v3, 0xa0000
-
-    move-object/from16 v28, v2
-
-    const-string/jumbo v2, "wrapFlags"
+    const/16 v3, 0x1000
 
     invoke-direct {v7, v5, v3, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
     new-instance v2, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string/jumbo v3, "textDirection"
+    const-string v3, "spacebefore"
 
-    move-object/from16 v29, v7
-
-    const/high16 v7, 0x200000
-
-    invoke-direct {v2, v5, v7, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    const/16 v3, 0x14
-
-    new-array v7, v3, [Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/16 v16, 0x0
-
-    aput-object v0, v7, v16
-
-    const/4 v0, 0x1
-
-    aput-object v1, v7, v0
-
-    aput-object v4, v7, v5
-
-    const/4 v0, 0x3
-
-    aput-object v6, v7, v0
-
-    const/4 v1, 0x4
-
-    aput-object v8, v7, v1
-
-    const/4 v1, 0x5
-
-    aput-object v10, v7, v1
-
-    const/4 v4, 0x6
-
-    aput-object v11, v7, v4
-
-    const/4 v6, 0x7
-
-    aput-object v13, v7, v6
-
-    const/16 v8, 0x8
-
-    aput-object v15, v7, v8
-
-    const/16 v8, 0x9
-
-    aput-object v12, v7, v8
-
-    const/16 v10, 0xa
-
-    aput-object v14, v7, v10
-
-    const/16 v11, 0xb
-
-    aput-object v9, v7, v11
-
-    const/16 v9, 0xc
-
-    aput-object v18, v7, v9
-
-    const/16 v12, 0xd
-
-    aput-object v20, v7, v12
-
-    const/16 v13, 0xe
-
-    aput-object v22, v7, v13
-
-    const/16 v14, 0xf
-
-    aput-object v24, v7, v14
-
-    const/16 v15, 0x10
-
-    aput-object v26, v7, v15
-
-    const/16 v15, 0x11
-
-    aput-object v28, v7, v15
-
-    const/16 v18, 0x12
-
-    aput-object v29, v7, v18
-
-    const/16 v20, 0x13
-
-    aput-object v2, v7, v20
-
-    sput-object v7, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->paragraphTextPropTypes:[Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    new-instance v2, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v7, "bold"
-
-    const/4 v3, 0x0
-
-    const/4 v15, 0x1
-
-    invoke-direct {v2, v3, v15, v7}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v7, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v15, "italic"
-
-    invoke-direct {v7, v3, v5, v15}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v15, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v14, "underline"
-
-    const/4 v13, 0x4
-
-    invoke-direct {v15, v3, v13, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v13, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v14, "unused1"
-
-    const/16 v12, 0x8
-
-    invoke-direct {v13, v3, v12, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v12, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v14, "shadow"
-
-    const/16 v9, 0x10
-
-    invoke-direct {v12, v3, v9, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v9, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v14, "fehint"
-
-    const/16 v11, 0x20
-
-    invoke-direct {v9, v3, v11, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v11, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v14, "unused2"
-
-    const/16 v10, 0x40
-
-    invoke-direct {v11, v3, v10, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v10, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v14, "kumi"
-
-    const/16 v8, 0x80
-
-    invoke-direct {v10, v3, v8, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v8, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string/jumbo v14, "unused3"
-
-    const/16 v6, 0x100
-
-    invoke-direct {v8, v3, v6, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v6, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/16 v14, 0x200
-
-    const-string v4, "emboss"
-
-    invoke-direct {v6, v3, v14, v4}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v4, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v14, "nibble1"
-
-    const/16 v1, 0x400
-
-    invoke-direct {v4, v3, v1, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/16 v14, 0x800
-
-    const-string v0, "nibble2"
-
-    invoke-direct {v1, v3, v14, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v14, "nibble3"
-
-    const/16 v5, 0x1000
-
-    invoke-direct {v0, v3, v5, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v5, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v14, "nibble4"
-
-    move-object/from16 v17, v0
+    move-object/from16 v27, v0
 
     const/16 v0, 0x2000
 
-    invoke-direct {v5, v3, v0, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    invoke-direct {v2, v5, v0, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v0, "spaceafter"
+
+    move-object/from16 v29, v1
+
+    const/16 v1, 0x4000
+
+    invoke-direct {v3, v5, v1, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
     new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string/jumbo v14, "unused4"
+    const-string v1, "defaultTabSize"
 
-    move-object/from16 v19, v5
+    move-object/from16 v31, v2
 
-    const/16 v5, 0x4000
+    const v2, 0x8000
 
-    invoke-direct {v0, v3, v5, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    invoke-direct {v0, v5, v2, v1}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v2, "tabStops"
+
+    move-object/from16 v33, v0
+
+    const/high16 v0, 0x100000
+
+    invoke-direct {v1, v5, v0, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v2, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v0, "fontAlign"
+
+    move-object/from16 v35, v1
+
+    const/high16 v1, 0x10000
+
+    invoke-direct {v2, v5, v1, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/high16 v1, 0xa0000
+
+    move-object/from16 v37, v2
+
+    const-string v2, "wrapFlags"
+
+    invoke-direct {v0, v5, v1, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v2, "textDirection"
+
+    move-object/from16 v38, v0
+
+    const/high16 v0, 0x200000
+
+    invoke-direct {v1, v5, v0, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    const/16 v2, 0x14
+
+    new-array v0, v2, [Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    aput-object v27, v0, v23
+
+    aput-object v29, v0, v25
+
+    aput-object v4, v0, v5
+
+    const/4 v4, 0x3
+
+    aput-object v6, v0, v4
+
+    aput-object v8, v0, v21
+
+    const/4 v6, 0x5
+
+    aput-object v10, v0, v6
+
+    const/4 v8, 0x6
+
+    aput-object v11, v0, v8
+
+    const/4 v10, 0x7
+
+    aput-object v13, v0, v10
+
+    aput-object v15, v0, v20
+
+    const/16 v11, 0x9
+
+    aput-object v12, v0, v11
+
+    const/16 v12, 0xa
+
+    aput-object v14, v0, v12
+
+    const/16 v13, 0xb
+
+    aput-object v9, v0, v13
+
+    const/16 v9, 0xc
+
+    aput-object v7, v0, v9
+
+    const/16 v7, 0xd
+
+    aput-object v31, v0, v7
+
+    const/16 v14, 0xe
+
+    aput-object v3, v0, v14
+
+    const/16 v3, 0xf
+
+    aput-object v33, v0, v3
+
+    aput-object v35, v0, v18
+
+    const/16 v15, 0x11
+
+    aput-object v37, v0, v15
+
+    const/16 v27, 0x12
+
+    aput-object v38, v0, v27
+
+    const/16 v29, 0x13
+
+    aput-object v1, v0, v29
+
+    sput-object v0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->paragraphTextPropTypes:[Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v1, "bold"
+
+    move/from16 v31, v2
+
+    move/from16 v33, v3
+
+    move/from16 v2, v23
+
+    move/from16 v3, v25
+
+    invoke-direct {v0, v2, v3, v1}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v3, "italic"
+
+    invoke-direct {v1, v2, v5, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    move/from16 v35, v4
+
+    const-string v4, "underline"
+
+    move/from16 v37, v6
+
+    move/from16 v6, v21
+
+    invoke-direct {v3, v2, v6, v4}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v4, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v6, "unused1"
+
+    move/from16 v38, v7
+
+    move/from16 v7, v20
+
+    invoke-direct {v4, v2, v7, v6}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v6, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v7, "shadow"
+
+    move/from16 v40, v8
+
+    move/from16 v8, v18
+
+    invoke-direct {v6, v2, v8, v7}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v7, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v8, "fehint"
+
+    move/from16 v41, v9
+
+    const/16 v9, 0x20
+
+    invoke-direct {v7, v2, v9, v8}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v8, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v9, "unused2"
+
+    move/from16 v19, v10
+
+    const/16 v10, 0x40
+
+    invoke-direct {v8, v2, v10, v9}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v9, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v10, "kumi"
+
+    move/from16 v17, v11
+
+    const/16 v11, 0x80
+
+    invoke-direct {v9, v2, v11, v10}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v10, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v11, "unused3"
+
+    move/from16 v16, v12
+
+    const/16 v12, 0x100
+
+    invoke-direct {v10, v2, v12, v11}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v11, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/16 v12, 0x200
+
+    move/from16 v22, v13
+
+    const-string v13, "emboss"
+
+    invoke-direct {v11, v2, v12, v13}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v12, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v13, "nibble1"
+
+    move/from16 v42, v14
+
+    const/16 v14, 0x400
+
+    invoke-direct {v12, v2, v14, v13}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v13, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/16 v14, 0x800
+
+    move/from16 v24, v15
+
+    const-string v15, "nibble2"
+
+    invoke-direct {v13, v2, v14, v15}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v14, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v15, "nibble3"
+
+    const/16 v5, 0x1000
+
+    invoke-direct {v14, v2, v5, v15}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
     new-instance v5, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string/jumbo v14, "unused5"
+    const-string v15, "nibble4"
 
-    move-object/from16 v21, v0
+    move-object/from16 v26, v0
+
+    const/16 v0, 0x2000
+
+    invoke-direct {v5, v2, v0, v15}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v15, "unused4"
+
+    move-object/from16 v28, v1
+
+    const/16 v1, 0x4000
+
+    invoke-direct {v0, v2, v1, v15}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const-string v15, "unused5"
+
+    move-object/from16 v30, v0
 
     const v0, 0x8000
 
-    invoke-direct {v5, v3, v0, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    invoke-direct {v1, v2, v0, v15}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
     new-instance v0, Lorg/apache/poi/hslf/model/textproperties/CharFlagsTextProp;
 
     invoke-direct {v0}, Lorg/apache/poi/hslf/model/textproperties/CharFlagsTextProp;-><init>()V
 
-    new-instance v14, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+    new-instance v15, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string v3, "font.index"
+    const-string v2, "font.index"
 
-    move-object/from16 v23, v0
+    move-object/from16 v32, v0
 
-    move-object/from16 v27, v5
+    move-object/from16 v36, v1
 
     const/4 v0, 0x2
 
-    const/high16 v5, 0x10000
+    const/high16 v1, 0x10000
 
-    invoke-direct {v14, v0, v5, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    invoke-direct {v15, v0, v1, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
-    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string v5, "pp10ext"
-
-    move-object/from16 v25, v14
-
-    const/4 v0, 0x0
-
-    const/high16 v14, 0x100000
-
-    invoke-direct {v3, v0, v14, v5}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const-string v5, "asian.font.index"
-
-    move-object/from16 v30, v3
-
-    const/high16 v3, 0x200000
-
-    const/4 v14, 0x2
-
-    invoke-direct {v0, v14, v3, v5}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/high16 v5, 0x400000
-
-    move-object/from16 v31, v0
-
-    const-string v0, "ansi.font.index"
-
-    invoke-direct {v3, v14, v5, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/high16 v5, 0x800000
-
-    move-object/from16 v32, v3
-
-    const-string/jumbo v3, "symbol.font.index"
-
-    invoke-direct {v0, v14, v5, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/high16 v5, 0x20000
-
-    move-object/from16 v33, v0
-
-    const-string v0, "font.size"
-
-    invoke-direct {v3, v14, v5, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
-
-    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
-
-    const/high16 v5, 0x40000
-
-    const-string v14, "font.color"
+    const-string v2, "pp10ext"
 
     move-object/from16 v34, v3
 
-    const/4 v3, 0x4
+    const/4 v0, 0x0
 
-    invoke-direct {v0, v3, v5, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    const/high16 v3, 0x100000
 
-    new-instance v5, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+    invoke-direct {v1, v0, v3, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
-    const/high16 v14, 0x80000
+    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const-string/jumbo v3, "superscript"
+    const-string v2, "asian.font.index"
 
-    move-object/from16 v35, v0
+    move-object/from16 v39, v1
+
+    const/high16 v1, 0x200000
+
+    const/4 v3, 0x2
+
+    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/high16 v2, 0x400000
+
+    move-object/from16 v43, v0
+
+    const-string v0, "ansi.font.index"
+
+    invoke-direct {v1, v3, v2, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/high16 v2, 0x800000
+
+    move-object/from16 v44, v1
+
+    const-string v1, "symbol.font.index"
+
+    invoke-direct {v0, v3, v2, v1}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/high16 v2, 0x20000
+
+    move-object/from16 v45, v0
+
+    const-string v0, "font.size"
+
+    invoke-direct {v1, v3, v2, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/high16 v2, 0x40000
+
+    const-string v3, "font.color"
+
+    move-object/from16 v46, v1
+
+    const/4 v1, 0x4
+
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v2, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+
+    const/high16 v3, 0x80000
+
+    move/from16 v21, v1
+
+    const-string v1, "superscript"
+
+    move-object/from16 v47, v0
 
     const/4 v0, 0x2
 
-    invoke-direct {v5, v0, v14, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    invoke-direct {v2, v0, v3, v1}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
-    const/16 v3, 0x19
+    const/16 v1, 0x19
 
-    new-array v3, v3, [Lorg/apache/poi/hslf/model/textproperties/TextProp;
+    new-array v1, v1, [Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    const/4 v14, 0x0
+    const/16 v23, 0x0
 
-    aput-object v2, v3, v14
+    aput-object v26, v1, v23
 
-    const/4 v2, 0x1
+    const/16 v25, 0x1
 
-    aput-object v7, v3, v2
+    aput-object v28, v1, v25
 
-    aput-object v15, v3, v0
+    aput-object v34, v1, v0
 
-    const/4 v0, 0x3
+    aput-object v4, v1, v35
 
-    aput-object v13, v3, v0
+    aput-object v6, v1, v21
 
-    const/4 v0, 0x4
+    aput-object v7, v1, v37
 
-    aput-object v12, v3, v0
+    aput-object v8, v1, v40
 
-    const/4 v0, 0x5
+    aput-object v9, v1, v19
 
-    aput-object v9, v3, v0
+    const/16 v20, 0x8
 
-    const/4 v0, 0x6
+    aput-object v10, v1, v20
 
-    aput-object v11, v3, v0
+    aput-object v11, v1, v17
 
-    const/4 v0, 0x7
+    aput-object v12, v1, v16
 
-    aput-object v10, v3, v0
+    aput-object v13, v1, v22
 
-    const/16 v0, 0x8
+    aput-object v14, v1, v41
 
-    aput-object v8, v3, v0
+    aput-object v5, v1, v38
 
-    const/16 v0, 0x9
+    aput-object v30, v1, v42
 
-    aput-object v6, v3, v0
+    aput-object v36, v1, v33
 
-    const/16 v0, 0xa
+    const/16 v18, 0x10
 
-    aput-object v4, v3, v0
+    aput-object v32, v1, v18
 
-    const/16 v0, 0xb
+    aput-object v15, v1, v24
 
-    aput-object v1, v3, v0
+    aput-object v39, v1, v27
 
-    const/16 v0, 0xc
+    aput-object v43, v1, v29
 
-    aput-object v17, v3, v0
-
-    const/16 v0, 0xd
-
-    aput-object v19, v3, v0
-
-    const/16 v0, 0xe
-
-    aput-object v21, v3, v0
-
-    const/16 v0, 0xf
-
-    aput-object v27, v3, v0
-
-    const/16 v0, 0x10
-
-    aput-object v23, v3, v0
-
-    const/16 v0, 0x11
-
-    aput-object v25, v3, v0
-
-    aput-object v30, v3, v18
-
-    aput-object v31, v3, v20
-
-    const/16 v0, 0x14
-
-    aput-object v32, v3, v0
+    aput-object v44, v1, v31
 
     const/16 v0, 0x15
 
-    aput-object v33, v3, v0
+    aput-object v45, v1, v0
 
     const/16 v0, 0x16
 
-    aput-object v34, v3, v0
+    aput-object v46, v1, v0
 
     const/16 v0, 0x17
 
-    aput-object v35, v3, v0
+    aput-object v47, v1, v0
 
     const/16 v0, 0x18
 
-    aput-object v5, v3, v0
+    aput-object v2, v1, v0
 
-    sput-object v3, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->characterTextPropTypes:[Lorg/apache/poi/hslf/model/textproperties/TextProp;
+    sput-object v1, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->characterTextPropTypes:[Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
     return-void
 .end method
@@ -633,32 +633,32 @@
 .method public constructor <init>(I)V
     .locals 4
 
-    .line 12
+    .line 16
     invoke-direct {p0}, Lorg/apache/poi/hslf/record/RecordAtom;-><init>()V
 
     const/4 v0, 0x0
 
-    .line 13
+    .line 17
     iput-boolean v0, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->initialised:Z
 
     const/16 v1, 0x8
 
-    .line 14
+    .line 18
     new-array v1, v1, [B
 
     iput-object v1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->_header:[B
 
-    .line 15
+    .line 19
     new-array v2, v0, [B
 
     iput-object v2, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->rawContents:[B
 
-    .line 16
+    .line 20
     new-array v2, v0, [B
 
     iput-object v2, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->reserved:[B
 
-    .line 17
+    .line 21
     sget-wide v2, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->_type:J
 
     long-to-int v2, v2
@@ -669,7 +669,7 @@
 
     invoke-static {v1, v3, v2}, Lorg/apache/poi/util/LittleEndian;->putInt([BII)V
 
-    .line 18
+    .line 22
     iget-object v1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->_header:[B
 
     const/4 v2, 0x4
@@ -678,43 +678,43 @@
 
     invoke-static {v1, v2, v3}, Lorg/apache/poi/util/LittleEndian;->putInt([BII)V
 
-    .line 19
+    .line 23
     new-instance v1, Ljava/util/LinkedList;
 
     invoke-direct {v1}, Ljava/util/LinkedList;-><init>()V
 
     iput-object v1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->paragraphStyles:Ljava/util/LinkedList;
 
-    .line 20
+    .line 24
     new-instance v1, Ljava/util/LinkedList;
 
     invoke-direct {v1}, Ljava/util/LinkedList;-><init>()V
 
     iput-object v1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->charStyles:Ljava/util/LinkedList;
 
-    .line 21
+    .line 25
     new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;
 
     invoke-direct {v1, p1, v0}, Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;-><init>(IS)V
 
-    .line 22
+    .line 26
     iget-object v0, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->paragraphStyles:Ljava/util/LinkedList;
 
     invoke-virtual {v0, v1}, Ljava/util/LinkedList;->add(Ljava/lang/Object;)Z
 
-    .line 23
+    .line 27
     new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;
 
     invoke-direct {v0, p1}, Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;-><init>(I)V
 
-    .line 24
+    .line 28
     iget-object p1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->charStyles:Ljava/util/LinkedList;
 
     invoke-virtual {p1, v0}, Ljava/util/LinkedList;->add(Ljava/lang/Object;)Z
 
     const/4 p1, 0x1
 
-    .line 25
+    .line 29
     iput-boolean p1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->initialised:Z
 
     return-void
@@ -758,14 +758,12 @@
 
     array-length p1, p1
 
-    sub-int/2addr p1, p2
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 5
+    invoke-static {p3, p1, p2}, LAc/d0;->i(Ljava/lang/StringBuilder;II)Ljava/lang/String;
 
     move-result-object p1
 
+    .line 6
     invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     throw p0
@@ -774,41 +772,41 @@
     :goto_0
     const/16 v1, 0x8
 
-    .line 5
+    .line 7
     new-array v2, v1, [B
 
     iput-object v2, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->_header:[B
 
-    .line 6
+    .line 8
     invoke-static {p1, p2, v2, v0, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     sub-int/2addr p3, v1
 
-    .line 7
+    .line 9
     new-array p3, p3, [B
 
     iput-object p3, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->rawContents:[B
 
     add-int/2addr p2, v1
 
-    .line 8
+    .line 10
     array-length v1, p3
 
     invoke-static {p1, p2, p3, v0, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    .line 9
+    .line 11
     new-array p1, v0, [B
 
     iput-object p1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->reserved:[B
 
-    .line 10
+    .line 12
     new-instance p1, Ljava/util/LinkedList;
 
     invoke-direct {p1}, Ljava/util/LinkedList;-><init>()V
 
     iput-object p1, p0, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->paragraphStyles:Ljava/util/LinkedList;
 
-    .line 11
+    .line 13
     new-instance p1, Ljava/util/LinkedList;
 
     invoke-direct {p1}, Ljava/util/LinkedList;-><init>()V
@@ -1160,7 +1158,7 @@
 
     const-string v7, "Problem reading paragraph style runs: textHandled = "
 
-    invoke-static {v2, v3, v7, v4}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v7, v4}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1244,7 +1242,7 @@
 
     const-string v7, "Problem reading character style runs: textHandled = "
 
-    invoke-static {v2, p1, v7, v4}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1, v7, v4}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1321,7 +1319,7 @@
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual/range {p0 .. p0}, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->getParagraphStyles()Ljava/util/LinkedList;
+    invoke-virtual {v1}, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->getParagraphStyles()Ljava/util/LinkedList;
 
     move-result-object v0
 
@@ -1501,7 +1499,7 @@
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual/range {p0 .. p0}, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->getCharacterStyles()Ljava/util/LinkedList;
+    invoke-virtual {v1}, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->getCharacterStyles()Ljava/util/LinkedList;
 
     move-result-object v0
 
@@ -1683,11 +1681,11 @@
 
     iget-object v0, v1, Lorg/apache/poi/hslf/record/StyleTextPropAtom;->rawContents:[B
 
-    const/4 v1, 0x0
+    const/4 v3, 0x0
 
-    const-wide/16 v3, 0x0
+    const-wide/16 v4, 0x0
 
-    invoke-static {v0, v3, v4, v1}, Lorg/apache/poi/util/HexDump;->dump([BJI)Ljava/lang/String;
+    invoke-static {v0, v4, v5, v3}, Lorg/apache/poi/util/HexDump;->dump([BJI)Ljava/lang/String;
 
     move-result-object v0
 

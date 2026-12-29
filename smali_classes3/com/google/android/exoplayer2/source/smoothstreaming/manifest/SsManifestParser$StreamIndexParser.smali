@@ -527,7 +527,7 @@
 .end method
 
 .method public build()Ljava/lang/Object;
-    .locals 20
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -537,17 +537,13 @@
 
     move-result v1
 
-    new-array v1, v1, [Lcom/google/android/exoplayer2/Format;
+    new-array v15, v1, [Lcom/google/android/exoplayer2/Format;
 
-    move-object v15, v1
+    iget-object v1, v0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$StreamIndexParser;->formats:Ljava/util/List;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$StreamIndexParser;->formats:Ljava/util/List;
+    invoke-interface {v1, v15}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    invoke-interface {v2, v1}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-
-    new-instance v1, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;
-
-    move-object v2, v1
+    new-instance v2, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;
 
     iget-object v3, v0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$StreamIndexParser;->baseUri:Ljava/lang/String;
 
@@ -571,8 +567,6 @@
 
     iget-object v14, v0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$StreamIndexParser;->language:Ljava/lang/String;
 
-    move-object/from16 v19, v1
-
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$StreamIndexParser;->startTimes:Ljava/util/ArrayList;
 
     move-object/from16 v16, v1
@@ -583,7 +577,7 @@
 
     invoke-direct/range {v2 .. v18}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;-><init>(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;JLjava/lang/String;IIIILjava/lang/String;[Lcom/google/android/exoplayer2/Format;Ljava/util/List;J)V
 
-    return-object v19
+    return-object v2
 .end method
 
 .method public handleChildInline(Ljava/lang/String;)Z
@@ -620,11 +614,10 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$StreamIndexParser;->parseStreamFragmentStartTag(Lorg/xmlpull/v1/XmlPullParser;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$StreamIndexParser;->parseStreamElementStartTag(Lorg/xmlpull/v1/XmlPullParser;)V
 
-    :goto_0
     return-void
 .end method

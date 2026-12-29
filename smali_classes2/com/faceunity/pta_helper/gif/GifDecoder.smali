@@ -307,15 +307,13 @@
 
     iput-boolean p1, p0, Lcom/faceunity/pta_helper/gif/GifDecoder;->hasUnclosedIterator:Z
 
-    new-instance p1, Lcom/faceunity/pta_helper/gif/GifDecoder$1;
-
-    move-object v2, p1
+    new-instance v2, Lcom/faceunity/pta_helper/gif/GifDecoder$1;
 
     move-object v3, p0
 
     invoke-direct/range {v2 .. v7}, Lcom/faceunity/pta_helper/gif/GifDecoder$1;-><init>(Lcom/faceunity/pta_helper/gif/GifDecoder;JJ)V
 
-    return-object p1
+    return-object v2
 .end method
 
 .method public width()I

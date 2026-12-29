@@ -156,13 +156,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
-    move-object v0, v2
-
-    :goto_0
-    return-object v0
+    return-object v2
 
     :cond_2
     const-string v0, "x86_64"
@@ -179,7 +176,7 @@
 
     if-eqz p0, :cond_3
 
-    move-object v2, v0
+    return-object v0
 
     :cond_3
     return-object v2

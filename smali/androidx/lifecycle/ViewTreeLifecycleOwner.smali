@@ -12,7 +12,7 @@
         "Landroid/view/View;",
         "Landroidx/lifecycle/LifecycleOwner;",
         "lifecycleOwner",
-        "Lkf/A;",
+        "Lnf/x;",
         "set",
         "(Landroid/view/View;Landroidx/lifecycle/LifecycleOwner;)V",
         "setViewTreeLifecycleOwner",
@@ -41,17 +41,17 @@
 
     sget-object v0, Landroidx/lifecycle/ViewTreeLifecycleOwner$findViewTreeLifecycleOwner$1;->INSTANCE:Landroidx/lifecycle/ViewTreeLifecycleOwner$findViewTreeLifecycleOwner$1;
 
-    invoke-static {v0, p0}, LPg/m;->J(Lzf/l;Ljava/lang/Object;)LPg/h;
+    invoke-static {v0, p0}, LSg/m;->v(LCf/l;Ljava/lang/Object;)LSg/h;
 
     move-result-object p0
 
     sget-object v0, Landroidx/lifecycle/ViewTreeLifecycleOwner$findViewTreeLifecycleOwner$2;->INSTANCE:Landroidx/lifecycle/ViewTreeLifecycleOwner$findViewTreeLifecycleOwner$2;
 
-    invoke-static {p0, v0}, LPg/r;->R(LPg/h;Lzf/l;)LPg/e;
+    invoke-static {p0, v0}, LSg/r;->E(LSg/h;LCf/l;)LSg/e;
 
     move-result-object p0
 
-    invoke-static {p0}, LPg/r;->O(LPg/e;)Ljava/lang/Object;
+    invoke-static {p0}, LSg/r;->A(LSg/e;)Ljava/lang/Object;
 
     move-result-object p0
 

@@ -37,23 +37,23 @@
     return-void
 
     :pswitch_0
-    check-cast p1, LV3/d0;
+    check-cast p1, LX3/d0;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->fe(LV3/d0;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->je(LX3/d0;)V
 
     return-void
 
     :pswitch_1
-    check-cast p1, LV3/B;
+    check-cast p1, LX3/B;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Ce(LV3/B;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Ge(LX3/B;)V
 
     return-void
 
     :pswitch_2
-    check-cast p1, LV3/B;
+    check-cast p1, LX3/B;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra$2;->c(LV3/B;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra$2;->c(LX3/B;)V
 
     return-void
 

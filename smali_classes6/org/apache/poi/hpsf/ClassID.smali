@@ -451,7 +451,7 @@
 
     const-string v0, "."
 
-    invoke-static {p2, v0, p1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p2, v0, p1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

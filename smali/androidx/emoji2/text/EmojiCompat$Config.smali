@@ -299,7 +299,7 @@
 
     invoke-static {p1}, Ljava/util/Arrays;->sort([I)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     const/4 p1, 0x0
@@ -307,7 +307,6 @@
     .line 7
     iput-object p1, p0, Landroidx/emoji2/text/EmojiCompat$Config;->mEmojiAsDefaultStyleExceptions:[I
 
-    :goto_1
     return-object p0
 .end method
 

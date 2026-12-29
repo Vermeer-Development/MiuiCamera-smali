@@ -27,16 +27,16 @@
         "newState",
         "tryUpdate",
         "(Landroidx/datastore/core/State;)Landroidx/datastore/core/State;",
-        "LVg/y;",
+        "LYg/B;",
         "cachedValue",
-        "LVg/y;",
+        "LYg/B;",
         "getCachedValue$annotations",
         "getCurrentState",
         "()Landroidx/datastore/core/State;",
         "currentState",
-        "LVg/e;",
+        "LYg/f;",
         "getFlow",
-        "()LVg/e;",
+        "()LYg/f;",
         "flow",
         "datastore-core_release"
     }
@@ -51,10 +51,10 @@
 
 
 # instance fields
-.field private final cachedValue:LVg/y;
+.field private final cachedValue:LYg/B;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LVg/y<",
+            "LYg/B<",
             "Landroidx/datastore/core/State<",
             "TT;>;>;"
         }
@@ -74,11 +74,11 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v0}, LVg/D;->a(Ljava/lang/Object;)LVg/C;
+    invoke-static {v0}, LYg/G;->a(Ljava/lang/Object;)LYg/F;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LVg/y;
+    iput-object v0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LYg/B;
 
     return-void
 .end method
@@ -101,9 +101,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LVg/y;
+    iget-object p0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LYg/B;
 
-    invoke-interface {p0}, LVg/y;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, LYg/B;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -112,18 +112,18 @@
     return-object p0
 .end method
 
-.method public final getFlow()LVg/e;
+.method public final getFlow()LYg/f;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/datastore/core/State<",
             "TT;>;>;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LVg/y;
+    iget-object p0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LYg/B;
 
     return-object p0
 .end method
@@ -144,10 +144,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LVg/y;
+    iget-object p0, p0, Landroidx/datastore/core/DataStoreInMemoryCache;->cachedValue:LYg/B;
 
     :cond_0
-    invoke-interface {p0}, LVg/y;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, LYg/B;->getValue()Ljava/lang/Object;
 
     move-result-object v0
 
@@ -202,7 +202,7 @@
 
     :cond_4
     :goto_2
-    invoke-interface {p0, v0, v1}, LVg/y;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {p0, v0, v1}, LYg/B;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -211,7 +211,7 @@
     return-object v1
 
     :cond_5
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 

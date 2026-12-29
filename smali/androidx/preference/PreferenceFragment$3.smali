@@ -107,7 +107,7 @@
 
     invoke-virtual {p0, v1}, Landroidx/recyclerview/widget/RecyclerView;->scrollToPosition(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     new-instance v1, Landroidx/preference/PreferenceFragment$ScrollToPreferenceObserver;
@@ -124,6 +124,5 @@
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->registerAdapterDataObserver(Landroidx/recyclerview/widget/RecyclerView$AdapterDataObserver;)V
 
-    :goto_1
     return-void
 .end method

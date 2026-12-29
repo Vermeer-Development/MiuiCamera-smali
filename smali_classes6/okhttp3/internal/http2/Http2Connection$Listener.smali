@@ -30,7 +30,7 @@
         "()V",
         "Lokhttp3/internal/http2/Http2Stream;",
         "stream",
-        "Lkf/A;",
+        "Lnf/x;",
         "onStream",
         "(Lokhttp3/internal/http2/Http2Stream;)V",
         "Lokhttp3/internal/http2/Http2Connection;",
@@ -96,7 +96,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "settings"
+    const-string p0, "settings"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

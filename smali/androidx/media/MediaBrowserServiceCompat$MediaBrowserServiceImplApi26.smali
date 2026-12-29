@@ -69,7 +69,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance v0, Landroid/os/Bundle;
@@ -82,10 +82,7 @@
 
     invoke-direct {v0, p0}, Landroid/os/Bundle;-><init>(Landroid/os/Bundle;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 
     :cond_2
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -106,12 +103,11 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/service/media/MediaBrowserService;->notifyChildrenChanged(Ljava/lang/String;Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1, p2}, Landroidx/media/MediaBrowserServiceCompat$MediaBrowserServiceImplApi21;->notifyChildrenChangedForFramework(Ljava/lang/String;Landroid/os/Bundle;)V
 
-    :goto_0
     return-void
 .end method
 

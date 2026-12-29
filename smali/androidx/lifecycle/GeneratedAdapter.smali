@@ -25,7 +25,7 @@
         "onAny",
         "Landroidx/lifecycle/MethodCallsLogger;",
         "logger",
-        "Lkf/A;",
+        "Lnf/x;",
         "callMethods",
         "(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;ZLandroidx/lifecycle/MethodCallsLogger;)V",
         "lifecycle-common"

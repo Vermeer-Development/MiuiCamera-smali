@@ -250,7 +250,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -260,7 +260,6 @@
     throw v1
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -411,7 +410,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     const/4 p0, 0x0
@@ -419,7 +418,6 @@
     sput-boolean p0, Lcom/xiaomi/onetrack/api/ah;->h:Z
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -461,7 +459,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     const/4 p0, 0x0
@@ -469,6 +467,5 @@
     sput-boolean p0, Lcom/xiaomi/onetrack/api/ah;->j:Z
 
     :cond_0
-    :goto_0
     return-void
 .end method

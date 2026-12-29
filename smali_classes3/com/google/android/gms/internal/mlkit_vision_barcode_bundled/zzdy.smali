@@ -117,13 +117,11 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 73
+    .locals 85
 
-    new-instance v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object v6, v7
-
-    sget-object v42, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zze:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
+    sget-object v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zze:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
     const-string v1, "DOUBLE"
 
@@ -133,987 +131,893 @@
 
     const/4 v4, 0x1
 
-    move-object v0, v7
-
-    move-object/from16 v5, v42
+    move-object v5, v6
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v2, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object v7, v0
-
-    sget-object v48, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzd:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
-
-    const/4 v11, 0x1
-
-    const/4 v12, 0x1
-
-    const-string v9, "FLOAT"
+    sget-object v12, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzd:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
     const/4 v10, 0x1
 
-    move-object v8, v0
+    const/4 v11, 0x1
 
-    move-object/from16 v13, v48
+    const-string v8, "FLOAT"
 
-    invoke-direct/range {v8 .. v13}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const/4 v9, 0x1
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object v7, v2
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    invoke-direct/range {v7 .. v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object v8, v0
+    move-object v13, v7
 
-    sget-object v60, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
+    sput-object v13, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const-string v14, "INT64"
+    new-instance v3, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/4 v15, 0x2
+    sget-object v19, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
+
+    const-string v15, "INT64"
 
     const/16 v16, 0x2
 
-    const/16 v17, 0x1
+    const/16 v17, 0x2
 
-    move-object v13, v0
+    const/16 v18, 0x1
 
-    move-object/from16 v18, v60
+    move-object v14, v3
 
-    invoke-direct/range {v13 .. v18}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v20, v14
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v20, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object v9, v0
+    new-instance v4, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/4 v13, 0x3
+    const/16 v17, 0x3
 
-    const/4 v14, 0x1
+    const-string v15, "UINT64"
 
-    const-string v11, "UINT64"
+    const/16 v16, 0x3
 
-    const/4 v12, 0x3
+    move-object v14, v4
 
-    move-object v10, v0
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v15, v60
+    move-object/from16 v21, v14
 
-    invoke-direct/range {v10 .. v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    sput-object v21, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzd:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzd:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v5, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sget-object v27, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
-    move-object v10, v0
+    const-string v23, "INT32"
 
-    sget-object v59, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
+    const/16 v24, 0x4
 
-    const-string v16, "INT32"
-
-    const/16 v17, 0x4
-
-    const/16 v18, 0x4
-
-    const/16 v19, 0x1
-
-    move-object v15, v0
-
-    move-object/from16 v20, v59
-
-    invoke-direct/range {v15 .. v20}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zze:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object v11, v0
-
-    const/4 v15, 0x5
-
-    const/16 v16, 0x1
-
-    const-string v13, "FIXED64"
-
-    const/4 v14, 0x5
-
-    move-object v12, v0
-
-    move-object/from16 v17, v60
-
-    invoke-direct/range {v12 .. v17}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object v12, v0
-
-    const/16 v16, 0x6
-
-    const/16 v17, 0x1
-
-    const-string v14, "FIXED32"
-
-    move-object v13, v0
-
-    move/from16 v15, v16
-
-    move-object/from16 v18, v59
-
-    invoke-direct/range {v13 .. v18}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object v13, v0
-
-    sget-object v55, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
-
-    const-string v19, "BOOL"
-
-    const/16 v21, 0x7
-
-    const/16 v22, 0x1
-
-    move-object/from16 v18, v0
-
-    move/from16 v20, v21
-
-    move-object/from16 v23, v55
-
-    invoke-direct/range {v18 .. v23}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object v14, v0
-
-    sget-object v38, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
-
-    const-string v24, "STRING"
-
-    const/16 v26, 0x8
-
-    const/16 v27, 0x1
-
-    move-object/from16 v23, v0
-
-    move/from16 v25, v26
-
-    move-object/from16 v28, v38
-
-    invoke-direct/range {v23 .. v28}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object v15, v0
-
-    sget-object v66, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
-
-    const-string v17, "MESSAGE"
-
-    const/16 v19, 0x9
-
-    const/16 v20, 0x1
-
-    move-object/from16 v16, v0
-
-    move/from16 v18, v19
-
-    move-object/from16 v21, v66
-
-    invoke-direct/range {v16 .. v21}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v16, v0
-
-    sget-object v39, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
-
-    const/16 v24, 0xa
-
-    const/16 v25, 0x1
-
-    const-string v22, "BYTES"
-
-    move-object/from16 v21, v0
-
-    move/from16 v23, v24
-
-    move-object/from16 v26, v39
-
-    invoke-direct/range {v21 .. v26}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzk:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v17, v0
-
-    const/16 v21, 0xb
-
-    const/16 v22, 0x1
-
-    const-string v19, "UINT32"
-
-    move-object/from16 v18, v0
-
-    move/from16 v20, v21
-
-    move-object/from16 v23, v59
-
-    invoke-direct/range {v18 .. v23}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzl:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v18, v0
-
-    sget-object v72, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
-
-    const-string v24, "ENUM"
-
-    const/16 v26, 0xc
-
-    move-object/from16 v23, v0
-
-    move/from16 v25, v26
-
-    move-object/from16 v28, v72
-
-    invoke-direct/range {v23 .. v28}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzm:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v19, v0
-
-    const/16 v23, 0xd
-
-    const/16 v24, 0x1
-
-    const-string v21, "SFIXED32"
-
-    move-object/from16 v20, v0
-
-    move/from16 v22, v23
-
-    move-object/from16 v25, v59
-
-    invoke-direct/range {v20 .. v25}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v20, v0
-
-    const/16 v24, 0xe
-
-    const/16 v25, 0x1
-
-    const-string v22, "SFIXED64"
-
-    move-object/from16 v21, v0
-
-    move/from16 v23, v24
-
-    move-object/from16 v26, v60
-
-    invoke-direct/range {v21 .. v26}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzo:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v21, v0
-
-    const/16 v25, 0xf
+    const/16 v25, 0x4
 
     const/16 v26, 0x1
 
-    const-string v23, "SINT32"
-
-    move-object/from16 v22, v0
-
-    move/from16 v24, v25
-
-    move-object/from16 v27, v59
+    move-object/from16 v22, v5
 
     invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzp:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v28, v22
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v28, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zze:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v22, v0
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/16 v26, 0x10
+    const/16 v17, 0x5
 
-    const/16 v27, 0x1
+    const-string v15, "FIXED64"
 
-    const-string v24, "SINT64"
+    const/16 v16, 0x5
 
-    move-object/from16 v23, v0
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move/from16 v25, v26
+    move-object/from16 v29, v14
 
-    move-object/from16 v28, v60
+    sput-object v29, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    invoke-direct/range {v23 .. v28}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzq:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v24, 0x6
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v23, "FIXED32"
 
-    move-object/from16 v23, v0
+    move/from16 v25, v24
 
-    const/16 v27, 0x11
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const/16 v28, 0x1
+    move-object/from16 v30, v22
 
-    const-string v25, "GROUP"
+    sput-object v30, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v24, v0
+    new-instance v8, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move/from16 v26, v27
+    sget-object v36, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
-    move-object/from16 v29, v66
+    const-string v32, "BOOL"
 
-    invoke-direct/range {v24 .. v29}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const/16 v33, 0x7
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzr:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v35, 0x1
 
-    new-instance v25, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move/from16 v34, v33
 
-    move-object/from16 v24, v25
-
-    const/16 v3, 0x12
-
-    const/4 v4, 0x2
-
-    const-string v1, "DOUBLE_LIST"
-
-    move-object/from16 v0, v25
-
-    move v2, v3
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v25, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzs:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v25, v0
-
-    const/16 v29, 0x13
-
-    const/16 v30, 0x2
-
-    const-string v27, "FLOAT_LIST"
-
-    move-object/from16 v26, v0
-
-    move/from16 v28, v29
-
-    move-object/from16 v31, v48
-
-    invoke-direct/range {v26 .. v31}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzt:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v26, v0
-
-    const/16 v30, 0x14
-
-    const/16 v31, 0x2
-
-    const-string v28, "INT64_LIST"
-
-    move-object/from16 v27, v0
-
-    move/from16 v29, v30
-
-    move-object/from16 v32, v60
-
-    invoke-direct/range {v27 .. v32}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzu:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v27, v0
-
-    const/16 v31, 0x15
-
-    const/16 v32, 0x2
-
-    const-string v29, "UINT64_LIST"
-
-    move-object/from16 v28, v0
-
-    move/from16 v30, v31
-
-    move-object/from16 v33, v60
-
-    invoke-direct/range {v28 .. v33}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzv:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v28, v0
-
-    const/16 v32, 0x16
-
-    const/16 v33, 0x2
-
-    const-string v30, "INT32_LIST"
-
-    move-object/from16 v29, v0
-
-    move/from16 v31, v32
-
-    move-object/from16 v34, v59
-
-    invoke-direct/range {v29 .. v34}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzw:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v29, v0
-
-    const/16 v33, 0x17
-
-    const/16 v34, 0x2
-
-    const-string v31, "FIXED64_LIST"
-
-    move-object/from16 v30, v0
-
-    move/from16 v32, v33
-
-    move-object/from16 v35, v60
-
-    invoke-direct/range {v30 .. v35}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzx:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v30, v0
-
-    const/16 v34, 0x18
-
-    const/16 v35, 0x2
-
-    const-string v32, "FIXED32_LIST"
-
-    move-object/from16 v31, v0
-
-    move/from16 v33, v34
-
-    move-object/from16 v36, v59
+    move-object/from16 v31, v8
 
     invoke-direct/range {v31 .. v36}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzy:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v37, v31
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v37, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v31, v0
+    new-instance v38, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/16 v35, 0x19
+    sget-object v43, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
-    const/16 v36, 0x2
+    const-string v39, "STRING"
 
-    const-string v33, "BOOL_LIST"
+    const/16 v40, 0x8
 
-    move-object/from16 v32, v0
+    const/16 v42, 0x1
 
-    move/from16 v34, v35
+    move/from16 v41, v40
 
-    move-object/from16 v37, v55
+    invoke-direct/range {v38 .. v43}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    invoke-direct/range {v32 .. v37}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    sput-object v38, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzz:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sget-object v49, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
-    move-object/from16 v32, v0
+    const-string v45, "MESSAGE"
 
-    const/16 v36, 0x1a
+    const/16 v46, 0x9
 
-    const/16 v37, 0x2
+    const/16 v48, 0x1
 
-    const-string v34, "STRING_LIST"
+    move/from16 v47, v46
 
-    move-object/from16 v33, v0
+    move-object/from16 v44, v10
 
-    move/from16 v35, v36
+    invoke-direct/range {v44 .. v49}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    invoke-direct/range {v33 .. v38}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    move-object/from16 v50, v44
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzA:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v50, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v51, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v33, v0
+    sget-object v56, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
-    const/16 v52, 0x1b
+    const/16 v53, 0xa
 
-    const/16 v53, 0x2
+    const/16 v55, 0x1
 
-    const-string v50, "MESSAGE_LIST"
+    const-string v52, "BYTES"
 
-    move-object/from16 v49, v0
+    move/from16 v54, v53
 
-    move/from16 v51, v52
+    invoke-direct/range {v51 .. v56}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v54, v66
+    sput-object v51, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzk:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzB:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v24, 0xb
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v23, "UINT32"
 
-    move-object/from16 v34, v0
+    move/from16 v25, v24
 
-    const/16 v52, 0x1c
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const-string v50, "BYTES_LIST"
+    move-object/from16 v58, v22
 
-    move-object/from16 v49, v0
+    sput-object v58, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzl:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move/from16 v51, v52
+    new-instance v59, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v54, v39
+    sget-object v65, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const-string v60, "ENUM"
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzC:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v61, 0xc
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v63, 0x1
 
-    move-object/from16 v35, v0
+    move/from16 v62, v61
 
-    const/16 v39, 0x1d
+    move-object/from16 v64, v65
 
-    const/16 v40, 0x2
+    invoke-direct/range {v59 .. v64}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const-string v37, "UINT32_LIST"
+    sput-object v59, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzm:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v36, v0
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move/from16 v38, v39
+    const/16 v24, 0xd
 
-    move-object/from16 v41, v59
+    const-string v23, "SFIXED32"
 
-    invoke-direct/range {v36 .. v41}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    move/from16 v25, v24
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzD:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v66, v22
 
-    move-object/from16 v36, v0
+    sput-object v66, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/16 v52, 0x1e
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const-string v50, "ENUM_LIST"
+    const/16 v16, 0xe
 
-    move-object/from16 v49, v0
+    const-string v15, "SFIXED64"
 
-    move/from16 v51, v52
+    move/from16 v17, v16
 
-    move-object/from16 v54, v72
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    move-object/from16 v67, v14
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzE:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v67, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzo:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v16, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v37, v0
+    const/16 v24, 0xf
 
-    const/16 v52, 0x1f
+    const-string v23, "SINT32"
 
-    const-string v50, "SFIXED32_LIST"
+    move/from16 v25, v24
 
-    move-object/from16 v49, v0
+    move-object/from16 v22, v16
 
-    move/from16 v51, v52
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v54, v59
+    move-object/from16 v68, v22
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    sput-object v68, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzp:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzF:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v17, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v16, 0x10
 
-    move-object/from16 v38, v0
+    const-string v15, "SINT64"
 
-    const/16 v52, 0x20
+    move-object/from16 v14, v17
 
-    const-string v50, "SFIXED64_LIST"
+    move/from16 v17, v16
 
-    move-object/from16 v49, v0
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move/from16 v51, v52
+    move-object/from16 v69, v14
 
-    move-object/from16 v54, v60
+    sput-object v69, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzq:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    new-instance v18, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzG:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v46, 0x11
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v45, "GROUP"
 
-    move-object/from16 v39, v0
+    move/from16 v47, v46
 
-    const/16 v52, 0x21
+    move-object/from16 v44, v18
 
-    const-string v50, "SINT32_LIST"
+    invoke-direct/range {v44 .. v49}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v49, v0
+    move-object/from16 v70, v44
 
-    move/from16 v51, v52
+    sput-object v70, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzr:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v54, v59
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const/16 v3, 0x12
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzH:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/4 v5, 0x2
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v2, "DOUBLE_LIST"
 
-    move-object/from16 v40, v0
+    move v4, v3
 
-    const/16 v52, 0x22
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const-string v50, "SINT64_LIST"
+    move-object/from16 v71, v1
 
-    move-object/from16 v49, v0
+    sput-object v71, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzs:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move/from16 v51, v52
+    new-instance v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v54, v60
+    const/16 v9, 0x13
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const/4 v11, 0x2
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzI:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v8, "FLOAT_LIST"
 
-    new-instance v43, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move v10, v9
 
-    move-object/from16 v41, v43
+    invoke-direct/range {v7 .. v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const/16 v3, 0x23
+    move-object/from16 v72, v20
 
-    const/4 v4, 0x3
+    move-object/from16 v20, v7
 
-    const-string v1, "DOUBLE_LIST_PACKED"
+    sput-object v20, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzt:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v0, v43
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move v2, v3
+    const/16 v16, 0x14
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const/16 v18, 0x2
 
-    sput-object v43, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzJ:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v15, "INT64_LIST"
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move/from16 v17, v16
 
-    move-object/from16 v42, v0
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const/16 v46, 0x24
+    move-object/from16 v73, v21
 
-    const/16 v47, 0x3
+    move-object/from16 v21, v14
 
-    const-string v44, "FLOAT_LIST_PACKED"
+    sput-object v21, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzu:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v43, v0
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move/from16 v45, v46
+    const/16 v16, 0x15
 
-    invoke-direct/range {v43 .. v48}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const-string v15, "UINT64_LIST"
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzK:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move/from16 v17, v16
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v14, v22
 
-    move-object/from16 v43, v0
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const/16 v52, 0x25
+    move-object/from16 v74, v14
 
-    const/16 v53, 0x3
+    sput-object v74, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzv:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const-string v50, "INT64_LIST_PACKED"
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v49, v0
+    const/16 v24, 0x16
 
-    move/from16 v51, v52
+    const/16 v26, 0x2
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const-string v23, "INT32_LIST"
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzL:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move/from16 v25, v24
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v44, v0
+    move-object/from16 v75, v22
 
-    const/16 v52, 0x26
+    sput-object v75, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzw:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const-string v50, "UINT64_LIST_PACKED"
+    new-instance v24, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v49, v0
+    const/16 v16, 0x17
 
-    move/from16 v51, v52
+    const-string v15, "FIXED64_LIST"
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    move/from16 v17, v16
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzM:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v14, v24
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v45, v0
+    move-object/from16 v76, v14
 
-    const/16 v52, 0x27
+    sput-object v76, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzx:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const-string v50, "INT32_LIST_PACKED"
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v49, v0
+    const/16 v24, 0x18
 
-    move/from16 v51, v52
+    const-string v23, "FIXED32_LIST"
 
-    move-object/from16 v54, v59
+    move/from16 v25, v24
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzN:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v77, v22
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v77, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzy:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v46, v0
+    new-instance v26, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/16 v52, 0x28
+    const/16 v33, 0x19
 
-    const-string v50, "FIXED64_LIST_PACKED"
+    const/16 v35, 0x2
 
-    move-object/from16 v49, v0
+    const-string v32, "BOOL_LIST"
 
-    move/from16 v51, v52
+    move/from16 v34, v33
 
-    move-object/from16 v54, v60
+    move-object/from16 v31, v26
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    invoke-direct/range {v31 .. v36}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzO:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v78, v31
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v78, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzz:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v47, v0
+    new-instance v39, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/16 v52, 0x29
+    const/16 v41, 0x1a
 
-    const-string v50, "FIXED32_LIST_PACKED"
+    move-object/from16 v44, v43
 
-    move-object/from16 v49, v0
+    const/16 v43, 0x2
 
-    move/from16 v51, v52
+    const-string v40, "STRING_LIST"
 
-    move-object/from16 v54, v59
+    move/from16 v42, v41
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    invoke-direct/range {v39 .. v44}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzP:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v39, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzA:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v44, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v48, v0
+    const/16 v46, 0x1b
 
-    const/16 v52, 0x2a
+    const/16 v48, 0x2
 
-    const-string v50, "BOOL_LIST_PACKED"
+    const-string v45, "MESSAGE_LIST"
 
-    move-object/from16 v49, v0
+    move/from16 v47, v46
 
-    move/from16 v51, v52
+    invoke-direct/range {v44 .. v49}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v54, v55
+    move-object/from16 v40, v28
 
-    invoke-direct/range {v49 .. v54}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    move-object/from16 v28, v44
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzQ:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v28, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzB:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v52, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v49, v0
+    const/16 v54, 0x1c
 
-    const/16 v53, 0x2b
+    move-object/from16 v57, v56
 
-    const/16 v54, 0x3
+    const/16 v56, 0x2
 
-    const-string v51, "UINT32_LIST_PACKED"
+    const-string v53, "BYTES_LIST"
 
-    move-object/from16 v50, v0
-
-    move/from16 v52, v53
-
-    move-object/from16 v55, v59
-
-    invoke-direct/range {v50 .. v55}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzR:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v50, v0
-
-    const/16 v70, 0x2c
-
-    const/16 v71, 0x3
-
-    const-string v68, "ENUM_LIST_PACKED"
-
-    move-object/from16 v67, v0
-
-    move/from16 v69, v70
-
-    invoke-direct/range {v67 .. v72}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzS:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
-
-    move-object/from16 v51, v0
-
-    const/16 v55, 0x2d
-
-    const/16 v56, 0x3
-
-    const-string v53, "SFIXED32_LIST_PACKED"
-
-    move-object/from16 v52, v0
-
-    move/from16 v54, v55
-
-    move-object/from16 v57, v59
+    move/from16 v55, v54
 
     invoke-direct/range {v52 .. v57}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzT:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    sput-object v52, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzC:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v52, v0
+    const/16 v24, 0x1d
 
-    const/16 v56, 0x2e
+    const/16 v26, 0x2
 
-    const/16 v57, 0x3
+    const-string v23, "UINT32_LIST"
 
-    const-string v54, "SFIXED64_LIST_PACKED"
+    move/from16 v25, v24
 
-    move-object/from16 v53, v0
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move/from16 v55, v56
+    move-object/from16 v41, v30
 
-    move-object/from16 v58, v60
+    move-object/from16 v30, v22
 
-    invoke-direct/range {v53 .. v58}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    sput-object v30, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzD:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzU:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    new-instance v60, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v62, 0x1e
 
-    move-object/from16 v53, v0
+    const/16 v64, 0x2
 
-    const/16 v57, 0x2f
+    const-string v61, "ENUM_LIST"
 
-    const/16 v58, 0x3
+    move/from16 v63, v62
 
-    const-string v55, "SINT32_LIST_PACKED"
+    invoke-direct/range {v60 .. v65}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    move-object/from16 v54, v0
+    move-object/from16 v42, v60
 
-    move/from16 v56, v57
+    sput-object v42, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzE:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    invoke-direct/range {v54 .. v59}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    new-instance v32, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzV:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const/16 v24, 0x1f
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v23, "SFIXED32_LIST"
 
-    move-object/from16 v54, v0
+    move/from16 v25, v24
 
-    const/16 v58, 0x30
+    move-object/from16 v22, v32
 
-    const/16 v59, 0x3
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const-string v56, "SINT64_LIST_PACKED"
+    move-object/from16 v43, v22
 
-    move-object/from16 v55, v0
+    sput-object v43, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzF:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move/from16 v57, v58
+    new-instance v33, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    invoke-direct/range {v55 .. v60}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const/16 v16, 0x20
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzW:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    const-string v15, "SFIXED64_LIST"
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move/from16 v17, v16
 
-    move-object/from16 v55, v0
+    move-object/from16 v14, v33
 
-    const/16 v64, 0x31
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const/16 v65, 0x2
+    move-object/from16 v53, v14
 
-    const-string v62, "GROUP_LIST"
+    sput-object v53, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzG:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move-object/from16 v61, v0
+    new-instance v34, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    move/from16 v63, v64
+    const/16 v24, 0x21
 
-    invoke-direct/range {v61 .. v66}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    const-string v23, "SINT32_LIST"
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzX:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move/from16 v25, v24
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v22, v34
 
-    move-object/from16 v56, v0
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    const/16 v71, 0x4
+    move-object/from16 v54, v22
 
-    sget-object v72, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
+    sput-object v54, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzH:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const-string v68, "MAP"
+    new-instance v35, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
-    const/16 v70, 0x32
+    const/16 v16, 0x22
 
-    move-object/from16 v67, v0
+    const-string v15, "SINT64_LIST"
 
-    move/from16 v69, v70
+    move/from16 v17, v16
 
-    invoke-direct/range {v67 .. v72}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+    move-object/from16 v14, v35
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzY:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
 
-    filled-new-array/range {v6 .. v56}, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+    move-object/from16 v55, v14
+
+    sput-object v55, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzI:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v3, 0x23
+
+    const/4 v5, 0x3
+
+    const-string v2, "DOUBLE_LIST_PACKED"
+
+    move v4, v3
+
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzJ:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v9, 0x24
+
+    const/4 v11, 0x3
+
+    const-string v8, "FLOAT_LIST_PACKED"
+
+    move v10, v9
+
+    invoke-direct/range {v7 .. v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzK:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v16, 0x25
+
+    const/16 v18, 0x3
+
+    const-string v15, "INT64_LIST_PACKED"
+
+    move/from16 v17, v16
+
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object/from16 v9, v38
+
+    move-object/from16 v38, v14
+
+    sput-object v38, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzL:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v16, 0x26
+
+    const-string v15, "UINT64_LIST_PACKED"
+
+    move/from16 v17, v16
+
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object/from16 v2, v39
+
+    move-object/from16 v39, v14
+
+    sput-object v39, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzM:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v24, 0x27
+
+    const/16 v26, 0x3
+
+    const-string v23, "INT32_LIST_PACKED"
+
+    move/from16 v25, v24
+
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object/from16 v5, v40
+
+    move-object/from16 v40, v22
+
+    sput-object v40, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzN:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v16, 0x28
+
+    const-string v15, "FIXED64_LIST_PACKED"
+
+    move/from16 v17, v16
+
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object/from16 v8, v37
+
+    move-object/from16 v37, v7
+
+    move-object/from16 v7, v41
+
+    move-object/from16 v41, v14
+
+    sput-object v41, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzO:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v24, 0x29
+
+    const-string v23, "FIXED32_LIST_PACKED"
+
+    move/from16 v25, v24
+
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object/from16 v3, v42
+
+    move-object/from16 v42, v22
+
+    sput-object v42, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzP:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v31, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v33, 0x2a
+
+    const/16 v35, 0x3
+
+    const-string v32, "BOOL_LIST_PACKED"
+
+    move/from16 v34, v33
+
+    invoke-direct/range {v31 .. v36}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v31, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzQ:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v24, 0x2b
+
+    const-string v23, "UINT32_LIST_PACKED"
+
+    move/from16 v25, v24
+
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object/from16 v4, v22
+
+    sput-object v4, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzR:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v60, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v62, 0x2c
+
+    const/16 v64, 0x3
+
+    const-string v61, "ENUM_LIST_PACKED"
+
+    move/from16 v63, v62
+
+    invoke-direct/range {v60 .. v65}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v60, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzS:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v24, 0x2d
+
+    const-string v23, "SFIXED32_LIST_PACKED"
+
+    move/from16 v25, v24
+
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object/from16 v6, v22
+
+    sput-object v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzT:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v16, 0x2e
+
+    const-string v15, "SFIXED64_LIST_PACKED"
+
+    move/from16 v17, v16
+
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    move-object v10, v14
+
+    sput-object v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzU:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v48, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v24, 0x2f
+
+    const-string v23, "SINT32_LIST_PACKED"
+
+    move/from16 v25, v24
+
+    move-object/from16 v22, v48
+
+    invoke-direct/range {v22 .. v27}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v22, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzV:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v16, 0x30
+
+    const-string v15, "SINT64_LIST_PACKED"
+
+    move/from16 v17, v16
+
+    invoke-direct/range {v14 .. v19}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzW:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v44, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v46, 0x31
+
+    const/16 v48, 0x2
+
+    const-string v45, "GROUP_LIST"
+
+    move/from16 v47, v46
+
+    invoke-direct/range {v44 .. v49}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v44, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzX:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    new-instance v79, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    const/16 v83, 0x4
+
+    sget-object v84, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;
+
+    const-string v80, "MAP"
+
+    const/16 v81, 0x32
+
+    move/from16 v82, v81
+
+    invoke-direct/range {v79 .. v84}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;-><init>(Ljava/lang/String;IIILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzes;)V
+
+    sput-object v79, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;->zzY:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
+
+    move-object/from16 v36, v1
+
+    move-object/from16 v27, v2
+
+    move-object/from16 v46, v6
+
+    move-object/from16 v47, v10
+
+    move-object v2, v13
+
+    move-object/from16 v49, v14
+
+    move-object/from16 v48, v22
+
+    move-object/from16 v6, v29
+
+    move-object/from16 v32, v43
+
+    move-object/from16 v10, v50
+
+    move-object/from16 v11, v51
+
+    move-object/from16 v29, v52
+
+    move-object/from16 v33, v53
+
+    move-object/from16 v34, v54
+
+    move-object/from16 v35, v55
+
+    move-object/from16 v12, v58
+
+    move-object/from16 v13, v59
+
+    move-object/from16 v45, v60
+
+    move-object/from16 v14, v66
+
+    move-object/from16 v15, v67
+
+    move-object/from16 v16, v68
+
+    move-object/from16 v17, v69
+
+    move-object/from16 v18, v70
+
+    move-object/from16 v19, v71
+
+    move-object/from16 v22, v74
+
+    move-object/from16 v23, v75
+
+    move-object/from16 v24, v76
+
+    move-object/from16 v25, v77
+
+    move-object/from16 v26, v78
+
+    move-object/from16 v51, v79
+
+    move-object v1, v0
+
+    move-object/from16 v43, v31
+
+    move-object/from16 v50, v44
+
+    move-object/from16 v31, v3
+
+    move-object/from16 v44, v4
+
+    move-object/from16 v3, v72
+
+    move-object/from16 v4, v73
+
+    filled-new-array/range {v1 .. v51}, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdy;
 
     move-result-object v0
 

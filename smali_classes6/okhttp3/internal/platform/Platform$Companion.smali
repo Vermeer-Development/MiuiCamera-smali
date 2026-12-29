@@ -29,7 +29,7 @@
         "findJvmPlatform",
         "get",
         "platform",
-        "Lkf/A;",
+        "Lnf/x;",
         "resetForTests",
         "(Lokhttp3/internal/platform/Platform;)V",
         "",
@@ -220,14 +220,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-direct {p0}, Lokhttp3/internal/platform/Platform$Companion;->findJvmPlatform()Lokhttp3/internal/platform/Platform;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -380,7 +379,7 @@
 
     const/16 v0, 0xa
 
-    invoke-static {p0, v0}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p0, v0}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v0
 

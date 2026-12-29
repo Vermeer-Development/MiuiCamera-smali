@@ -241,7 +241,7 @@
 
     if-ge v4, v3, :cond_3
 
-    move v0, v2
+    return v2
 
     :cond_3
     return v0

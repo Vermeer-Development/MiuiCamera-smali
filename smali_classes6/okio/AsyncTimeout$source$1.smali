@@ -29,7 +29,7 @@
         "byteCount",
         "read",
         "(Lokio/Buffer;J)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Lokio/AsyncTimeout;",
@@ -83,7 +83,7 @@
     :try_start_0
     invoke-interface {p0}, Lokio/Source;->close()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -141,7 +141,7 @@
 .method public read(Lokio/Buffer;J)J
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

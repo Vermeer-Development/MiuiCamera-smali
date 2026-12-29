@@ -41,7 +41,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Ljava/util/ArrayList;
@@ -68,6 +68,5 @@
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-object p0
 .end method

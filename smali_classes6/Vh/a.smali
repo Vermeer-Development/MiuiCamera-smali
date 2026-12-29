@@ -3,7 +3,21 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final miuix_theme_use_light_theme_in_dark:I = 0x7f05000f
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LVh/a$a;
+    }
+.end annotation
 
-.field public static final miuix_theme_use_light_theme_in_light:I = 0x7f050010
+
+# instance fields
+.field public a:Landroid/graphics/drawable/Drawable;
+
+.field public b:Landroid/content/Context;
+
+.field public c:I
+
+.field public d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
+
+.field public e:LVh/a$a;

@@ -201,9 +201,9 @@
 
     iget-object v3, v0, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectedIndicatorView;->mPath:Landroid/graphics/Path;
 
-    iget v5, v0, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectedIndicatorView;->mOuter:F
+    iget v4, v0, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectedIndicatorView;->mOuter:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -213,7 +213,7 @@
 
     sub-float v6, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -231,7 +231,7 @@
 
     sget-object v17, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
-    move v4, v5
+    move v5, v4
 
     move-object/from16 v10, v17
 
@@ -239,9 +239,9 @@
 
     iget-object v10, v0, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectedIndicatorView;->mPath:Landroid/graphics/Path;
 
-    iget v12, v0, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectedIndicatorView;->mInner:F
+    iget v11, v0, Lcom/android/camera2/compat/theme/custom/cv/FilterSelectedIndicatorView;->mInner:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -251,7 +251,7 @@
 
     sub-float v13, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -267,7 +267,7 @@
 
     int-to-float v1, v1
 
-    move v11, v12
+    move v12, v11
 
     move/from16 v16, v1
 

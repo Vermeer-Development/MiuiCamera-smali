@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lxb/b;
+.implements Lzb/b;
 
 
 # static fields
@@ -15,7 +15,7 @@
 
 .field public b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
 
-.field public final c:LA/h0;
+.field public final c:LB2/k;
 
 .field public d:J
 
@@ -34,7 +34,7 @@
 
     const v1, 0x3e99999a    # 0.3f
 
-    invoke-static {v0, v1}, Lic/f;->d(Ljava/lang/String;F)F
+    invoke-static {v0, v1}, Lkc/f;->d(Ljava/lang/String;F)F
 
     move-result v0
 
@@ -58,23 +58,169 @@
 
     iput-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->a:Landroid/os/Handler;
 
-    new-instance v0, LA/h0;
+    new-instance v0, LB2/k;
 
-    const/4 v1, 0x5
+    const/4 v1, 0x2
 
-    invoke-direct {v0, p0, v1}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LA/h0;
+    iput-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LB2/k;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final bb(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;)[Landroid/graphics/PointF;
-    .locals 17
+.method public final Jb()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->i:Landroid/graphics/Path;
+
+    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->j:Landroid/graphics/Path;
+
+    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->k:Landroid/graphics/Matrix;
+
+    invoke-virtual {v0}, Landroid/graphics/Matrix;->reset()V
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->m:Landroid/graphics/PointF;
 
     const/4 v1, 0x0
+
+    invoke-virtual {v0, v1, v1}, Landroid/graphics/PointF;->set(FF)V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->o:Z
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    :cond_0
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LA2/n;
+
+    const/16 v1, 0x13
+
+    invoke-direct {v0, v1}, LA2/n;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final Nb()V
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    const-string v2, "previewBound"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, v0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->l:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, v1}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "updatePreviewBound: previewBound="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const-string v3, "OCRRegionView"
+
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lu0/d;->f(Landroid/app/Activity;)I
+
+    move-result p0
+
+    iput p0, v0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->n:I
+
+    const-string v0, "updateDisplayRotation: displayRotation="
+
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array v0, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final getFragmentId()I
+    .locals 0
+
+    const p0, 0xffffff7
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    sget p0, LDa/e;->fragment_ocr:I
+
+    return p0
+.end method
+
+.method public final getLogTag()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string p0, "FragmentOCR"
+
+    return-object p0
+.end method
+
+.method public final hb(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;)[Landroid/graphics/PointF;
+    .locals 17
+
+    const/16 v0, 0x8
 
     const/4 v2, 0x6
 
@@ -90,9 +236,9 @@
 
     const/4 v8, 0x1
 
-    sget-object v9, LCa/b;->g:LCa/b;
+    sget-object v9, LEa/a;->g:LEa/a;
 
-    iget-object v9, v9, LCa/b;->e:Landroid/util/Size;
+    iget-object v9, v9, LEa/a;->e:Landroid/util/Size;
 
     if-eqz v9, :cond_0
 
@@ -108,7 +254,7 @@
 
     if-lez v9, :cond_0
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v11
 
@@ -177,15 +323,15 @@
 
     iget v11, v11, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->f:I
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v12
 
-    new-instance v13, LGa/b;
+    new-instance v13, LIa/b;
 
-    invoke-direct {v13, v9}, LGa/b;-><init>(F)V
+    invoke-direct {v13, v9}, LIa/b;-><init>(F)V
 
-    invoke-static {v10, v13}, Ljc/c;->x([FLzf/l;)[F
+    invoke-static {v10, v13}, Llc/c;->x([FLCf/l;)[F
 
     move-result-object v9
 
@@ -208,6 +354,8 @@
     array-length v3, v9
 
     new-array v3, v3, [F
+
+    const/4 v1, 0x0
 
     :goto_2
     array-length v4, v9
@@ -251,7 +399,7 @@
 
     new-array v13, v13, [F
 
-    move v14, v1
+    const/4 v14, 0x0
 
     :goto_4
     array-length v15, v9
@@ -274,24 +422,28 @@
 
     sub-float v15, v15, v16
 
-    int-to-float v0, v10
+    const/16 v16, 0x0
 
-    add-float/2addr v15, v0
+    int-to-float v1, v10
+
+    add-float/2addr v15, v1
 
     aput v15, v13, v14
 
     goto :goto_5
 
     :cond_3
-    add-int/lit8 v0, v14, -0x1
+    const/16 v16, 0x0
 
-    aget v0, v9, v0
+    add-int/lit8 v1, v14, -0x1
+
+    aget v1, v9, v1
 
     int-to-float v15, v11
 
-    add-float/2addr v0, v15
+    add-float/2addr v1, v15
 
-    aput v0, v13, v14
+    aput v1, v13, v14
 
     :goto_5
     add-int/2addr v14, v8
@@ -299,11 +451,13 @@
     goto :goto_4
 
     :cond_4
-    aget v0, v13, v2
+    const/16 v16, 0x0
+
+    aget v1, v13, v2
 
     aget v9, v13, v3
 
-    aget v10, v13, v1
+    aget v10, v13, v16
 
     aget v11, v13, v8
 
@@ -315,322 +469,230 @@
 
     aget v13, v13, v6
 
-    const/16 v3, 0x8
+    new-array v0, v0, [F
 
-    new-array v3, v3, [F
+    aput v1, v0, v16
 
-    aput v0, v3, v1
+    aput v9, v0, v8
 
-    aput v9, v3, v8
+    aput v10, v0, v7
 
-    aput v10, v3, v7
+    aput v11, v0, v4
 
-    aput v11, v3, v4
+    aput v12, v0, v5
 
-    aput v12, v3, v5
+    aput v14, v0, v6
 
-    aput v14, v3, v6
+    aput v15, v0, v2
 
-    aput v15, v3, v2
-
-    const/4 v0, 0x7
-
-    aput v13, v3, v0
-
-    goto/16 :goto_a
-
-    :cond_5
-    iget v0, v12, Landroid/graphics/Rect;->left:I
-
-    iget v3, v12, Landroid/graphics/Rect;->top:I
-
-    array-length v10, v9
-
-    new-array v10, v10, [F
-
-    move v11, v1
+    aput v13, v0, v3
 
     :goto_6
-    array-length v13, v9
+    move-object v3, v0
 
-    if-ge v11, v13, :cond_7
+    goto/16 :goto_b
 
-    rem-int/lit8 v13, v11, 0x2
+    :cond_5
+    const/16 v16, 0x0
 
-    if-nez v13, :cond_6
+    iget v1, v12, Landroid/graphics/Rect;->left:I
+
+    iget v10, v12, Landroid/graphics/Rect;->top:I
+
+    array-length v11, v9
+
+    new-array v11, v11, [F
+
+    move/from16 v13, v16
+
+    :goto_7
+    array-length v14, v9
+
+    if-ge v13, v14, :cond_7
+
+    rem-int/lit8 v14, v13, 0x2
+
+    if-nez v14, :cond_6
 
     invoke-virtual {v12}, Landroid/graphics/Rect;->width()I
 
-    move-result v13
+    move-result v14
 
-    int-to-float v13, v13
+    int-to-float v14, v14
 
-    aget v14, v9, v11
+    aget v15, v9, v13
 
-    sub-float/2addr v13, v14
+    sub-float/2addr v14, v15
 
-    int-to-float v14, v0
+    int-to-float v15, v1
 
-    add-float/2addr v13, v14
+    add-float/2addr v14, v15
 
-    aput v13, v10, v11
+    aput v14, v11, v13
 
-    goto :goto_7
+    goto :goto_8
 
     :cond_6
     invoke-virtual {v12}, Landroid/graphics/Rect;->height()I
 
-    move-result v13
+    move-result v14
 
-    int-to-float v13, v13
+    int-to-float v14, v14
 
-    aget v14, v9, v11
+    aget v15, v9, v13
 
-    sub-float/2addr v13, v14
+    sub-float/2addr v14, v15
 
-    int-to-float v14, v3
+    int-to-float v15, v10
 
-    add-float/2addr v13, v14
+    add-float/2addr v14, v15
 
-    aput v13, v10, v11
+    aput v14, v11, v13
 
-    :goto_7
-    add-int/2addr v11, v8
+    :goto_8
+    add-int/2addr v13, v8
+
+    goto :goto_7
+
+    :cond_7
+    aget v1, v11, v5
+
+    aget v9, v11, v6
+
+    aget v10, v11, v2
+
+    aget v12, v11, v3
+
+    aget v13, v11, v16
+
+    aget v14, v11, v8
+
+    aget v15, v11, v7
+
+    aget v11, v11, v4
+
+    new-array v0, v0, [F
+
+    aput v1, v0, v16
+
+    aput v9, v0, v8
+
+    aput v10, v0, v7
+
+    aput v12, v0, v4
+
+    aput v13, v0, v5
+
+    aput v14, v0, v6
+
+    aput v15, v0, v2
+
+    aput v11, v0, v3
 
     goto :goto_6
 
-    :cond_7
-    aget v0, v10, v5
+    :cond_8
+    const/16 v16, 0x0
 
-    aget v3, v10, v6
+    iget v1, v12, Landroid/graphics/Rect;->left:I
 
-    aget v9, v10, v2
+    iget v10, v12, Landroid/graphics/Rect;->top:I
 
-    const/4 v11, 0x7
+    array-length v11, v9
 
-    aget v12, v10, v11
+    new-array v11, v11, [F
 
-    aget v11, v10, v1
+    move/from16 v13, v16
 
-    aget v13, v10, v8
+    :goto_9
+    array-length v14, v9
 
-    aget v14, v10, v7
+    if-ge v13, v14, :cond_a
 
-    aget v10, v10, v4
+    rem-int/lit8 v14, v13, 0x2
 
-    const/16 v15, 0x8
+    if-nez v14, :cond_9
 
-    new-array v15, v15, [F
+    add-int/lit8 v14, v13, 0x1
 
-    aput v0, v15, v1
+    aget v14, v9, v14
 
-    aput v3, v15, v8
+    int-to-float v15, v1
 
-    aput v9, v15, v7
+    add-float/2addr v14, v15
 
-    aput v12, v15, v4
-
-    aput v11, v15, v5
-
-    aput v13, v15, v6
-
-    aput v14, v15, v2
-
-    const/4 v0, 0x7
-
-    aput v10, v15, v0
-
-    move-object v3, v15
+    aput v14, v11, v13
 
     goto :goto_a
-
-    :cond_8
-    iget v0, v12, Landroid/graphics/Rect;->left:I
-
-    iget v3, v12, Landroid/graphics/Rect;->top:I
-
-    array-length v10, v9
-
-    new-array v10, v10, [F
-
-    move v11, v1
-
-    :goto_8
-    array-length v13, v9
-
-    if-ge v11, v13, :cond_a
-
-    rem-int/lit8 v13, v11, 0x2
-
-    if-nez v13, :cond_9
-
-    add-int/lit8 v13, v11, 0x1
-
-    aget v13, v9, v13
-
-    int-to-float v14, v0
-
-    add-float/2addr v13, v14
-
-    aput v13, v10, v11
-
-    goto :goto_9
 
     :cond_9
     invoke-virtual {v12}, Landroid/graphics/Rect;->height()I
 
-    move-result v13
+    move-result v14
 
-    int-to-float v13, v13
+    int-to-float v14, v14
 
-    add-int/lit8 v14, v11, -0x1
+    add-int/lit8 v15, v13, -0x1
 
-    aget v14, v9, v14
+    aget v15, v9, v15
 
-    sub-float/2addr v13, v14
+    sub-float/2addr v14, v15
 
-    int-to-float v14, v3
+    int-to-float v15, v10
 
-    add-float/2addr v13, v14
+    add-float/2addr v14, v15
 
-    aput v13, v10, v11
+    aput v14, v11, v13
 
-    :goto_9
-    add-int/2addr v11, v8
+    :goto_a
+    add-int/2addr v13, v8
 
-    goto :goto_8
+    goto :goto_9
 
     :cond_a
-    aget v0, v10, v7
+    aget v1, v11, v7
 
-    aget v3, v10, v4
+    aget v9, v11, v4
 
-    aget v9, v10, v5
+    aget v10, v11, v5
 
-    aget v11, v10, v6
+    aget v12, v11, v6
 
-    aget v12, v10, v2
+    aget v13, v11, v2
 
-    const/4 v13, 0x7
+    aget v14, v11, v3
 
-    aget v14, v10, v13
+    aget v15, v11, v16
 
-    aget v15, v10, v1
+    aget v11, v11, v8
 
-    aget v10, v10, v8
+    new-array v0, v0, [F
 
-    const/16 v13, 0x8
+    aput v1, v0, v16
 
-    new-array v13, v13, [F
+    aput v9, v0, v8
 
-    aput v0, v13, v1
+    aput v10, v0, v7
 
-    aput v3, v13, v8
+    aput v12, v0, v4
 
-    aput v9, v13, v7
+    aput v13, v0, v5
 
-    aput v11, v13, v4
+    aput v14, v0, v6
 
-    aput v12, v13, v5
+    aput v15, v0, v2
 
-    aput v14, v13, v6
+    aput v11, v0, v3
 
-    aput v15, v13, v2
-
-    const/4 v0, 0x7
-
-    aput v10, v13, v0
-
-    move-object v3, v13
+    goto/16 :goto_6
 
     :cond_b
-    :goto_a
-    invoke-static {v3}, LF2/a;->H([F)[Landroid/graphics/PointF;
+    :goto_b
+    invoke-static {v3}, LC/r2;->x([F)[Landroid/graphics/PointF;
 
     move-result-object v0
 
     return-object v0
-.end method
-
-.method public final getFragmentId()I
-    .locals 0
-
-    const p0, 0xffffff7
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    sget p0, LBa/e;->fragment_ocr:I
-
-    return p0
-.end method
-
-.method public final getLogTag()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    const-string p0, "FragmentOCR"
-
-    return-object p0
-.end method
-
-.method public final ib()V
-    .locals 2
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->i:Landroid/graphics/Path;
-
-    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->j:Landroid/graphics/Path;
-
-    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->k:Landroid/graphics/Matrix;
-
-    invoke-virtual {v0}, Landroid/graphics/Matrix;->reset()V
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->m:Landroid/graphics/PointF;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1, v1}, Landroid/graphics/PointF;->set(FF)V
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->o:Z
-
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    :cond_0
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LA/H;
-
-    const/16 v1, 0x16
-
-    invoke-direct {v0, v1}, LA/H;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -642,7 +704,7 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    sget v0, LBa/d;->region_view:I
+    sget v0, LDa/d;->region_view:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -652,17 +714,17 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
 
-    sget-object p1, LCa/b;->g:LCa/b;
+    sget-object p1, LEa/a;->g:LEa/a;
 
-    iget-object p1, p1, LCa/b;->c:Landroidx/lifecycle/MutableLiveData;
+    iget-object p1, p1, LEa/a;->c:Landroidx/lifecycle/MutableLiveData;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/LifecycleOwner;
 
     move-result-object v0
 
-    new-instance v1, LFa/a;
+    new-instance v1, LHa/a;
 
-    invoke-direct {v1, p0}, LFa/a;-><init>(Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;)V
+    invoke-direct {v1, p0}, LHa/a;-><init>(Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;)V
 
     invoke-virtual {p1, v0, v1}, Landroidx/lifecycle/LiveData;->observe(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Observer;)V
 
@@ -690,77 +752,12 @@
 
     check-cast p1, Landroid/app/Activity;
 
-    invoke-static {p1}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {p1}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result p1
 
     iput p1, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->f:I
 
-    return-void
-.end method
-
-.method public final jb()V
-    .locals 4
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
-
-    if-eqz v0, :cond_0
-
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
-
-    move-result-object v1
-
-    const-string v2, "previewBound"
-
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object v0, v0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->l:Landroid/graphics/Rect;
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "updatePreviewBound: previewBound="
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string v3, "OCRRegionView"
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p0
-
-    invoke-static {p0}, Ls0/e;->f(Landroid/app/Activity;)I
-
-    move-result p0
-
-    iput p0, v0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->n:I
-
-    const-string v0, "updateDisplayRotation: displayRotation="
-
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-array v0, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_0
     return-void
 .end method
 
@@ -775,7 +772,7 @@
 
     iput-wide v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->d:J
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->jb()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->Nb()V
 
     return-void
 .end method
@@ -793,11 +790,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStart()V
 
-    sget-object p0, Lga/a$c;->d:Lga/a$c;
+    sget-object p0, Lia/a$c;->d:Lia/a$c;
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0}, Lga/a$c;->b(Z)V
+    invoke-virtual {p0, v0}, Lia/a$c;->b(Z)V
 
     return-void
 .end method
@@ -807,7 +804,7 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->uh()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->vh()V
 
     return-void
 .end method
@@ -825,7 +822,7 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->provideAnimateElement(ILjava/util/List;I)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->uh()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->vh()V
 
     and-int/lit16 p1, p3, 0x100
 
@@ -849,7 +846,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {v0}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result v0
 
@@ -857,7 +854,7 @@
 
     const-string p1, "updateDisplayRotation: displayRotation="
 
-    invoke-static {v0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -880,69 +877,27 @@
 
     invoke-static {p1, p3, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->jb()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->Nb()V
 
     :cond_1
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, Lxb/b;
+    const-class v0, Lzb/b;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final uh()V
-    .locals 2
-
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->a:Landroid/os/Handler;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->ib()V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
-
-    sget-object p1, LS3/g$a;->a:LS3/g;
-
-    const-class v0, Lxb/b;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->uh()V
-
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LA/i3;
-
-    const/16 v0, 0xb
-
-    invoke-direct {p1, v0}, LA/i3;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
-.end method
-
-.method public final wb(Lcom/xiaomi/ocr/sdk_ocr/OCRData$Location;)V
+.method public final ub(Lcom/xiaomi/ocr/sdk_ocr/OCRData$Location;)V
     .locals 19
 
     move-object/from16 v0, p0
@@ -955,11 +910,11 @@
 
     if-eqz v3, :cond_16
 
-    sget-object v3, LCa/b;->g:LCa/b;
+    sget-object v3, LEa/a;->g:LEa/a;
 
-    iget-object v4, v3, LCa/b;->a:Lsb/a;
+    iget-object v4, v3, LEa/a;->a:Lub/a;
 
-    invoke-virtual {v4}, Lsb/a;->a()Z
+    invoke-virtual {v4}, Lub/a;->a()Z
 
     move-result v4
 
@@ -968,7 +923,7 @@
     goto/16 :goto_b
 
     :cond_0
-    invoke-virtual {v3}, LCa/b;->b()Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;
+    invoke-virtual {v3}, LEa/a;->b()Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;
 
     move-result-object v4
 
@@ -998,7 +953,7 @@
 
     if-eqz v11, :cond_1
 
-    invoke-virtual {v0, v4}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->bb(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;)[Landroid/graphics/PointF;
+    invoke-virtual {v0, v4}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->hb(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;)[Landroid/graphics/PointF;
 
     move-result-object v11
 
@@ -1006,7 +961,7 @@
 
     aget-object v13, v11, v2
 
-    invoke-static {v12, v13}, LF2/a;->o(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
+    invoke-static {v12, v13}, LC/r2;->h(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
 
     move-result v12
 
@@ -1016,11 +971,11 @@
 
     aget-object v11, v11, v14
 
-    invoke-static {v13, v11}, LF2/a;->o(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
+    invoke-static {v13, v11}, LC/r2;->h(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
 
     move-result v11
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v13
 
@@ -1061,13 +1016,15 @@
     goto :goto_0
 
     :cond_1
+    move v11, v2
+
     move-object v15, v3
 
     goto/16 :goto_3
 
     :cond_2
     :goto_0
-    invoke-virtual {v0, v4}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->bb(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;)[Landroid/graphics/PointF;
+    invoke-virtual {v0, v4}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->hb(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;)[Landroid/graphics/PointF;
 
     move-result-object v4
 
@@ -1075,7 +1032,7 @@
 
     aget-object v12, v4, v9
 
-    invoke-static {v11, v12}, LF2/a;->q(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
+    invoke-static {v11, v12}, LC/r2;->k(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
 
     move-result-object v11
 
@@ -1085,7 +1042,7 @@
 
     aget-object v4, v4, v9
 
-    invoke-static {v13, v4}, LF2/a;->q(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
+    invoke-static {v13, v4}, LC/r2;->k(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
 
     move-result-object v4
 
@@ -1103,6 +1060,8 @@
 
     sub-float/2addr v4, v11
 
+    move v11, v2
+
     move-object v15, v3
 
     float-to-double v2, v4
@@ -1119,13 +1078,13 @@
 
     neg-float v2, v2
 
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v3
 
@@ -1133,7 +1092,7 @@
 
     if-eqz v3, :cond_6
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v3
 
@@ -1228,72 +1187,76 @@
 
     iget-wide v12, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->d:J
 
-    const-wide/16 v5, 0x0
+    move v4, v11
 
-    cmp-long v12, v12, v5
+    move-wide/from16 v16, v12
 
-    if-eqz v12, :cond_9
+    const-wide/16 v11, 0x0
 
-    iget-object v12, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    cmp-long v13, v16, v11
 
-    new-instance v13, Ljava/lang/StringBuilder;
+    if-eqz v13, :cond_9
+
+    iget-object v13, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-instance v14, Ljava/lang/StringBuilder;
+
+    move/from16 v16, v4
 
     const-string v4, "onRegionDetected: first detect cost time "
 
-    invoke-direct {v13, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v14, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     move-result-wide v17
 
-    move-object v4, v15
+    iget-wide v5, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->d:J
 
-    iget-wide v14, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->d:J
+    sub-long v5, v17, v5
 
-    sub-long v14, v17, v14
+    const-string v4, "ms"
 
-    const-string v11, "ms"
+    invoke-static {v5, v6, v4, v14}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
-    invoke-static {v14, v15, v11, v13}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    move-result-object v4
 
-    move-result-object v11
+    new-array v5, v10, [Ljava/lang/Object;
 
-    new-array v13, v10, [Ljava/lang/Object;
+    invoke-static {v13, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v12, v11, v13}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iput-wide v5, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->d:J
+    iput-wide v11, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->d:J
 
     goto :goto_4
 
     :cond_9
-    move-object v4, v15
+    move/from16 v16, v4
 
     :goto_4
-    iget-object v5, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
+    iget-object v4, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
 
-    iget-boolean v5, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->o:Z
+    iget-boolean v4, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->o:Z
 
-    if-nez v5, :cond_a
+    if-nez v4, :cond_a
 
-    const-string v5, "ocr_detection"
+    const-string v4, "ocr_detection"
 
-    invoke-static {v5}, LGa/c;->a(Ljava/lang/String;)V
+    invoke-static {v4}, LIa/c;->a(Ljava/lang/String;)V
 
     :cond_a
-    iget-object v5, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->a:Landroid/os/Handler;
+    iget-object v4, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->a:Landroid/os/Handler;
 
-    iget-object v6, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LA/h0;
+    iget-object v5, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LB2/k;
 
-    invoke-virtual {v5, v6}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+    invoke-virtual {v4, v5}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    iget-object v5, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
+    iget-object v4, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;
 
     iget-object v1, v1, Lcom/xiaomi/ocr/sdk_ocr/OCRData$Location;->box:[F
 
-    iget-object v4, v4, LCa/b;->e:Landroid/util/Size;
+    iget-object v5, v15, LEa/a;->e:Landroid/util/Size;
 
-    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string v6, "regionPoints"
 
@@ -1301,7 +1264,7 @@
 
     const-string v6, "frameSize"
 
-    invoke-static {v4, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-static {v1}, Ljava/util/Arrays;->toString([F)Ljava/lang/String;
 
@@ -1317,7 +1280,7 @@
 
     invoke-direct {v11, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v11, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string v12, ", points="
 
@@ -1335,7 +1298,7 @@
 
     invoke-static {v12, v6, v11}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v6, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->l:Landroid/graphics/Rect;
+    iget-object v6, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->l:Landroid/graphics/Rect;
 
     invoke-virtual {v6}, Landroid/graphics/Rect;->width()I
 
@@ -1359,163 +1322,161 @@
 
     move-result v14
 
-    invoke-virtual {v4}, Landroid/util/Size;->getWidth()I
+    invoke-virtual {v5}, Landroid/util/Size;->getWidth()I
 
     move-result v15
 
-    invoke-virtual {v4}, Landroid/util/Size;->getHeight()I
+    move/from16 v18, v9
 
-    move-result v8
+    invoke-virtual {v5}, Landroid/util/Size;->getHeight()I
 
-    invoke-static {v15, v8}, Ljava/lang/Math;->min(II)I
+    move-result v9
 
-    move-result v8
+    invoke-static {v15, v9}, Ljava/lang/Math;->min(II)I
 
-    int-to-float v8, v8
+    move-result v9
 
-    div-float/2addr v14, v8
+    int-to-float v9, v9
+
+    div-float/2addr v14, v9
 
     invoke-static {v11, v13}, Ljava/lang/Math;->max(FF)F
 
-    move-result v8
+    move-result v9
 
-    invoke-virtual {v4}, Landroid/util/Size;->getWidth()I
+    invoke-virtual {v5}, Landroid/util/Size;->getWidth()I
 
     move-result v11
 
-    invoke-virtual {v4}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {v5}, Landroid/util/Size;->getHeight()I
 
-    move-result v4
+    move-result v5
 
-    invoke-static {v11, v4}, Ljava/lang/Math;->max(II)I
+    invoke-static {v11, v5}, Ljava/lang/Math;->max(II)I
 
-    move-result v4
+    move-result v5
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    div-float/2addr v8, v4
+    div-float/2addr v9, v5
 
-    invoke-static {v14, v8}, Ljava/lang/Math;->max(FF)F
+    invoke-static {v14, v9}, Ljava/lang/Math;->max(FF)F
 
-    move-result v4
+    move-result v5
 
-    const-string v8, "updateRegion: previewScaleRatio="
+    const-string v9, "updateRegion: previewScaleRatio="
 
-    invoke-static {v8, v4}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v9, v5}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v9
 
     new-array v11, v10, [Ljava/lang/Object;
 
-    invoke-static {v12, v8, v11}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v12, v9, v11}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v8, Ljava/util/ArrayList;
+    new-instance v9, Ljava/util/ArrayList;
 
     array-length v11, v1
 
-    invoke-direct {v8, v11}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v9, v11}, Ljava/util/ArrayList;-><init>(I)V
 
-    array-length v13, v1
+    array-length v11, v1
 
-    move v11, v10
+    move v13, v10
 
     :goto_5
-    if-ge v11, v13, :cond_b
+    if-ge v13, v11, :cond_b
 
-    aget v14, v1, v11
+    aget v14, v1, v13
 
-    mul-float/2addr v14, v4
+    mul-float/2addr v14, v5
 
     invoke-static {v14}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object v14
 
-    invoke-virtual {v8, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v9, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    const/4 v14, 0x1
-
-    add-int/lit8 v15, v11, 0x1
-
-    move v11, v15
+    add-int/lit8 v13, v13, 0x1
 
     goto :goto_5
 
     :cond_b
-    invoke-static {v8}, Llf/t;->l0(Ljava/util/Collection;)[F
+    invoke-static {v9}, Lof/u;->n0(Ljava/util/Collection;)[F
 
     move-result-object v1
 
-    array-length v4, v1
+    array-length v5, v1
 
-    invoke-static {v1, v4}, Ljava/util/Arrays;->copyOf([FI)[F
+    invoke-static {v1, v5}, Ljava/util/Arrays;->copyOf([FI)[F
 
     move-result-object v1
 
-    invoke-static {v1}, LF2/a;->H([F)[Landroid/graphics/PointF;
+    invoke-static {v1}, LC/r2;->x([F)[Landroid/graphics/PointF;
 
     move-result-object v1
 
     goto :goto_6
 
     :cond_c
-    array-length v4, v1
+    move/from16 v18, v9
 
-    invoke-static {v1, v4}, Ljava/util/Arrays;->copyOf([FI)[F
+    array-length v5, v1
+
+    invoke-static {v1, v5}, Ljava/util/Arrays;->copyOf([FI)[F
 
     move-result-object v1
 
-    invoke-static {v1}, LF2/a;->H([F)[Landroid/graphics/PointF;
+    invoke-static {v1}, LC/r2;->x([F)[Landroid/graphics/PointF;
 
     move-result-object v1
 
     :goto_6
-    aget-object v4, v1, v10
+    aget-object v5, v1, v10
 
-    const/4 v8, 0x1
+    aget-object v9, v1, v16
 
-    aget-object v11, v1, v8
+    invoke-static {v5, v9}, LC/r2;->h(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
 
-    invoke-static {v4, v11}, LF2/a;->o(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
+    move-result v5
 
-    move-result v4
+    aget-object v9, v1, v16
 
-    aget-object v13, v1, v8
+    aget-object v11, v1, v18
 
-    aget-object v8, v1, v9
+    invoke-static {v9, v11}, LC/r2;->h(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
 
-    invoke-static {v13, v8}, LF2/a;->o(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
+    move-result v9
 
-    move-result v8
+    aget-object v11, v1, v10
 
-    aget-object v13, v1, v10
+    aget-object v13, v1, v18
 
-    aget-object v14, v1, v9
-
-    invoke-static {v13, v14}, LF2/a;->q(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
-
-    move-result-object v13
-
-    iget-object v14, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->m:Landroid/graphics/PointF;
-
-    invoke-static {v14, v13}, LF2/a;->o(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
-
-    move-result v15
-
-    const-string v11, "updateRegion: centerOffset="
-
-    invoke-static {v11, v15}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v11, v13}, LC/r2;->k(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
 
     move-result-object v11
 
-    new-array v7, v10, [Ljava/lang/Object;
+    iget-object v13, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->m:Landroid/graphics/PointF;
 
-    invoke-static {v12, v11, v7}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v13, v11}, LC/r2;->h(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
 
-    const/high16 v7, 0x41200000    # 10.0f
+    move-result v14
 
-    cmpg-float v7, v15, v7
+    const-string v15, "updateRegion: centerOffset="
 
-    if-gez v7, :cond_d
+    invoke-static {v15, v14}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
+
+    move-result-object v15
+
+    new-array v8, v10, [Ljava/lang/Object;
+
+    invoke-static {v12, v15, v8}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const/high16 v8, 0x41200000    # 10.0f
+
+    cmpg-float v8, v14, v8
+
+    if-gez v8, :cond_d
 
     const-string v1, "updateRegion: tiny change, ignored"
 
@@ -1526,263 +1487,253 @@
     goto/16 :goto_a
 
     :cond_d
-    invoke-virtual {v14, v13}, Landroid/graphics/PointF;->set(Landroid/graphics/PointF;)V
+    invoke-virtual {v13, v11}, Landroid/graphics/PointF;->set(Landroid/graphics/PointF;)V
 
-    const/4 v7, 0x1
+    aget-object v8, v1, v16
 
-    aget-object v13, v1, v7
+    aget-object v1, v1, v18
 
-    aget-object v1, v1, v9
-
-    invoke-static {v13, v1}, LF2/a;->q(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
+    invoke-static {v8, v1}, LC/r2;->k(Landroid/graphics/PointF;Landroid/graphics/PointF;)Landroid/graphics/PointF;
 
     move-result-object v1
 
-    iget v7, v1, Landroid/graphics/PointF;->y:F
+    iget v8, v1, Landroid/graphics/PointF;->y:F
 
-    iget v9, v14, Landroid/graphics/PointF;->y:F
+    iget v11, v13, Landroid/graphics/PointF;->y:F
 
-    sub-float/2addr v7, v9
+    sub-float/2addr v8, v11
 
-    move-object/from16 p1, v12
-
-    float-to-double v11, v7
+    float-to-double v14, v8
 
     iget v1, v1, Landroid/graphics/PointF;->x:F
 
-    iget v7, v14, Landroid/graphics/PointF;->x:F
+    iget v8, v13, Landroid/graphics/PointF;->x:F
 
-    sub-float/2addr v1, v7
+    sub-float/2addr v1, v8
 
-    float-to-double v0, v1
+    float-to-double v10, v1
 
-    invoke-static {v11, v12, v0, v1}, Ljava/lang/Math;->atan2(DD)D
+    invoke-static {v14, v15, v10, v11}, Ljava/lang/Math;->atan2(DD)D
 
-    move-result-wide v0
+    move-result-wide v10
 
-    double-to-float v0, v0
+    double-to-float v1, v10
 
-    const/16 v1, 0xb4
+    int-to-float v10, v7
 
-    int-to-float v7, v1
+    mul-float/2addr v1, v10
 
-    mul-float/2addr v0, v7
+    float-to-double v10, v1
 
-    float-to-double v0, v0
+    const-wide v14, 0x400921fb54442d18L    # Math.PI
 
-    const-wide v11, 0x400921fb54442d18L    # Math.PI
+    div-double/2addr v10, v14
 
-    div-double/2addr v0, v11
+    double-to-float v1, v10
 
-    double-to-float v0, v0
+    iget-object v10, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->k:Landroid/graphics/Matrix;
 
-    iget-object v1, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->k:Landroid/graphics/Matrix;
+    invoke-virtual {v10}, Landroid/graphics/Matrix;->reset()V
 
-    invoke-virtual {v1}, Landroid/graphics/Matrix;->reset()V
+    neg-float v11, v5
 
-    neg-float v7, v4
+    const/high16 v14, 0x40000000    # 2.0f
 
-    const/high16 v9, 0x40000000    # 2.0f
+    div-float/2addr v11, v14
 
-    div-float/2addr v7, v9
+    neg-float v15, v9
 
-    neg-float v11, v8
+    div-float/2addr v15, v14
 
-    div-float/2addr v11, v9
+    invoke-virtual {v10, v11, v15}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
-    invoke-virtual {v1, v7, v11}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    invoke-virtual {v10, v1}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    invoke-virtual {v1, v0}, Landroid/graphics/Matrix;->postRotate(F)Z
+    iget v1, v13, Landroid/graphics/PointF;->x:F
 
-    iget v0, v14, Landroid/graphics/PointF;->x:F
+    iget v11, v13, Landroid/graphics/PointF;->y:F
 
-    iget v7, v14, Landroid/graphics/PointF;->y:F
+    invoke-virtual {v10, v1, v11}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
-    invoke-virtual {v1, v0, v7}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    iget v1, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->n:I
 
-    iget v0, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->n:I
+    int-to-float v1, v1
 
-    int-to-float v0, v0
+    neg-float v1, v1
 
-    neg-float v0, v0
+    invoke-virtual {v10, v1}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    invoke-virtual {v1, v0}, Landroid/graphics/Matrix;->postRotate(F)Z
+    iget v1, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->n:I
 
-    iget v0, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->n:I
+    if-eqz v1, :cond_11
 
-    if-eqz v0, :cond_11
+    const/16 v11, 0x5a
 
-    const/16 v7, 0x5a
+    if-eq v1, v11, :cond_10
 
-    if-eq v0, v7, :cond_10
-
-    const/16 v7, 0xb4
-
-    if-eq v0, v7, :cond_f
+    if-eq v1, v7, :cond_f
 
     const/16 v7, 0x10e
 
-    if-eq v0, v7, :cond_e
+    if-eq v1, v7, :cond_e
 
     goto :goto_7
 
     :cond_e
-    iget v0, v6, Landroid/graphics/Rect;->right:I
+    iget v1, v6, Landroid/graphics/Rect;->right:I
 
-    int-to-float v0, v0
+    int-to-float v1, v1
 
     iget v6, v6, Landroid/graphics/Rect;->top:I
 
     int-to-float v6, v6
 
-    invoke-virtual {v1, v0, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    invoke-virtual {v10, v1, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
     goto :goto_7
 
     :cond_f
-    iget v0, v6, Landroid/graphics/Rect;->right:I
+    iget v1, v6, Landroid/graphics/Rect;->right:I
 
-    int-to-float v0, v0
+    int-to-float v1, v1
 
     iget v6, v6, Landroid/graphics/Rect;->bottom:I
 
     int-to-float v6, v6
 
-    invoke-virtual {v1, v0, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    invoke-virtual {v10, v1, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
     goto :goto_7
 
     :cond_10
-    iget v0, v6, Landroid/graphics/Rect;->left:I
+    iget v1, v6, Landroid/graphics/Rect;->left:I
 
-    int-to-float v0, v0
+    int-to-float v1, v1
 
     iget v6, v6, Landroid/graphics/Rect;->bottom:I
 
     int-to-float v6, v6
 
-    invoke-virtual {v1, v0, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    invoke-virtual {v10, v1, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
     goto :goto_7
 
     :cond_11
-    iget v0, v6, Landroid/graphics/Rect;->left:I
+    iget v1, v6, Landroid/graphics/Rect;->left:I
 
-    int-to-float v0, v0
+    int-to-float v1, v1
 
     iget v6, v6, Landroid/graphics/Rect;->top:I
 
     int-to-float v6, v6
 
-    invoke-virtual {v1, v0, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    invoke-virtual {v10, v1, v6}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
     :goto_7
-    iget v0, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->f:F
+    iget v1, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->f:F
 
-    cmpg-float v1, v4, v0
+    cmpg-float v6, v5, v1
 
-    if-ltz v1, :cond_13
+    if-ltz v6, :cond_13
 
-    cmpg-float v1, v8, v0
+    cmpg-float v6, v9, v1
 
-    if-gez v1, :cond_12
+    if-gez v6, :cond_12
 
     goto :goto_8
 
     :cond_12
-    const/high16 v0, 0x3f800000    # 1.0f
+    const/high16 v1, 0x3f800000    # 1.0f
 
     goto :goto_9
 
     :cond_13
     :goto_8
-    invoke-static {v4, v8}, Ljava/lang/Math;->min(FF)F
+    invoke-static {v5, v9}, Ljava/lang/Math;->min(FF)F
 
-    move-result v1
+    move-result v6
 
-    div-float v0, v1, v0
+    div-float v1, v6, v1
 
     :goto_9
-    const-string v1, "setupDrawingPath: scaleRatio="
+    const-string v6, "setupDrawingPath: scaleRatio="
 
-    invoke-static {v1, v0}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v6, v1}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
+
+    move-result-object v6
+
+    const/4 v8, 0x0
+
+    new-array v7, v8, [Ljava/lang/Object;
+
+    invoke-static {v12, v6, v7}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v6, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->g:Landroid/graphics/Paint;
+
+    iget v7, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->a:F
+
+    mul-float/2addr v7, v1
+
+    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+
+    iget-object v6, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->h:Landroid/graphics/Paint;
+
+    iget v7, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->b:F
+
+    mul-float/2addr v7, v1
+
+    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+
+    new-instance v6, Landroid/graphics/RectF;
+
+    const/4 v7, 0x0
+
+    invoke-direct {v6, v7, v7, v5, v9}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    iget-object v5, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->i:Landroid/graphics/Path;
+
+    iget v8, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->c:F
+
+    mul-float/2addr v8, v1
+
+    iget v9, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->e:F
+
+    mul-float/2addr v9, v1
+
+    const/high16 v10, 0x3f000000    # 0.5f
+
+    invoke-static {v5, v6, v8, v9, v10}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->a(Landroid/graphics/Path;Landroid/graphics/RectF;FFF)V
+
+    iget-object v5, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->j:Landroid/graphics/Path;
+
+    iget v8, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->d:F
+
+    mul-float/2addr v8, v1
+
+    invoke-static {v5, v6, v8, v9, v7}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->a(Landroid/graphics/Path;Landroid/graphics/RectF;FFF)V
+
+    move/from16 v11, v16
+
+    iput-boolean v11, v4, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->o:Z
+
+    invoke-virtual {v4}, Landroid/view/View;->invalidate()V
+
+    :goto_a
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-array v6, v10, [Ljava/lang/Object;
+    new-instance v4, LA2/q;
 
-    move-object/from16 v7, p1
+    const/16 v5, 0x14
 
-    invoke-static {v7, v1, v6}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-direct {v4, v5}, LA2/q;-><init>(I)V
 
-    iget-object v1, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->g:Landroid/graphics/Paint;
-
-    iget v6, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->a:F
-
-    mul-float/2addr v6, v0
-
-    invoke-virtual {v1, v6}, Landroid/graphics/Paint;->setStrokeWidth(F)V
-
-    iget-object v1, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->h:Landroid/graphics/Paint;
-
-    iget v6, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->b:F
-
-    mul-float/2addr v6, v0
-
-    invoke-virtual {v1, v6}, Landroid/graphics/Paint;->setStrokeWidth(F)V
-
-    new-instance v1, Landroid/graphics/RectF;
-
-    const/4 v6, 0x0
-
-    invoke-direct {v1, v6, v6, v4, v8}, Landroid/graphics/RectF;-><init>(FFFF)V
-
-    iget-object v4, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->i:Landroid/graphics/Path;
-
-    iget v7, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->c:F
-
-    mul-float/2addr v7, v0
-
-    iget v8, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->e:F
-
-    mul-float/2addr v8, v0
-
-    const/high16 v9, 0x3f000000    # 0.5f
-
-    invoke-static {v4, v1, v7, v8, v9}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->a(Landroid/graphics/Path;Landroid/graphics/RectF;FFF)V
-
-    iget-object v4, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->j:Landroid/graphics/Path;
-
-    iget v7, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->d:F
-
-    mul-float/2addr v7, v0
-
-    invoke-static {v4, v1, v7, v8, v6}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->a(Landroid/graphics/Path;Landroid/graphics/RectF;FFF)V
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, v5, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRRegionView;->o:Z
-
-    invoke-virtual {v5}, Landroid/view/View;->invalidate()V
-
-    :goto_a
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LA/I;
-
-    const/16 v4, 0x13
-
-    invoke-direct {v1, v4}, LA/I;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    move-object/from16 v0, p0
+    invoke-virtual {v1, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     iput-wide v2, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->e:J
 
-    goto :goto_b
+    return-void
 
     :cond_14
     iget-wide v4, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->e:J
@@ -1795,14 +1746,14 @@
 
     if-lez v1, :cond_15
 
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->ib()V
+    invoke-virtual {v0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->Jb()V
 
-    goto :goto_b
+    return-void
 
     :cond_15
     iget-object v1, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->a:Landroid/os/Handler;
 
-    iget-object v4, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LA/h0;
+    iget-object v4, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LB2/k;
 
     invoke-virtual {v1, v4}, Landroid/os/Handler;->hasCallbacks(Ljava/lang/Runnable;)Z
 
@@ -1812,7 +1763,7 @@
 
     iget-object v1, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->a:Landroid/os/Handler;
 
-    iget-object v0, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LA/h0;
+    iget-object v0, v0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->c:LB2/k;
 
     sub-long/2addr v6, v2
 
@@ -1820,5 +1771,47 @@
 
     :cond_16
     :goto_b
+    return-void
+.end method
+
+.method public final unRegister(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
+
+    sget-object p1, LU3/g$a;->a:LU3/g;
+
+    const-class v0, Lzb/b;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->vh()V
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LA3/b;
+
+    const/16 v0, 0x16
+
+    invoke-direct {p1, v0}, LA3/b;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final vh()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->a:Landroid/os/Handler;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCR;->Jb()V
+
     return-void
 .end method

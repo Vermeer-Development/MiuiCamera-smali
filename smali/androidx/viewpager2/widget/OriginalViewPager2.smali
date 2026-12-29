@@ -605,7 +605,7 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/viewpager2/widget/OriginalViewPager2;->getAdapter()Landroidx/recyclerview/widget/RecyclerView$Adapter;
@@ -614,6 +614,7 @@
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -621,7 +622,7 @@
 
     if-eqz v2, :cond_3
 
-    instance-of v3, v0, Lyh/a;
+    instance-of v3, v0, LCh/a;
 
     const/4 v4, 0x0
 
@@ -629,17 +630,17 @@
 
     iput-object v4, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mPendingAdapterState:Landroid/os/Parcelable;
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
-    check-cast v0, Lyh/a;
+    check-cast v0, LCh/a;
 
-    invoke-interface {v0, v2}, Lyh/a;->restoreState(Landroid/os/Parcelable;)V
+    invoke-interface {v0, v2}, LCh/a;->restoreState(Landroid/os/Parcelable;)V
 
     throw v4
 
     :cond_3
-    :goto_0
+    :goto_1
     iget v2, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mPendingCurrentItem:I
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
@@ -674,14 +675,14 @@
 .end method
 
 .method private setOrientation(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 8
+    .locals 7
 
     .line 1
-    sget-object v2, Lkj/a;->ViewPager2:[I
+    sget-object v2, Loj/a;->ViewPager2:[I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
-    move-result-object v7
+    move-result-object v4
 
     const/4 v5, 0x0
 
@@ -693,36 +694,36 @@
 
     move-object v3, p2
 
-    move-object v4, v7
-
     .line 2
     invoke-virtual/range {v0 .. v6}, Landroid/view/View;->saveAttributeDataForStyleable(Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 3
     :try_start_0
-    sget p1, Lkj/a;->ViewPager2_android_orientation:I
+    sget p0, Loj/a;->ViewPager2_android_orientation:I
 
-    const/4 p2, 0x0
+    const/4 p1, 0x0
 
     .line 4
-    invoke-virtual {v7, p1, p2}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {v4, p0, p1}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    move-result p1
+    move-result p0
 
     .line 5
-    invoke-virtual {p0, p1}, Landroidx/viewpager2/widget/OriginalViewPager2;->setOrientation(I)V
+    invoke-virtual {v0, p0}, Landroidx/viewpager2/widget/OriginalViewPager2;->setOrientation(I)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 6
-    invoke-virtual {v7}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v4}, Landroid/content/res/TypedArray;->recycle()V
 
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    invoke-virtual {v7}, Landroid/content/res/TypedArray;->recycle()V
+    move-object p0, v0
+
+    invoke-virtual {v4}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 7
     throw p0
@@ -784,12 +785,12 @@
     return-void
 .end method
 
-.method public addSpringStateListener(LZi/a;)V
+.method public addSpringStateListener(Ldj/a;)V
     .locals 0
 
     iget-object p0, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->addSpringStateListener(LZi/a;)V
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->addSpringStateListener(Ldj/a;)V
 
     return-void
 .end method
@@ -1043,7 +1044,7 @@
     :goto_0
     sub-int/2addr p0, v0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->getHeight()I
@@ -1061,9 +1062,6 @@
     move-result v0
 
     goto :goto_0
-
-    :goto_1
-    return p0
 .end method
 
 .method public getScrollState()I
@@ -1137,13 +1135,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public isUserInputEnabled()Z
@@ -1446,7 +1443,7 @@
 
     iput-object v0, v1, Landroidx/viewpager2/widget/OriginalViewPager2$SavedState;->mAdapterState:Landroid/os/Parcelable;
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
     iget-object p0, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
@@ -1455,17 +1452,16 @@
 
     move-result-object p0
 
-    instance-of v0, p0, Lyh/a;
+    instance-of v0, p0, LCh/a;
 
     if-nez v0, :cond_2
 
-    :goto_0
     return-object v1
 
     :cond_2
-    check-cast p0, Lyh/a;
+    check-cast p0, LCh/a;
 
-    invoke-interface {p0}, Lyh/a;->saveState()Landroid/os/Parcelable;
+    invoke-interface {p0}, LCh/a;->saveState()Landroid/os/Parcelable;
 
     const/4 p0, 0x0
 
@@ -1564,12 +1560,12 @@
     return-void
 .end method
 
-.method public removeSpringStateListener(LZi/a;)V
+.method public removeSpringStateListener(Ldj/a;)V
     .locals 0
 
     iget-object p0, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->removeSpringStateListener(LZi/a;)V
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->removeSpringStateListener(Ldj/a;)V
 
     return-void
 .end method
@@ -1707,13 +1703,13 @@
 
     const/4 v1, 0x0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     iget p2, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mPendingCurrentItem:I
 
     const/4 p3, -0x1
 
-    if-eq p2, p3, :cond_0
+    if-eq p2, p3, :cond_4
 
     invoke-static {p1, v1}, Ljava/lang/Math;->max(II)I
 
@@ -1721,19 +1717,18 @@
 
     iput p1, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mPendingCurrentItem:I
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
 
     move-result v2
 
-    if-gtz v2, :cond_2
+    if-gtz v2, :cond_1
 
-    return-void
+    goto :goto_0
 
-    :cond_2
+    :cond_1
     invoke-static {p1, v1}, Ljava/lang/Math;->max(II)I
 
     move-result p1
@@ -1748,11 +1743,11 @@
 
     move-result p1
 
-    if-eqz p3, :cond_3
+    if-eqz p3, :cond_2
 
     iget p3, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mCurrentItem:I
 
-    if-ne p1, p3, :cond_3
+    if-ne p1, p3, :cond_2
 
     iget-object p0, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
 
@@ -1760,10 +1755,10 @@
 
     return-void
 
-    :cond_3
+    :cond_2
     iget p3, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mCurrentItem:I
 
-    if-ne p1, p3, :cond_4
+    if-ne p1, p3, :cond_3
 
     iget-object p3, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mScrollEventAdapter:Landroidx/viewpager2/widget/OriginalScrollEventAdapter;
 
@@ -1771,17 +1766,19 @@
 
     move-result p3
 
-    if-eqz p3, :cond_4
+    if-eqz p3, :cond_3
 
-    return-void
+    goto :goto_0
 
-    :cond_4
+    :cond_3
     iget p3, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mCurrentItem:I
 
     if-ne p1, p3, :cond_5
 
     if-eqz p2, :cond_5
 
+    :cond_4
+    :goto_0
     return-void
 
     :cond_5
@@ -1843,12 +1840,12 @@
 
     add-int/lit8 p2, p1, -0x3
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_8
     add-int/lit8 p2, p1, 0x3
 
-    :goto_0
+    :goto_1
     invoke-virtual {v2, p2}, Landroidx/recyclerview/widget/RecyclerView;->scrollToPosition(I)V
 
     iget-object p0, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
@@ -1859,14 +1856,13 @@
 
     invoke-virtual {p0, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_9
     iget-object p0, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->smoothScrollToPosition(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -2042,7 +2038,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v1, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mPagerSnapHelper:Landroidx/recyclerview/widget/PagerSnapHelper;
@@ -2059,20 +2055,26 @@
 
     const/4 v2, 0x1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     aget v3, v0, v2
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_1
+
+    goto :goto_1
 
     :cond_1
+    :goto_0
+    return-void
+
+    :cond_2
+    :goto_1
     iget-object p0, p0, Landroidx/viewpager2/widget/OriginalViewPager2;->mRecyclerView:Lmiuix/recyclerview/widget/RecyclerView;
 
     aget v0, v0, v2
 
     invoke-virtual {p0, v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->smoothScrollBy(II)V
 
-    :cond_2
     return-void
 .end method
 

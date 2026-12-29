@@ -24,7 +24,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 3
 
-    sget v0, LJi/t;->preferenceCategoryCheckableStyle:I
+    sget v0, LNi/t;->preferenceCategoryCheckableStyle:I
 
     const/4 v1, 0x0
 
@@ -36,13 +36,13 @@
 
     iput-object v2, p0, Lmiuix/preference/RadioSetPreferenceCategory;->b:Lmiuix/preference/RadioSetPreferenceCategory$a;
 
-    sget-object v2, LJi/B;->RadioSetPreferenceCategory:[I
+    sget-object v2, LNi/B;->RadioSetPreferenceCategory:[I
 
     invoke-virtual {p1, p2, v2, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LJi/B;->RadioSetPreferenceCategory_primaryKey:I
+    sget p2, LNi/B;->RadioSetPreferenceCategory_primaryKey:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -82,7 +82,7 @@
 
     iput-object v1, p0, Lmiuix/preference/RadioSetPreferenceCategory;->f:Lmiuix/preference/RadioButtonPreference;
 
-    iput-object v0, v1, Lmiuix/preference/RadioButtonPreference;->i:LJi/f;
+    iput-object v0, v1, Lmiuix/preference/RadioButtonPreference;->i:LNi/f;
 
     goto :goto_1
 
@@ -135,7 +135,7 @@
 
     iput-object v1, p0, Lmiuix/preference/RadioSetPreferenceCategory;->f:Lmiuix/preference/RadioButtonPreference;
 
-    iput-object v0, v1, Lmiuix/preference/RadioButtonPreference;->i:LJi/f;
+    iput-object v0, v1, Lmiuix/preference/RadioButtonPreference;->i:LNi/f;
 
     goto :goto_1
 

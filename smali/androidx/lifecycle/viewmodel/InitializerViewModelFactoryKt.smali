@@ -11,16 +11,16 @@
     d2 = {
         "Lkotlin/Function1;",
         "Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;",
-        "Lkf/A;",
+        "Lnf/x;",
         "builder",
         "Landroidx/lifecycle/ViewModelProvider$Factory;",
         "viewModelFactory",
-        "(Lzf/l;)Landroidx/lifecycle/ViewModelProvider$Factory;",
+        "(LCf/l;)Landroidx/lifecycle/ViewModelProvider$Factory;",
         "Landroidx/lifecycle/ViewModel;",
         "VM",
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         "initializer",
-        "(Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;Lzf/l;)V",
+        "(Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;LCf/l;)V",
         "lifecycle-viewmodel_release"
     }
     k = 0x2
@@ -34,7 +34,7 @@
 
 
 # direct methods
-.method public static final initializer(Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;Lzf/l;)V
+.method public static final initializer(Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -42,7 +42,7 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             "+TVM;>;)V"
@@ -64,15 +64,15 @@
     throw p0
 .end method
 
-.method public static final viewModelFactory(Lzf/l;)Landroidx/lifecycle/ViewModelProvider$Factory;
+.method public static final viewModelFactory(LCf/l;)Landroidx/lifecycle/ViewModelProvider$Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroidx/lifecycle/ViewModelProvider$Factory;"
         }
@@ -86,7 +86,7 @@
 
     invoke-direct {v0}, Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;-><init>()V
 
-    invoke-interface {p0, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {v0}, Landroidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder;->build()Landroidx/lifecycle/ViewModelProvider$Factory;
 

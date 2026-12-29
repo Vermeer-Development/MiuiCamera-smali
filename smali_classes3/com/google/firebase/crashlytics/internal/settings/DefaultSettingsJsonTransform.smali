@@ -44,7 +44,7 @@
 
     add-long v1, v0, v5
 
-    new-instance p0, Lcom/google/firebase/crashlytics/internal/settings/Settings;
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/settings/Settings;
 
     const/4 v5, 0x0
 
@@ -56,11 +56,9 @@
 
     const/16 v11, 0x3c
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v11}, Lcom/google/firebase/crashlytics/internal/settings/Settings;-><init>(JLcom/google/firebase/crashlytics/internal/settings/Settings$SessionData;Lcom/google/firebase/crashlytics/internal/settings/Settings$FeatureFlagData;IIDDI)V
 
-    return-object p0
+    return-object v0
 .end method
 
 

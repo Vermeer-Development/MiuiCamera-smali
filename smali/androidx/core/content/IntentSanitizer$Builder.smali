@@ -130,7 +130,7 @@
 
 # direct methods
 .method public constructor <init>()V
-    .locals 2
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -154,9 +154,7 @@
 
     new-instance v0, Landroidx/core/content/p;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Landroidx/core/content/p;-><init>(I)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     iput-object v0, p0, Landroidx/core/content/IntentSanitizer$Builder;->mAllowedCategories:Landroidx/core/util/Predicate;
 
@@ -190,9 +188,7 @@
 
     new-instance v0, Landroidx/core/content/t;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Landroidx/core/content/t;-><init>(I)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     iput-object v0, p0, Landroidx/core/content/IntentSanitizer$Builder;->mAllowedClipData:Landroidx/core/util/Predicate;
 
@@ -398,12 +394,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -852,7 +847,7 @@
 .end method
 
 .method public allowComponent(Landroid/content/ComponentName;)Landroidx/core/content/IntentSanitizer$Builder;
-    .locals 1
+    .locals 2
     .param p1    # Landroid/content/ComponentName;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -874,7 +869,9 @@
 
     new-instance v0, Landroidx/core/content/h;
 
-    invoke-direct {v0, p1}, Landroidx/core/content/h;-><init>(Landroid/content/ComponentName;)V
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, v1}, Landroidx/core/content/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroidx/core/content/IntentSanitizer$Builder;->allowComponent(Landroidx/core/util/Predicate;)Landroidx/core/content/IntentSanitizer$Builder;
 
@@ -995,7 +992,7 @@
 .end method
 
 .method public allowDataWithAuthority(Ljava/lang/String;)Landroidx/core/content/IntentSanitizer$Builder;
-    .locals 1
+    .locals 2
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1013,7 +1010,9 @@
 
     new-instance v0, Landroidx/core/content/f;
 
-    invoke-direct {v0, p1}, Landroidx/core/content/f;-><init>(Ljava/lang/String;)V
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, v1}, Landroidx/core/content/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroidx/core/content/IntentSanitizer$Builder;->allowData(Landroidx/core/util/Predicate;)Landroidx/core/content/IntentSanitizer$Builder;
 
@@ -1087,7 +1086,7 @@
 .end method
 
 .method public allowExtra(Ljava/lang/String;Ljava/lang/Class;)Landroidx/core/content/IntentSanitizer$Builder;
-    .locals 2
+    .locals 1
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1118,9 +1117,7 @@
     .line 1
     new-instance v0, Landroidx/core/content/u;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Landroidx/core/content/u;-><init>(I)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {p0, p1, p2, v0}, Landroidx/core/content/IntentSanitizer$Builder;->allowExtra(Ljava/lang/String;Ljava/lang/Class;Landroidx/core/util/Predicate;)Landroidx/core/content/IntentSanitizer$Builder;
 
@@ -1213,7 +1210,7 @@
     .end annotation
 
     .line 2
-    const-string v0, "output"
+    const-string/jumbo v0, "output"
 
     const-class v1, Landroid/net/Uri;
 
@@ -1242,7 +1239,7 @@
 
     invoke-direct {v0, p1}, Landroidx/core/content/c;-><init>(Ljava/lang/String;)V
 
-    const-string p1, "output"
+    const-string/jumbo p1, "output"
 
     const-class v1, Landroid/net/Uri;
 

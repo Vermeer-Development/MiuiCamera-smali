@@ -110,7 +110,7 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -121,7 +121,6 @@
 
     invoke-static {p1, p2, p0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -165,12 +164,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -233,13 +231,19 @@
 
     iget v2, p0, Lcom/google/android/exoplayer2/StreamVolumeManager;->volume:I
 
-    if-ne v2, v0, :cond_0
+    if-ne v2, v0, :cond_1
 
     iget-boolean v2, p0, Lcom/google/android/exoplayer2/StreamVolumeManager;->muted:Z
 
-    if-eq v2, v1, :cond_1
+    if-eq v2, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput v0, p0, Lcom/google/android/exoplayer2/StreamVolumeManager;->volume:I
 
     iput-boolean v1, p0, Lcom/google/android/exoplayer2/StreamVolumeManager;->muted:Z
@@ -248,7 +252,6 @@
 
     invoke-interface {p0, v0, v1}, Lcom/google/android/exoplayer2/StreamVolumeManager$Listener;->onStreamVolumeChanged(IZ)V
 
-    :cond_1
     return-void
 .end method
 
@@ -314,12 +317,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

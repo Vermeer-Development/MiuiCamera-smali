@@ -72,11 +72,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/audio/AudioAttributes;->DEFAULT:Lcom/google/android/exoplayer2/audio/AudioAttributes;
 
-    new-instance v0, LB3/d;
+    new-instance v0, LC/G;
 
-    const/16 v1, 0x9
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LB3/d;-><init>(I)V
+    invoke-direct {v0, v1}, LC/G;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/audio/AudioAttributes;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -285,7 +285,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -295,7 +295,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/audio/AudioAttributes;
@@ -330,16 +330,10 @@
 
     if-ne p0, p1, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 

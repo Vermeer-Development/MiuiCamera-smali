@@ -42,36 +42,36 @@
 
     packed-switch v0, :pswitch_data_0
 
-    iget-object v0, p0, Lcom/xiaomi/idm/api/h;->d:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/xiaomi/idm/api/h;->b:Landroid/os/Binder;
 
-    check-cast v0, Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMRequest;
+    check-cast v0, Lcom/xiaomi/idm/api/IDMServer$2;
 
-    iget-object v1, p0, Lcom/xiaomi/idm/api/h;->b:Landroid/os/Binder;
+    iget-object v1, p0, Lcom/xiaomi/idm/api/h;->c:Ljava/lang/Object;
 
-    check-cast v1, Lcom/xiaomi/idm/api/IDMServer$2;
+    check-cast v1, Lcom/xiaomi/idm/api/IDMService;
 
-    iget-object p0, p0, Lcom/xiaomi/idm/api/h;->c:Ljava/lang/Object;
+    iget-object p0, p0, Lcom/xiaomi/idm/api/h;->d:Ljava/lang/Object;
 
-    check-cast p0, Lcom/xiaomi/idm/api/IDMService;
+    check-cast p0, Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMRequest;
 
-    invoke-static {v1, p0, v0}, Lcom/xiaomi/idm/api/IDMServer$2;->A0(Lcom/xiaomi/idm/api/IDMServer$2;Lcom/xiaomi/idm/api/IDMService;Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMRequest;)V
+    invoke-static {v0, v1, p0}, Lcom/xiaomi/idm/api/IDMServer$2;->A0(Lcom/xiaomi/idm/api/IDMServer$2;Lcom/xiaomi/idm/api/IDMService;Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMRequest;)V
 
     return-void
 
     :pswitch_0
-    iget-object v0, p0, Lcom/xiaomi/idm/api/h;->d:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/xiaomi/idm/api/h;->b:Landroid/os/Binder;
 
-    check-cast v0, Ljava/lang/String;
+    check-cast v0, Lcom/xiaomi/idm/api/IDMClient$2;
 
-    iget-object v1, p0, Lcom/xiaomi/idm/api/h;->b:Landroid/os/Binder;
+    iget-object v1, p0, Lcom/xiaomi/idm/api/h;->c:Ljava/lang/Object;
 
-    check-cast v1, Lcom/xiaomi/idm/api/IDMClient$2;
+    check-cast v1, Ljava/lang/String;
 
-    iget-object p0, p0, Lcom/xiaomi/idm/api/h;->c:Ljava/lang/Object;
+    iget-object p0, p0, Lcom/xiaomi/idm/api/h;->d:Ljava/lang/Object;
 
     check-cast p0, Ljava/lang/String;
 
-    invoke-static {v1, p0, v0}, Lcom/xiaomi/idm/api/IDMClient$2;->A0(Lcom/xiaomi/idm/api/IDMClient$2;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1, p0}, Lcom/xiaomi/idm/api/IDMClient$2;->A0(Lcom/xiaomi/idm/api/IDMClient$2;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 

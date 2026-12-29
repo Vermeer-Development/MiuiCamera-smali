@@ -126,7 +126,7 @@
 
     if-eqz v5, :cond_1
 
-    goto :goto_3
+    return-object v2
 
     :cond_1
     add-int/lit8 v4, v4, 0x1
@@ -140,10 +140,9 @@
     goto :goto_0
 
     :cond_3
-    const/4 v2, 0x0
+    const/4 p0, 0x0
 
-    :goto_3
-    return-object v2
+    return-object p0
 .end method
 
 
@@ -236,7 +235,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -248,7 +247,6 @@
     invoke-static {p0, v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

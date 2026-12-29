@@ -13,7 +13,7 @@
         "",
         "Landroidx/work/impl/StartStopToken;",
         "workSpecId",
-        "Lkf/A;",
+        "Lnf/x;",
         "startWork",
         "(Landroidx/work/impl/StartStopToken;)V",
         "Landroidx/work/WorkerParameters$RuntimeExtras;",

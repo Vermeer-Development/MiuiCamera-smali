@@ -153,9 +153,9 @@
     .end param
 
     .line 3
-    sget v6, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->DEF_STYLE_RES:I
+    sget v4, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->DEF_STYLE_RES:I
 
-    invoke-static {p1, p2, p3, v6}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, p3, v4}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     move-result-object p1
 
@@ -178,162 +178,158 @@
     .line 6
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 7
     sget-object v2, Lcom/google/android/material/R$styleable;->FloatingActionButton:[I
 
-    const/4 v7, 0x0
+    const/4 p1, 0x0
 
-    new-array v5, v7, [I
-
-    move-object v0, p1
+    new-array v5, p1, [I
 
     move-object v1, p2
 
     move v3, p3
 
-    move v4, v6
-
     .line 8
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    move-result-object v0
+    move-result-object p2
 
     .line 9
-    sget v1, Lcom/google/android/material/R$styleable;->FloatingActionButton_backgroundTint:I
+    sget p3, Lcom/google/android/material/R$styleable;->FloatingActionButton_backgroundTint:I
 
     .line 10
-    invoke-static {p1, v0, v1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object p3
 
-    iput-object v1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTint:Landroid/content/res/ColorStateList;
+    iput-object p3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTint:Landroid/content/res/ColorStateList;
 
     .line 11
-    sget v1, Lcom/google/android/material/R$styleable;->FloatingActionButton_backgroundTintMode:I
+    sget p3, Lcom/google/android/material/R$styleable;->FloatingActionButton_backgroundTintMode:I
 
     const/4 v2, -0x1
 
     .line 12
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    move-result v1
+    move-result p3
 
-    const/4 v3, 0x0
+    const/4 v5, 0x0
 
     .line 13
-    invoke-static {v1, v3}, Lcom/google/android/material/internal/ViewUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p3, v5}, Lcom/google/android/material/internal/ViewUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
 
-    move-result-object v1
+    move-result-object p3
 
-    iput-object v1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTintMode:Landroid/graphics/PorterDuff$Mode;
+    iput-object p3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTintMode:Landroid/graphics/PorterDuff$Mode;
 
     .line 14
-    sget v1, Lcom/google/android/material/R$styleable;->FloatingActionButton_rippleColor:I
+    sget p3, Lcom/google/android/material/R$styleable;->FloatingActionButton_rippleColor:I
 
     .line 15
-    invoke-static {p1, v0, v1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object p3
 
-    iput-object v1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->rippleColor:Landroid/content/res/ColorStateList;
+    iput-object p3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->rippleColor:Landroid/content/res/ColorStateList;
 
     .line 16
-    sget v1, Lcom/google/android/material/R$styleable;->FloatingActionButton_fabSize:I
+    sget p3, Lcom/google/android/material/R$styleable;->FloatingActionButton_fabSize:I
 
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    move-result v1
+    move-result p3
 
-    iput v1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->size:I
+    iput p3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->size:I
 
     .line 17
-    sget v1, Lcom/google/android/material/R$styleable;->FloatingActionButton_fabCustomSize:I
+    sget p3, Lcom/google/android/material/R$styleable;->FloatingActionButton_fabCustomSize:I
 
     .line 18
-    invoke-virtual {v0, v1, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v1
+    move-result p3
 
-    iput v1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->customSize:I
+    iput p3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->customSize:I
 
     .line 19
-    sget v1, Lcom/google/android/material/R$styleable;->FloatingActionButton_borderWidth:I
+    sget p3, Lcom/google/android/material/R$styleable;->FloatingActionButton_borderWidth:I
 
-    invoke-virtual {v0, v1, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v1
+    move-result p3
 
-    iput v1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->borderWidth:I
+    iput p3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->borderWidth:I
 
     .line 20
-    sget v1, Lcom/google/android/material/R$styleable;->FloatingActionButton_elevation:I
+    sget p3, Lcom/google/android/material/R$styleable;->FloatingActionButton_elevation:I
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result v1
+    move-result p3
 
     .line 21
-    sget v3, Lcom/google/android/material/R$styleable;->FloatingActionButton_hoveredFocusedTranslationZ:I
+    sget v5, Lcom/google/android/material/R$styleable;->FloatingActionButton_hoveredFocusedTranslationZ:I
 
     .line 22
-    invoke-virtual {v0, v3, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p2, v5, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result v3
+    move-result v5
 
     .line 23
-    sget v4, Lcom/google/android/material/R$styleable;->FloatingActionButton_pressedTranslationZ:I
+    sget v6, Lcom/google/android/material/R$styleable;->FloatingActionButton_pressedTranslationZ:I
 
     .line 24
-    invoke-virtual {v0, v4, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p2, v6, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
     move-result v2
 
     .line 25
-    sget v4, Lcom/google/android/material/R$styleable;->FloatingActionButton_useCompatPadding:I
+    sget v6, Lcom/google/android/material/R$styleable;->FloatingActionButton_useCompatPadding:I
 
-    invoke-virtual {v0, v4, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v6, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v4
+    move-result v6
 
-    iput-boolean v4, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->compatPadding:Z
+    iput-boolean v6, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->compatPadding:Z
 
     .line 26
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v4
+    move-result-object v6
 
-    sget v5, Lcom/google/android/material/R$dimen;->mtrl_fab_min_touch_target:I
+    sget v7, Lcom/google/android/material/R$dimen;->mtrl_fab_min_touch_target:I
 
-    invoke-virtual {v4, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v4
+    move-result v6
 
     .line 27
-    sget v5, Lcom/google/android/material/R$styleable;->FloatingActionButton_maxImageSize:I
+    sget v7, Lcom/google/android/material/R$styleable;->FloatingActionButton_maxImageSize:I
 
-    invoke-virtual {v0, v5, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, v7, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v5
+    move-result v7
 
-    invoke-virtual {p0, v5}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->setMaxImageSize(I)V
+    invoke-virtual {p0, v7}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->setMaxImageSize(I)V
 
     .line 28
-    sget v5, Lcom/google/android/material/R$styleable;->FloatingActionButton_showMotionSpec:I
+    sget v7, Lcom/google/android/material/R$styleable;->FloatingActionButton_showMotionSpec:I
 
     .line 29
-    invoke-static {p1, v0, v5}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
+    invoke-static {v0, p2, v7}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
 
-    move-result-object v5
+    move-result-object v7
 
     .line 30
     sget v8, Lcom/google/android/material/R$styleable;->FloatingActionButton_hideMotionSpec:I
 
     .line 31
-    invoke-static {p1, v0, v8}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
+    invoke-static {v0, p2, v8}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
 
     move-result-object v8
 
@@ -341,46 +337,46 @@
     sget-object v9, Lcom/google/android/material/shape/ShapeAppearanceModel;->PILL:Lcom/google/android/material/shape/CornerSize;
 
     .line 33
-    invoke-static {p1, p2, p3, v6, v9}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;IILcom/google/android/material/shape/CornerSize;)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-static {v0, v1, v3, v4, v9}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;IILcom/google/android/material/shape/CornerSize;)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 34
-    invoke-virtual {p1}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
+    invoke-virtual {v0}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 35
-    sget v6, Lcom/google/android/material/R$styleable;->FloatingActionButton_ensureMinTouchTargetSize:I
+    sget v4, Lcom/google/android/material/R$styleable;->FloatingActionButton_ensureMinTouchTargetSize:I
 
     .line 36
-    invoke-virtual {v0, v6, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v4, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v6
+    move-result p1
 
     .line 37
-    sget v7, Lcom/google/android/material/R$styleable;->FloatingActionButton_android_enabled:I
+    sget v4, Lcom/google/android/material/R$styleable;->FloatingActionButton_android_enabled:I
 
     const/4 v9, 0x1
 
-    invoke-virtual {v0, v7, v9}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v4, v9}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v7
+    move-result v4
 
-    invoke-virtual {p0, v7}, Landroid/view/View;->setEnabled(Z)V
+    invoke-virtual {p0, v4}, Landroid/view/View;->setEnabled(Z)V
 
     .line 38
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 39
-    new-instance v0, Landroidx/appcompat/widget/AppCompatImageHelper;
+    new-instance p2, Landroidx/appcompat/widget/AppCompatImageHelper;
 
-    invoke-direct {v0, p0}, Landroidx/appcompat/widget/AppCompatImageHelper;-><init>(Landroid/widget/ImageView;)V
+    invoke-direct {p2, p0}, Landroidx/appcompat/widget/AppCompatImageHelper;-><init>(Landroid/widget/ImageView;)V
 
-    iput-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->imageHelper:Landroidx/appcompat/widget/AppCompatImageHelper;
+    iput-object p2, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->imageHelper:Landroidx/appcompat/widget/AppCompatImageHelper;
 
     .line 40
-    invoke-virtual {v0, p2, p3}, Landroidx/appcompat/widget/AppCompatImageHelper;->loadFromAttributes(Landroid/util/AttributeSet;I)V
+    invoke-virtual {p2, v1, v3}, Landroidx/appcompat/widget/AppCompatImageHelper;->loadFromAttributes(Landroid/util/AttributeSet;I)V
 
     .line 41
     new-instance p2, Lcom/google/android/material/expandable/ExpandableWidgetHelper;
@@ -394,72 +390,72 @@
 
     move-result-object p2
 
-    invoke-virtual {p2, p1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setShapeAppearance(Lcom/google/android/material/shape/ShapeAppearanceModel;)V
+    invoke-virtual {p2, v0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setShapeAppearance(Lcom/google/android/material/shape/ShapeAppearanceModel;)V
 
     .line 43
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    iget-object p2, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTint:Landroid/content/res/ColorStateList;
+    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTint:Landroid/content/res/ColorStateList;
 
-    iget-object p3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTintMode:Landroid/graphics/PorterDuff$Mode;
+    iget-object v1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->backgroundTintMode:Landroid/graphics/PorterDuff$Mode;
 
-    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->rippleColor:Landroid/content/res/ColorStateList;
+    iget-object v3, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->rippleColor:Landroid/content/res/ColorStateList;
 
-    iget v7, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->borderWidth:I
+    iget v4, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->borderWidth:I
 
     .line 44
-    invoke-virtual {p1, p2, p3, v0, v7}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->initializeBackgroundDrawable(Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;Landroid/content/res/ColorStateList;I)V
+    invoke-virtual {p2, v0, v1, v3, v4}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->initializeBackgroundDrawable(Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;Landroid/content/res/ColorStateList;I)V
 
     .line 45
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p1, v4}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setMinTouchTargetSize(I)V
+    invoke-virtual {p2, v6}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setMinTouchTargetSize(I)V
 
     .line 46
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p1, v1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setElevation(F)V
+    invoke-virtual {p2, p3}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setElevation(F)V
 
     .line 47
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p1, v3}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setHoveredFocusedTranslationZ(F)V
+    invoke-virtual {p2, v5}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setHoveredFocusedTranslationZ(F)V
 
     .line 48
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p1, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setPressedTranslationZ(F)V
+    invoke-virtual {p2, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setPressedTranslationZ(F)V
 
     .line 49
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p1, v5}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setShowMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
+    invoke-virtual {p2, v7}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setShowMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
 
     .line 50
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p1, v8}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setHideMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
+    invoke-virtual {p2, v8}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setHideMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
 
     .line 51
     invoke-direct {p0}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getImpl()Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p1, v6}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setEnsureMinTouchTargetSize(Z)V
+    invoke-virtual {p2, p1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->setEnsureMinTouchTargetSize(Z)V
 
     .line 52
     sget-object p1, Landroid/widget/ImageView$ScaleType;->MATRIX:Landroid/widget/ImageView$ScaleType;
@@ -592,7 +588,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_3
     const/4 p1, 0x0
@@ -602,7 +598,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -1051,12 +1046,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

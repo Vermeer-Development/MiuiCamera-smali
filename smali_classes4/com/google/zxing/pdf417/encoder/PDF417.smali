@@ -2927,13 +2927,10 @@
 
     if-lt v1, p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    move p1, v0
-
-    :goto_0
-    return p1
+    return v0
 .end method
 
 .method private determineDimensions(II)[I
@@ -3182,7 +3179,7 @@
 
     const/4 v10, 0x1
 
-    invoke-static {v1, v10, v7, v9}, LFa/b;->b(IIII)I
+    invoke-static {v1, v10, v7, v9}, LC/g2;->c(IIII)I
 
     move-result v7
 
@@ -3265,19 +3262,17 @@
 
     aget-object v9, v9, v5
 
-    move-object v11, p1
-
     invoke-interface {p1, v4}, Ljava/lang/CharSequence;->charAt(I)C
 
-    move-result v12
+    move-result v11
 
-    aget v9, v9, v12
+    aget v9, v9, v11
 
     invoke-virtual/range {p5 .. p5}, Lcom/google/zxing/pdf417/encoder/BarcodeMatrix;->getCurrentRow()Lcom/google/zxing/pdf417/encoder/BarcodeRow;
 
-    move-result-object v12
+    move-result-object v11
 
-    invoke-static {v9, v8, v12}, Lcom/google/zxing/pdf417/encoder/PDF417;->encodeChar(IILcom/google/zxing/pdf417/encoder/BarcodeRow;)V
+    invoke-static {v9, v8, v11}, Lcom/google/zxing/pdf417/encoder/PDF417;->encodeChar(IILcom/google/zxing/pdf417/encoder/BarcodeRow;)V
 
     add-int/lit8 v4, v4, 0x1
 
@@ -3286,21 +3281,17 @@
     goto :goto_3
 
     :cond_2
-    move-object v7, p0
+    iget-boolean v7, p0, Lcom/google/zxing/pdf417/encoder/PDF417;->compact:Z
 
-    move-object v11, p1
+    const v9, 0x3fa29
 
-    iget-boolean v9, v7, Lcom/google/zxing/pdf417/encoder/PDF417;->compact:Z
-
-    const v12, 0x3fa29
-
-    if-eqz v9, :cond_3
+    if-eqz v7, :cond_3
 
     invoke-virtual/range {p5 .. p5}, Lcom/google/zxing/pdf417/encoder/BarcodeMatrix;->getCurrentRow()Lcom/google/zxing/pdf417/encoder/BarcodeRow;
 
     move-result-object v5
 
-    invoke-static {v12, v6, v5}, Lcom/google/zxing/pdf417/encoder/PDF417;->encodeChar(IILcom/google/zxing/pdf417/encoder/BarcodeRow;)V
+    invoke-static {v9, v6, v5}, Lcom/google/zxing/pdf417/encoder/PDF417;->encodeChar(IILcom/google/zxing/pdf417/encoder/BarcodeRow;)V
 
     goto :goto_4
 
@@ -3323,7 +3314,7 @@
 
     move-result-object v6
 
-    invoke-static {v12, v5, v6}, Lcom/google/zxing/pdf417/encoder/PDF417;->encodeChar(IILcom/google/zxing/pdf417/encoder/BarcodeRow;)V
+    invoke-static {v9, v5, v6}, Lcom/google/zxing/pdf417/encoder/PDF417;->encodeChar(IILcom/google/zxing/pdf417/encoder/BarcodeRow;)V
 
     :goto_4
     add-int/lit8 v3, v3, 0x1
@@ -3349,13 +3340,12 @@
 
     add-int/lit8 p2, p2, -0x1
 
-    goto :goto_0
+    return p2
 
     :cond_0
-    const/4 p2, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p2
+    return p0
 .end method
 
 
@@ -3479,7 +3469,7 @@
     iput-object v0, p0, Lcom/google/zxing/pdf417/encoder/PDF417;->barcodeMatrix:Lcom/google/zxing/pdf417/encoder/BarcodeMatrix;
 
     .line 16
-    invoke-static {p1, p3}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p3}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 

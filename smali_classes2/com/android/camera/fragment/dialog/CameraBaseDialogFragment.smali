@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Y;
+.implements LX3/Y;
 
 
 # annotations
@@ -31,7 +31,7 @@
     return-void
 .end method
 
-.method public static synthetic J9(Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;Landroid/view/View;Landroid/view/MotionEvent;)Z
+.method public static synthetic V9(Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 0
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;->lambda$initViewOnTouchListener$0(Landroid/view/View;Landroid/view/MotionEvent;)Z
@@ -70,7 +70,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/Camera;->W(Z)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/Camera;->Y(Z)V
 
     :cond_0
     return-void
@@ -88,7 +88,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -155,9 +155,11 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;->gesture:Landroid/view/GestureDetector;
 
-    new-instance v0, LX1/c;
+    new-instance v0, LZ1/d;
 
-    invoke-direct {v0, p0}, LX1/c;-><init>(Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;)V
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, LZ1/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 

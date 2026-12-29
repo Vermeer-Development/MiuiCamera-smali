@@ -181,7 +181,7 @@
 
 # virtual methods
 .method public draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
-    .locals 13
+    .locals 10
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -208,110 +208,101 @@
         .end annotation
     .end param
 
-    move/from16 v7, p5
+    move/from16 v0, p6
 
-    move/from16 v8, p6
+    move/from16 v1, p8
 
-    move/from16 v9, p8
+    move-object/from16 v2, p9
 
-    move-object v10, p0
-
-    move-object v0, p2
-
-    move/from16 v1, p3
-
-    move/from16 v2, p4
-
-    move-object/from16 v11, p9
-
-    invoke-direct {p0, p2, v1, v2, v11}, Landroidx/emoji2/text/TypefaceEmojiSpan;->applyCharacterSpanStyles(Ljava/lang/CharSequence;IILandroid/graphics/Paint;)Landroid/text/TextPaint;
-
-    move-result-object v12
-
-    if-eqz v12, :cond_0
-
-    iget v0, v12, Landroid/text/TextPaint;->bgColor:I
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, Landroidx/emoji2/text/EmojiSpan;->getWidth()I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    add-float v4, v7, v0
-
-    int-to-float v5, v8
-
-    int-to-float v6, v9
-
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object v2, v12
-
-    move/from16 v3, p5
-
-    invoke-virtual/range {v0 .. v6}, Landroidx/emoji2/text/TypefaceEmojiSpan;->drawBackground(Landroid/graphics/Canvas;Landroid/text/TextPaint;FFFF)V
-
-    :cond_0
-    invoke-static {}, Landroidx/emoji2/text/EmojiCompat;->get()Landroidx/emoji2/text/EmojiCompat;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroidx/emoji2/text/EmojiCompat;->isEmojiSpanIndicatorEnabled()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    int-to-float v2, v8
-
-    invoke-virtual {p0}, Landroidx/emoji2/text/EmojiSpan;->getWidth()I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    add-float v3, v7, v0
-
-    int-to-float v4, v9
-
-    invoke-static {}, Landroidx/emoji2/text/TypefaceEmojiSpan;->getDebugPaint()Landroid/graphics/Paint;
+    invoke-direct {p0, p2, p3, p4, v2}, Landroidx/emoji2/text/TypefaceEmojiSpan;->applyCharacterSpanStyles(Ljava/lang/CharSequence;IILandroid/graphics/Paint;)Landroid/text/TextPaint;
 
     move-result-object v5
 
-    move-object v0, p1
+    if-eqz v5, :cond_0
 
-    move/from16 v1, p5
+    iget p2, v5, Landroid/text/TextPaint;->bgColor:I
 
-    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    if-eqz p2, :cond_0
+
+    invoke-virtual {p0}, Landroidx/emoji2/text/EmojiSpan;->getWidth()I
+
+    move-result p2
+
+    int-to-float p2, p2
+
+    add-float v7, p5, p2
+
+    int-to-float v8, v0
+
+    int-to-float v9, v1
+
+    move-object v3, p0
+
+    move-object v4, p1
+
+    move v6, p5
+
+    invoke-virtual/range {v3 .. v9}, Landroidx/emoji2/text/TypefaceEmojiSpan;->drawBackground(Landroid/graphics/Canvas;Landroid/text/TextPaint;FFFF)V
+
+    :cond_0
+    move-object p2, v5
+
+    invoke-static {}, Landroidx/emoji2/text/EmojiCompat;->get()Landroidx/emoji2/text/EmojiCompat;
+
+    move-result-object p3
+
+    invoke-virtual {p3}, Landroidx/emoji2/text/EmojiCompat;->isEmojiSpanIndicatorEnabled()Z
+
+    move-result p3
+
+    if-eqz p3, :cond_1
+
+    int-to-float v5, v0
+
+    invoke-virtual {p0}, Landroidx/emoji2/text/EmojiSpan;->getWidth()I
+
+    move-result p3
+
+    int-to-float p3, p3
+
+    add-float v6, p5, p3
+
+    int-to-float v7, v1
+
+    invoke-static {}, Landroidx/emoji2/text/TypefaceEmojiSpan;->getDebugPaint()Landroid/graphics/Paint;
+
+    move-result-object v8
+
+    move-object v3, p1
+
+    move v4, p5
+
+    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_1
     invoke-virtual {p0}, Landroidx/emoji2/text/EmojiSpan;->getTypefaceRasterizer()Landroidx/emoji2/text/TypefaceEmojiRasterizer;
 
-    move-result-object v0
+    move-result-object p0
 
-    move/from16 v1, p7
+    move/from16 p3, p7
 
-    int-to-float v1, v1
+    int-to-float p3, p3
 
-    move-object v2, p1
+    if-eqz p2, :cond_2
 
-    if-eqz v12, :cond_2
-
-    move-object v11, v12
+    goto :goto_0
 
     :cond_2
-    invoke-virtual {v0, p1, v7, v1, v11}, Landroidx/emoji2/text/TypefaceEmojiRasterizer;->draw(Landroid/graphics/Canvas;FFLandroid/graphics/Paint;)V
+    move-object p2, v2
+
+    :goto_0
+    invoke-virtual {p0, p1, p5, p3, p2}, Landroidx/emoji2/text/TypefaceEmojiRasterizer;->draw(Landroid/graphics/Canvas;FFLandroid/graphics/Paint;)V
 
     return-void
 .end method
 
 .method public drawBackground(Landroid/graphics/Canvas;Landroid/text/TextPaint;FFFF)V
-    .locals 7
+    .locals 3
 
     invoke-virtual {p2}, Landroid/graphics/Paint;->getColor()I
 
@@ -329,23 +320,21 @@
 
     invoke-virtual {p2, v1}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    move-object v1, p1
+    move v2, p6
 
-    move v2, p3
+    move-object p6, p2
 
-    move v3, p5
+    move p2, p3
 
-    move v4, p4
+    move p3, p5
 
-    move v5, p6
+    move p5, v2
 
-    move-object v6, p2
+    invoke-virtual/range {p1 .. p6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual {p6, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    invoke-virtual {p2, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
-
-    invoke-virtual {p2, p0}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {p6, p0}, Landroid/graphics/Paint;->setColor(I)V
 
     return-void
 .end method

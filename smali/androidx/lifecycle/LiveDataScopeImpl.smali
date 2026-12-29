@@ -28,26 +28,26 @@
         "Landroidx/lifecycle/LiveDataScope;",
         "Landroidx/lifecycle/CoroutineLiveData;",
         "target",
-        "Lof/h;",
+        "Lrf/g;",
         "context",
         "<init>",
-        "(Landroidx/lifecycle/CoroutineLiveData;Lof/h;)V",
+        "(Landroidx/lifecycle/CoroutineLiveData;Lrf/g;)V",
         "Landroidx/lifecycle/LiveData;",
         "source",
-        "LSg/X;",
+        "LVg/V;",
         "emitSource",
-        "(Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "emit",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "Landroidx/lifecycle/CoroutineLiveData;",
         "getTarget$lifecycle_livedata_release",
         "()Landroidx/lifecycle/CoroutineLiveData;",
         "setTarget$lifecycle_livedata_release",
         "(Landroidx/lifecycle/CoroutineLiveData;)V",
         "coroutineContext",
-        "Lof/h;",
+        "Lrf/g;",
         "getLatestValue",
         "()Ljava/lang/Object;",
         "latestValue",
@@ -64,7 +64,7 @@
 
 
 # instance fields
-.field private final coroutineContext:Lof/h;
+.field private final coroutineContext:Lrf/g;
 
 .field private target:Landroidx/lifecycle/CoroutineLiveData;
     .annotation system Ldalvik/annotation/Signature;
@@ -77,14 +77,14 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/CoroutineLiveData;Lof/h;)V
+.method public constructor <init>(Landroidx/lifecycle/CoroutineLiveData;Lrf/g;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/CoroutineLiveData<",
             "TT;>;",
-            "Lof/h;",
+            "Lrf/g;",
             ")V"
         }
     .end annotation
@@ -101,26 +101,26 @@
 
     iput-object p1, p0, Landroidx/lifecycle/LiveDataScopeImpl;->target:Landroidx/lifecycle/CoroutineLiveData;
 
-    sget-object p1, LSg/V;->a:LZg/c;
+    sget-object p1, LVg/T;->a:Ldh/c;
 
-    sget-object p1, LXg/o;->a:LTg/f;
+    sget-object p1, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {p1}, LTg/f;->k()LTg/f;
-
-    move-result-object p1
-
-    invoke-interface {p2, p1}, Lof/h;->plus(Lof/h;)Lof/h;
+    invoke-virtual {p1}, LWg/f;->h()LWg/f;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/lifecycle/LiveDataScopeImpl;->coroutineContext:Lof/h;
+    invoke-interface {p2, p1}, Lrf/g;->plus(Lrf/g;)Lrf/g;
+
+    move-result-object p1
+
+    iput-object p1, p0, Landroidx/lifecycle/LiveDataScopeImpl;->coroutineContext:Lrf/g;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public emit(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public emit(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -131,62 +131,62 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    iget-object v0, p0, Landroidx/lifecycle/LiveDataScopeImpl;->coroutineContext:Lof/h;
+    iget-object v0, p0, Landroidx/lifecycle/LiveDataScopeImpl;->coroutineContext:Lrf/g;
 
     new-instance v1, Landroidx/lifecycle/LiveDataScopeImpl$emit$2;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, p1, v2}, Landroidx/lifecycle/LiveDataScopeImpl$emit$2;-><init>(Landroidx/lifecycle/LiveDataScopeImpl;Ljava/lang/Object;Lof/e;)V
+    invoke-direct {v1, p0, p1, v2}, Landroidx/lifecycle/LiveDataScopeImpl$emit$2;-><init>(Landroidx/lifecycle/LiveDataScopeImpl;Ljava/lang/Object;Lrf/e;)V
 
-    invoke-static {v1, v0, p2}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v1, v0, p2}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public emitSource(Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;
+.method public emitSource(Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/LiveData<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "LSg/X;",
+            "LVg/V;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    iget-object v0, p0, Landroidx/lifecycle/LiveDataScopeImpl;->coroutineContext:Lof/h;
+    iget-object v0, p0, Landroidx/lifecycle/LiveDataScopeImpl;->coroutineContext:Lrf/g;
 
     new-instance v1, Landroidx/lifecycle/LiveDataScopeImpl$emitSource$2;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, p1, v2}, Landroidx/lifecycle/LiveDataScopeImpl$emitSource$2;-><init>(Landroidx/lifecycle/LiveDataScopeImpl;Landroidx/lifecycle/LiveData;Lof/e;)V
+    invoke-direct {v1, p0, p1, v2}, Landroidx/lifecycle/LiveDataScopeImpl$emitSource$2;-><init>(Landroidx/lifecycle/LiveDataScopeImpl;Landroidx/lifecycle/LiveData;Lrf/e;)V
 
-    invoke-static {v1, v0, p2}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v1, v0, p2}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

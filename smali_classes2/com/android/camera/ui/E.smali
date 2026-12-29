@@ -36,9 +36,7 @@
 
     packed-switch p0, :pswitch_data_0
 
-    sget p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->i:I
-
-    check-cast v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;
+    check-cast v0, Lcom/android/camera/ui/C0;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -52,96 +50,24 @@
 
     move-result p0
 
-    invoke-virtual {v0, p0}, Landroid/view/View;->setAlpha(F)V
+    iget p1, v0, Lcom/android/camera/ui/C0;->o:I
+
+    int-to-float p1, p1
+
+    const v1, 0x3fa66666    # 1.3f
+
+    invoke-static {p0, p1, v1, p1}, LC/s2;->a(FFFF)F
+
+    move-result p0
+
+    float-to-int p0, p0
+
+    invoke-virtual {v0, p0}, Lcom/android/camera/ui/C0;->c(I)V
 
     return-void
 
     :pswitch_0
-    check-cast v0, Li5/h;
-
-    iget-object p0, v0, Li5/h;->b:Li5/w;
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    invoke-virtual {p0, p1}, Lh5/d;->n(F)V
-
-    return-void
-
-    :pswitch_1
-    check-cast v0, Lh5/a;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Float;
-
-    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
-
-    move-result p0
-
-    const/high16 p1, 0x43b40000    # 360.0f
-
-    mul-float/2addr p0, p1
-
-    iput p0, v0, Lh5/a;->d:F
-
-    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
-
-    return-void
-
-    :pswitch_2
-    check-cast v0, Lcom/google/android/material/internal/ClippableRoundedCornerLayout;
-
-    invoke-static {v0, p1}, Lcom/google/android/material/motion/MaterialMainContainerBackHelper;->a(Lcom/google/android/material/internal/ClippableRoundedCornerLayout;Landroid/animation/ValueAnimator;)V
-
-    return-void
-
-    :pswitch_3
-    check-cast v0, Lcom/android/camera/ui/D0;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Float;
-
-    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
-
-    move-result p0
-
-    iget p1, v0, Lcom/android/camera/ui/D0;->o:I
-
-    int-to-float p1, p1
-
-    mul-float/2addr p0, p1
-
-    const v1, 0x3fa66666    # 1.3f
-
-    mul-float/2addr p0, v1
-
-    add-float/2addr p0, p1
-
-    float-to-int p0, p0
-
-    invoke-virtual {v0, p0}, Lcom/android/camera/ui/D0;->c(I)V
-
-    return-void
-
-    :pswitch_4
-    sget p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->r0:I
+    sget p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->q0:I
 
     check-cast v0, Lcom/android/camera/ui/HorizontalScopeZoomView;
 
@@ -157,7 +83,7 @@
 
     move-result p0
 
-    iput p0, v0, Lcom/android/camera/ui/HorizontalScopeZoomView;->g0:F
+    iput p0, v0, Lcom/android/camera/ui/HorizontalScopeZoomView;->f0:F
 
     invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
@@ -165,10 +91,6 @@
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -29,7 +29,7 @@
         "Ljava/util/Deque;",
         "calls",
         "call",
-        "Lkf/A;",
+        "Lnf/x;",
         "finished",
         "(Ljava/util/Deque;Ljava/lang/Object;)V",
         "enqueue$okhttp",
@@ -280,7 +280,7 @@
 
     move-result-object p1
 
-    sget-object p2, Lkf/A;->a:Lkf/A;
+    sget-object p2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -475,7 +475,7 @@
     move v2, v3
 
     :goto_3
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -678,7 +678,7 @@
 
     :cond_0
     :goto_0
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -735,7 +735,7 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v1, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v6, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -743,17 +743,17 @@
 
     invoke-direct {v7}, Ljava/util/concurrent/SynchronousQueue;-><init>()V
 
-    sget-object v1, Lokhttp3/internal/Util;->okHttpName:Ljava/lang/String;
+    sget-object v0, Lokhttp3/internal/Util;->okHttpName:Ljava/lang/String;
 
     const-string v2, " Dispatcher"
 
-    invoke-static {v2, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
     const/4 v2, 0x0
 
-    invoke-static {v1, v2}, Lokhttp3/internal/Util;->threadFactory(Ljava/lang/String;Z)Ljava/util/concurrent/ThreadFactory;
+    invoke-static {v0, v2}, Lokhttp3/internal/Util;->threadFactory(Ljava/lang/String;Z)Ljava/util/concurrent/ThreadFactory;
 
     move-result-object v8
 
@@ -763,11 +763,9 @@
 
     const-wide/16 v4, 0x3c
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v8}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
 
-    iput-object v0, p0, Lokhttp3/Dispatcher;->executorServiceOrNull:Ljava/util/concurrent/ExecutorService;
+    iput-object v1, p0, Lokhttp3/Dispatcher;->executorServiceOrNull:Ljava/util/concurrent/ExecutorService;
 
     goto :goto_0
 
@@ -929,7 +927,7 @@
 
     const/16 v2, 0xa
 
-    invoke-static {v0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v2}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v2
 
@@ -970,7 +968,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "unmodifiableList(readyAsyncCalls.map { it.call })"
+    const-string v1, "unmodifiableList(readyAsyncCalls.map { it.call })"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_0
@@ -1040,7 +1038,7 @@
 
     const/16 v3, 0xa
 
-    invoke-static {v1, v3}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v1, v3}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v3
 
@@ -1077,7 +1075,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {v0, v2}, Llf/t;->c0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {v0, v2}, Lof/u;->e0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -1085,7 +1083,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "unmodifiableList(running\u2026yncCalls.map { it.call })"
+    const-string v1, "unmodifiableList(running\u2026yncCalls.map { it.call })"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_0
@@ -1178,7 +1176,7 @@
     :try_start_0
     iput p1, p0, Lokhttp3/Dispatcher;->maxRequests:I
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1229,7 +1227,7 @@
     :try_start_0
     iput p1, p0, Lokhttp3/Dispatcher;->maxRequestsPerHost:I
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

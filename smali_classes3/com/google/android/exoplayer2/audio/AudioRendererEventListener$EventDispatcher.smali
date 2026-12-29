@@ -338,11 +338,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LA/i2;
+    new-instance v1, LUc/d;
 
-    const/4 v2, 0x7
+    const/4 v2, 0x6
 
-    invoke-direct {v1, v2, p0, p1}, LA/i2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LUc/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -357,11 +357,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LAb/q;
+    new-instance v1, LCb/x;
 
-    const/4 v2, 0x7
+    const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LAb/q;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LCb/x;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -370,15 +370,13 @@
 .end method
 
 .method public decoderInitialized(Ljava/lang/String;JJ)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/audio/AudioRendererEventListener$EventDispatcher;->handler:Landroid/os/Handler;
 
     if-eqz v0, :cond_0
 
-    new-instance v8, Lcom/google/android/exoplayer2/audio/c;
-
-    move-object v1, v8
+    new-instance v1, Lcom/google/android/exoplayer2/audio/c;
 
     move-object v2, p0
 
@@ -390,7 +388,7 @@
 
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/audio/c;-><init>(Lcom/google/android/exoplayer2/audio/AudioRendererEventListener$EventDispatcher;Ljava/lang/String;JJ)V
 
-    invoke-virtual {v0, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_0
     return-void
@@ -403,11 +401,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LAb/y;
+    new-instance v1, LD2/a;
 
     const/4 v2, 0x7
 
-    invoke-direct {v1, v2, p0, p1}, LAb/y;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LD2/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -424,11 +422,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LA/E1;
+    new-instance v1, LN2/n;
 
     const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LA/E1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LN2/n;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -443,11 +441,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LA/u2;
+    new-instance v1, LK2/l;
 
-    const/16 v2, 0x9
+    const/4 v2, 0x3
 
-    invoke-direct {v1, v2, p0, p1}, LA/u2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LK2/l;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -466,11 +464,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LAb/B;
+    new-instance v1, LC3/v2;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2, p0, p1, p2}, LAb/B;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1, p2}, LC3/v2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -515,15 +513,13 @@
 .end method
 
 .method public underrun(IJJ)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/audio/AudioRendererEventListener$EventDispatcher;->handler:Landroid/os/Handler;
 
     if-eqz v0, :cond_0
 
-    new-instance v8, Lcom/google/android/exoplayer2/audio/a;
-
-    move-object v1, v8
+    new-instance v1, Lcom/google/android/exoplayer2/audio/a;
 
     move-object v2, p0
 
@@ -535,7 +531,7 @@
 
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/audio/a;-><init>(Lcom/google/android/exoplayer2/audio/AudioRendererEventListener$EventDispatcher;IJJ)V
 
-    invoke-virtual {v0, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_0
     return-void

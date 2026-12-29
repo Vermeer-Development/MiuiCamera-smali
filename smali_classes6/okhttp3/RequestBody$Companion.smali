@@ -205,7 +205,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
-    sget-object v0, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v0, LTg/a;->b:Ljava/nio/charset/Charset;
 
     if-eqz p2, :cond_1
 
@@ -253,7 +253,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "this as java.lang.String).getBytes(charset)"
+    const-string v0, "this as java.lang.String).getBytes(charset)"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 

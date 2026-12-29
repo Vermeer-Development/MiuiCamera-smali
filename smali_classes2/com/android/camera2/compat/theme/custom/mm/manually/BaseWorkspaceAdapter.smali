@@ -116,7 +116,7 @@
 
     iput-object p4, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceAdapter;->mOnClickListener:Landroid/view/View$OnClickListener;
 
-    const p2, 0x7f0808b2
+    const p2, 0x7f0808b6
 
     iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceAdapter;->mBackGround:I
 
@@ -163,12 +163,11 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceAdapter;->loadUserItem(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1, v0, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceAdapter;->loadOperation(Lcom/android/camera/fragment/CommonRecyclerViewHolder;II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -316,7 +315,7 @@
 
     if-eq p2, p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
@@ -327,7 +326,7 @@
 
     move-result-object p0
 
-    const p2, 0x7f0805e1
+    const p2, 0x7f0805e2
 
     invoke-interface {p0, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationManualInterface;->getUgceOperationRes(I)I
 
@@ -341,7 +340,7 @@
 
     move-result-object p1
 
-    const p2, 0x7f140859
+    const p2, 0x7f140925
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -349,7 +348,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
@@ -360,7 +359,7 @@
 
     move-result-object p0
 
-    const p2, 0x7f0805de
+    const p2, 0x7f0805df
 
     invoke-interface {p0, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationManualInterface;->getUgceOperationRes(I)I
 
@@ -382,10 +381,10 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    const p2, 0x7f0805e0
+    const p2, 0x7f0805e1
 
     invoke-virtual {p3, p2}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -408,7 +407,7 @@
 
     move-result-object p1
 
-    const p2, 0x7f140cde
+    const p2, 0x7f140dc4
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -416,7 +415,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -542,7 +540,7 @@
 
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroid/widget/ImageView;->clearColorFilter()V
@@ -555,7 +553,6 @@
 
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -658,7 +655,7 @@
     .line 4
     invoke-virtual {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceAdapter;->onBindViewHolder(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -676,7 +673,6 @@
     invoke-virtual {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceAdapter;->configItemState(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -788,7 +784,7 @@
 
     .line 6
     :goto_0
-    invoke-static {p0}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->i(Landroid/view/View;)V
 
     .line 7
     new-instance p1, Lcom/android/camera/fragment/CommonRecyclerViewHolder;

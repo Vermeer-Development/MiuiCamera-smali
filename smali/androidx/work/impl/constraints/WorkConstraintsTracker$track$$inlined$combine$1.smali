@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LVg/e;
+.implements LYg/f;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/work/impl/constraints/WorkConstraintsTracker;->track(Landroidx/work/impl/model/WorkSpec;)LVg/e;
+    value = Landroidx/work/impl/constraints/WorkConstraintsTracker;->track(Landroidx/work/impl/model/WorkSpec;)LYg/f;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LVg/e<",
+        "LYg/f<",
         "Landroidx/work/impl/constraints/ConstraintsState;",
         ">;"
     }
@@ -31,12 +31,12 @@
     }
     d2 = {
         "kotlinx/coroutines/flow/internal/SafeCollector_commonKt$unsafeFlow$1",
-        "LVg/e;",
-        "LVg/f;",
+        "LYg/f;",
+        "LYg/g;",
         "collector",
-        "Lkf/A;",
+        "Lnf/x;",
         "collect",
-        "(LVg/f;Lof/e;)Ljava/lang/Object;",
+        "(LYg/g;Lrf/e;)Ljava/lang/Object;",
         "kotlinx-coroutines-core"
     }
     k = 0x1
@@ -50,14 +50,14 @@
 
 
 # instance fields
-.field final synthetic $flowArray$inlined:[LVg/e;
+.field final synthetic $flowArray$inlined:[LYg/f;
 
 
 # direct methods
-.method public constructor <init>([LVg/e;)V
+.method public constructor <init>([LYg/f;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1;->$flowArray$inlined:[LVg/e;
+    iput-object p1, p0, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1;->$flowArray$inlined:[LYg/f;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -66,51 +66,49 @@
 
 
 # virtual methods
-.method public collect(LVg/f;Lof/e;)Ljava/lang/Object;
+.method public collect(LYg/g;Lrf/e;)Ljava/lang/Object;
     .locals 6
 
-    iget-object v1, p0, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1;->$flowArray$inlined:[LVg/e;
+    iget-object v1, p0, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1;->$flowArray$inlined:[LYg/f;
 
     new-instance v2, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$2;
 
-    invoke-direct {v2, v1}, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$2;-><init>([LVg/e;)V
+    invoke-direct {v2, v1}, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$2;-><init>([LYg/f;)V
 
     new-instance v3, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$3;
 
     const/4 p0, 0x0
 
-    invoke-direct {v3, p0}, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$3;-><init>(Lof/e;)V
+    invoke-direct {v3, p0}, Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$3;-><init>(Lrf/e;)V
 
-    new-instance p0, LWg/j;
+    new-instance v0, LZg/j;
 
     const/4 v5, 0x0
 
-    move-object v0, p0
-
     move-object v4, p1
 
-    invoke-direct/range {v0 .. v5}, LWg/j;-><init>([LVg/e;Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$2;Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$3;LVg/f;Lof/e;)V
+    invoke-direct/range {v0 .. v5}, LZg/j;-><init>([LYg/f;Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$2;Landroidx/work/impl/constraints/WorkConstraintsTracker$track$$inlined$combine$1$3;LYg/g;Lrf/e;)V
 
-    new-instance p1, LWg/l;
+    new-instance p0, LZg/l;
 
-    invoke-interface {p2}, Lof/e;->getContext()Lof/h;
+    invoke-interface {p2}, Lrf/e;->getContext()Lrf/g;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-direct {p1, p2, v0}, LXg/s;-><init>(Lof/e;Lof/h;)V
+    invoke-direct {p0, p2, p1}, Lbh/s;-><init>(Lrf/e;Lrf/g;)V
 
-    invoke-static {p1, p1, p0}, LAe/b;->r(LXg/s;LXg/s;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, p0, v0}, Llc/c;->B(Lbh/s;Lbh/s;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     :goto_0
     if-ne p0, p1, :cond_1
@@ -118,7 +116,7 @@
     return-object p0
 
     :cond_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

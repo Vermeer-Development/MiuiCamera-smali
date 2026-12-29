@@ -23,7 +23,7 @@
 
     const-string v0, "ScanScreen"
 
-    invoke-static {v0}, LFb/b;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -93,15 +93,15 @@
 .method private static synthetic lambda$onResume$0(Landroid/view/View;)V
     .locals 2
 
-    invoke-static {}, LV3/U;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/U;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/xiaomi/mimoji/common/module/g;
+    new-instance v0, Lcom/xiaomi/microfilm/milive/mode/b;
 
-    const/4 v1, 0x7
+    const/16 v1, 0x9
 
-    invoke-direct {v0, v1}, Lcom/xiaomi/mimoji/common/module/g;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -117,7 +117,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ScanScreen;->tvFriendWizardSearchText:Landroid/widget/TextView;
 
-    const v1, 0x7f14071d
+    const v1, 0x7f140779
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
@@ -153,15 +153,15 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->startDisDiscovery()V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "key_multi_link_click"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -169,36 +169,36 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_feature_name"
 
     const-string v0, "click_search_again"
 
-    invoke-virtual {p0, v0, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v0, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public onAvailabilityStateChanged(LI0/c;)V
+.method public onAvailabilityStateChanged(LK0/c;)V
     .locals 3
 
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ScanScreen;->TAG:Ljava/lang/String;
@@ -209,7 +209,7 @@
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget p1, p1, LI0/c;->h:I
+    iget p1, p1, LK0/c;->h:I
 
     const/4 v0, 0x1
 
@@ -228,9 +228,9 @@
 .method public onPause()V
     .locals 3
 
-    sget-object v0, LAb/A$b;->a:LAb/A;
+    sget-object v0, LCb/y$b;->a:LCb/y;
 
-    invoke-virtual {v0}, LAb/A;->e()Z
+    invoke-virtual {v0}, LCb/y;->e()Z
 
     move-result v0
 
@@ -328,7 +328,7 @@
     return-void
 
     :cond_0
-    const v0, 0x7f140727
+    const v0, 0x7f140783
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
@@ -370,7 +370,7 @@
 
     move-result-object v1
 
-    const v2, 0x7f140599
+    const v2, 0x7f1405e2
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(I)V
 
@@ -378,11 +378,11 @@
 
     move-result-object p0
 
-    new-instance v0, LV1/m;
+    new-instance v0, LX1/q;
 
-    const/16 v1, 0x9
+    const/16 v1, 0x8
 
-    invoke-direct {v0, v1}, LV1/m;-><init>(I)V
+    invoke-direct {v0, v1}, LX1/q;-><init>(I)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -436,7 +436,7 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ScanScreen;->tvFriendWizardSearchText:Landroid/widget/TextView;
 
-    const v0, 0x7f14071b
+    const v0, 0x7f140777
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(I)V
 
@@ -464,7 +464,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f14071c
+    const v1, 0x7f140778
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
@@ -472,23 +472,23 @@
 
     move-result-object p1
 
-    new-instance v0, LIi/i;
+    new-instance v0, Lcom/android/camera/fragment/top/g;
 
-    const/4 v1, 0x6
+    const/4 v1, 0x2
 
-    invoke-direct {v0, p0, v1}, LIi/i;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/android/camera/fragment/top/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "key_multi_link_click"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -496,31 +496,31 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_feature_name"
 
     const-string/jumbo v0, "tips_no_connectable_devices_found"
 
-    invoke-virtual {p0, v0, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v0, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_RESET_CONNECTION:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
@@ -540,7 +540,6 @@
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->createTcpServerChannel()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -553,7 +552,7 @@
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    const-string/jumbo v1, "setupViews: "
+    const-string v1, "setupViews: "
 
     invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -573,16 +572,16 @@
 
     check-cast p0, Landroid/widget/TextView;
 
-    sget-boolean v0, LG7/c;->m:Z
+    sget-boolean v0, LI7/d;->m:Z
 
     if-eqz v0, :cond_0
 
-    const v0, 0x7f14071e
+    const v0, 0x7f14077a
 
     goto :goto_0
 
     :cond_0
-    const v0, 0x7f14071f
+    const v0, 0x7f14077b
 
     :goto_0
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(I)V

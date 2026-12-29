@@ -401,7 +401,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/imageview/ShapeableImageView;->borderPaint:Landroid/graphics/Paint;
@@ -447,6 +447,7 @@
     invoke-virtual {p1, v0, p0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -468,13 +469,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -489,13 +489,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private updateShapeMask(II)V
@@ -610,12 +609,11 @@
 
     iget p0, p0, Lcom/google/android/material/imageview/ShapeableImageView;->leftContentPadding:I
 
-    goto :goto_0
+    return p0
 
     :cond_1
     iget p0, p0, Lcom/google/android/material/imageview/ShapeableImageView;->rightContentPadding:I
 
-    :goto_0
     return p0
 .end method
 
@@ -729,12 +727,11 @@
 
     iget p0, p0, Lcom/google/android/material/imageview/ShapeableImageView;->rightContentPadding:I
 
-    goto :goto_0
+    return p0
 
     :cond_1
     iget p0, p0, Lcom/google/android/material/imageview/ShapeableImageView;->leftContentPadding:I
 
-    :goto_0
     return p0
 .end method
 
@@ -911,7 +908,7 @@
 
     if-eqz p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->isLayoutDirectionResolved()Z
@@ -920,6 +917,7 @@
 
     if-nez p1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -939,7 +937,7 @@
 
     if-eqz p1, :cond_2
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
     invoke-super {p0}, Landroid/view/View;->getPaddingLeft()I
@@ -963,7 +961,7 @@
     return-void
 
     :cond_3
-    :goto_0
+    :goto_1
     invoke-super {p0}, Landroid/view/View;->getPaddingStart()I
 
     move-result p1

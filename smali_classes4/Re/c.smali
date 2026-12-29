@@ -1,139 +1,150 @@
-.class public final enum LRe/c;
-.super Ljava/lang/Enum;
+.class public final synthetic LRe/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "LRe/c;",
-        ">;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final enum a:LRe/c;
+# instance fields
+.field public final synthetic a:I
 
-.field public static final enum b:LRe/c;
+.field public final synthetic b:Z
 
-.field public static final enum c:LRe/c;
-
-.field public static final enum d:LRe/c;
-
-.field public static final enum e:LRe/c;
-
-.field public static final enum f:LRe/c;
-
-.field public static final synthetic g:[LRe/c;
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 8
+.method public synthetic constructor <init>(Ljava/lang/Object;ZI)V
+    .locals 0
 
-    new-instance v0, LRe/c;
+    iput p3, p0, LRe/c;->a:I
 
-    const-string v1, "READ_PIXELS_TYPE_DEFAULT"
+    iput-object p1, p0, LRe/c;->c:Ljava/lang/Object;
 
-    const/4 v2, 0x0
+    iput-boolean p2, p0, LRe/c;->b:Z
 
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LRe/c;->a:LRe/c;
-
-    new-instance v1, LRe/c;
-
-    const-string v2, "READ_PIXELS_TYPE_FILM"
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, LRe/c;->b:LRe/c;
-
-    new-instance v2, LRe/c;
-
-    const-string v3, "READ_PIXELS_TYPE_AF_SALIENCY"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, LRe/c;->c:LRe/c;
-
-    new-instance v3, LRe/c;
-
-    const-string v4, "READ_PIXELS_TYPE_AF_SALIENCY_SEPARATION"
-
-    const/4 v5, 0x3
-
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v3, LRe/c;->d:LRe/c;
-
-    new-instance v4, LRe/c;
-
-    const-string v5, "READ_PIXELS_TYPE_FULL"
-
-    const/4 v6, 0x4
-
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v4, LRe/c;->e:LRe/c;
-
-    new-instance v5, LRe/c;
-
-    const-string v6, "READ_PIXES_TYPE_NO_EFFECT"
-
-    const/4 v7, 0x5
-
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v5, LRe/c;->f:LRe/c;
-
-    filled-new-array/range {v0 .. v5}, [LRe/c;
-
-    move-result-object v0
-
-    sput-object v0, LRe/c;->g:[LRe/c;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
 
-    const/4 p0, 0x0
+# virtual methods
+.method public final run()V
+    .locals 5
 
-    throw p0
-.end method
+    iget v0, p0, LRe/c;->a:I
 
-.method public static valueOf(Ljava/lang/String;)LRe/c;
-    .locals 1
+    packed-switch v0, :pswitch_data_0
 
-    const-class v0, LRe/c;
+    iget-object v0, p0, LRe/c;->c:Ljava/lang/Object;
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    check-cast v0, Ldd/b;
 
-    move-result-object p0
+    iget-object v1, v0, Ldd/b;->q:Lcom/xiaomi/milab/videosdk/XmsAudioTrack;
 
-    check-cast p0, LRe/c;
+    if-eqz v1, :cond_4
 
-    return-object p0
-.end method
+    iget-boolean v1, v0, Ldd/b;->s:Z
 
-.method public static values()[LRe/c;
-    .locals 1
+    if-nez v1, :cond_0
 
-    sget-object v0, LRe/c;->g:[LRe/c;
+    goto :goto_0
 
-    invoke-virtual {v0}, [LRe/c;->clone()Ljava/lang/Object;
+    :cond_0
+    iget-boolean p0, p0, LRe/c;->b:Z
+
+    iput-boolean p0, v0, Ldd/b;->v:Z
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    iget-object v3, v0, Ldd/b;->a:Ljava/lang/String;
+
+    const-string v4, "setMuteVideo: "
+
+    invoke-static {v3, v4, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    if-nez p0, :cond_1
+
+    sget-object v2, Lcom/xiaomi/camera/rx/CameraSchedulers;->sSDKScheduler:Lio/reactivex/Scheduler;
+
+    new-instance v3, Lcom/uber/rxdogtag/t;
+
+    const/4 v4, 0x6
+
+    invoke-direct {v3, v0, v4}, Lcom/uber/rxdogtag/t;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v2, v3}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+
+    :cond_1
+    iget-object v0, v0, Ldd/b;->q:Lcom/xiaomi/milab/videosdk/XmsAudioTrack;
+
+    invoke-virtual {v0, v1}, Lcom/xiaomi/milab/videosdk/XmsAudioTrack;->getAudioClip(I)Lcom/xiaomi/milab/videosdk/XmsAudioClip;
 
     move-result-object v0
 
-    check-cast v0, [LRe/c;
+    if-nez v0, :cond_2
 
-    return-object v0
+    goto :goto_0
+
+    :cond_2
+    const-string v1, "audio.volume"
+
+    const-string v2, ""
+
+    invoke-virtual {v0, v1, v2}, Lcom/xiaomi/milab/videosdk/XmsAudioClip;->appendEffect(Ljava/lang/String;Ljava/lang/String;)Lcom/xiaomi/milab/videosdk/XmsAudioFilter;
+
+    move-result-object v0
+
+    const-string v1, "volume.percent"
+
+    if-eqz p0, :cond_3
+
+    const-wide/16 v2, 0x0
+
+    invoke-virtual {v0, v1, v2, v3}, Lcom/xiaomi/milab/videosdk/XmsAudioFilter;->setDoubleParam(Ljava/lang/String;D)V
+
+    goto :goto_0
+
+    :cond_3
+    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+
+    invoke-virtual {v0, v1, v2, v3}, Lcom/xiaomi/milab/videosdk/XmsAudioFilter;->setDoubleParam(Ljava/lang/String;D)V
+
+    :cond_4
+    :goto_0
+    return-void
+
+    :pswitch_0
+    iget-object v0, p0, LRe/c;->c:Ljava/lang/Object;
+
+    check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;
+
+    iget-boolean p0, p0, LRe/c;->b:Z
+
+    invoke-static {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->Gf(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Z)V
+
+    return-void
+
+    :pswitch_1
+    iget-object v0, p0, LRe/c;->c:Ljava/lang/Object;
+
+    check-cast v0, Ldf/t;
+
+    iget-boolean p0, p0, LRe/c;->b:Z
+
+    iput-boolean p0, v0, Ldf/t;->a:Z
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

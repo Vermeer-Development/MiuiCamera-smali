@@ -83,10 +83,6 @@
 # direct methods
 .method public constructor <init>(Ljava/lang/Object;ILcom/google/common/cache/ReferenceEntry;)V
     .locals 0
-    .param p3    # Lcom/google/common/cache/ReferenceEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;I",

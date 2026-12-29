@@ -283,7 +283,7 @@
 
     if-ne v2, v3, :cond_2
 
-    return-object p0
+    goto :goto_2
 
     :cond_2
     if-eq p1, p2, :cond_4
@@ -294,7 +294,7 @@
 
     iput-boolean v1, p0, Landroidx/transition/Visibility$VisibilityInfo;->mVisibilityChange:Z
 
-    goto :goto_2
+    return-object p0
 
     :cond_3
     if-nez p2, :cond_8
@@ -303,7 +303,7 @@
 
     iput-boolean v1, p0, Landroidx/transition/Visibility$VisibilityInfo;->mVisibilityChange:Z
 
-    goto :goto_2
+    return-object p0
 
     :cond_4
     iget-object p1, p0, Landroidx/transition/Visibility$VisibilityInfo;->mEndParent:Landroid/view/ViewGroup;
@@ -314,7 +314,7 @@
 
     iput-boolean v1, p0, Landroidx/transition/Visibility$VisibilityInfo;->mVisibilityChange:Z
 
-    goto :goto_2
+    return-object p0
 
     :cond_5
     iget-object p1, p0, Landroidx/transition/Visibility$VisibilityInfo;->mStartParent:Landroid/view/ViewGroup;
@@ -325,7 +325,7 @@
 
     iput-boolean v1, p0, Landroidx/transition/Visibility$VisibilityInfo;->mVisibilityChange:Z
 
-    goto :goto_2
+    return-object p0
 
     :cond_6
     if-nez p1, :cond_7
@@ -338,7 +338,7 @@
 
     iput-boolean v1, p0, Landroidx/transition/Visibility$VisibilityInfo;->mVisibilityChange:Z
 
-    goto :goto_2
+    return-object p0
 
     :cond_7
     if-nez p2, :cond_8
@@ -439,17 +439,23 @@
     return-object p0
 
     :cond_1
+    move-object v2, p0
+
+    move-object v1, p1
+
+    move-object v4, p2
+
+    move-object v6, p3
+
     iget v3, v0, Landroidx/transition/Visibility$VisibilityInfo;->mStartVisibility:I
 
     iget v5, v0, Landroidx/transition/Visibility$VisibilityInfo;->mEndVisibility:I
 
-    move-object v0, p0
+    move-object v0, v2
 
-    move-object v1, p1
+    move-object v2, v4
 
-    move-object v2, p2
-
-    move-object v4, p3
+    move-object v4, v6
 
     invoke-virtual/range {v0 .. v5}, Landroidx/transition/Visibility;->onDisappear(Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;ILandroidx/transition/TransitionValues;I)Landroid/animation/Animator;
 
@@ -541,7 +547,9 @@
     if-nez p0, :cond_3
 
     :cond_2
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_3
     return v0
@@ -733,7 +741,7 @@
 .end method
 
 .method public onDisappear(Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;ILandroidx/transition/TransitionValues;I)Landroid/animation/Animator;
-    .locals 17
+    .locals 10
     .param p1    # Landroid/view/ViewGroup;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -749,368 +757,357 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    move-object/from16 v2, p2
-
-    move-object/from16 v3, p4
-
-    move/from16 v4, p5
-
     .line 2
-    iget v5, v0, Landroidx/transition/Visibility;->mMode:I
+    iget p3, p0, Landroidx/transition/Visibility;->mMode:I
 
-    const/4 v6, 0x2
+    const/4 v0, 0x2
 
-    and-int/2addr v5, v6
+    and-int/2addr p3, v0
 
-    const/4 v7, 0x0
+    const/4 v1, 0x0
 
-    if-eq v5, v6, :cond_0
+    if-eq p3, v0, :cond_0
 
-    return-object v7
+    goto/16 :goto_6
 
     :cond_0
-    if-nez v2, :cond_1
+    if-nez p2, :cond_1
 
-    return-object v7
+    goto/16 :goto_6
 
     .line 3
     :cond_1
-    iget-object v5, v2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    iget-object p3, p2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    if-eqz v3, :cond_2
+    if-eqz p4, :cond_2
 
     .line 4
-    iget-object v8, v3, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    iget-object v2, p4, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
     goto :goto_0
 
     :cond_2
-    move-object v8, v7
+    move-object v2, v1
 
     .line 5
     :goto_0
-    sget v9, Landroidx/transition/R$id;->save_overlay_view:I
+    sget v3, Landroidx/transition/R$id;->save_overlay_view:I
 
-    invoke-virtual {v5, v9}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+    invoke-virtual {p3, v3}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v4
 
-    check-cast v10, Landroid/view/View;
+    check-cast v4, Landroid/view/View;
 
-    const/4 v11, 0x0
+    const/4 v5, 0x0
 
-    const/4 v12, 0x1
+    const/4 v6, 0x1
 
-    if-eqz v10, :cond_3
+    if-eqz v4, :cond_3
 
-    move-object v8, v7
+    move-object v2, v1
 
-    move v13, v12
+    move v7, v6
 
     goto/16 :goto_5
 
     :cond_3
-    if-eqz v8, :cond_7
+    if-eqz v2, :cond_7
 
     .line 6
-    invoke-virtual {v8}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v10
+    move-result-object v4
 
-    if-nez v10, :cond_4
+    if-nez v4, :cond_4
 
     goto :goto_2
 
     :cond_4
-    const/4 v10, 0x4
+    const/4 v4, 0x4
 
-    if-ne v4, v10, :cond_5
+    if-ne p5, v4, :cond_5
 
     goto :goto_1
 
     :cond_5
-    if-ne v5, v8, :cond_6
+    if-ne p3, v2, :cond_6
 
     :goto_1
-    move-object v10, v8
+    move-object v4, v2
 
-    move v13, v11
+    move v7, v5
 
-    move-object v8, v7
+    move-object v2, v1
 
     goto :goto_3
 
     :cond_6
-    move-object v8, v7
+    move-object v2, v1
 
-    move-object v10, v8
+    move-object v4, v2
 
-    move v13, v12
+    move v7, v6
 
     goto :goto_3
 
     :cond_7
     :goto_2
-    if-eqz v8, :cond_6
+    if-eqz v2, :cond_6
 
-    move-object v10, v7
+    move-object v4, v1
 
-    move v13, v11
+    move v7, v5
 
     :goto_3
-    if-eqz v13, :cond_9
+    if-eqz v7, :cond_9
 
     .line 7
-    invoke-virtual {v5}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {p3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v13
+    move-result-object v7
 
-    if-nez v13, :cond_8
+    if-nez v7, :cond_8
 
     goto :goto_4
 
     .line 8
     :cond_8
-    invoke-virtual {v5}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {p3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v13
+    move-result-object v7
 
-    instance-of v13, v13, Landroid/view/View;
+    instance-of v7, v7, Landroid/view/View;
 
-    if-eqz v13, :cond_9
+    if-eqz v7, :cond_9
 
     .line 9
-    invoke-virtual {v5}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {p3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v13
+    move-result-object v7
 
-    check-cast v13, Landroid/view/View;
+    check-cast v7, Landroid/view/View;
 
     .line 10
-    invoke-virtual {v0, v13, v12}, Landroidx/transition/Transition;->getTransitionValues(Landroid/view/View;Z)Landroidx/transition/TransitionValues;
-
-    move-result-object v14
-
-    .line 11
-    invoke-virtual {v0, v13, v12}, Landroidx/transition/Transition;->getMatchedTransitionValues(Landroid/view/View;Z)Landroidx/transition/TransitionValues;
-
-    move-result-object v15
-
-    .line 12
-    invoke-direct {v0, v14, v15}, Landroidx/transition/Visibility;->getVisibilityChangeInfo(Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroidx/transition/Visibility$VisibilityInfo;
-
-    move-result-object v14
-
-    .line 13
-    iget-boolean v14, v14, Landroidx/transition/Visibility$VisibilityInfo;->mVisibilityChange:Z
-
-    if-nez v14, :cond_a
-
-    .line 14
-    invoke-static {v1, v5, v13}, Landroidx/transition/TransitionUtils;->copyViewImage(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/View;)Landroid/view/View;
+    invoke-virtual {p0, v7, v6}, Landroidx/transition/Transition;->getTransitionValues(Landroid/view/View;Z)Landroidx/transition/TransitionValues;
 
     move-result-object v8
 
+    .line 11
+    invoke-virtual {p0, v7, v6}, Landroidx/transition/Transition;->getMatchedTransitionValues(Landroid/view/View;Z)Landroidx/transition/TransitionValues;
+
+    move-result-object v9
+
+    .line 12
+    invoke-direct {p0, v8, v9}, Landroidx/transition/Visibility;->getVisibilityChangeInfo(Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroidx/transition/Visibility$VisibilityInfo;
+
+    move-result-object v8
+
+    .line 13
+    iget-boolean v8, v8, Landroidx/transition/Visibility$VisibilityInfo;->mVisibilityChange:Z
+
+    if-nez v8, :cond_a
+
+    .line 14
+    invoke-static {p1, p3, v7}, Landroidx/transition/TransitionUtils;->copyViewImage(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/View;)Landroid/view/View;
+
+    move-result-object v2
+
     :cond_9
-    move v13, v11
+    move-object v7, v4
 
-    move-object/from16 v16, v10
+    move-object v4, v2
 
-    move-object v10, v8
+    move-object v2, v7
 
-    move-object/from16 v8, v16
+    move v7, v5
 
     goto :goto_5
 
     .line 15
     :cond_a
-    invoke-virtual {v13}, Landroid/view/View;->getId()I
-
-    move-result v14
-
-    .line 16
-    invoke-virtual {v13}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v13
-
-    if-nez v13, :cond_9
-
-    const/4 v13, -0x1
-
-    if-eq v14, v13, :cond_9
-
-    .line 17
-    invoke-virtual {v1, v14}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v13
-
-    if-eqz v13, :cond_9
-
-    iget-boolean v13, v0, Landroidx/transition/Transition;->mCanRemoveViews:Z
-
-    if-eqz v13, :cond_9
-
-    :goto_4
-    move-object v8, v10
-
-    move v13, v11
-
-    move-object v10, v5
-
-    :goto_5
-    if-eqz v10, :cond_e
-
-    if-nez v13, :cond_b
-
-    .line 18
-    iget-object v4, v2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
-
-    const-string v7, "android:visibility:screenLocation"
-
-    invoke-interface {v4, v7}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, [I
-
-    .line 19
-    aget v7, v4, v11
-
-    .line 20
-    aget v4, v4, v12
-
-    .line 21
-    new-array v6, v6, [I
-
-    .line 22
-    invoke-virtual {v1, v6}, Landroid/view/View;->getLocationOnScreen([I)V
-
-    .line 23
-    aget v8, v6, v11
-
-    sub-int/2addr v7, v8
-
-    invoke-virtual {v10}, Landroid/view/View;->getLeft()I
+    invoke-virtual {v7}, Landroid/view/View;->getId()I
 
     move-result v8
 
-    sub-int/2addr v7, v8
+    .line 16
+    invoke-virtual {v7}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    invoke-virtual {v10, v7}, Landroid/view/View;->offsetLeftAndRight(I)V
+    move-result-object v7
+
+    if-nez v7, :cond_9
+
+    const/4 v7, -0x1
+
+    if-eq v8, v7, :cond_9
+
+    .line 17
+    invoke-virtual {p1, v8}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v7
+
+    if-eqz v7, :cond_9
+
+    iget-boolean v7, p0, Landroidx/transition/Transition;->mCanRemoveViews:Z
+
+    if-eqz v7, :cond_9
+
+    :goto_4
+    move-object v2, v4
+
+    move v7, v5
+
+    move-object v4, p3
+
+    :goto_5
+    if-eqz v4, :cond_e
+
+    if-nez v7, :cond_b
+
+    .line 18
+    iget-object p5, p2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    const-string v1, "android:visibility:screenLocation"
+
+    invoke-interface {p5, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p5
+
+    check-cast p5, [I
+
+    .line 19
+    aget v1, p5, v5
+
+    .line 20
+    aget p5, p5, v6
+
+    .line 21
+    new-array v0, v0, [I
+
+    .line 22
+    invoke-virtual {p1, v0}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    .line 23
+    aget v2, v0, v5
+
+    sub-int/2addr v1, v2
+
+    invoke-virtual {v4}, Landroid/view/View;->getLeft()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    invoke-virtual {v4, v1}, Landroid/view/View;->offsetLeftAndRight(I)V
 
     .line 24
-    aget v6, v6, v12
+    aget v0, v0, v6
 
-    sub-int/2addr v4, v6
+    sub-int/2addr p5, v0
 
-    invoke-virtual {v10}, Landroid/view/View;->getTop()I
+    invoke-virtual {v4}, Landroid/view/View;->getTop()I
 
-    move-result v6
+    move-result v0
 
-    sub-int/2addr v4, v6
+    sub-int/2addr p5, v0
 
-    invoke-virtual {v10, v4}, Landroid/view/View;->offsetTopAndBottom(I)V
+    invoke-virtual {v4, p5}, Landroid/view/View;->offsetTopAndBottom(I)V
 
     .line 25
-    invoke-virtual/range {p1 .. p1}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
 
-    move-result-object v4
+    move-result-object p5
 
-    invoke-virtual {v4, v10}, Landroid/view/ViewGroupOverlay;->add(Landroid/view/View;)V
+    invoke-virtual {p5, v4}, Landroid/view/ViewGroupOverlay;->add(Landroid/view/View;)V
 
     .line 26
     :cond_b
-    invoke-virtual {v0, v1, v10, v2, v3}, Landroidx/transition/Visibility;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
+    invoke-virtual {p0, p1, v4, p2, p4}, Landroidx/transition/Visibility;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
 
-    move-result-object v2
+    move-result-object p2
 
-    if-nez v13, :cond_d
+    if-nez v7, :cond_d
 
-    if-nez v2, :cond_c
+    if-nez p2, :cond_c
 
     .line 27
-    invoke-virtual/range {p1 .. p1}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v0, v10}, Landroid/view/ViewGroupOverlay;->remove(Landroid/view/View;)V
+    invoke-virtual {p0, v4}, Landroid/view/ViewGroupOverlay;->remove(Landroid/view/View;)V
 
-    goto :goto_6
+    return-object p2
 
     .line 28
     :cond_c
-    invoke-virtual {v5, v9, v10}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+    invoke-virtual {p3, v3, v4}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
     .line 29
-    new-instance v3, Landroidx/transition/Visibility$OverlayListener;
+    new-instance p4, Landroidx/transition/Visibility$OverlayListener;
 
-    invoke-direct {v3, v0, v1, v10, v5}, Landroidx/transition/Visibility$OverlayListener;-><init>(Landroidx/transition/Visibility;Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/View;)V
+    invoke-direct {p4, p0, p1, v4, p3}, Landroidx/transition/Visibility$OverlayListener;-><init>(Landroidx/transition/Visibility;Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/View;)V
 
     .line 30
-    invoke-virtual {v2, v3}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p2, p4}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     .line 31
-    invoke-virtual {v2, v3}, Landroid/animation/Animator;->addPauseListener(Landroid/animation/Animator$AnimatorPauseListener;)V
+    invoke-virtual {p2, p4}, Landroid/animation/Animator;->addPauseListener(Landroid/animation/Animator$AnimatorPauseListener;)V
 
     .line 32
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
+    invoke-virtual {p0}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v0, v3}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
+    invoke-virtual {p0, p4}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
 
     :cond_d
-    :goto_6
-    return-object v2
+    return-object p2
 
     :cond_e
-    if-eqz v8, :cond_10
+    if-eqz v2, :cond_10
 
     .line 33
-    invoke-virtual {v8}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
 
-    move-result v5
+    move-result p3
 
     .line 34
-    invoke-static {v8, v11}, Landroidx/transition/ViewUtils;->setTransitionVisibility(Landroid/view/View;I)V
+    invoke-static {v2, v5}, Landroidx/transition/ViewUtils;->setTransitionVisibility(Landroid/view/View;I)V
 
     .line 35
-    invoke-virtual {v0, v1, v8, v2, v3}, Landroidx/transition/Visibility;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
+    invoke-virtual {p0, p1, v2, p2, p4}, Landroidx/transition/Visibility;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
 
-    move-result-object v1
+    move-result-object p1
 
-    if-eqz v1, :cond_f
+    if-eqz p1, :cond_f
 
     .line 36
-    new-instance v2, Landroidx/transition/Visibility$DisappearListener;
+    new-instance p2, Landroidx/transition/Visibility$DisappearListener;
 
-    invoke-direct {v2, v8, v4, v12}, Landroidx/transition/Visibility$DisappearListener;-><init>(Landroid/view/View;IZ)V
+    invoke-direct {p2, v2, p5, v6}, Landroidx/transition/Visibility$DisappearListener;-><init>(Landroid/view/View;IZ)V
 
     .line 37
-    invoke-virtual {v1, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p1, p2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     .line 38
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
+    invoke-virtual {p0}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v0, v2}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
+    invoke-virtual {p0, p2}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
 
-    goto :goto_7
+    return-object p1
 
     .line 39
     :cond_f
-    invoke-static {v8, v5}, Landroidx/transition/ViewUtils;->setTransitionVisibility(Landroid/view/View;I)V
+    invoke-static {v2, p3}, Landroidx/transition/ViewUtils;->setTransitionVisibility(Landroid/view/View;I)V
 
-    :goto_7
-    return-object v1
+    return-object p1
 
     :cond_10
-    return-object v7
+    :goto_6
+    return-object v1
 .end method
 
 .method public setMode(I)V

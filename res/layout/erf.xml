@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/extend_time_watermark_2" android:layout_width="wrap_content" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextView android:textSize="@dimen/bul" android:textColor="#ffffffff" android:id="@id/extend_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:fontFamily="mitype-heavy" android:textAlignment="center" />
-    <TextView android:textSize="@dimen/buo" android:textColor="#ffffffff" android:id="@id/extend_week" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:fontFamily="mipro-light" android:letterSpacing="0.1" />
-    <TextView android:textSize="@dimen/bun" android:textColor="#99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bum" android:text="@string/fqk" android:importantForAccessibility="no" android:fontFamily="mipro-light" android:letterSpacing="0.4" />
+<LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/erf" android:layout_width="@dimen/db_" android:layout_height="@dimen/db_"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/do4" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/street_zoom_ring_item_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:textDirection="ltr" style="@style/hh7" />
+    <TextView android:textSize="@dimen/do7" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/street_zoom_ring_item_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/do8" android:text="mm" android:singleLine="true" android:textDirection="ltr" style="@style/hh7" />
 </LinearLayout>

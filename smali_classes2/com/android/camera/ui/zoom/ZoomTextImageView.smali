@@ -28,6 +28,8 @@
 
 .field public c:Ljava/lang/String;
 
+.field public c0:F
+
 .field public d:Ljava/lang/String;
 
 .field public d0:F
@@ -50,7 +52,7 @@
 
 .field public final i:Landroid/text/TextPaint;
 
-.field public i0:F
+.field public i0:Z
 
 .field public final j:Landroid/text/TextPaint;
 
@@ -58,15 +60,13 @@
 
 .field public final k:Landroid/text/TextPaint;
 
-.field public k0:Z
+.field public k0:F
 
 .field public l:Z
 
-.field public l0:F
+.field public l0:[F
 
 .field public final m:F
-
-.field public m0:[F
 
 .field public n:Z
 
@@ -113,21 +113,21 @@
 
     iput p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
+    iput p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
     iput p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
 
     iput p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
 
     iput p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
 
-    iput p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
-
     const/4 p3, 0x0
 
-    iput-boolean p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k0:Z
+    iput-boolean p3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j0:Z
 
     const/high16 v0, 0x41b80000    # 23.0f
 
-    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->l0:F
+    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k0:F
 
     new-instance v0, Landroid/graphics/Paint;
 
@@ -179,7 +179,7 @@
 
     const/16 v2, 0x1f4
 
-    invoke-static {v0, v1, v2}, Lq6/a;->f(Landroid/graphics/Paint;Ljava/lang/String;I)Z
+    invoke-static {v0, v1, v2}, Ls6/a;->f(Landroid/graphics/Paint;Ljava/lang/String;I)Z
 
     goto :goto_0
 
@@ -192,7 +192,7 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-static {v1, v0}, Lq6/a;->i(Landroid/graphics/Paint;Landroid/graphics/Typeface;)Z
+    invoke-static {v1, v0}, Ls6/a;->i(Landroid/graphics/Paint;Landroid/graphics/Typeface;)Z
 
     :goto_0
     new-instance v0, Landroid/graphics/Paint;
@@ -392,33 +392,33 @@
 
     const/4 v1, 0x1
 
-    sget-object v2, LY/a;->f:LY/a;
+    sget-object v2, La0/a;->f:La0/a;
 
-    invoke-virtual {v2}, LY/a;->i()Z
+    invoke-virtual {v2}, La0/a;->i()Z
 
     move-result v2
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v3
 
-    const-class v4, Lf0/s0;
+    const-class v4, Lh0/y0;
 
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Lf0/s0;
+    check-cast v3, Lh0/y0;
 
-    invoke-virtual {v3}, Lf0/s0;->b()I
+    invoke-virtual {v3}, Lh0/y0;->b()I
 
     move-result v3
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
     const v5, 0x7f060b31
 
-    invoke-virtual {v4, v5, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v5, v2}, La0/d;->a(IZ)I
 
     move-result v4
 
@@ -508,17 +508,17 @@
 
     invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, p2, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, p2, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v8, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v8, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -530,11 +530,11 @@
 
     if-ne p1, v7, :cond_0
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const p2, 0x7f060b34
 
-    invoke-virtual {p1, p2, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, p2, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -552,17 +552,17 @@
 
     iget-object p2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-static {p2, p1}, Lq6/a;->i(Landroid/graphics/Paint;Landroid/graphics/Typeface;)Z
+    invoke-static {p2, p1}, Ls6/a;->i(Landroid/graphics/Paint;Landroid/graphics/Typeface;)Z
 
     iget-object p2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
 
-    invoke-static {p2, p1}, Lq6/a;->i(Landroid/graphics/Paint;Landroid/graphics/Typeface;)Z
+    invoke-static {p2, p1}, Ls6/a;->i(Landroid/graphics/Paint;Landroid/graphics/Typeface;)Z
 
     if-nez v3, :cond_0
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v9, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v9, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -571,17 +571,17 @@
     :cond_0
     if-ne v3, v7, :cond_1
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v9, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v9, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v9, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v9, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -594,7 +594,7 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto/16 :goto_9
+    return-void
 
     :cond_2
     iget-object v6, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
@@ -603,9 +603,9 @@
 
     invoke-virtual {v6, v10}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    sget-object v6, LY/d;->c:LY/d;
+    sget-object v6, La0/d;->c:La0/d;
 
-    invoke-virtual {v6, p2, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v6, p2, v2}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -613,7 +613,7 @@
 
     if-ne v3, v7, :cond_3
 
-    sget-boolean p2, Ls0/e;->n:Z
+    sget-boolean p2, Lu0/d;->n:Z
 
     if-nez p2, :cond_3
 
@@ -627,135 +627,135 @@
     move p2, v0
 
     :goto_0
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v6
 
-    if-eqz v6, :cond_7
+    if-eqz v6, :cond_6
 
     if-eqz v3, :cond_4
 
-    if-ne v3, v1, :cond_6
+    if-ne v3, v1, :cond_d
 
     :cond_4
-    if-nez v2, :cond_6
+    if-nez v2, :cond_d
 
     :cond_5
     :goto_1
     move v0, v1
 
-    :cond_6
-    move p2, v0
-
     goto :goto_4
 
-    :cond_7
-    sget-boolean v6, LG7/b;->i:Z
+    :cond_6
+    sget-boolean v6, LI7/c;->i:Z
 
-    sget-object v6, LG7/b$b;->a:LG7/b;
+    sget-object v6, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v6
 
-    if-eqz v6, :cond_8
+    if-eqz v6, :cond_7
 
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result p1
 
     if-nez p1, :cond_5
 
-    if-eqz p2, :cond_6
+    if-eqz p2, :cond_d
 
     goto :goto_1
 
-    :cond_8
-    sget-boolean v6, LG7/c;->c:Z
+    :cond_7
+    sget-boolean v6, LI7/d;->c:Z
 
-    if-eqz v6, :cond_c
+    if-eqz v6, :cond_b
 
     const/16 p2, 0xa7
 
-    if-eq p1, p2, :cond_a
+    if-eq p1, p2, :cond_9
 
     const/16 p2, 0xb4
 
-    if-ne p1, p2, :cond_9
+    if-ne p1, p2, :cond_8
 
     goto :goto_2
 
-    :cond_9
+    :cond_8
     move p1, v0
 
     goto :goto_3
 
-    :cond_a
+    :cond_9
     :goto_2
     move p1, v1
 
     :goto_3
-    if-ne v3, v7, :cond_b
+    if-ne v3, v7, :cond_a
 
-    sget-boolean p2, Ls0/e;->n:Z
+    sget-boolean p2, Lu0/d;->n:Z
 
     if-nez p2, :cond_5
 
-    :cond_b
-    if-ne v3, v5, :cond_6
+    :cond_a
+    if-ne v3, v5, :cond_d
 
-    if-nez p1, :cond_6
+    if-nez p1, :cond_d
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
-    if-nez p1, :cond_6
+    if-nez p1, :cond_d
 
     goto :goto_1
 
-    :cond_c
-    invoke-static {}, LG7/c;->d()Z
+    :cond_b
+    invoke-static {}, LI7/d;->d()Z
 
     move-result p1
 
-    if-eqz p1, :cond_d
+    if-eqz p1, :cond_c
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p1
 
     if-nez p1, :cond_5
 
-    if-eqz p2, :cond_6
+    if-eqz p2, :cond_d
 
     goto :goto_1
 
+    :cond_c
+    move v0, p2
+
     :cond_d
     :goto_4
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-static {}, Ls0/b;->c()Z
+    invoke-static {}, Lu0/b;->c()Z
 
-    move-result v0
+    move-result p2
 
-    if-nez v0, :cond_10
+    if-nez p2, :cond_10
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
-    move-result v0
+    move-result p2
 
-    if-eqz v0, :cond_e
+    if-eqz p2, :cond_e
 
     goto :goto_5
 
     :cond_e
-    if-eqz p2, :cond_f
+    if-eqz v0, :cond_f
 
     move v8, v9
 
     :cond_f
-    invoke-virtual {p1, v8, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v8, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -763,20 +763,20 @@
 
     :cond_10
     :goto_5
-    const v0, 0x7f0609b0
+    const p2, 0x7f0609b0
 
-    invoke-virtual {p1, v0, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, p2, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
     :goto_6
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->q:I
 
-    if-eqz p2, :cond_11
+    if-eqz v0, :cond_11
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v9, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v9, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -785,14 +785,14 @@
     :cond_11
     invoke-virtual {p0, v4}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->setBackgroundColor(I)V
 
-    goto :goto_9
+    return-void
 
     :cond_12
     new-array p1, v1, [Landroid/view/View;
 
     aput-object p0, p1, v0
 
-    invoke-static {p1}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->m([Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
 
@@ -802,27 +802,27 @@
 
     if-eqz p2, :cond_13
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v7, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v7, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
     goto :goto_7
 
     :cond_13
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v5, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v5, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
     :goto_7
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
-    invoke-virtual {p2, v8, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v8, v2}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -830,14 +830,14 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->setBackgroundColor(I)V
 
-    goto :goto_9
+    return-void
 
     :cond_14
     new-array p1, v1, [Landroid/view/View;
 
     aput-object p0, p1, v0
 
-    invoke-static {p1}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->m([Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
 
@@ -847,27 +847,27 @@
 
     if-eqz p2, :cond_15
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v7, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v7, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
     goto :goto_8
 
     :cond_15
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v5, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v5, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
     :goto_8
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
-    invoke-virtual {p2, v8, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v8, v2}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -880,7 +880,6 @@
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->setBackgroundColor(I)V
 
     :cond_16
-    :goto_9
     return-void
 .end method
 
@@ -901,7 +900,7 @@
 .method public final d(FZ)V
     .locals 7
 
-    invoke-static {p1}, LGg/s;->r(F)F
+    invoke-static {p1}, LC/r2;->u(F)F
 
     move-result p1
 
@@ -941,13 +940,13 @@
     move-result-object v1
 
     :goto_1
-    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j0:Z
 
     const-string v3, ""
 
     if-eqz v2, :cond_c
 
-    iget-object p2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->m0:[F
+    iget-object p2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->l0:[F
 
     if-nez p2, :cond_2
 
@@ -955,7 +954,7 @@
 
     div-float/2addr p1, p2
 
-    iget p2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->l0:F
+    iget p2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k0:F
 
     mul-float/2addr p1, p2
 
@@ -977,7 +976,7 @@
     const/4 p2, 0x0
 
     :goto_2
-    iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->m0:[F
+    iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->l0:[F
 
     array-length v2, v1
 
@@ -997,7 +996,7 @@
 
     if-gez v1, :cond_3
 
-    iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->m0:[F
+    iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->l0:[F
 
     add-int/lit8 p2, p2, 0x1
 
@@ -1045,7 +1044,7 @@
 
     if-eqz p2, :cond_a
 
-    invoke-static {}, LZ5/e;->z1()Z
+    invoke-static {}, Lb6/d;->x1()Z
 
     move-result p2
 
@@ -1057,30 +1056,30 @@
 
     if-nez p2, :cond_a
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p2
 
-    const-class v1, Lf0/Z;
+    const-class v1, Lh0/d0;
 
-    invoke-virtual {p2, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p2, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p2
 
-    check-cast p2, Lf0/Z;
+    check-cast p2, Lh0/d0;
 
     invoke-static {p1}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
 
     move-result p1
 
-    iget-object p2, p2, Lf0/Z;->a:LH9/a;
+    iget-object p2, p2, Lh0/d0;->a:LI9/a;
 
     if-nez p2, :cond_6
 
     goto :goto_5
 
     :cond_6
-    iget-object p2, p2, LH9/a;->h:Ljava/util/ArrayList;
+    iget-object p2, p2, LI9/a;->h:Ljava/util/ArrayList;
 
     invoke-virtual {p2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -1106,9 +1105,9 @@
 
     move-result-object v4
 
-    check-cast v4, LH9/b;
+    check-cast v4, LI9/b;
 
-    iget v5, v4, LH9/b;->c:F
+    iget v5, v4, LI9/b;->c:F
 
     sub-float v5, p1, v5
 
@@ -1129,7 +1128,7 @@
     if-gez v6, :cond_7
 
     :cond_8
-    iget v2, v4, LH9/b;->c:F
+    iget v2, v4, LI9/b;->c:F
 
     move v1, v5
 
@@ -1161,7 +1160,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f14008f
+    const v0, 0x7f140091
 
     filled-new-array {p1}, [Ljava/lang/Object;
 
@@ -1174,7 +1173,7 @@
     :goto_6
     invoke-virtual {p0, v3}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_8
+    return-void
 
     :cond_c
     invoke-virtual {p0, v1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->setText(Ljava/lang/String;)V
@@ -1198,7 +1197,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f140099
+    const v0, 0x7f14009b
 
     filled-new-array {p1}, [Ljava/lang/Object;
 
@@ -1211,12 +1210,11 @@
     :goto_7
     invoke-virtual {p0, v3}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_8
+    return-void
 
     :cond_e
     invoke-virtual {p0, v3}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_8
     return-void
 .end method
 
@@ -1307,7 +1305,7 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->t:Landroid/animation/ObjectAnimator;
 
-    new-instance p2, Lij/g;
+    new-instance p2, Lmj/g;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -1346,1308 +1344,454 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 17
+    .locals 14
 
-    move-object/from16 v6, p0
+    move-object v1, p1
 
-    move-object/from16 v15, p1
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    if-nez v2, :cond_0
 
-    if-nez v0, :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    move-result v2
 
-    move-result v0
-
-    iput v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    iput v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
     :cond_0
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
 
-    if-nez v0, :cond_1
+    if-nez v2, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result v0
+    move-result v2
 
-    iput v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
+    iput v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
 
     :cond_1
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    if-nez v0, :cond_2
+    if-nez v2, :cond_2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v0
+    move-result v2
 
-    iput v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iput v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
     :cond_2
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
-    if-nez v0, :cond_3
+    if-nez v2, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
-    move-result v0
+    move-result v2
 
-    iput v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    iput v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
     :cond_3
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
-    if-nez v0, :cond_4
+    if-nez v2, :cond_4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
-    move-result v0
+    move-result v2
 
-    iput v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iput v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
     :cond_4
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
 
-    if-nez v0, :cond_5
+    if-nez v2, :cond_5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result v0
+    move-result v2
 
-    iput v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
+    iput v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
 
     :cond_5
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v2, v3
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
 
-    sub-int/2addr v0, v1
-
-    int-to-float v0, v0
-
-    const/high16 v14, 0x40000000    # 2.0f
-
-    div-float/2addr v0, v14
-
-    iput v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a:I
-
-    const/4 v13, 0x0
-
-    const-string v12, "mm"
-
-    const-string/jumbo v11, "x"
-
-    const/high16 v16, 0x3f800000    # 1.0f
-
-    packed-switch v0, :pswitch_data_0
-
-    goto/16 :goto_9
-
-    :pswitch_0
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v0, :cond_10
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    add-float/2addr v0, v13
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    sub-int/2addr v2, v3
 
     int-to-float v2, v2
 
-    add-float/2addr v2, v1
+    const/high16 v8, 0x40000000    # 2.0f
 
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    div-float/2addr v2, v8
+
+    iput v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a:I
+
+    const/4 v9, 0x0
+
+    const-string v10, "mm"
+
+    const-string/jumbo v11, "x"
+
+    const/high16 v12, 0x3f800000    # 1.0f
+
+    packed-switch v2, :pswitch_data_0
+
+    goto/16 :goto_8
+
+    :pswitch_0
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_10
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+
+    add-float/2addr v2, v9
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v3
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v5, v5
+
+    add-float/2addr v3, v5
+
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
     int-to-float v3, v3
 
-    add-float/2addr v1, v3
+    add-float/2addr v2, v3
 
-    invoke-virtual {v15, v0, v2, v1}, Landroid/graphics/Canvas;->rotate(FFF)V
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    if-eqz v2, :cond_6
 
-    int-to-float v1, v1
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    add-float/2addr v0, v1
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    invoke-virtual {v15, v13, v0}, Landroid/graphics/Canvas;->translate(FF)V
+    int-to-float v3, v3
 
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    if-eqz v0, :cond_6
+    add-float/2addr v3, v4
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    int-to-float v0, v0
+    add-float/2addr v4, v5
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    div-float/2addr v4, v8
 
-    add-float/2addr v0, v1
+    sub-float/2addr v3, v4
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    neg-float v4, v4
 
-    add-float/2addr v1, v3
+    div-float/2addr v4, v8
 
-    div-float/2addr v1, v14
+    add-float/2addr v4, v12
 
-    sub-float v3, v0, v1
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v14
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    int-to-float v1, v1
+    int-to-float v3, v3
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float/2addr v1, v2
+    add-float/2addr v3, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    add-float/2addr v2, v3
+    add-float/2addr v4, v5
 
-    div-float/2addr v2, v14
+    div-float/2addr v4, v8
 
-    sub-float/2addr v1, v2
+    sub-float/2addr v3, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    neg-float v2, v2
+    neg-float v4, v4
 
-    div-float/2addr v2, v14
+    div-float/2addr v4, v8
 
-    add-float v2, v2, v16
+    add-float/2addr v4, v12
 
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    int-to-float v1, v0
+    int-to-float v3, v2
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
-    sub-int/2addr v2, v0
+    sub-int/2addr v4, v2
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
-    sub-int/2addr v2, v0
+    sub-int/2addr v4, v2
 
-    int-to-float v0, v2
+    int-to-float v2, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    add-float/2addr v0, v2
+    add-float/2addr v2, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    invoke-static {v0, v2, v14, v1}, LA/X;->d(FFFF)F
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
 
     move-result v3
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
-    neg-float v0, v0
+    neg-float v2, v2
 
-    div-float/2addr v0, v14
+    div-float/2addr v2, v8
 
-    add-float v4, v0, v16
+    add-float v4, v2, v12
 
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
     const-string/jumbo v2, "x"
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    int-to-float v1, v0
+    int-to-float v3, v2
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
-    sub-int/2addr v2, v0
+    sub-int/2addr v4, v2
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
-    sub-int/2addr v2, v0
+    sub-int/2addr v4, v2
 
-    int-to-float v0, v2
+    int-to-float v2, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    add-float/2addr v0, v2
+    add-float/2addr v2, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    invoke-static {v0, v2, v14, v1}, LA/X;->d(FFFF)F
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
 
-    move-result v0
+    move-result v2
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
-    neg-float v1, v1
+    neg-float v3, v3
 
-    div-float/2addr v1, v14
+    div-float/2addr v3, v8
 
-    add-float v1, v1, v16
+    add-float/2addr v3, v12
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {v15, v11, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v11, v2, v3, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
     goto :goto_0
 
     :cond_6
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    int-to-float v0, v0
+    int-to-float v3, v3
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float/2addr v0, v1
+    add-float/2addr v3, v4
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    div-float/2addr v1, v14
+    div-float/2addr v4, v8
 
-    sub-float v3, v0, v1
+    sub-float/2addr v3, v4
 
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
     const/4 v4, 0x0
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    int-to-float v1, v1
+    int-to-float v3, v3
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float/2addr v1, v2
+    add-float/2addr v3, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    div-float/2addr v2, v14
+    div-float/2addr v4, v8
 
-    sub-float/2addr v1, v2
+    sub-float/2addr v3, v4
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {v15, v0, v1, v13, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v2, v3, v9, v4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
-
-    div-float/2addr v1, v14
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
-
-    sub-float/2addr v0, v2
-
-    div-float/2addr v0, v14
-
-    sub-float v4, v1, v0
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j:Landroid/text/TextPaint;
-
-    const-string v2, "mm"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
-
-    div-float/2addr v1, v14
-
-    sub-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v2, v1
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
-
-    sub-float/2addr v1, v3
-
-    div-float/2addr v1, v14
-
-    sub-float/2addr v2, v1
-
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v12, v0, v2, v1}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    :goto_0
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_9
-
-    :pswitch_1
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v0, :cond_10
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j0:Z
-
-    if-eqz v0, :cond_7
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    add-float/2addr v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
     int-to-float v2, v2
 
-    add-float/2addr v2, v0
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+    add-float/2addr v2, v3
 
-    invoke-virtual {v15, v1, v2, v0, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
+
+    div-float/2addr v3, v8
+
+    sub-float v3, v2, v3
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v4, v2
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
+
+    sub-float/2addr v2, v5
+
+    div-float/2addr v2, v8
+
+    sub-float/2addr v4, v2
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j:Landroid/text/TextPaint;
+
+    const-string v2, "mm"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v2, v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v2, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
+
+    div-float/2addr v3, v8
+
+    sub-float/2addr v2, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v4, v3
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
+
+    sub-float/2addr v3, v5
+
+    div-float/2addr v3, v8
+
+    sub-float/2addr v4, v3
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v10, v2, v4, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :goto_0
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_1
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_10
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:Z
+
+    if-eqz v2, :cond_7
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v2
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v3, v4, v2, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :cond_7
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
-    move-result-object v0
+    move-result-object v2
 
-    invoke-interface {v0}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+    invoke-interface {v2}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
 
-    move-result-object v0
+    move-result-object v2
 
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-interface {v0, v1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
-
-    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
-
-    move-result-object v0
-
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
-
-    invoke-interface {v0, v1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v2, v1
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v1, v3
-
-    invoke-virtual {v15, v0, v2, v1}, Landroid/graphics/Canvas;->rotate(FFF)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v1, v1
-
-    add-float/2addr v0, v1
-
-    invoke-virtual {v15, v13, v0}, Landroid/graphics/Canvas;->translate(FF)V
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v1, v14
-
-    sub-float v3, v0, v1
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const/4 v4, 0x0
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v2, v14
-
-    sub-float/2addr v1, v2
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v13, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
-
-    div-float/2addr v1, v14
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
-
-    sub-float/2addr v0, v2
-
-    div-float/2addr v0, v14
-
-    sub-float v4, v1, v0
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j:Landroid/text/TextPaint;
-
-    const-string v2, "mm"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
-
-    div-float/2addr v1, v14
-
-    sub-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v2, v1
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
-
-    sub-float/2addr v1, v3
-
-    div-float/2addr v1, v14
-
-    sub-float/2addr v2, v1
-
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v12, v0, v2, v1}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_9
-
-    :pswitch_2
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v0, :cond_10
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    int-to-float v7, v0
-
-    add-float v0, v1, v7
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v2, v1
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v3
-
-    div-float/2addr v3, v14
-
-    sub-float/2addr v1, v3
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v2, v1, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float v2, v1, v7
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v1, v3
-
-    invoke-virtual {v15, v0, v2, v1}, Landroid/graphics/Canvas;->rotate(FFF)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v1, v1
-
-    add-float/2addr v0, v1
-
-    invoke-virtual {v15, v13, v0}, Landroid/graphics/Canvas;->translate(FF)V
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v7
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v1, v14
-
-    sub-float v3, v0, v1
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const/4 v4, 0x0
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v7
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v2, v14
-
-    sub-float/2addr v1, v2
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v13, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float v1, v0, v7
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
-
-    div-float/2addr v2, v14
-
-    sub-float v3, v1, v2
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    add-float v4, v0, v1
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k:Landroid/text/TextPaint;
-
-    const-string v2, "mm"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v7, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
-
-    div-float/2addr v1, v14
-
-    sub-float/2addr v7, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    add-float/2addr v0, v1
-
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v12, v7, v0, v1}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_9
-
-    :pswitch_3
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v0, :cond_10
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
-
-    if-eqz v0, :cond_8
-
-    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
-
-    move-result-object v0
-
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-interface {v0, v1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
-
-    goto :goto_1
-
-    :cond_8
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    :goto_1
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v2, v1
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v1, v3
-
-    invoke-virtual {v15, v0, v2, v1}, Landroid/graphics/Canvas;->rotate(FFF)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v1, v1
-
-    add-float/2addr v0, v1
-
-    invoke-virtual {v15, v13, v0}, Landroid/graphics/Canvas;->translate(FF)V
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v1, v3
-
-    div-float/2addr v1, v14
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v14
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v2, v3
-
-    div-float/2addr v2, v14
-
-    sub-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v2, v2
-
-    div-float/2addr v2, v14
-
-    add-float v2, v2, v16
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v14, v1}, LA/X;->d(FFFF)F
-
-    move-result v3
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v14
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const-string/jumbo v2, "x"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v14, v1}, LA/X;->d(FFFF)F
-
-    move-result v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v1, v1
-
-    div-float/2addr v1, v14
-
-    add-float v1, v1, v16
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v11, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_9
-
-    :pswitch_4
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v0, :cond_10
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v1, 0x7f0709ec
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v2, v13
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
-
-    int-to-float v3, v3
-
-    iget v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
-
-    int-to-float v4, v4
-
-    sub-float/2addr v3, v4
-
-    iget-object v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
-
-    invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-object v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v4}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v4
-
-    div-float/2addr v4, v14
-
-    add-float v8, v4, v13
-
-    iget-object v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v4}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v4
-
-    div-float/2addr v4, v14
-
-    add-float v9, v4, v1
-
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v1
-
-    div-float/2addr v1, v14
-
-    sub-float v10, v2, v1
-
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v1
-
-    div-float/2addr v1, v14
-
-    sub-float v11, v3, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v2
-
-    div-float/2addr v2, v14
-
-    sub-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v3
-
-    div-float/2addr v3, v14
-
-    sub-float/2addr v2, v3
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    move-object/from16 v7, p1
-
-    move-object v5, v12
-
-    move v12, v1
-
-    move v1, v13
-
-    move v13, v2
-
-    move v4, v14
-
-    move-object v14, v3
-
-    invoke-virtual/range {v7 .. v14}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v2, v3
-
-    invoke-virtual {v15, v1, v2}, Landroid/graphics/Canvas;->translate(FF)V
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    int-to-float v7, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v7
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
-
-    add-float/2addr v1, v3
-
-    div-float/2addr v1, v4
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v4
-
-    add-float v8, v0, v16
-
-    iget-object v9, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    move v14, v4
-
-    move v4, v8
-
-    move-object v8, v5
-
-    move-object v5, v9
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v7
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
-
-    add-float/2addr v2, v3
-
-    div-float/2addr v2, v14
-
-    sub-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v2, v2
-
-    div-float/2addr v2, v14
-
-    add-float v2, v2, v16
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    sub-int/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v0, v1
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
-
-    invoke-static {v0, v1, v14, v7}, LA/X;->d(FFFF)F
-
-    move-result v3
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v14
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const-string v2, "mm"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    sub-int/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v0, v1
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
-
-    invoke-static {v0, v1, v14, v7}, LA/X;->d(FFFF)F
-
-    move-result v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v1, v1
-
-    div-float/2addr v1, v14
-
-    add-float v1, v1, v16
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v8, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_9
-
-    :pswitch_5
-    move v1, v13
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v2, :cond_10
-
-    const/4 v2, 0x6
-
-    if-ne v0, v2, :cond_9
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->q:I
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    goto :goto_2
-
-    :cond_9
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    :goto_2
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    invoke-interface {v2, v3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -2655,266 +1799,1050 @@
 
     invoke-interface {v2}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
 
-    move-result-object v7
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v8
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    int-to-float v5, v0
-
-    add-float v10, v2, v5
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v0, v0
-
-    add-float/2addr v0, v2
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v3
-
-    div-float/2addr v3, v14
-
-    sub-float v12, v2, v3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     move-result-object v2
 
-    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
 
-    move-result-object v2
+    invoke-interface {v2, v3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v3
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v5, v5
+
+    add-float/2addr v3, v5
+
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v2, v3
+
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const/4 v4, 0x0
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v9, v4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v2, v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v2, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
+
+    div-float/2addr v3, v8
+
+    sub-float v3, v2, v3
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v4, v2
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
+
+    sub-float/2addr v2, v5
+
+    div-float/2addr v2, v8
+
+    sub-float/2addr v4, v2
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j:Landroid/text/TextPaint;
+
+    const-string v2, "mm"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v2, v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v2, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
+
+    div-float/2addr v3, v8
+
+    sub-float/2addr v2, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v4, v3
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
+
+    sub-float/2addr v3, v5
+
+    div-float/2addr v3, v8
+
+    sub-float/2addr v4, v3
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v10, v2, v4, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_2
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_10
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    int-to-float v6, v2
+
+    add-float v2, v3, v6
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v3
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v5}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v5
+
+    div-float/2addr v5, v8
+
+    sub-float/2addr v3, v5
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v4, v3, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float v4, v3, v6
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v5, v5
+
+    add-float/2addr v3, v5
+
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v2, v3
+
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v6
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const/4 v4, 0x0
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v6
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v9, v4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float v3, v2, v6
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    add-float/2addr v4, v2
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k:Landroid/text/TextPaint;
+
+    const-string v2, "mm"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v6, v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+
+    div-float/2addr v3, v8
+
+    sub-float/2addr v6, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    add-float/2addr v2, v3
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v10, v6, v2, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_3
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_10
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+
+    if-eqz v2, :cond_8
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-interface {v3}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+    invoke-interface {v2}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-interface {v3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->getZoomToggleBackgroundPaddingRes()I
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-interface {v2, v3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
+
+    goto :goto_1
+
+    :cond_8
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    :goto_1
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v3
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v5, v5
+
+    add-float/2addr v3, v5
+
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v2, v3
+
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
 
     move-result v3
 
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
-    move-result v2
+    neg-float v2, v2
 
-    int-to-float v13, v2
+    div-float/2addr v2, v8
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+    add-float v4, v2, v12
 
-    move-object/from16 v9, p1
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
-    move-object v4, v11
+    const-string/jumbo v2, "x"
 
-    move v11, v0
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    move v3, v14
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    move-object v14, v2
+    int-to-float v2, v0
 
-    invoke-interface/range {v7 .. v14}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->drawZoomToggleSingleSelectBackground(Landroid/content/Context;Landroid/graphics/Canvas;FFFFLandroid/graphics/Paint;)V
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    sub-int/2addr v3, v0
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    sub-int/2addr v3, v0
 
-    add-float v7, v2, v5
+    int-to-float v0, v3
 
-    iget v8, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    int-to-float v8, v8
+    add-float/2addr v0, v3
 
-    add-float/2addr v2, v8
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    invoke-virtual {v15, v0, v7, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
+    invoke-static {v0, v3, v8, v2}, LC3/A2;->a(FFFF)F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    move-result v0
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float/2addr v2, v12
+
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v11, v0, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_4
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v0, :cond_10
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v2, 0x7f0709ec
+
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v11
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v0, v0
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    int-to-float v2, v2
+
+    add-float/2addr v2, v9
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->x:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->H:I
+
+    int-to-float v4, v4
+
+    sub-float/2addr v3, v4
+
+    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
+
+    invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v9
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v5}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v5
+
+    div-float/2addr v5, v8
+
+    add-float/2addr v5, v0
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v0
+
+    div-float/2addr v0, v8
+
+    sub-float/2addr v2, v0
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v0
+
+    div-float/2addr v0, v8
+
+    sub-float/2addr v3, v0
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget-object v6, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v6}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v6
+
+    div-float/2addr v6, v8
+
+    sub-float/2addr v0, v6
+
+    iget v6, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget-object v7, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v7}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v7
+
+    div-float/2addr v7, v8
+
+    sub-float/2addr v6, v7
+
+    iget-object v7, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    move v13, v5
+
+    move v5, v0
+
+    move-object v0, v1
+
+    move v1, v4
+
+    move v4, v3
+
+    move v3, v2
+
+    move v2, v13
+
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    move-object v1, v0
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
     int-to-float v2, v2
 
     add-float/2addr v0, v2
 
-    invoke-virtual {v15, v1, v0}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v9, v0}, Landroid/graphics/Canvas;->translate(FF)V
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    int-to-float v6, v11
 
-    add-float/2addr v0, v5
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    add-float/2addr v0, v6
 
-    iget v7, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    add-float/2addr v1, v7
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
 
-    div-float/2addr v1, v3
+    add-float/2addr v3, v4
 
-    sub-float v7, v0, v1
+    div-float/2addr v3, v8
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    sub-float v3, v0, v3
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
     neg-float v0, v0
 
-    div-float/2addr v0, v3
+    div-float/2addr v0, v8
 
-    add-float v8, v0, v16
+    add-float v4, v0, v12
 
-    iget-object v9, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    move v14, v3
-
-    move v3, v7
-
-    move-object v13, v4
-
-    move v4, v8
-
-    move v7, v5
-
-    move-object v5, v9
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float v5, v7, v1
+    add-float/2addr v3, v6
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
 
-    add-float/2addr v1, v2
+    add-float/2addr v4, v5
 
-    div-float/2addr v1, v14
+    div-float/2addr v4, v8
 
-    sub-float/2addr v5, v1
+    sub-float/2addr v3, v4
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    neg-float v1, v1
+    neg-float v4, v4
 
-    div-float/2addr v1, v14
+    div-float/2addr v4, v8
 
-    add-float v1, v1, v16
+    add-float/2addr v4, v12
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {v15, v0, v5, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v2, v3
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v2, v3
 
-    int-to-float v0, v0
+    int-to-float v2, v2
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    add-float/2addr v0, v1
+    add-float/2addr v2, v3
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
 
-    invoke-static {v0, v1, v14, v7}, LA/X;->d(FFFF)F
+    invoke-static {v2, v3, v8, v6}, LC3/A2;->a(FFFF)F
 
     move-result v3
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
-    neg-float v0, v0
+    neg-float v2, v2
 
-    div-float/2addr v0, v14
+    div-float/2addr v2, v8
 
-    add-float v4, v0, v16
+    add-float v4, v2, v12
 
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
-    const-string/jumbo v2, "x"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    const-string v2, "mm"
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v0, v2
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v0, v2
 
     int-to-float v0, v0
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    add-float/2addr v0, v1
+    add-float/2addr v0, v2
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
 
-    invoke-static {v0, v1, v14, v7}, LA/X;->d(FFFF)F
+    invoke-static {v0, v2, v8, v6}, LC3/A2;->a(FFFF)F
 
     move-result v0
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
-    neg-float v1, v1
+    neg-float v2, v2
 
-    div-float/2addr v1, v14
+    div-float/2addr v2, v8
 
-    add-float v1, v1, v16
+    add-float/2addr v2, v12
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {v15, v13, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v10, v0, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    goto/16 :goto_9
+    return-void
 
-    :pswitch_6
-    move v1, v13
-
-    move-object v13, v11
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    :pswitch_5
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
     if-eqz v0, :cond_10
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    const/4 v0, 0x6
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
+    if-ne v2, v0, :cond_9
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->q:I
 
     invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+    goto :goto_2
+
+    :cond_9
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
+
+    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
+
+    :goto_2
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    int-to-float v10, v0
+
+    move v0, v3
+
+    add-float v3, v0, v10
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v0
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {v5}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v5
+
+    div-float/2addr v5, v8
+
+    sub-float v5, v0, v5
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v6
+
+    invoke-interface {v6}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+
+    move-result-object v6
+
+    invoke-interface {v6}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->getZoomToggleBackgroundPaddingRes()I
+
+    move-result v6
+
+    invoke-virtual {v0, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    int-to-float v6, v0
+
+    iget-object v7, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    move-object v0, v2
+
+    move-object v2, p1
+
+    invoke-interface/range {v0 .. v7}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->drawZoomToggleSingleSelectBackground(Landroid/content/Context;Landroid/graphics/Canvas;FFFFLandroid/graphics/Paint;)V
+
+    move-object v1, v2
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float v3, v2, v10
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v2, v4
+
+    invoke-virtual {p1, v0, v3, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v2, v2
+
+    add-float/2addr v0, v2
+
+    invoke-virtual {p1, v9, v0}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v0, v10
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v3, v4
+
+    div-float/2addr v3, v8
+
+    sub-float v3, v0, v3
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v0, v0
+
+    div-float/2addr v0, v8
+
+    add-float v4, v0, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v10
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    sub-int/2addr v2, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v2, v3
+
+    int-to-float v2, v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v3
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v3, v8, v10}, LC3/A2;->a(FFFF)F
+
+    move-result v3
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float v4, v2, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const-string/jumbo v2, "x"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    sub-int/2addr v0, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v0, v2
+
+    int-to-float v0, v0
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v0, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v0, v2, v8, v10}, LC3/A2;->a(FFFF)F
+
+    move-result v0
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float/2addr v2, v12
+
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v11, v0, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_6
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v0, :cond_10
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
+
+    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
 
     if-eqz v0, :cond_a
 
@@ -2926,13 +2854,13 @@
 
     move-result-object v0
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
     invoke-interface {v0, v2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
 
     invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
 
@@ -2942,33 +2870,347 @@
 
     invoke-interface {v0}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
 
-    move-result-object v7
+    move-result-object v0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v8
+    move-result-object v1
 
-    iget v12, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v2, v2
+
+    add-float v3, v5, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v2, v2
+
+    add-float v4, v5, v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v6
+
+    invoke-interface {v6}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+
+    move-result-object v6
+
+    invoke-interface {v6}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->getZoomToggleBackgroundPaddingRes()I
+
+    move-result v6
+
+    invoke-virtual {v2, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v2
+
+    int-to-float v6, v2
+
+    iget-object v7, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    move-object v2, p1
+
+    invoke-interface/range {v0 .. v7}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->drawZoomToggleSingleSelectBackground(Landroid/content/Context;Landroid/graphics/Canvas;FFFFLandroid/graphics/Paint;)V
+
+    move-object v1, v2
+
+    :cond_a
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v2, v4
+
+    invoke-virtual {p1, v0, v3, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v2, v2
+
+    add-float/2addr v0, v2
+
+    invoke-virtual {p1, v9, v0}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+
+    if-eqz v0, :cond_b
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
     int-to-float v0, v0
 
-    add-float v10, v12, v0
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    add-float/2addr v0, v3
 
-    int-to-float v0, v0
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    add-float v11, v12, v0
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    add-float/2addr v3, v4
 
-    move-result-object v0
+    div-float/2addr v3, v8
 
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    sub-float v3, v0, v3
 
-    move-result-object v0
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v0, v0
+
+    div-float/2addr v0, v8
+
+    add-float v4, v0, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v3
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float v4, v2, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const-string/jumbo v2, "x"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v3, v3
+
+    div-float/2addr v3, v8
+
+    add-float/2addr v3, v12
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v11, v2, v3, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    goto :goto_3
+
+    :cond_b
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v4, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :goto_3
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_7
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_10
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
+
+    add-float/2addr v2, v9
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v3
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v5, v5
+
+    add-float/2addr v3, v5
+
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v2, v3
+
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+
+    if-eqz v2, :cond_c
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -2978,1334 +3220,937 @@
 
     move-result-object v2
 
-    invoke-interface {v2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->getZoomToggleBackgroundPaddingRes()I
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-interface {v2, v3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v3
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float v4, v2, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const-string/jumbo v2, "x"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
 
     move-result v2
 
-    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
-    move-result v0
+    neg-float v3, v3
 
-    int-to-float v0, v0
+    div-float/2addr v3, v8
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+    add-float/2addr v3, v12
 
-    move-object/from16 v9, p1
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    move-object v5, v13
-
-    move v13, v0
-
-    move v4, v14
-
-    move-object v14, v2
-
-    invoke-interface/range {v7 .. v14}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->drawZoomToggleSingleSelectBackground(Landroid/content/Context;Landroid/graphics/Canvas;FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_3
-
-    :cond_a
-    move-object v5, v13
-
-    move v4, v14
-
-    :goto_3
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v3, v2
-
-    iget v7, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v7, v7
-
-    add-float/2addr v2, v7
-
-    invoke-virtual {v15, v0, v3, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v0, v2
-
-    invoke-virtual {v15, v1, v0}, Landroid/graphics/Canvas;->translate(FF)V
-
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
-
-    if-eqz v0, :cond_b
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v1, v3
-
-    div-float/2addr v1, v4
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v4
-
-    add-float v7, v0, v16
-
-    iget-object v8, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    move v9, v4
-
-    move v4, v7
-
-    move-object v7, v5
-
-    move-object v5, v8
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v2, v3
-
-    div-float/2addr v2, v9
-
-    sub-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v2, v2
-
-    div-float/2addr v2, v9
-
-    add-float v2, v2, v16
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v3
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const-string/jumbo v2, "x"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v1, v1
-
-    div-float/2addr v1, v9
-
-    add-float v1, v1, v16
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v7, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v11, v2, v3, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
     goto :goto_4
 
-    :cond_b
-    move v9, v4
+    :cond_c
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    int-to-float v0, v0
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    add-float/2addr v0, v1
+    int-to-float v3, v3
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    div-float/2addr v1, v9
+    add-float/2addr v3, v4
 
-    sub-float v3, v0, v1
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    div-float/2addr v4, v8
 
-    neg-float v0, v0
+    sub-float/2addr v3, v4
 
-    div-float/2addr v0, v9
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    add-float v4, v0, v16
+    neg-float v4, v4
 
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+    div-float/2addr v4, v8
 
-    move-object/from16 v0, p0
+    add-float/2addr v4, v12
 
-    move-object/from16 v1, p1
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    int-to-float v1, v1
+    int-to-float v3, v3
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float/2addr v1, v2
+    add-float/2addr v3, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    div-float/2addr v2, v9
+    div-float/2addr v4, v8
 
-    sub-float/2addr v1, v2
+    sub-float/2addr v3, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    neg-float v2, v2
+    neg-float v4, v4
 
-    div-float/2addr v2, v9
+    div-float/2addr v4, v8
 
-    add-float v2, v2, v16
+    add-float/2addr v4, v12
 
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v2, v3, v4, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
     :goto_4
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    goto/16 :goto_9
+    return-void
 
-    :pswitch_7
-    move-object v7, v11
+    :pswitch_8
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    move v1, v13
+    if-eqz v2, :cond_10
 
-    move v9, v14
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
 
-    if-eqz v0, :cond_10
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    add-float/2addr v0, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
     int-to-float v3, v3
 
     add-float/2addr v3, v2
 
-    iget v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
     int-to-float v4, v4
 
-    add-float/2addr v2, v4
+    add-float/2addr v4, v2
 
-    invoke-virtual {v15, v0, v3, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    invoke-virtual {p1, v3, v4, v2, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    int-to-float v2, v2
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
 
-    add-float/2addr v0, v2
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    invoke-virtual {v15, v1, v0}, Landroid/graphics/Canvas;->translate(FF)V
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+    int-to-float v4, v4
 
-    if-eqz v0, :cond_c
+    add-float/2addr v4, v3
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
-    move-result-object v0
+    int-to-float v5, v5
 
-    invoke-interface {v0}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+    add-float/2addr v3, v5
 
-    move-result-object v0
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    iget-object v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    invoke-interface {v0, v1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->setZoomToggleSelectTextColor(Landroid/graphics/Paint;)V
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v1, v3
-
-    div-float/2addr v1, v9
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    int-to-float v3, v3
 
     add-float/2addr v2, v3
 
-    div-float/2addr v2, v9
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
-    sub-float/2addr v1, v2
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    neg-float v2, v2
+    int-to-float v3, v3
 
-    div-float/2addr v2, v9
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float v2, v2, v16
+    add-float/2addr v3, v4
 
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    add-float/2addr v4, v5
 
-    int-to-float v1, v0
+    div-float/2addr v4, v8
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    sub-float/2addr v3, v4
 
-    sub-int/2addr v2, v0
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    neg-float v4, v4
 
-    sub-int/2addr v2, v0
+    div-float/2addr v4, v8
 
-    int-to-float v0, v2
+    add-float/2addr v4, v12
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v3
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const-string/jumbo v2, "x"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    int-to-float v1, v0
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    int-to-float v3, v3
 
-    sub-int/2addr v2, v0
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    add-float/2addr v3, v4
 
-    sub-int/2addr v2, v0
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    int-to-float v0, v2
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    add-float/2addr v4, v5
 
-    add-float/2addr v0, v2
+    div-float/2addr v4, v8
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    sub-float/2addr v3, v4
 
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    move-result v0
+    neg-float v4, v4
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+    div-float/2addr v4, v8
 
-    neg-float v1, v1
+    add-float/2addr v4, v12
 
-    div-float/2addr v1, v9
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    add-float v1, v1, v16
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    invoke-virtual {v15, v7, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v3
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float v4, v2, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const-string/jumbo v2, "x"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v3, v3
+
+    div-float/2addr v3, v8
+
+    add-float/2addr v3, v12
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v11, v2, v3, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_9
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_10
+
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+
+    if-eqz v2, :cond_d
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->s:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
     goto :goto_5
 
-    :cond_c
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    :cond_d
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v1, v9
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v2, v9
-
-    sub-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v2, v2
-
-    div-float/2addr v2, v9
-
-    add-float v2, v2, v16
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
     :goto_5
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
 
-    goto/16 :goto_9
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
 
-    :pswitch_8
-    move-object v7, v11
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    move v1, v13
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    move v9, v14
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v0, :cond_10
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->o:I
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v2, v0
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v3, v0
-
-    iget-object v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v2, v3, v0, v4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
     int-to-float v3, v3
 
     add-float/2addr v3, v2
 
-    iget v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
     int-to-float v4, v4
 
-    add-float/2addr v2, v4
+    add-float/2addr v4, v2
 
-    invoke-virtual {v15, v0, v3, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    invoke-virtual {p1, v3, v4, v2, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    int-to-float v2, v2
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
 
-    add-float/2addr v0, v2
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    invoke-virtual {v15, v1, v0}, Landroid/graphics/Canvas;->translate(FF)V
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    int-to-float v4, v4
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    add-float/2addr v4, v3
 
-    int-to-float v0, v0
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    int-to-float v5, v5
 
-    add-float/2addr v0, v1
+    add-float/2addr v3, v5
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float/2addr v1, v3
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
-    div-float/2addr v1, v9
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    int-to-float v3, v3
 
     add-float/2addr v2, v3
 
-    div-float/2addr v2, v9
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
-    sub-float/2addr v1, v2
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    neg-float v2, v2
+    int-to-float v3, v3
 
-    div-float/2addr v2, v9
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float v2, v2, v16
+    add-float/2addr v3, v4
 
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    add-float/2addr v4, v5
 
-    int-to-float v1, v0
+    div-float/2addr v4, v8
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    sub-float/2addr v3, v4
 
-    sub-int/2addr v2, v0
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    neg-float v4, v4
 
-    sub-int/2addr v2, v0
+    div-float/2addr v4, v8
 
-    int-to-float v0, v2
+    add-float/2addr v4, v12
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v3
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const-string/jumbo v2, "x"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    int-to-float v1, v0
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+    int-to-float v3, v3
 
-    sub-int/2addr v2, v0
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+    add-float/2addr v3, v4
 
-    sub-int/2addr v2, v0
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    int-to-float v0, v2
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    add-float/2addr v4, v5
 
-    add-float/2addr v0, v2
+    div-float/2addr v4, v8
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    sub-float/2addr v3, v4
 
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    move-result v0
+    neg-float v4, v4
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+    div-float/2addr v4, v8
 
-    neg-float v1, v1
+    add-float/2addr v4, v12
 
-    div-float/2addr v1, v9
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    add-float v1, v1, v16
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    invoke-virtual {v15, v7, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    int-to-float v3, v2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
 
-    goto/16 :goto_9
+    sub-int/2addr v4, v2
 
-    :pswitch_9
-    move-object v7, v11
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
 
-    move v1, v13
+    sub-int/2addr v4, v2
 
-    move v9, v14
+    int-to-float v2, v4
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    if-eqz v0, :cond_10
+    add-float/2addr v2, v4
 
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
 
-    if-eqz v0, :cond_d
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    move-result v3
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->s:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float v4, v2, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const-string/jumbo v2, "x"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v3, v3
+
+    div-float/2addr v3, v8
+
+    add-float/2addr v3, v12
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v11, v2, v3, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+
+    :pswitch_a
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_10
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+
+    int-to-float v4, v4
+
+    add-float/2addr v4, v2
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v3, v4, v2, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+
+    if-eqz v2, :cond_e
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->s:I
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
     goto :goto_6
 
-    :cond_d
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    :cond_e
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
 
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
     :goto_6
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
 
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v2, v0
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v3, v0
-
-    iget-object v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v2, v3, v0, v4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v3, v3
-
-    add-float/2addr v3, v2
-
-    iget v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
     int-to-float v4, v4
 
-    add-float/2addr v2, v4
+    add-float/2addr v4, v3
 
-    invoke-virtual {v15, v0, v3, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    int-to-float v5, v5
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    add-float/2addr v3, v5
 
-    int-to-float v2, v2
+    invoke-virtual {p1, v2, v4, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    add-float/2addr v0, v2
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    invoke-virtual {v15, v1, v0}, Landroid/graphics/Canvas;->translate(FF)V
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v1, v3
-
-    div-float/2addr v1, v9
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v2, v3
-
-    div-float/2addr v2, v9
-
-    sub-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v2, v2
-
-    div-float/2addr v2, v9
-
-    add-float v2, v2, v16
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v3
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const-string/jumbo v2, "x"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v1, v1
-
-    div-float/2addr v1, v9
-
-    add-float v1, v1, v16
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v7, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_9
-
-    :pswitch_a
-    move-object v7, v11
-
-    move v1, v13
-
-    move v9, v14
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    if-eqz v0, :cond_10
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->p:I
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v2, v2
-
-    add-float/2addr v2, v0
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
 
     int-to-float v3, v3
 
-    add-float/2addr v3, v0
+    add-float/2addr v2, v3
 
-    iget-object v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f:Landroid/graphics/Paint;
+    invoke-virtual {p1, v9, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
-    invoke-virtual {v15, v2, v3, v0, v4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
 
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
+    if-eqz v2, :cond_f
 
-    if-eqz v0, :cond_e
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->s:I
+    int-to-float v3, v3
 
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    move-object v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v3
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    add-float/2addr v4, v5
+
+    div-float/2addr v4, v8
+
+    sub-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+
+    neg-float v4, v4
+
+    div-float/2addr v4, v8
+
+    add-float/2addr v4, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v3
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v2, v2
+
+    div-float/2addr v2, v8
+
+    add-float v4, v2, v12
+
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
+
+    const-string/jumbo v2, "x"
+
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+
+    int-to-float v3, v2
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
+
+    sub-int/2addr v4, v2
+
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
+
+    sub-int/2addr v4, v2
+
+    int-to-float v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    add-float/2addr v2, v4
+
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+
+    invoke-static {v2, v4, v8, v3}, LC3/A2;->a(FFFF)F
+
+    move-result v2
+
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
+    neg-float v3, v3
+
+    div-float/2addr v3, v8
+
+    add-float/2addr v3, v12
+
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v11, v2, v3, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
     goto :goto_7
 
-    :cond_e
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
+    :cond_f
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->r:I
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    :goto_7
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->u:F
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
     int-to-float v3, v3
 
-    add-float/2addr v3, v2
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    iget v4, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    add-float/2addr v3, v4
 
-    int-to-float v4, v4
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    add-float/2addr v2, v4
+    div-float/2addr v4, v8
 
-    invoke-virtual {v15, v0, v3, v2}, Landroid/graphics/Canvas;->rotate(FFF)V
+    sub-float/2addr v3, v4
 
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->C:I
+    neg-float v4, v4
 
-    int-to-float v2, v2
+    div-float/2addr v4, v8
 
-    add-float/2addr v0, v2
+    add-float/2addr v4, v12
 
-    invoke-virtual {v15, v1, v0}, Landroid/graphics/Canvas;->translate(FF)V
+    iget-object v5, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
 
-    iget-boolean v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->n:Z
-
-    if-eqz v0, :cond_f
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    add-float/2addr v1, v3
-
-    div-float/2addr v1, v9
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
 
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
 
-    int-to-float v1, v1
+    int-to-float v3, v3
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
 
-    add-float/2addr v1, v2
+    add-float/2addr v3, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
 
-    iget v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
+    div-float/2addr v4, v8
 
-    add-float/2addr v2, v3
+    sub-float/2addr v3, v4
 
-    div-float/2addr v2, v9
+    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
 
-    sub-float/2addr v1, v2
+    neg-float v4, v4
 
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
+    div-float/2addr v4, v8
 
-    neg-float v2, v2
+    add-float/2addr v4, v12
 
-    div-float/2addr v2, v9
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
-    add-float v2, v2, v16
+    invoke-virtual {p1, v2, v3, v4, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v3
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    const-string/jumbo v2, "x"
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v0
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->w:I
-
-    sub-int/2addr v2, v0
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->A:I
-
-    sub-int/2addr v2, v0
-
-    int-to-float v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    add-float/2addr v0, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->Q:F
-
-    invoke-static {v0, v2, v9, v1}, LA/X;->d(FFFF)F
-
-    move-result v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    neg-float v1, v1
-
-    div-float/2addr v1, v9
-
-    add-float v1, v1, v16
-
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v7, v0, v1, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_8
-
-    :cond_f
-    iget-object v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v0, v0
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v0, v1
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v1, v9
-
-    sub-float v3, v0, v1
-
-    iget v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v0, v0
-
-    div-float/2addr v0, v9
-
-    add-float v4, v0, v16
-
-    iget-object v5, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i:Landroid/text/TextPaint;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->a(Landroid/graphics/Canvas;Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    iget-object v0, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c:Ljava/lang/String;
-
-    iget v1, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->y:I
-
-    int-to-float v1, v1
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->M:F
-
-    add-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    div-float/2addr v2, v9
-
-    sub-float/2addr v1, v2
-
-    iget v2, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
-
-    neg-float v2, v2
-
-    div-float/2addr v2, v9
-
-    add-float v2, v2, v16
-
-    iget-object v3, v6, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
-
-    invoke-virtual {v15, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    :goto_8
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    :goto_7
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
     :cond_10
-    :goto_9
+    :goto_8
     return-void
 
     :pswitch_data_0
@@ -4353,7 +4198,7 @@
 .method public setBaseFocalLens(F)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->l0:F
+    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k0:F
 
     return-void
 .end method
@@ -4369,7 +4214,7 @@
 .method public setFocalLengthMap([F)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->m0:[F
+    iput-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->l0:[F
 
     return-void
 .end method
@@ -4377,7 +4222,7 @@
 .method public setIsShowRatioAsFocalLens(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j0:Z
 
     return-void
 .end method
@@ -4421,7 +4266,7 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
+    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
 
@@ -4429,7 +4274,7 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
+    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e0:F
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h:Landroid/graphics/Paint;
 
@@ -4445,7 +4290,7 @@
 
     add-float/2addr v0, p1
 
-    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->f0:F
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
@@ -4461,7 +4306,7 @@
 
     add-float/2addr v0, p1
 
-    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
+    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e:Landroid/graphics/Paint;
 
@@ -4471,11 +4316,11 @@
 
     move-result p1
 
+    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->g0:F
+
+    iget p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c0:F
+
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->h0:F
-
-    iget p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d0:F
-
-    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:F
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 

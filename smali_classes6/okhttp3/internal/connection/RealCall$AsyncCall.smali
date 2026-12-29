@@ -29,7 +29,7 @@
         "(Lokhttp3/internal/connection/RealCall;Lokhttp3/Callback;)V",
         "Lokhttp3/internal/connection/RealCall;",
         "other",
-        "Lkf/A;",
+        "Lnf/x;",
         "reuseCallsPerHostFrom",
         "(Lokhttp3/internal/connection/RealCall$AsyncCall;)V",
         "Ljava/util/concurrent/ExecutorService;",
@@ -87,7 +87,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -184,12 +184,12 @@
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p1
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_0
     move-exception p1
@@ -227,10 +227,9 @@
 
     invoke-virtual {p1, p0}, Lokhttp3/Dispatcher;->finished$okhttp(Lokhttp3/internal/connection/RealCall$AsyncCall;)V
 
-    :goto_1
     return-void
 
-    :goto_2
+    :goto_1
     iget-object v0, p0, Lokhttp3/internal/connection/RealCall$AsyncCall;->this$0:Lokhttp3/internal/connection/RealCall;
 
     invoke-virtual {v0}, Lokhttp3/internal/connection/RealCall;->getClient()Lokhttp3/OkHttpClient;
@@ -420,7 +419,7 @@
 
     invoke-direct {v4, v5}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v4, v0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {v4, v0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     iget-object v5, p0, Lokhttp3/internal/connection/RealCall$AsyncCall;->responseCallback:Lokhttp3/Callback;
 

@@ -139,13 +139,13 @@
     :cond_0
     invoke-static {p1, p0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance p0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-
-    move-object v2, p0
+    new-instance v2, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     invoke-direct/range {v2 .. v11}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IIZIZLjava/lang/String;ILjava/lang/String;Lcom/google/android/gms/common/server/converter/zaa;)V
 
-    return-object p0
+    return-object v2
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

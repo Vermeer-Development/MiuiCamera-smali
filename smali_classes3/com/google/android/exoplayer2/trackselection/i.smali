@@ -4,10 +4,12 @@
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/media/Spatializer;Landroidx/emoji2/text/a;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
+.method public static bridge synthetic a(Landroid/media/Spatializer;)Z
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Landroid/media/Spatializer;->addOnSpatializerStateChangedListener(Ljava/util/concurrent/Executor;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
+    invoke-virtual {p0}, Landroid/media/Spatializer;->isEnabled()Z
 
-    return-void
+    move-result p0
+
+    return p0
 .end method

@@ -227,7 +227,7 @@
 
     invoke-static {p0, p2, p3, p4}, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpAacReader;->outputSampleMetadata(Lcom/google/android/exoplayer2/extractor/TrackOutput;JI)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 p4, p4, 0x7
@@ -282,7 +282,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 

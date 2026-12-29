@@ -45,7 +45,7 @@
 
 # direct methods
 .method private constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lcom/google/firebase/inject/Provider;Ljava/util/concurrent/Executor;)V
-    .locals 6
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -62,26 +62,24 @@
         }
     .end annotation
 
+    move-object v0, p2
+
+    move-object p2, p3
+
+    move-object p3, p5
+
+    move-object p5, p1
+
     .line 1
-    new-instance v1, Lcom/google/firebase/components/Lazy;
+    new-instance p1, Lcom/google/firebase/components/Lazy;
 
-    new-instance v0, Lcom/google/firebase/heartbeatinfo/a;
+    new-instance v1, Lcom/google/firebase/heartbeatinfo/a;
 
-    invoke-direct {v0, p1, p2}, Lcom/google/firebase/heartbeatinfo/a;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct {v1, p5, v0}, Lcom/google/firebase/heartbeatinfo/a;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
-    invoke-direct {v1, v0}, Lcom/google/firebase/components/Lazy;-><init>(Lcom/google/firebase/inject/Provider;)V
+    invoke-direct {p1, v1}, Lcom/google/firebase/components/Lazy;-><init>(Lcom/google/firebase/inject/Provider;)V
 
-    move-object v0, p0
-
-    move-object v2, p3
-
-    move-object v3, p5
-
-    move-object v4, p4
-
-    move-object v5, p1
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;-><init>(Lcom/google/firebase/inject/Provider;Ljava/util/Set;Ljava/util/concurrent/Executor;Lcom/google/firebase/inject/Provider;Landroid/content/Context;)V
+    invoke-direct/range {p0 .. p5}, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;-><init>(Lcom/google/firebase/inject/Provider;Ljava/util/Set;Ljava/util/concurrent/Executor;Lcom/google/firebase/inject/Provider;Landroid/content/Context;)V
 
     return-void
 .end method
@@ -244,9 +242,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/google/firebase/heartbeatinfo/b;
+    new-instance v2, Lcom/google/firebase/heartbeatinfo/c;
 
-    invoke-direct {v2, v0}, Lcom/google/firebase/heartbeatinfo/b;-><init>(Lcom/google/firebase/components/Qualified;)V
+    invoke-direct {v2, v0}, Lcom/google/firebase/heartbeatinfo/c;-><init>(Lcom/google/firebase/components/Qualified;)V
 
     invoke-virtual {v1, v2}, Lcom/google/firebase/components/Component$Builder;->factory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component$Builder;
 
@@ -270,41 +268,39 @@
 .end method
 
 .method private static synthetic lambda$component$3(Lcom/google/firebase/components/Qualified;Lcom/google/firebase/components/ComponentContainer;)Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
+    new-instance v0, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
 
-    const-class v0, Landroid/content/Context;
+    const-class v1, Landroid/content/Context;
 
-    invoke-interface {p1, v0}, Lcom/google/firebase/components/ComponentContainer;->get(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-interface {p1, v1}, Lcom/google/firebase/components/ComponentContainer;->get(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v0
-
-    move-object v1, v0
+    move-result-object v1
 
     check-cast v1, Landroid/content/Context;
 
-    const-class v0, Lcom/google/firebase/FirebaseApp;
+    const-class v2, Lcom/google/firebase/FirebaseApp;
 
-    invoke-interface {p1, v0}, Lcom/google/firebase/components/ComponentContainer;->get(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/google/firebase/FirebaseApp;
-
-    invoke-virtual {v0}, Lcom/google/firebase/FirebaseApp;->getPersistenceKey()Ljava/lang/String;
+    invoke-interface {p1, v2}, Lcom/google/firebase/components/ComponentContainer;->get(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v2
 
-    const-class v0, Lcom/google/firebase/heartbeatinfo/HeartBeatConsumer;
+    check-cast v2, Lcom/google/firebase/FirebaseApp;
 
-    invoke-interface {p1, v0}, Lcom/google/firebase/components/ComponentContainer;->setOf(Ljava/lang/Class;)Ljava/util/Set;
+    invoke-virtual {v2}, Lcom/google/firebase/FirebaseApp;->getPersistenceKey()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-class v3, Lcom/google/firebase/heartbeatinfo/HeartBeatConsumer;
+
+    invoke-interface {p1, v3}, Lcom/google/firebase/components/ComponentContainer;->setOf(Ljava/lang/Class;)Ljava/util/Set;
 
     move-result-object v3
 
-    const-class v0, Lcom/google/firebase/platforminfo/UserAgentPublisher;
+    const-class v4, Lcom/google/firebase/platforminfo/UserAgentPublisher;
 
-    invoke-interface {p1, v0}, Lcom/google/firebase/components/ComponentContainer;->getProvider(Ljava/lang/Class;)Lcom/google/firebase/inject/Provider;
+    invoke-interface {p1, v4}, Lcom/google/firebase/components/ComponentContainer;->getProvider(Ljava/lang/Class;)Lcom/google/firebase/inject/Provider;
 
     move-result-object v4
 
@@ -316,11 +312,9 @@
 
     check-cast v5, Ljava/util/concurrent/Executor;
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lcom/google/firebase/inject/Provider;Ljava/util/concurrent/Executor;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method private synthetic lambda$getHeartBeatsHeader$1()Ljava/lang/String;
@@ -652,7 +646,7 @@
 .end method
 
 .method public getHeartBeatsHeader()Lcom/google/android/gms/tasks/Task;
-    .locals 3
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -681,11 +675,9 @@
     :cond_0
     iget-object v0, p0, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;->backgroundExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LHb/e;
+    new-instance v1, Lcom/google/firebase/heartbeatinfo/b;
 
-    const/4 v2, 0x3
-
-    invoke-direct {v1, p0, v2}, LHb/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0}, Lcom/google/firebase/heartbeatinfo/b;-><init>(Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;)V
 
     invoke-static {v0, v1}, Lcom/google/android/gms/tasks/Tasks;->call(Ljava/util/concurrent/Executor;Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
 
@@ -695,7 +687,7 @@
 .end method
 
 .method public registerHeartBeat()Lcom/google/android/gms/tasks/Task;
-    .locals 3
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -739,11 +731,9 @@
     :cond_1
     iget-object v0, p0, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;->backgroundExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, Landroidx/work/impl/e;
+    new-instance v1, Lcom/google/firebase/heartbeatinfo/d;
 
-    const/4 v2, 0x2
-
-    invoke-direct {v1, p0, v2}, Landroidx/work/impl/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0}, Lcom/google/firebase/heartbeatinfo/d;-><init>(Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;)V
 
     invoke-static {v0, v1}, Lcom/google/android/gms/tasks/Tasks;->call(Ljava/util/concurrent/Executor;Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
 

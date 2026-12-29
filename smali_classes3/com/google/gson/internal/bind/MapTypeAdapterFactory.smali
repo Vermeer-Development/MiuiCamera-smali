@@ -65,13 +65,12 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     sget-object p0, Lcom/google/gson/internal/bind/TypeAdapters;->BOOLEAN_AS_STRING:Lcom/google/gson/TypeAdapter;
 
-    :goto_1
     return-object p0
 .end method
 
@@ -147,13 +146,11 @@
 
     move-result-object v10
 
-    new-instance p2, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;
+    new-instance v3, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;
 
     aget-object v6, v0, v1
 
     aget-object v8, v0, v2
-
-    move-object v3, p2
 
     move-object v4, p0
 
@@ -161,5 +158,5 @@
 
     invoke-direct/range {v3 .. v10}, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;-><init>(Lcom/google/gson/internal/bind/MapTypeAdapterFactory;Lcom/google/gson/Gson;Ljava/lang/reflect/Type;Lcom/google/gson/TypeAdapter;Ljava/lang/reflect/Type;Lcom/google/gson/TypeAdapter;Lcom/google/gson/internal/ObjectConstructor;)V
 
-    return-object p2
+    return-object v3
 .end method

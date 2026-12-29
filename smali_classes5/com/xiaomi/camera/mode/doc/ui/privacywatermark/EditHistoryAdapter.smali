@@ -55,7 +55,7 @@
 
 # virtual methods
 .method public final onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
-    .locals 2
+    .locals 1
     .param p1    # Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -75,15 +75,13 @@
 
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-static {v0}, LM/i;->o(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->o(Landroid/view/View;)V
 
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    new-instance v0, LL2/m;
+    new-instance v0, Lob/a;
 
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1, p0, p2}, LL2/m;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p2}, Lob/a;-><init>(Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;Ljava/lang/String;)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -107,7 +105,7 @@
 
     move-result-object p0
 
-    sget p2, Leb/f;->item_privacy_watermark_edit_history:I
+    sget p2, Lgb/f;->item_privacy_watermark_edit_history:I
 
     const/4 v0, 0x0
 

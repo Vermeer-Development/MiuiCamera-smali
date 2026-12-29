@@ -89,7 +89,9 @@
 
     invoke-virtual {p0, v3}, Lcom/google/firebase/crashlytics/internal/stacktrace/MiddleOutStrategy;->getTrimmedStackTrace([Ljava/lang/StackTraceElement;)[Ljava/lang/StackTraceElement;
 
-    move-result-object v3
+    move-result-object p0
+
+    return-object p0
 
     :cond_3
     return-object v3

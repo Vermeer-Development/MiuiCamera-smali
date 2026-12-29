@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Action;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
@@ -27,7 +27,7 @@
 
 
 # virtual methods
-.method public final run()V
+.method public final accept(Ljava/lang/Object;)V
     .locals 1
 
     iget v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/h;->a:I
@@ -36,14 +36,16 @@
 
     packed-switch v0, :pswitch_data_0
 
-    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;
+    check-cast p1, LN0/W;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;->Pj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->bj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LN0/W;)V
 
     return-void
 
     :pswitch_0
-    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->gh(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;)V
+    check-cast p1, LU3/e;
+
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->af(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LU3/e;)V
 
     return-void
 

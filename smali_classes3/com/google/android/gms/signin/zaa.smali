@@ -19,15 +19,13 @@
 
     check-cast p4, Lcom/google/android/gms/signin/SignInOptions;
 
-    new-instance p0, Lcom/google/android/gms/signin/internal/SignInClientImpl;
+    new-instance v0, Lcom/google/android/gms/signin/internal/SignInClientImpl;
 
     const/4 v3, 0x1
 
     invoke-static {p3}, Lcom/google/android/gms/signin/internal/SignInClientImpl;->createBundleFromClientSettings(Lcom/google/android/gms/common/internal/ClientSettings;)Landroid/os/Bundle;
 
     move-result-object v5
-
-    move-object v0, p0
 
     move-object v1, p1
 
@@ -41,5 +39,5 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/gms/signin/internal/SignInClientImpl;-><init>(Landroid/content/Context;Landroid/os/Looper;ZLcom/google/android/gms/common/internal/ClientSettings;Landroid/os/Bundle;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)V
 
-    return-object p0
+    return-object v0
 .end method

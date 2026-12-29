@@ -75,11 +75,11 @@
 .method public constructor <init>(Ljavax/net/ssl/X509TrustManager;Landroid/net/http/X509TrustManagerExtensions;)V
     .locals 1
 
-    const-string/jumbo v0, "trustManager"
+    const-string v0, "trustManager"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "x509TrustManagerExtensions"
+    const-string v0, "x509TrustManagerExtensions"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -151,7 +151,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "x509TrustManagerExtensio\u2026ficates, \"RSA\", hostname)"
+    const-string p1, "x509TrustManagerExtensio\u2026ficates, \"RSA\", hostname)"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_0
@@ -201,12 +201,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

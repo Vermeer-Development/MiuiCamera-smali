@@ -129,7 +129,7 @@
 
     const-wide/16 v0, -0x1
 
-    goto :goto_1
+    return-wide v0
 
     :cond_1
     iget-object v0, p0, Lokhttp3/internal/http2/Http2Connection$special$$inlined$schedule$1;->this$0:Lokhttp3/internal/http2/Http2Connection;
@@ -138,7 +138,6 @@
 
     iget-wide v0, p0, Lokhttp3/internal/http2/Http2Connection$special$$inlined$schedule$1;->$pingIntervalNanos$inlined:J
 
-    :goto_1
     return-wide v0
 
     :catchall_0

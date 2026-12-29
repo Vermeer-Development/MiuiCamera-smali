@@ -16,7 +16,7 @@
         "Landroid/net/ConnectivityManager;",
         "Landroid/net/ConnectivityManager$NetworkCallback;",
         "networkCallback",
-        "Lkf/A;",
+        "Lnf/x;",
         "unregisterNetworkCallbackCompat",
         "(Landroid/net/ConnectivityManager;Landroid/net/ConnectivityManager$NetworkCallback;)V",
         "Landroid/net/Network;",

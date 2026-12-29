@@ -24,133 +24,71 @@
 
 # virtual methods
 .method public final onClick(Landroid/view/View;)V
-    .locals 2
+    .locals 1
 
     iget p0, p0, LN1/b;->a:I
 
     packed-switch p0, :pswitch_data_0
 
-    invoke-static {}, LF0/f;->c()LF0/f;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, LF0/f;->d()V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->o0(Landroid/view/View;)V
 
     return-void
 
     :pswitch_0
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->h3(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->F0(Landroid/view/View;)V
 
     return-void
 
     :pswitch_1
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->A(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->Z6(Landroid/view/View;)V
 
     return-void
 
     :pswitch_2
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->L(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->T2(Landroid/view/View;)V
 
     return-void
 
     :pswitch_3
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    sget v0, Lcom/android/camera/module/O;->a:I
-
-    iput v0, p0, Lf0/q0;->s:I
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v0
-
-    iput-object v0, p0, Le0/o;->n:Ljava/lang/Float;
-
-    invoke-static {}, LV3/A0;->a()LV3/A0;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p1
-
-    const v0, 0x7f1401cb
-
-    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    const/16 v0, 0xba
-
-    invoke-interface {p0, v0, p1}, LV3/A0;->Y5(ILjava/lang/String;)V
-
-    :cond_0
-    new-instance p0, LUb/h;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const-string p1, "key_common_tips"
-
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
-
-    new-instance p1, LUb/f;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object p1, p0, LUb/h;->b:LUb/f;
-
-    new-instance p1, LXb/a;
-
-    const-string v0, "attr_asd_detect_tip"
-
-    const-string v1, "ai_goto_doc"
-
-    invoke-direct {p1, v0, v1}, LXb/a;-><init>(Ljava/lang/String;Ljava/lang/Object;)V
-
-    invoke-virtual {p0, p1}, LUb/h;->a(Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->i8(Landroid/view/View;)V
 
     return-void
 
     :pswitch_4
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->s4(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_5
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->a1(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_6
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->G0(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_7
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->P(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_8
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->k(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_9
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Ld1/a;
+    new-instance p1, LA2/a;
 
-    const/4 v0, 0x0
+    const/16 v0, 0x15
 
-    invoke-direct {p1, v0}, Ld1/a;-><init>(I)V
+    invoke-direct {p1, v0}, LA2/a;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -158,6 +96,11 @@
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
         :pswitch_4
         :pswitch_3
         :pswitch_2

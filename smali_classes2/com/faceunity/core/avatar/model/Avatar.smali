@@ -39,7 +39,7 @@
         "component",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "addComponent",
         "(Lcom/faceunity/core/entity/FUBundleData;Z)V",
         "",
@@ -74,7 +74,7 @@
         "Lkotlin/Function0;",
         "unit",
         "reentrantLock$lib_core_release",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "reentrantLock",
         "Lcom/faceunity/core/avatar/entity/FUAAvatarData;",
         "buildFUAAvatarData$lib_core_release",
@@ -440,7 +440,7 @@
 .end method
 
 .method private final doReplaceAvatarBundle(Ljava/util/HashMap;Ljava/util/HashMap;Z)V
-    .locals 9
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -455,44 +455,44 @@
         }
     .end annotation
 
-    new-instance v6, Ljava/util/ArrayList;
+    new-instance v3, Ljava/util/ArrayList;
 
-    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v7, Ljava/util/ArrayList;
+    new-instance v4, Ljava/util/ArrayList;
 
-    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v8, Lcom/faceunity/core/avatar/model/Avatar$doReplaceAvatarBundle$1;
-
-    move-object v0, v8
+    new-instance v0, Lcom/faceunity/core/avatar/model/Avatar$doReplaceAvatarBundle$1;
 
     move-object v1, p0
 
     move-object v2, p1
 
-    move-object v3, v6
+    move-object v5, v4
 
     move-object v4, p2
 
-    move-object v5, v7
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/avatar/model/Avatar$doReplaceAvatarBundle$1;-><init>(Lcom/faceunity/core/avatar/model/Avatar;Ljava/util/HashMap;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/ArrayList;)V
 
-    invoke-virtual {p0, v8}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    move-object v4, v5
 
-    invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
+    invoke-virtual {v1, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
-    move-result p1
+    invoke-virtual {v1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
 
-    if-nez p1, :cond_0
+    move-result p0
+
+    if-nez p0, :cond_0
 
     return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
+    invoke-virtual {v1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
 
     move-result-object v0
+
+    move-object p0, v1
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
 
@@ -501,10 +501,6 @@
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/model/Avatar;->getComponentInvisibleList$lib_core_release()[I
 
     move-result-object v5
-
-    move-object v3, v6
-
-    move-object v4, v7
 
     move v6, p3
 
@@ -545,7 +541,7 @@
 
     invoke-direct {v0, p1, p0}, Lcom/faceunity/core/avatar/model/Avatar$initAvatarFromJson$$inlined$apply$lambda$1;-><init>(Lcom/faceunity/wrapper/faceunity$AvatarSetting;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
     iget-object v0, p1, Lcom/faceunity/wrapper/faceunity$AvatarSetting;->mColorListName:[Ljava/lang/String;
 
@@ -849,7 +845,7 @@
 .end method
 
 .method public final buildFUAAvatarData$lib_core_release()Lcom/faceunity/core/avatar/entity/FUAAvatarData;
-    .locals 9
+    .locals 8
 
     new-instance v5, Ljava/util/LinkedHashMap;
 
@@ -875,7 +871,7 @@
 
     invoke-direct {v0, p0, v3}, Lcom/faceunity/core/avatar/model/Avatar$buildFUAAvatarData$1;-><init>(Lcom/faceunity/core/avatar/model/Avatar;Ljava/util/ArrayList;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/model/Avatar;->getComponentInvisibleList$lib_core_release()[I
 
@@ -933,17 +929,15 @@
 
     invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->setHasLoaded$lib_core_release(Z)V
 
-    new-instance v8, Lcom/faceunity/core/avatar/entity/FUAAvatarData;
+    new-instance v0, Lcom/faceunity/core/avatar/entity/FUAAvatarData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
 
     move-result-wide v1
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/faceunity/core/avatar/entity/FUAAvatarData;-><init>(JLjava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public final clone()Lcom/faceunity/core/avatar/model/Avatar;
@@ -1371,9 +1365,9 @@
 
     invoke-direct {v1, p0, v0}, Lcom/faceunity/core/avatar/model/Avatar$getComponentInvisibleList$1;-><init>(Lcom/faceunity/core/avatar/model/Avatar;Ljava/util/LinkedHashSet;)V
 
-    invoke-virtual {p0, v1}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v1}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object p0
 
@@ -1524,13 +1518,13 @@
     return-object p0
 .end method
 
-.method public final reentrantLock$lib_core_release(Lzf/a;)V
+.method public final reentrantLock$lib_core_release(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1544,7 +1538,7 @@
     invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

@@ -233,23 +233,22 @@
 
     const/4 v8, 0x1
 
-    if-le v7, v8, :cond_2
+    if-le v7, v8, :cond_1
 
-    if-eqz v4, :cond_1
+    if-eqz v4, :cond_3
 
     iput-object v2, v4, Lcom/xiaomi/idm/task/TaskFuture$WaitNode;->thread:Ljava/lang/Thread;
 
-    :cond_1
     return v7
 
-    :cond_2
-    if-ne v7, v8, :cond_3
+    :cond_1
+    if-ne v7, v8, :cond_2
 
     invoke-static {}, Ljava/lang/Thread;->yield()V
 
     goto :goto_0
 
-    :cond_3
+    :cond_2
     invoke-static {}, Ljava/lang/Thread;->interrupted()Z
 
     move-result v9
@@ -264,6 +263,7 @@
 
     if-gtz v4, :cond_4
 
+    :cond_3
     return v7
 
     :cond_4
@@ -496,13 +496,12 @@
 
     if-le p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public obtrudeException(Ljava/lang/Throwable;Z)V

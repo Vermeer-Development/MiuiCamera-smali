@@ -217,11 +217,11 @@
 
     move-object v4, p4
 
-    move-object/from16 v5, p7
-
     move v6, p5
 
     move-object/from16 v9, p6
+
+    move-object/from16 v5, p7
 
     .line 5
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;-><init>(Lcom/google/android/exoplayer2/upstream/cache/Cache;Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSink;Lcom/google/android/exoplayer2/upstream/cache/CacheKeyFactory;ILcom/google/android/exoplayer2/util/PriorityTaskManager;ILcom/google/android/exoplayer2/upstream/cache/CacheDataSource$EventListener;)V
@@ -383,7 +383,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v1, 0x0
@@ -408,6 +408,7 @@
     iput-object v1, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentHoleSpan:Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;
 
     :cond_1
+    :goto_0
     return-void
 
     :catchall_0
@@ -444,7 +445,7 @@
 
     if-eqz p0, :cond_0
 
-    move-object p2, p0
+    return-object p0
 
     :cond_0
     return-object p2
@@ -457,18 +458,23 @@
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     instance-of p1, p1, Lcom/google/android/exoplayer2/upstream/cache/Cache$CacheException;
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->seenCacheError:Z
 
-    :cond_1
     return-void
 .end method
 
@@ -483,12 +489,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -503,12 +508,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -535,12 +539,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -606,22 +609,24 @@
 
     move-result-object v2
 
-    check-cast v2, Ljava/lang/String;
+    move-object v4, v2
 
-    iget-boolean v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentRequestIgnoresCache:Z
+    check-cast v4, Ljava/lang/String;
+
+    iget-boolean v2, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentRequestIgnoresCache:Z
 
     const/4 v9, 0x0
 
-    if-eqz v3, :cond_0
+    if-eqz v2, :cond_0
 
-    move-object v3, v9
+    move-object v2, v9
 
     goto :goto_0
 
     :cond_0
-    iget-boolean v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->blockOnCache:Z
+    iget-boolean v2, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->blockOnCache:Z
 
-    if-eqz v3, :cond_1
+    if-eqz v2, :cond_1
 
     :try_start_0
     iget-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cache:Lcom/google/android/exoplayer2/upstream/cache/Cache;
@@ -630,11 +635,9 @@
 
     iget-wide v7, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
 
-    move-object v4, v2
-
     invoke-interface/range {v3 .. v8}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->startReadWrite(Ljava/lang/String;JJ)Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;
 
-    move-result-object v3
+    move-result-object v2
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -660,20 +663,18 @@
 
     iget-wide v7, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
 
-    move-object v4, v2
-
     invoke-interface/range {v3 .. v8}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->startReadWriteNonBlocking(Ljava/lang/String;JJ)Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;
 
-    move-result-object v3
+    move-result-object v2
 
     :goto_0
-    const-wide/16 v4, -0x1
+    const-wide/16 v5, -0x1
 
-    if-nez v3, :cond_2
+    if-nez v2, :cond_2
 
-    iget-object v6, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->upstreamDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
+    iget-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->upstreamDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/DataSpec;->buildUpon()Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/upstream/DataSpec;->buildUpon()Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
     move-result-object v7
 
@@ -696,35 +697,35 @@
     goto/16 :goto_2
 
     :cond_2
-    iget-boolean v6, v3, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isCached:Z
+    iget-boolean v3, v2, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isCached:Z
 
-    if-eqz v6, :cond_4
+    if-eqz v3, :cond_4
 
-    iget-object v6, v3, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->file:Ljava/io/File;
+    iget-object v3, v2, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->file:Ljava/io/File;
 
-    invoke-static {v6}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v3}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v3
 
-    check-cast v6, Ljava/io/File;
+    check-cast v3, Ljava/io/File;
 
-    invoke-static {v6}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
+    invoke-static {v3}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
 
-    move-result-object v6
+    move-result-object v3
 
-    iget-wide v7, v3, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->position:J
+    iget-wide v7, v2, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->position:J
 
     iget-wide v10, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->readPosition:J
 
     sub-long/2addr v10, v7
 
-    iget-wide v12, v3, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->length:J
+    iget-wide v12, v2, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->length:J
 
     sub-long/2addr v12, v10
 
     iget-wide v14, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
 
-    cmp-long v16, v14, v4
+    cmp-long v16, v14, v5
 
     if-eqz v16, :cond_3
 
@@ -733,92 +734,92 @@
     move-result-wide v12
 
     :cond_3
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/DataSpec;->buildUpon()Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/upstream/DataSpec;->buildUpon()Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
     move-result-object v14
 
-    invoke-virtual {v14, v6}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v14, v3}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v6
+    move-result-object v3
 
-    invoke-virtual {v6, v7, v8}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUriPositionOffset(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v3, v7, v8}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUriPositionOffset(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v6
+    move-result-object v3
 
-    invoke-virtual {v6, v10, v11}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setPosition(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v3, v10, v11}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setPosition(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v6
+    move-result-object v3
 
-    invoke-virtual {v6, v12, v13}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setLength(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v3, v12, v13}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setLength(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v6
+    move-result-object v3
 
-    invoke-virtual {v6}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     move-result-object v7
 
-    iget-object v6, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cacheReadDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
+    iget-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cacheReadDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
     goto :goto_2
 
     :cond_4
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isOpenEnded()Z
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isOpenEnded()Z
 
-    move-result v6
+    move-result v3
 
-    if-eqz v6, :cond_5
+    if-eqz v3, :cond_5
 
-    iget-wide v6, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
+    iget-wide v7, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
 
     goto :goto_1
 
     :cond_5
-    iget-wide v6, v3, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->length:J
+    iget-wide v7, v2, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->length:J
 
     iget-wide v10, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
 
-    cmp-long v8, v10, v4
+    cmp-long v3, v10, v5
 
-    if-eqz v8, :cond_6
+    if-eqz v3, :cond_6
 
-    invoke-static {v6, v7, v10, v11}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v7, v8, v10, v11}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v6
+    move-result-wide v7
 
     :cond_6
     :goto_1
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/DataSpec;->buildUpon()Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/upstream/DataSpec;->buildUpon()Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v8
+    move-result-object v3
 
     iget-wide v10, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->readPosition:J
 
-    invoke-virtual {v8, v10, v11}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setPosition(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v3, v10, v11}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setPosition(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v8
+    move-result-object v3
 
-    invoke-virtual {v8, v6, v7}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setLength(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {v3, v7, v8}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setLength(J)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v6
+    move-result-object v3
 
-    invoke-virtual {v6}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     move-result-object v7
 
-    iget-object v6, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cacheWriteDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
+    iget-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cacheWriteDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
-    if-eqz v6, :cond_7
+    if-eqz v3, :cond_7
 
     goto :goto_2
 
     :cond_7
-    iget-object v6, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->upstreamDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
+    iget-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->upstreamDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
     iget-object v8, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cache:Lcom/google/android/exoplayer2/upstream/cache/Cache;
 
-    invoke-interface {v8, v3}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->releaseHoleSpan(Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;)V
+    invoke-interface {v8, v2}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->releaseHoleSpan(Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;)V
 
-    move-object v3, v9
+    move-object v2, v9
 
     :goto_2
     iget-boolean v8, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentRequestIgnoresCache:Z
@@ -827,7 +828,7 @@
 
     iget-object v8, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->upstreamDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
-    if-ne v6, v8, :cond_8
+    if-ne v3, v8, :cond_8
 
     iget-wide v10, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->readPosition:J
 
@@ -845,7 +846,7 @@
 
     if-eqz p2, :cond_b
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isBypassingCache()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isBypassingCache()Z
 
     move-result v8
 
@@ -853,13 +854,13 @@
 
     iget-object v8, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->upstreamDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
-    if-ne v6, v8, :cond_9
+    if-ne v3, v8, :cond_9
 
-    return-void
+    goto :goto_5
 
     :cond_9
     :try_start_1
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->closeCurrentSource()V
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->closeCurrentSource()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -868,41 +869,39 @@
     :catchall_0
     move-exception v0
 
-    move-object v2, v0
+    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {v3}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v3
 
-    move-result-object v0
+    check-cast v3, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;
 
-    check-cast v0, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isHoleSpan()Z
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isHoleSpan()Z
+    move-result v3
 
-    move-result v0
+    if-eqz v3, :cond_a
 
-    if-eqz v0, :cond_a
+    iget-object v1, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cache:Lcom/google/android/exoplayer2/upstream/cache/Cache;
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cache:Lcom/google/android/exoplayer2/upstream/cache/Cache;
-
-    invoke-interface {v0, v3}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->releaseHoleSpan(Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;)V
+    invoke-interface {v1, v2}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->releaseHoleSpan(Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;)V
 
     :cond_a
-    throw v2
+    throw v0
 
     :cond_b
     :goto_4
-    if-eqz v3, :cond_c
+    if-eqz v2, :cond_c
 
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isHoleSpan()Z
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->isHoleSpan()Z
 
     move-result v8
 
     if-eqz v8, :cond_c
 
-    iput-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentHoleSpan:Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;
+    iput-object v2, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentHoleSpan:Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;
 
     :cond_c
-    iput-object v6, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
+    iput-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
     iput-object v7, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentDataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
@@ -910,48 +909,48 @@
 
     iput-wide v10, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentDataSourceBytesRead:J
 
-    invoke-interface {v6, v7}, Lcom/google/android/exoplayer2/upstream/DataSource;->open(Lcom/google/android/exoplayer2/upstream/DataSpec;)J
+    invoke-interface {v3, v7}, Lcom/google/android/exoplayer2/upstream/DataSource;->open(Lcom/google/android/exoplayer2/upstream/DataSpec;)J
 
     move-result-wide v10
 
-    new-instance v3, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;
+    new-instance v2, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;
 
-    invoke-direct {v3}, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;-><init>()V
+    invoke-direct {v2}, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;-><init>()V
 
     iget-wide v7, v7, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
 
-    cmp-long v7, v7, v4
+    cmp-long v7, v7, v5
 
     if-nez v7, :cond_d
 
-    cmp-long v4, v10, v4
+    cmp-long v5, v10, v5
 
-    if-eqz v4, :cond_d
+    if-eqz v5, :cond_d
 
     iput-wide v10, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
 
-    iget-wide v4, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->readPosition:J
+    iget-wide v5, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->readPosition:J
 
-    add-long/2addr v4, v10
+    add-long/2addr v5, v10
 
-    invoke-static {v3, v4, v5}, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;->setContentLength(Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;J)Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;
+    invoke-static {v2, v5, v6}, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;->setContentLength(Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;J)Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;
 
     :cond_d
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isReadingFromUpstream()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isReadingFromUpstream()Z
 
-    move-result v4
+    move-result v5
 
-    if-eqz v4, :cond_f
+    if-eqz v5, :cond_f
 
-    invoke-interface {v6}, Lcom/google/android/exoplayer2/upstream/DataSource;->getUri()Landroid/net/Uri;
+    invoke-interface {v3}, Lcom/google/android/exoplayer2/upstream/DataSource;->getUri()Landroid/net/Uri;
 
-    move-result-object v4
+    move-result-object v3
 
-    iput-object v4, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->actualUri:Landroid/net/Uri;
+    iput-object v3, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->actualUri:Landroid/net/Uri;
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
-    invoke-virtual {v0, v4}, Landroid/net/Uri;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v3}, Landroid/net/Uri;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -960,10 +959,10 @@
     iget-object v9, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->actualUri:Landroid/net/Uri;
 
     :cond_e
-    invoke-static {v3, v9}, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;->setRedirectedUri(Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;
+    invoke-static {v2, v9}, Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;->setRedirectedUri(Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;
 
     :cond_f
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isWritingToCache()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isWritingToCache()Z
 
     move-result v0
 
@@ -971,9 +970,10 @@
 
     iget-object v0, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->cache:Lcom/google/android/exoplayer2/upstream/cache/Cache;
 
-    invoke-interface {v0, v2, v3}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->applyContentMetadataMutations(Ljava/lang/String;Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;)V
+    invoke-interface {v0, v4, v2}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->applyContentMetadataMutations(Ljava/lang/String;Lcom/google/android/exoplayer2/upstream/cache/ContentMetadataMutations;)V
 
     :cond_10
+    :goto_5
     return-void
 .end method
 
@@ -1143,14 +1143,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
-    move-result-object p0
-
-    :goto_0
     return-object p0
 .end method
 
@@ -1236,7 +1233,7 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_1
     :goto_1
@@ -1335,31 +1332,30 @@
 
     if-eqz p1, :cond_9
 
-    goto :goto_4
+    return-wide v0
 
     :cond_9
-    iget-wide v0, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
+    iget-wide p0, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_4
-    return-wide v0
+    return-wide p0
 
-    :goto_5
+    :goto_4
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->handleBeforeThrow(Ljava/lang/Throwable;)V
 
     throw p1
 .end method
 
 .method public read([BII)I
-    .locals 15
+    .locals 17
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    move-object v1, p0
+    move-object/from16 v1, p0
 
     move/from16 v0, p3
 
@@ -1410,14 +1406,14 @@
 
     const/4 v8, 0x1
 
-    invoke-direct {p0, v3, v8}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->openNextSource(Lcom/google/android/exoplayer2/upstream/DataSpec;Z)V
+    invoke-direct {v1, v3, v8}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->openNextSource(Lcom/google/android/exoplayer2/upstream/DataSpec;Z)V
 
     goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_2
     :goto_0
@@ -1441,7 +1437,7 @@
 
     if-eq v8, v4, :cond_4
 
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isReadingFromCache()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isReadingFromCache()Z
 
     move-result v0
 
@@ -1474,16 +1470,16 @@
 
     cmp-long v0, v2, v11
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_8
 
     sub-long/2addr v2, v4
 
     iput-wide v2, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
 
-    goto :goto_1
+    return v8
 
     :cond_4
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isReadingFromUpstream()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->isReadingFromUpstream()Z
 
     move-result v4
 
@@ -1495,11 +1491,13 @@
 
     if-eqz v4, :cond_5
 
-    iget-wide v11, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentDataSourceBytesRead:J
+    move-wide v15, v5
 
-    cmp-long v4, v11, v13
+    iget-wide v5, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->currentDataSourceBytesRead:J
 
-    if-gez v4, :cond_6
+    cmp-long v4, v5, v13
+
+    if-gez v4, :cond_7
 
     :cond_5
     iget-object v0, v3, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
@@ -1510,34 +1508,34 @@
 
     check-cast v0, Ljava/lang/String;
 
-    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->setNoBytesRemainingAndMaybeStoreLength(Ljava/lang/String;)V
+    invoke-direct {v1, v0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->setNoBytesRemainingAndMaybeStoreLength(Ljava/lang/String;)V
+
+    return v8
+
+    :cond_6
+    move-wide v15, v5
+
+    :cond_7
+    iget-wide v4, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
+
+    cmp-long v6, v4, v15
+
+    if-gtz v6, :cond_9
+
+    cmp-long v4, v4, v11
+
+    if-nez v4, :cond_8
 
     goto :goto_1
 
-    :cond_6
-    iget-wide v11, v1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->bytesRemaining:J
-
-    cmp-long v4, v11, v5
-
-    if-gtz v4, :cond_8
-
-    const-wide/16 v4, -0x1
-
-    cmp-long v4, v11, v4
-
-    if-nez v4, :cond_7
-
-    goto :goto_2
-
-    :cond_7
-    :goto_1
+    :cond_8
     return v8
 
-    :cond_8
-    :goto_2
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->closeCurrentSource()V
+    :cond_9
+    :goto_1
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->closeCurrentSource()V
 
-    invoke-direct {p0, v3, v2}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->openNextSource(Lcom/google/android/exoplayer2/upstream/DataSpec;Z)V
+    invoke-direct {v1, v3, v2}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->openNextSource(Lcom/google/android/exoplayer2/upstream/DataSpec;Z)V
 
     invoke-virtual/range {p0 .. p3}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->read([BII)I
 
@@ -1547,8 +1545,8 @@
 
     return v0
 
-    :goto_3
-    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->handleBeforeThrow(Ljava/lang/Throwable;)V
+    :goto_2
+    invoke-direct {v1, v0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;->handleBeforeThrow(Ljava/lang/Throwable;)V
 
     throw v0
 .end method

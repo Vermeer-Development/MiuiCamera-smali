@@ -759,14 +759,14 @@
 
     invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
     const-string p2, "A shared element with the source name \'"
 
-    invoke-static {p2, p1, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -779,7 +779,7 @@
 
     const-string p1, "A shared element with the target name \'"
 
-    invoke-static {p1, p2, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -797,7 +797,6 @@
     throw p0
 
     :cond_4
-    :goto_1
     return-object p0
 .end method
 
@@ -993,7 +992,7 @@
 
     iget-object p2, p2, Landroidx/fragment/app/Fragment;->mTag:Ljava/lang/String;
 
-    invoke-static {p1, p2, v0, p3}, Landroidx/appcompat/app/h;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, p3}, LIg/v0;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1035,7 +1034,7 @@
 
     iget p2, p2, Landroidx/fragment/app/Fragment;->mFragmentId:I
 
-    invoke-static {p3, p2, p1, v0}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p2, p1, v0}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

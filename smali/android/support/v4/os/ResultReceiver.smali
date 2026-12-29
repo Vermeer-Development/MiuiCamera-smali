@@ -57,7 +57,7 @@
 
 
 # virtual methods
-.method public b(ILandroid/os/Bundle;)V
+.method public a(ILandroid/os/Bundle;)V
     .locals 0
 
     return-void
@@ -71,7 +71,7 @@
     if-eqz p0, :cond_0
 
     :try_start_0
-    invoke-interface {p0, p1, p2}, Landroid/support/v4/os/a;->Q(ILandroid/os/Bundle;)V
+    invoke-interface {p0, p1, p2}, Landroid/support/v4/os/a;->L(ILandroid/os/Bundle;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 

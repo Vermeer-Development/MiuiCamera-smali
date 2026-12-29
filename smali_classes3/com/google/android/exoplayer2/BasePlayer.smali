@@ -177,9 +177,7 @@
 
     if-nez p0, :cond_1
 
-    move v6, v4
-
-    goto :goto_0
+    return v4
 
     :cond_1
     const-wide/16 v7, 0x64
@@ -192,7 +190,9 @@
 
     invoke-static {p0, v6, v4}, Lcom/google/android/exoplayer2/util/Util;->constrainValue(III)I
 
-    move-result v6
+    move-result p0
+
+    return p0
 
     :cond_2
     :goto_0
@@ -214,7 +214,7 @@
 
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getCurrentMediaItemIndex()I
@@ -231,7 +231,6 @@
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -310,7 +309,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getCurrentMediaItemIndex()I
@@ -325,7 +324,6 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/Timeline$Window;->manifest:Ljava/lang/Object;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -346,7 +344,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getCurrentMediaItemIndex()I
@@ -361,7 +359,6 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/Timeline$Window;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -424,7 +421,7 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getCurrentMediaItemIndex()I
@@ -443,7 +440,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -474,7 +470,7 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getCurrentMediaItemIndex()I
@@ -493,7 +489,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -534,12 +529,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -580,12 +574,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -644,12 +637,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -684,12 +676,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -722,12 +713,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -792,12 +782,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -956,7 +945,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/BasePlayer;->seekToNextMediaItem()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/BasePlayer;->isCurrentMediaItemLive()Z
@@ -1047,7 +1036,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/BasePlayer;->seekToPreviousMediaItem()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-eqz v0, :cond_2
@@ -1066,7 +1055,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/BasePlayer;->seekToPreviousMediaItem()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-wide/16 v0, 0x0

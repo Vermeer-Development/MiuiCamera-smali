@@ -627,12 +627,11 @@
     :cond_2
     const/4 p0, 0x0
 
-    goto :goto_2
+    return p0
 
     :cond_3
     :goto_1
     const/4 p0, 0x1
 
-    :goto_2
     return p0
 .end method

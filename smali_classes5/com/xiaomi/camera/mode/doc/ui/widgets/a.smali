@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final synthetic a:LX2/b;
+.field public final synthetic a:LM2/c;
 
 .field public final synthetic b:[F
 
@@ -14,10 +14,10 @@
 
 
 # direct methods
-.method public constructor <init>(LX2/b;[FLcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;)V
+.method public constructor <init>(LM2/c;[FLcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/a;->a:LX2/b;
+    iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/a;->a:LM2/c;
 
     iput-object p2, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/a;->b:[F
 
@@ -41,11 +41,11 @@
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/a;->d:Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;
 
-    iget-object p1, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->b:LB3/a;
+    iget-object p1, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->b:LJ1/e;
 
     iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/a;->c:Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;->a(Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;LB3/a;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;->a(Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;LJ1/e;)V
 
     return-void
 .end method
@@ -95,9 +95,9 @@
 
     invoke-direct {p1, v1, v2, v3, v0}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/a;->a:LX2/b;
+    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/a;->a:LM2/c;
 
-    invoke-virtual {p0, p1}, LX2/b;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, LM2/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

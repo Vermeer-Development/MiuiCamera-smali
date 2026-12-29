@@ -613,7 +613,7 @@
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -621,7 +621,6 @@
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -682,34 +681,29 @@
 
     sget-object p0, Lcom/xiaomi/onetrack/util/z;->l:Ljava/lang/String;
 
-    :goto_0
-    move-object v0, p0
-
-    goto :goto_2
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-object p0
 
     :cond_1
     sget-object p0, Lcom/xiaomi/onetrack/util/z;->i:Ljava/lang/String;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     const-string v0, "RegionDomainManager"
 
     const-string v1, "getTrackingHostname error: "
 
     invoke-static {v0, v1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    sget-object v0, Lcom/xiaomi/onetrack/util/z;->i:Ljava/lang/String;
+    sget-object p0, Lcom/xiaomi/onetrack/util/z;->i:Ljava/lang/String;
+
+    return-object p0
 
     :cond_2
-    :goto_2
     return-object v0
 .end method
 
@@ -776,11 +770,6 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_3
     sget-object p0, Lcom/xiaomi/onetrack/util/z;->n:Ljava/lang/String;
     :try_end_0
@@ -788,7 +777,9 @@
 
     return-object p0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     const-string v0, "RegionDomainManager"
 
     const-string v1, "getSdkConfigHost error: "
@@ -806,7 +797,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1, p2, p3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -843,7 +834,7 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_1
+    return-object v2
 
     :catch_0
     move-exception p1
@@ -863,10 +854,7 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    move-object v2, v1
-
-    :goto_1
-    return-object v2
+    return-object v1
 .end method
 
 .method public declared-synchronized a(Lorg/json/JSONObject;)V

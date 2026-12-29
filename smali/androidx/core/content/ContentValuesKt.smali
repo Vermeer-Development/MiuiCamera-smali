@@ -10,13 +10,13 @@
     }
     d2 = {
         "",
-        "Lkf/j;",
+        "Lnf/h;",
         "",
         "",
         "pairs",
         "Landroid/content/ContentValues;",
         "contentValuesOf",
-        "([Lkf/j;)Landroid/content/ContentValues;",
+        "([Lnf/h;)Landroid/content/ContentValues;",
         "core-ktx_release"
     }
     k = 0x2
@@ -30,12 +30,12 @@
 
 
 # direct methods
-.method public static final varargs contentValuesOf([Lkf/j;)Landroid/content/ContentValues;
+.method public static final varargs contentValuesOf([Lnf/h;)Landroid/content/ContentValues;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([",
-            "Lkf/j<",
+            "Lnf/h<",
             "Ljava/lang/String;",
             "+",
             "Ljava/lang/Object;",
@@ -59,11 +59,11 @@
 
     aget-object v3, p0, v2
 
-    iget-object v4, v3, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v4, v3, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v4, Ljava/lang/String;
 
-    iget-object v3, v3, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v3, v3, Lnf/h;->b:Ljava/lang/Object;
 
     if-nez v3, :cond_0
 

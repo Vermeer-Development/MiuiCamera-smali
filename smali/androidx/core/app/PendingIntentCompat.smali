@@ -26,29 +26,28 @@
 .method private static addMutabilityFlags(ZI)I
     .locals 1
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v0, 0x1f
 
-    if-lt p0, v0, :cond_1
+    if-lt p0, v0, :cond_0
 
     const/high16 p0, 0x2000000
 
     :goto_0
-    or-int/2addr p1, p0
+    or-int/2addr p0, p1
 
-    goto :goto_1
+    return p0
 
     :cond_0
+    return p1
+
+    :cond_1
     const/high16 p0, 0x4000000
 
     goto :goto_0
-
-    :cond_1
-    :goto_1
-    return p1
 .end method
 
 .method public static getActivities(Landroid/content/Context;I[Landroid/content/Intent;ILandroid/os/Bundle;Z)Landroid/app/PendingIntent;
@@ -383,7 +382,7 @@
 .end method
 
 .method public static send(Landroid/app/PendingIntent;Landroid/content/Context;ILandroid/content/Intent;Landroid/app/PendingIntent$OnFinished;Landroid/os/Handler;Ljava/lang/String;Landroid/os/Bundle;)V
-    .locals 1
+    .locals 2
     .param p0    # Landroid/app/PendingIntent;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -431,37 +430,41 @@
     .end annotation
 
     .line 7
-    new-instance v0, Landroidx/core/app/PendingIntentCompat$GatedCallback;
+    new-instance v1, Landroidx/core/app/PendingIntentCompat$GatedCallback;
 
-    invoke-direct {v0, p4}, Landroidx/core/app/PendingIntentCompat$GatedCallback;-><init>(Landroid/app/PendingIntent$OnFinished;)V
+    invoke-direct {v1, p4}, Landroidx/core/app/PendingIntentCompat$GatedCallback;-><init>(Landroid/app/PendingIntent$OnFinished;)V
 
     .line 8
     :try_start_0
     invoke-static/range {p0 .. p7}, Landroidx/core/app/PendingIntentCompat$Api23Impl;->send(Landroid/app/PendingIntent;Landroid/content/Context;ILandroid/content/Intent;Landroid/app/PendingIntent$OnFinished;Landroid/os/Handler;Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 9
-    invoke-virtual {v0}, Landroidx/core/app/PendingIntentCompat$GatedCallback;->complete()V
+    invoke-virtual {v1}, Landroidx/core/app/PendingIntentCompat$GatedCallback;->complete()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 10
-    invoke-virtual {v0}, Landroidx/core/app/PendingIntentCompat$GatedCallback;->close()V
+    invoke-virtual {v1}, Landroidx/core/app/PendingIntentCompat$GatedCallback;->close()V
 
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 11
     :try_start_1
-    invoke-virtual {v0}, Landroidx/core/app/PendingIntentCompat$GatedCallback;->close()V
+    invoke-virtual {v1}, Landroidx/core/app/PendingIntentCompat$GatedCallback;->close()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     goto :goto_0
 
     :catchall_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 

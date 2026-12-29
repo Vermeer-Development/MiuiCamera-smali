@@ -102,7 +102,7 @@
 
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v4, "service descriptor mismatch: "
+    const-string v4, "service descriptor mismatch: "
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -191,7 +191,7 @@
     return v1
 
     :catch_0
-    const-string/jumbo p0, "service probably died"
+    const-string p0, "service probably died"
 
     invoke-static {v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 

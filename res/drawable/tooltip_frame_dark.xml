@@ -2,5 +2,5 @@
 <shape android:shape="rectangle"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <solid android:color="@color/tooltip_background_dark" />
-    <corners android:radius="@dimen/dqy" />
+    <corners android:radius="@dimen/dr2" />
 </shape>

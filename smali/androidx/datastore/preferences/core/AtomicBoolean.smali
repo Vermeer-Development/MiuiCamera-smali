@@ -16,7 +16,7 @@
         "<init>",
         "(Z)V",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "set",
         "get",
         "()Z",

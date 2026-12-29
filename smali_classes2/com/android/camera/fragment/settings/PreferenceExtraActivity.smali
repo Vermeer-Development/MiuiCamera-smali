@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public final ej()Ljava/lang/String;
+.method public final fj()Ljava/lang/String;
     .locals 1
 
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;

@@ -158,7 +158,7 @@
 
     iget v3, v3, Lcom/xiaomi/fenshen/VideoRecorder;->videoBufferCount:I
 
-    invoke-static {v0, v2, v3}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v2, v3}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     :cond_0
     iget v0, p3, Landroid/media/MediaCodec$BufferInfo;->flags:I
@@ -278,7 +278,7 @@
 
     iget v1, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    invoke-static {v0, v2, v1}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v2, v1}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     goto :goto_0
 

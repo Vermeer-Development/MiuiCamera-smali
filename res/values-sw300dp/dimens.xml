@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <dimen name="blr">10.0dip</dimen>
-    <dimen name="bls">24.0dip</dimen>
-    <dimen name="blt">14.0sp</dimen>
+    <dimen name="blv">10.0dip</dimen>
+    <dimen name="blw">24.0dip</dimen>
+    <dimen name="blx">14.0sp</dimen>
 </resources>

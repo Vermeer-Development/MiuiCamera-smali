@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/android/camera/fragment/beauty/p;
+.implements Lcom/android/camera/fragment/beauty/l;
 
 
 # instance fields
@@ -21,12 +21,12 @@
 
 
 # virtual methods
-.method public final Ff()Ljava/lang/String;
+.method public final Gf()Ljava/lang/String;
     .locals 0
 
-    sget p0, Lcom/android/camera/module/O;->a:I
+    sget p0, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {p0}, Lcom/android/camera/data/data/A;->b(I)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/data/data/z;->b(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -40,9 +40,9 @@
 
     if-nez p1, :cond_0
 
-    sget p1, Lcom/android/camera/module/O;->a:I
+    sget p1, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {p1}, Lcom/android/camera/data/data/A;->b(I)Ljava/lang/String;
+    invoke-static {p1}, Lcom/android/camera/data/data/z;->b(I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -77,25 +77,25 @@
     :cond_2
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/AmbientLightingFragment;->m:Ljava/lang/String;
 
-    sget p1, Lcom/android/camera/module/O;->a:I
+    sget p1, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p2
-
-    const-class v0, Lf0/f;
-
-    invoke-virtual {p2, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p2
 
-    check-cast p2, Lf0/f;
+    const-class v0, Lh0/f;
+
+    invoke-virtual {p2, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Lh0/f;
 
     invoke-virtual {p2, p1, p0}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
 
     const/4 p0, 0x1
 
-    invoke-static {p0}, Lcom/android/camera/fragment/beauty/D;->a(Z)V
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/B;->a(Z)V
 
     return-void
 .end method
@@ -108,17 +108,33 @@
     return-object p0
 .end method
 
-.method public final Ug()Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;
-    .locals 1
+.method public final fh()Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;
+    .locals 2
 
-    new-instance v0, LI2/o;
+    new-instance v0, LAc/m;
 
-    invoke-direct {v0, p0}, LI2/o;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x7
+
+    invoke-direct {v0, p0, v1}, LAc/m;-><init>(Ljava/lang/Object;I)V
 
     return-object v0
 .end method
 
-.method public final a7()Z
+.method public final i0()[Ljava/lang/String;
+    .locals 1
+
+    const-string p0, "FrontMakeupsCapture"
+
+    const-string v0, "7"
+
+    filled-new-array {p0, v0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final j7()Z
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/AmbientLightingFragment;->m:Ljava/lang/String;
@@ -145,20 +161,6 @@
     xor-int/lit8 p0, p0, 0x1
 
     return p0
-.end method
-
-.method public final n0()[Ljava/lang/String;
-    .locals 1
-
-    const-string p0, "FrontMakeupsCapture"
-
-    const-string v0, "7"
-
-    filled-new-array {p0, v0}, [Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
 .end method
 
 .method public final x1()Ljava/lang/String;

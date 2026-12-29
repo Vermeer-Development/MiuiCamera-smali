@@ -74,15 +74,15 @@
 .method public abstract getFragmentModeSelectedLayout()I
 .end method
 
-.method public abstract getItemDecoration(Landroid/content/Context;Lk2/e;)Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;
+.method public abstract getItemDecoration(Landroid/content/Context;Lm2/d;)Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;
 .end method
 
 .method public getMenuItemCreator(Landroid/content/Context;)Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;
     .locals 0
 
-    new-instance p0, LL2/l;
+    new-instance p0, Landroidx/work/impl/e;
 
-    invoke-direct {p0, p1}, LL2/l;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p0, p1}, Landroidx/work/impl/e;-><init>(Landroid/content/Context;)V
 
     return-object p0
 .end method
@@ -308,7 +308,7 @@
     return-void
 .end method
 
-.method public popupMoreMode(FFFLM/i$c;)V
+.method public popupMoreMode(FFFLO/h$c;)V
     .locals 0
 
     return-void
@@ -344,7 +344,7 @@
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->s()I
+    invoke-static {}, Lu0/b;->s()I
 
     move-result v1
 
@@ -360,7 +360,7 @@
 
     check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result p1
 

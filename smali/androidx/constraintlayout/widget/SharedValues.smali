@@ -117,7 +117,7 @@
 
     if-ne v0, p2, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     iget-object v1, p0, Landroidx/constraintlayout/widget/SharedValues;->mValues:Landroid/util/SparseIntArray;
@@ -138,7 +138,7 @@
 
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     invoke-virtual {p0}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
@@ -218,6 +218,7 @@
     invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->removeAll(Ljava/util/Collection;)Z
 
     :cond_6
+    :goto_2
     return-void
 .end method
 

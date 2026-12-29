@@ -35,9 +35,9 @@
         "listOrNull",
         "",
         "followSymlinks",
-        "LPg/h;",
+        "LSg/h;",
         "listRecursively",
-        "(Lokio/Path;Z)LPg/h;",
+        "(Lokio/Path;Z)LSg/h;",
         "file",
         "Lokio/FileHandle;",
         "openReadOnly",
@@ -53,7 +53,7 @@
         "sink",
         "(Lokio/Path;Z)Lokio/Sink;",
         "appendingSink",
-        "Lkf/A;",
+        "Lnf/x;",
         "createDirectory",
         "(Lokio/Path;Z)V",
         "target",
@@ -133,11 +133,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v1, "target"
+    const-string v1, "target"
 
     invoke-static {p2, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -222,11 +222,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v1, "target"
+    const-string v1, "target"
 
     invoke-static {p2, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -347,7 +347,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v0}, Llf/r;->G(Ljava/util/List;)V
+    invoke-static {v0}, Lof/s;->I(Ljava/util/List;)V
 
     return-object v0
 .end method
@@ -420,19 +420,19 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v0}, Llf/r;->G(Ljava/util/List;)V
+    invoke-static {v0}, Lof/s;->I(Ljava/util/List;)V
 
     return-object v0
 .end method
 
-.method public listRecursively(Lokio/Path;Z)LPg/h;
+.method public listRecursively(Lokio/Path;Z)LSg/h;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/Path;",
             "Z)",
-            "LPg/h<",
+            "LSg/h<",
             "Lokio/Path;",
             ">;"
         }
@@ -450,7 +450,7 @@
 
     iget-object v0, p0, Lokio/ForwardingFileSystem;->delegate:Lokio/FileSystem;
 
-    invoke-virtual {v0, p1, p2}, Lokio/FileSystem;->listRecursively(Lokio/Path;Z)LPg/h;
+    invoke-virtual {v0, p1, p2}, Lokio/FileSystem;->listRecursively(Lokio/Path;Z)LSg/h;
 
     move-result-object p1
 
@@ -458,7 +458,7 @@
 
     invoke-direct {p2, p0}, Lokio/ForwardingFileSystem$listRecursively$1;-><init>(Lokio/ForwardingFileSystem;)V
 
-    invoke-static {p1, p2}, LPg/r;->Q(LPg/h;Lzf/l;)LPg/t;
+    invoke-static {p1, p2}, LSg/r;->D(LSg/h;LCf/l;)LSg/t;
 
     move-result-object p0
 
@@ -636,7 +636,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v1, "sink"
+    const-string v1, "sink"
 
     invoke-virtual {p0, p1, v1, v0}, Lokio/ForwardingFileSystem;->onPathParameter(Lokio/Path;Ljava/lang/String;Ljava/lang/String;)Lokio/Path;
 
@@ -663,7 +663,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v1, "source"
+    const-string v1, "source"
 
     invoke-virtual {p0, p1, v1, v0}, Lokio/ForwardingFileSystem;->onPathParameter(Lokio/Path;Ljava/lang/String;Ljava/lang/String;)Lokio/Path;
 
@@ -691,11 +691,11 @@
 
     sget-object v2, Lkotlin/jvm/internal/D;->a:Lkotlin/jvm/internal/E;
 
-    invoke-virtual {v2, v1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v1
 
-    invoke-interface {v1}, LGf/d;->getSimpleName()Ljava/lang/String;
+    invoke-interface {v1}, LJf/d;->getSimpleName()Ljava/lang/String;
 
     move-result-object v1
 

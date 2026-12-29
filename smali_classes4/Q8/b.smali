@@ -1,6 +1,3 @@
-.class public interface abstract LQ8/b;
-.super Ljava/lang/Object;
+.class public final LQ8/b;
+.super Ljava/lang/Exception;
 .source "SourceFile"
-
-# interfaces
-.implements Lokhttp3/logging/HttpLoggingInterceptor$Logger;

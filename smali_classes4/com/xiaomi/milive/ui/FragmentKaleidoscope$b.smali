@@ -64,7 +64,7 @@
 
     if-nez v1, :cond_0
 
-    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->Ff(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->Gf(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -76,17 +76,17 @@
 
     invoke-static {v1, v4, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v1
 
-    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->Kf(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->Lf(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
 
     move-result-object v3
 
     const-string v4, "onGlobalLayout.width.after = "
 
-    invoke-static {v1, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -95,18 +95,18 @@
     invoke-static {v3, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
-    sget v2, Ls0/e;->f:I
+    sget v2, Lu0/d;->f:I
 
     if-le v1, v2, :cond_1
 
-    sget v1, Ls0/e;->i:I
+    sget v1, Lu0/d;->i:I
 
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v1
 
@@ -119,7 +119,7 @@
 
     move-result v2
 
-    invoke-static {v2}, Lr5/c;->h(I)I
+    invoke-static {v2}, Lt5/c;->h(I)I
 
     move-result v2
 
@@ -127,7 +127,7 @@
 
     if-lez v1, :cond_2
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 

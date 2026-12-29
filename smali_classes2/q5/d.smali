@@ -1,111 +1,199 @@
-.class public final Lq5/d;
-.super Lij/j;
+.class public final synthetic Lq5/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Landroid/view/PixelCopy$OnPixelCopyFinishedListener;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
+.field public final synthetic a:Lq5/f;
+
+.field public final synthetic b:Landroid/graphics/Bitmap;
+
+.field public final synthetic c:LTe/a;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;)V
+.method public synthetic constructor <init>(Lq5/f;Landroid/graphics/Bitmap;LTe/a;)V
     .locals 0
 
-    iput-object p1, p0, Lq5/d;->a:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0}, Lij/j;-><init>()V
+    iput-object p1, p0, Lq5/d;->a:Lq5/f;
+
+    iput-object p2, p0, Lq5/d;->b:Landroid/graphics/Bitmap;
+
+    iput-object p3, p0, Lq5/d;->c:LTe/a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 4
+.method public final onPixelCopyFinished(I)V
+    .locals 12
 
-    invoke-super {p0, p1}, Lij/j;->getInterpolation(F)F
+    iget-object v0, p0, Lq5/d;->a:Lq5/f;
 
-    move-result p1
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object p0, p0, Lq5/d;->a:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
+    const-string v1, "RenderEngineV2"
 
-    iget-object v0, p0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->l:Lq5/b;
+    const/4 v2, 0x0
 
-    check-cast v0, Lcom/android/camera/ui/CameraSnapView;
+    if-eqz p1, :cond_0
 
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    const-string p0, "setAnimationTypeForPure failed. because pixel copy fail!"
 
-    iget-object v1, v0, Ll5/b;->c:Ll5/q;
+    new-array p1, v2, [Ljava/lang/Object;
 
-    invoke-virtual {v1, p1}, Lh5/c;->n(F)V
+    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, Ll5/b;->d:Ll5/v;
+    return-void
 
-    invoke-virtual {v1, p1}, Ll5/v;->n(F)V
+    :cond_0
+    iget-object v3, p0, Lq5/d;->b:Landroid/graphics/Bitmap;
 
-    iget-object v1, v0, Ll5/b;->f:Ll5/o;
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
 
-    invoke-virtual {v1, p1}, Ll5/o;->n(F)V
+    move-result v4
 
-    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    int-to-float v4, v4
 
-    iget-object v0, p0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->p:Ll5/F;
+    const v5, 0x3ecccccd    # 0.4f
 
-    iget-object v1, v0, Ll5/F;->Z:Ll5/B;
+    mul-float/2addr v4, v5
 
-    invoke-virtual {v1, p1}, Ll5/B;->n(F)V
+    invoke-static {v4}, Ljava/lang/Math;->round(F)I
 
-    iget-object v1, v0, Ll5/b;->c:Ll5/q;
+    move-result v4
 
-    invoke-virtual {v1, p1}, Lh5/c;->n(F)V
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getHeight()I
 
-    iget-object v1, v0, Ll5/b;->d:Ll5/v;
+    move-result v6
 
-    invoke-virtual {v1, p1}, Ll5/v;->n(F)V
+    int-to-float v6, v6
 
-    iget-object v1, v0, Ll5/b;->f:Ll5/o;
+    mul-float/2addr v6, v5
 
-    invoke-virtual {v1, p1}, Ll5/o;->n(F)V
+    invoke-static {v6}, Ljava/lang/Math;->round(F)I
 
-    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    move-result v5
 
-    iget-object v0, p0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->y:Landroid/graphics/Point;
+    invoke-static {v3, v4, v5, v2}, Landroid/graphics/Bitmap;->createScaledBitmap(Landroid/graphics/Bitmap;IIZ)Landroid/graphics/Bitmap;
 
-    iget v1, v0, Landroid/graphics/Point;->x:I
+    move-result-object v3
 
-    int-to-float v1, v1
+    invoke-static {v3}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
 
-    invoke-virtual {p0}, Landroid/view/View;->getX()F
+    move-result-object v4
 
-    move-result v2
+    iget-object v5, v0, Lq5/f;->a:Landroid/content/Context;
 
-    sub-float/2addr v1, v2
+    invoke-static {v5}, Landroid/renderscript/RenderScript;->create(Landroid/content/Context;)Landroid/renderscript/RenderScript;
 
-    mul-float/2addr v1, p1
+    move-result-object v5
 
-    iget v2, v0, Landroid/graphics/Point;->y:I
+    invoke-static {v5}, Landroid/renderscript/Element;->U8_4(Landroid/renderscript/RenderScript;)Landroid/renderscript/Element;
 
-    int-to-float v2, v2
+    move-result-object v6
 
-    invoke-virtual {p0}, Landroid/view/View;->getY()F
+    invoke-static {v5, v6}, Landroid/renderscript/ScriptIntrinsicBlur;->create(Landroid/renderscript/RenderScript;Landroid/renderscript/Element;)Landroid/renderscript/ScriptIntrinsicBlur;
 
-    move-result v3
+    move-result-object v6
 
-    sub-float/2addr v2, v3
+    invoke-static {v5, v3}, Landroid/renderscript/Allocation;->createFromBitmap(Landroid/renderscript/RenderScript;Landroid/graphics/Bitmap;)Landroid/renderscript/Allocation;
 
-    mul-float/2addr v2, p1
+    move-result-object v3
 
-    const/4 v3, 0x0
+    invoke-static {v5, v4}, Landroid/renderscript/Allocation;->createFromBitmap(Landroid/renderscript/RenderScript;Landroid/graphics/Bitmap;)Landroid/renderscript/Allocation;
 
-    invoke-virtual {v0, v3, v3}, Landroid/graphics/Point;->set(II)V
+    move-result-object v5
 
-    float-to-int v0, v1
+    const/high16 v7, 0x41c80000    # 25.0f
 
-    float-to-int v1, v2
+    invoke-virtual {v6, v7}, Landroid/renderscript/ScriptIntrinsicBlur;->setRadius(F)V
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->h(II)V
+    move v7, v2
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->r()V
+    :goto_0
+    const/16 v8, 0x8
 
-    return p1
+    if-ge v7, v8, :cond_1
+
+    invoke-virtual {v6, v3}, Landroid/renderscript/ScriptIntrinsicBlur;->setInput(Landroid/renderscript/Allocation;)V
+
+    invoke-virtual {v6, v5}, Landroid/renderscript/ScriptIntrinsicBlur;->forEach(Landroid/renderscript/Allocation;)V
+
+    invoke-virtual {v5, v4}, Landroid/renderscript/Allocation;->copyTo(Landroid/graphics/Bitmap;)V
+
+    invoke-virtual {v0}, Lq5/f;->q()Lcom/android/camera/ui/g0;
+
+    move-result-object v8
+
+    invoke-static {v8}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
+
+    move-result-object v8
+
+    new-instance v9, Lcom/xiaomi/milive/mode/d;
+
+    const/4 v10, 0x6
+
+    invoke-direct {v9, v4, v10}, Lcom/xiaomi/milive/mode/d;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v8, v9}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    add-int/lit8 v7, v7, 0x1
+
+    move-object v11, v5
+
+    move-object v5, v3
+
+    move-object v3, v11
+
+    goto :goto_0
+
+    :cond_1
+    sget-object v3, LTe/a;->f:LTe/a;
+
+    iget-object p0, p0, Lq5/d;->c:LTe/a;
+
+    if-eq p0, v3, :cond_2
+
+    sget-object v3, LTe/a;->h:LTe/a;
+
+    if-ne p0, v3, :cond_3
+
+    :cond_2
+    sget-object p0, LTe/d;->C:LTe/d;
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    const/4 v5, 0x0
+
+    invoke-static {v5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v5
+
+    filled-new-array {v3, v5, v4}, [Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-virtual {v0, p0, v3}, Lq5/f;->g(LTe/d;[Ljava/lang/Object;)V
+
+    :cond_3
+    const-string p0, "onPixelCopyFinished result:"
+
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v2, [Ljava/lang/Object;
+
+    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
 .end method

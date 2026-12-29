@@ -68,7 +68,7 @@
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -98,7 +98,7 @@
 
     if-gez p0, :cond_0
 
-    move-object p1, p2
+    return-object p2
 
     :cond_0
     return-object p1

@@ -49,7 +49,7 @@
 
     invoke-static {v1, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget v0, Lcom/android/camera/ui/FocusView;->M0:I
+    sget v0, Lcom/android/camera/ui/FocusView;->L0:I
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->m()V
 

@@ -77,7 +77,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -87,12 +87,11 @@
     invoke-static {v0, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
 .method public onInputBufferAvailable(Landroid/media/MediaCodec;I)V
-    .locals 8
+    .locals 7
     .param p1    # Landroid/media/MediaCodec;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -126,7 +125,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto/16 :goto_1
 
@@ -170,46 +171,32 @@
 
     invoke-virtual/range {v0 .. v6}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
-    iget-object v0, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
+    move v1, p2
 
-    invoke-static {v0}, Lcom/miui/extravideo/common/MediaEncoderAsync;->a(Lcom/miui/extravideo/common/MediaEncoderAsync;)Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
+    iget-object p2, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
-    move-result-object v0
+    invoke-static {p2}, Lcom/miui/extravideo/common/MediaEncoderAsync;->a(Lcom/miui/extravideo/common/MediaEncoderAsync;)Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
 
-    iget-object v0, v0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
+    move-result-object p2
 
-    if-eqz v0, :cond_2
+    iget-object p2, p2, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
 
-    iget-object v0, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
+    if-eqz p2, :cond_2
 
-    invoke-static {v0}, Lcom/miui/extravideo/common/MediaEncoderAsync;->b(Lcom/miui/extravideo/common/MediaEncoderAsync;)Landroid/media/MediaCodec;
+    iget-object p2, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
-    move-result-object v0
+    invoke-static {p2}, Lcom/miui/extravideo/common/MediaEncoderAsync;->b(Lcom/miui/extravideo/common/MediaEncoderAsync;)Landroid/media/MediaCodec;
 
-    invoke-virtual {v0, p2}, Landroid/media/MediaCodec;->getInputBuffer(I)Ljava/nio/ByteBuffer;
+    move-result-object p2
 
-    move-result-object v0
+    invoke-virtual {p2, v1}, Landroid/media/MediaCodec;->getInputBuffer(I)Ljava/nio/ByteBuffer;
 
-    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
+    move-result-object p2
 
-    iget-object v1, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
-
-    invoke-static {v1}, Lcom/miui/extravideo/common/MediaEncoderAsync;->a(Lcom/miui/extravideo/common/MediaEncoderAsync;)Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
-
-    move-result-object v1
-
-    iget-object v1, v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
-
-    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
-
-    iget-object v0, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
-
-    invoke-static {v0}, Lcom/miui/extravideo/common/MediaEncoderAsync;->b(Lcom/miui/extravideo/common/MediaEncoderAsync;)Landroid/media/MediaCodec;
-
-    move-result-object v1
+    invoke-virtual {p2}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
     iget-object v0, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
@@ -219,15 +206,31 @@
 
     iget-object v0, v0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
 
-    array-length v4, v0
+    invoke-virtual {p2, v0}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
 
-    iget-object v0, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
+    iget-object p2, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
-    invoke-static {v0}, Lcom/miui/extravideo/common/MediaEncoderAsync;->a(Lcom/miui/extravideo/common/MediaEncoderAsync;)Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
+    invoke-static {p2}, Lcom/miui/extravideo/common/MediaEncoderAsync;->b(Lcom/miui/extravideo/common/MediaEncoderAsync;)Landroid/media/MediaCodec;
 
     move-result-object v0
 
-    iget-wide v5, v0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->presentationTimeUs:J
+    iget-object p2, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
+
+    invoke-static {p2}, Lcom/miui/extravideo/common/MediaEncoderAsync;->a(Lcom/miui/extravideo/common/MediaEncoderAsync;)Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
+
+    move-result-object p2
+
+    iget-object p2, p2, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
+
+    array-length v3, p2
+
+    iget-object p2, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
+
+    invoke-static {p2}, Lcom/miui/extravideo/common/MediaEncoderAsync;->a(Lcom/miui/extravideo/common/MediaEncoderAsync;)Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
+
+    move-result-object p2
+
+    iget-wide v4, p2, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->presentationTimeUs:J
 
     iget-object p0, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
@@ -235,15 +238,13 @@
 
     move-result-object p0
 
-    iget v7, p0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->flag:I
+    iget v6, p0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->flag:I
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    move v2, p2
+    invoke-virtual/range {v0 .. v6}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    invoke-virtual/range {v1 .. v7}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
-
-    goto :goto_2
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/miui/extravideo/common/MediaEncoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaEncoderAsync;
@@ -260,20 +261,17 @@
 
     const/4 v3, 0x0
 
-    move v1, p2
-
     invoke-virtual/range {v0 .. v6}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     const-string p2, "onInputBufferAvailable exception"
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_2
     return-void
 .end method
 

@@ -22,7 +22,7 @@
         "",
         "Landroidx/savedstate/SavedStateRegistryOwner;",
         "owner",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRecreated",
         "(Landroidx/savedstate/SavedStateRegistryOwner;)V",
         "savedstate_release"

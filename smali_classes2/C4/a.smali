@@ -1,206 +1,232 @@
 .class public final LC4/a;
-.super Ljava/lang/Object;
+.super LWb/a;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:J
-
-.field public final c:Z
-
-.field public final d:I
-
-.field public final e:Z
-
-
-# direct methods
-.method public constructor <init>(IJZIZ)V
+# virtual methods
+.method public final a()Ljava/lang/String;
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string p0, "all"
 
-    iput p1, p0, LC4/a;->a:I
-
-    iput-wide p2, p0, LC4/a;->b:J
-
-    iput-boolean p4, p0, LC4/a;->c:Z
-
-    iput p5, p0, LC4/a;->d:I
-
-    iput-boolean p6, p0, LC4/a;->e:Z
-
-    return-void
+    return-object p0
 .end method
 
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 7
-
-    const/4 v0, 0x1
-
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    :cond_0
-    instance-of v1, p1, LC4/a;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    check-cast p1, LC4/a;
-
-    iget v1, p1, LC4/a;->a:I
-
-    iget v3, p0, LC4/a;->a:I
-
-    if-eq v3, v1, :cond_2
-
-    return v2
-
-    :cond_2
-    iget-wide v3, p0, LC4/a;->b:J
-
-    iget-wide v5, p1, LC4/a;->b:J
-
-    cmp-long v1, v3, v5
-
-    if-eqz v1, :cond_3
-
-    return v2
-
-    :cond_3
-    iget-boolean v1, p0, LC4/a;->c:Z
-
-    iget-boolean v3, p1, LC4/a;->c:Z
-
-    if-eq v1, v3, :cond_4
-
-    return v2
-
-    :cond_4
-    iget v1, p0, LC4/a;->d:I
-
-    iget v3, p1, LC4/a;->d:I
-
-    if-eq v1, v3, :cond_5
-
-    return v2
-
-    :cond_5
-    iget-boolean p0, p0, LC4/a;->e:Z
-
-    iget-boolean p1, p1, LC4/a;->e:Z
-
-    if-eq p0, p1, :cond_6
-
-    return v2
-
-    :cond_6
-    return v0
-.end method
-
-.method public final hashCode()I
+.method public final d(LWb/f;)V
     .locals 4
 
-    iget v0, p0, LC4/a;->a:I
+    const-string p0, "params"
 
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result v0
+    iget-object p0, p1, LWb/f;->c:Ljava/lang/String;
 
-    const/16 v1, 0x1f
+    if-eqz p0, :cond_2
 
-    mul-int/2addr v0, v1
+    const/4 v0, 0x0
 
-    iget-wide v2, p0, LC4/a;->b:J
+    const-string v1, "key_"
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
-
-    move-result v0
-
-    iget-boolean v2, p0, LC4/a;->c:Z
-
-    invoke-static {v0, v1, v2}, LA/O;->c(IIZ)I
+    invoke-static {p0, v1, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
-    iget v2, p0, LC4/a;->d:I
+    if-nez v0, :cond_0
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    const-string v0, "M_capture_"
 
-    move-result v0
-
-    iget-boolean p0, p0, LC4/a;->e:Z
-
-    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
+    invoke-virtual {p0, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result p0
 
-    add-int/2addr p0, v0
+    if-eqz p0, :cond_2
 
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "KeyAmbilightBean(sceneMode="
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, p0, LC4/a;->a:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, ", timeInMs="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-wide v1, p0, LC4/a;->b:J
-
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v1, ", autoHibernation="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-boolean v1, p0, LC4/a;->c:Z
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v1, ", enterAutoHibernationCount="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v1, p0, LC4/a;->d:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, ", tripodAsdEnable="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-boolean p0, p0, LC4/a;->e:Z
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string p0, ")"
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_0
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    return-object p0
+    invoke-virtual {p0}, Lg0/s;->N()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    const-string p0, "M_idphoto"
+
+    goto :goto_0
+
+    :cond_1
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p0
+
+    iget v0, p0, Lg0/s;->s:I
+
+    invoke-virtual {p0, v0}, Lg0/s;->B(I)I
+
+    move-result p0
+
+    invoke-static {p0}, Le5/a;->j(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_0
+    iget-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    const-string v1, "attr_module_name"
+
+    invoke-interface {v0, v1, p0}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_2
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lg0/s;->K()Z
+
+    move-result p0
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, LI7/c;->E()Z
+
+    move-result v0
+
+    const-string v1, "back"
+
+    const-string v2, "front"
+
+    const-string v3, "attr_sensor_id"
+
+    if-eqz v0, :cond_7
+
+    invoke-static {}, Lu0/i;->a()Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    invoke-static {}, Lu0/i;->b()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    iget-object p0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    const-string/jumbo v0, "unfold_selfie"
+
+    invoke-interface {p0, v3, v0}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_2
+
+    :cond_3
+    invoke-static {}, LI7/d;->d()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    if-eqz p0, :cond_4
+
+    const-string/jumbo p0, "unfold_front"
+
+    goto :goto_1
+
+    :cond_4
+    const-string/jumbo p0, "unfold"
+
+    :goto_1
+    iget-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    invoke-interface {v0, v3, p0}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_2
+
+    :cond_5
+    invoke-static {}, LI7/d;->c()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_b
+
+    if-eqz p0, :cond_6
+
+    move-object v1, v2
+
+    :cond_6
+    iget-object p0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, v3, v1}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_2
+
+    :cond_7
+    invoke-static {}, Lu0/d;->t()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    iget-object p0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    const-string v0, "fold"
+
+    invoke-interface {p0, v3, v0}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_2
+
+    :cond_8
+    invoke-static {}, Lu0/d;->w()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    iget-object p0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    const-string v0, "second_screen"
+
+    invoke-interface {p0, v3, v0}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_2
+
+    :cond_9
+    if-eqz p0, :cond_a
+
+    move-object v1, v2
+
+    :cond_a
+    iget-object p0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, v3, v1}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_b
+    :goto_2
+    invoke-static {}, LI7/d;->g()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_c
+
+    const-string p0, "0"
+
+    goto :goto_3
+
+    :cond_c
+    const-string p0, "1"
+
+    :goto_3
+    iget-object p1, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    const-string v0, "attr_test_model"
+
+    invoke-interface {p1, v0, p0}, Ljava/util/Map;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
 .end method

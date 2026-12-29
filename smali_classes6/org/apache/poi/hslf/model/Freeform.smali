@@ -342,273 +342,275 @@
     return-object v1
 
     :cond_3
-    new-instance v0, Ljava/awt/geom/GeneralPath;
+    new-instance v5, Ljava/awt/geom/GeneralPath;
 
-    invoke-direct {v0}, Ljava/awt/geom/GeneralPath;-><init>()V
+    invoke-direct {v5}, Ljava/awt/geom/GeneralPath;-><init>()V
 
     invoke-virtual {v2}, Lorg/apache/poi/ddf/EscherArrayProperty;->getNumberOfElementsInArray()I
 
-    move-result v1
+    move-result v0
 
     invoke-virtual {v3}, Lorg/apache/poi/ddf/EscherArrayProperty;->getNumberOfElementsInArray()I
 
-    move-result v4
+    move-result v1
 
-    const/4 v12, 0x0
+    const/4 v4, 0x0
 
-    move v5, v12
+    move v6, v4
 
-    move v6, v5
+    move v7, v6
 
     :goto_0
-    if-ge v5, v4, :cond_9
-
     if-ge v6, v1, :cond_9
 
-    invoke-virtual {v3, v5}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+    if-ge v7, v0, :cond_9
+
+    invoke-virtual {v3, v6}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+
+    move-result-object v8
+
+    sget-object v9, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_MOVETO:[B
+
+    invoke-static {v8, v9}, Ljava/util/Arrays;->equals([B[B)Z
+
+    move-result v9
+
+    const/4 v10, 0x2
+
+    const/high16 v11, 0x44100000    # 576.0f
+
+    const/high16 v12, 0x42900000    # 72.0f
+
+    if-eqz v9, :cond_4
+
+    add-int/lit8 v8, v7, 0x1
+
+    invoke-virtual {v2, v7}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
 
     move-result-object v7
 
-    sget-object v8, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_MOVETO:[B
+    invoke-static {v7, v4}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
 
-    invoke-static {v7, v8}, Ljava/util/Arrays;->equals([B[B)Z
+    move-result v9
 
-    move-result v8
+    invoke-static {v7, v10}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
 
-    const/4 v9, 0x2
+    move-result v7
 
-    const/high16 v10, 0x44100000    # 576.0f
+    int-to-float v9, v9
 
-    const/high16 v11, 0x42900000    # 72.0f
+    mul-float/2addr v9, v12
 
-    if-eqz v8, :cond_4
+    div-float/2addr v9, v11
 
-    add-int/lit8 v7, v6, 0x1
+    int-to-float v7, v7
 
-    invoke-virtual {v2, v6}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+    mul-float/2addr v7, v12
 
-    move-result-object v6
+    div-float/2addr v7, v11
 
-    invoke-static {v6, v12}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
-
-    move-result v8
-
-    invoke-static {v6, v9}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
-
-    move-result v6
-
-    int-to-float v8, v8
-
-    mul-float/2addr v8, v11
-
-    div-float/2addr v8, v10
-
-    int-to-float v6, v6
-
-    mul-float/2addr v6, v11
-
-    div-float/2addr v6, v10
-
-    invoke-virtual {v0, v8, v6}, Ljava/awt/geom/GeneralPath;->moveTo(FF)V
+    invoke-virtual {v5, v9, v7}, Ljava/awt/geom/GeneralPath;->moveTo(FF)V
 
     :goto_1
-    move v6, v7
+    move v7, v8
 
     goto/16 :goto_3
 
     :cond_4
-    sget-object v8, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CUBICTO:[B
+    sget-object v9, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CUBICTO:[B
 
-    invoke-static {v7, v8}, Ljava/util/Arrays;->equals([B[B)Z
+    invoke-static {v8, v9}, Ljava/util/Arrays;->equals([B[B)Z
 
-    move-result v8
+    move-result v9
 
-    if-nez v8, :cond_7
+    if-nez v9, :cond_7
 
-    sget-object v8, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CUBICTO2:[B
+    sget-object v9, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CUBICTO2:[B
 
-    invoke-static {v7, v8}, Ljava/util/Arrays;->equals([B[B)Z
+    invoke-static {v8, v9}, Ljava/util/Arrays;->equals([B[B)Z
 
-    move-result v8
+    move-result v9
 
-    if-eqz v8, :cond_5
+    if-eqz v9, :cond_5
 
     goto :goto_2
 
     :cond_5
-    sget-object v8, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_LINETO:[B
+    sget-object v9, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_LINETO:[B
 
-    invoke-static {v7, v8}, Ljava/util/Arrays;->equals([B[B)Z
+    invoke-static {v8, v9}, Ljava/util/Arrays;->equals([B[B)Z
 
-    move-result v7
+    move-result v8
 
-    if-eqz v7, :cond_8
+    if-eqz v8, :cond_8
 
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 v6, v6, 0x1
 
-    invoke-virtual {v3, v5}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+    invoke-virtual {v3, v6}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+
+    move-result-object v8
+
+    sget-object v9, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_ESCAPE:[B
+
+    invoke-static {v8, v9}, Ljava/util/Arrays;->equals([B[B)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_6
+
+    add-int/lit8 v8, v7, 0x1
+
+    if-ge v8, v0, :cond_8
+
+    invoke-virtual {v2, v7}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
 
     move-result-object v7
 
-    sget-object v8, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_ESCAPE:[B
+    invoke-static {v7, v4}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
 
-    invoke-static {v7, v8}, Ljava/util/Arrays;->equals([B[B)Z
+    move-result v9
 
-    move-result v8
+    invoke-static {v7, v10}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
 
-    if-eqz v8, :cond_6
+    move-result v7
 
-    add-int/lit8 v7, v6, 0x1
+    int-to-float v9, v9
 
-    if-ge v7, v1, :cond_8
+    mul-float/2addr v9, v12
 
-    invoke-virtual {v2, v6}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+    div-float/2addr v9, v11
 
-    move-result-object v6
+    int-to-float v7, v7
 
-    invoke-static {v6, v12}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+    mul-float/2addr v7, v12
 
-    move-result v8
+    div-float/2addr v7, v11
 
-    invoke-static {v6, v9}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
-
-    move-result v6
-
-    int-to-float v8, v8
-
-    mul-float/2addr v8, v11
-
-    div-float/2addr v8, v10
-
-    int-to-float v6, v6
-
-    mul-float/2addr v6, v11
-
-    div-float/2addr v6, v10
-
-    invoke-virtual {v0, v8, v6}, Ljava/awt/geom/GeneralPath;->lineTo(FF)V
+    invoke-virtual {v5, v9, v7}, Ljava/awt/geom/GeneralPath;->lineTo(FF)V
 
     goto :goto_1
 
     :cond_6
-    sget-object v8, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CLOSE:[B
+    sget-object v9, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CLOSE:[B
 
-    invoke-static {v7, v8}, Ljava/util/Arrays;->equals([B[B)Z
+    invoke-static {v8, v9}, Ljava/util/Arrays;->equals([B[B)Z
 
-    move-result v7
+    move-result v8
 
-    if-eqz v7, :cond_8
+    if-eqz v8, :cond_8
 
-    invoke-virtual {v0}, Ljava/awt/geom/GeneralPath;->closePath()V
+    invoke-virtual {v5}, Ljava/awt/geom/GeneralPath;->closePath()V
 
     goto :goto_3
 
     :cond_7
     :goto_2
-    add-int/lit8 v13, v5, 0x1
+    add-int/lit8 v13, v6, 0x1
 
-    add-int/lit8 v5, v6, 0x1
+    add-int/lit8 v6, v7, 0x1
 
-    invoke-virtual {v2, v6}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+    invoke-virtual {v2, v7}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
 
-    move-result-object v7
+    move-result-object v8
 
-    invoke-static {v7, v12}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+    invoke-static {v8, v4}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+
+    move-result v9
+
+    invoke-static {v8, v10}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
 
     move-result v8
 
-    invoke-static {v7, v9}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+    add-int/lit8 v14, v7, 0x2
 
-    move-result v7
-
-    add-int/lit8 v14, v6, 0x2
-
-    invoke-virtual {v2, v5}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
-
-    move-result-object v5
-
-    invoke-static {v5, v12}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
-
-    move-result v15
-
-    invoke-static {v5, v9}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
-
-    move-result v5
-
-    add-int/lit8 v16, v6, 0x3
-
-    invoke-virtual {v2, v14}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+    invoke-virtual {v2, v6}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
 
     move-result-object v6
 
-    invoke-static {v6, v12}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+    invoke-static {v6, v4}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
 
-    move-result v14
+    move-result v15
 
-    invoke-static {v6, v9}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+    invoke-static {v6, v10}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
 
     move-result v6
 
+    add-int/lit8 v16, v7, 0x3
+
+    invoke-virtual {v2, v14}, Lorg/apache/poi/ddf/EscherArrayProperty;->getElement(I)[B
+
+    move-result-object v7
+
+    invoke-static {v7, v4}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+
+    move-result v14
+
+    invoke-static {v7, v10}, Lorg/apache/poi/util/LittleEndian;->getShort([BI)S
+
+    move-result v7
+
+    int-to-float v9, v9
+
+    mul-float/2addr v9, v12
+
+    div-float/2addr v9, v11
+
     int-to-float v8, v8
 
-    mul-float/2addr v8, v11
+    mul-float/2addr v8, v12
 
-    div-float/2addr v8, v10
+    div-float/2addr v8, v11
+
+    int-to-float v10, v15
+
+    mul-float/2addr v10, v12
+
+    div-float/2addr v10, v11
+
+    int-to-float v6, v6
+
+    mul-float/2addr v6, v12
+
+    div-float/2addr v6, v11
+
+    int-to-float v14, v14
+
+    mul-float/2addr v14, v12
+
+    div-float/2addr v14, v11
 
     int-to-float v7, v7
 
-    mul-float/2addr v7, v11
+    mul-float/2addr v7, v12
 
-    div-float/2addr v7, v10
+    div-float v11, v7, v11
 
-    int-to-float v9, v15
+    move v7, v9
 
-    mul-float/2addr v9, v11
+    move v9, v6
 
-    div-float/2addr v9, v10
+    move v6, v7
 
-    int-to-float v5, v5
+    move v7, v8
 
-    mul-float/2addr v5, v11
-
-    div-float v15, v5, v10
-
-    int-to-float v5, v14
-
-    mul-float/2addr v5, v11
-
-    div-float v14, v5, v10
-
-    int-to-float v5, v6
-
-    mul-float/2addr v5, v11
-
-    div-float v11, v5, v10
-
-    move-object v5, v0
-
-    move v6, v8
-
-    move v8, v9
-
-    move v9, v15
+    move v8, v10
 
     move v10, v14
 
     invoke-virtual/range {v5 .. v11}, Ljava/awt/geom/GeneralPath;->curveTo(FFFFFF)V
 
-    move v5, v13
+    move v6, v13
 
-    move/from16 v6, v16
+    move/from16 v7, v16
 
     :cond_8
     :goto_3
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 v6, v6, 0x1
 
     goto/16 :goto_0
 
     :cond_9
-    return-object v0
+    return-object v5
 .end method
 
 .method public setPath(Ljava/awt/geom/GeneralPath;)V
@@ -677,7 +679,13 @@
 
     if-eq v11, v10, :cond_0
 
-    move/from16 v16, v8
+    move/from16 v16, v2
+
+    move-object/from16 v17, v3
+
+    move/from16 p1, v7
+
+    move v3, v8
 
     goto/16 :goto_1
 
@@ -702,223 +710,248 @@
 
     invoke-virtual {v5, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move/from16 v16, v2
+    move v8, v2
 
-    goto :goto_1
+    move/from16 v16, v8
+
+    move-object/from16 v17, v3
+
+    move/from16 p1, v7
+
+    goto/16 :goto_2
 
     :cond_1
     new-instance v11, Ljava/awt/geom/Point2D$Double;
 
     aget-wide v14, v9, v7
 
-    move/from16 v16, v8
+    move/from16 v16, v2
 
-    aget-wide v7, v9, v2
+    move-object/from16 v17, v3
 
-    invoke-direct {v11, v14, v15, v7, v8}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
+    aget-wide v2, v9, v16
+
+    invoke-direct {v11, v14, v15, v2, v3}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
 
     invoke-virtual {v6, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v7, Ljava/awt/geom/Point2D$Double;
+    new-instance v2, Ljava/awt/geom/Point2D$Double;
 
     aget-wide v14, v9, v1
 
-    aget-wide v1, v9, v13
+    move/from16 p1, v7
 
-    invoke-direct {v7, v14, v15, v1, v2}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
+    move v3, v8
 
-    invoke-virtual {v6, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    aget-wide v7, v9, v13
 
-    new-instance v1, Ljava/awt/geom/Point2D$Double;
+    invoke-direct {v2, v14, v15, v7, v8}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
 
-    aget-wide v13, v9, v10
+    invoke-virtual {v6, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v2, Ljava/awt/geom/Point2D$Double;
+
+    aget-wide v7, v9, v10
 
     aget-wide v9, v9, v12
 
-    invoke-direct {v1, v13, v14, v9, v10}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
+    invoke-direct {v2, v7, v8, v9, v10}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
 
-    invoke-virtual {v6, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v6, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    sget-object v1, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CUBICTO:[B
+    sget-object v2, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_CUBICTO:[B
 
-    invoke-virtual {v5, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    sget-object v1, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_ESCAPE2:[B
+    sget-object v2, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_ESCAPE2:[B
 
-    invoke-virtual {v5, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_1
 
     :cond_2
-    move/from16 v16, v8
+    move/from16 v16, v2
 
-    iget-object v1, v0, Lorg/apache/poi/hslf/model/Shape;->logger:Lorg/apache/poi/util/POILogger;
+    move-object/from16 v17, v3
 
-    const-string v2, "SEG_QUADTO is not supported"
+    move/from16 p1, v7
 
-    invoke-virtual {v1, v12, v2}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
+    move v3, v8
+
+    iget-object v2, v0, Lorg/apache/poi/hslf/model/Shape;->logger:Lorg/apache/poi/util/POILogger;
+
+    const-string v7, "SEG_QUADTO is not supported"
+
+    invoke-virtual {v2, v12, v7}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
 
     goto :goto_1
 
     :cond_3
-    move/from16 v16, v8
+    move/from16 v16, v2
 
-    new-instance v1, Ljava/awt/geom/Point2D$Double;
+    move-object/from16 v17, v3
 
-    const/4 v2, 0x0
+    move/from16 p1, v7
 
-    aget-wide v12, v9, v2
+    move v3, v8
 
-    const/4 v7, 0x1
+    new-instance v2, Ljava/awt/geom/Point2D$Double;
 
-    aget-wide v9, v9, v7
+    aget-wide v7, v9, p1
 
-    invoke-direct {v1, v12, v13, v9, v10}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
+    aget-wide v9, v9, v16
 
-    invoke-virtual {v6, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-direct {v2, v7, v8, v9, v10}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
 
-    sget-object v1, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_LINETO:[B
+    invoke-virtual {v6, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v5, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    sget-object v2, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_LINETO:[B
 
-    sget-object v1, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_ESCAPE:[B
+    invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v5, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    sget-object v2, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_ESCAPE:[B
+
+    invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_1
 
     :cond_4
-    move/from16 v16, v8
+    move/from16 v16, v2
 
-    move/from16 v21, v7
+    move-object/from16 v17, v3
 
-    move v7, v2
+    move/from16 p1, v7
 
-    move/from16 v2, v21
+    move v3, v8
 
-    new-instance v1, Ljava/awt/geom/Point2D$Double;
+    new-instance v2, Ljava/awt/geom/Point2D$Double;
 
-    aget-wide v12, v9, v2
+    aget-wide v7, v9, p1
 
-    aget-wide v9, v9, v7
+    aget-wide v9, v9, v16
 
-    invoke-direct {v1, v12, v13, v9, v10}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
+    invoke-direct {v2, v7, v8, v9, v10}, Ljava/awt/geom/Point2D$Double;-><init>(DD)V
 
-    invoke-virtual {v6, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v6, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    sget-object v1, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_MOVETO:[B
+    sget-object v2, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_MOVETO:[B
 
-    invoke-virtual {v5, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :goto_1
+    move v8, v3
+
+    :goto_2
     invoke-interface {v4}, Ljava/awt/geom/PathIterator;->next()V
 
-    move/from16 v8, v16
+    move/from16 v7, p1
 
-    const/4 v1, 0x2
+    move/from16 v2, v16
 
-    const/4 v2, 0x1
-
-    const/4 v7, 0x0
+    move-object/from16 v3, v17
 
     goto/16 :goto_0
 
     :cond_5
-    move/from16 v16, v8
+    move/from16 v16, v2
 
-    if-nez v16, :cond_6
+    move-object/from16 v17, v3
 
-    sget-object v1, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_LINETO:[B
+    move/from16 p1, v7
 
-    invoke-virtual {v5, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move v3, v8
+
+    if-nez v3, :cond_6
+
+    sget-object v2, Lorg/apache/poi/hslf/model/Freeform;->SEGMENTINFO_LINETO:[B
+
+    invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_6
-    const/4 v1, 0x2
-
     new-array v2, v1, [B
 
     fill-array-data v2, :array_0
 
     invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v1, v0, Lorg/apache/poi/hslf/model/Shape;->_escherContainer:Lorg/apache/poi/ddf/EscherContainerRecord;
+    iget-object v2, v0, Lorg/apache/poi/hslf/model/Shape;->_escherContainer:Lorg/apache/poi/ddf/EscherContainerRecord;
 
-    const/16 v2, -0xff5
+    const/16 v3, -0xff5
 
-    invoke-static {v1, v2}, Lorg/apache/poi/hslf/model/Shape;->getEscherChild(Lorg/apache/poi/ddf/EscherContainerRecord;I)Lorg/apache/poi/ddf/EscherRecord;
+    invoke-static {v2, v3}, Lorg/apache/poi/hslf/model/Shape;->getEscherChild(Lorg/apache/poi/ddf/EscherContainerRecord;I)Lorg/apache/poi/ddf/EscherRecord;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Lorg/apache/poi/ddf/EscherOptRecord;
+    check-cast v2, Lorg/apache/poi/ddf/EscherOptRecord;
 
-    new-instance v2, Lorg/apache/poi/ddf/EscherSimpleProperty;
+    new-instance v3, Lorg/apache/poi/ddf/EscherSimpleProperty;
 
     const/16 v4, 0x144
 
-    invoke-direct {v2, v4, v10}, Lorg/apache/poi/ddf/EscherSimpleProperty;-><init>(SI)V
+    invoke-direct {v3, v4, v10}, Lorg/apache/poi/ddf/EscherSimpleProperty;-><init>(SI)V
 
-    invoke-virtual {v1, v2}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
+    invoke-virtual {v2, v3}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
 
-    new-instance v2, Lorg/apache/poi/ddf/EscherArrayProperty;
+    new-instance v3, Lorg/apache/poi/ddf/EscherArrayProperty;
 
     const/16 v4, 0x4145
 
     const/4 v7, 0x0
 
-    const/4 v9, 0x0
+    move/from16 v8, p1
 
-    invoke-direct {v2, v4, v9, v7}, Lorg/apache/poi/ddf/EscherArrayProperty;-><init>(SZ[B)V
-
-    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
-
-    move-result v4
-
-    invoke-virtual {v2, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInArray(I)V
+    invoke-direct {v3, v4, v8, v7}, Lorg/apache/poi/ddf/EscherArrayProperty;-><init>(SZ[B)V
 
     invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
 
     move-result v4
 
-    invoke-virtual {v2, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInMemory(I)V
+    invoke-virtual {v3, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInArray(I)V
+
+    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    invoke-virtual {v3, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInMemory(I)V
 
     const v4, 0xfff0
 
-    invoke-virtual {v2, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setSizeOfElements(I)V
+    invoke-virtual {v3, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setSizeOfElements(I)V
 
-    const/4 v4, 0x0
+    const/4 v8, 0x0
 
-    :goto_2
+    :goto_3
     invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
 
-    move-result v9
+    move-result v4
 
-    const-wide/high16 v12, 0x4052000000000000L    # 72.0
+    const-wide/high16 v13, 0x4082000000000000L    # 576.0
 
-    const-wide/high16 v14, 0x4082000000000000L    # 576.0
+    if-ge v8, v4, :cond_7
 
-    if-ge v4, v9, :cond_7
+    invoke-virtual {v6, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    invoke-virtual {v6, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    move-result-object v4
 
-    move-result-object v9
+    check-cast v4, Ljava/awt/geom/Point2D$Double;
 
-    check-cast v9, Ljava/awt/geom/Point2D$Double;
+    new-array v9, v10, [B
 
-    new-array v8, v10, [B
+    invoke-virtual {v4}, Ljava/awt/geom/Point2D$Double;->getX()D
 
-    invoke-virtual {v9}, Ljava/awt/geom/Point2D$Double;->getX()D
+    move-result-wide v18
 
-    move-result-wide v17
+    invoke-virtual/range {v17 .. v17}, Ljava/awt/geom/Rectangle2D;->getX()D
 
-    invoke-virtual {v3}, Ljava/awt/geom/Rectangle2D;->getX()D
+    move-result-wide v20
 
-    move-result-wide v19
+    sub-double v18, v18, v20
 
-    sub-double v17, v17, v19
+    mul-double v18, v18, v13
 
-    mul-double v17, v17, v14
+    const-wide/high16 v20, 0x4052000000000000L    # 72.0
 
-    div-double v10, v17, v12
+    div-double v10, v18, v20
 
     double-to-int v10, v10
 
@@ -926,132 +959,128 @@
 
     const/4 v11, 0x0
 
-    invoke-static {v8, v11, v10}, Lorg/apache/poi/util/LittleEndian;->putShort([BIS)V
+    invoke-static {v9, v11, v10}, Lorg/apache/poi/util/LittleEndian;->putShort([BIS)V
 
-    invoke-virtual {v9}, Ljava/awt/geom/Point2D$Double;->getY()D
+    invoke-virtual {v4}, Ljava/awt/geom/Point2D$Double;->getY()D
 
-    move-result-wide v9
+    move-result-wide v10
 
-    invoke-virtual {v3}, Ljava/awt/geom/Rectangle2D;->getY()D
+    invoke-virtual/range {v17 .. v17}, Ljava/awt/geom/Rectangle2D;->getY()D
 
-    move-result-wide v17
+    move-result-wide v18
 
-    sub-double v9, v9, v17
+    sub-double v10, v10, v18
 
-    mul-double/2addr v9, v14
+    mul-double/2addr v10, v13
 
-    div-double/2addr v9, v12
+    div-double v10, v10, v20
 
-    double-to-int v9, v9
+    double-to-int v4, v10
 
-    int-to-short v9, v9
+    int-to-short v4, v4
 
-    const/4 v10, 0x2
+    invoke-static {v9, v1, v4}, Lorg/apache/poi/util/LittleEndian;->putShort([BIS)V
 
-    invoke-static {v8, v10, v9}, Lorg/apache/poi/util/LittleEndian;->putShort([BIS)V
+    invoke-virtual {v3, v8, v9}, Lorg/apache/poi/ddf/EscherArrayProperty;->setElement(I[B)V
 
-    invoke-virtual {v2, v4, v8}, Lorg/apache/poi/ddf/EscherArrayProperty;->setElement(I[B)V
-
-    const/4 v8, 0x1
-
-    add-int/2addr v4, v8
+    add-int/lit8 v8, v8, 0x1
 
     const/4 v10, 0x4
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_7
-    invoke-virtual {v1, v2}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
+    const-wide/high16 v20, 0x4052000000000000L    # 72.0
 
-    new-instance v2, Lorg/apache/poi/ddf/EscherArrayProperty;
+    invoke-virtual {v2, v3}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
+
+    new-instance v3, Lorg/apache/poi/ddf/EscherArrayProperty;
 
     const/16 v4, 0x4146
 
-    const/4 v6, 0x0
+    const/4 v8, 0x0
 
-    invoke-direct {v2, v4, v6, v7}, Lorg/apache/poi/ddf/EscherArrayProperty;-><init>(SZ[B)V
-
-    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
-
-    move-result v4
-
-    invoke-virtual {v2, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInArray(I)V
+    invoke-direct {v3, v4, v8, v7}, Lorg/apache/poi/ddf/EscherArrayProperty;-><init>(SZ[B)V
 
     invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
 
     move-result v4
 
-    invoke-virtual {v2, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInMemory(I)V
+    invoke-virtual {v3, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInArray(I)V
 
-    const/4 v4, 0x2
-
-    invoke-virtual {v2, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setSizeOfElements(I)V
-
-    move v7, v6
-
-    :goto_3
     invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
 
     move-result v4
 
-    if-ge v7, v4, :cond_8
+    invoke-virtual {v3, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setNumberOfElementsInMemory(I)V
+
+    invoke-virtual {v3, v1}, Lorg/apache/poi/ddf/EscherArrayProperty;->setSizeOfElements(I)V
+
+    move v7, v8
+
+    :goto_4
+    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    if-ge v7, v1, :cond_8
 
     invoke-virtual {v5, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v1
 
-    check-cast v4, [B
+    check-cast v1, [B
 
-    invoke-virtual {v2, v7, v4}, Lorg/apache/poi/ddf/EscherArrayProperty;->setElement(I[B)V
+    invoke-virtual {v3, v7, v1}, Lorg/apache/poi/ddf/EscherArrayProperty;->setElement(I[B)V
 
-    const/4 v4, 0x1
+    add-int/lit8 v7, v7, 0x1
 
-    add-int/2addr v7, v4
-
-    goto :goto_3
+    goto :goto_4
 
     :cond_8
-    invoke-virtual {v1, v2}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
+    invoke-virtual {v2, v3}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
 
-    new-instance v2, Lorg/apache/poi/ddf/EscherSimpleProperty;
+    new-instance v1, Lorg/apache/poi/ddf/EscherSimpleProperty;
 
-    invoke-virtual {v3}, Ljava/awt/geom/Rectangle2D;->getWidth()D
+    invoke-virtual/range {v17 .. v17}, Ljava/awt/geom/Rectangle2D;->getWidth()D
 
-    move-result-wide v4
+    move-result-wide v3
 
-    mul-double/2addr v4, v14
+    mul-double/2addr v3, v13
 
-    div-double/2addr v4, v12
+    div-double v3, v3, v20
 
-    double-to-int v4, v4
+    double-to-int v3, v3
 
-    const/16 v5, 0x142
+    const/16 v4, 0x142
 
-    invoke-direct {v2, v5, v4}, Lorg/apache/poi/ddf/EscherSimpleProperty;-><init>(SI)V
+    invoke-direct {v1, v4, v3}, Lorg/apache/poi/ddf/EscherSimpleProperty;-><init>(SI)V
 
-    invoke-virtual {v1, v2}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
+    invoke-virtual {v2, v1}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
 
-    new-instance v2, Lorg/apache/poi/ddf/EscherSimpleProperty;
+    new-instance v1, Lorg/apache/poi/ddf/EscherSimpleProperty;
 
-    invoke-virtual {v3}, Ljava/awt/geom/Rectangle2D;->getHeight()D
+    invoke-virtual/range {v17 .. v17}, Ljava/awt/geom/Rectangle2D;->getHeight()D
 
-    move-result-wide v4
+    move-result-wide v3
 
-    mul-double/2addr v4, v14
+    mul-double/2addr v3, v13
 
-    div-double/2addr v4, v12
+    div-double v3, v3, v20
 
-    double-to-int v4, v4
+    double-to-int v3, v3
 
-    const/16 v5, 0x143
+    const/16 v4, 0x143
 
-    invoke-direct {v2, v5, v4}, Lorg/apache/poi/ddf/EscherSimpleProperty;-><init>(SI)V
+    invoke-direct {v1, v4, v3}, Lorg/apache/poi/ddf/EscherSimpleProperty;-><init>(SI)V
 
-    invoke-virtual {v1, v2}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
+    invoke-virtual {v2, v1}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->addEscherProperty(Lorg/apache/poi/ddf/EscherProperty;)V
 
-    invoke-virtual {v1}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->sortProperties()V
+    invoke-virtual {v2}, Lorg/apache/poi/ddf/AbstractEscherOptRecord;->sortProperties()V
 
-    invoke-virtual {v0, v3}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
+    move-object/from16 v1, v17
+
+    invoke-virtual {v0, v1}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
 
     return-void
 

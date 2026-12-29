@@ -62,7 +62,7 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -76,6 +76,5 @@
     invoke-static {p0, p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;->d(Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;Landroid/hardware/camera2/CameraOfflineSession;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

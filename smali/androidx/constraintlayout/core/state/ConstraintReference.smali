@@ -315,7 +315,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object p2, Landroidx/constraintlayout/core/state/ConstraintReference$1;->$SwitchMap$androidx$constraintlayout$core$state$State$Constraint:[I
@@ -336,7 +336,8 @@
 
     packed-switch p2, :pswitch_data_0
 
-    goto/16 :goto_0
+    :goto_0
+    return-void
 
     :pswitch_0
     iget p2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mCircularAngle:F
@@ -347,24 +348,26 @@
 
     invoke-virtual {p1, v2, p2, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->connectCircularConstraint(Landroidx/constraintlayout/core/widgets/ConstraintWidget;FI)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
-    sget-object v3, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BASELINE:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    sget-object v1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BASELINE:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
     iget v4, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBaseline:I
 
     iget v5, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBaselineGone:I
 
-    move-object v0, p1
+    move-object v3, v1
 
-    move-object v1, v3
+    move-object v0, p1
 
     invoke-virtual/range {v0 .. v5}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->immediateConnect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;Landroidx/constraintlayout/core/widgets/ConstraintWidget;Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
+    move-object v0, p1
+
     sget-object v1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BASELINE:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
     sget-object v3, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->TOP:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
@@ -373,13 +376,13 @@
 
     iget v5, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBaselineGone:I
 
-    move-object v0, p1
-
     invoke-virtual/range {v0 .. v5}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->immediateConnect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;Landroidx/constraintlayout/core/widgets/ConstraintWidget;Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_3
+    move-object v0, p1
+
     sget-object v1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BASELINE:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
     sget-object v3, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BOTTOM:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
@@ -388,35 +391,37 @@
 
     iget v5, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBaselineGone:I
 
-    move-object v0, p1
-
     invoke-virtual/range {v0 .. v5}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->immediateConnect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;Landroidx/constraintlayout/core/widgets/ConstraintWidget;Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_4
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BOTTOM:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BOTTOM:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    move-result-object p1
-
-    invoke-virtual {v2, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p2
+
+    invoke-virtual {v2, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object p1
 
     iget v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottom:I
 
     iget p0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottomGone:I
 
-    invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
+    invoke-virtual {p2, p1, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_5
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BOTTOM:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BOTTOM:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p1
 
@@ -432,12 +437,14 @@
 
     invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_6
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->TOP:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->TOP:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p1
 
@@ -453,50 +460,56 @@
 
     invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_7
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->TOP:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->TOP:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    move-result-object p1
-
-    invoke-virtual {v2, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p2
+
+    invoke-virtual {v2, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object p1
 
     iget v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginTop:I
 
     iget p0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginTopGone:I
 
-    invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
+    invoke-virtual {p2, p1, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_8
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    move-result-object p1
-
-    invoke-virtual {v2, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p2
+
+    invoke-virtual {v2, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object p1
 
     iget v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginEnd:I
 
     iget p0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginEndGone:I
 
-    invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
+    invoke-virtual {p2, p1, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_9
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p1
 
@@ -512,12 +525,14 @@
 
     invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto :goto_0
+    return-void
 
     :pswitch_a
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p1
 
@@ -533,50 +548,56 @@
 
     invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto :goto_0
+    return-void
 
     :pswitch_b
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    move-result-object p1
-
-    invoke-virtual {v2, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p2
+
+    invoke-virtual {v2, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object p1
 
     iget v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginStart:I
 
     iget p0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginStartGone:I
 
-    invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
+    invoke-virtual {p2, p1, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto :goto_0
+    return-void
 
     :pswitch_c
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    move-result-object p1
-
-    invoke-virtual {v2, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p2
+
+    invoke-virtual {v2, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object p1
 
     iget v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginRight:I
 
     iget p0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginRightGone:I
 
-    invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
+    invoke-virtual {p2, p1, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto :goto_0
+    return-void
 
     :pswitch_d
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p1
 
@@ -592,12 +613,14 @@
 
     invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto :goto_0
+    return-void
 
     :pswitch_e
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p1
 
@@ -613,26 +636,27 @@
 
     invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    goto :goto_0
+    return-void
 
     :pswitch_f
-    sget-object p2, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+    move-object v0, p1
 
-    invoke-virtual {p1, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    sget-object p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    move-result-object p1
-
-    invoke-virtual {v2, p2}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
     move-result-object p2
+
+    invoke-virtual {v2, p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object p1
 
     iget v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginLeft:I
 
     iget p0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginLeftGone:I
 
-    invoke-virtual {p1, p2, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
+    invoke-virtual {p2, p1, v0, p0, p3}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;IIZ)Z
 
-    :goto_0
     return-void
 
     nop
@@ -887,7 +911,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     iget-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mFacade:Landroidx/constraintlayout/core/state/helpers/Facade;
@@ -1251,6 +1275,7 @@
     goto :goto_1
 
     :cond_7
+    :goto_2
     return-void
 .end method
 
@@ -1307,7 +1332,7 @@
 
     if-nez v0, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     sget-object v1, Landroidx/constraintlayout/core/state/ConstraintReference$1;->$SwitchMap$androidx$constraintlayout$core$state$State$Constraint:[I
@@ -1328,19 +1353,19 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    :goto_0
+    return-object p0
 
     :cond_1
     :pswitch_0
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mVerticalBias:F
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     :pswitch_1
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mHorizontalBias:F
 
-    :goto_0
     return-object p0
 
     nop
@@ -1373,14 +1398,13 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/state/State$Constraint;->BOTTOM_TO_BOTTOM:Landroidx/constraintlayout/core/state/State$Constraint;
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1494,17 +1518,17 @@
     packed-switch v0, :pswitch_data_0
 
     :pswitch_0
-    goto/16 :goto_0
+    return-object p0
 
     :pswitch_1
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mCircularConstraint:Ljava/lang/Object;
 
-    goto/16 :goto_0
+    return-object p0
 
     :pswitch_2
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mBaselineToBaseline:Ljava/lang/Object;
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_3
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mBottomToTop:Ljava/lang/Object;
@@ -1515,7 +1539,7 @@
 
     iput v1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottomGone:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_4
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mTopToTop:Ljava/lang/Object;
@@ -1526,7 +1550,7 @@
 
     iput v1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginTopGone:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_5
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mEndToStart:Ljava/lang/Object;
@@ -1537,7 +1561,7 @@
 
     iput v1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginEndGone:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_6
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mStartToStart:Ljava/lang/Object;
@@ -1548,7 +1572,7 @@
 
     iput v1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginStartGone:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_7
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mRightToLeft:Ljava/lang/Object;
@@ -1559,7 +1583,7 @@
 
     iput v1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginRightGone:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_8
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLeftToLeft:Ljava/lang/Object;
@@ -1570,7 +1594,7 @@
 
     iput v1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginLeftGone:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iput-object v2, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLeftToLeft:Ljava/lang/Object;
@@ -1631,7 +1655,6 @@
 
     iput v1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottomGone:I
 
-    :goto_0
     return-object p0
 
     nop
@@ -1748,14 +1771,13 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/state/State$Constraint;->END_TO_END:Landroidx/constraintlayout/core/state/State$Constraint;
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2003,14 +2025,13 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/state/State$Constraint;->LEFT_TO_RIGHT:Landroidx/constraintlayout/core/state/State$Constraint;
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2057,7 +2078,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_0
     int-to-float p1, p1
@@ -2065,49 +2086,49 @@
     .line 4
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mCircularDistance:F
 
-    goto :goto_0
+    return-object p0
 
     .line 5
     :pswitch_1
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBaseline:I
 
-    goto :goto_0
+    return-object p0
 
     .line 6
     :pswitch_2
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottom:I
 
-    goto :goto_0
+    return-object p0
 
     .line 7
     :pswitch_3
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginTop:I
 
-    goto :goto_0
+    return-object p0
 
     .line 8
     :pswitch_4
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginEnd:I
 
-    goto :goto_0
+    return-object p0
 
     .line 9
     :pswitch_5
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginStart:I
 
-    goto :goto_0
+    return-object p0
 
     .line 10
     :pswitch_6
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginRight:I
 
-    goto :goto_0
+    return-object p0
 
     .line 11
     :pswitch_7
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginLeft:I
 
-    goto :goto_0
+    return-object p0
 
     .line 12
     :cond_0
@@ -2128,7 +2149,6 @@
     .line 17
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottom:I
 
-    :goto_0
     return-object p0
 
     :pswitch_data_0
@@ -2188,49 +2208,49 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    return-object p0
 
     .line 4
     :pswitch_0
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBaselineGone:I
 
-    goto :goto_0
+    return-object p0
 
     .line 5
     :pswitch_1
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottomGone:I
 
-    goto :goto_0
+    return-object p0
 
     .line 6
     :pswitch_2
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginTopGone:I
 
-    goto :goto_0
+    return-object p0
 
     .line 7
     :pswitch_3
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginEndGone:I
 
-    goto :goto_0
+    return-object p0
 
     .line 8
     :pswitch_4
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginStartGone:I
 
-    goto :goto_0
+    return-object p0
 
     .line 9
     :pswitch_5
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginRightGone:I
 
-    goto :goto_0
+    return-object p0
 
     .line 10
     :pswitch_6
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginLeftGone:I
 
-    goto :goto_0
+    return-object p0
 
     .line 11
     :cond_0
@@ -2251,7 +2271,6 @@
     .line 16
     iput p1, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mMarginBottomGone:I
 
-    :goto_0
     return-object p0
 
     :pswitch_data_0
@@ -2318,14 +2337,13 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/state/State$Constraint;->RIGHT_TO_RIGHT:Landroidx/constraintlayout/core/state/State$Constraint;
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2517,14 +2535,13 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/state/State$Constraint;->START_TO_END:Landroidx/constraintlayout/core/state/State$Constraint;
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2563,14 +2580,13 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/state/State$Constraint;->TOP_TO_BOTTOM:Landroidx/constraintlayout/core/state/State$Constraint;
 
     iput-object v0, p0, Landroidx/constraintlayout/core/state/ConstraintReference;->mLast:Landroidx/constraintlayout/core/state/State$Constraint;
 
-    :goto_0
     return-object p0
 .end method
 

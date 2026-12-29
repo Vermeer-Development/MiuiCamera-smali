@@ -17,10 +17,6 @@
 # direct methods
 .method private constructor <init>(Lcom/google/common/io/BaseEncoding$Alphabet;Ljava/lang/Character;)V
     .locals 0
-    .param p2    # Ljava/lang/Character;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 2
     invoke-direct {p0, p1, p2}, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;-><init>(Lcom/google/common/io/BaseEncoding$Alphabet;Ljava/lang/Character;)V
@@ -51,10 +47,6 @@
 
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Character;)V
     .locals 1
-    .param p3    # Ljava/lang/Character;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 1
     new-instance v0, Lcom/google/common/io/BaseEncoding$Alphabet;
@@ -229,15 +221,19 @@
     :cond_3
     new-instance p0, Lcom/google/common/io/BaseEncoding$DecodingException;
 
-    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
-
-    move-result p1
-
-    const/16 p2, 0x20
+    new-instance p1, Ljava/lang/StringBuilder;
 
     const-string v0, "Invalid input length "
 
-    invoke-static {p2, p1, v0}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -354,10 +350,6 @@
 
 .method public newInstance(Lcom/google/common/io/BaseEncoding$Alphabet;Ljava/lang/Character;)Lcom/google/common/io/BaseEncoding;
     .locals 0
-    .param p2    # Ljava/lang/Character;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     new-instance p0, Lcom/google/common/io/BaseEncoding$Base64Encoding;
 

@@ -30,7 +30,7 @@
     return-object p0
 .end method
 
-.method public final o(Landroid/support/v4/media/session/MediaControllerCompat$MediaControllerImplApi21$a;)V
+.method public final m(Landroid/support/v4/media/session/MediaControllerCompat$MediaControllerImplApi21$a;)V
     .locals 3
     .annotation system Ldalvik/annotation/Throws;
         value = {

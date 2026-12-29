@@ -43,7 +43,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Ljc/N;->c(Landroid/content/Context;)Z
+    invoke-static {p0}, Llc/N;->c(Landroid/content/Context;)Z
 
     move-result p0
 
@@ -52,13 +52,13 @@
     goto :goto_0
 
     :cond_0
-    sget p0, Lec/d;->ic_privacy_logo:I
+    sget p0, Lgc/d;->ic_privacy_logo:I
 
     return p0
 
     :cond_1
     :goto_0
-    sget p0, Lec/d;->ic_privacy_logo_night:I
+    sget p0, Lgc/d;->ic_privacy_logo_night:I
 
     return p0
 
@@ -71,7 +71,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Ljc/N;->c(Landroid/content/Context;)Z
+    invoke-static {p0}, Llc/N;->c(Landroid/content/Context;)Z
 
     move-result p0
 
@@ -80,13 +80,13 @@
     goto :goto_1
 
     :cond_3
-    sget p0, Lec/d;->ic_privacy_logo_global:I
+    sget p0, Lgc/d;->ic_privacy_logo_global:I
 
     return p0
 
     :cond_4
     :goto_1
-    sget p0, Lec/d;->ic_privacy_logo_global_night:I
+    sget p0, Lgc/d;->ic_privacy_logo_global_night:I
 
     return p0
 .end method

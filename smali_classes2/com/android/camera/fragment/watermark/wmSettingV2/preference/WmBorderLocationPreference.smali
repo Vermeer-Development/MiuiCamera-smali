@@ -103,14 +103,14 @@
     .end annotation
 .end field
 
-.field public f:LI2/a;
+.field public f:LK2/a;
 
 .field public g:Z
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 2
 
     .line 1
     const-string v0, "context"
@@ -119,13 +119,15 @@
 
     const/16 v0, 0xc
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBorderLocationPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBorderLocationPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 0
 
     and-int/lit8 p3, p3, 0x2
 
@@ -133,18 +135,18 @@
 
     const/4 p2, 0x0
 
-    :cond_0
-    const p3, 0x7f04068e
-
-    const/4 v0, 0x0
-
     .line 2
-    const-string v1, "context"
+    :cond_0
+    const-string p3, "context"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p3, 0x0
+
+    const p4, 0x7f040690
 
     .line 3
-    invoke-direct {p0, p1, p2, v0, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 4
     new-instance p1, Ljava/util/LinkedHashMap;
@@ -197,7 +199,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_9
 
     :cond_0
     const/4 v0, 0x1
@@ -311,25 +313,27 @@
 
     check-cast v1, Landroid/widget/TextView;
 
-    sget-object v3, Lx9/H;->a:Lx9/H;
+    sget-object v3, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v3}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v3}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v3
 
     if-eqz v3, :cond_b
 
-    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object v3
 
-    iget-object v3, v3, LHc/a;->b:LKc/e;
+    invoke-virtual {v3}, LJc/a;->x()LMc/e;
 
-    iget-object v3, v3, LKc/e;->c:LLc/e;
+    move-result-object v3
+
+    iget-object v3, v3, LMc/e;->c:LNc/e;
 
     if-eqz v3, :cond_b
 
-    iget-object v3, v3, LLc/e;->a:Ljava/util/LinkedHashMap;
+    iget-object v3, v3, LNc/e;->a:Ljava/util/LinkedHashMap;
 
     if-eqz v3, :cond_b
 
@@ -371,9 +375,9 @@
 
     move-result-object v5
 
-    check-cast v5, LLc/e$a;
+    check-cast v5, LNc/e$a;
 
-    iget-object v5, v5, LLc/e$a;->a:Ljava/lang/String;
+    iget-object v5, v5, LNc/e$a;->a:Ljava/lang/String;
 
     if-eqz v5, :cond_7
 
@@ -394,9 +398,9 @@
 
     move-result-object v5
 
-    check-cast v5, LLc/e$a;
+    check-cast v5, LNc/e$a;
 
-    iget-object v5, v5, LLc/e$a;->b:Ljava/util/ArrayList;
+    iget-object v5, v5, LNc/e$a;->b:Ljava/util/ArrayList;
 
     if-eqz v5, :cond_8
 
@@ -407,9 +411,9 @@
 
     move-result-object v5
 
-    check-cast v5, LLc/e$a;
+    check-cast v5, LNc/e$a;
 
-    iget-object v5, v5, LLc/e$a;->e:Ljava/util/ArrayList;
+    iget-object v5, v5, LNc/e$a;->e:Ljava/util/ArrayList;
 
     if-eqz v5, :cond_9
 
@@ -420,7 +424,7 @@
 
     move-result-object v5
 
-    invoke-static {v5}, Ljc/c;->w(Landroid/content/Context;)Z
+    invoke-static {v5}, LH7/a;->k(Landroid/content/Context;)Z
 
     move-result v5
 
@@ -430,9 +434,9 @@
 
     move-result-object v4
 
-    check-cast v4, LLc/e$a;
+    check-cast v4, LNc/e$a;
 
-    iget-object v4, v4, LLc/e$a;->c:Ljava/util/ArrayList;
+    iget-object v4, v4, LNc/e$a;->c:Ljava/util/ArrayList;
 
     if-eqz v4, :cond_5
 
@@ -445,9 +449,9 @@
 
     move-result-object v4
 
-    check-cast v4, LLc/e$a;
+    check-cast v4, LNc/e$a;
 
-    iget-object v4, v4, LLc/e$a;->d:Ljava/util/ArrayList;
+    iget-object v4, v4, LNc/e$a;->d:Ljava/util/ArrayList;
 
     if-eqz v4, :cond_5
 
@@ -458,7 +462,7 @@
     :cond_b
     iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBorderLocationPreference;->c:Ljava/util/ArrayList;
 
-    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v1
 
@@ -488,20 +492,20 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBorderLocationPreference;->c:Ljava/util/ArrayList;
 
-    invoke-static {p1}, Llf/t;->s0(Ljava/lang/Iterable;)LPg/p;
+    invoke-static {p1}, Lof/u;->u0(Ljava/lang/Iterable;)Lof/A;
 
     move-result-object p1
 
-    invoke-virtual {p1}, LPg/p;->iterator()Ljava/util/Iterator;
+    invoke-virtual {p1}, Lof/A;->iterator()Ljava/util/Iterator;
 
     move-result-object p1
 
     :goto_5
     move-object v1, p1
 
-    check-cast v1, Llf/z;
+    check-cast v1, Lof/B;
 
-    iget-object v6, v1, Llf/z;->a:Ljava/util/Iterator;
+    iget-object v6, v1, Lof/B;->a:Ljava/util/Iterator;
 
     invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
 
@@ -509,15 +513,15 @@
 
     if-eqz v6, :cond_f
 
-    invoke-virtual {v1}, Llf/z;->next()Ljava/lang/Object;
+    invoke-virtual {v1}, Lof/B;->next()Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Llf/y;
+    check-cast v1, Lof/z;
 
-    iget v6, v1, Llf/y;->a:I
+    iget v6, v1, Lof/z;->a:I
 
-    iget-object v1, v1, Llf/y;->b:Ljava/lang/Object;
+    iget-object v1, v1, Lof/z;->b:Ljava/lang/Object;
 
     check-cast v1, Ljava/lang/String;
 
@@ -557,9 +561,9 @@
 
     check-cast v8, Landroid/widget/ImageView;
 
-    sget-object v9, Lx9/H;->a:Lx9/H;
+    sget-object v9, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v9}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v9}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v9
 
@@ -644,15 +648,17 @@
     throw v4
 
     :cond_f
-    sget-object p1, Lx9/H;->a:Lx9/H;
+    sget-object p1, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
     if-eqz p1, :cond_10
 
-    iget-object p1, p1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object p1
 
     goto :goto_7
 
@@ -662,13 +668,13 @@
     :goto_7
     invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, Lx9/M;->k()Ljava/lang/String;
+    invoke-virtual {p1}, Ly9/M;->j()Ljava/lang/String;
 
     move-result-object p1
 
     const-string v1, "initReferenceCheckState->borderLocation:"
 
-    invoke-static {v1, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -686,17 +692,17 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v1}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v1}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object v1
 
     check-cast v1, Ljava/lang/Iterable;
 
-    invoke-static {v1}, Llf/t;->s0(Ljava/lang/Iterable;)LPg/p;
+    invoke-static {v1}, Lof/u;->u0(Ljava/lang/Iterable;)Lof/A;
 
     move-result-object v1
 
-    invoke-virtual {v1}, LPg/p;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v1}, Lof/A;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
@@ -704,9 +710,9 @@
     :goto_8
     move-object v2, v1
 
-    check-cast v2, Llf/z;
+    check-cast v2, Lof/B;
 
-    iget-object v3, v2, Llf/z;->a:Ljava/util/Iterator;
+    iget-object v3, v2, Lof/B;->a:Ljava/util/Iterator;
 
     invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
@@ -714,15 +720,15 @@
 
     if-eqz v3, :cond_12
 
-    invoke-virtual {v2}, Llf/z;->next()Ljava/lang/Object;
+    invoke-virtual {v2}, Lof/B;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, Llf/y;
+    check-cast v2, Lof/z;
 
     const-string v3, "component2(...)"
 
-    iget-object v2, v2, Llf/y;->b:Ljava/lang/Object;
+    iget-object v2, v2, Lof/z;->b:Ljava/lang/Object;
 
     invoke-static {v2, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -757,7 +763,7 @@
     :cond_12
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBorderLocationPreference;->c:Ljava/util/ArrayList;
 
-    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result p1
 
@@ -767,13 +773,13 @@
 
     if-eqz p1, :cond_13
 
-    new-instance v0, LI2/o;
+    new-instance v0, LC/P2;
 
-    invoke-direct {v0, p0}, LI2/o;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, LC/P2;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {p1, v0}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 
-    goto :goto_9
+    return-void
 
     :cond_13
     invoke-static {v5}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V

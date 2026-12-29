@@ -264,7 +264,7 @@
 .end method
 
 .method public constructor <init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;Ljava/lang/String;)V
-    .locals 11
+    .locals 0
     .param p1    # I
         .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Param;
             id = 0x1
@@ -331,32 +331,12 @@
     .end annotation
 
     .line 2
-    invoke-static/range {p9 .. p9}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->zam(Ljava/util/List;)Ljava/util/Map;
+    invoke-static {p9}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->zam(Ljava/util/List;)Ljava/util/Map;
 
-    move-result-object v9
-
-    move-object v0, p0
-
-    move v1, p1
-
-    move-object v2, p2
-
-    move-object v3, p3
-
-    move v4, p4
-
-    move/from16 v5, p5
-
-    move/from16 v6, p6
-
-    move-object/from16 v7, p7
-
-    move-object/from16 v8, p8
-
-    move-object/from16 v10, p10
+    move-result-object p9
 
     .line 3
-    invoke-direct/range {v0 .. v10}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;-><init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
+    invoke-direct/range {p0 .. p10}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;-><init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -418,32 +398,12 @@
 .end method
 
 .method public synthetic constructor <init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;Lcom/google/android/gms/auth/api/signin/zad;)V
-    .locals 11
+    .locals 0
 
     .line 1
-    const/4 v1, 0x3
+    const/4 p1, 0x3
 
-    move-object v0, p0
-
-    move-object v2, p2
-
-    move-object v3, p3
-
-    move v4, p4
-
-    move/from16 v5, p5
-
-    move/from16 v6, p6
-
-    move-object/from16 v7, p7
-
-    move-object/from16 v8, p8
-
-    move-object/from16 v9, p9
-
-    move-object/from16 v10, p10
-
-    invoke-direct/range {v0 .. v10}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;-><init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
+    invoke-direct/range {p0 .. p10}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;-><init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -492,7 +452,7 @@
 
     invoke-direct {v2}, Ljava/util/HashSet;-><init>()V
 
-    const-string/jumbo v3, "scopes"
+    const-string v3, "scopes"
 
     invoke-virtual {v0, v3}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
@@ -560,7 +520,7 @@
     move-object v9, v1
 
     :goto_2
-    new-instance v3, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
+    new-instance v6, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
 
     new-instance v8, Ljava/util/ArrayList;
 
@@ -572,7 +532,7 @@
 
     move-result v10
 
-    const-string/jumbo v2, "serverAuthRequested"
+    const-string v2, "serverAuthRequested"
 
     invoke-virtual {v0, v2}, Lorg/json/JSONObject;->getBoolean(Ljava/lang/String;)Z
 
@@ -584,13 +544,13 @@
 
     move-result v12
 
-    const-string/jumbo v2, "serverClientId"
+    const-string v2, "serverClientId"
 
     invoke-virtual {v0, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_4
+    if-eqz v3, :cond_4
 
     invoke-virtual {v0, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -608,9 +568,9 @@
 
     invoke-virtual {v0, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_5
+    if-eqz v3, :cond_5
 
     invoke-virtual {v0, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -627,11 +587,9 @@
 
     const/4 v7, 0x3
 
-    move-object v6, v3
-
     invoke-direct/range {v6 .. v16}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;-><init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
 
-    return-object v3
+    return-object v6
 .end method
 
 .method public static bridge synthetic zac(Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;)Ljava/lang/String;
@@ -1292,13 +1250,8 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    const-string/jumbo v2, "scopes"
+    const-string v2, "scopes"
 
     invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
@@ -1325,7 +1278,7 @@
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    const-string/jumbo v1, "serverAuthRequested"
+    const-string v1, "serverAuthRequested"
 
     iget-boolean v2, p0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->zak:Z
 
@@ -1339,7 +1292,7 @@
 
     if-nez v1, :cond_2
 
-    const-string/jumbo v1, "serverClientId"
+    const-string v1, "serverClientId"
 
     iget-object v2, p0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->zam:Ljava/lang/String;
 
@@ -1369,7 +1322,9 @@
 
     return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/RuntimeException;
 
     invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V

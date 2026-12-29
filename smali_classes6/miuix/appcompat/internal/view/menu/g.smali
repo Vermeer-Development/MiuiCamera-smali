@@ -28,7 +28,7 @@
 
 .field public final c:Landroid/view/LayoutInflater;
 
-.field public d:LIi/l;
+.field public d:LMi/k;
 
 .field public final e:Lmiuix/appcompat/internal/view/menu/d;
 
@@ -51,7 +51,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget v0, LCh/a$j;->miuix_appcompat_popup_menu_item_layout:I
+    sget v0, LGh/a$j;->miuix_appcompat_popup_menu_item_layout:I
 
     sput v0, Lmiuix/appcompat/internal/view/menu/g;->m:I
 
@@ -101,7 +101,7 @@
 
     if-eq p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v0, 0x1
@@ -115,6 +115,7 @@
     invoke-interface {p0, p1, p2}, Lmiuix/appcompat/internal/view/menu/h$a;->a(Lmiuix/appcompat/internal/view/menu/d;Z)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -140,9 +141,9 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    invoke-virtual {p0}, LIi/l;->dismiss()V
+    invoke-virtual {p0}, LMi/k;->dismiss()V
 
     :cond_0
     return-void
@@ -151,25 +152,25 @@
 .method public final d()Z
     .locals 3
 
-    new-instance v0, LIi/l;
+    new-instance v0, LMi/k;
 
     iget-object v1, p0, Lmiuix/appcompat/internal/view/menu/g;->b:Landroid/content/Context;
 
     iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/g;->f:Landroid/view/View;
 
-    invoke-direct {v0, v1, v2}, LIi/l;-><init>(Landroid/content/Context;Landroid/view/View;)V
+    invoke-direct {v0, v1, v2}, LMi/k;-><init>(Landroid/content/Context;Landroid/view/View;)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
     const/16 v1, 0x51
 
-    invoke-virtual {v0, v1}, LIi/l;->c(I)V
+    invoke-virtual {v0, v1}, LMi/k;->c(I)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    iput-object p0, v0, LIi/l;->u:Landroid/widget/PopupWindow$OnDismissListener;
+    iput-object p0, v0, LMi/k;->u:Landroid/widget/PopupWindow$OnDismissListener;
 
-    iput-object p0, v0, LIi/l;->x:Landroid/widget/AdapterView$OnItemClickListener;
+    iput-object p0, v0, LMi/k;->x:Landroid/widget/AdapterView$OnItemClickListener;
 
     new-instance v0, Lmiuix/appcompat/internal/view/menu/g$a;
 
@@ -179,48 +180,48 @@
 
     iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->i:Lmiuix/appcompat/internal/view/menu/g$a;
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    invoke-virtual {v2, v0}, LIi/l;->o(Landroid/widget/ListAdapter;)V
+    invoke-virtual {v2, v0}, LMi/k;->o(Landroid/widget/ListAdapter;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v2}, LIi/l;->setHorizontalOffset(I)V
+    invoke-virtual {v0, v2}, LMi/k;->setHorizontalOffset(I)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    invoke-virtual {v0, v2}, LIi/l;->setVerticalOffset(I)V
+    invoke-virtual {v0, v2}, LMi/k;->setVerticalOffset(I)V
 
     iget v0, p0, Lmiuix/appcompat/internal/view/menu/g;->l:I
 
     if-lez v0, :cond_0
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    iput v0, v2, LIi/l;->l:I
+    iput v0, v2, LMi/k;->l:I
 
     :cond_0
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
     iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/g;->g:Landroid/view/View;
 
-    invoke-virtual {v0, v2}, LIi/l;->m(Landroid/view/View;)Z
+    invoke-virtual {v0, v2}, LMi/k;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    invoke-virtual {v0, v1}, LIi/l;->c(I)V
+    invoke-virtual {v0, v1}, LMi/k;->c(I)V
 
-    invoke-virtual {v0, v2}, LIi/l;->showAsDropDown(Landroid/view/View;)V
+    invoke-virtual {v0, v2}, LMi/k;->showAsDropDown(Landroid/view/View;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    iget-object v0, v0, LIi/l;->f:Landroid/widget/ListView;
+    iget-object v0, v0, LMi/k;->f:Landroid/widget/ListView;
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnKeyListener(Landroid/view/View$OnKeyListener;)V
 
@@ -241,7 +242,7 @@
 
     if-eqz v0, :cond_3
 
-    new-instance v0, Lmiuix/appcompat/internal/view/menu/g;
+    new-instance v2, Lmiuix/appcompat/internal/view/menu/g;
 
     iget-object v6, p0, Lmiuix/appcompat/internal/view/menu/g;->f:Landroid/view/View;
 
@@ -251,30 +252,28 @@
 
     const/4 v7, 0x0
 
-    move-object v2, v0
-
     move-object v4, p1
 
     invoke-direct/range {v2 .. v7}, Lmiuix/appcompat/internal/view/menu/g;-><init>(Landroid/content/Context;Lmiuix/appcompat/internal/view/menu/d;Landroid/view/View;Landroid/view/View;Z)V
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
+    iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
 
-    iput-object v2, v0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
+    iput-object p1, v2, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
 
-    iget-object v2, p1, Lmiuix/appcompat/internal/view/menu/d;->f:Ljava/util/ArrayList;
+    iget-object p1, v4, Lmiuix/appcompat/internal/view/menu/d;->f:Ljava/util/ArrayList;
 
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result v2
+    move-result p1
 
-    move v3, v1
+    move v0, v1
 
     :goto_0
-    const/4 v4, 0x1
+    const/4 v3, 0x1
 
-    if-ge v3, v2, :cond_1
+    if-ge v0, p1, :cond_1
 
-    invoke-virtual {p1, v3}, Lmiuix/appcompat/internal/view/menu/d;->getItem(I)Landroid/view/MenuItem;
+    invoke-virtual {v4, v0}, Lmiuix/appcompat/internal/view/menu/d;->getItem(I)Landroid/view/MenuItem;
 
     move-result-object v5
 
@@ -290,29 +289,29 @@
 
     if-eqz v5, :cond_0
 
-    move v1, v4
+    move v1, v3
 
     goto :goto_1
 
     :cond_0
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
     :cond_1
     :goto_1
-    iput-boolean v1, v0, Lmiuix/appcompat/internal/view/menu/g;->a:Z
+    iput-boolean v1, v2, Lmiuix/appcompat/internal/view/menu/g;->a:Z
 
-    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/g;->d()Z
+    invoke-virtual {v2}, Lmiuix/appcompat/internal/view/menu/g;->d()Z
 
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
 
     if-eqz p0, :cond_2
 
-    invoke-interface {p0, p1}, Lmiuix/appcompat/internal/view/menu/h$a;->b(Lmiuix/appcompat/internal/view/menu/j;)Z
+    invoke-interface {p0, v4}, Lmiuix/appcompat/internal/view/menu/h$a;->b(Lmiuix/appcompat/internal/view/menu/j;)Z
 
     :cond_2
-    return v4
+    return v3
 
     :cond_3
     return v1
@@ -351,7 +350,7 @@
 .method public final isShowing()Z
     .locals 1
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
     if-eqz v0, :cond_0
 
@@ -361,20 +360,19 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
-    iget-boolean p0, p0, LIi/l;->e0:Z
+    iget-boolean p0, p0, LMi/k;->d0:Z
 
     if-nez p0, :cond_0
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -383,7 +381,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LIi/l;
+    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/g;->d:LMi/k;
 
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/g;->e:Lmiuix/appcompat/internal/view/menu/d;
 

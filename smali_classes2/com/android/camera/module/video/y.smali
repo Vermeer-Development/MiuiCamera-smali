@@ -8,11 +8,11 @@
 
 .field public final synthetic b:Lcom/android/camera/module/VideoBase$e;
 
-.field public final synthetic c:LV3/a1;
+.field public final synthetic c:LX3/a1;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;Lcom/android/camera/module/VideoBase$e;LV3/a1;)V
+.method public constructor <init>(Ljava/util/List;Lcom/android/camera/module/VideoBase$e;LX3/a1;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -21,7 +21,7 @@
 
     iput-object p2, p0, Lcom/android/camera/module/video/y;->b:Lcom/android/camera/module/VideoBase$e;
 
-    iput-object p3, p0, Lcom/android/camera/module/video/y;->c:LV3/a1;
+    iput-object p3, p0, Lcom/android/camera/module/video/y;->c:LX3/a1;
 
     return-void
 .end method
@@ -45,7 +45,7 @@
 
     const-string v0, "onResult, sub title  "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -53,7 +53,7 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v0, Lj3/b$a;
+    new-instance v0, Ll3/b$a;
 
     sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
@@ -67,7 +67,7 @@
 
     const-string v3, "com.xiaomi.support_subtitle"
 
-    invoke-direct {v0, v3, v2, p1}, Lj3/b$a;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
+    invoke-direct {v0, v3, v2, p1}, Ll3/b$a;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
 
     invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -83,7 +83,7 @@
     :goto_0
     iget-object p0, p0, Lcom/android/camera/module/video/y;->b:Lcom/android/camera/module/VideoBase$e;
 
-    invoke-interface {p0, v1}, Lcom/android/camera/module/VideoBase$e;->a(Ljava/util/List;)V
+    invoke-interface {p0, v1}, Lcom/android/camera/module/VideoBase$e;->b(Ljava/util/List;)V
 
     return-void
 .end method

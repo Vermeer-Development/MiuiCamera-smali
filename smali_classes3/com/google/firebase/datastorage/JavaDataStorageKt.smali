@@ -56,11 +56,8 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object p2
 
     :cond_0
-    move-object p2, p0
-
-    :goto_0
-    return-object p2
+    return-object p0
 .end method

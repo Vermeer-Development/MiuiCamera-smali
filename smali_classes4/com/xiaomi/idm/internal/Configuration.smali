@@ -22,7 +22,7 @@
         "()V",
         "Lcom/xiaomi/idm/api/IDMBase;",
         "idmBase",
-        "Lkf/A;",
+        "Lnf/x;",
         "enableConfig",
         "(Lcom/xiaomi/idm/api/IDMBase;)V",
         "Companion",

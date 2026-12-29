@@ -61,7 +61,7 @@
 .method public create(Ljavax/net/ssl/SSLSocket;)Lokhttp3/internal/platform/android/SocketAdapter;
     .locals 0
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -81,7 +81,7 @@
 .method public matchesSocket(Ljavax/net/ssl/SSLSocket;)Z
     .locals 1
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -103,7 +103,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p1, p0, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p0, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 

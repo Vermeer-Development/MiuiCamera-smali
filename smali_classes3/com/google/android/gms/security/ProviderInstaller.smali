@@ -124,7 +124,7 @@
     :catchall_0
     move-exception p0
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :catch_0
     move-exception v4
@@ -159,7 +159,7 @@
 
     monitor-exit v0
 
-    return-void
+    goto :goto_4
 
     :cond_0
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
@@ -181,7 +181,7 @@
 
     const-string v7, "com.google.android.gms.common.security.ProviderInstallerImpl"
 
-    const-string/jumbo v8, "reportRequestStats"
+    const-string v8, "reportRequestStats"
 
     const-class v9, Landroid/content/Context;
 
@@ -257,6 +257,7 @@
 
     monitor-exit v0
 
+    :goto_4
     return-void
 
     :cond_3
@@ -274,7 +275,7 @@
 
     throw p0
 
-    :goto_4
+    :goto_5
     monitor-exit v0
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
@@ -381,15 +382,7 @@
 
     sput-object p1, Lcom/google/android/gms/security/ProviderInstaller;->zzc:Ljava/lang/reflect/Method;
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     sget-object p1, Lcom/google/android/gms/security/ProviderInstaller;->zzc:Ljava/lang/reflect/Method;
 
     filled-new-array {p0}, [Ljava/lang/Object;
@@ -404,7 +397,9 @@
 
     return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p1
@@ -425,14 +420,14 @@
 
     move-result-object p0
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_1
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_2
+    :goto_0
     invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object p0

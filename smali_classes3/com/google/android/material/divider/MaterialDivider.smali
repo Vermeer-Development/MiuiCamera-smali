@@ -71,7 +71,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 7
+    .locals 6
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -93,23 +93,21 @@
     .line 4
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 5
-    new-instance v0, Lcom/google/android/material/shape/MaterialShapeDrawable;
+    new-instance p1, Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    invoke-direct {v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;-><init>()V
+    invoke-direct {p1}, Lcom/google/android/material/shape/MaterialShapeDrawable;-><init>()V
 
-    iput-object v0, p0, Lcom/google/android/material/divider/MaterialDivider;->dividerDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
+    iput-object p1, p0, Lcom/google/android/material/divider/MaterialDivider;->dividerDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
     .line 6
     sget-object v2, Lcom/google/android/material/R$styleable;->MaterialDivider:[I
 
-    const/4 v6, 0x0
+    const/4 p1, 0x0
 
-    new-array v5, v6, [I
-
-    move-object v0, p1
+    new-array v5, p1, [I
 
     move-object v1, p2
 
@@ -126,16 +124,16 @@
     .line 9
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object v1
 
-    sget v1, Lcom/google/android/material/R$dimen;->material_divider_thickness:I
+    sget v2, Lcom/google/android/material/R$dimen;->material_divider_thickness:I
 
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v0
+    move-result v1
 
     .line 10
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p3
 
@@ -145,7 +143,7 @@
     sget p3, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerInsetStart:I
 
     .line 12
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p3
 
@@ -154,17 +152,17 @@
     .line 13
     sget p3, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerInsetEnd:I
 
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p3
+    move-result p1
 
-    iput p3, p0, Lcom/google/android/material/divider/MaterialDivider;->insetEnd:I
+    iput p1, p0, Lcom/google/android/material/divider/MaterialDivider;->insetEnd:I
 
     .line 14
-    sget p3, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerColor:I
+    sget p1, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerColor:I
 
     .line 15
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object p1
 
@@ -314,27 +312,32 @@
 
     const/high16 v0, -0x80000000
 
-    if-eq p1, v0, :cond_0
+    if-eq p1, v0, :cond_1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget p1, p0, Lcom/google/android/material/divider/MaterialDivider;->thickness:I
 
-    if-lez p1, :cond_1
+    if-lez p1, :cond_2
 
-    if-eq p2, p1, :cond_1
+    if-eq p2, p1, :cond_2
 
     move p2, p1
 
-    :cond_1
+    :cond_2
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result p1
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    :cond_2
     return-void
 .end method
 

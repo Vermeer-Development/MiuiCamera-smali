@@ -97,7 +97,7 @@
 
     invoke-virtual {p1, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    invoke-static {v0}, LAj/b;->h(Ljava/nio/ByteBuffer;)[B
+    invoke-static {v0}, LDj/b;->h(Ljava/nio/ByteBuffer;)[B
 
     move-result-object p1
 

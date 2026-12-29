@@ -32,7 +32,7 @@
         "",
         "",
         "invalidatedTablesIds",
-        "Lkf/A;",
+        "Lnf/x;",
         "notifyByTableInvalidStatus$room_runtime_release",
         "(Ljava/util/Set;)V",
         "notifyByTableInvalidStatus",
@@ -83,7 +83,7 @@
 .method public constructor <init>(Landroidx/room/InvalidationTracker$Observer;[I[Ljava/lang/String;)V
     .locals 1
 
-    const-string v0, "observer"
+    const-string/jumbo v0, "observer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -121,14 +121,14 @@
 
     aget-object p1, p3, v0
 
-    invoke-static {p1}, LF7/a;->n(Ljava/lang/Object;)Ljava/util/Set;
+    invoke-static {p1}, LC3/Y1;->H(Ljava/lang/Object;)Ljava/util/Set;
 
     move-result-object p1
 
     goto :goto_1
 
     :cond_1
-    sget-object p1, Llf/x;->a:Llf/x;
+    sget-object p1, Lof/y;->a:Lof/y;
 
     :goto_1
     iput-object p1, p0, Landroidx/room/InvalidationTracker$ObserverWrapper;->singleTableSet:Ljava/util/Set;
@@ -188,7 +188,7 @@
 
     array-length v1, v0
 
-    sget-object v2, Llf/x;->a:Llf/x;
+    sget-object v2, Lof/y;->a:Lof/y;
 
     if-eqz v1, :cond_3
 
@@ -198,9 +198,9 @@
 
     if-eq v1, v3, :cond_2
 
-    new-instance v0, Lmf/g;
+    new-instance v0, Lpf/g;
 
-    invoke-direct {v0}, Lmf/g;-><init>()V
+    invoke-direct {v0}, Lpf/g;-><init>()V
 
     iget-object v1, p0, Landroidx/room/InvalidationTracker$ObserverWrapper;->tableIds:[I
 
@@ -229,7 +229,7 @@
 
     aget-object v3, v5, v3
 
-    invoke-virtual {v0, v3}, Lmf/g;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v3}, Lpf/g;->add(Ljava/lang/Object;)Z
 
     :cond_0
     add-int/lit8 v4, v4, 0x1
@@ -239,7 +239,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v0}, LF7/a;->g(Lmf/g;)Lmf/g;
+    invoke-static {v0}, LC3/Y1;->d(Lpf/g;)Lpf/g;
 
     move-result-object v2
 
@@ -287,7 +287,7 @@
 
     array-length v0, v0
 
-    sget-object v1, Llf/x;->a:Llf/x;
+    sget-object v1, Lof/y;->a:Lof/y;
 
     if-eqz v0, :cond_5
 
@@ -297,9 +297,9 @@
 
     if-eq v0, v2, :cond_3
 
-    new-instance v0, Lmf/g;
+    new-instance v0, Lpf/g;
 
-    invoke-direct {v0}, Lmf/g;-><init>()V
+    invoke-direct {v0}, Lpf/g;-><init>()V
 
     array-length v1, p1
 
@@ -321,13 +321,13 @@
 
     aget-object v9, v6, v8
 
-    invoke-static {v9, v5, v2}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v9, v5, v2}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v10
 
     if-eqz v10, :cond_0
 
-    invoke-virtual {v0, v9}, Lmf/g;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v9}, Lpf/g;->add(Ljava/lang/Object;)Z
 
     :cond_0
     add-int/lit8 v8, v8, 0x1
@@ -340,7 +340,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-static {v0}, LF7/a;->g(Lmf/g;)Lmf/g;
+    invoke-static {v0}, LC3/Y1;->d(Lpf/g;)Lpf/g;
 
     move-result-object v1
 
@@ -360,7 +360,7 @@
 
     aget-object v6, v6, v3
 
-    invoke-static {v5, v6, v2}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v5, v6, v2}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v5
 

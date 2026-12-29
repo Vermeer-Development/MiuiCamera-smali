@@ -957,7 +957,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -965,7 +967,7 @@
     :goto_0
     monitor-exit p1
 
-    goto :goto_2
+    return-object p0
 
     :goto_1
     monitor-exit p1
@@ -975,7 +977,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object p0
 
     :pswitch_3
@@ -994,7 +995,7 @@
 
     const-string/jumbo v4, "responseStreaming_"
 
-    const-string v5, "options_"
+    const-string/jumbo v5, "options_"
 
     const-class v6, Landroidx/datastore/preferences/protobuf/Option;
 

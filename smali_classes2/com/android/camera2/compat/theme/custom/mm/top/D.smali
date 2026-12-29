@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lr2/f$c;
+.implements Lt2/e$c;
 
 
 # instance fields
@@ -23,30 +23,36 @@
 
 
 # virtual methods
-.method public final updateResource(I)Lr2/g;
+.method public final updateResource(I)Lt2/f;
     .locals 0
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/D;->a:I
 
     packed-switch p0, :pswitch_data_0
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->H0(I)Lr2/g;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->M7(I)Lt2/f;
 
     move-result-object p0
 
     return-object p0
 
     :pswitch_0
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->W0(I)Lr2/g;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->V0(I)Lt2/f;
 
     move-result-object p0
 
     return-object p0
 
-    nop
+    :pswitch_1
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->t1(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

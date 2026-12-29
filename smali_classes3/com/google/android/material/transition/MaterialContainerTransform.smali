@@ -155,7 +155,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 21
+    .locals 16
 
     const-string v0, "materialContainerTransition:bounds"
 
@@ -167,115 +167,51 @@
 
     sput-object v0, Lcom/google/android/material/transition/MaterialContainerTransform;->TRANSITION_PROPS:[Ljava/lang/String;
 
-    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+    new-instance v1, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
 
     new-instance v2, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    const/high16 v1, 0x3e800000    # 0.25f
+    const/high16 v0, 0x3e800000    # 0.25f
 
     const/4 v7, 0x0
 
-    invoke-direct {v2, v7, v1}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+    invoke-direct {v2, v7, v0}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
     new-instance v3, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    const/high16 v8, 0x3f800000    # 1.0f
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-direct {v3, v7, v8}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+    invoke-direct {v3, v7, v0}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
     new-instance v4, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    invoke-direct {v4, v7, v8}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+    invoke-direct {v4, v7, v0}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
     new-instance v5, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    const/high16 v1, 0x3f400000    # 0.75f
+    const/high16 v6, 0x3f400000    # 0.75f
 
-    invoke-direct {v5, v7, v1}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+    invoke-direct {v5, v7, v6}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
     const/4 v6, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
 
-    sput-object v0, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_ENTER_THRESHOLDS:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+    sput-object v1, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_ENTER_THRESHOLDS:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
 
-    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+    new-instance v8, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
 
-    new-instance v10, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+    new-instance v9, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
     const v1, 0x3f19999a    # 0.6f
 
     const v2, 0x3f666666    # 0.9f
 
-    invoke-direct {v10, v1, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    new-instance v11, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
-
-    invoke-direct {v11, v7, v8}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    new-instance v12, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
-
-    invoke-direct {v12, v7, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    new-instance v13, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
-
-    const v3, 0x3e99999a    # 0.3f
-
-    invoke-direct {v13, v3, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    const/4 v14, 0x0
-
-    move-object v9, v0
-
-    invoke-direct/range {v9 .. v14}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
-
-    sput-object v0, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_RETURN_THRESHOLDS:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
-
-    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
-
-    new-instance v3, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
-
-    const v4, 0x3ecccccd    # 0.4f
-
-    const v5, 0x3dcccccd    # 0.1f
-
-    invoke-direct {v3, v5, v4}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    new-instance v4, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
-
-    invoke-direct {v4, v5, v8}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    new-instance v6, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
-
-    invoke-direct {v6, v5, v8}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    new-instance v8, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
-
-    invoke-direct {v8, v5, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
-
-    const/16 v20, 0x0
-
-    move-object v15, v0
-
-    move-object/from16 v16, v3
-
-    move-object/from16 v17, v4
-
-    move-object/from16 v18, v6
-
-    move-object/from16 v19, v8
-
-    invoke-direct/range {v15 .. v20}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
-
-    sput-object v0, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_ENTER_THRESHOLDS_ARC:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
-
-    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+    invoke-direct {v9, v1, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
     new-instance v10, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    invoke-direct {v10, v1, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+    invoke-direct {v10, v7, v0}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
     new-instance v11, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
@@ -283,19 +219,69 @@
 
     new-instance v12, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
+    const v3, 0x3e99999a    # 0.3f
+
+    invoke-direct {v12, v3, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+
+    const/4 v13, 0x0
+
+    invoke-direct/range {v8 .. v13}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
+
+    sput-object v8, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_RETURN_THRESHOLDS:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+
+    new-instance v9, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+
+    new-instance v10, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+
+    const v3, 0x3ecccccd    # 0.4f
+
+    const v4, 0x3dcccccd    # 0.1f
+
+    invoke-direct {v10, v4, v3}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+
+    new-instance v11, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+
+    invoke-direct {v11, v4, v0}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+
+    new-instance v12, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+
+    invoke-direct {v12, v4, v0}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+
+    new-instance v13, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+
+    invoke-direct {v13, v4, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+
+    const/4 v14, 0x0
+
+    invoke-direct/range {v9 .. v14}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
+
+    sput-object v9, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_ENTER_THRESHOLDS_ARC:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+
+    new-instance v10, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+
+    new-instance v11, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+
+    invoke-direct {v11, v1, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+
+    new-instance v12, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+
     invoke-direct {v12, v7, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
     new-instance v13, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    const v1, 0x3e4ccccd    # 0.2f
+    invoke-direct {v13, v7, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
-    invoke-direct {v13, v1, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
+    new-instance v14, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    move-object v9, v0
+    const v0, 0x3e4ccccd    # 0.2f
 
-    invoke-direct/range {v9 .. v14}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
+    invoke-direct {v14, v0, v2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;-><init>(FF)V
 
-    sput-object v0, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_RETURN_THRESHOLDS_ARC:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+    const/4 v15, 0x0
+
+    invoke-direct/range {v10 .. v15}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
+
+    sput-object v10, Lcom/google/android/material/transition/MaterialContainerTransform;->DEFAULT_RETURN_THRESHOLDS_ARC:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
 
     return-void
 .end method
@@ -645,39 +631,45 @@
 
     move-result p2
 
-    if-nez p2, :cond_3
+    if-nez p2, :cond_4
 
     invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
     move-result p2
 
-    if-nez p2, :cond_3
+    if-nez p2, :cond_4
 
     invoke-virtual {p1}, Landroid/view/View;->getHeight()I
 
     move-result p2
 
-    if-eqz p2, :cond_5
+    if-eqz p2, :cond_3
+
+    goto :goto_1
 
     :cond_3
+    return-void
+
+    :cond_4
+    :goto_1
     invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object p2
 
-    if-nez p2, :cond_4
+    if-nez p2, :cond_5
 
     invoke-static {p1}, Lcom/google/android/material/transition/TransitionUtils;->getRelativeBounds(Landroid/view/View;)Landroid/graphics/RectF;
 
     move-result-object p2
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_4
+    :cond_5
     invoke-static {p1}, Lcom/google/android/material/transition/TransitionUtils;->getLocationOnScreen(Landroid/view/View;)Landroid/graphics/RectF;
 
     move-result-object p2
 
-    :goto_1
+    :goto_2
     iget-object v0, p0, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
     const-string v1, "materialContainerTransition:bounds"
@@ -694,7 +686,6 @@
 
     invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :cond_5
     return-void
 .end method
 
@@ -707,14 +698,13 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p1}, Landroidx/core/view/ViewCompat;->getElevation(Landroid/view/View;)F
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -813,47 +803,47 @@
     move-object p2, p3
 
     :goto_0
-    new-instance p1, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
 
-    iget-object p3, p0, Lcom/google/android/material/transition/MaterialContainerTransform;->fadeProgressThresholds:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+    iget-object p1, p0, Lcom/google/android/material/transition/MaterialContainerTransform;->fadeProgressThresholds:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
     invoke-static {p2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;->access$400(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;)Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    move-result-object v0
-
-    invoke-static {p3, v0}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object p3
 
-    move-object v1, p3
+    invoke-static {p1, p3}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    move-object v1, p1
 
     check-cast v1, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    iget-object p3, p0, Lcom/google/android/material/transition/MaterialContainerTransform;->scaleProgressThresholds:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+    iget-object p1, p0, Lcom/google/android/material/transition/MaterialContainerTransform;->scaleProgressThresholds:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
     invoke-static {p2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;->access$500(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;)Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    move-result-object v0
-
-    invoke-static {p3, v0}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object p3
 
-    move-object v2, p3
+    invoke-static {p1, p3}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    move-object v2, p1
 
     check-cast v2, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    iget-object p3, p0, Lcom/google/android/material/transition/MaterialContainerTransform;->scaleMaskProgressThresholds:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
+    iget-object p1, p0, Lcom/google/android/material/transition/MaterialContainerTransform;->scaleMaskProgressThresholds:Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
     invoke-static {p2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;->access$600(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;)Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    move-result-object v0
-
-    invoke-static {p3, v0}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object p3
 
-    move-object v3, p3
+    invoke-static {p1, p3}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    move-object v3, p1
 
     check-cast v3, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
@@ -861,9 +851,9 @@
 
     invoke-static {p2}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;->access$700(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;)Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-static {p0, p2}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Lcom/google/android/material/transition/TransitionUtils;->defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -873,11 +863,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholds;Lcom/google/android/material/transition/MaterialContainerTransform$1;)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static getTransitionShapeAppearanceResId(Landroid/content/Context;)I
@@ -972,7 +960,7 @@
 
     if-lez p0, :cond_3
 
-    move v1, v2
+    return v2
 
     :cond_3
     return v1
@@ -1050,7 +1038,7 @@
 .end method
 
 .method public createAnimator(Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
-    .locals 29
+    .locals 27
     .param p1    # Landroid/view/ViewGroup;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1066,90 +1054,90 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    move-object/from16 v6, p0
+    move-object/from16 v1, p0
 
     move-object/from16 v0, p2
 
-    move-object/from16 v1, p3
+    move-object/from16 v2, p3
 
-    const/4 v2, 0x0
+    const/4 v3, 0x0
 
     if-eqz v0, :cond_8
 
-    if-nez v1, :cond_0
+    if-nez v2, :cond_0
 
     goto/16 :goto_4
 
     :cond_0
-    iget-object v3, v0, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    iget-object v4, v0, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    const-string v4, "materialContainerTransition:bounds"
+    const-string v5, "materialContainerTransition:bounds"
 
-    invoke-interface {v3, v4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    move-object v10, v3
+    move-object v9, v4
 
-    check-cast v10, Landroid/graphics/RectF;
+    check-cast v9, Landroid/graphics/RectF;
 
-    iget-object v3, v0, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    iget-object v4, v0, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    const-string v5, "materialContainerTransition:shapeAppearance"
+    const-string v6, "materialContainerTransition:shapeAppearance"
 
-    invoke-interface {v3, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    move-object v11, v3
+    move-object v10, v4
 
-    check-cast v11, Lcom/google/android/material/shape/ShapeAppearanceModel;
+    check-cast v10, Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    if-eqz v10, :cond_7
+    if-eqz v9, :cond_7
 
-    if-nez v11, :cond_1
+    if-nez v10, :cond_1
 
     goto/16 :goto_3
 
     :cond_1
-    iget-object v3, v1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    iget-object v4, v2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    invoke-interface {v3, v4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    move-object v14, v3
+    move-object v13, v4
 
-    check-cast v14, Landroid/graphics/RectF;
+    check-cast v13, Landroid/graphics/RectF;
 
-    iget-object v3, v1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    iget-object v4, v2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    invoke-interface {v3, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    move-object v15, v3
+    move-object v14, v4
 
-    check-cast v15, Lcom/google/android/material/shape/ShapeAppearanceModel;
+    check-cast v14, Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    if-eqz v14, :cond_6
+    if-eqz v13, :cond_6
 
-    if-nez v15, :cond_2
+    if-nez v14, :cond_2
 
     goto/16 :goto_2
 
     :cond_2
     iget-object v4, v0, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    iget-object v5, v1, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    iget-object v12, v2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    invoke-virtual {v5}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v12}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v0
 
     if-eqz v0, :cond_3
 
-    move-object v0, v5
+    move-object v0, v12
 
     goto :goto_0
 
@@ -1157,198 +1145,184 @@
     move-object v0, v4
 
     :goto_0
-    iget v1, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->drawingViewId:I
+    iget v2, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->drawingViewId:I
 
     invoke-virtual {v0}, Landroid/view/View;->getId()I
 
-    move-result v3
+    move-result v5
 
-    if-ne v1, v3, :cond_4
+    if-ne v2, v5, :cond_4
 
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Landroid/view/View;
+    check-cast v2, Landroid/view/View;
 
-    move-object v2, v1
-
-    move-object v1, v0
+    move-object v3, v0
 
     goto :goto_1
 
     :cond_4
-    iget v1, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->drawingViewId:I
+    iget v2, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->drawingViewId:I
 
-    invoke-static {v0, v1}, Lcom/google/android/material/transition/TransitionUtils;->findAncestorById(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v0, v2}, Lcom/google/android/material/transition/TransitionUtils;->findAncestorById(Landroid/view/View;I)Landroid/view/View;
 
-    move-result-object v1
-
-    move-object/from16 v28, v2
-
-    move-object v2, v1
-
-    move-object/from16 v1, v28
+    move-result-object v2
 
     :goto_1
     invoke-static {v2}, Lcom/google/android/material/transition/TransitionUtils;->getLocationOnScreen(Landroid/view/View;)Landroid/graphics/RectF;
 
+    move-result-object v5
+
+    iget v6, v5, Landroid/graphics/RectF;->left:F
+
+    neg-float v6, v6
+
+    iget v5, v5, Landroid/graphics/RectF;->top:F
+
+    neg-float v5, v5
+
+    invoke-static {v2, v3, v6, v5}, Lcom/google/android/material/transition/MaterialContainerTransform;->calculateDrawableBounds(Landroid/view/View;Landroid/view/View;FF)Landroid/graphics/RectF;
+
     move-result-object v3
 
-    iget v7, v3, Landroid/graphics/RectF;->left:F
+    invoke-virtual {v9, v6, v5}, Landroid/graphics/RectF;->offset(FF)V
 
-    neg-float v7, v7
+    invoke-virtual {v13, v6, v5}, Landroid/graphics/RectF;->offset(FF)V
 
-    iget v3, v3, Landroid/graphics/RectF;->top:F
+    invoke-direct {v1, v9, v13}, Lcom/google/android/material/transition/MaterialContainerTransform;->isEntering(Landroid/graphics/RectF;Landroid/graphics/RectF;)Z
 
-    neg-float v3, v3
+    move-result v5
 
-    invoke-static {v2, v1, v7, v3}, Lcom/google/android/material/transition/MaterialContainerTransform;->calculateDrawableBounds(Landroid/view/View;Landroid/view/View;FF)Landroid/graphics/RectF;
+    iget-boolean v6, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->appliedThemeValues:Z
 
-    move-result-object v1
-
-    invoke-virtual {v10, v7, v3}, Landroid/graphics/RectF;->offset(FF)V
-
-    invoke-virtual {v14, v7, v3}, Landroid/graphics/RectF;->offset(FF)V
-
-    invoke-direct {v6, v10, v14}, Lcom/google/android/material/transition/MaterialContainerTransform;->isEntering(Landroid/graphics/RectF;Landroid/graphics/RectF;)Z
-
-    move-result v3
-
-    iget-boolean v7, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->appliedThemeValues:Z
-
-    if-nez v7, :cond_5
+    if-nez v6, :cond_5
 
     invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-direct {v6, v0, v3}, Lcom/google/android/material/transition/MaterialContainerTransform;->maybeApplyThemeValues(Landroid/content/Context;Z)V
+    invoke-direct {v1, v0, v5}, Lcom/google/android/material/transition/MaterialContainerTransform;->maybeApplyThemeValues(Landroid/content/Context;Z)V
 
     :cond_5
-    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$TransitionDrawable;
+    new-instance v6, Lcom/google/android/material/transition/MaterialContainerTransform$TransitionDrawable;
 
-    move-object v7, v0
+    invoke-virtual {v1}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+    move-result-object v7
 
-    move-result-object v8
+    iget v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->startElevation:F
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->startElevation:F
+    invoke-static {v0, v4}, Lcom/google/android/material/transition/MaterialContainerTransform;->getElevationOrDefault(FLandroid/view/View;)F
 
-    invoke-static {v9, v4}, Lcom/google/android/material/transition/MaterialContainerTransform;->getElevationOrDefault(FLandroid/view/View;)F
+    move-result v11
 
-    move-result v12
+    iget v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->endElevation:F
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->endElevation:F
+    invoke-static {v0, v12}, Lcom/google/android/material/transition/MaterialContainerTransform;->getElevationOrDefault(FLandroid/view/View;)F
 
-    invoke-static {v9, v5}, Lcom/google/android/material/transition/MaterialContainerTransform;->getElevationOrDefault(FLandroid/view/View;)F
+    move-result v15
 
-    move-result v16
+    iget v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->containerColor:I
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->containerColor:I
+    iget v8, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->startContainerColor:I
 
-    move/from16 v17, v9
+    move/from16 v16, v0
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->startContainerColor:I
+    iget v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->endContainerColor:I
 
-    move/from16 v18, v9
+    move/from16 v18, v0
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->endContainerColor:I
+    iget v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->scrimColor:I
 
-    move/from16 v19, v9
+    move/from16 v19, v0
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->scrimColor:I
+    iget-boolean v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->elevationShadowEnabled:Z
 
-    move/from16 v20, v9
+    move/from16 v21, v0
 
-    iget-boolean v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->elevationShadowEnabled:Z
+    iget v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->fadeMode:I
 
-    move/from16 v22, v9
+    invoke-static {v0, v5}, Lcom/google/android/material/transition/FadeModeEvaluators;->get(IZ)Lcom/google/android/material/transition/FadeModeEvaluator;
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->fadeMode:I
+    move-result-object v22
 
-    invoke-static {v9, v3}, Lcom/google/android/material/transition/FadeModeEvaluators;->get(IZ)Lcom/google/android/material/transition/FadeModeEvaluator;
+    iget v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->fitMode:I
+
+    invoke-static {v0, v5, v9, v13}, Lcom/google/android/material/transition/FitModeEvaluators;->get(IZLandroid/graphics/RectF;Landroid/graphics/RectF;)Lcom/google/android/material/transition/FitModeEvaluator;
 
     move-result-object v23
 
-    iget v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->fitMode:I
-
-    invoke-static {v9, v3, v10, v14}, Lcom/google/android/material/transition/FitModeEvaluators;->get(IZLandroid/graphics/RectF;Landroid/graphics/RectF;)Lcom/google/android/material/transition/FitModeEvaluator;
+    invoke-direct {v1, v5}, Lcom/google/android/material/transition/MaterialContainerTransform;->buildThresholdsGroup(Z)Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
 
     move-result-object v24
 
-    invoke-direct {v6, v3}, Lcom/google/android/material/transition/MaterialContainerTransform;->buildThresholdsGroup(Z)Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;
+    iget-boolean v0, v1, Lcom/google/android/material/transition/MaterialContainerTransform;->drawDebugEnabled:Z
 
-    move-result-object v25
+    const/16 v26, 0x0
 
-    iget-boolean v9, v6, Lcom/google/android/material/transition/MaterialContainerTransform;->drawDebugEnabled:Z
+    move/from16 v25, v0
 
-    move/from16 v26, v9
+    move/from16 v20, v5
 
-    const/16 v27, 0x0
+    move/from16 v17, v8
 
-    move-object v9, v4
+    move-object v8, v4
 
-    move-object v13, v5
+    invoke-direct/range {v6 .. v26}, Lcom/google/android/material/transition/MaterialContainerTransform$TransitionDrawable;-><init>(Landroidx/transition/PathMotion;Landroid/view/View;Landroid/graphics/RectF;Lcom/google/android/material/shape/ShapeAppearanceModel;FLandroid/view/View;Landroid/graphics/RectF;Lcom/google/android/material/shape/ShapeAppearanceModel;FIIIIZZLcom/google/android/material/transition/FadeModeEvaluator;Lcom/google/android/material/transition/FitModeEvaluator;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;ZLcom/google/android/material/transition/MaterialContainerTransform$1;)V
 
-    move/from16 v21, v3
+    iget v0, v3, Landroid/graphics/RectF;->left:F
 
-    invoke-direct/range {v7 .. v27}, Lcom/google/android/material/transition/MaterialContainerTransform$TransitionDrawable;-><init>(Landroidx/transition/PathMotion;Landroid/view/View;Landroid/graphics/RectF;Lcom/google/android/material/shape/ShapeAppearanceModel;FLandroid/view/View;Landroid/graphics/RectF;Lcom/google/android/material/shape/ShapeAppearanceModel;FIIIIZZLcom/google/android/material/transition/FadeModeEvaluator;Lcom/google/android/material/transition/FitModeEvaluator;Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup;ZLcom/google/android/material/transition/MaterialContainerTransform$1;)V
+    invoke-static {v0}, Ljava/lang/Math;->round(F)I
 
-    iget v3, v1, Landroid/graphics/RectF;->left:F
+    move-result v0
 
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
+    iget v5, v3, Landroid/graphics/RectF;->top:F
 
-    move-result v3
+    invoke-static {v5}, Ljava/lang/Math;->round(F)I
 
-    iget v7, v1, Landroid/graphics/RectF;->top:F
+    move-result v5
+
+    iget v7, v3, Landroid/graphics/RectF;->right:F
 
     invoke-static {v7}, Ljava/lang/Math;->round(F)I
 
     move-result v7
 
-    iget v8, v1, Landroid/graphics/RectF;->right:F
+    iget v3, v3, Landroid/graphics/RectF;->bottom:F
 
-    invoke-static {v8}, Ljava/lang/Math;->round(F)I
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
-    move-result v8
+    move-result v3
 
-    iget v1, v1, Landroid/graphics/RectF;->bottom:F
+    invoke-virtual {v6, v0, v5, v7, v3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+    const/4 v0, 0x2
 
-    move-result v1
+    new-array v0, v0, [F
 
-    invoke-virtual {v0, v3, v7, v8, v1}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    fill-array-data v0, :array_0
 
-    const/4 v1, 0x2
-
-    new-array v1, v1, [F
-
-    fill-array-data v1, :array_0
-
-    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
     move-result-object v7
 
-    new-instance v1, Lcom/google/android/material/transition/MaterialContainerTransform$1;
+    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$1;
 
-    invoke-direct {v1, v6, v0}, Lcom/google/android/material/transition/MaterialContainerTransform$1;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform;Lcom/google/android/material/transition/MaterialContainerTransform$TransitionDrawable;)V
+    invoke-direct {v0, v1, v6}, Lcom/google/android/material/transition/MaterialContainerTransform$1;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform;Lcom/google/android/material/transition/MaterialContainerTransform$TransitionDrawable;)V
 
-    invoke-virtual {v7, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v7, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    new-instance v8, Lcom/google/android/material/transition/MaterialContainerTransform$2;
+    new-instance v0, Lcom/google/android/material/transition/MaterialContainerTransform$2;
 
-    move-object v3, v0
+    move-object v3, v6
 
-    move-object v0, v8
-
-    move-object/from16 v1, p0
+    move-object v5, v12
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/transition/MaterialContainerTransform$2;-><init>(Lcom/google/android/material/transition/MaterialContainerTransform;Landroid/view/View;Lcom/google/android/material/transition/MaterialContainerTransform$TransitionDrawable;Landroid/view/View;Landroid/view/View;)V
 
-    invoke-virtual {v6, v8}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
+    invoke-virtual {v1, v0}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
 
     return-object v7
 
@@ -1360,7 +1334,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    return-object v2
+    return-object v3
 
     :cond_7
     :goto_3
@@ -1372,7 +1346,7 @@
 
     :cond_8
     :goto_4
-    return-object v2
+    return-object v3
 
     nop
 

@@ -27,7 +27,7 @@
         "create",
         "([Ljava/lang/String;ZLjava/util/concurrent/Callable;)Landroidx/lifecycle/LiveData;",
         "liveData",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActive",
         "(Landroidx/lifecycle/LiveData;)V",
         "onInactive",
@@ -118,23 +118,21 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/room/RoomTrackingLiveData;
+    new-instance v1, Landroidx/room/RoomTrackingLiveData;
 
     iget-object v2, p0, Landroidx/room/InvalidationLiveDataContainer;->database:Landroidx/room/RoomDatabase;
 
-    move-object v1, v0
-
     move-object v3, p0
+
+    move-object v6, p1
 
     move v4, p2
 
     move-object v5, p3
 
-    move-object v6, p1
-
     invoke-direct/range {v1 .. v6}, Landroidx/room/RoomTrackingLiveData;-><init>(Landroidx/room/RoomDatabase;Landroidx/room/InvalidationLiveDataContainer;ZLjava/util/concurrent/Callable;[Ljava/lang/String;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public final getLiveDataSet$room_runtime_release()Ljava/util/Set;

@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/lifecycle/Transformations;->map(Landroidx/lifecycle/LiveData;Lzf/l;)Landroidx/lifecycle/LiveData;
+    value = Landroidx/lifecycle/Transformations;->map(Landroidx/lifecycle/LiveData;LCf/l;)Landroidx/lifecycle/LiveData;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "TX;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -35,7 +35,7 @@
         "Y",
         "kotlin.jvm.PlatformType",
         "x",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(Ljava/lang/Object;)V",
         "<anonymous>"
@@ -59,10 +59,10 @@
     .end annotation
 .end field
 
-.field final synthetic $transform:Lzf/l;
+.field final synthetic $transform:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "TX;TY;>;"
         }
     .end annotation
@@ -70,21 +70,21 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/MediatorLiveData;Lzf/l;)V
+.method public constructor <init>(Landroidx/lifecycle/MediatorLiveData;LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/MediatorLiveData<",
             "TY;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "TX;TY;>;)V"
         }
     .end annotation
 
     iput-object p1, p0, Landroidx/lifecycle/Transformations$map$1;->$result:Landroidx/lifecycle/MediatorLiveData;
 
-    iput-object p2, p0, Landroidx/lifecycle/Transformations$map$1;->$transform:Lzf/l;
+    iput-object p2, p0, Landroidx/lifecycle/Transformations$map$1;->$transform:LCf/l;
 
     const/4 p1, 0x1
 
@@ -101,7 +101,7 @@
     .line 1
     invoke-virtual {p0, p1}, Landroidx/lifecycle/Transformations$map$1;->invoke(Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -117,9 +117,9 @@
     .line 2
     iget-object v0, p0, Landroidx/lifecycle/Transformations$map$1;->$result:Landroidx/lifecycle/MediatorLiveData;
 
-    iget-object p0, p0, Landroidx/lifecycle/Transformations$map$1;->$transform:Lzf/l;
+    iget-object p0, p0, Landroidx/lifecycle/Transformations$map$1;->$transform:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

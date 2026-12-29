@@ -134,7 +134,7 @@
 
     iput-wide p1, p0, Lcom/iqiyi/android/qigsaw/core/common/SplitElfFile$ProgramHeader;->pAlign:J
 
-    goto :goto_0
+    return-void
 
     .line 11
     :cond_0
@@ -143,7 +143,7 @@
     const-string p1, "Unexpected elf class: "
 
     .line 12
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -221,7 +221,6 @@
 
     iput-wide p1, p0, Lcom/iqiyi/android/qigsaw/core/common/SplitElfFile$ProgramHeader;->pAlign:J
 
-    :goto_0
     return-void
 .end method
 

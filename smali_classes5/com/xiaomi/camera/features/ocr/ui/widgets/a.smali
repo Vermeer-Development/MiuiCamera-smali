@@ -51,11 +51,8 @@
 
     iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/a;->a:Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;
 
-    if-eqz p0, :cond_0
+    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;->mc()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;->Jb()V
-
-    :cond_0
     invoke-virtual {p1}, Landroid/animation/Animator;->removeAllListeners()V
 
     return-void
@@ -65,8 +62,6 @@
     .locals 8
 
     iget-object p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/a;->a:Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;
-
-    if-eqz p1, :cond_0
 
     iget v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/a;->b:I
 
@@ -112,8 +107,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/a;->e:Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;
 
-    invoke-virtual {p1, p0, v3, v0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;->vd(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;Landroid/graphics/RectF;F)V
+    invoke-virtual {p1, p0, v3, v0}, Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;->yd(Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;Landroid/graphics/RectF;F)V
 
-    :cond_0
     return-void
 .end method

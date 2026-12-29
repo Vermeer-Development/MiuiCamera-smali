@@ -1,0 +1,78 @@
+.class public final Lsi/b$d;
+.super Lmiuix/animation/property/FloatProperty;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lsi/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lmiuix/animation/property/FloatProperty<",
+        "Lsi/b;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lsi/b;
+
+
+# direct methods
+.method public constructor <init>(Lsi/b;)V
+    .locals 0
+
+    iput-object p1, p0, Lsi/b$d;->a:Lsi/b;
+
+    const-string p1, "Scale"
+
+    invoke-direct {p0, p1}, Lmiuix/animation/property/FloatProperty;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getValue(Ljava/lang/Object;)F
+    .locals 0
+
+    check-cast p1, Lsi/b;
+
+    iget-object p0, p0, Lsi/b$d;->a:Lsi/b;
+
+    iget p0, p0, Lsi/b;->c:F
+
+    return p0
+.end method
+
+.method public final setValue(Ljava/lang/Object;F)V
+    .locals 0
+
+    check-cast p1, Lsi/b;
+
+    iget-object p0, p0, Lsi/b$d;->a:Lsi/b;
+
+    iget-object p1, p0, Lsi/b;->d:Lsi/a;
+
+    iput p2, p1, Lsi/a;->g:F
+
+    iget-object p1, p0, Lsi/b;->e:Lsi/a;
+
+    iput p2, p1, Lsi/a;->g:F
+
+    iget-object p1, p0, Lsi/b;->f:Lsi/a;
+
+    iput p2, p1, Lsi/a;->g:F
+
+    iput p2, p0, Lsi/b;->c:F
+
+    return-void
+.end method

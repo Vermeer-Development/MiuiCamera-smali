@@ -3,22 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnDismissListener;
+.implements Ljava/util/function/BiConsumer;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/android/camera/fragment/BaseViewPagerFragment;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/BaseViewPagerFragment;I)V
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
     .locals 0
 
     iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->a:I
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->b:Lcom/android/camera/fragment/BaseViewPagerFragment;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->b:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,29 +27,57 @@
 
 
 # virtual methods
-.method public final onDismiss(Landroid/content/DialogInterface;)V
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 1
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->a:I
 
     packed-switch v0, :pswitch_data_0
 
-    const/4 p1, 0x0
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->b:Ljava/lang/Object;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->b:Lcom/android/camera/fragment/BaseViewPagerFragment;
+    check-cast p0, Lr8/b$c;
 
-    check-cast p0, Lcom/android/camera/fragment/manually/FragmentManually;
+    check-cast p1, Ljava/lang/Class;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/manually/FragmentManually;->i:Lmiuix/appcompat/app/AlertDialog;
+    check-cast p2, Lu8/b;
 
+    invoke-virtual {p2}, Lu8/b;->f()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    :try_start_0
+    invoke-virtual {p2, p0}, Lu8/b;->i(Lr8/b$c;)V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    const-string p1, "IdentifierInfo"
+
+    const-string/jumbo p2, "writeIdentifierData error"
+
+    invoke-static {p1, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_0
+    :goto_0
     return-void
 
     :pswitch_0
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->b:Lcom/android/camera/fragment/BaseViewPagerFragment;
+    check-cast p1, Ljava/lang/String;
 
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspaceDetail;
+    check-cast p2, Lcom/android/camera/data/data/c;
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspaceDetail;->nj(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspaceDetail;Landroid/content/DialogInterface;)V
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/C;->b:Ljava/lang/Object;
+
+    check-cast p0, Ljava/util/ArrayList;
+
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->Th(Ljava/util/ArrayList;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
 
     return-void
 

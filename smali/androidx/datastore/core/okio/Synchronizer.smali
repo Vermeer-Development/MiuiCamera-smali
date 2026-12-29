@@ -17,7 +17,7 @@
         "Lkotlin/Function0;",
         "block",
         "withLock",
-        "(Lzf/a;)Ljava/lang/Object;",
+        "(LCf/a;)Ljava/lang/Object;",
         "datastore-core-okio"
     }
     k = 0x1
@@ -41,14 +41,14 @@
 
 
 # virtual methods
-.method public final withLock(Lzf/a;)Ljava/lang/Object;
+.method public final withLock(LCf/a;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
@@ -60,7 +60,7 @@
     monitor-enter p0
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0

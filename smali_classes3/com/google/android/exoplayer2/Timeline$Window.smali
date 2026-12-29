@@ -150,11 +150,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/Timeline$Window;->EMPTY_MEDIA_ITEM:Lcom/google/android/exoplayer2/MediaItem;
 
-    new-instance v0, LJ/b;
+    new-instance v0, LC/S1;
 
-    const/16 v1, 0xc
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LJ/b;-><init>(I)V
+    invoke-direct {v0, v1}, LC/S1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Timeline$Window;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -198,7 +198,7 @@
 .end method
 
 .method private static fromBundle(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/Timeline$Window;
-    .locals 26
+    .locals 24
 
     move-object/from16 v0, p0
 
@@ -327,13 +327,13 @@
 
     move-result-object v2
 
-    move-wide/from16 v24, v7
+    move-wide/from16 v16, v7
 
     const-wide/16 v6, 0x0
 
     invoke-virtual {v0, v2, v6, v7}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
 
-    move-result-wide v16
+    move-result-wide v18
 
     const/16 v2, 0xa
 
@@ -343,57 +343,59 @@
 
     invoke-virtual {v0, v2, v3, v4}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
 
-    move-result-wide v18
+    move-result-wide v2
 
-    const/16 v2, 0xb
+    const/16 v4, 0xb
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/Timeline$Window;->keyForField(I)Ljava/lang/String;
+    invoke-static {v4}, Lcom/google/android/exoplayer2/Timeline$Window;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v4
 
-    const/4 v3, 0x0
+    const/4 v8, 0x0
 
-    invoke-virtual {v0, v2, v3}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
+    invoke-virtual {v0, v4, v8}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
     move-result v20
 
-    const/16 v2, 0xc
+    const/16 v4, 0xc
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/Timeline$Window;->keyForField(I)Ljava/lang/String;
+    invoke-static {v4}, Lcom/google/android/exoplayer2/Timeline$Window;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v4
 
-    invoke-virtual {v0, v2, v3}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
+    invoke-virtual {v0, v4, v8}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
     move-result v21
 
-    const/16 v2, 0xd
+    const/16 v4, 0xd
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/Timeline$Window;->keyForField(I)Ljava/lang/String;
+    invoke-static {v4}, Lcom/google/android/exoplayer2/Timeline$Window;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v4
 
-    invoke-virtual {v0, v2, v6, v7}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
+    invoke-virtual {v0, v4, v6, v7}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
 
     move-result-wide v22
 
-    new-instance v0, Lcom/google/android/exoplayer2/Timeline$Window;
+    move-wide/from16 v7, v16
 
-    move-object v3, v0
+    move-wide/from16 v16, v18
 
-    invoke-direct {v0}, Lcom/google/android/exoplayer2/Timeline$Window;-><init>()V
+    move-wide/from16 v18, v2
+
+    new-instance v3, Lcom/google/android/exoplayer2/Timeline$Window;
+
+    invoke-direct {v3}, Lcom/google/android/exoplayer2/Timeline$Window;-><init>()V
 
     sget-object v4, Lcom/google/android/exoplayer2/Timeline$Window;->FAKE_WINDOW_UID:Ljava/lang/Object;
 
     const/4 v6, 0x0
 
-    move-wide/from16 v7, v24
-
     invoke-virtual/range {v3 .. v23}, Lcom/google/android/exoplayer2/Timeline$Window;->set(Ljava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Ljava/lang/Object;JJJZZLcom/google/android/exoplayer2/MediaItem$LiveConfiguration;JJIIJ)Lcom/google/android/exoplayer2/Timeline$Window;
 
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
+    iput-boolean v1, v3, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
 
-    return-object v0
+    return-object v3
 .end method
 
 .method private static keyForField(I)Ljava/lang/String;
@@ -606,7 +608,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -620,7 +622,7 @@
 
     if-nez v2, :cond_1
 
-    goto/16 :goto_1
+    goto/16 :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/Timeline$Window;
@@ -743,16 +745,10 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -1029,14 +1025,14 @@
 
     if-eqz p0, :cond_2
 
-    move v2, v3
+    return v3
 
     :cond_2
     return v2
 .end method
 
 .method public set(Ljava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Ljava/lang/Object;JJJZZLcom/google/android/exoplayer2/MediaItem$LiveConfiguration;JJIIJ)Lcom/google/android/exoplayer2/Timeline$Window;
-    .locals 5
+    .locals 0
     .param p2    # Lcom/google/android/exoplayer2/MediaItem;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -1050,107 +1046,85 @@
         .end annotation
     .end param
 
-    move-object v0, p0
+    iput-object p1, p0, Lcom/google/android/exoplayer2/Timeline$Window;->uid:Ljava/lang/Object;
 
-    move-object v1, p2
+    if-eqz p2, :cond_0
 
-    move-object/from16 v2, p12
-
-    move-object v3, p1
-
-    iput-object v3, v0, Lcom/google/android/exoplayer2/Timeline$Window;->uid:Ljava/lang/Object;
-
-    if-eqz v1, :cond_0
-
-    move-object v3, v1
+    move-object p1, p2
 
     goto :goto_0
 
     :cond_0
-    sget-object v3, Lcom/google/android/exoplayer2/Timeline$Window;->EMPTY_MEDIA_ITEM:Lcom/google/android/exoplayer2/MediaItem;
+    sget-object p1, Lcom/google/android/exoplayer2/Timeline$Window;->EMPTY_MEDIA_ITEM:Lcom/google/android/exoplayer2/MediaItem;
 
     :goto_0
-    iput-object v3, v0, Lcom/google/android/exoplayer2/Timeline$Window;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/Timeline$Window;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
-    if-eqz v1, :cond_1
+    if-eqz p2, :cond_1
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/MediaItem;->localConfiguration:Lcom/google/android/exoplayer2/MediaItem$LocalConfiguration;
+    iget-object p1, p2, Lcom/google/android/exoplayer2/MediaItem;->localConfiguration:Lcom/google/android/exoplayer2/MediaItem$LocalConfiguration;
 
-    if-eqz v1, :cond_1
+    if-eqz p1, :cond_1
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/MediaItem$LocalConfiguration;->tag:Ljava/lang/Object;
+    iget-object p1, p1, Lcom/google/android/exoplayer2/MediaItem$LocalConfiguration;->tag:Ljava/lang/Object;
 
     goto :goto_1
 
     :cond_1
-    const/4 v1, 0x0
+    const/4 p1, 0x0
 
     :goto_1
-    iput-object v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->tag:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/Timeline$Window;->tag:Ljava/lang/Object;
 
-    move-object v1, p3
+    iput-object p3, p0, Lcom/google/android/exoplayer2/Timeline$Window;->manifest:Ljava/lang/Object;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->manifest:Ljava/lang/Object;
+    iput-wide p4, p0, Lcom/google/android/exoplayer2/Timeline$Window;->presentationStartTimeMs:J
 
-    move-wide v3, p4
+    iput-wide p6, p0, Lcom/google/android/exoplayer2/Timeline$Window;->windowStartTimeMs:J
 
-    iput-wide v3, v0, Lcom/google/android/exoplayer2/Timeline$Window;->presentationStartTimeMs:J
+    iput-wide p8, p0, Lcom/google/android/exoplayer2/Timeline$Window;->elapsedRealtimeEpochOffsetMs:J
 
-    move-wide v3, p6
+    iput-boolean p10, p0, Lcom/google/android/exoplayer2/Timeline$Window;->isSeekable:Z
 
-    iput-wide v3, v0, Lcom/google/android/exoplayer2/Timeline$Window;->windowStartTimeMs:J
+    iput-boolean p11, p0, Lcom/google/android/exoplayer2/Timeline$Window;->isDynamic:Z
 
-    move-wide v3, p8
+    const/4 p1, 0x0
 
-    iput-wide v3, v0, Lcom/google/android/exoplayer2/Timeline$Window;->elapsedRealtimeEpochOffsetMs:J
+    if-eqz p12, :cond_2
 
-    move v1, p10
-
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isSeekable:Z
-
-    move/from16 v1, p11
-
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isDynamic:Z
-
-    const/4 v1, 0x0
-
-    if-eqz v2, :cond_2
-
-    const/4 v3, 0x1
+    const/4 p2, 0x1
 
     goto :goto_2
 
     :cond_2
-    move v3, v1
+    move p2, p1
 
     :goto_2
-    iput-boolean v3, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isLive:Z
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/Timeline$Window;->isLive:Z
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
+    iput-object p12, p0, Lcom/google/android/exoplayer2/Timeline$Window;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
-    move-wide/from16 v2, p13
+    iput-wide p13, p0, Lcom/google/android/exoplayer2/Timeline$Window;->defaultPositionUs:J
 
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->defaultPositionUs:J
+    move-wide p2, p15
 
-    move-wide/from16 v2, p15
+    iput-wide p2, p0, Lcom/google/android/exoplayer2/Timeline$Window;->durationUs:J
 
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->durationUs:J
+    move/from16 p2, p17
 
-    move/from16 v2, p17
+    iput p2, p0, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
 
-    iput v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
+    move/from16 p2, p18
 
-    move/from16 v2, p18
+    iput p2, p0, Lcom/google/android/exoplayer2/Timeline$Window;->lastPeriodIndex:I
 
-    iput v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->lastPeriodIndex:I
+    move-wide/from16 p2, p19
 
-    move-wide/from16 v2, p19
+    iput-wide p2, p0, Lcom/google/android/exoplayer2/Timeline$Window;->positionInFirstPeriodUs:J
 
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->positionInFirstPeriodUs:J
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
 
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
-
-    return-object v0
+    return-object p0
 .end method
 
 .method public toBundle()Landroid/os/Bundle;

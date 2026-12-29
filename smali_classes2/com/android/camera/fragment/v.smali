@@ -3,32 +3,40 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/View$OnScrollChangeListener;
+.implements LCf/l;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/FragmentFilter;
+.field public final synthetic a:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/FragmentFilter;)V
+.method public synthetic constructor <init>(F)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/v;->a:Lcom/android/camera/fragment/FragmentFilter;
+    iput p1, p0, Lcom/android/camera/fragment/v;->a:F
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onScrollChange(Landroid/view/View;IIII)V
-    .locals 0
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/fragment/v;->a:Lcom/android/camera/fragment/FragmentFilter;
+    check-cast p1, LY3/a;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentFilter;->setFilterEdgeFlags()V
+    const-string v0, "p"
 
-    return-void
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget p0, p0, Lcom/android/camera/fragment/v;->a:F
+
+    invoke-interface {p1, p0}, LY3/a;->U4(F)Z
+
+    sget-object p0, Lnf/x;->a:Lnf/x;
+
+    return-object p0
 .end method

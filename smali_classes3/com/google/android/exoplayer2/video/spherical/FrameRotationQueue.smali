@@ -150,12 +150,13 @@
 
     invoke-static/range {v6 .. v11}, Landroid/opengl/Matrix;->setRotateM([FIFFFF)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-static {p0, v0}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+    move-object v6, p0
 
-    :goto_0
+    invoke-static {v6, v0}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+
     return-void
 .end method
 

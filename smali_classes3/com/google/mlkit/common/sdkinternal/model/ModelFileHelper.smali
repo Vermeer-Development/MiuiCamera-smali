@@ -559,7 +559,7 @@
 
     const-string p3, ". Cannot find a dir to store the downloaded model."
 
-    invoke-static {p2, p1, p3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -934,7 +934,7 @@
 
     const-string p2, "/"
 
-    invoke-static {p1, p2, p0}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

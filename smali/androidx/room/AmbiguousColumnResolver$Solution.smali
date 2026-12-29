@@ -101,7 +101,7 @@
 
     new-instance v0, Landroidx/room/AmbiguousColumnResolver$Solution;
 
-    sget-object v1, Llf/v;->a:Llf/v;
+    sget-object v1, Lof/w;->a:Lof/w;
 
     const v2, 0x7fffffff
 
@@ -151,7 +151,7 @@
 .method public compareTo(Landroidx/room/AmbiguousColumnResolver$Solution;)I
     .locals 2
 
-    const-string v0, "other"
+    const-string/jumbo v0, "other"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

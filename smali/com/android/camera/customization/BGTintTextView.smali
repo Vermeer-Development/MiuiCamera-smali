@@ -96,7 +96,7 @@
 
 # virtual methods
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 11
+    .locals 9
 
     iget-object v0, p0, Lcom/android/camera/customization/BGTintTextView;->a:Landroid/graphics/Paint;
 
@@ -144,15 +144,19 @@
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;)I
 
-    move-result v1
+    move-result p1
+
+    move-object v1, v2
 
     goto :goto_1
 
     :cond_1
-    const/4 v1, 0x0
+    move-object v1, p1
+
+    const/4 p1, 0x0
 
     :goto_1
-    invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
+    invoke-super {p0, v1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
     iget-boolean v2, p0, Lcom/android/camera/customization/BGTintTextView;->d:Z
 
@@ -162,13 +166,13 @@
 
     move-result v2
 
-    int-to-float v6, v2
+    int-to-float v4, v2
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
-    int-to-float v7, v2
+    int-to-float v5, v2
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
@@ -178,7 +182,7 @@
 
     const/high16 v3, 0x40000000    # 2.0f
 
-    div-float v8, v2, v3
+    div-float v6, v2, v3
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
@@ -186,17 +190,15 @@
 
     int-to-float v2, v2
 
-    div-float v9, v2, v3
+    div-float v7, v2, v3
 
-    iget-object v10, p0, Lcom/android/camera/customization/BGTintTextView;->a:Landroid/graphics/Paint;
+    iget-object v8, p0, Lcom/android/camera/customization/BGTintTextView;->a:Landroid/graphics/Paint;
 
-    const/4 v4, 0x0
+    const/4 v2, 0x0
 
-    const/4 v5, 0x0
+    const/4 v3, 0x0
 
-    move-object v3, p1
-
-    invoke-virtual/range {v3 .. v10}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
     goto :goto_2
 
@@ -205,34 +207,32 @@
 
     move-result v2
 
-    int-to-float v6, v2
+    int-to-float v4, v2
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
-    int-to-float v7, v2
+    int-to-float v5, v2
 
     iget v2, p0, Lcom/android/camera/customization/BGTintTextView;->b:I
 
-    int-to-float v9, v2
+    int-to-float v6, v2
 
-    iget-object v10, p0, Lcom/android/camera/customization/BGTintTextView;->a:Landroid/graphics/Paint;
+    iget-object v8, p0, Lcom/android/camera/customization/BGTintTextView;->a:Landroid/graphics/Paint;
 
-    const/4 v4, 0x0
+    const/4 v2, 0x0
 
-    const/4 v5, 0x0
+    const/4 v3, 0x0
 
-    move-object v3, p1
+    move v7, v6
 
-    move v8, v9
-
-    invoke-virtual/range {v3 .. v10}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
     :goto_2
     if-nez v0, :cond_3
 
-    invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_3
     return-void

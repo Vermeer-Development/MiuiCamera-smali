@@ -31,7 +31,7 @@
         "(Landroid/content/Context;Landroid/util/AttributeSet;Landroidx/fragment/app/FragmentManager;)V",
         "Landroid/view/View;",
         "v",
-        "Lkf/A;",
+        "Lnf/x;",
         "addDisappearingFragmentView",
         "(Landroid/view/View;)V",
         "Landroid/animation/LayoutTransition;",
@@ -441,7 +441,7 @@
     const-string p2, "FragmentContainerView must have an android:id to add Fragment "
 
     .line 39
-    invoke-static {p2, v1, p0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v1, p0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

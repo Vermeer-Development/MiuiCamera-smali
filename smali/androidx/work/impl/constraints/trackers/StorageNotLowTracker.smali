@@ -36,7 +36,7 @@
         "()Ljava/lang/Boolean;",
         "Landroid/content/Intent;",
         "intent",
-        "Lkf/A;",
+        "Lnf/x;",
         "onBroadcastReceive",
         "(Landroid/content/Intent;)V",
         "Landroid/content/IntentFilter;",
@@ -105,7 +105,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
@@ -170,7 +170,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/work/impl/constraints/trackers/ConstraintTracker;->setState(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const-string v0, "android.intent.action.DEVICE_STORAGE_LOW"

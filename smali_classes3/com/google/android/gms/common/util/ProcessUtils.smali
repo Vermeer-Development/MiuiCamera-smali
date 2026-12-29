@@ -10,9 +10,6 @@
 
 # static fields
 .field private static zza:Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field private static zzb:I
 

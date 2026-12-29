@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/module/VideoBase$f;
-.super LC3/H;
+.super LE3/K;
 .source "SourceFile"
 
 
@@ -15,12 +15,12 @@
 
 
 # virtual methods
-.method public final b([LZ5/K;Lx3/c;Landroid/graphics/Rect;)V
+.method public final a([Lb6/I;Lz3/c;Landroid/graphics/Rect;)V
     .locals 0
 
-    invoke-super {p0, p1, p2, p3}, LC3/H;->b([LZ5/K;Lx3/c;Landroid/graphics/Rect;)V
+    invoke-super {p0, p1, p2, p3}, LE3/K;->a([Lb6/I;Lz3/c;Landroid/graphics/Rect;)V
 
-    invoke-virtual {p0}, LC3/H;->c()Ljava/util/Optional;
+    invoke-virtual {p0}, LE3/K;->c()Ljava/util/Optional;
 
     move-result-object p0
 
@@ -37,15 +37,15 @@
     return-void
 
     :cond_0
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LA3/r0;
+    new-instance p2, LA2/b;
 
     const/16 p3, 0xb
 
-    invoke-direct {p2, p0, p3}, LA3/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, p3}, LA2/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

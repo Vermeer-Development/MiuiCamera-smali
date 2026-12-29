@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/lang/String;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -33,7 +33,7 @@
     d2 = {
         "",
         "fileName",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(Ljava/lang/String;)V",
         "<anonymous>"
@@ -48,11 +48,11 @@
 
 
 # instance fields
-.field final synthetic $$this$channelFlow:LUg/x;
+.field final synthetic $$this$channelFlow:LXg/v;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LUg/x<",
-            "Lkf/A;",
+            "LXg/v<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -62,22 +62,22 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/io/File;LUg/x;)V
+.method public constructor <init>(Ljava/io/File;LXg/v;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/io/File;",
-            "LUg/x<",
+            "LXg/v<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
     iput-object p1, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$flowObserver$1;->$file:Ljava/io/File;
 
-    iput-object p2, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$flowObserver$1;->$$this$channelFlow:LUg/x;
+    iput-object p2, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$flowObserver$1;->$$this$channelFlow:LXg/v;
 
     const/4 p1, 0x1
 
@@ -96,7 +96,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$flowObserver$1;->invoke(Ljava/lang/String;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -118,47 +118,46 @@
     if-eqz p1, :cond_1
 
     .line 3
-    iget-object p0, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$flowObserver$1;->$$this$channelFlow:LUg/x;
+    iget-object p0, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$flowObserver$1;->$$this$channelFlow:LXg/v;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     .line 4
-    invoke-interface {p0, p1}, LUg/A;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LXg/y;->p(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
     .line 5
-    instance-of v1, v0, LUg/n$b;
+    instance-of v1, v0, LXg/l$b;
 
     if-nez v1, :cond_0
 
-    check-cast v0, Lkf/A;
+    check-cast v0, Lnf/x;
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_0
-    new-instance v0, LUg/p;
+    new-instance v0, LXg/n;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, LUg/p;-><init>(LUg/A;Lkf/A;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, LXg/n;-><init>(LXg/y;Lnf/x;Lrf/e;)V
 
     .line 7
-    sget-object p0, Lof/i;->a:Lof/i;
+    sget-object p0, Lrf/h;->a:Lrf/h;
 
     .line 8
-    invoke-static {p0, v0}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
     .line 9
-    check-cast p0, LUg/n;
+    check-cast p0, LXg/l;
 
     .line 10
-    iget-object p0, p0, LUg/n;->a:Ljava/lang/Object;
+    iget-object p0, p0, LXg/l;->a:Ljava/lang/Object;
 
     :cond_1
-    :goto_0
     return-void
 .end method

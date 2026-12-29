@@ -11,13 +11,13 @@
 
 
 # instance fields
-.field public a:Lcom/android/camera/fragment/beauty/s;
+.field public a:Lcom/android/camera/fragment/beauty/o;
 
 .field public b:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/android/camera/fragment/beauty/G;",
+            "Lcom/android/camera/fragment/beauty/E;",
             ">;"
         }
     .end annotation
@@ -132,7 +132,7 @@
 
     move-result-object v1
 
-    const v2, 0x7f140277
+    const v2, 0x7f14027d
 
     invoke-virtual {v1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -162,17 +162,17 @@
 
     if-eqz p3, :cond_0
 
-    sget-object p2, LA/t2;->f:LA/t2;
+    sget-object p2, LC/a2;->f:LC/a2;
 
-    iget-boolean p2, p2, LA/t2;->d:Z
+    iget-boolean p2, p2, LC/a2;->d:Z
 
     if-eqz p2, :cond_0
 
-    new-instance p2, LAb/q;
+    new-instance p2, LC/u;
 
-    const/4 p3, 0x4
+    const/4 p3, 0x5
 
-    invoke-direct {p2, p3, p0, p1}, LAb/q;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, p3, p0, p1}, LC/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const-wide/16 v0, 0x64
 
@@ -307,17 +307,17 @@
 
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->f:Landroid/animation/ValueAnimator;
 
-    new-instance p3, Lij/j;
+    new-instance p3, Lmj/j;
 
-    invoke-direct {p3}, Lij/j;-><init>()V
+    invoke-direct {p3}, Lmj/j;-><init>()V
 
     invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->f:Landroid/animation/ValueAnimator;
 
-    new-instance p3, Lcom/android/camera/fragment/beauty/F;
+    new-instance p3, Lcom/android/camera/fragment/beauty/D;
 
-    invoke-direct {p3, p0, v0, v1, p1}, Lcom/android/camera/fragment/beauty/F;-><init>(Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;FFI)V
+    invoke-direct {p3, p0, v0, v1, p1}, Lcom/android/camera/fragment/beauty/D;-><init>(Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;FFI)V
 
     invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -333,7 +333,7 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget p2, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->c:I
@@ -347,7 +347,6 @@
     iput p1, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->c:I
 
     :cond_2
-    :goto_0
     return-void
 
     :array_0
@@ -366,14 +365,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -421,7 +419,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/android/camera/fragment/beauty/G;",
+            "Lcom/android/camera/fragment/beauty/E;",
             ">;"
         }
     .end annotation
@@ -444,9 +442,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/fragment/beauty/G;
+    check-cast v0, Lcom/android/camera/fragment/beauty/E;
 
-    iget-object v1, v0, Lcom/android/camera/fragment/beauty/G;->a:Ljava/lang/String;
+    iget-object v1, v0, Lcom/android/camera/fragment/beauty/E;->a:Ljava/lang/String;
 
     invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -482,7 +480,7 @@
 
     invoke-virtual {p0, v1, v3, v3}, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->c(IZZ)V
 
-    iget v4, v0, Lcom/android/camera/fragment/beauty/G;->d:I
+    iget v4, v0, Lcom/android/camera/fragment/beauty/E;->d:I
 
     invoke-virtual {p0, v2, v4, v3}, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a(Lcom/android/camera/ui/ColorImageView;IZ)V
 
@@ -494,13 +492,13 @@
     :cond_2
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a:Lcom/android/camera/fragment/beauty/s;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a:Lcom/android/camera/fragment/beauty/o;
 
     if-eqz p0, :cond_3
 
     check-cast p0, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;
 
-    invoke-virtual {p0, v0, v3}, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->Wi(Lcom/android/camera/fragment/beauty/G;I)V
+    invoke-virtual {p0, v0, v3}, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->Xi(Lcom/android/camera/fragment/beauty/E;I)V
 
     :cond_3
     :goto_1
@@ -608,20 +606,20 @@
 
     invoke-virtual/range {v2 .. v9}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
-    const/4 v0, 0x0
+    const/4 p1, 0x0
 
     :goto_0
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v2
+    move-result v0
 
-    if-ge v0, v2, :cond_3
+    if-ge p1, v0, :cond_3
 
-    iget v2, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->c:I
+    iget v0, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->c:I
 
-    if-ne v0, v2, :cond_2
+    if-ne p1, v0, :cond_2
 
-    iget v2, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->e:F
+    iget v0, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->e:F
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
@@ -641,15 +639,15 @@
 
     iget-object v5, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->h:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v2, v0, v3, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :cond_2
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 p1, p1, 0x1
 
     goto :goto_0
 
     :cond_3
-    invoke-super {p0, p1}, Landroid/widget/LinearLayout;->onDraw(Landroid/graphics/Canvas;)V
+    invoke-super {p0, v2}, Landroid/widget/LinearLayout;->onDraw(Landroid/graphics/Canvas;)V
 
     return-void
 .end method
@@ -696,9 +694,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/android/camera/fragment/beauty/G;
+    check-cast v2, Lcom/android/camera/fragment/beauty/E;
 
-    iget-object v3, v2, Lcom/android/camera/fragment/beauty/G;->a:Ljava/lang/String;
+    iget-object v3, v2, Lcom/android/camera/fragment/beauty/E;->a:Ljava/lang/String;
 
     invoke-virtual {v3, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -710,7 +708,7 @@
 
     invoke-virtual {p0, v1, v0, v3}, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->c(IZZ)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a:Lcom/android/camera/fragment/beauty/s;
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a:Lcom/android/camera/fragment/beauty/o;
 
     if-eqz v3, :cond_2
 
@@ -718,7 +716,7 @@
 
     check-cast v3, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;
 
-    invoke-virtual {v3, v2, v4}, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->Wi(Lcom/android/camera/fragment/beauty/G;I)V
+    invoke-virtual {v3, v2, v4}, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->Xi(Lcom/android/camera/fragment/beauty/E;I)V
 
     :cond_2
     :goto_1
@@ -732,10 +730,10 @@
     return-void
 .end method
 
-.method public setOnIndicatorChangeListener(Lcom/android/camera/fragment/beauty/s;)V
+.method public setOnIndicatorChangeListener(Lcom/android/camera/fragment/beauty/o;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a:Lcom/android/camera/fragment/beauty/s;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->a:Lcom/android/camera/fragment/beauty/o;
 
     return-void
 .end method

@@ -3,42 +3,62 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/io/FileFilter;
+.implements Lio/reactivex/functions/Function;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LL2/b;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final accept(Ljava/io/File;)Z
-    .locals 1
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
-    invoke-virtual {p1}, Ljava/io/File;->isFile()Z
+    check-cast p1, Ljava/lang/String;
 
-    move-result p0
+    sget v0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->r:I
 
-    if-eqz p0, :cond_0
+    iget-object p0, p0, LL2/b;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;
 
-    invoke-virtual {p1}, Ljava/io/File;->getName()Ljava/lang/String;
+    new-instance v0, Landroid/util/Pair;
+
+    sget-object v1, LQb/a;->a:Landroid/net/Uri;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->i:Landroid/widget/EditText;
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p0
 
-    const-string p1, "getName(...)"
+    const-string v1, " "
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v2, ""
 
-    const-string p1, ".webp"
+    invoke-virtual {p1, v1, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
-    const/4 v0, 0x1
+    move-result-object v1
 
-    invoke-static {p0, p1, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p0, v1}, LQb/a;->a(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result p0
 
-    if-eqz p0, :cond_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    goto :goto_0
+    move-result-object p0
 
-    :cond_0
-    const/4 v0, 0x0
+    invoke-direct {v0, p1, p0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    :goto_0
-    return v0
+    return-object v0
 .end method

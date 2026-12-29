@@ -65,7 +65,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Lcom/google/firebase/components/Qualified<",
-            "LSg/B;",
+            "LVg/B;",
             ">;"
         }
     .end annotation
@@ -75,7 +75,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Lcom/google/firebase/components/Qualified<",
-            "LSg/B;",
+            "LVg/B;",
             ">;"
         }
     .end annotation
@@ -168,7 +168,7 @@
 
     const-class v0, Lcom/google/firebase/annotations/concurrent/Background;
 
-    const-class v2, LSg/B;
+    const-class v2, LVg/B;
 
     invoke-static {v0, v2}, Lcom/google/firebase/components/Qualified;->qualified(Ljava/lang/Class;Ljava/lang/Class;)Lcom/google/firebase/components/Qualified;
 
@@ -217,7 +217,7 @@
     :try_end_0
     .catch Ljava/lang/NoClassDefFoundError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     const-string v0, "FirebaseSessions"
@@ -226,7 +226,6 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -363,9 +362,9 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v1, Lof/h;
+    check-cast v1, Lrf/g;
 
-    invoke-interface {v0, v1}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;->backgroundDispatcher(Lof/h;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
+    invoke-interface {v0, v1}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;->backgroundDispatcher(Lrf/g;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
 
     move-result-object v0
 
@@ -377,9 +376,9 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v1, Lof/h;
+    check-cast v1, Lrf/g;
 
-    invoke-interface {v0, v1}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;->blockingDispatcher(Lof/h;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
+    invoke-interface {v0, v1}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;->blockingDispatcher(Lrf/g;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
 
     move-result-object v0
 
@@ -469,9 +468,11 @@
 
     move-result-object p0
 
-    new-instance v1, Lcom/google/firebase/sessions/b;
+    new-instance v1, Lcom/google/firebase/sessions/c;
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2}, Lcom/google/firebase/sessions/c;-><init>(I)V
 
     invoke-virtual {p0, v1}, Lcom/google/firebase/components/Component$Builder;->factory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component$Builder;
 
@@ -557,7 +558,7 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/google/firebase/sessions/c;
+    new-instance v2, Lcom/google/firebase/sessions/d;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
@@ -579,7 +580,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/n;->v([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, Lof/o;->x([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 

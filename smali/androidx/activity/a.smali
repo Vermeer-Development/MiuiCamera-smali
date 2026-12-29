@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Landroidx/activity/a;->a:Landroidx/activity/ComponentActivity;
 
-    invoke-static {p0, p1, p2}, Landroidx/activity/ComponentActivity;->Qi(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-static {p0, p1, p2}, Landroidx/activity/ComponentActivity;->Ri(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
 
     return-void
 .end method

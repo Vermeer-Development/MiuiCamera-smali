@@ -170,9 +170,9 @@
 .end method
 
 .method public createSubParcel()Landroidx/versionedparcelable/VersionedParcel;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Landroidx/versionedparcelable/VersionedParcelParcel;
+    new-instance v0, Landroidx/versionedparcelable/VersionedParcelParcel;
 
     iget-object v1, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mParcel:Landroid/os/Parcel;
 
@@ -180,26 +180,24 @@
 
     move-result v2
 
-    iget v0, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mNextRead:I
+    iget v3, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mNextRead:I
 
-    iget v3, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mOffset:I
+    iget v4, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mOffset:I
 
-    if-ne v0, v3, :cond_0
+    if-ne v3, v4, :cond_0
 
-    iget v0, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mEnd:I
+    iget v3, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mEnd:I
 
     :cond_0
-    move v3, v0
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    iget-object v5, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mPrefix:Ljava/lang/String;
 
-    iget-object v4, p0, Landroidx/versionedparcelable/VersionedParcelParcel;->mPrefix:Ljava/lang/String;
+    const-string v6, "  "
 
-    const-string v5, "  "
-
-    invoke-static {v0, v4, v5}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5, v6}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -209,11 +207,9 @@
 
     iget-object v7, p0, Landroidx/versionedparcelable/VersionedParcel;->mParcelizerCache:Landroidx/collection/ArrayMap;
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Landroidx/versionedparcelable/VersionedParcelParcel;-><init>(Landroid/os/Parcel;IILjava/lang/String;Landroidx/collection/ArrayMap;Landroidx/collection/ArrayMap;Landroidx/collection/ArrayMap;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public readBoolean()Z
@@ -229,12 +225,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -382,7 +377,7 @@
 
     if-ne p0, p1, :cond_3
 
-    move v2, v3
+    return v3
 
     :cond_3
     return v2
@@ -538,7 +533,7 @@
 
     invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
@@ -548,7 +543,6 @@
 
     invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -569,7 +563,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Landroid/os/Parcel;->writeByteArray([BII)V
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_0
@@ -579,7 +573,6 @@
 
     invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    :goto_0
     return-void
 .end method
 

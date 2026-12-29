@@ -3,32 +3,40 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Lio/reactivex/functions/Consumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/module/VideoBase;
+.field public final synthetic a:Lcom/android/camera/module/VideoModule;
+
+.field public final synthetic b:Lb6/a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/module/VideoBase;)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;Lb6/a;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/module/T;->a:Lcom/android/camera/module/VideoBase;
+    iput-object p1, p0, Lcom/android/camera/module/T;->a:Lcom/android/camera/module/VideoModule;
+
+    iput-object p2, p0, Lcom/android/camera/module/T;->b:Lb6/a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 0
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/module/T;->a:Lcom/android/camera/module/VideoBase;
+    check-cast p1, Ljava/lang/Boolean;
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera/module/VideoBase;->j7(Lcom/android/camera/module/VideoBase;Landroid/content/DialogInterface;I)V
+    iget-object v0, p0, Lcom/android/camera/module/T;->a:Lcom/android/camera/module/VideoModule;
+
+    iget-object p0, p0, Lcom/android/camera/module/T;->b:Lb6/a;
+
+    invoke-static {v0, p0, p1}, Lcom/android/camera/module/VideoModule;->Jj(Lcom/android/camera/module/VideoModule;Lb6/a;Ljava/lang/Boolean;)V
 
     return-void
 .end method

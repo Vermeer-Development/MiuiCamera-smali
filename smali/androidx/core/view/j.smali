@@ -4,66 +4,30 @@
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/view/ContentInfo;)I
-    .locals 0
-
-    invoke-virtual {p0}, Landroid/view/ContentInfo;->getSource()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public static bridge synthetic b()Landroid/media/metrics/LogSessionId;
+.method public static bridge synthetic a()I
     .locals 1
 
-    sget-object v0, Landroid/media/metrics/LogSessionId;->LOG_SESSION_ID_NONE:Landroid/media/metrics/LogSessionId;
+    invoke-static {}, Landroid/view/WindowInsets$Type;->systemGestures()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public static synthetic b(ILandroid/view/animation/Interpolator;J)Landroid/view/WindowInsetsAnimation;
+    .locals 1
+
+    new-instance v0, Landroid/view/WindowInsetsAnimation;
+
+    invoke-direct {v0, p0, p1, p2, p3}, Landroid/view/WindowInsetsAnimation;-><init>(ILandroid/view/animation/Interpolator;J)V
 
     return-object v0
 .end method
 
-.method public static synthetic c()Landroid/media/metrics/NetworkEvent$Builder;
-    .locals 1
-
-    new-instance v0, Landroid/media/metrics/NetworkEvent$Builder;
-
-    invoke-direct {v0}, Landroid/media/metrics/NetworkEvent$Builder;-><init>()V
-
-    return-object v0
-.end method
-
-.method public static bridge synthetic d(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics;
+.method public static bridge synthetic c(Landroid/view/WindowInsetsController;I)V
     .locals 0
 
-    invoke-virtual {p0}, Landroid/media/metrics/PlaybackMetrics$Builder;->build()Landroid/media/metrics/PlaybackMetrics;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic e(Landroid/media/metrics/LogSessionId;)Ljava/lang/String;
-    .locals 0
-
-    invoke-virtual {p0}, Landroid/media/metrics/LogSessionId;->getStringId()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic f(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-virtual {p0, p1}, Landroid/media/metrics/TrackChangeEvent$Builder;->setCodecName(Ljava/lang/String;)Landroid/media/metrics/TrackChangeEvent$Builder;
-
-    return-void
-.end method
-
-.method public static bridge synthetic g(Landroid/view/TextureView;Landroid/graphics/RenderEffect;)V
-    .locals 0
-
-    invoke-virtual {p0, p1}, Landroid/view/TextureView;->setRenderEffect(Landroid/graphics/RenderEffect;)V
+    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->show(I)V
 
     return-void
 .end method

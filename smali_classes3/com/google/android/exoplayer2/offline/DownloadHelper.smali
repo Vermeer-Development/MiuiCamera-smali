@@ -142,11 +142,11 @@
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/offline/DownloadHelper;->scratchSet:Landroid/util/SparseIntArray;
 
-    new-instance p2, LJ/b;
+    new-instance p2, LC/S1;
 
-    const/16 p3, 0xe
+    const/16 p3, 0xf
 
-    invoke-direct {p2, p3}, LJ/b;-><init>(I)V
+    invoke-direct {p2, p3}, LC/S1;-><init>(I)V
 
     new-instance p3, Lcom/google/android/exoplayer2/offline/DownloadHelper$FakeBandwidthMeter;
 
@@ -206,15 +206,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackGroupArrays",
-            "trackSelectionsByPeriodAndRenderer",
-            "mediaPreparer",
-            "mediaPreparer.timeline"
-        }
-    .end annotation
-
     iget-object v0, p0, Lcom/google/android/exoplayer2/offline/DownloadHelper;->trackSelector:Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;
 
     invoke-virtual {v0, p2}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;->setParameters(Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;)V
@@ -270,17 +261,6 @@
 
 .method private assertPreparedWithMedia()V
     .locals 0
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "trackGroupArrays",
-            "mappedTrackInfos",
-            "trackSelectionsByPeriodAndRenderer",
-            "immutableTrackSelectionsByPeriodAndRenderer",
-            "mediaPreparer",
-            "mediaPreparer.timeline",
-            "mediaPreparer.mediaPeriods"
-        }
-    .end annotation
 
     iget-boolean p0, p0, Lcom/google/android/exoplayer2/offline/DownloadHelper;->isPreparedWithMedia:Z
 
@@ -923,12 +903,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1007,11 +986,11 @@
 
     check-cast v0, Landroid/os/Handler;
 
-    new-instance v1, LN2/e;
+    new-instance v1, LC/u;
 
     const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LN2/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LC/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1200,11 +1179,11 @@
 
     check-cast v0, Landroid/os/Handler;
 
-    new-instance v1, LA3/L0;
+    new-instance v1, LC/w1;
 
-    const/16 v2, 0x17
+    const/16 v2, 0x19
 
-    invoke-direct {v1, p0, v2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/w1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1216,15 +1195,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ExoPlaybackException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackGroupArrays",
-            "trackSelectionsByPeriodAndRenderer",
-            "mediaPreparer",
-            "mediaPreparer.timeline"
         }
     .end annotation
 
@@ -1420,17 +1390,6 @@
 
 .method private setPreparedWithMedia()V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackGroupArrays",
-            "mappedTrackInfos",
-            "trackSelectionsByPeriodAndRenderer",
-            "immutableTrackSelectionsByPeriodAndRenderer",
-            "mediaPreparer",
-            "mediaPreparer.timeline",
-            "mediaPreparer.mediaPeriods"
-        }
-    .end annotation
 
     const/4 v0, 0x1
 
@@ -1490,11 +1449,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_4
-
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/offline/DownloadHelper;->getPeriodCount()I
 
@@ -1538,7 +1492,9 @@
     :cond_3
     return-void
 
-    :goto_4
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalStateException;
 
     invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/Throwable;)V
@@ -1599,11 +1555,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_4
-
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/offline/DownloadHelper;->getPeriodCount()I
 
@@ -1647,7 +1598,9 @@
     :cond_3
     return-void
 
-    :goto_4
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalStateException;
 
     invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/Throwable;)V
@@ -1727,11 +1680,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_4
-
     :cond_1
     invoke-interface {p4}, Ljava/util/List;->isEmpty()Z
 
@@ -1745,7 +1693,7 @@
 
     invoke-direct {p0, p1, p2}, Lcom/google/android/exoplayer2/offline/DownloadHelper;->addTrackSelectionInternal(ILcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     iget-object v1, p0, Lcom/google/android/exoplayer2/offline/DownloadHelper;->mappedTrackInfos:[Lcom/google/android/exoplayer2/trackselection/MappingTrackSelector$MappedTrackInfo;
@@ -1784,10 +1732,11 @@
     goto :goto_2
 
     :cond_3
-    :goto_3
     return-void
 
-    :goto_4
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalStateException;
 
     invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/Throwable;)V
@@ -2045,7 +1994,9 @@
 
     move-result-object p0
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/Timeline$Window;->manifest:Ljava/lang/Object;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/Timeline$Window;->manifest:Ljava/lang/Object;
+
+    return-object p0
 
     :cond_1
     return-object v1
@@ -2167,20 +2118,19 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/offline/DownloadHelper;->mediaPreparer:Lcom/google/android/exoplayer2/offline/DownloadHelper$MediaPreparer;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/offline/DownloadHelper;->callbackHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/i2;
+    new-instance v1, LUc/d;
 
-    const/16 v2, 0x8
+    const/4 v2, 0x7
 
-    invoke-direct {v1, v2, p0, p1}, LA/i2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LUc/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    :goto_1
     return-void
 .end method
 

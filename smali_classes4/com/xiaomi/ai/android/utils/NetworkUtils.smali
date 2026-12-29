@@ -13,7 +13,7 @@
 
 # direct methods
 .method public static a(Landroid/content/Context;)Z
-    .locals 2
+    .locals 1
 
     const-string v0, "connectivity"
 
@@ -23,11 +23,9 @@
 
     check-cast p0, Landroid/net/ConnectivityManager;
 
-    const/4 v0, 0x0
-
     if-nez p0, :cond_0
 
-    return v0
+    goto :goto_1
 
     :cond_0
     :try_start_0
@@ -42,27 +40,27 @@
     :catch_0
     move-exception p0
 
-    const-string v1, "NetworkUtils"
+    const-string v0, "NetworkUtils"
 
-    invoke-static {p0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {p0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {v1, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
     :goto_0
     if-nez p0, :cond_1
 
-    return v0
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p0}, Landroid/net/NetworkInfo;->isAvailable()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
     invoke-virtual {p0}, Landroid/net/NetworkInfo;->isConnected()Z
 
@@ -75,10 +73,13 @@
     return p0
 
     :cond_2
-    return v0
+    :goto_1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
-.method public static b(Landroid/content/Context;)Lp9/E3;
+.method public static b(Landroid/content/Context;)Lq9/E3;
     .locals 3
 
     const-string v0, "connectivity"
@@ -89,11 +90,11 @@
 
     check-cast p0, Landroid/net/ConnectivityManager;
 
-    sget-object v0, Lp9/E3;->a:Lp9/E3;
+    sget-object v0, Lq9/E3;->a:Lq9/E3;
 
     if-nez p0, :cond_0
 
-    return-object v0
+    goto :goto_1
 
     :cond_0
     :try_start_0
@@ -108,13 +109,13 @@
     :catch_0
     move-exception p0
 
-    invoke-static {p0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {p0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object p0
 
     const-string v1, "NetworkUtils"
 
-    invoke-static {v1, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -141,7 +142,7 @@
 
     if-ne v1, v2, :cond_1
 
-    sget-object p0, Lp9/E3;->b:Lp9/E3;
+    sget-object p0, Lq9/E3;->b:Lq9/E3;
 
     return-object p0
 
@@ -152,11 +153,12 @@
 
     if-nez p0, :cond_2
 
-    sget-object p0, Lp9/E3;->c:Lp9/E3;
+    sget-object p0, Lq9/E3;->c:Lq9/E3;
 
     return-object p0
 
     :cond_2
+    :goto_1
     return-object v0
 .end method
 
@@ -192,11 +194,11 @@
 
     const-string v2, "NetworkUtils"
 
-    invoke-static {v0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v2, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     :goto_0
     if-eqz v1, :cond_6
@@ -240,54 +242,52 @@
 
     if-eq p0, v0, :cond_4
 
-    const-string v0, "3G"
-
     packed-switch p0, :pswitch_data_0
 
     invoke-virtual {v1}, Landroid/net/NetworkInfo;->getSubtypeName()Ljava/lang/String;
 
     move-result-object p0
 
-    const-string v1, "TD-SCDMA"
+    const-string v0, "TD-SCDMA"
 
-    invoke-virtual {p0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_3
+    if-nez v0, :cond_3
 
-    const-string v1, "WCDMA"
+    const-string v0, "WCDMA"
 
-    invoke-virtual {p0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_3
+    if-nez v0, :cond_3
 
-    const-string v1, "CDMA2000"
+    const-string v0, "CDMA2000"
 
-    invoke-virtual {p0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
     goto :goto_1
 
     :cond_2
     return-object p0
 
-    :cond_3
-    :goto_1
-    return-object v0
-
     :pswitch_0
     const-string p0, "4G"
 
     return-object p0
 
+    :cond_3
+    :goto_1
     :pswitch_1
-    return-object v0
+    const-string p0, "3G"
+
+    return-object p0
 
     :pswitch_2
     const-string p0, "2G"
@@ -335,6 +335,8 @@
 
     return-object p0
 
+    nop
+
     :pswitch_data_0
     .packed-switch 0x1
         :pswitch_3
@@ -356,7 +358,7 @@
 .end method
 
 .method public static d(Landroid/content/Context;)I
-    .locals 2
+    .locals 1
 
     const-string v0, "wifi"
 
@@ -366,11 +368,9 @@
 
     check-cast p0, Landroid/net/wifi/WifiManager;
 
-    const/4 v0, 0x0
-
     if-nez p0, :cond_0
 
-    return v0
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/net/wifi/WifiManager;->getConnectionInfo()Landroid/net/wifi/WifiInfo;
@@ -384,9 +384,9 @@
 
     move-result p0
 
-    const/4 v1, 0x5
+    const/4 v0, 0x5
 
-    invoke-static {p0, v1}, Landroid/net/wifi/WifiManager;->calculateSignalLevel(II)I
+    invoke-static {p0, v0}, Landroid/net/wifi/WifiManager;->calculateSignalLevel(II)I
 
     move-result p0
     :try_end_0
@@ -397,16 +397,19 @@
     :catch_0
     move-exception p0
 
-    const-string v1, "NetworkUtils"
+    const-string v0, "NetworkUtils"
 
-    invoke-static {p0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {p0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {v1, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
-    return v0
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public static e(Landroid/content/Context;)Ljava/lang/String;
@@ -449,7 +452,7 @@
     goto :goto_0
 
     :cond_2
-    move-object v0, p0
+    return-object p0
 
     :cond_3
     :goto_0

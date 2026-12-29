@@ -41,27 +41,29 @@
 
     invoke-direct {p0}, Lmiuix/appcompat/app/AppCompatActivity;-><init>()V
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     invoke-static {v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object v1
 
-    iget-object v1, v1, LHc/a;->b:LKc/e;
+    invoke-virtual {v1}, LJc/a;->x()LMc/e;
 
-    iget-object v1, v1, LKc/e;->d:LLc/f;
+    move-result-object v1
 
-    iget-object v1, v1, LLc/f;->a:Ljava/util/ArrayList;
+    iget-object v1, v1, LMc/e;->d:LNc/f;
+
+    iget-object v1, v1, LNc/f;->a:Ljava/util/ArrayList;
 
     iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->e:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -72,10 +74,10 @@
 
 
 # virtual methods
-.method public abstract ej()Ljava/lang/String;
+.method public abstract fj()Ljava/lang/String;
 .end method
 
-.method public abstract fj(Ljava/lang/String;)Ljava/lang/String;
+.method public abstract gj(Ljava/lang/String;)Ljava/lang/String;
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
@@ -120,7 +122,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->j:Lmiuix/appcompat/app/ActionBar;
 
-    const v2, 0x7f140f12
+    const v2, 0x7f14107a
 
     invoke-virtual {p1, v2}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
@@ -130,13 +132,13 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->k:Landroid/widget/ImageView;
 
-    const v2, 0x7f0809d8
+    const v2, 0x7f0809dc
 
     invoke-virtual {p1, v2}, Landroid/widget/ImageView;->setImageResource(I)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->k:Landroid/widget/ImageView;
 
-    const v2, 0x7f141192
+    const v2, 0x7f141322
 
     invoke-virtual {p0, v2}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->getString(I)Ljava/lang/String;
 
@@ -151,32 +153,32 @@
     invoke-virtual {p1, v2}, Lmiuix/appcompat/app/ActionBar;->l(Landroid/widget/ImageView;)V
 
     :goto_0
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_1
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
     if-eqz p1, :cond_2
 
-    invoke-static {}, Lt6/g;->e()Z
+    invoke-static {}, Lv6/g;->d()Z
 
     move-result p1
 
@@ -211,7 +213,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->g:Landroid/widget/EditText;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->ej()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->fj()Ljava/lang/String;
 
     move-result-object v2
 
@@ -241,13 +243,13 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->g:Landroid/widget/EditText;
 
-    invoke-static {p1}, Lnc/d;->b(Landroid/widget/TextView;)Lnc/h;
+    invoke-static {p1}, Lpc/c;->b(Landroid/widget/TextView;)Lpc/g;
 
     move-result-object p1
 
     iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->k:Landroid/widget/ImageView;
 
-    invoke-static {v2}, Lnc/d;->a(Landroid/view/View;)Lnc/i;
+    invoke-static {v2}, Lpc/c;->a(Landroid/view/View;)Lpc/h;
 
     move-result-object v2
 
@@ -263,9 +265,9 @@
 
     move-result-object p1
 
-    new-instance v2, LJ2/f;
+    new-instance v2, LL2/g;
 
-    invoke-direct {v2, p0, v1}, LJ2/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v1}, LL2/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
@@ -279,9 +281,9 @@
 
     move-result-object p1
 
-    new-instance v2, LJ2/g;
+    new-instance v2, LL2/h;
 
-    invoke-direct {v2, p0, v1}, LJ2/g;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v1}, LL2/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
@@ -293,9 +295,9 @@
 
     move-result-object p1
 
-    new-instance v2, LE2/g;
+    new-instance v2, LC3/i2;
 
-    invoke-direct {v2, p0, v0}, LE2/g;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v0}, LC3/i2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -339,13 +341,13 @@
 
     const/high16 v0, 0x41a00000    # 20.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
     const/high16 v1, 0x41800000    # 16.0f
 
-    invoke-static {v1}, Ls0/e;->b(F)I
+    invoke-static {v1}, Lu0/d;->b(F)I
 
     move-result v1
 
@@ -367,7 +369,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->g:Landroid/widget/EditText;
 
-    invoke-static {p1}, Ljc/N;->f(Landroid/widget/EditText;)V
+    invoke-static {p1}, Llc/N;->f(Landroid/widget/EditText;)V
 
     invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->getOnBackPressedDispatcher()Landroidx/activity/OnBackPressedDispatcher;
 
@@ -412,13 +414,13 @@
     iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->i:Lio/reactivex/disposables/Disposable;
 
     :cond_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
@@ -426,7 +428,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     :cond_1
     return-void
@@ -447,19 +449,19 @@
 
     if-ne v0, v1, :cond_0
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/z1;
+    const-class v1, LX3/z1;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/D;
+    new-instance v1, LA2/q;
 
-    const/16 v2, 0x18
+    const/16 v2, 0x17
 
-    invoke-direct {v1, v2}, LA/D;-><init>(I)V
+    invoke-direct {v1, v2}, LA2/q;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -484,17 +486,17 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->m:Lcom/xiaomi/cam/watermark/b;
 
-    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v0
 
-    sget-object v1, Lx9/H;->a:Lx9/H;
+    sget-object v1, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v1
 
@@ -519,19 +521,19 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/z1;
+    const-class v0, LX3/z1;
 
-    invoke-virtual {p0, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p0, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/D;
+    new-instance v0, LA2/q;
 
-    const/16 v1, 0x18
+    const/16 v1, 0x17
 
-    invoke-direct {v0, v1}, LA/D;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/q;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -542,7 +544,7 @@
 .method public final setRequestedOrientation(I)V
     .locals 1
 
-    sget v0, LQ1/a;->a:I
+    sget v0, LS1/a;->a:I
 
     if-ne p1, v0, :cond_0
 
@@ -554,7 +556,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     invoke-super {p0, p1}, Landroid/app/Activity;->setRequestedOrientation(I)V
 

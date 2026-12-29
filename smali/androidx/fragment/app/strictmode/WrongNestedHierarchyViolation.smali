@@ -71,7 +71,7 @@
 
     const-string v1, " without using parent\'s childFragmentManager"
 
-    invoke-static {v0, v1, p3}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p3}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 

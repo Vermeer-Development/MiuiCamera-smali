@@ -19,7 +19,7 @@
         "",
         "Landroidx/window/extensions/embedding/EmbeddingRule;",
         "splitRules",
-        "Lkf/A;",
+        "Lnf/x;",
         "setEmbeddingRules",
         "(Ljava/util/Set;)V",
         "Ljava/util/function/Consumer;",

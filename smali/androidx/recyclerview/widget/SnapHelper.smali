@@ -149,7 +149,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz v0, :cond_1
@@ -182,6 +182,7 @@
     invoke-virtual {p0}, Landroidx/recyclerview/widget/SnapHelper;->snapToTargetExistingView()V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -350,7 +351,9 @@
 
     if-eqz p0, :cond_3
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_3
     return v1
@@ -363,7 +366,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
@@ -372,7 +375,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/SnapHelper;->findSnapView(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroid/view/View;
@@ -381,7 +384,7 @@
 
     if-nez v1, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p0, v0, v1}, Landroidx/recyclerview/widget/SnapHelper;->calculateDistanceToFinalSnap(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;Landroid/view/View;)[I
@@ -394,19 +397,25 @@
 
     const/4 v2, 0x1
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_4
 
     aget v3, v0, v2
 
-    if-eqz v3, :cond_4
+    if-eqz v3, :cond_3
+
+    goto :goto_1
 
     :cond_3
+    :goto_0
+    return-void
+
+    :cond_4
+    :goto_1
     iget-object p0, p0, Landroidx/recyclerview/widget/SnapHelper;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
     aget v0, v0, v2
 
     invoke-virtual {p0, v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->smoothScrollBy(II)V
 
-    :cond_4
     return-void
 .end method

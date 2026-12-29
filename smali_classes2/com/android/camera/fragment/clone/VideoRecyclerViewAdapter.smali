@@ -18,7 +18,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "LW1/b;",
+            "LY1/b;",
             ">;"
         }
     .end annotation
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lv5/b;Landroidx/fragment/app/FragmentActivity;Ljava/util/List;)V
+.method public constructor <init>(Lx5/b;Landroidx/fragment/app/FragmentActivity;Ljava/util/List;)V
     .locals 0
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
@@ -65,31 +65,31 @@
 
     move-result-object p0
 
-    check-cast p0, LW1/b;
+    check-cast p0, LY1/b;
 
-    invoke-virtual {p0, p2, p1}, LW1/b;->b(ILcom/android/camera/fragment/clone/VideoViewHolder;)V
+    invoke-virtual {p0, p2, p1}, LY1/b;->b(ILcom/android/camera/fragment/clone/VideoViewHolder;)V
 
     iget-object p2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {p0}, LW1/b;->a()Ljava/lang/String;
+    invoke-virtual {p0}, LY1/b;->a()Ljava/lang/String;
 
     move-result-object p0
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
     if-eqz p0, :cond_0
 
     iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    new-instance p1, LW1/k;
+    new-instance p1, LX1/q;
 
-    const/4 p2, 0x0
+    const/4 p2, 0x1
 
-    invoke-direct {p1, p2}, LW1/k;-><init>(I)V
+    invoke-direct {p1, p2}, LX1/q;-><init>(I)V
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -106,13 +106,13 @@
 
     move-result-object p2
 
-    check-cast p2, LW1/b;
+    check-cast p2, LY1/b;
 
     const v1, 0x7f0e009a
 
     const/4 v2, 0x0
 
-    invoke-static {p1, v1, p1, v2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, v1, p1, v2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -166,7 +166,7 @@
 
     check-cast v3, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    sget-boolean v4, Ls0/e;->n:Z
+    sget-boolean v4, Lu0/d;->n:Z
 
     const/4 v5, -0x1
 
@@ -174,7 +174,7 @@
 
     iput v5, v3, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v4
 
@@ -187,7 +187,7 @@
     :cond_1
     iput v5, v3, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v4
 
@@ -217,9 +217,9 @@
 
     if-eqz p2, :cond_3
 
-    new-instance p0, LW1/b$a;
+    new-instance p0, LY1/b$a;
 
-    invoke-direct {p0, v0}, LW1/b$a;-><init>(Ljava/lang/ref/WeakReference;)V
+    invoke-direct {p0, v0}, LY1/b$a;-><init>(Ljava/lang/ref/WeakReference;)V
 
     iget-object v0, p2, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->u:Ljava/util/HashSet;
 

@@ -71,13 +71,12 @@
 
     invoke-direct {p0, p3}, Lcom/google/common/cache/LocalCache$StrongValueReference;-><init>(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Lcom/google/common/cache/LocalCache$WeightedStrongValueReference;
 
     invoke-direct {p0, p3, p4}, Lcom/google/common/cache/LocalCache$WeightedStrongValueReference;-><init>(Ljava/lang/Object;I)V
 
-    :goto_0
     return-object p0
 .end method

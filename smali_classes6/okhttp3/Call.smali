@@ -28,7 +28,7 @@
         "()Lokhttp3/Response;",
         "Lokhttp3/Callback;",
         "responseCallback",
-        "Lkf/A;",
+        "Lnf/x;",
         "enqueue",
         "(Lokhttp3/Callback;)V",
         "cancel",

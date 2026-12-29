@@ -104,9 +104,9 @@
 
     const-string v4, "height"
 
-    const-string v5, "pathRotate"
+    const-string/jumbo v5, "pathRotate"
 
-    const-string v0, "position"
+    const-string/jumbo v0, "position"
 
     const-string/jumbo v1, "x"
 
@@ -229,7 +229,7 @@
 
     if-lez p0, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -246,7 +246,7 @@
 
     if-eq p0, p1, :cond_3
 
-    move v0, v1
+    return v1
 
     :cond_3
     return v0
@@ -1632,7 +1632,7 @@
 .end method
 
 .method public fillStandard([D[I)V
-    .locals 20
+    .locals 21
 
     move-object/from16 v0, p0
 
@@ -1666,15 +1666,17 @@
 
     iget v15, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->mPivotY:F
 
-    iget v1, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->translationX:F
+    move/from16 v16, v2
 
-    move/from16 v16, v1
+    iget v2, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->translationX:F
 
-    iget v1, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->translationY:F
+    move/from16 v17, v2
 
-    move/from16 v17, v1
+    iget v2, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->translationY:F
 
-    iget v1, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->translationZ:F
+    move/from16 v18, v2
+
+    iget v2, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->translationZ:F
 
     iget v0, v0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->mPathRotate:F
 
@@ -1682,107 +1684,105 @@
 
     const/16 v0, 0x12
 
-    move/from16 v18, v1
+    move/from16 v19, v2
 
-    new-array v1, v0, [F
+    new-array v2, v0, [F
 
-    const/16 v19, 0x0
+    const/16 v20, 0x0
 
-    aput v2, v1, v19
+    aput v16, v2, v20
 
-    const/4 v2, 0x1
+    const/16 v16, 0x1
 
-    aput v3, v1, v2
+    aput v3, v2, v16
 
     const/4 v3, 0x2
 
-    aput v4, v1, v3
+    aput v4, v2, v3
 
     const/4 v3, 0x3
 
-    aput v5, v1, v3
+    aput v5, v2, v3
 
     const/4 v3, 0x4
 
-    aput v6, v1, v3
+    aput v6, v2, v3
 
     const/4 v3, 0x5
 
-    aput v7, v1, v3
+    aput v7, v2, v3
 
     const/4 v3, 0x6
 
-    aput v8, v1, v3
+    aput v8, v2, v3
 
     const/4 v3, 0x7
 
-    aput v9, v1, v3
+    aput v9, v2, v3
 
     const/16 v3, 0x8
 
-    aput v10, v1, v3
+    aput v10, v2, v3
 
     const/16 v3, 0x9
 
-    aput v11, v1, v3
+    aput v11, v2, v3
 
     const/16 v3, 0xa
 
-    aput v12, v1, v3
+    aput v12, v2, v3
 
     const/16 v3, 0xb
 
-    aput v13, v1, v3
+    aput v13, v2, v3
 
     const/16 v3, 0xc
 
-    aput v14, v1, v3
+    aput v14, v2, v3
 
     const/16 v3, 0xd
 
-    aput v15, v1, v3
+    aput v15, v2, v3
 
     const/16 v3, 0xe
 
-    aput v16, v1, v3
+    aput v17, v2, v3
 
     const/16 v3, 0xf
 
-    aput v17, v1, v3
+    aput v18, v2, v3
 
     const/16 v3, 0x10
 
-    aput v18, v1, v3
+    aput v19, v2, v3
 
     const/16 v3, 0x11
 
-    aput p0, v1, v3
+    aput p0, v2, v3
 
-    move-object/from16 v4, p2
-
-    move/from16 v3, v19
+    move/from16 v3, v20
 
     :goto_0
-    array-length v5, v4
+    array-length v4, v1
 
-    if-ge v3, v5, :cond_1
+    if-ge v3, v4, :cond_1
 
-    aget v5, v4, v3
+    aget v4, v1, v3
 
-    if-ge v5, v0, :cond_0
+    if-ge v4, v0, :cond_0
 
-    add-int/lit8 v6, v19, 0x1
+    add-int/lit8 v5, v20, 0x1
 
-    aget v5, v1, v5
+    aget v4, v2, v4
 
-    float-to-double v7, v5
+    float-to-double v6, v4
 
-    aput-wide v7, p1, v19
+    aput-wide v6, p1, v20
 
-    move/from16 v19, v6
+    move/from16 v20, v5
 
     :cond_0
-    add-int/2addr v3, v2
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
@@ -1942,7 +1942,7 @@
 
     if-eq p3, p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     add-float/2addr p4, p2
@@ -1950,7 +1950,7 @@
     .line 7
     iput p4, p0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->rotation:F
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sub-float/2addr p4, p2
@@ -1958,7 +1958,6 @@
     .line 8
     iput p4, p0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->rotation:F
 
-    :goto_0
     return-void
 .end method
 
@@ -1999,7 +1998,7 @@
 
     const/high16 p2, 0x42b40000    # 90.0f
 
-    if-eq p3, p1, :cond_1
+    if-eq p3, p1, :cond_2
 
     const/4 p1, 0x2
 
@@ -2007,7 +2006,7 @@
 
     const/4 p1, 0x3
 
-    if-eq p3, p1, :cond_1
+    if-eq p3, p1, :cond_2
 
     const/4 p1, 0x4
 
@@ -2027,7 +2026,7 @@
 
     cmpl-float p2, p1, p2
 
-    if-lez p2, :cond_2
+    if-lez p2, :cond_1
 
     const/high16 p2, 0x43b40000    # 360.0f
 
@@ -2036,18 +2035,18 @@
     .line 12
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->rotation:F
 
-    goto :goto_0
+    :cond_1
+    :goto_0
+    return-void
 
     .line 13
-    :cond_1
+    :cond_2
     iget p1, p0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->rotation:F
 
     sub-float/2addr p1, p2
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/MotionConstrainedPoint;->rotation:F
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 

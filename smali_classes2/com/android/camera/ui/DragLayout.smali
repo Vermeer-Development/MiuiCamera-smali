@@ -23,7 +23,7 @@
 
 .field public final b:Landroid/view/animation/LinearInterpolator;
 
-.field public final c:Lcom/android/camera/ui/n;
+.field public final c:Lcom/android/camera/ui/m;
 
 .field public d:F
 
@@ -58,7 +58,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-boolean v0, Lt6/b;->H:Z
+    sget-boolean v0, Lv6/b;->H:Z
 
     sput-boolean v0, Lcom/android/camera/ui/DragLayout;->r:Z
 
@@ -111,11 +111,11 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/DragLayout;->b:Landroid/view/animation/LinearInterpolator;
 
-    new-instance p1, Lcom/android/camera/ui/n;
+    new-instance p1, Lcom/android/camera/ui/m;
 
-    invoke-direct {p1, p0}, Lcom/android/camera/ui/n;-><init>(Lcom/android/camera/ui/DragLayout;)V
+    invoke-direct {p1, p0}, Lcom/android/camera/ui/m;-><init>(Lcom/android/camera/ui/DragLayout;)V
 
-    iput-object p1, p0, Lcom/android/camera/ui/DragLayout;->c:Lcom/android/camera/ui/n;
+    iput-object p1, p0, Lcom/android/camera/ui/DragLayout;->c:Lcom/android/camera/ui/m;
 
     return-void
 .end method
@@ -185,19 +185,19 @@
 .method public static g(Ljava/util/function/Consumer;)V
     .locals 3
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, Lg5/a;
+    const-class v1, Li5/a;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/t;
+    new-instance v1, LC/B;
 
-    const/16 v2, 0x11
+    const/16 v2, 0xb
 
-    invoke-direct {v1, v2}, LA3/t;-><init>(I)V
+    invoke-direct {v1, v2}, LC/B;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -253,7 +253,7 @@
 
     float-to-int v2, p2
 
-    invoke-static {p0}, Ljc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
+    invoke-static {p0}, Llc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -298,24 +298,24 @@
     return p0
 .end method
 
-.method public static o(FFLM/i$c;)V
+.method public static o(FFLO/h$c;)V
     .locals 3
 
     new-instance v0, Landroid/animation/ValueAnimator;
 
     invoke-direct {v0}, Landroid/animation/ValueAnimator;-><init>()V
 
-    new-instance v1, Lcom/android/camera/ui/m;
+    new-instance v1, Lcom/android/camera/ui/k;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v2, p2, v0}, Lcom/android/camera/ui/m;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p2, v0}, Lcom/android/camera/ui/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    new-instance v1, Lcom/android/camera/ui/p;
+    new-instance v1, Lcom/android/camera/ui/o;
 
-    invoke-direct {v1, p2}, Lcom/android/camera/ui/p;-><init>(LM/i$c;)V
+    invoke-direct {v1, p2}, Lcom/android/camera/ui/o;-><init>(LO/h$c;)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
@@ -331,9 +331,9 @@
 
     invoke-virtual {v0, p2}, Landroid/animation/ValueAnimator;->setFloatValues([F)V
 
-    new-instance p2, Lij/j;
+    new-instance p2, Lmj/j;
 
-    invoke-direct {p2}, Lij/j;-><init>()V
+    invoke-direct {p2}, Lmj/j;-><init>()V
 
     invoke-virtual {v0, p2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
@@ -375,7 +375,7 @@
 
     const-string v0, "setState: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -406,7 +406,7 @@
 
     const-string v2, ", mDragMode = "
 
-    invoke-static {v0, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -465,7 +465,7 @@
 
     if-ne v1, v2, :cond_3
 
-    return v3
+    goto :goto_0
 
     :cond_3
     iget-object v1, p0, Lcom/android/camera/ui/DragLayout;->a:Lcom/android/camera/ui/a;
@@ -483,22 +483,22 @@
     iput-object v1, p0, Lcom/android/camera/ui/DragLayout;->a:Lcom/android/camera/ui/a;
 
     :cond_4
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_9
 
     const/4 v1, 0x1
 
-    if-eq v0, v1, :cond_8
+    if-eq v0, v1, :cond_6
 
     if-eq v0, v2, :cond_5
 
-    goto :goto_0
+    goto :goto_2
 
     :cond_5
     invoke-virtual {p0, p1, v3}, Lcom/android/camera/ui/DragLayout;->q(Landroid/view/MotionEvent;Z)Z
 
     move-result v0
 
-    if-nez v0, :cond_6
+    if-nez v0, :cond_8
 
     invoke-super {p0, p1}, Landroid/view/View;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
 
@@ -506,32 +506,32 @@
 
     if-eqz p0, :cond_7
 
+    goto :goto_1
+
     :cond_6
-    move v3, v1
-
-    :cond_7
-    return v3
-
-    :cond_8
     invoke-virtual {p0, p1, v3}, Lcom/android/camera/ui/DragLayout;->r(Landroid/view/MotionEvent;Z)Z
 
     move-result v0
 
-    if-nez v0, :cond_9
+    if-nez v0, :cond_8
 
     invoke-super {p0, p1}, Landroid/view/View;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
 
     move-result p0
 
-    if-eqz p0, :cond_a
+    if-eqz p0, :cond_7
 
-    :cond_9
-    move v3, v1
+    goto :goto_1
 
-    :cond_a
+    :cond_7
+    :goto_0
     return v3
 
-    :cond_b
+    :cond_8
+    :goto_1
+    return v1
+
+    :cond_9
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "onDown "
@@ -550,7 +550,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_a
 
     invoke-direct {p0}, Lcom/android/camera/ui/DragLayout;->getModeSelectLayout()Landroid/widget/FrameLayout;
 
@@ -568,7 +568,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_a
 
     new-array p0, v3, [Ljava/lang/Object;
 
@@ -580,10 +580,10 @@
 
     return v3
 
-    :cond_c
+    :cond_a
     invoke-virtual {p0, p1, v3}, Lcom/android/camera/ui/DragLayout;->p(Landroid/view/MotionEvent;Z)Z
 
-    :goto_0
+    :goto_2
     invoke-super {p0, p1}, Landroid/view/View;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
 
     move-result p0
@@ -637,11 +637,11 @@
 
     iput-object v0, p0, Lcom/android/camera/ui/DragLayout;->o:Landroid/widget/FrameLayout;
 
-    new-instance v1, Landroidx/core/view/n;
+    new-instance v1, Lcom/android/camera/ui/l;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/core/view/n;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/android/camera/ui/l;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -662,12 +662,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -687,13 +686,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -735,11 +733,11 @@
 
     iput v0, p0, Lcom/android/camera/ui/DragLayout;->q:F
 
-    new-instance v0, LA3/j0;
+    new-instance v0, LC3/t0;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x3
 
-    invoke-direct {v0, p1, v1}, LA3/j0;-><init>(ZI)V
+    invoke-direct {v0, p1, v1}, LC3/t0;-><init>(ZI)V
 
     invoke-static {v0}, Lcom/android/camera/ui/DragLayout;->g(Ljava/util/function/Consumer;)V
 
@@ -765,9 +763,9 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setTranslationY(F)V
 
-    new-instance p0, Lcom/android/camera/ui/l;
+    new-instance p0, Lcom/android/camera/ui/j;
 
-    invoke-direct {p0, v0, p2}, Lcom/android/camera/ui/l;-><init>(FZ)V
+    invoke-direct {p0, v0, p2}, Lcom/android/camera/ui/j;-><init>(FZ)V
 
     invoke-static {p0}, Lcom/android/camera/ui/DragLayout;->g(Ljava/util/function/Consumer;)V
 
@@ -791,11 +789,11 @@
 
     invoke-static {v0}, Lcom/android/camera/ui/DragLayout;->e(Ljava/lang/String;)V
 
-    new-instance v0, LA3/d;
+    new-instance v0, LE3/u0;
 
-    const/4 v1, 0x4
+    const/4 v1, 0x3
 
-    invoke-direct {v0, p1, v1}, LA3/d;-><init>(ZI)V
+    invoke-direct {v0, p1, v1}, LE3/u0;-><init>(ZI)V
 
     invoke-static {v0}, Lcom/android/camera/ui/DragLayout;->g(Ljava/util/function/Consumer;)V
 
@@ -838,7 +836,7 @@
 
     sget-object v4, Lmiuix/animation/property/ViewProperty;->TRANSLATION_Y:Lmiuix/animation/property/ViewProperty;
 
-    invoke-static {}, Ls0/b;->s()I
+    invoke-static {}, Lu0/b;->s()I
 
     move-result v5
 
@@ -900,17 +898,17 @@
 
     move-result-object v0
 
-    sget v2, Ls0/e;->k:I
+    sget v2, Lu0/d;->k:I
 
     iput v2, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
-    new-instance v0, Lcom/android/camera/fragment/o;
+    new-instance v0, LX1/x;
 
-    const/16 v2, 0xb
+    const/16 v2, 0x17
 
-    invoke-direct {v0, v2}, Lcom/android/camera/fragment/o;-><init>(I)V
+    invoke-direct {v0, v2}, LX1/x;-><init>(I)V
 
     invoke-static {v0}, Lcom/android/camera/ui/DragLayout;->g(Ljava/util/function/Consumer;)V
 
@@ -963,34 +961,23 @@
 .method public final p(Landroid/view/MotionEvent;Z)Z
     .locals 5
 
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
+
+    move-result v0
+
+    iput v0, p0, Lcom/android/camera/ui/DragLayout;->d:F
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
+
+    move-result v0
+
+    iput v0, p0, Lcom/android/camera/ui/DragLayout;->e:F
+
     const-string v0, "DragLayout"
 
     const/4 v1, 0x0
 
-    if-nez p1, :cond_0
-
-    const-string p0, "processDownEvent: event is null!"
-
-    new-array p1, v1, [Ljava/lang/Object;
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return v1
-
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
-
-    move-result v2
-
-    iput v2, p0, Lcom/android/camera/ui/DragLayout;->d:F
-
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
-
-    move-result v2
-
-    iput v2, p0, Lcom/android/camera/ui/DragLayout;->e:F
-
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_0
 
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->getDragChildren()Landroid/widget/FrameLayout;
 
@@ -1008,7 +995,7 @@
 
     move-result p2
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_0
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1034,7 +1021,7 @@
 
     return v1
 
-    :cond_1
+    :cond_0
     new-instance p2, Ljava/lang/StringBuilder;
 
     const-string v2, "processDownEvent: event = "
@@ -1051,13 +1038,13 @@
 
     iget-object p2, p0, Lcom/android/camera/ui/DragLayout;->g:Landroid/view/VelocityTracker;
 
-    if-eqz p2, :cond_2
+    if-eqz p2, :cond_1
 
     invoke-virtual {p2}, Landroid/view/VelocityTracker;->clear()V
 
     goto :goto_0
 
-    :cond_2
+    :cond_1
     invoke-static {}, Landroid/view/VelocityTracker;->obtain()Landroid/view/VelocityTracker;
 
     move-result-object p2
@@ -1071,27 +1058,27 @@
 
     iput-boolean v1, p0, Lcom/android/camera/ui/DragLayout;->j:Z
 
-    new-instance p1, LN0/d;
+    new-instance p1, LMa/k;
 
     const/4 p2, 0x3
 
-    invoke-direct {p1, p0, p2}, LN0/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LMa/k;-><init>(Ljava/lang/Object;I)V
 
     sget-object p2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    sget-object v2, LS3/g$a;->a:LS3/g;
+    sget-object v2, LU3/g$a;->a:LU3/g;
 
-    const-class v3, Lg5/a;
+    const-class v3, Li5/a;
 
-    invoke-virtual {v2, v3}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v2, v3}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v3, LA/C3;
+    new-instance v3, LC/f;
 
-    const/16 v4, 0xd
+    const/16 v4, 0x15
 
-    invoke-direct {v3, v4}, LA/C3;-><init>(I)V
+    invoke-direct {v3, v4}, LC/f;-><init>(I)V
 
     invoke-virtual {v2, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1113,13 +1100,13 @@
 
     iput-boolean p1, p0, Lcom/android/camera/ui/DragLayout;->k:Z
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     const-string p1, "dependency wanna catch drag event."
 
     invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->e(Ljava/lang/String;)V
 
-    :cond_3
+    :cond_2
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string p2, "processDownEvent: mState = "
@@ -1154,48 +1141,40 @@
 
     iget-boolean p0, p0, Lcom/android/camera/ui/DragLayout;->k:Z
 
-    if-nez p0, :cond_5
+    if-nez p0, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    return v1
 
     :cond_4
-    const/4 v1, 0x1
+    :goto_1
+    const/4 p0, 0x1
 
-    :cond_5
-    return v1
+    return p0
 .end method
 
 .method public final q(Landroid/view/MotionEvent;Z)Z
     .locals 6
 
-    const-string v0, "DragLayout"
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
-
-    if-nez p1, :cond_0
-
-    const-string p0, "processMoveEvent: event is null!"
-
-    new-array p1, v1, [Ljava/lang/Object;
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return v1
-
-    :cond_0
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_0
 
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->getDragChildren()Landroid/widget/FrameLayout;
 
     move-result-object p2
 
-    iget v2, p0, Lcom/android/camera/ui/DragLayout;->d:F
+    iget v1, p0, Lcom/android/camera/ui/DragLayout;->d:F
 
-    iget v3, p0, Lcom/android/camera/ui/DragLayout;->e:F
+    iget v2, p0, Lcom/android/camera/ui/DragLayout;->e:F
 
-    invoke-static {p2, v2, v3}, Lcom/android/camera/ui/DragLayout;->j(Landroid/widget/FrameLayout;FF)Z
+    invoke-static {p2, v1, v2}, Lcom/android/camera/ui/DragLayout;->j(Landroid/widget/FrameLayout;FF)Z
 
     move-result p2
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_0
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1219,18 +1198,20 @@
 
     move-result-object p0
 
-    new-array p1, v1, [Ljava/lang/Object;
+    new-array p1, v0, [Ljava/lang/Object;
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const-string p2, "DragLayout"
 
-    return v1
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :cond_1
+    return v0
+
+    :cond_0
     new-instance p2, Ljava/lang/StringBuilder;
 
-    const-string v0, "processMoveEvent:  event = "
+    const-string v1, "processMoveEvent:  event = "
 
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -1242,49 +1223,49 @@
 
     iget-object p2, p0, Lcom/android/camera/ui/DragLayout;->g:Landroid/view/VelocityTracker;
 
-    if-eqz p2, :cond_2
+    if-eqz p2, :cond_1
 
     invoke-virtual {p2, p1}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
-    :cond_2
+    :cond_1
     iget-boolean p2, p0, Lcom/android/camera/ui/DragLayout;->j:Z
 
-    if-eqz p2, :cond_3
+    if-eqz p2, :cond_2
 
-    const-string/jumbo p0, "skip drag."
+    const-string p0, "skip drag."
 
     invoke-static {p0}, Lcom/android/camera/ui/DragLayout;->e(Ljava/lang/String;)V
 
-    return v1
+    return v0
 
-    :cond_3
+    :cond_2
     iget-boolean p2, p0, Lcom/android/camera/ui/DragLayout;->k:Z
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    if-eqz p2, :cond_4
+    if-eqz p2, :cond_3
 
-    new-instance p2, LA3/x1;
+    new-instance p2, LC/Y0;
 
-    const/16 v2, 0x11
+    const/16 v2, 0xf
 
-    invoke-direct {p2, v2}, LA3/x1;-><init>(I)V
+    invoke-direct {p2, v2}, LC/Y0;-><init>(I)V
 
     sget-object v2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    sget-object v3, LS3/g$a;->a:LS3/g;
+    sget-object v3, LU3/g$a;->a:LU3/g;
 
-    const-class v4, Lg5/a;
+    const-class v4, Li5/a;
 
-    invoke-virtual {v3, v4}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v3, v4}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v3
 
-    new-instance v4, LA/C3;
+    new-instance v4, LC/f;
 
-    const/16 v5, 0xd
+    const/16 v5, 0x15
 
-    invoke-direct {v4, v5}, LA/C3;-><init>(I)V
+    invoke-direct {v4, v5}, LC/f;-><init>(I)V
 
     invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1304,17 +1285,17 @@
 
     move-result p2
 
-    if-eqz p2, :cond_4
+    if-eqz p2, :cond_3
 
-    const-string/jumbo p1, "skip drag caz dependency intercept."
+    const-string p1, "skip drag caz dependency intercept."
 
     invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->e(Ljava/lang/String;)V
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/DragLayout;->j:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/DragLayout;->j:Z
 
-    return v1
+    return v0
 
-    :cond_4
+    :cond_3
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
 
     move-result p2
@@ -1355,18 +1336,18 @@
 
     move-result v3
 
-    if-nez v3, :cond_5
+    if-nez v3, :cond_4
 
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->h()Z
 
     move-result v3
 
-    if-eqz v3, :cond_6
+    if-eqz v3, :cond_5
 
-    :cond_5
+    :cond_4
     iget-boolean v3, p0, Lcom/android/camera/ui/DragLayout;->l:Z
 
-    if-eqz v3, :cond_1d
+    if-eqz v3, :cond_1b
 
     invoke-static {p2}, Ljava/lang/Math;->abs(F)F
 
@@ -1382,7 +1363,7 @@
 
     cmpg-float v3, v3, v4
 
-    if-gez v3, :cond_6
+    if-gez v3, :cond_5
 
     invoke-static {v2}, Ljava/lang/Math;->abs(F)F
 
@@ -1398,18 +1379,18 @@
 
     cmpg-float v3, v3, v4
 
-    if-gez v3, :cond_6
+    if-gez v3, :cond_5
 
-    return v0
+    goto/16 :goto_3
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->i()Z
 
     move-result v3
 
     const/4 v4, 0x0
 
-    if-eqz v3, :cond_a
+    if-eqz v3, :cond_9
 
     invoke-static {p2}, Ljava/lang/Math;->abs(F)F
 
@@ -1421,15 +1402,15 @@
 
     cmpl-float p2, p2, v3
 
-    if-gtz p2, :cond_9
+    if-gtz p2, :cond_8
 
     cmpl-float p2, v2, v4
 
-    if-lez p2, :cond_7
+    if-lez p2, :cond_6
 
     goto :goto_0
 
-    :cond_7
+    :cond_6
     invoke-static {v2}, Ljava/lang/Math;->abs(F)F
 
     move-result p2
@@ -1444,7 +1425,7 @@
 
     cmpg-float p2, p2, v3
 
-    if-gez p2, :cond_8
+    if-gez p2, :cond_7
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1460,61 +1441,61 @@
 
     invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->e(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/ui/DragLayout;->u(I)V
-
-    return v0
-
-    :cond_8
     invoke-virtual {p0, v0}, Lcom/android/camera/ui/DragLayout;->u(I)V
-
-    goto :goto_1
-
-    :cond_9
-    :goto_0
-    iput-boolean v0, p0, Lcom/android/camera/ui/DragLayout;->j:Z
-
-    const-string/jumbo p1, "skip drag up."
-
-    invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->d(Ljava/lang/String;)V
-
-    invoke-virtual {p0, v1}, Lcom/android/camera/ui/DragLayout;->u(I)V
 
     return v1
 
-    :cond_a
+    :cond_7
+    invoke-virtual {p0, v1}, Lcom/android/camera/ui/DragLayout;->u(I)V
+
+    goto :goto_1
+
+    :cond_8
+    :goto_0
+    iput-boolean v1, p0, Lcom/android/camera/ui/DragLayout;->j:Z
+
+    const-string p1, "skip drag up."
+
+    invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->d(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/ui/DragLayout;->u(I)V
+
+    return v0
+
+    :cond_9
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->h()Z
 
     move-result p2
 
-    if-eqz p2, :cond_d
+    if-eqz p2, :cond_c
 
     cmpl-float p2, v2, v4
 
-    const-string/jumbo v3, "skip drag down."
+    const-string v3, "skip drag down."
 
-    if-nez p2, :cond_b
+    if-nez p2, :cond_a
 
     invoke-static {v3}, Lcom/android/camera/ui/DragLayout;->d(Ljava/lang/String;)V
 
-    return v1
+    return v0
 
-    :cond_b
+    :cond_a
     cmpg-float p2, v2, v4
 
-    if-gez p2, :cond_c
+    if-gez p2, :cond_b
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/DragLayout;->j:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/DragLayout;->j:Z
 
     invoke-static {v3}, Lcom/android/camera/ui/DragLayout;->d(Ljava/lang/String;)V
 
-    return v1
+    return v0
 
-    :cond_c
+    :cond_b
     const/4 p2, -0x1
 
     invoke-virtual {p0, p2}, Lcom/android/camera/ui/DragLayout;->u(I)V
 
-    :cond_d
+    :cond_c
     :goto_1
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1546,34 +1527,34 @@
 
     const/4 v3, 0x3
 
-    if-eqz p2, :cond_13
+    if-eqz p2, :cond_11
 
     iget p1, p0, Lcom/android/camera/ui/DragLayout;->n:I
 
     const/4 p2, 0x2
 
-    if-eq p1, v3, :cond_10
+    if-eq p1, v3, :cond_f
 
-    if-eq p1, v2, :cond_e
+    if-eq p1, v2, :cond_d
 
     const-string p0, "onDrag fail in prompt mode."
 
     invoke-static {p0}, Lcom/android/camera/ui/DragLayout;->d(Ljava/lang/String;)V
 
-    goto :goto_2
+    return v1
 
-    :cond_e
+    :cond_d
     const-string p1, "promptShrink"
 
     invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->e(Ljava/lang/String;)V
 
     iget p1, p0, Lcom/android/camera/ui/DragLayout;->n:I
 
-    if-eq p1, v2, :cond_f
+    if-eq p1, v2, :cond_e
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo p2, "shrink fail, state error. now state :"
+    const-string p2, "shrink fail, state error. now state :"
 
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1587,9 +1568,9 @@
 
     invoke-static {p0}, Lcom/android/camera/ui/DragLayout;->d(Ljava/lang/String;)V
 
-    goto :goto_2
+    return v1
 
-    :cond_f
+    :cond_e
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->getDragChildren()Landroid/widget/FrameLayout;
 
     move-result-object p1
@@ -1598,24 +1579,24 @@
 
     invoke-direct {p0, p2}, Lcom/android/camera/ui/DragLayout;->setState(I)V
 
-    new-instance p1, LA/B;
+    new-instance p1, LC/w0;
 
-    const/16 p2, 0x15
+    const/16 p2, 0x11
 
-    invoke-direct {p1, p0, p2}, LA/B;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/w0;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->g(Ljava/util/function/Consumer;)V
 
-    goto :goto_2
+    return v1
 
-    :cond_10
+    :cond_f
     const-string p1, "promptExpand"
 
     invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->e(Ljava/lang/String;)V
 
     iget p1, p0, Lcom/android/camera/ui/DragLayout;->n:I
 
-    if-eq p1, v3, :cond_11
+    if-eq p1, v3, :cond_10
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1633,52 +1614,48 @@
 
     invoke-static {p0}, Lcom/android/camera/ui/DragLayout;->d(Ljava/lang/String;)V
 
-    goto :goto_2
+    return v1
 
-    :cond_11
+    :cond_10
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->getDragChildren()Landroid/widget/FrameLayout;
 
     move-result-object p1
 
     invoke-static {}, Lcom/android/camera/ui/DragLayout;->getAnimationConfig()Lcom/android/camera/ui/DragLayout$b;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Lcom/android/camera/ui/DragLayout$b;->getTotalDragDistance()F
+    invoke-virtual {v0}, Lcom/android/camera/ui/DragLayout$b;->getTotalDragDistance()F
 
-    move-result v1
+    move-result v0
 
-    neg-float v1, v1
+    neg-float v0, v0
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {p1, v0}, Landroid/view/View;->setTranslationY(F)V
 
     invoke-direct {p0, p2}, Lcom/android/camera/ui/DragLayout;->setState(I)V
 
-    new-instance p1, LA3/u;
+    new-instance p1, LC3/d2;
 
-    const/16 p2, 0x16
+    const/16 p2, 0xa
 
-    invoke-direct {p1, p0, p2}, LA3/u;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC3/d2;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {p1}, Lcom/android/camera/ui/DragLayout;->g(Ljava/util/function/Consumer;)V
 
-    :cond_12
-    :goto_2
-    move v1, v0
+    return v1
 
-    goto/16 :goto_4
-
-    :cond_13
+    :cond_11
     iget p2, p0, Lcom/android/camera/ui/DragLayout;->n:I
 
-    if-eq p2, v3, :cond_1a
+    if-eq p2, v3, :cond_19
 
-    if-ne p2, v2, :cond_14
+    if-ne p2, v2, :cond_12
 
-    goto :goto_3
+    goto :goto_2
 
-    :cond_14
-    if-ne p2, v0, :cond_1c
+    :cond_12
+    if-ne p2, v1, :cond_18
 
     iget-boolean p2, p0, Lcom/android/camera/ui/DragLayout;->i:Z
 
@@ -1690,22 +1667,22 @@
 
     sub-float/2addr v2, v3
 
-    if-eqz p2, :cond_15
+    if-eqz p2, :cond_13
 
     cmpl-float p2, v2, v4
 
-    if-lez p2, :cond_16
+    if-lez p2, :cond_14
 
-    goto/16 :goto_5
+    goto :goto_3
 
-    :cond_15
+    :cond_13
     cmpg-float p2, v2, v4
 
-    if-gez p2, :cond_16
+    if-gez p2, :cond_14
 
-    goto :goto_5
+    goto :goto_3
 
-    :cond_16
+    :cond_14
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
 
     move-result p1
@@ -1730,7 +1707,7 @@
 
     cmpg-float p2, p2, v2
 
-    if-gez p2, :cond_12
+    if-gez p2, :cond_1b
 
     invoke-static {p1}, Ljava/lang/Math;->abs(F)F
 
@@ -1760,27 +1737,27 @@
 
     cmpg-float p1, p1, v4
 
-    if-gez p1, :cond_17
+    if-gez p1, :cond_15
 
     neg-float p2, p2
 
-    :cond_17
+    :cond_15
     iget p1, p0, Lcom/android/camera/ui/DragLayout;->f:F
 
     cmpl-float v2, p2, p1
 
-    if-eqz v2, :cond_19
+    if-eqz v2, :cond_17
 
     cmpg-float p1, p2, p1
 
-    if-gez p1, :cond_18
+    if-gez p1, :cond_16
 
-    move v1, v0
+    move v0, v1
 
-    :cond_18
-    iput-boolean v1, p0, Lcom/android/camera/ui/DragLayout;->h:Z
+    :cond_16
+    iput-boolean v0, p0, Lcom/android/camera/ui/DragLayout;->h:Z
 
-    :cond_19
+    :cond_17
     iput p2, p0, Lcom/android/camera/ui/DragLayout;->f:F
 
     float-to-int p1, p2
@@ -1789,22 +1766,25 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/ui/DragLayout;->l(IZ)V
 
-    goto :goto_2
+    return v1
+
+    :cond_18
+    return v0
+
+    :cond_19
+    :goto_2
+    if-ne p2, v3, :cond_1a
+
+    move v0, v1
 
     :cond_1a
-    :goto_3
-    if-ne p2, v3, :cond_1b
+    iput-boolean v0, p0, Lcom/android/camera/ui/DragLayout;->i:Z
 
-    move v1, v0
+    iput-boolean v0, p0, Lcom/android/camera/ui/DragLayout;->h:Z
 
-    :cond_1b
-    iput-boolean v1, p0, Lcom/android/camera/ui/DragLayout;->i:Z
+    invoke-virtual {p0, v0}, Lcom/android/camera/ui/DragLayout;->m(Z)V
 
-    iput-boolean v1, p0, Lcom/android/camera/ui/DragLayout;->h:Z
-
-    invoke-virtual {p0, v1}, Lcom/android/camera/ui/DragLayout;->m(Z)V
-
-    invoke-direct {p0, v0}, Lcom/android/camera/ui/DragLayout;->setState(I)V
+    invoke-direct {p0, v1}, Lcom/android/camera/ui/DragLayout;->setState(I)V
 
     iput v4, p0, Lcom/android/camera/ui/DragLayout;->f:F
 
@@ -1820,15 +1800,9 @@
 
     iput p1, p0, Lcom/android/camera/ui/DragLayout;->d:F
 
-    goto/16 :goto_2
-
-    :cond_1c
-    :goto_4
-    move v0, v1
-
-    :cond_1d
-    :goto_5
-    return v0
+    :cond_1b
+    :goto_3
+    return v1
 .end method
 
 .method public final r(Landroid/view/MotionEvent;Z)Z
@@ -1838,18 +1812,7 @@
 
     const/4 v1, 0x0
 
-    if-nez p1, :cond_0
-
-    const-string p0, "processUpEvent: event is null!"
-
-    new-array p1, v1, [Ljava/lang/Object;
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return v1
-
-    :cond_0
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_0
 
     invoke-virtual {p0}, Lcom/android/camera/ui/DragLayout;->getDragChildren()Landroid/widget/FrameLayout;
 
@@ -1863,7 +1826,7 @@
 
     move-result p2
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_0
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1893,7 +1856,7 @@
 
     return v1
 
-    :cond_1
+    :cond_0
     const/4 p2, 0x0
 
     iput p2, p0, Lcom/android/camera/ui/DragLayout;->d:F
@@ -1916,18 +1879,18 @@
 
     iget-object v2, p0, Lcom/android/camera/ui/DragLayout;->g:Landroid/view/VelocityTracker;
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_1
 
     invoke-virtual {v2, p1}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
-    :cond_2
+    :cond_1
     invoke-virtual {p0, v1}, Lcom/android/camera/ui/DragLayout;->u(I)V
 
     iget p1, p0, Lcom/android/camera/ui/DragLayout;->n:I
 
     const/4 v2, 0x1
 
-    if-ne p1, v2, :cond_8
+    if-ne p1, v2, :cond_7
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1977,17 +1940,17 @@
 
     cmpg-float p1, p1, v3
 
-    if-gez p1, :cond_6
+    if-gez p1, :cond_5
 
     iget-boolean p1, p0, Lcom/android/camera/ui/DragLayout;->i:Z
 
     iget-boolean v3, p0, Lcom/android/camera/ui/DragLayout;->h:Z
 
-    if-ne p1, v3, :cond_4
+    if-ne p1, v3, :cond_3
 
     iget p1, p0, Lcom/android/camera/ui/DragLayout;->f:F
 
-    if-eqz v3, :cond_3
+    if-eqz v3, :cond_2
 
     invoke-static {}, Lcom/android/camera/ui/DragLayout;->getAnimationConfig()Lcom/android/camera/ui/DragLayout$b;
 
@@ -2001,7 +1964,7 @@
 
     goto :goto_0
 
-    :cond_3
+    :cond_2
     invoke-static {}, Lcom/android/camera/ui/DragLayout;->getAnimationConfig()Lcom/android/camera/ui/DragLayout$b;
 
     move-result-object p2
@@ -2012,13 +1975,13 @@
 
     goto :goto_0
 
-    :cond_4
+    :cond_3
     iget p1, p0, Lcom/android/camera/ui/DragLayout;->f:F
 
     :goto_0
     iget-object v3, p0, Lcom/android/camera/ui/DragLayout;->g:Landroid/view/VelocityTracker;
 
-    if-eqz v3, :cond_5
+    if-eqz v3, :cond_4
 
     const/16 v4, 0x3e8
 
@@ -2028,10 +1991,10 @@
 
     invoke-virtual {v3}, Landroid/view/VelocityTracker;->getYVelocity()F
 
-    :cond_5
-    iget-object v3, p0, Lcom/android/camera/ui/DragLayout;->c:Lcom/android/camera/ui/n;
+    :cond_4
+    iget-object v3, p0, Lcom/android/camera/ui/DragLayout;->c:Lcom/android/camera/ui/m;
 
-    invoke-static {p1, p2, v3}, Lcom/android/camera/ui/DragLayout;->o(FFLM/i$c;)V
+    invoke-static {p1, p2, v3}, Lcom/android/camera/ui/DragLayout;->o(FFLO/h$c;)V
 
     const/4 p1, 0x2
 
@@ -2039,16 +2002,16 @@
 
     goto :goto_2
 
-    :cond_6
+    :cond_5
     iget-boolean p1, p0, Lcom/android/camera/ui/DragLayout;->h:Z
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_6
 
     const/4 p1, 0x4
 
     goto :goto_1
 
-    :cond_7
+    :cond_6
     const/4 p1, 0x3
 
     :goto_1
@@ -2091,7 +2054,7 @@
 
     return p0
 
-    :cond_8
+    :cond_7
     return v1
 .end method
 
@@ -2209,11 +2172,11 @@
     move v0, p1
 
     :goto_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Le0/o;->O()Z
+    invoke-virtual {v2}, Lg0/s;->O()Z
 
     move-result v2
 
@@ -2222,21 +2185,21 @@
     move v0, v1
 
     :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v2
 
-    const-class v3, Le0/n;
+    const-class v3, Lg0/r;
 
-    invoke-virtual {v2, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, Le0/n;
+    check-cast v2, Lg0/r;
 
-    sget v3, Lcom/android/camera/module/O;->a:I
+    sget v3, Lcom/android/camera/module/J;->a:I
 
-    invoke-virtual {v2, v3}, Le0/n;->w(I)Z
+    invoke-virtual {v2, v3}, Lg0/r;->w(I)Z
 
     move-result v2
 
@@ -2338,7 +2301,7 @@
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "shrink fail, state error. now state :"
+    const-string v0, "shrink fail, state error. now state :"
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -2369,15 +2332,15 @@
 
     move-result p1
 
-    new-instance v0, LM/i$d;
+    new-instance v0, LO/h$d;
 
-    iget-object p0, p0, Lcom/android/camera/ui/DragLayout;->c:Lcom/android/camera/ui/n;
+    iget-object p0, p0, Lcom/android/camera/ui/DragLayout;->c:Lcom/android/camera/ui/m;
 
-    invoke-direct {v0, p0}, LM/i$d;-><init>(Lcom/android/camera/ui/n;)V
+    invoke-direct {v0, p0}, LO/h$d;-><init>(Lcom/android/camera/ui/m;)V
 
     const/4 p0, 0x0
 
-    invoke-static {p0, p1, v0}, Lcom/android/camera/ui/DragLayout;->o(FFLM/i$c;)V
+    invoke-static {p0, p1, v0}, Lcom/android/camera/ui/DragLayout;->o(FFLO/h$c;)V
 
     goto :goto_0
 
@@ -2409,11 +2372,11 @@
 
     if-eqz v0, :cond_0
 
-    const-string/jumbo v0, "startDragBar targetState = "
+    const-string v0, "startDragBar targetState = "
 
     const-string v1, " callers = "
 
-    invoke-static {p1, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -2532,12 +2495,11 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-virtual {v0, p1}, Lcom/android/camera/ui/a;->showWithAnim(Z)V
 
     :cond_4
-    :goto_1
     return-void
 .end method

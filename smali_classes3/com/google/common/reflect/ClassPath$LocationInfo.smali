@@ -46,7 +46,7 @@
 .end method
 
 .method private scan(Ljava/io/File;Ljava/util/Set;Lcom/google/common/collect/ImmutableSet$Builder;)V
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -86,12 +86,11 @@
 
     invoke-direct {p0, p1, p3}, Lcom/google/common/reflect/ClassPath$LocationInfo;->scanDirectory(Ljava/io/File;Lcom/google/common/collect/ImmutableSet$Builder;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1, p2, p3}, Lcom/google/common/reflect/ClassPath$LocationInfo;->scanJar(Ljava/io/File;Ljava/util/Set;Lcom/google/common/collect/ImmutableSet$Builder;)V
 
-    :goto_0
     return-void
 
     :catch_0
@@ -101,31 +100,21 @@
 
     move-result-object p2
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance p3, Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    const-string v0, "Cannot access "
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-direct {p3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-result-object p0
+    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    const-string p1, ": "
 
-    move-result p3
+    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    add-int/lit8 p3, p3, 0x10
+    invoke-virtual {p3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v0
-
-    add-int/2addr v0, p3
-
-    const-string p3, "Cannot access "
-
-    const-string v1, ": "
-
-    invoke-static {p3, p1, v1, v0, p0}, LA/T;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -173,7 +162,7 @@
 .end method
 
 .method private scanDirectory(Ljava/io/File;Ljava/lang/String;Ljava/util/Set;Lcom/google/common/collect/ImmutableSet$Builder;)V
-    .locals 6
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -206,27 +195,15 @@
 
     move-result-object p0
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance p2, Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    const-string p3, "Cannot read directory "
 
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-result p2
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    add-int/lit8 p2, p2, 0x16
-
-    new-instance p3, Ljava/lang/StringBuilder;
-
-    invoke-direct {p3, p2}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    const-string p2, "Cannot read directory "
-
-    invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -241,7 +218,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_4
+    if-ge v1, p1, :cond_3
 
     aget-object v2, v0, v1
 
@@ -267,73 +244,40 @@
 
     move-result v4
 
-    if-eqz v4, :cond_3
-
-    const/4 v4, 0x1
+    if-eqz v4, :cond_2
 
     .line 11
-    invoke-static {v4, p2}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v4
-
-    invoke-static {v4, v3}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v4
+    const-string v4, "/"
 
     .line 12
-    const-string v5, "/"
+    invoke-static {p2, v3, v4}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
 
     .line 13
-    invoke-static {v4, p2, v3, v5}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    .line 14
     invoke-direct {p0, v2, v3, p3, p4}, Lcom/google/common/reflect/ClassPath$LocationInfo;->scanDirectory(Ljava/io/File;Ljava/lang/String;Ljava/util/Set;Lcom/google/common/collect/ImmutableSet$Builder;)V
 
-    .line 15
+    .line 14
     invoke-interface {p3, v2}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
-    .line 16
-    :cond_1
-    invoke-static {p2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-static {v3}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Ljava/lang/String;->length()I
-
-    move-result v5
-
-    if-eqz v5, :cond_2
-
-    invoke-virtual {v4, v3}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
 
     goto :goto_1
 
-    :cond_2
-    new-instance v3, Ljava/lang/String;
+    .line 15
+    :cond_1
+    invoke-static {p2, v3}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-direct {v3, v4}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
+    move-result-object v3
 
-    .line 17
-    :goto_1
+    .line 16
     const-string v4, "META-INF/MANIFEST.MF"
 
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
 
-    if-nez v4, :cond_3
+    if-nez v4, :cond_2
 
-    .line 18
+    .line 17
     iget-object v4, p0, Lcom/google/common/reflect/ClassPath$LocationInfo;->classloader:Ljava/lang/ClassLoader;
 
     invoke-static {v2, v3, v4}, Lcom/google/common/reflect/ClassPath$ResourceInfo;->of(Ljava/io/File;Ljava/lang/String;Ljava/lang/ClassLoader;)Lcom/google/common/reflect/ClassPath$ResourceInfo;
@@ -342,13 +286,13 @@
 
     invoke-virtual {p4, v2}, Lcom/google/common/collect/ImmutableSet$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSet$Builder;
 
-    :cond_3
-    :goto_2
+    :cond_2
+    :goto_1
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    :cond_4
+    :cond_3
     return-void
 .end method
 
@@ -378,7 +322,7 @@
 
     invoke-direct {v0, p1}, Ljava/util/jar/JarFile;-><init>(Ljava/io/File;)V
     :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
 
     :try_start_1
     invoke-virtual {v0}, Ljava/util/jar/JarFile;->getManifest()Ljava/util/jar/Manifest;
@@ -434,21 +378,20 @@
     :try_start_2
     invoke-virtual {v0}, Ljava/util/zip/ZipFile;->close()V
     :try_end_2
-    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
 
-    :catch_0
     return-void
 
     :goto_1
     :try_start_3
     invoke-virtual {v0}, Ljava/util/zip/ZipFile;->close()V
     :try_end_3
-    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_1
+    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_0
 
-    :catch_1
+    :catch_0
     throw p0
 
-    :catch_2
+    :catch_1
     return-void
 .end method
 
@@ -533,10 +476,6 @@
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/reflect/ClassPath$LocationInfo;
 
@@ -566,7 +505,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1

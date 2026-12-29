@@ -34,13 +34,13 @@
 
     sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sSDKScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v0, LA/S1;
+    new-instance v0, LC/B2;
 
-    const/16 v1, 0x1d
+    const/16 v1, 0x17
 
-    invoke-direct {v0, p0, v1}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method

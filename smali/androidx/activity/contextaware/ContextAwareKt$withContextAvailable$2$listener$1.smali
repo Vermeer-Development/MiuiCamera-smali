@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/activity/contextaware/ContextAwareKt;->withContextAvailable(Landroidx/activity/contextaware/ContextAware;Lzf/l;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/activity/contextaware/ContextAwareKt;->withContextAvailable(Landroidx/activity/contextaware/ContextAware;LCf/l;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroidx/activity/contextaware/OnContextAvailableListener;",
         "Landroid/content/Context;",
         "context",
-        "Lkf/A;",
+        "Lnf/x;",
         "onContextAvailable",
         "(Landroid/content/Context;)V",
         "activity_release"
@@ -41,19 +41,19 @@
 
 
 # instance fields
-.field final synthetic $co:LSg/i;
+.field final synthetic $co:LVg/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LSg/i<",
+            "LVg/h<",
             "TR;>;"
         }
     .end annotation
 .end field
 
-.field final synthetic $onContextAvailable:Lzf/l;
+.field final synthetic $onContextAvailable:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/content/Context;",
             "TR;>;"
         }
@@ -62,22 +62,22 @@
 
 
 # direct methods
-.method public constructor <init>(LSg/i;Lzf/l;)V
+.method public constructor <init>(LVg/h;LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LSg/i<",
+            "LVg/h<",
             "TR;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/content/Context;",
             "TR;>;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$co:LSg/i;
+    iput-object p1, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$co:LVg/h;
 
-    iput-object p2, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$onContextAvailable:Lzf/l;
+    iput-object p2, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$onContextAvailable:LCf/l;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -93,12 +93,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$co:LSg/i;
+    iget-object v0, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$co:LVg/h;
 
-    iget-object p0, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$onContextAvailable:Lzf/l;
+    iget-object p0, p0, Landroidx/activity/contextaware/ContextAwareKt$withContextAvailable$2$listener$1;->$onContextAvailable:LCf/l;
 
     :try_start_0
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_0
@@ -109,12 +109,12 @@
     :catchall_0
     move-exception p0
 
-    invoke-static {p0}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {p0}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object p0
 
     :goto_0
-    invoke-interface {v0, p0}, Lof/e;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {v0, p0}, Lrf/e;->resumeWith(Ljava/lang/Object;)V
 
     return-void
 .end method

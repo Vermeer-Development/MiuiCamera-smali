@@ -1,11 +1,45 @@
-.class public final LX5/a;
-.super LX5/o;
+.class public interface abstract LX5/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final K4()Landroid/util/Range;
-    .locals 2
+.method public abstract D2()V
+.end method
+
+.method public abstract F(I)V
+.end method
+
+.method public abstract K2()F
+.end method
+
+.method public abstract L1()F
+.end method
+
+.method public abstract M()F
+.end method
+
+.method public abstract M0()Z
+.end method
+
+.method public abstract N3(II)Landroid/util/Range;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(II)",
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public abstract O0()V
+.end method
+
+.method public abstract P2(Z)V
+.end method
+
+.method public abstract W()Landroid/util/Range;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -14,46 +48,37 @@
             ">;"
         }
     .end annotation
+.end method
 
-    iget-object p0, p0, LW5/g;->b:Ljava/lang/ref/WeakReference;
+.method public abstract g1()V
+.end method
 
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+.method public abstract initialize()V
+.end method
 
-    move-result-object p0
+.method public abstract l0(FI)Z
+.end method
 
-    check-cast p0, Lcom/android/camera/module/M;
+.method public abstract n0(I)B
+.end method
 
-    invoke-interface {p0}, Lcom/android/camera/module/M;->getCameraManager()Ls3/j;
+.method public abstract onScale(Lu5/c;)Z
+.end method
 
-    move-result-object p0
+.method public abstract q2(I)F
+.end method
 
-    invoke-interface {p0}, Ls3/j;->getCapabilities()LZ5/d;
+.method public abstract registerProtocol()V
+.end method
 
-    move-result-object p0
+.method public abstract setZoomRatio(F)V
+.end method
 
-    const/high16 v0, 0x41200000    # 10.0f
+.method public abstract unRegisterProtocol()V
+.end method
 
-    invoke-static {p0}, LZ5/e;->x(LZ5/d;)F
+.method public abstract x1(ZZLandroid/view/KeyEvent;Ljava/lang/String;FZ)V
+.end method
 
-    move-result p0
-
-    invoke-static {v0, p0}, Ljava/lang/Math;->min(FF)F
-
-    move-result p0
-
-    new-instance v0, Landroid/util/Range;
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v1
-
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p0
-
-    invoke-direct {v0, v1, p0}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
-
-    return-object v0
+.method public abstract z3(I)V
 .end method

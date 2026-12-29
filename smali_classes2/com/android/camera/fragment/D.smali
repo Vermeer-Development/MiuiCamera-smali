@@ -4,18 +4,14 @@
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic a:Lcom/android/camera/fragment/FragmentPanelBackground;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public constructor <init>(Lcom/android/camera/fragment/FragmentPanelBackground;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/fragment/D;->a:I
-
-    iput-object p1, p0, Lcom/android/camera/fragment/D;->b:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/android/camera/fragment/D;->a:Lcom/android/camera/fragment/FragmentPanelBackground;
 
     invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
@@ -24,89 +20,40 @@
 
 
 # virtual methods
-.method public onBegin(Ljava/lang/Object;)V
-    .locals 1
-
-    iget v0, p0, Lcom/android/camera/fragment/D;->a:I
-
-    packed-switch v0, :pswitch_data_0
+.method public final onBegin(Ljava/lang/Object;)V
+    .locals 0
 
     invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onBegin(Ljava/lang/Object;)V
 
-    return-void
-
-    :pswitch_0
-    invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onBegin(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/D;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/fragment/FragmentPanelBackground;
+    iget-object p0, p0, Lcom/android/camera/fragment/D;->a:Lcom/android/camera/fragment/FragmentPanelBackground;
 
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/FragmentPanelBackground;->e:Z
 
     return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method
 
-.method public onCancel(Ljava/lang/Object;)V
-    .locals 1
-
-    iget v0, p0, Lcom/android/camera/fragment/D;->a:I
-
-    packed-switch v0, :pswitch_data_0
+.method public final onCancel(Ljava/lang/Object;)V
+    .locals 0
 
     invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onCancel(Ljava/lang/Object;)V
 
-    return-void
-
-    :pswitch_0
-    invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onCancel(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/D;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/fragment/FragmentPanelBackground;
+    iget-object p0, p0, Lcom/android/camera/fragment/D;->a:Lcom/android/camera/fragment/FragmentPanelBackground;
 
     const/4 p1, 0x0
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/FragmentPanelBackground;->e:Z
 
     return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method
 
 .method public final onComplete(Ljava/lang/Object;)V
     .locals 1
 
-    iget v0, p0, Lcom/android/camera/fragment/D;->a:I
-
-    packed-switch v0, :pswitch_data_0
-
     invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onComplete(Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/D;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/fragment/mode/more/ModeAdapter;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    return-void
-
-    :pswitch_0
-    invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onComplete(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/D;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/fragment/FragmentPanelBackground;
+    iget-object p0, p0, Lcom/android/camera/fragment/D;->a:Lcom/android/camera/fragment/FragmentPanelBackground;
 
     iget-object p1, p0, Lcom/android/camera/fragment/FragmentPanelBackground;->a:Landroid/view/View;
 
@@ -119,9 +66,4 @@
     iput-boolean p1, p0, Lcom/android/camera/fragment/FragmentPanelBackground;->e:Z
 
     return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

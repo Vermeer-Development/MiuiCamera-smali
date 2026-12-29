@@ -7,16 +7,24 @@
 
 
 # instance fields
-.field public final synthetic a:J
+.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+.field public final synthetic b:Landroidx/recyclerview/widget/RecyclerView;
+
+.field public final synthetic c:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(J)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;Landroidx/recyclerview/widget/RecyclerView;Z)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-wide p1, p0, LH2/d;->a:J
+    iput-object p1, p0, LH2/d;->a:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+    iput-object p2, p0, LH2/d;->b:Landroidx/recyclerview/widget/RecyclerView;
+
+    iput-boolean p3, p0, LH2/d;->c:Z
 
     return-void
 .end method
@@ -24,23 +32,99 @@
 
 # virtual methods
 .method public final accept(Ljava/lang/Object;)V
-    .locals 8
+    .locals 6
 
-    move-object v0, p1
+    check-cast p1, LH2/h;
 
-    check-cast v0, LV3/a;
+    iget-object v0, p0, LH2/d;->a:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
 
-    const v2, 0x7f140f6f
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-wide v5, p0, LH2/d;->a:J
+    iget-boolean v1, p1, LH2/h;->b:Z
 
-    const/4 v1, 0x0
+    if-eqz v1, :cond_3
 
-    const-wide/16 v3, 0x0
+    iget-object v1, p0, LH2/d;->b:Landroidx/recyclerview/widget/RecyclerView;
 
-    const/4 v7, 0x0
+    if-eqz v1, :cond_3
 
-    invoke-interface/range {v0 .. v7}, LV3/a;->b7(ZIJJLjava/lang/String;)V
+    iget-object v2, v0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
+    if-eqz v2, :cond_3
+
+    iget-boolean p0, p0, LH2/d;->c:Z
+
+    if-eqz p0, :cond_0
+
+    const v3, 0x7f080dd0
+
+    goto :goto_0
+
+    :cond_0
+    const v3, 0x7f080dd1
+
+    :goto_0
+    invoke-static {v2, v3}, Ld3/c;->b(Landroid/content/Context;I)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    if-eqz p0, :cond_1
+
+    const p0, 0x7f060023
+
+    goto :goto_1
+
+    :cond_1
+    const p0, 0x7f060b11
+
+    :goto_1
+    if-eqz v2, :cond_2
+
+    iget-object v3, v0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+
+    invoke-virtual {v3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    const v4, 0x7f071663
+
+    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v3
+
+    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+
+    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    const v5, 0x7f071662
+
+    invoke-virtual {v4, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v4
+
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+
+    invoke-virtual {v5, p0}, Landroid/content/Context;->getColor(I)I
+
+    move-result p0
+
+    invoke-static {v2, v3, v4, p0}, Ld3/c;->a(Landroid/graphics/Bitmap;III)Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    iput-object p0, p1, LH2/h;->c:Landroid/graphics/Bitmap;
+
+    :cond_2
+    new-instance p0, LC/A1;
+
+    const/4 p1, 0x4
+
+    invoke-direct {p0, v0, p1}, LC/A1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    :cond_3
     return-void
 .end method

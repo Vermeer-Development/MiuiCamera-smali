@@ -57,11 +57,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LB3/d;
+    new-instance v0, LC/G;
 
-    const/16 v1, 0xa
+    const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LB3/d;-><init>(I)V
+    invoke-direct {v0, v1}, LC/G;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->NO_FRAMES_PREDICATE:Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;
 
@@ -270,7 +270,7 @@
 .end method
 
 .method private static decodeChapterFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;IIZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/ChapterFrame;
-    .locals 15
+    .locals 14
     .param p5    # Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -281,134 +281,125 @@
         }
     .end annotation
 
-    move-object v0, p0
-
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
+    move-result v0
+
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+
+    move-result-object v1
+
+    invoke-static {v1, v0}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->indexOfZeroByte([BI)I
+
     move-result v1
+
+    new-instance v3, Ljava/lang/String;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v2
 
-    invoke-static {v2, v1}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->indexOfZeroByte([BI)I
+    sub-int v4, v1, v0
 
-    move-result v2
+    const-string v5, "ISO-8859-1"
 
-    new-instance v4, Ljava/lang/String;
+    invoke-direct {v3, v2, v0, v4, v5}, Ljava/lang/String;-><init>([BIILjava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    add-int/lit8 v1, v1, 0x1
 
-    move-result-object v3
+    invoke-virtual {p0, v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
-    sub-int v5, v2, v1
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
 
-    const-string v6, "ISO-8859-1"
-
-    invoke-direct {v4, v3, v1, v5, v6}, Ljava/lang/String;-><init>([BIILjava/lang/String;)V
-
-    add-int/lit8 v2, v2, 0x1
-
-    invoke-virtual {p0, v2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    move-result v4
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
 
     move-result v5
 
-    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
-
-    move-result v6
-
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
 
-    move-result-wide v2
+    move-result-wide v1
 
-    const-wide v7, 0xffffffffL
+    const-wide v6, 0xffffffffL
 
-    cmp-long v9, v2, v7
+    cmp-long v8, v1, v6
 
-    const-wide/16 v10, -0x1
+    const-wide/16 v9, -0x1
 
-    if-nez v9, :cond_0
+    if-nez v8, :cond_0
 
-    move-wide v12, v10
+    move-wide v1, v9
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
+
+    move-result-wide v11
+
+    cmp-long v6, v11, v6
+
+    if-nez v6, :cond_1
+
+    move-wide v8, v9
 
     goto :goto_0
 
-    :cond_0
-    move-wide v12, v2
+    :cond_1
+    move-wide v8, v11
 
     :goto_0
-    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
+    new-instance v6, Ljava/util/ArrayList;
 
-    move-result-wide v2
+    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
 
-    cmp-long v7, v2, v7
+    add-int/2addr v0, p1
 
-    if-nez v7, :cond_1
+    :cond_2
+    :goto_1
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
-    move-wide v9, v10
+    move-result v7
+
+    if-ge v7, v0, :cond_3
+
+    move/from16 v7, p2
+
+    move/from16 v10, p3
+
+    move/from16 v11, p4
+
+    move-object/from16 v12, p5
+
+    invoke-static {v7, p0, v10, v11, v12}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeFrame(ILcom/google/android/exoplayer2/util/ParsableByteArray;ZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;
+
+    move-result-object v13
+
+    if-eqz v13, :cond_2
+
+    invoke-virtual {v6, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_1
 
-    :cond_1
-    move-wide v9, v2
-
-    :goto_1
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
-
-    add-int v1, v1, p1
-
-    :cond_2
-    :goto_2
-    invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
-
-    move-result v3
-
-    if-ge v3, v1, :cond_3
-
-    move/from16 v3, p2
-
-    move/from16 v7, p3
-
-    move/from16 v8, p4
-
-    move-object/from16 v11, p5
-
-    invoke-static {v3, p0, v7, v8, v11}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeFrame(ILcom/google/android/exoplayer2/util/ParsableByteArray;ZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;
-
-    move-result-object v14
-
-    if-eqz v14, :cond_2
-
-    invoke-virtual {v2, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
     :cond_3
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    new-array v0, v0, [Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;
+    new-array p0, p0, [Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;
 
-    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {v6, p0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p0
 
-    move-object v11, v0
+    move-object v10, p0
 
-    check-cast v11, [Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;
+    check-cast v10, [Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;
 
-    new-instance v0, Lcom/google/android/exoplayer2/metadata/id3/ChapterFrame;
+    move-wide v6, v1
 
-    move-object v3, v0
+    new-instance v2, Lcom/google/android/exoplayer2/metadata/id3/ChapterFrame;
 
-    move-wide v7, v12
+    invoke-direct/range {v2 .. v10}, Lcom/google/android/exoplayer2/metadata/id3/ChapterFrame;-><init>(Ljava/lang/String;IIJJ[Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;)V
 
-    invoke-direct/range {v3 .. v11}, Lcom/google/android/exoplayer2/metadata/id3/ChapterFrame;-><init>(Ljava/lang/String;IIJJ[Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;)V
-
-    return-object v0
+    return-object v2
 .end method
 
 .method private static decodeChapterTOCFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;IIZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/ChapterTocFrame;
@@ -425,11 +416,11 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v2
 
@@ -439,7 +430,7 @@
 
     new-instance v3, Ljava/lang/String;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v4
 
@@ -455,7 +446,7 @@
 
     invoke-virtual {v0, v2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
     move-result v2
 
@@ -485,7 +476,7 @@
     move v2, v7
 
     :goto_1
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
     move-result v8
 
@@ -496,11 +487,11 @@
     :goto_2
     if-ge v10, v8, :cond_2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
     move-result v11
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v12
 
@@ -510,7 +501,7 @@
 
     new-instance v13, Ljava/lang/String;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v14
 
@@ -537,7 +528,7 @@
 
     :cond_3
     :goto_3
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
     move-result v6
 
@@ -572,21 +563,23 @@
 
     new-instance v1, Lcom/google/android/exoplayer2/metadata/id3/ChapterTocFrame;
 
+    move-object/from16 p5, v0
+
     move-object/from16 p0, v1
+
+    move/from16 p3, v2
 
     move-object/from16 p1, v3
 
     move/from16 p2, v5
 
-    move/from16 p3, v2
-
     move-object/from16 p4, v9
-
-    move-object/from16 p5, v0
 
     invoke-direct/range {p0 .. p5}, Lcom/google/android/exoplayer2/metadata/id3/ChapterTocFrame;-><init>(Ljava/lang/String;ZZ[Ljava/lang/String;[Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;)V
 
-    return-object v1
+    move-object/from16 v0, p0
+
+    return-object v0
 .end method
 
 .method private static decodeCommentFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/CommentFrame;
@@ -665,7 +658,7 @@
 .end method
 
 .method private static decodeFrame(ILcom/google/android/exoplayer2/util/ParsableByteArray;ZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/Id3Frame;
-    .locals 20
+    .locals 19
     .param p4    # Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -673,67 +666,69 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    move/from16 v0, p0
+    move/from16 v3, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v6, p1
 
-    const-string v8, "Failed to decode frame: id="
+    const-string v7, "Failed to decode frame: id="
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
-    move-result v9
+    move-result v2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
-    move-result v10
+    move-result v0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
-    move-result v11
+    move-result v4
 
-    const/4 v13, 0x3
+    const/4 v8, 0x0
 
-    if-lt v0, v13, :cond_0
+    const/4 v9, 0x3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    if-lt v3, v9, :cond_0
+
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
     move-result v1
 
-    move v14, v1
+    move v5, v1
 
     goto :goto_0
 
     :cond_0
-    const/4 v14, 0x0
+    move v5, v8
 
     :goto_0
-    const/4 v15, 0x4
+    const/4 v10, 0x4
 
-    if-ne v0, v15, :cond_2
+    if-ne v3, v10, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedIntToInt()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedIntToInt()I
 
     move-result v1
 
     if-nez p2, :cond_1
 
-    and-int/lit16 v2, v1, 0xff
+    and-int/lit16 v11, v1, 0xff
 
-    shr-int/lit8 v3, v1, 0x8
+    shr-int/lit8 v12, v1, 0x8
 
-    and-int/lit16 v3, v3, 0xff
+    and-int/lit16 v12, v12, 0xff
 
-    shl-int/lit8 v3, v3, 0x7
+    shl-int/lit8 v12, v12, 0x7
 
-    or-int/2addr v2, v3
+    or-int/2addr v11, v12
 
-    shr-int/lit8 v3, v1, 0x10
+    shr-int/lit8 v12, v1, 0x10
 
-    and-int/lit16 v3, v3, 0xff
+    and-int/lit16 v12, v12, 0xff
 
-    shl-int/lit8 v3, v3, 0xe
+    shl-int/lit8 v12, v12, 0xe
 
-    or-int/2addr v2, v3
+    or-int/2addr v11, v12
 
     shr-int/lit8 v1, v1, 0x18
 
@@ -741,624 +736,707 @@
 
     shl-int/lit8 v1, v1, 0x15
 
-    or-int/2addr v1, v2
+    or-int/2addr v1, v11
 
     :cond_1
     :goto_1
-    move/from16 v16, v1
+    move v11, v1
 
     goto :goto_2
 
     :cond_2
-    if-ne v0, v13, :cond_3
+    if-ne v3, v9, :cond_3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedIntToInt()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedIntToInt()I
 
     move-result v1
 
     goto :goto_1
 
     :cond_3
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
 
     move-result v1
 
     goto :goto_1
 
     :goto_2
-    if-lt v0, v13, :cond_4
+    if-lt v3, v9, :cond_4
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
     move-result v1
 
-    move v6, v1
+    move v12, v1
 
     goto :goto_3
 
     :cond_4
-    const/4 v6, 0x0
+    move v12, v8
 
     :goto_3
-    const/16 v17, 0x0
+    const/4 v13, 0x0
 
-    if-nez v9, :cond_5
+    if-nez v2, :cond_5
 
-    if-nez v10, :cond_5
+    if-nez v0, :cond_5
+
+    if-nez v4, :cond_5
+
+    if-nez v5, :cond_5
 
     if-nez v11, :cond_5
 
-    if-nez v14, :cond_5
+    if-nez v12, :cond_5
 
-    if-nez v16, :cond_5
-
-    if-nez v6, :cond_5
-
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
 
     move-result v0
 
-    invoke-virtual {v7, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    invoke-virtual {v6, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
-    return-object v17
+    return-object v13
 
     :cond_5
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
     move-result v1
 
-    add-int v5, v1, v16
+    add-int v14, v1, v11
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
 
     move-result v1
 
-    const-string v4, "Id3Decoder"
+    const-string v15, "Id3Decoder"
 
-    if-le v5, v1, :cond_6
+    if-le v14, v1, :cond_6
 
     const-string v0, "Frame size exceeds remaining tag data"
 
-    invoke-static {v4, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v15, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
 
     move-result v0
 
-    invoke-virtual {v7, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    invoke-virtual {v6, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
-    return-object v17
+    return-object v13
 
     :cond_6
     if-eqz p4, :cond_7
 
-    move-object/from16 v1, p4
+    move v1, v3
 
-    move/from16 v2, p0
+    move v3, v0
 
-    move v3, v9
+    move-object/from16 v0, p4
 
-    move-object v12, v4
+    invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;->evaluate(IIIII)Z
 
-    move v4, v10
+    move-result v16
 
-    move v15, v5
-
-    move v5, v11
-
-    move/from16 v19, v6
-
-    move v6, v14
-
-    invoke-interface/range {v1 .. v6}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;->evaluate(IIIII)Z
-
-    move-result v1
-
-    if-nez v1, :cond_8
-
-    invoke-virtual {v7, v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
-
-    return-object v17
-
-    :cond_7
-    move-object v12, v4
-
-    move v15, v5
-
-    move/from16 v19, v6
-
-    :cond_8
-    const/4 v1, 0x1
-
-    if-ne v0, v13, :cond_c
-
-    move/from16 v2, v19
-
-    and-int/lit16 v3, v2, 0x80
-
-    if-eqz v3, :cond_9
+    move v0, v3
 
     move v3, v1
+
+    move v1, v0
+
+    move v0, v2
+
+    move v2, v4
+
+    move v4, v5
+
+    if-nez v16, :cond_8
+
+    invoke-virtual {v6, v14}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+
+    return-object v13
+
+    :cond_7
+    move v1, v0
+
+    move v0, v2
+
+    move v2, v4
+
+    move v4, v5
+
+    :cond_8
+    const/4 v5, 0x1
+
+    if-ne v3, v9, :cond_c
+
+    and-int/lit16 v9, v12, 0x80
+
+    if-eqz v9, :cond_9
+
+    move v9, v5
 
     goto :goto_4
 
     :cond_9
-    const/4 v3, 0x0
+    move v9, v8
 
     :goto_4
-    and-int/lit8 v4, v2, 0x40
+    and-int/lit8 v16, v12, 0x40
 
-    if-eqz v4, :cond_a
+    if-eqz v16, :cond_a
 
-    move v4, v1
+    move/from16 v16, v5
 
     goto :goto_5
 
     :cond_a
-    const/4 v4, 0x0
+    move/from16 v16, v8
 
     :goto_5
-    and-int/lit8 v2, v2, 0x20
+    and-int/lit8 v12, v12, 0x20
 
-    if-eqz v2, :cond_b
+    if-eqz v12, :cond_b
 
-    move v2, v1
+    move v12, v5
 
     goto :goto_6
 
     :cond_b
-    const/4 v2, 0x0
+    move v12, v8
 
     :goto_6
-    move/from16 v18, v3
+    move/from16 v18, v8
 
-    const/4 v6, 0x0
+    move v8, v9
 
-    goto :goto_c
+    goto :goto_b
 
     :cond_c
-    move/from16 v2, v19
+    if-ne v3, v10, :cond_12
 
-    const/4 v3, 0x4
+    and-int/lit8 v9, v12, 0x40
 
-    if-ne v0, v3, :cond_12
+    if-eqz v9, :cond_d
 
-    and-int/lit8 v3, v2, 0x40
-
-    if-eqz v3, :cond_d
-
-    move v3, v1
+    move v9, v5
 
     goto :goto_7
 
     :cond_d
-    const/4 v3, 0x0
+    move v9, v8
 
     :goto_7
-    and-int/lit8 v4, v2, 0x8
+    and-int/lit8 v16, v12, 0x8
 
-    if-eqz v4, :cond_e
+    if-eqz v16, :cond_e
 
-    move v4, v1
+    move/from16 v16, v5
 
     goto :goto_8
 
     :cond_e
-    const/4 v4, 0x0
+    move/from16 v16, v8
 
     :goto_8
-    and-int/lit8 v5, v2, 0x4
+    and-int/lit8 v17, v12, 0x4
 
-    if-eqz v5, :cond_f
+    if-eqz v17, :cond_f
 
-    move v5, v1
+    move/from16 v17, v5
 
     goto :goto_9
 
     :cond_f
-    const/4 v5, 0x0
+    move/from16 v17, v8
 
     :goto_9
-    and-int/lit8 v6, v2, 0x2
+    and-int/lit8 v18, v12, 0x2
 
-    if-eqz v6, :cond_10
+    if-eqz v18, :cond_10
 
-    move v6, v1
+    move/from16 v18, v5
 
     goto :goto_a
 
     :cond_10
-    const/4 v6, 0x0
+    move/from16 v18, v8
 
     :goto_a
-    and-int/2addr v2, v1
+    and-int/2addr v12, v5
 
-    if-eqz v2, :cond_11
+    if-eqz v12, :cond_11
 
-    move/from16 v18, v1
+    move v8, v5
+
+    :cond_11
+    move v12, v9
+
+    move v9, v8
+
+    move/from16 v8, v16
+
+    move/from16 v16, v17
 
     goto :goto_b
 
-    :cond_11
-    const/16 v18, 0x0
+    :cond_12
+    move v9, v8
+
+    move v12, v9
+
+    move/from16 v16, v12
+
+    move/from16 v18, v16
 
     :goto_b
-    move v2, v3
+    if-nez v8, :cond_13
 
-    move/from16 v3, v18
-
-    move/from16 v18, v4
-
-    move v4, v5
-
-    goto :goto_c
-
-    :cond_12
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    const/4 v6, 0x0
-
-    const/16 v18, 0x0
-
-    :goto_c
-    if-nez v18, :cond_28
-
-    if-eqz v4, :cond_13
-
-    goto/16 :goto_10
+    if-eqz v16, :cond_14
 
     :cond_13
-    if-eqz v2, :cond_14
+    move-object v1, v6
 
-    add-int/lit8 v16, v16, -0x1
+    move-object/from16 v16, v13
 
-    invoke-virtual {v7, v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
+    goto/16 :goto_12
 
     :cond_14
-    if-eqz v3, :cond_15
+    if-eqz v12, :cond_15
 
-    add-int/lit8 v16, v16, -0x4
+    add-int/lit8 v11, v11, -0x1
 
-    const/4 v1, 0x4
-
-    invoke-virtual {v7, v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
+    invoke-virtual {v6, v5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
 
     :cond_15
-    move/from16 v1, v16
+    if-eqz v9, :cond_16
 
-    if-eqz v6, :cond_16
+    add-int/lit8 v11, v11, -0x4
 
-    invoke-static {v7, v1}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->removeUnsynchronization(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)I
-
-    move-result v1
+    invoke-virtual {v6, v10}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
 
     :cond_16
-    move v13, v1
+    if-eqz v18, :cond_17
 
-    const/4 v1, 0x2
+    invoke-static {v6, v11}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->removeUnsynchronization(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)I
 
-    const/16 v2, 0x54
-
-    const/16 v3, 0x58
-
-    if-ne v9, v2, :cond_18
-
-    if-ne v10, v3, :cond_18
-
-    if-ne v11, v3, :cond_18
-
-    if-eq v0, v1, :cond_17
-
-    if-ne v14, v3, :cond_18
+    move-result v11
 
     :cond_17
+    const/4 v5, 0x2
+
+    const/16 v8, 0x54
+
+    const/16 v9, 0x58
+
+    if-ne v0, v8, :cond_19
+
+    if-ne v1, v9, :cond_19
+
+    if-ne v2, v9, :cond_19
+
+    if-eq v3, v5, :cond_18
+
+    if-ne v4, v9, :cond_19
+
+    :cond_18
     :try_start_0
-    invoke-static {v7, v13}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeTxxxFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/TextInformationFrame;
+    invoke-static {v6, v11}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeTxxxFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/TextInformationFrame;
 
-    move-result-object v1
+    move-result-object v5
 
-    goto/16 :goto_e
+    :goto_c
+    move v10, v11
+
+    move v11, v2
+
+    move v2, v10
+
+    move v10, v1
+
+    move v12, v4
+
+    move-object v1, v6
+
+    move-object/from16 v16, v13
+
+    goto/16 :goto_f
 
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_f
+    move-object v1, v6
 
-    :cond_18
-    if-ne v9, v2, :cond_19
+    goto/16 :goto_11
 
-    invoke-static {v0, v9, v10, v11, v14}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
+    :catch_0
+    move-object v1, v6
 
-    move-result-object v1
+    move-object/from16 v16, v13
 
-    invoke-static {v7, v13, v1}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeTextInformationFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;ILjava/lang/String;)Lcom/google/android/exoplayer2/metadata/id3/TextInformationFrame;
-
-    move-result-object v1
-
-    goto/16 :goto_e
+    goto/16 :goto_10
 
     :cond_19
-    const/16 v4, 0x57
+    if-ne v0, v8, :cond_1a
 
-    if-ne v9, v4, :cond_1b
+    invoke-static {v3, v0, v1, v2, v4}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
 
-    if-ne v10, v3, :cond_1b
+    move-result-object v5
 
-    if-ne v11, v3, :cond_1b
+    invoke-static {v6, v11, v5}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeTextInformationFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;ILjava/lang/String;)Lcom/google/android/exoplayer2/metadata/id3/TextInformationFrame;
 
-    if-eq v0, v1, :cond_1a
+    move-result-object v5
 
-    if-ne v14, v3, :cond_1b
+    goto :goto_c
 
     :cond_1a
-    invoke-static {v7, v13}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeWxxxFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/UrlLinkFrame;
+    const/16 v10, 0x57
 
-    move-result-object v1
+    if-ne v0, v10, :cond_1c
 
-    goto/16 :goto_e
+    if-ne v1, v9, :cond_1c
+
+    if-ne v2, v9, :cond_1c
+
+    if-eq v3, v5, :cond_1b
+
+    if-ne v4, v9, :cond_1c
 
     :cond_1b
-    if-ne v9, v4, :cond_1c
+    invoke-static {v6, v11}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeWxxxFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/UrlLinkFrame;
 
-    invoke-static {v0, v9, v10, v11, v14}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
+    move-result-object v5
 
-    move-result-object v1
-
-    invoke-static {v7, v13, v1}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeUrlLinkFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;ILjava/lang/String;)Lcom/google/android/exoplayer2/metadata/id3/UrlLinkFrame;
-
-    move-result-object v1
-
-    goto/16 :goto_e
+    goto :goto_c
 
     :cond_1c
-    const/16 v3, 0x49
+    if-ne v0, v10, :cond_1d
 
-    const/16 v4, 0x50
+    invoke-static {v3, v0, v1, v2, v4}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
 
-    if-ne v9, v4, :cond_1d
+    move-result-object v5
 
-    const/16 v5, 0x52
+    invoke-static {v6, v11, v5}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeUrlLinkFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;ILjava/lang/String;)Lcom/google/android/exoplayer2/metadata/id3/UrlLinkFrame;
 
-    if-ne v10, v5, :cond_1d
+    move-result-object v5
 
-    if-ne v11, v3, :cond_1d
-
-    const/16 v5, 0x56
-
-    if-ne v14, v5, :cond_1d
-
-    invoke-static {v7, v13}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodePrivFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/PrivFrame;
-
-    move-result-object v1
-
-    goto/16 :goto_e
+    goto :goto_c
 
     :cond_1d
-    const/16 v5, 0x47
+    const/16 v9, 0x49
 
-    const/16 v6, 0x4f
+    const/16 v10, 0x50
 
-    if-ne v9, v5, :cond_1f
+    if-ne v0, v10, :cond_1e
 
-    const/16 v5, 0x45
+    const/16 v12, 0x52
 
-    if-ne v10, v5, :cond_1f
+    if-ne v1, v12, :cond_1e
 
-    if-ne v11, v6, :cond_1f
+    if-ne v2, v9, :cond_1e
 
-    const/16 v5, 0x42
+    const/16 v12, 0x56
 
-    if-eq v14, v5, :cond_1e
+    if-ne v4, v12, :cond_1e
 
-    if-ne v0, v1, :cond_1f
+    invoke-static {v6, v11}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodePrivFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/PrivFrame;
 
-    :cond_1e
-    invoke-static {v7, v13}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeGeobFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/GeobFrame;
-
-    move-result-object v1
-
-    goto/16 :goto_e
-
-    :cond_1f
-    const/16 v5, 0x41
-
-    const/16 v2, 0x43
-
-    if-ne v0, v1, :cond_20
-
-    if-ne v9, v4, :cond_21
-
-    if-ne v10, v3, :cond_21
-
-    if-ne v11, v2, :cond_21
-
-    goto :goto_d
-
-    :cond_20
-    if-ne v9, v5, :cond_21
-
-    if-ne v10, v4, :cond_21
-
-    if-ne v11, v3, :cond_21
-
-    if-ne v14, v2, :cond_21
-
-    :goto_d
-    invoke-static {v7, v13, v0}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeApicFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;II)Lcom/google/android/exoplayer2/metadata/id3/ApicFrame;
-
-    move-result-object v1
-
-    goto/16 :goto_e
-
-    :cond_21
-    const/16 v3, 0x4d
-
-    if-ne v9, v2, :cond_23
-
-    if-ne v10, v6, :cond_23
-
-    if-ne v11, v3, :cond_23
-
-    if-eq v14, v3, :cond_22
-
-    if-ne v0, v1, :cond_23
-
-    :cond_22
-    invoke-static {v7, v13}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeCommentFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/CommentFrame;
-
-    move-result-object v1
-
-    goto :goto_e
-
-    :cond_23
-    if-ne v9, v2, :cond_24
-
-    const/16 v1, 0x48
-
-    if-ne v10, v1, :cond_24
-
-    if-ne v11, v5, :cond_24
-
-    if-ne v14, v4, :cond_24
-
-    move-object/from16 v1, p1
-
-    move v2, v13
-
-    move/from16 v3, p0
-
-    move/from16 v4, p2
-
-    move/from16 v5, p3
-
-    move-object/from16 v6, p4
-
-    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeChapterFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;IIZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/ChapterFrame;
-
-    move-result-object v1
-
-    goto :goto_e
-
-    :cond_24
-    if-ne v9, v2, :cond_25
-
-    const/16 v1, 0x54
-
-    if-ne v10, v1, :cond_25
-
-    if-ne v11, v6, :cond_25
-
-    if-ne v14, v2, :cond_25
-
-    move-object/from16 v1, p1
-
-    move v2, v13
-
-    move/from16 v3, p0
-
-    move/from16 v4, p2
-
-    move/from16 v5, p3
-
-    move-object/from16 v6, p4
-
-    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeChapterTOCFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;IIZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/ChapterTocFrame;
-
-    move-result-object v1
-
-    goto :goto_e
-
-    :cond_25
-    if-ne v9, v3, :cond_26
-
-    const/16 v1, 0x4c
-
-    if-ne v10, v1, :cond_26
-
-    if-ne v11, v1, :cond_26
-
-    const/16 v1, 0x54
-
-    if-ne v14, v1, :cond_26
-
-    invoke-static {v7, v13}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeMlltFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/MlltFrame;
-
-    move-result-object v1
-
-    goto :goto_e
-
-    :cond_26
-    invoke-static {v0, v9, v10, v11, v14}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v7, v13, v1}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeBinaryFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;ILjava/lang/String;)Lcom/google/android/exoplayer2/metadata/id3/BinaryFrame;
-
-    move-result-object v1
-
-    :goto_e
-    if-nez v1, :cond_27
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-static {v0, v9, v10, v11, v14}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v0, ", frameSize="
-
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v12, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    move-result-object v5
     :try_end_0
     .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :cond_27
-    invoke-virtual {v7, v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    goto :goto_c
 
-    return-object v1
+    :cond_1e
+    const/16 v12, 0x47
 
-    :catch_0
+    move-object/from16 v16, v13
+
+    const/16 v13, 0x4f
+
+    if-ne v0, v12, :cond_20
+
+    const/16 v12, 0x45
+
+    if-ne v1, v12, :cond_20
+
+    if-ne v2, v13, :cond_20
+
+    const/16 v12, 0x42
+
+    if-eq v4, v12, :cond_1f
+
+    if-ne v3, v5, :cond_20
+
+    :cond_1f
     :try_start_1
-    const-string v0, "Unsupported character encoding"
+    invoke-static {v6, v11}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeGeobFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/GeobFrame;
 
-    invoke-static {v12, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    move-result-object v5
+
+    :goto_d
+    move v10, v11
+
+    move v11, v2
+
+    move v2, v10
+
+    move v10, v1
+
+    move v12, v4
+
+    move-object v1, v6
+
+    goto/16 :goto_f
+
+    :catch_1
+    move-object v1, v6
+
+    goto/16 :goto_10
+
+    :cond_20
+    const/16 v12, 0x41
+
+    const/16 v8, 0x43
+
+    if-ne v3, v5, :cond_21
+
+    if-ne v0, v10, :cond_22
+
+    if-ne v1, v9, :cond_22
+
+    if-ne v2, v8, :cond_22
+
+    goto :goto_e
+
+    :cond_21
+    if-ne v0, v12, :cond_22
+
+    if-ne v1, v10, :cond_22
+
+    if-ne v2, v9, :cond_22
+
+    if-ne v4, v8, :cond_22
+
+    :goto_e
+    invoke-static {v6, v11, v3}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeApicFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;II)Lcom/google/android/exoplayer2/metadata/id3/ApicFrame;
+
+    move-result-object v5
+
+    goto :goto_d
+
+    :cond_22
+    const/16 v9, 0x4d
+
+    if-ne v0, v8, :cond_24
+
+    if-ne v1, v13, :cond_24
+
+    if-ne v2, v9, :cond_24
+
+    if-eq v4, v9, :cond_23
+
+    if-ne v3, v5, :cond_24
+
+    :cond_23
+    invoke-static {v6, v11}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeCommentFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/CommentFrame;
+
+    move-result-object v5
     :try_end_1
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_1 .. :try_end_1} :catch_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v7, v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    goto :goto_d
 
-    return-object v17
+    :cond_24
+    if-ne v0, v8, :cond_25
+
+    const/16 v5, 0x48
+
+    if-ne v1, v5, :cond_25
+
+    if-ne v2, v12, :cond_25
+
+    if-ne v4, v10, :cond_25
+
+    move v5, v11
+
+    move v11, v2
+
+    move v2, v5
+
+    move/from16 v5, p3
+
+    move v10, v1
+
+    move v12, v4
+
+    move-object v1, v6
+
+    move/from16 v4, p2
+
+    move-object/from16 v6, p4
+
+    :try_start_2
+    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeChapterFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;IIZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/ChapterFrame;
+
+    move-result-object v5
+    :try_end_2
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_2 .. :try_end_2} :catch_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    move/from16 v3, p0
+
+    move-object/from16 v1, p1
+
+    goto :goto_f
+
+    :catchall_1
+    move-exception v0
+
+    move-object/from16 v1, p1
+
+    goto/16 :goto_11
+
+    :catch_2
+    move-object/from16 v1, p1
+
+    goto/16 :goto_10
+
+    :cond_25
+    move v10, v11
+
+    move v11, v2
+
+    move v2, v10
+
+    move v10, v1
+
+    move v12, v4
+
+    if-ne v0, v8, :cond_26
+
+    const/16 v1, 0x54
+
+    if-ne v10, v1, :cond_26
+
+    if-ne v11, v13, :cond_26
+
+    if-ne v12, v8, :cond_26
+
+    move/from16 v3, p0
+
+    move-object/from16 v1, p1
+
+    move/from16 v4, p2
+
+    move/from16 v5, p3
+
+    move-object/from16 v6, p4
+
+    :try_start_3
+    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeChapterTOCFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;IIZILcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;)Lcom/google/android/exoplayer2/metadata/id3/ChapterTocFrame;
+
+    move-result-object v5
+
+    goto :goto_f
+
+    :catchall_2
+    move-exception v0
+
+    goto :goto_11
+
+    :cond_26
+    move/from16 v3, p0
+
+    move-object/from16 v1, p1
+
+    if-ne v0, v9, :cond_27
+
+    const/16 v4, 0x4c
+
+    if-ne v10, v4, :cond_27
+
+    if-ne v11, v4, :cond_27
+
+    const/16 v4, 0x54
+
+    if-ne v12, v4, :cond_27
+
+    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeMlltFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/MlltFrame;
+
+    move-result-object v5
+
+    goto :goto_f
+
+    :cond_27
+    invoke-static {v3, v0, v10, v11, v12}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v1, v2, v4}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->decodeBinaryFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;ILjava/lang/String;)Lcom/google/android/exoplayer2/metadata/id3/BinaryFrame;
+
+    move-result-object v5
 
     :goto_f
-    invoke-virtual {v7, v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    if-nez v5, :cond_28
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v3, v0, v10, v11, v12}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;->getFrameId(IIIII)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", frameSize="
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v15, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_3
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_3 .. :try_end_3} :catch_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
+
+    :cond_28
+    invoke-virtual {v1, v14}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+
+    return-object v5
+
+    :catch_3
+    :goto_10
+    :try_start_4
+    const-string v0, "Unsupported character encoding"
+
+    invoke-static {v15, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
+
+    invoke-virtual {v1, v14}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+
+    return-object v16
+
+    :goto_11
+    invoke-virtual {v1, v14}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
     throw v0
 
-    :cond_28
-    :goto_10
+    :goto_12
     const-string v0, "Skipping unsupported compressed or encrypted frame"
 
-    invoke-static {v12, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v15, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v7, v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    invoke-virtual {v1, v14}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
-    return-object v17
+    return-object v16
 .end method
 
 .method private static decodeGeobFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/GeobFrame;
@@ -1593,7 +1671,7 @@
     :cond_7
     const-string p0, "Skipped ID3 tag with unsupported majorVersion="
 
-    invoke-static {v0, p0, v3}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v3}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     return-object v2
 .end method
@@ -1635,43 +1713,41 @@
 
     div-int/2addr p1, p0
 
-    new-array p0, p1, [I
+    move p0, v4
 
-    new-array v6, p1, [I
+    new-array v4, p1, [I
+
+    move-object v6, v5
+
+    new-array v5, p1, [I
 
     const/4 v7, 0x0
 
     :goto_0
     if-ge v7, p1, :cond_0
 
-    invoke-virtual {v5, v0}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->readBits(I)I
+    invoke-virtual {v6, v0}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->readBits(I)I
 
     move-result v8
 
-    invoke-virtual {v5, v4}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->readBits(I)I
+    invoke-virtual {v6, p0}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->readBits(I)I
 
     move-result v9
 
-    aput v8, p0, v7
+    aput v8, v4, v7
 
-    aput v9, v6, v7
+    aput v9, v5, v7
 
     add-int/lit8 v7, v7, 0x1
 
     goto :goto_0
 
     :cond_0
-    new-instance p1, Lcom/google/android/exoplayer2/metadata/id3/MlltFrame;
-
-    move-object v0, p1
-
-    move-object v4, p0
-
-    move-object v5, v6
+    new-instance v0, Lcom/google/android/exoplayer2/metadata/id3/MlltFrame;
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/metadata/id3/MlltFrame;-><init>(III[I[I)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static decodePrivFrame(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)Lcom/google/android/exoplayer2/metadata/id3/PrivFrame;
@@ -1977,13 +2053,12 @@
     :cond_0
     const/4 p0, 0x2
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2053,7 +2128,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
@@ -2084,7 +2159,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2237,13 +2311,13 @@
 
     move/from16 v0, p1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
     move-result v2
 
     :goto_0
     :try_start_0
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
     move-result v3
 
@@ -2259,15 +2333,15 @@
 
     if-lt v0, v3, :cond_0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
 
     move-result v7
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
 
     move-result-wide v8
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
     move-result v10
 
@@ -2279,11 +2353,11 @@
     goto/16 :goto_5
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
 
     move-result v7
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
 
     move-result v8
     :try_end_0
@@ -2438,7 +2512,7 @@
 
     :cond_a
     :try_start_1
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
     move-result v3
     :try_end_1

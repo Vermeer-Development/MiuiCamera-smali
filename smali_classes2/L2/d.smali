@@ -3,345 +3,202 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements LCf/l;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
-
-.field public final synthetic b:Landroid/view/View;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;Landroid/view/View;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
+    iput p1, p0, LL2/d;->a:I
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LL2/d;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
-
-    iput-object p2, p0, LL2/d;->b:Landroid/view/View;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 8
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
-    iget-object p1, p0, LL2/d;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+    const-string v0, "it"
 
-    iget-object p2, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
+    iget p0, p0, LL2/d;->a:I
 
-    const/4 v0, 0x0
+    packed-switch p0, :pswitch_data_0
 
-    const-string/jumbo v1, "watermarkIconContainer"
+    check-cast p1, Ljb/b$a;
 
-    if-eqz p2, :cond_a
+    iget-object p0, p1, Ljb/b$a;->a:[F
 
-    iget-object p0, p0, LL2/d;->b:Landroid/view/View;
+    invoke-static {}, Lpb/a;->impl()Ljava/util/Optional;
 
-    invoke-virtual {p2, p0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    move-result-object v0
 
-    iget-object p2, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->h:Ljava/util/ArrayList;
+    new-instance v1, Ljb/a;
 
-    invoke-virtual {p2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    iget-object v2, p1, Ljb/b$a;->c:Landroid/util/Size;
 
-    move-result-object v2
+    iget-object p1, p1, Ljb/b$a;->b:Lxe/a$b;
 
     const/4 v3, 0x0
 
-    :goto_0
-    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+    invoke-direct {v1, v3, p0, p1, v2}, Ljb/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    move-result v4
+    new-instance p0, Lcom/android/camera2/compat/theme/custom/mm/top/e1;
 
-    if-eqz v4, :cond_1
+    const/16 p1, 0x8
 
-    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-direct {p0, v1, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/e1;-><init>(Ljava/lang/Object;I)V
 
-    move-result-object v4
+    invoke-virtual {v0, p0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    check-cast v4, Ljava/lang/Number;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
-    invoke-virtual {v4}, Ljava/lang/Number;->intValue()I
+    return-object p0
 
-    move-result v4
+    :pswitch_0
+    check-cast p1, Landroidx/datastore/core/CorruptionException;
 
-    invoke-virtual {p0}, Landroid/view/View;->getId()I
+    invoke-static {p1}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->c(Landroidx/datastore/core/CorruptionException;)Lcom/google/firebase/sessions/settings/SessionConfigs;
 
-    move-result v5
+    move-result-object p0
 
-    if-ne v4, v5, :cond_0
+    return-object p0
 
-    goto :goto_1
+    :pswitch_1
+    check-cast p1, LX3/B;
 
-    :cond_0
-    add-int/lit8 v3, v3, 0x1
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->v(LX3/B;)Lnf/x;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    check-cast p1, LX3/m1;
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->e(LX3/m1;)Lnf/x;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_3
+    check-cast p1, LX3/h1;
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->H2(LX3/h1;)Lnf/x;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_4
+    check-cast p1, LX3/B;
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->J5(LX3/B;)Lnf/x;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_5
+    check-cast p1, LX3/m1;
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p0, 0x6
+
+    invoke-interface {p1, p0}, LX3/m1;->B0(I)V
+
+    sget-object p0, Lnf/x;->a:Lnf/x;
+
+    return-object p0
+
+    :pswitch_6
+    check-cast p1, LX3/m1;
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p0, 0x1
+
+    invoke-interface {p1, p0}, LX3/m1;->B0(I)V
+
+    sget-object p0, Lnf/x;->a:Lnf/x;
+
+    return-object p0
+
+    :pswitch_7
+    check-cast p1, Ljava/lang/String;
+
+    const-string p0, "key"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p0
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->N4()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "null"
 
     goto :goto_0
 
-    :cond_1
-    const/4 v3, -0x1
+    :cond_0
+    const-string/jumbo v0, "unknown"
 
-    :goto_1
-    iput v3, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->g:I
-
-    invoke-virtual {p0}, Landroid/view/View;->getId()I
-
-    move-result v2
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
-
-    invoke-virtual {p0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    :goto_0
+    invoke-virtual {p0, p1, v0}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    instance-of v2, p0, Ljava/lang/String;
+    return-object p0
 
-    if-eqz v2, :cond_2
+    :pswitch_8
+    check-cast p1, Ljava/lang/String;
 
-    check-cast p0, Ljava/lang/String;
+    sget p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomTextActivity;->u:I
 
-    goto :goto_2
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :cond_2
-    move-object p0, v0
-
-    :goto_2
-    const/4 v2, 0x1
-
-    if-eqz p0, :cond_6
-
-    new-instance v3, Ljava/io/File;
-
-    invoke-direct {v3, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3}, Ljava/io/File;->exists()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_6
-
-    invoke-virtual {v3}, Ljava/io/File;->delete()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_6
-
-    iget p0, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->g:I
-
-    if-nez p0, :cond_4
-
-    iget-object p0, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
-
-    if-eqz p0, :cond_3
-
-    const v3, 0x7f0b0a62
-
-    invoke-virtual {p0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-static {p1}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object p0
 
-    check-cast p0, Lmiuix/visual/check/VisualCheckBox;
-
-    invoke-virtual {p0, v2}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
-
-    goto :goto_3
-
-    :cond_3
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_4
-    sub-int/2addr p0, v2
-
-    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    check-cast p0, Ljava/lang/Number;
-
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
-
-    move-result p0
-
-    iget-object v3, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
-
-    if-eqz v3, :cond_5
-
-    invoke-virtual {v3, p0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object p0
-
-    check-cast p0, Lmiuix/visual/check/VisualCheckBox;
-
-    invoke-virtual {p0, v2}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
-
-    :goto_3
-    sget-object p0, Lx9/H;->a:Lx9/H;
-
-    invoke-virtual {p0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_6
-
-    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
-
-    move-result-object p0
-
-    iget-object p0, p0, LHc/a;->c:LKc/a;
-
-    if-eqz p0, :cond_6
-
-    invoke-virtual {p0}, LKc/a;->a()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v3, "image_delete"
-
-    invoke-static {v3, p0}, LG4/a;->j(Ljava/lang/Object;Ljava/lang/String;)V
-
-    goto :goto_4
-
-    :cond_5
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_6
-    :goto_4
-    invoke-static {p2}, Llf/t;->s0(Ljava/lang/Iterable;)LPg/p;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, LPg/p;->iterator()Ljava/util/Iterator;
-
-    move-result-object p0
-
-    :goto_5
-    move-object p2, p0
-
-    check-cast p2, Llf/z;
-
-    iget-object v3, p2, Llf/z;->a:Ljava/util/Iterator;
-
-    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_9
-
-    invoke-virtual {p2}, Llf/z;->next()Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Llf/y;
-
-    iget-object v3, p2, Llf/y;->b:Ljava/lang/Object;
-
-    check-cast v3, Ljava/lang/Number;
-
-    invoke-virtual {v3}, Ljava/lang/Number;->intValue()I
-
-    move-result v3
-
-    iget-object v4, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
-
-    if-eqz v4, :cond_8
-
-    invoke-virtual {v4, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Lmiuix/visual/check/VisualCheckBox;
-
-    invoke-virtual {p1}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
-
-    move-result-object v5
-
-    iget p2, p2, Llf/y;->a:I
-
-    add-int/2addr p2, v2
-
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v6
-
-    filled-new-array {v6}, [Ljava/lang/Object;
-
-    move-result-object v6
-
-    const v7, 0x7f140f03
-
-    invoke-virtual {v5, v7, v6}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    iget-object v4, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
-
-    if-eqz v4, :cond_7
-
-    invoke-virtual {v4, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v3
-
-    check-cast v3, Lmiuix/visual/check/VisualCheckBox;
-
-    const v4, 0x7f0b0a38
-
-    invoke-virtual {v3, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/widget/ImageView;
-
-    invoke-virtual {p1}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
-
-    move-result-object v4
-
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    filled-new-array {p2}, [Ljava/lang/Object;
-
-    move-result-object p2
-
-    const v5, 0x7f140f02
-
-    invoke-virtual {v4, v5, p2}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-virtual {v3, p2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    goto :goto_5
-
-    :cond_7
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_8
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_9
-    return-void
-
-    :cond_a
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v0
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

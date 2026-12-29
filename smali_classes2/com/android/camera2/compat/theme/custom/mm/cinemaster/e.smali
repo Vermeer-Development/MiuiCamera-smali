@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/e;->a:Lcom/android/camera/data/data/c;
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra;->re(Lcom/android/camera/data/data/c;I)Z
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra;->ve(Lcom/android/camera/data/data/c;I)Z
 
     move-result p0
 

@@ -121,28 +121,28 @@
     return-void
 .end method
 
-.method public static synthetic a(LF1/c;Ljava/lang/Object;)V
+.method public static synthetic a(Lcom/android/camera2/compat/theme/common/e;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$7(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$7(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static synthetic b(LV3/B;Z)Lkf/A;
+.method public static synthetic b(LX3/B;Z)Lnf/x;
     .locals 0
 
-    invoke-static {p1, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$4(ZLV3/B;)Lkf/A;
+    invoke-static {p1, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$4(ZLX3/B;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic c(LKa/m;Ljava/lang/Object;)V
+.method public static synthetic c(LE3/b;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$3(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$3(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -155,18 +155,18 @@
     return-void
 .end method
 
-.method public static synthetic e(Lcom/android/camera2/compat/theme/common/b;Ljava/lang/Object;)V
+.method public static synthetic e(Lcom/android/camera2/compat/theme/common/a;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener$lambda$19$lambda$18(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener$lambda$19$lambda$18(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static synthetic f(LV3/B;)Lkf/A;
+.method public static synthetic f(LX3/B;)Lnf/x;
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$2(LV3/B;)Lkf/A;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$2(LX3/B;)Lnf/x;
 
     move-result-object p0
 
@@ -188,11 +188,11 @@
 
     move-result-object v0
 
-    instance-of v1, v0, Lp2/e;
+    instance-of v1, v0, Lr2/e;
 
     if-eqz v1, :cond_0
 
-    check-cast v0, Lp2/e;
+    check-cast v0, Lr2/e;
 
     goto :goto_0
 
@@ -202,10 +202,10 @@
     :goto_0
     if-nez v0, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
-    iget-boolean v1, v0, Lp2/a;->m:Z
+    iget-boolean v1, v0, Lr2/a;->m:Z
 
     xor-int/lit8 v2, v1, 0x1
 
@@ -224,68 +224,66 @@
     goto :goto_1
 
     :cond_2
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v6
 
-    new-instance v7, LF1/c;
+    new-instance v7, Lcom/android/camera2/compat/theme/common/e;
 
-    const/4 v8, 0x1
+    invoke-direct {v7, v2}, Lcom/android/camera2/compat/theme/common/e;-><init>(Z)V
 
-    invoke-direct {v7, v2, v8}, LF1/c;-><init>(ZI)V
+    new-instance v8, LC3/d2;
 
-    new-instance v8, LA3/u;
+    const/16 v9, 0xb
 
-    const/16 v9, 0x17
-
-    invoke-direct {v8, v7, v9}, LA3/u;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, v7, v9}, LC3/d2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v6, v8}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_1
 
     :cond_3
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v6
 
-    new-instance v7, LF1/a;
+    new-instance v7, LH1/d;
 
     const/4 v8, 0x1
 
-    invoke-direct {v7, v2, v8}, LF1/a;-><init>(ZI)V
+    invoke-direct {v7, v2, v8}, LH1/d;-><init>(ZI)V
 
-    new-instance v8, LA/P0;
+    new-instance v8, LH1/e;
 
-    const/16 v9, 0x11
+    const/16 v9, 0x8
 
-    invoke-direct {v8, v7, v9}, LA/P0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, v7, v9}, LH1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v6, v8}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_1
 
     :cond_4
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v6
 
-    new-instance v7, LKa/m;
+    new-instance v7, LE3/b;
 
-    const/4 v8, 0x4
+    const/4 v8, 0x2
 
-    invoke-direct {v7, v8}, LKa/m;-><init>(I)V
+    invoke-direct {v7, v8}, LE3/b;-><init>(I)V
 
-    new-instance v8, LA/b2;
+    new-instance v8, LC/l;
 
     const/16 v9, 0x11
 
-    invoke-direct {v8, v7, v9}, LA/b2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, v7, v9}, LC/l;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v6, v8}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :goto_1
-    iput-boolean v2, v0, Lp2/a;->m:Z
+    iput-boolean v2, v0, Lr2/a;->m:Z
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -306,7 +304,7 @@
     goto :goto_2
 
     :cond_5
-    const v6, 0x7f1409e6
+    const v6, 0x7f140ab4
 
     invoke-virtual {v2, v6}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -315,7 +313,7 @@
     goto :goto_2
 
     :cond_6
-    const v6, 0x7f140de1
+    const v6, 0x7f140ee9
 
     invoke-virtual {v2, v6}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -324,7 +322,7 @@
     goto :goto_2
 
     :cond_7
-    const v6, 0x7f140faf
+    const v6, 0x7f141127
 
     invoke-virtual {v2, v6}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -333,7 +331,7 @@
     :goto_2
     invoke-static {v6}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const v7, 0x7f141143
+    const v7, 0x7f1412d2
 
     filled-new-array {v6}, [Ljava/lang/Object;
 
@@ -347,7 +345,7 @@
 
     invoke-static {v7, v8}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const v9, 0x7f141142
+    const v9, 0x7f1412d1
 
     filled-new-array {v6}, [Ljava/lang/Object;
 
@@ -369,25 +367,25 @@
     :goto_3
     invoke-virtual {p1, v7}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    iput-object v7, v0, Lp2/a;->j:Ljava/lang/String;
+    iput-object v7, v0, Lr2/a;->j:Ljava/lang/String;
 
     move-object v1, p1
 
     check-cast v1, Landroid/widget/ImageView;
 
-    invoke-static {v1, v0}, Lcom/android/camera/features/mode/capture/w;->f(Landroid/widget/ImageView;Lp2/a;)V
+    invoke-static {v1, v0}, Lcom/android/camera/features/mode/capture/E;->f(Landroid/widget/ImageView;Lr2/a;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_9
 
-    new-instance v0, LV1/p;
+    new-instance v0, LB2/k;
 
-    const/4 v2, 0x1
+    const/16 v2, 0x19
 
-    invoke-direct {v0, p1, v2}, LV1/p;-><init>(Landroid/view/View;I)V
+    invoke-direct {v0, p1, v2}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v6, 0x190
 
@@ -400,47 +398,47 @@
 
     if-eq p0, v3, :cond_a
 
-    goto :goto_4
+    :goto_4
+    return-void
 
     :cond_a
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera2/compat/theme/common/e;
+    new-instance p1, LQ1/t;
 
-    const/4 v0, 0x0
+    const/4 v0, 0x1
 
-    invoke-direct {p1, v0}, Lcom/android/camera2/compat/theme/common/e;-><init>(I)V
+    invoke-direct {p1, v0}, LQ1/t;-><init>(I)V
 
-    new-instance v0, LA/A1;
+    new-instance v0, LC3/C;
 
-    const/16 v1, 0xf
+    const/16 v1, 0x15
 
-    invoke-direct {v0, p1, v1}, LA/A1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LC3/C;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_4
+    return-void
 
     :cond_b
     const/4 p0, 0x0
 
     invoke-virtual {v1, p0}, Landroid/view/View;->setEnabled(Z)V
 
-    :goto_4
     return-void
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$10(Lzf/l;Ljava/lang/Object;)V
+.method private static final getClickListener$lambda$11$lambda$10(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$2(LV3/B;)Lkf/A;
+.method private static final getClickListener$lambda$11$lambda$2(LX3/B;)Lnf/x;
     .locals 1
 
     const-string v0, "it"
@@ -449,22 +447,22 @@
 
     const/16 v0, 0xa7
 
-    invoke-interface {p0, v0}, LV3/B;->b4(I)V
+    invoke-interface {p0, v0}, LX3/B;->Z3(I)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$3(Lzf/l;Ljava/lang/Object;)V
+.method private static final getClickListener$lambda$11$lambda$3(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$4(ZLV3/B;)Lkf/A;
+.method private static final getClickListener$lambda$11$lambda$4(ZLX3/B;)Lnf/x;
     .locals 1
 
     const-string v0, "it"
@@ -478,27 +476,27 @@
     goto :goto_0
 
     :cond_0
-    const-string/jumbo p0, "simple"
+    const-string p0, "simple"
 
     :goto_0
     const/16 v0, 0xe8
 
-    invoke-interface {p1, v0, p0}, LV3/B;->d1(ILjava/lang/String;)V
+    invoke-interface {p1, v0, p0}, LX3/B;->e1(ILjava/lang/String;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$5(Lzf/l;Ljava/lang/Object;)V
+.method private static final getClickListener$lambda$11$lambda$5(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$6(ZLV3/B;)Lkf/A;
+.method private static final getClickListener$lambda$11$lambda$6(ZLX3/B;)Lnf/x;
     .locals 1
 
     const-string v0, "it"
@@ -517,17 +515,17 @@
     :goto_0
     const/16 v0, 0xfa
 
-    invoke-interface {p1, v0, p0}, LV3/B;->d1(ILjava/lang/String;)V
+    invoke-interface {p1, v0, p0}, LX3/B;->e1(ILjava/lang/String;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$7(Lzf/l;Ljava/lang/Object;)V
+.method private static final getClickListener$lambda$11$lambda$7(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -544,16 +542,16 @@
     return-void
 .end method
 
-.method private static final getClickListener$lambda$11$lambda$9(LV3/o;)Lkf/A;
+.method private static final getClickListener$lambda$11$lambda$9(LX3/o;)Lnf/x;
     .locals 1
 
     const-string v0, "it"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0}, LV3/o;->hidePopUpTip()V
+    invoke-interface {p0}, LX3/o;->hidePopUpTip()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -622,11 +620,11 @@
     :cond_4
     check-cast p3, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->s1()Z
+    invoke-virtual {v0}, LI7/c;->s1()Z
 
     move-result v0
 
@@ -662,7 +660,7 @@
     return-void
 .end method
 
-.method private static final getSdsrClickListener$lambda$19(Lb0/a0;ILandroid/view/View;Landroid/view/View;)V
+.method private static final getSdsrClickListener$lambda$19(Ld0/Y;ILandroid/view/View;Landroid/view/View;)V
     .locals 7
 
     const/4 p3, 0x0
@@ -681,7 +679,7 @@
     :goto_0
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0, p1}, Lb0/a0;->h(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p0, p1}, Ld0/Y;->h(I)Lcom/android/camera/data/data/d;
 
     move-result-object v1
 
@@ -724,7 +722,7 @@
     :goto_3
     if-eqz p0, :cond_5
 
-    invoke-virtual {p0, p1}, Lb0/a0;->isSwitchOn(I)Z
+    invoke-virtual {p0, p1}, Ld0/Y;->isSwitchOn(I)Z
 
     move-result p0
 
@@ -749,7 +747,7 @@
     goto/16 :goto_7
 
     :cond_6
-    check-cast v3, Lp2/a;
+    check-cast v3, Lr2/a;
 
     sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
@@ -757,7 +755,7 @@
 
     move-result v5
 
-    invoke-virtual {v3, v5}, Lp2/a;->b(Z)V
+    invoke-virtual {v3, v5}, Lr2/a;->b(Z)V
 
     invoke-static {p0, v4}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -816,36 +814,36 @@
     invoke-virtual {v2, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_b
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_c
 
-    new-instance v0, Lcom/android/camera2/compat/theme/common/a;
+    new-instance v0, LX1/r;
 
-    const/4 v3, 0x0
+    const/4 v3, 0x1
 
-    invoke-direct {v0, p2, v3}, Lcom/android/camera2/compat/theme/common/a;-><init>(Landroid/view/View;I)V
+    invoke-direct {v0, p2, v3}, LX1/r;-><init>(Landroid/view/View;I)V
 
     const-wide/16 v5, 0x190
 
     invoke-virtual {p2, v0, v5, v6}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_c
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v3, Lcom/android/camera2/compat/theme/common/b;
+    new-instance v3, Lcom/android/camera2/compat/theme/common/a;
 
-    invoke-direct {v3, v1, p1, p0}, Lcom/android/camera2/compat/theme/common/b;-><init>(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;)V
+    invoke-direct {v3, v1, p1, p0}, Lcom/android/camera2/compat/theme/common/a;-><init>(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;)V
 
-    new-instance p1, LA3/D;
+    new-instance p1, LC3/F;
 
-    const/16 v5, 0x11
+    const/16 v5, 0xf
 
-    invoke-direct {p1, v3, v5}, LA3/D;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, v3, v5}, LC3/F;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -853,9 +851,9 @@
 
     move-result p0
 
-    invoke-static {v2, p0}, Lcom/android/camera/features/mode/capture/w;->g(Landroid/widget/ImageView;Z)V
+    invoke-static {v2, p0}, Lcom/android/camera/features/mode/capture/E;->g(Landroid/widget/ImageView;Z)V
 
-    invoke-static {p2}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {p2}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
     if-eqz v1, :cond_d
 
@@ -868,7 +866,7 @@
 
     const-string p2, "click"
 
-    invoke-static {p1, p3, p2, p0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p3, p2, p0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_e
     :goto_7
@@ -885,7 +883,7 @@
     return-void
 .end method
 
-.method private static final getSdsrClickListener$lambda$19$lambda$17(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;LV3/B;)Lkf/A;
+.method private static final getSdsrClickListener$lambda$19$lambda$17(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;LX3/B;)Lnf/x;
     .locals 4
 
     const-string v0, "configChanges"
@@ -904,19 +902,19 @@
     move-object p0, v0
 
     :goto_0
-    invoke-interface {p3, p0}, LV3/B;->ga(Ljava/lang/String;)V
+    invoke-interface {p3, p0}, LX3/B;->ea(Ljava/lang/String;)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p0
-
-    const-class v1, Lb0/a0;
-
-    invoke-virtual {p0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    check-cast p0, Lb0/a0;
+    const-class v1, Ld0/Y;
+
+    invoke-virtual {p0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ld0/Y;
 
     const/4 v1, 0x0
 
@@ -924,7 +922,7 @@
 
     if-eqz p0, :cond_2
 
-    iget v0, p0, Lb0/a0;->f:I
+    iget v0, p0, Ld0/Y;->f:I
 
     invoke-static {p1}, Lcom/android/camera/data/data/j;->K(I)F
 
@@ -957,7 +955,7 @@
 
     if-eqz v0, :cond_4
 
-    invoke-virtual {p0, p1}, Lb0/a0;->i(I)Z
+    invoke-virtual {p0, p1}, Ld0/Y;->i(I)Z
 
     move-result p1
 
@@ -969,11 +967,11 @@
 
     if-eqz p1, :cond_4
 
-    iget-boolean p1, p0, Lb0/a0;->b:Z
+    iget-boolean p1, p0, Ld0/Y;->b:Z
 
     if-nez p1, :cond_4
 
-    iget-boolean p0, p0, Lb0/a0;->d:Z
+    iget-boolean p0, p0, Ld0/Y;->d:Z
 
     if-eqz p0, :cond_4
 
@@ -983,17 +981,17 @@
     :cond_4
     const/16 p0, 0x8
 
-    invoke-interface {p3, p0, v1}, LV3/B;->Z0(IZ)V
+    invoke-interface {p3, p0, v1}, LX3/B;->a1(IZ)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final getSdsrClickListener$lambda$19$lambda$18(Lzf/l;Ljava/lang/Object;)V
+.method private static final getSdsrClickListener$lambda$19$lambda$18(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -1015,29 +1013,29 @@
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/a0;
+    const-class v1, Ld0/Y;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/a0;
+    check-cast v0, Ld0/Y;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v1
-
-    const-class v2, Lf0/h0;
-
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    check-cast v1, Lf0/h0;
+    const-class v2, Lh0/m0;
+
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lh0/m0;
 
     const/4 v2, 0x0
 
@@ -1045,7 +1043,7 @@
 
     if-eqz v1, :cond_0
 
-    iget-boolean v1, v1, Lf0/h0;->a:Z
+    iget-boolean v1, v1, Lh0/m0;->a:Z
 
     if-ne v1, v3, :cond_0
 
@@ -1067,7 +1065,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0, p0}, Lb0/a0;->isSwitchOn(I)Z
+    invoke-virtual {v0, p0}, Ld0/Y;->isSwitchOn(I)Z
 
     move-result v5
 
@@ -1083,7 +1081,7 @@
     :goto_1
     if-eqz v0, :cond_4
 
-    iget-boolean v6, v0, Lb0/a0;->b:Z
+    iget-boolean v6, v0, Ld0/Y;->b:Z
 
     if-nez v6, :cond_3
 
@@ -1095,7 +1093,7 @@
 
     if-eqz v6, :cond_2
 
-    iget-boolean v6, v0, Lb0/a0;->e:Z
+    iget-boolean v6, v0, Ld0/Y;->e:Z
 
     if-nez v6, :cond_2
 
@@ -1113,7 +1111,7 @@
 
     move-result v6
 
-    iget v7, v0, Lb0/a0;->f:I
+    iget v7, v0, Ld0/Y;->f:I
 
     int-to-float v7, v7
 
@@ -1121,7 +1119,7 @@
 
     if-ltz v6, :cond_2
 
-    iget-boolean v6, v0, Lb0/a0;->e:Z
+    iget-boolean v6, v0, Ld0/Y;->e:Z
 
     if-nez v6, :cond_2
 
@@ -1146,7 +1144,7 @@
 
     invoke-static {v3, v6}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v3, Lp2/a;
+    check-cast v3, Lr2/a;
 
     sget-object v6, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
@@ -1154,7 +1152,7 @@
 
     move-result v7
 
-    invoke-virtual {v3, v7}, Lp2/a;->b(Z)V
+    invoke-virtual {v3, v7}, Lr2/a;->b(Z)V
 
     invoke-static {v5, v6}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -1202,7 +1200,7 @@
     :goto_5
     if-eqz v0, :cond_7
 
-    invoke-virtual {v0}, Lb0/a0;->getItems()Ljava/util/List;
+    invoke-virtual {v0}, Ld0/Y;->getItems()Ljava/util/List;
 
     move-result-object v4
 
@@ -1256,7 +1254,7 @@
     goto :goto_6
 
     :cond_9
-    invoke-virtual {p1, p2, v0, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener(Landroid/view/View;Lb0/a0;I)Landroid/view/View$OnClickListener;
+    invoke-virtual {p1, p2, v0, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener(Landroid/view/View;Ld0/Y;I)Landroid/view/View$OnClickListener;
 
     move-result-object p0
 
@@ -1268,35 +1266,35 @@
 
     move-result p0
 
-    invoke-static {v1, p0}, Lcom/android/camera/features/mode/capture/w;->g(Landroid/widget/ImageView;Z)V
+    invoke-static {v1, p0}, Lcom/android/camera/features/mode/capture/E;->g(Landroid/widget/ImageView;Z)V
 
-    invoke-static {p2}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {p2}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
     return-void
 .end method
 
-.method public static synthetic h(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;LV3/B;)Lkf/A;
+.method public static synthetic h(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;LX3/B;)Lnf/x;
     .locals 0
 
-    invoke-static {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener$lambda$19$lambda$17(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;LV3/B;)Lkf/A;
+    invoke-static {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener$lambda$19$lambda$17(Lcom/android/camera/data/data/d;ILjava/lang/Boolean;LX3/B;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic i(LF1/a;Ljava/lang/Object;)V
+.method public static synthetic i(LH1/d;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$5(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$5(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static synthetic j(LV3/B;Z)Lkf/A;
+.method public static synthetic j(LX3/B;Z)Lnf/x;
     .locals 0
 
-    invoke-static {p1, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$6(ZLV3/B;)Lkf/A;
+    invoke-static {p1, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$6(ZLX3/B;)Lnf/x;
 
     move-result-object p0
 
@@ -1319,10 +1317,10 @@
     return-void
 .end method
 
-.method public static synthetic m(Lb0/a0;ILandroid/view/View;Landroid/view/View;)V
+.method public static synthetic m(Ld0/Y;ILandroid/view/View;Landroid/view/View;)V
     .locals 0
 
-    invoke-static {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener$lambda$19(Lb0/a0;ILandroid/view/View;Landroid/view/View;)V
+    invoke-static {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrClickListener$lambda$19(Ld0/Y;ILandroid/view/View;Landroid/view/View;)V
 
     return-void
 .end method
@@ -1335,27 +1333,27 @@
     return-void
 .end method
 
-.method public static synthetic o(LV3/o;)Lkf/A;
+.method public static synthetic o(LX3/o;)Lnf/x;
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$9(LV3/o;)Lkf/A;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$9(LX3/o;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic p(Lcom/android/camera2/compat/theme/common/e;Ljava/lang/Object;)V
+.method public static synthetic p(LQ1/t;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$10(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getClickListener$lambda$11$lambda$10(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public createDepthExpandItem(Landroid/content/Context;II)Lp2/a;
+.method public createDepthExpandItem(Landroid/content/Context;II)Lr2/a;
     .locals 3
 
     const-string p3, "context"
@@ -1366,7 +1364,7 @@
 
     move-result-object p1
 
-    const p3, 0x7f140de1
+    const p3, 0x7f140ee9
 
     invoke-virtual {p1, p3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1376,7 +1374,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f141143
+    const v1, 0x7f1412d2
 
     invoke-virtual {p1, v1, v0}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -1394,7 +1392,7 @@
 
     move-result-object p3
 
-    const v2, 0x7f141142
+    const v2, 0x7f1412d1
 
     invoke-virtual {p1, v2, p3}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -1406,17 +1404,17 @@
 
     move-result p3
 
-    new-instance v1, Lp2/e$a;
+    new-instance v1, Lr2/e$a;
 
-    invoke-direct {v1, p2}, Lp2/a$a;-><init>(I)V
-
-    const p2, 0x7f0806bb
-
-    iput p2, v1, Lp2/a$a;->d:I
+    invoke-direct {v1, p2}, Lr2/a$a;-><init>(I)V
 
     const p2, 0x7f0806bc
 
-    iput p2, v1, Lp2/a$a;->e:I
+    iput p2, v1, Lr2/a$a;->d:I
+
+    const p2, 0x7f0806bd
+
+    iput p2, v1, Lr2/a$a;->e:I
 
     if-eqz p3, :cond_0
 
@@ -1426,11 +1424,11 @@
     move-object v0, p1
 
     :goto_0
-    iput-object v0, v1, Lp2/a$a;->i:Ljava/lang/String;
+    iput-object v0, v1, Lr2/a$a;->i:Ljava/lang/String;
 
     const/16 p1, 0xa
 
-    iput p1, v1, Lp2/a$a;->p:I
+    iput p1, v1, Lr2/a$a;->p:I
 
     const/16 p1, 0xe8
 
@@ -1438,22 +1436,22 @@
 
     move-result-object p0
 
-    iput-object p0, v1, Lp2/a$a;->a:Landroid/view/View$OnClickListener;
+    iput-object p0, v1, Lr2/a$a;->a:Landroid/view/View$OnClickListener;
 
-    iput-boolean p3, v1, Lp2/a$a;->j:Z
+    iput-boolean p3, v1, Lr2/a$a;->j:Z
 
     const/4 p0, 0x1
 
-    iput p0, v1, Lp2/a$a;->n:I
+    iput p0, v1, Lr2/a$a;->n:I
 
-    new-instance p0, Lp2/e;
+    new-instance p0, Lr2/e;
 
-    invoke-direct {p0, v1}, Lp2/a;-><init>(Lp2/a$a;)V
+    invoke-direct {p0, v1}, Lr2/a;-><init>(Lr2/a$a;)V
 
     return-object p0
 .end method
 
-.method public createNearRangeItem(Landroid/content/Context;II)Lp2/a;
+.method public createNearRangeItem(Landroid/content/Context;II)Lr2/a;
     .locals 3
 
     const-string p3, "context"
@@ -1464,7 +1462,7 @@
 
     move-result-object p1
 
-    const p3, 0x7f140faf
+    const p3, 0x7f141127
 
     invoke-virtual {p1, p3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1474,7 +1472,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f141143
+    const v1, 0x7f1412d2
 
     invoke-virtual {p1, v1, v0}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -1492,7 +1490,7 @@
 
     move-result-object p3
 
-    const v2, 0x7f141142
+    const v2, 0x7f1412d1
 
     invoke-virtual {p1, v2, p3}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -1506,17 +1504,17 @@
 
     move-result p3
 
-    new-instance v1, Lp2/e$a;
+    new-instance v1, Lr2/e$a;
 
-    invoke-direct {v1, p2}, Lp2/a$a;-><init>(I)V
-
-    const p2, 0x7f0806fb
-
-    iput p2, v1, Lp2/a$a;->d:I
+    invoke-direct {v1, p2}, Lr2/a$a;-><init>(I)V
 
     const p2, 0x7f0806fc
 
-    iput p2, v1, Lp2/a$a;->e:I
+    iput p2, v1, Lr2/a$a;->d:I
+
+    const p2, 0x7f0806fd
+
+    iput p2, v1, Lr2/a$a;->e:I
 
     if-eqz p3, :cond_0
 
@@ -1526,11 +1524,11 @@
     move-object v0, p1
 
     :goto_0
-    iput-object v0, v1, Lp2/a$a;->i:Ljava/lang/String;
+    iput-object v0, v1, Lr2/a$a;->i:Ljava/lang/String;
 
     const/4 p1, 0x5
 
-    iput p1, v1, Lp2/a$a;->p:I
+    iput p1, v1, Lr2/a$a;->p:I
 
     const/16 p1, 0xa7
 
@@ -1538,84 +1536,84 @@
 
     move-result-object p0
 
-    iput-object p0, v1, Lp2/a$a;->a:Landroid/view/View$OnClickListener;
+    iput-object p0, v1, Lr2/a$a;->a:Landroid/view/View$OnClickListener;
 
-    iput-boolean p3, v1, Lp2/a$a;->j:Z
+    iput-boolean p3, v1, Lr2/a$a;->j:Z
 
     const/4 p0, 0x1
 
-    iput p0, v1, Lp2/a$a;->n:I
+    iput p0, v1, Lr2/a$a;->n:I
 
-    new-instance p0, Lp2/e;
+    new-instance p0, Lr2/e;
 
-    invoke-direct {p0, v1}, Lp2/a;-><init>(Lp2/a$a;)V
+    invoke-direct {p0, v1}, Lr2/a;-><init>(Lr2/a$a;)V
 
     return-object p0
 .end method
 
-.method public createSdsrItem(Landroid/content/Context;II)Lp2/a;
+.method public createSdsrItem(Landroid/content/Context;II)Lr2/a;
     .locals 2
 
     const-string v0, "context"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/a0;
+    const-class v1, Ld0/Y;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/a0;
+    check-cast v0, Ld0/Y;
 
     if-eqz v0, :cond_1
 
-    iget-boolean v1, v0, Lb0/a0;->a:Z
+    iget-boolean v1, v0, Ld0/Y;->a:Z
 
     if-nez v1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    new-instance v1, Lp2/d$a;
+    new-instance v1, Lr2/d$a;
 
-    invoke-direct {v1, p2}, Lp2/a$a;-><init>(I)V
+    invoke-direct {v1, p2}, Lr2/a$a;-><init>(I)V
 
     const p2, 0x7f0e0050
 
-    iput p2, v1, Lp2/c$a;->s:I
+    iput p2, v1, Lr2/c$a;->s:I
 
     const/4 p2, 0x7
 
-    iput p2, v1, Lp2/a$a;->n:I
+    iput p2, v1, Lr2/a$a;->n:I
 
-    invoke-virtual {p0, p1, p3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrUpdater(Landroid/content/Context;I)Lp2/c$b;
+    invoke-virtual {p0, p1, p3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->getSdsrUpdater(Landroid/content/Context;I)Lr2/c$b;
 
     move-result-object p0
 
-    iput-object p0, v1, Lp2/c$a;->t:Lp2/c$b;
+    iput-object p0, v1, Lr2/c$a;->t:Lr2/c$b;
 
     const/4 p0, 0x1
 
-    iput-boolean p0, v1, Lp2/a$a;->k:Z
+    iput-boolean p0, v1, Lr2/a$a;->k:Z
 
-    invoke-virtual {v0, p3}, Lb0/a0;->isSwitchOn(I)Z
+    invoke-virtual {v0, p3}, Ld0/Y;->isSwitchOn(I)Z
 
     move-result p0
 
-    iput-boolean p0, v1, Lp2/a$a;->j:Z
+    iput-boolean p0, v1, Lr2/a$a;->j:Z
 
     const/16 p0, 0x23
 
-    iput p0, v1, Lp2/a$a;->p:I
+    iput p0, v1, Lr2/a$a;->p:I
 
-    new-instance p0, Lp2/d;
+    new-instance p0, Lr2/d;
 
-    invoke-direct {p0, v1}, Lp2/c;-><init>(Lp2/c$a;)V
+    invoke-direct {p0, v1}, Lr2/c;-><init>(Lr2/c$a;)V
 
     return-object p0
 
@@ -1626,7 +1624,7 @@
     return-object p0
 .end method
 
-.method public createSuperMoonItem(Landroid/content/Context;II)Lp2/a;
+.method public createSuperMoonItem(Landroid/content/Context;II)Lr2/a;
     .locals 3
 
     const-string p3, "context"
@@ -1637,7 +1635,7 @@
 
     move-result-object p1
 
-    const p3, 0x7f1409e6
+    const p3, 0x7f140ab4
 
     invoke-virtual {p1, p3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1647,7 +1645,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f141143
+    const v1, 0x7f1412d2
 
     invoke-virtual {p1, v1, v0}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -1665,7 +1663,7 @@
 
     move-result-object p3
 
-    const v2, 0x7f141142
+    const v2, 0x7f1412d1
 
     invoke-virtual {p1, v2, p3}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -1677,17 +1675,17 @@
 
     move-result p3
 
-    new-instance v1, Lp2/e$a;
+    new-instance v1, Lr2/e$a;
 
-    invoke-direct {v1, p2}, Lp2/a$a;-><init>(I)V
-
-    const p2, 0x7f08072b
-
-    iput p2, v1, Lp2/a$a;->d:I
+    invoke-direct {v1, p2}, Lr2/a$a;-><init>(I)V
 
     const p2, 0x7f08072c
 
-    iput p2, v1, Lp2/a$a;->e:I
+    iput p2, v1, Lr2/a$a;->d:I
+
+    const p2, 0x7f08072d
+
+    iput p2, v1, Lr2/a$a;->e:I
 
     if-eqz p3, :cond_0
 
@@ -1697,11 +1695,11 @@
     move-object v0, p1
 
     :goto_0
-    iput-object v0, v1, Lp2/a$a;->i:Ljava/lang/String;
+    iput-object v0, v1, Lr2/a$a;->i:Ljava/lang/String;
 
     const/16 p1, 0x1e
 
-    iput p1, v1, Lp2/a$a;->p:I
+    iput p1, v1, Lr2/a$a;->p:I
 
     const/16 p1, 0xfa
 
@@ -1709,17 +1707,17 @@
 
     move-result-object p0
 
-    iput-object p0, v1, Lp2/a$a;->a:Landroid/view/View$OnClickListener;
+    iput-object p0, v1, Lr2/a$a;->a:Landroid/view/View$OnClickListener;
 
-    iput-boolean p3, v1, Lp2/a$a;->j:Z
+    iput-boolean p3, v1, Lr2/a$a;->j:Z
 
     const/4 p0, 0x1
 
-    iput p0, v1, Lp2/a$a;->n:I
+    iput p0, v1, Lr2/a$a;->n:I
 
-    new-instance p0, Lp2/e;
+    new-instance p0, Lr2/e;
 
-    invoke-direct {p0, v1}, Lp2/a;-><init>(Lp2/a$a;)V
+    invoke-direct {p0, v1}, Lr2/a;-><init>(Lr2/a$a;)V
 
     return-object p0
 .end method
@@ -1842,7 +1840,7 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    invoke-static {p1, v0}, Lcom/android/camera/features/mode/capture/w;->g(Landroid/widget/ImageView;Z)V
+    invoke-static {p1, v0}, Lcom/android/camera/features/mode/capture/E;->g(Landroid/widget/ImageView;Z)V
 
     goto :goto_1
 
@@ -1896,7 +1894,7 @@
 
     invoke-virtual {p2, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    invoke-static {p6}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {p6}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
     return-void
 .end method
@@ -1924,11 +1922,11 @@
 .method public getMenuBgColor(Z)I
     .locals 1
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const v0, 0x7f060abd
 
-    invoke-virtual {p0, v0, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v0, p1}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -2013,26 +2011,26 @@
     return-object p0
 .end method
 
-.method public getSdsrClickListener(Landroid/view/View;Lb0/a0;I)Landroid/view/View$OnClickListener;
+.method public getSdsrClickListener(Landroid/view/View;Ld0/Y;I)Landroid/view/View$OnClickListener;
     .locals 0
 
     new-instance p0, Lcom/android/camera2/compat/theme/common/d;
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/common/d;-><init>(Landroid/view/View;Lb0/a0;I)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/common/d;-><init>(Landroid/view/View;Ld0/Y;I)V
 
     return-object p0
 .end method
 
-.method public getSdsrUpdater(Landroid/content/Context;I)Lp2/c$b;
+.method public getSdsrUpdater(Landroid/content/Context;I)Lr2/c$b;
     .locals 1
 
     const-string v0, "context"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p1, LW2/a;
+    new-instance p1, Lcom/android/camera2/compat/theme/common/b;
 
-    invoke-direct {p1, p2, p0}, LW2/a;-><init>(ILcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;)V
+    invoke-direct {p1, p2, p0}, Lcom/android/camera2/compat/theme/common/b;-><init>(ILcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;)V
 
     return-object p1
 .end method
@@ -2060,11 +2058,11 @@
 
     invoke-direct {p0, v0}, Landroid/graphics/Paint;-><init>(I)V
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f060051
 
-    invoke-virtual {v0, v1, p2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, p2}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -2114,11 +2112,11 @@
 .method public getSlideSwitchOffColor(Z)I
     .locals 1
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const v0, 0x7f060157
 
-    invoke-virtual {p0, v0, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v0, p1}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -2128,11 +2126,11 @@
 .method public getSlideSwitchOnColor(Z)I
     .locals 1
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const v0, 0x7f06008c
 
-    invoke-virtual {p0, v0, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v0, p1}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -2191,7 +2189,7 @@
     return p0
 .end method
 
-.method public getUpdater(II)Lp2/c$b;
+.method public getUpdater(II)Lr2/c$b;
     .locals 0
 
     const/4 p0, 0x0
@@ -2207,7 +2205,7 @@
     return p0
 .end method
 
-.method public setFlashIconMenuBuilderResource(Lr2/a$a;Lb0/F;I)Lr2/a$a;
+.method public setFlashIconMenuBuilderResource(Lt2/a$a;Ld0/E;I)Lt2/a$a;
     .locals 4
 
     const-string p0, "104"
@@ -2226,18 +2224,18 @@
 
     invoke-static {p2, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-boolean v3, p2, Lb0/F;->f:Z
+    iget-boolean v3, p2, Ld0/E;->f:Z
 
     if-eqz v3, :cond_0
 
-    invoke-virtual {p2}, Lb0/F;->r()I
+    invoke-virtual {p2}, Ld0/E;->r()I
 
     move-result v2
 
     goto/16 :goto_3
 
     :cond_0
-    invoke-virtual {p2, p3}, Lb0/F;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p2, p3}, Ld0/E;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p3
 
@@ -2412,22 +2410,22 @@
     goto :goto_3
 
     :pswitch_0
-    sget-object p2, Lc4/h;->a:Lc4/i;
+    sget-object p2, Le4/h;->a:Le4/i;
 
-    invoke-interface {p2, p0}, Lc4/i;->m(Ljava/lang/String;)I
+    invoke-interface {p2, p0}, Le4/i;->m(Ljava/lang/String;)I
 
     move-result v2
 
     goto :goto_3
 
     :pswitch_1
-    iget-boolean p0, p2, Lb0/F;->h:Z
+    iget-boolean p0, p2, Ld0/E;->h:Z
 
     if-eqz p0, :cond_b
 
-    sget-object p0, Lc4/h;->a:Lc4/i;
+    sget-object p0, Le4/h;->a:Le4/i;
 
-    invoke-interface {p0, v0}, Lc4/i;->m(Ljava/lang/String;)I
+    invoke-interface {p0, v0}, Le4/i;->m(Ljava/lang/String;)I
 
     move-result p0
 
@@ -2437,37 +2435,37 @@
     goto :goto_3
 
     :cond_b
-    sget-object p0, Lc4/h;->a:Lc4/i;
+    sget-object p0, Le4/h;->a:Le4/i;
 
-    invoke-interface {p0, v0}, Lc4/i;->G(Ljava/lang/String;)I
+    invoke-interface {p0, v0}, Le4/i;->G(Ljava/lang/String;)I
 
     move-result p0
 
     goto :goto_2
 
     :pswitch_2
-    invoke-virtual {p2}, Lb0/F;->s()I
+    invoke-virtual {p2}, Ld0/E;->s()I
 
     move-result v2
 
     goto :goto_3
 
     :pswitch_3
-    sget-object p0, Lc4/h;->a:Lc4/i;
+    sget-object p0, Le4/h;->a:Le4/i;
 
-    invoke-interface {p0, v1}, Lc4/i;->G(Ljava/lang/String;)I
+    invoke-interface {p0, v1}, Le4/i;->G(Ljava/lang/String;)I
 
     move-result v2
 
     goto :goto_3
 
     :pswitch_4
-    invoke-virtual {p2}, Lb0/F;->r()I
+    invoke-virtual {p2}, Ld0/E;->r()I
 
     move-result v2
 
     :goto_3
-    iput v2, p1, Lr2/a$a;->a:I
+    iput v2, p1, Lt2/a$a;->a:I
 
     return-object p1
 
@@ -2502,7 +2500,7 @@
     .end packed-switch
 .end method
 
-.method public setFlashIconTopBarBuilderResource(Lr2/g$a;Lb0/F;I)Lr2/g$a;
+.method public setFlashIconTopBarBuilderResource(Lt2/f$a;Ld0/E;I)Lt2/f$a;
     .locals 0
 
     const-string p0, "builder"
@@ -2513,11 +2511,11 @@
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2, p3}, Lb0/F;->w(I)I
+    invoke-virtual {p2, p3}, Ld0/E;->w(I)I
 
     move-result p0
 
-    iput p0, p1, Lr2/g$a;->a:I
+    iput p0, p1, Lt2/f$a;->a:I
 
     return-object p1
 .end method
@@ -2538,7 +2536,7 @@
     return p0
 .end method
 
-.method public updateAnimation(Lcom/airbnb/lottie/LottieAnimationView;Lp2/b;IZ)V
+.method public updateAnimation(Lcom/airbnb/lottie/LottieAnimationView;Lr2/b;IZ)V
     .locals 0
 
     const-string p0, "item"
@@ -2583,7 +2581,7 @@
 
     invoke-static {p4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->i0()Ljava/lang/String;
+    invoke-static {}, Lcom/android/camera/data/data/z;->i0()Ljava/lang/String;
 
     move-result-object p0
 
@@ -2605,7 +2603,7 @@
     const/4 v0, 0x0
 
     :try_start_0
-    invoke-static {p0}, LQg/k;->w(Ljava/lang/String;)Z
+    invoke-static {p0}, LTg/k;->l(Ljava/lang/String;)Z
 
     move-result v1
 
@@ -2657,7 +2655,7 @@
 
     check-cast v1, Landroid/widget/RelativeLayout$LayoutParams;
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->E()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->E()Z
 
     move-result v2
 
@@ -2683,7 +2681,7 @@
 
     invoke-virtual {p3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const p0, 0x7f08068c
+    const p0, 0x7f08068d
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -2720,7 +2718,7 @@
 
     iput v2, v1, Landroid/widget/RelativeLayout$LayoutParams;->height:I
 
-    const v2, 0x7f08068f
+    const v2, 0x7f080690
 
     invoke-virtual {p2, v2}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -2751,7 +2749,7 @@
 
     invoke-virtual {p3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const p0, 0x7f08068d
+    const p0, 0x7f08068e
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -2765,7 +2763,7 @@
     if-eqz v0, :cond_8
 
     :cond_6
-    invoke-static {}, Lcom/android/camera/data/data/A;->E()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->E()Z
 
     move-result p0
 
@@ -2778,7 +2776,7 @@
 
     :cond_8
     :goto_3
-    invoke-static {p2, p1}, Lcom/android/camera/features/mode/capture/w;->g(Landroid/widget/ImageView;Z)V
+    invoke-static {p2, p1}, Lcom/android/camera/features/mode/capture/E;->g(Landroid/widget/ImageView;Z)V
 
     return-void
 .end method
@@ -2808,7 +2806,7 @@
 
     if-eqz p2, :cond_0
 
-    const p4, 0x7f0806ff
+    const p4, 0x7f080700
 
     invoke-virtual {p0, p4}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -2816,7 +2814,7 @@
 
     const/16 p5, 0x2bc
 
-    invoke-static {p3, p4, p5}, Lq6/a;->g(Landroid/widget/TextView;Ljava/lang/String;I)Z
+    invoke-static {p3, p4, p5}, Ls6/a;->g(Landroid/widget/TextView;Ljava/lang/String;I)Z
 
     const/4 p4, 0x0
 
@@ -2834,9 +2832,9 @@
     invoke-virtual {p3, p4}, Landroid/view/View;->setVisibility(I)V
 
     :goto_0
-    invoke-static {p0, p2}, Lcom/android/camera/features/mode/capture/w;->g(Landroid/widget/ImageView;Z)V
+    invoke-static {p0, p2}, Lcom/android/camera/features/mode/capture/E;->g(Landroid/widget/ImageView;Z)V
 
-    invoke-static {p1}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
     return-void
 .end method

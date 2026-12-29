@@ -19,7 +19,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lf0/b0;",
+            "Lh0/g0;",
             ">;"
         }
     .end annotation
@@ -36,7 +36,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lf0/b0;
+    check-cast p0, Lh0/g0;
 
     if-nez p0, :cond_0
 
@@ -51,17 +51,17 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lf0/b0;->l0:Z
+    iput-boolean v0, p0, Lh0/g0;->l0:Z
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_beauty_click"
 
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -69,23 +69,23 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p0, LUb/h;->b:LUb/f;
+    iput-object v0, p0, LWb/h;->b:LWb/f;
 
-    new-instance v0, Lx4/a;
+    new-instance v0, Lz4/b;
 
     const-string v2, "click"
 
@@ -93,21 +93,21 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4, v2}, Lx4/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v3, v4, v2}, Lz4/b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {p0, v0}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     goto :goto_0
 
     :cond_1
-    iput-boolean v1, p0, Lf0/b0;->l0:Z
+    iput-boolean v1, p0, Lh0/g0;->l0:Z
 
     :goto_0
     const-string p0, "handleTouchTint onBegin:"
 
-    invoke-static {p1, p0}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -117,7 +117,7 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v1}, Lcom/android/camera/fragment/beauty/D;->b(Z)V
+    invoke-static {v1}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
 
     return-void
 .end method
@@ -131,7 +131,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lf0/b0;
+    check-cast p0, Lh0/g0;
 
     if-nez p0, :cond_0
 
@@ -140,7 +140,7 @@
     :cond_0
     const-string v0, "handleTouchTint onCancel:"
 
-    invoke-static {p1, v0}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -152,9 +152,9 @@
 
     invoke-static {v2, p1, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v0, p0, Lf0/b0;->l0:Z
+    iput-boolean v0, p0, Lh0/g0;->l0:Z
 
-    invoke-static {v0}, Lcom/android/camera/fragment/beauty/D;->b(Z)V
+    invoke-static {v0}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
 
     return-void
 .end method

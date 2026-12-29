@@ -4,10 +4,10 @@
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
+.method public static bridge synthetic a(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
-    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
 
-    return-void
+    return-object p0
 .end method

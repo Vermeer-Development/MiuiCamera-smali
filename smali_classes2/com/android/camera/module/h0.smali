@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Function;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
@@ -11,14 +11,22 @@
 
 .field public final synthetic b:Ljava/lang/Object;
 
+.field public final synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Ljava/lang/Object;
+
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/module/h0;->a:I
+    iput p1, p0, Lcom/android/camera/module/h0;->a:I
 
-    iput-object p1, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
+
+    iput-object p3, p0, Lcom/android/camera/module/h0;->c:Ljava/lang/Object;
+
+    iput-object p4, p0, Lcom/android/camera/module/h0;->d:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,82 +35,50 @@
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final run()V
+    .locals 2
 
     iget v0, p0, Lcom/android/camera/module/h0;->a:I
 
     packed-switch v0, :pswitch_data_0
 
-    check-cast p1, LV3/j;
+    iget-object v0, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
 
-    iget-object p0, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
+    check-cast v0, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;
 
-    check-cast p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;
+    iget-object v1, p0, Lcom/android/camera/module/h0;->c:Ljava/lang/Object;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    check-cast v1, Lcom/google/android/exoplayer2/Format;
 
-    invoke-interface {p1}, LV3/j;->getHeight()I
+    iget-object p0, p0, Lcom/android/camera/module/h0;->d:Ljava/lang/Object;
 
-    move-result p1
+    check-cast p0, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-static {v0, v1, p0}, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->i(Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;)V
 
-    move-result-object p0
-
-    const v0, 0x7f0712a1
-
-    invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result p0
-
-    sub-int/2addr p1, p0
-
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 
     :pswitch_0
-    iget-object p0, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/android/camera/module/h0;->d:Ljava/lang/Object;
 
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/top/q0;
+    check-cast v0, Landroid/graphics/Rect;
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->W(Lcom/android/camera2/compat/theme/custom/mm/top/q0;Ljava/lang/Object;)Ljava/lang/String;
+    iget-object v1, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
 
-    move-result-object p0
+    check-cast v1, Landroid/graphics/Bitmap;
 
-    return-object p0
+    iget-object p0, p0, Lcom/android/camera/module/h0;->c:Ljava/lang/Object;
 
-    :pswitch_1
-    iget-object p0, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
+    check-cast p0, Landroid/graphics/Rect;
 
-    check-cast p0, Lzf/l;
+    invoke-static {v1, p0, v0}, Lcom/android/camera/module/WideSelfieModule;->s7(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->m7(Lzf/l;Ljava/lang/Object;)Ljava/lang/Boolean;
+    return-void
 
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_2
-    iget-object p0, p0, Lcom/android/camera/module/h0;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/module/VideoModule;
-
-    check-cast p1, Lf0/W;
-
-    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->Ni(Lcom/android/camera/module/VideoModule;Lf0/W;)Ljava/lang/Boolean;
-
-    move-result-object p0
-
-    return-object p0
+    nop
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

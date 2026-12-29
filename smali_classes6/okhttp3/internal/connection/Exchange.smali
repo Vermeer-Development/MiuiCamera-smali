@@ -30,7 +30,7 @@
         "(Lokhttp3/internal/connection/RealCall;Lokhttp3/EventListener;Lokhttp3/internal/connection/ExchangeFinder;Lokhttp3/internal/http/ExchangeCodec;)V",
         "Ljava/io/IOException;",
         "e",
-        "Lkf/A;",
+        "Lnf/x;",
         "trackFailure",
         "(Ljava/io/IOException;)V",
         "Lokhttp3/Request;",
@@ -622,14 +622,13 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     invoke-virtual {p1, p0}, Lokhttp3/Response$Builder;->initExchange$okhttp(Lokhttp3/internal/connection/Exchange;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
     return-object p1
 
     :catch_0

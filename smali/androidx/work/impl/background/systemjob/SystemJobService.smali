@@ -112,7 +112,7 @@
 
     const-string v2, " on a background thread"
 
-    invoke-static {v1, p0, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -239,7 +239,7 @@
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -270,7 +270,6 @@
 
     invoke-virtual {p0, v0, v1}, Landroidx/work/Logger;->warning(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 
     :cond_0
@@ -311,7 +310,7 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    const-string v0, "onExecuted"
+    const-string/jumbo v0, "onExecuted"
 
     invoke-static {v0}, Landroidx/work/impl/background/systemjob/SystemJobService;->assertMainThread(Ljava/lang/String;)V
 
@@ -368,7 +367,7 @@
         .end annotation
     .end param
 
-    const-string v0, "onStartJob"
+    const-string/jumbo v0, "onStartJob"
 
     invoke-static {v0}, Landroidx/work/impl/background/systemjob/SystemJobService;->assertMainThread(Ljava/lang/String;)V
 
@@ -453,7 +452,7 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string v5, "onStartJob for "
+    const-string/jumbo v5, "onStartJob for "
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -533,7 +532,7 @@
         .end annotation
     .end param
 
-    const-string v0, "onStopJob"
+    const-string/jumbo v0, "onStopJob"
 
     invoke-static {v0}, Landroidx/work/impl/background/systemjob/SystemJobService;->assertMainThread(Ljava/lang/String;)V
 
@@ -585,7 +584,7 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string v5, "onStopJob for "
+    const-string/jumbo v5, "onStopJob for "
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

@@ -22,7 +22,7 @@
         "",
         "Lokhttp3/internal/concurrent/TaskRunner;",
         "taskRunner",
-        "Lkf/A;",
+        "Lnf/x;",
         "beforeTask",
         "(Lokhttp3/internal/concurrent/TaskRunner;)V",
         "",

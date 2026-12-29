@@ -63,15 +63,12 @@
     :goto_0
     div-float/2addr p3, p0
 
-    goto :goto_1
+    return p3
 
     :cond_0
     const/high16 p0, 0x40c00000    # 6.0f
 
     goto :goto_0
-
-    :goto_1
-    return p3
 .end method
 
 .method public getFastMotionTopAlertOtherSpace(I)I
@@ -130,27 +127,24 @@
     :goto_0
     div-float/2addr p3, p0
 
-    goto :goto_1
+    return p3
 
     :cond_0
     const/high16 p0, 0x40a00000    # 5.0f
 
     goto :goto_0
-
-    :goto_1
-    return p3
 .end method
 
 .method public getRecordingTimeDenominatorColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f0609f0
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -174,7 +168,7 @@
 .method public getTopAlertInterpolator()Landroid/animation/TimeInterpolator;
     .locals 0
 
-    new-instance p0, Lij/g;
+    new-instance p0, Lmj/g;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -184,13 +178,13 @@
 .method public getTopAlertRecordingInfinityDenominatorColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060aa4
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -212,13 +206,13 @@
 .end method
 
 .method public getTopAlertUiData(Landroid/content/Context;I)Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;
-    .locals 5
+    .locals 6
 
     new-instance p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;-><init>()V
 
-    const/16 v0, 0xba
+    const/16 v0, 0xb8
 
     const v1, 0x7f060aaa
 
@@ -228,7 +222,17 @@
 
     const v4, 0x7f060025
 
+    const/4 v5, 0x1
+
+    if-eq p2, v0, :cond_1
+
+    const/16 v0, 0xba
+
     if-eq p2, v0, :cond_0
+
+    const/16 v0, 0xcb
+
+    if-eq p2, v0, :cond_1
 
     sget-object p2, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
@@ -274,12 +278,10 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->childSelectColor:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    const/4 p2, 0x1
-
-    iput-boolean p2, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->isSemicircleRectStyle:Z
+    iput-boolean v5, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->isSemicircleRectStyle:Z
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -349,7 +351,47 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->childSelectColor:I
 
-    :goto_0
+    return-object p0
+
+    :cond_1
+    sget-object p2, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+
+    iput-object p2, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->parentPaintStyle:Landroid/graphics/Paint$Style;
+
+    sget-object p2, La0/d;->c:La0/d;
+
+    invoke-virtual {p2, v4, v5}, La0/d;->a(IZ)I
+
+    move-result p2
+
+    iput p2, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->parentBackgroundColor:I
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v3}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->parentHeight:I
+
+    sget-object p1, La0/d;->c:La0/d;
+
+    invoke-virtual {p1, v2, v5}, La0/d;->a(IZ)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->childBackgroundColor:I
+
+    sget-object p1, La0/d;->c:La0/d;
+
+    invoke-virtual {p1, v1, v5}, La0/d;->a(IZ)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopAlertInterface$TopAlertUiData;->childSelectColor:I
+
     return-object p0
 .end method
 

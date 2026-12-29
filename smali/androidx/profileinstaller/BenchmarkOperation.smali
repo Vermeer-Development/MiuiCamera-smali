@@ -110,13 +110,12 @@
 
     invoke-virtual {p1, p0, v0}, Landroidx/profileinstaller/ProfileInstallReceiver$ResultDiagnostics;->onResultReceived(ILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p0, 0xf
 
     invoke-virtual {p1, p0, v0}, Landroidx/profileinstaller/ProfileInstallReceiver$ResultDiagnostics;->onResultReceived(ILjava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

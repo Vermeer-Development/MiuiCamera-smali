@@ -24,9 +24,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
-
     if-eqz p0, :cond_0
 
     return-void

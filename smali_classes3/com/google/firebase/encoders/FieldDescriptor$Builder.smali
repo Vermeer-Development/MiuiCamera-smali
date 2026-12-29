@@ -60,9 +60,7 @@
 
     if-nez v2, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     goto :goto_0
 

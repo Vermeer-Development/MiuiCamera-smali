@@ -150,7 +150,7 @@
 
     const-string v1, "WebvttCueParser"
 
-    invoke-static {p0, v0, v1}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -287,15 +287,15 @@
 
 # virtual methods
 .method public build()Lcom/google/android/exoplayer2/text/webvtt/WebvttCueInfo;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueInfo;
+    new-instance v0, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueInfo;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser$WebvttCueInfoBuilder;->toCueBuilder()Lcom/google/android/exoplayer2/text/Cue$Builder;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/text/Cue$Builder;->build()Lcom/google/android/exoplayer2/text/Cue;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/text/Cue$Builder;->build()Lcom/google/android/exoplayer2/text/Cue;
 
     move-result-object v1
 
@@ -303,11 +303,9 @@
 
     iget-wide v4, p0, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser$WebvttCueInfoBuilder;->endTimeUs:J
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueInfo;-><init>(Lcom/google/android/exoplayer2/text/Cue;JJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public toCueBuilder()Lcom/google/android/exoplayer2/text/Cue$Builder;

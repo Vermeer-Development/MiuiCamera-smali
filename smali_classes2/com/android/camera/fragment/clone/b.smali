@@ -83,7 +83,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/clone/b;->a:Landroid/content/res/AssetFileDescriptor;
 
-    invoke-static {p0}, Ljc/M;->a(Ljava/io/Closeable;)V
+    invoke-static {p0}, Llc/G;->a(Ljava/io/Closeable;)V
 
     return-void
 .end method

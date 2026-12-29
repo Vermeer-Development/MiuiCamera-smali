@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LRh/d$c;
+.implements LVh/d$c;
 .implements Landroid/view/View$OnKeyListener;
 .implements Landroid/widget/PopupWindow$OnDismissListener;
 .implements Lmiuix/appcompat/internal/view/menu/h;
@@ -12,7 +12,7 @@
 # instance fields
 .field public final a:Landroid/content/Context;
 
-.field public b:LRh/d;
+.field public b:LVh/d;
 
 .field public final c:Lmiuix/appcompat/internal/view/menu/d;
 
@@ -20,7 +20,7 @@
 
 .field public final e:Landroid/view/View;
 
-.field public f:LQh/e;
+.field public f:LUh/e;
 
 .field public g:Lmiuix/appcompat/internal/view/menu/h$a;
 
@@ -67,7 +67,7 @@
 
     if-eq p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v0, 0x1
@@ -81,13 +81,14 @@
     invoke-interface {p0, p1, p2}, Lmiuix/appcompat/internal/view/menu/h$a;->a(Lmiuix/appcompat/internal/view/menu/d;Z)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
 .method public final b()V
     .locals 0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LQh/e;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LUh/e;
 
     if-eqz p0, :cond_0
 
@@ -108,77 +109,77 @@
 .method public final d()Z
     .locals 5
 
-    new-instance v0, LRh/d;
+    new-instance v0, LVh/d;
 
     iget-object v1, p0, Lmiuix/appcompat/internal/view/menu/b;->d:Landroid/view/View;
 
     iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/b;->a:Landroid/content/Context;
 
-    invoke-direct {v0, v2, v1}, LRh/d;-><init>(Landroid/content/Context;Landroid/view/View;)V
+    invoke-direct {v0, v2, v1}, LVh/d;-><init>(Landroid/content/Context;Landroid/view/View;)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
     const v1, 0x800055
 
-    invoke-virtual {v0, v1}, LIi/l;->c(I)V
+    invoke-virtual {v0, v1}, LMi/k;->c(I)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
-    iput-object p0, v0, LIi/l;->u:Landroid/widget/PopupWindow$OnDismissListener;
+    iput-object p0, v0, LMi/k;->u:Landroid/widget/PopupWindow$OnDismissListener;
 
-    iput-object p0, v0, LRh/d;->q0:LRh/d$c;
+    iput-object p0, v0, LVh/d;->p0:LVh/d$c;
 
     const/4 v1, 0x0
 
-    iput-boolean v1, v0, LIi/l;->d0:Z
+    iput-boolean v1, v0, LMi/k;->c0:Z
 
-    new-instance v0, LQh/e;
+    new-instance v0, LUh/e;
 
     const/4 v3, 0x1
 
-    invoke-direct {v0, v2, v3}, LQh/e;-><init>(Landroid/content/Context;Z)V
+    invoke-direct {v0, v2, v3}, LUh/e;-><init>(Landroid/content/Context;Z)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LQh/e;
+    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LUh/e;
 
     iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/b;->c:Lmiuix/appcompat/internal/view/menu/d;
 
     iget-boolean v4, v2, Lmiuix/appcompat/internal/view/menu/d;->r:Z
 
-    iput-boolean v4, v0, LQh/d;->c:Z
+    iput-boolean v4, v0, LUh/d;->c:Z
 
     iget-boolean v4, p0, Lmiuix/appcompat/internal/view/menu/b;->k:Z
 
-    iput-boolean v4, v0, LQh/e;->h:Z
+    iput-boolean v4, v0, LUh/e;->h:Z
 
     iget-object v4, p0, Lmiuix/appcompat/internal/view/menu/b;->i:Ljava/util/HashMap;
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {v0, v4}, LQh/e;->c(Ljava/util/HashMap;)V
+    invoke-virtual {v0, v4}, LUh/e;->c(Ljava/util/HashMap;)V
 
     :cond_0
     iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->j:Ljava/util/HashMap;
 
     if-eqz v0, :cond_1
 
-    iget-object v4, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LQh/e;
+    iget-object v4, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LUh/e;
 
-    invoke-virtual {v4, v0}, LQh/e;->d(Ljava/util/HashMap;)V
+    invoke-virtual {v4, v0}, LUh/e;->d(Ljava/util/HashMap;)V
 
     :cond_1
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LQh/e;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LUh/e;
 
-    invoke-virtual {v0, v2}, LQh/e;->e(Lmiuix/appcompat/internal/view/menu/d;)V
+    invoke-virtual {v0, v2}, LUh/e;->e(Lmiuix/appcompat/internal/view/menu/d;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LQh/e;
+    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LUh/e;
 
-    iget-object v0, v0, LRh/d;->j0:LRh/d$d;
+    iget-object v0, v0, LVh/d;->i0:LVh/d$d;
 
-    iput-object v2, v0, LRh/d$d;->b:Landroid/widget/ListAdapter;
+    iput-object v2, v0, LVh/d$d;->b:Landroid/widget/ListAdapter;
 
-    iget-object v0, v2, LQh/e;->e:Ljava/util/HashMap;
+    iget-object v0, v2, LUh/e;->e:Ljava/util/HashMap;
 
     invoke-virtual {v0}, Ljava/util/HashMap;->isEmpty()Z
 
@@ -186,32 +187,32 @@
 
     xor-int/2addr v0, v3
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
-    iput-boolean v0, v2, LRh/d;->s0:Z
+    iput-boolean v0, v2, LVh/d;->r0:Z
 
-    invoke-virtual {v2, v1}, LIi/l;->setHorizontalOffset(I)V
+    invoke-virtual {v2, v1}, LMi/k;->setHorizontalOffset(I)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
-    invoke-virtual {v0, v1}, LIi/l;->setVerticalOffset(I)V
+    invoke-virtual {v0, v1}, LMi/k;->setVerticalOffset(I)V
 
     iget v0, p0, Lmiuix/appcompat/internal/view/menu/b;->h:I
 
     if-lez v0, :cond_2
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v1, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
-    iput v0, v1, LIi/l;->l:I
+    iput v0, v1, LMi/k;->l:I
 
     :cond_2
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
     iget-object v1, p0, Lmiuix/appcompat/internal/view/menu/b;->e:Landroid/view/View;
 
-    invoke-virtual {v0, v1}, LRh/d;->E(Landroid/view/View;)V
+    invoke-virtual {v0, v1}, LVh/d;->E(Landroid/view/View;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
     invoke-virtual {v0}, Landroid/widget/PopupWindow;->getContentView()Landroid/view/View;
 
@@ -263,7 +264,7 @@
 .method public final isShowing()Z
     .locals 1
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
     if-eqz v0, :cond_0
 
@@ -273,27 +274,26 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
-    iget-boolean p0, p0, LIi/l;->e0:Z
+    iget-boolean p0, p0, LMi/k;->d0:Z
 
     if-nez p0, :cond_0
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final j()V
     .locals 7
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LQh/e;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LUh/e;
 
     if-eqz v0, :cond_5
 
@@ -301,7 +301,7 @@
 
     if-eqz v1, :cond_2
 
-    iget-object v0, v0, LQh/e;->g:Ljava/util/HashMap;
+    iget-object v0, v0, LUh/e;->g:Ljava/util/HashMap;
 
     if-nez v0, :cond_0
 
@@ -346,13 +346,13 @@
 
     :cond_2
     :goto_1
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LQh/e;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->f:LUh/e;
 
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/b;->j:Ljava/util/HashMap;
 
     if-eqz p0, :cond_4
 
-    iget-object v0, v0, LQh/e;->i:Ljava/util/HashMap;
+    iget-object v0, v0, LUh/e;->i:Ljava/util/HashMap;
 
     if-nez v0, :cond_3
 
@@ -417,7 +417,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/b;->c:Lmiuix/appcompat/internal/view/menu/d;
 

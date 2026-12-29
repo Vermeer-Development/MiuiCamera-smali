@@ -2,228 +2,394 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
 
+# static fields
+.field public static final accessibility_action_clickable_span:I = 0x7f0b0011
 
-# instance fields
-.field public final synthetic a:I
+.field public static final accessibility_custom_action_0:I = 0x7f0b0012
 
-.field public final synthetic b:I
+.field public static final accessibility_custom_action_1:I = 0x7f0b0013
 
-.field public final synthetic c:LIi/d;
+.field public static final accessibility_custom_action_10:I = 0x7f0b0014
 
+.field public static final accessibility_custom_action_11:I = 0x7f0b0015
 
-# direct methods
-.method public constructor <init>(LIi/d;II)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
+.field public static final accessibility_custom_action_12:I = 0x7f0b0016
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public static final accessibility_custom_action_13:I = 0x7f0b0017
 
-    iput-object p1, p0, LIi/e;->c:LIi/d;
+.field public static final accessibility_custom_action_14:I = 0x7f0b0018
 
-    iput p2, p0, LIi/e;->a:I
+.field public static final accessibility_custom_action_15:I = 0x7f0b0019
 
-    iput p3, p0, LIi/e;->b:I
+.field public static final accessibility_custom_action_16:I = 0x7f0b001a
 
-    return-void
-.end method
+.field public static final accessibility_custom_action_17:I = 0x7f0b001b
 
+.field public static final accessibility_custom_action_18:I = 0x7f0b001c
 
-# virtual methods
-.method public final onPreDraw()Z
-    .locals 11
+.field public static final accessibility_custom_action_19:I = 0x7f0b001d
 
-    const/4 v0, 0x0
+.field public static final accessibility_custom_action_2:I = 0x7f0b001e
 
-    const/4 v1, 0x1
+.field public static final accessibility_custom_action_20:I = 0x7f0b001f
 
-    iget-object v2, p0, LIi/e;->c:LIi/d;
+.field public static final accessibility_custom_action_21:I = 0x7f0b0020
 
-    iget-object v3, v2, LIi/d;->e:Landroid/view/View;
+.field public static final accessibility_custom_action_22:I = 0x7f0b0021
 
-    invoke-virtual {v3}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+.field public static final accessibility_custom_action_23:I = 0x7f0b0022
 
-    move-result-object v3
+.field public static final accessibility_custom_action_24:I = 0x7f0b0023
 
-    invoke-virtual {v3, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+.field public static final accessibility_custom_action_25:I = 0x7f0b0024
 
-    iget-object v3, v2, LIi/d;->e:Landroid/view/View;
+.field public static final accessibility_custom_action_26:I = 0x7f0b0025
 
-    invoke-virtual {v3}, Landroid/view/View;->isAttachedToWindow()Z
+.field public static final accessibility_custom_action_27:I = 0x7f0b0026
 
-    move-result v4
+.field public static final accessibility_custom_action_28:I = 0x7f0b0027
 
-    if-eqz v4, :cond_2
+.field public static final accessibility_custom_action_29:I = 0x7f0b0028
 
-    invoke-virtual {v3}, Landroid/view/View;->getWidth()I
+.field public static final accessibility_custom_action_3:I = 0x7f0b0029
 
-    move-result v4
+.field public static final accessibility_custom_action_30:I = 0x7f0b002a
 
-    if-eqz v4, :cond_2
+.field public static final accessibility_custom_action_31:I = 0x7f0b002b
 
-    invoke-virtual {v3}, Landroid/view/View;->getHeight()I
+.field public static final accessibility_custom_action_4:I = 0x7f0b002c
 
-    move-result v4
+.field public static final accessibility_custom_action_5:I = 0x7f0b002d
 
-    if-nez v4, :cond_0
+.field public static final accessibility_custom_action_6:I = 0x7f0b002e
 
-    goto/16 :goto_0
+.field public static final accessibility_custom_action_7:I = 0x7f0b002f
 
-    :cond_0
-    invoke-virtual {v3}, Landroid/view/View;->getLeft()I
+.field public static final accessibility_custom_action_8:I = 0x7f0b0030
 
-    move-result v4
+.field public static final accessibility_custom_action_9:I = 0x7f0b0031
 
-    invoke-virtual {v3}, Landroid/view/View;->getTop()I
+.field public static final action_bar:I = 0x7f0b0039
 
-    move-result v5
+.field public static final action_bar_activity_content:I = 0x7f0b003a
 
-    invoke-virtual {v3}, Landroid/view/View;->getRight()I
+.field public static final action_bar_container:I = 0x7f0b003d
 
-    move-result v6
+.field public static final action_bar_root:I = 0x7f0b0044
 
-    invoke-virtual {v3}, Landroid/view/View;->getBottom()I
+.field public static final action_bar_spinner:I = 0x7f0b0045
 
-    move-result v7
+.field public static final action_bar_subtitle:I = 0x7f0b0046
 
-    iget-object v8, v2, LIi/d;->i:LIi/d$e;
+.field public static final action_bar_title:I = 0x7f0b0048
 
-    iget-object v9, v2, LIi/d;->b:Lmiuix/animation/base/AnimConfig;
+.field public static final action_container:I = 0x7f0b004a
 
-    if-eqz v8, :cond_1
+.field public static final action_context_bar:I = 0x7f0b004b
 
-    new-array v10, v1, [Lmiuix/animation/listener/TransitionListener;
+.field public static final action_divider:I = 0x7f0b004f
 
-    aput-object v8, v10, v0
+.field public static final action_image:I = 0x7f0b0050
 
-    invoke-virtual {v9, v10}, Lmiuix/animation/base/AnimConfig;->removeListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+.field public static final action_menu_divider:I = 0x7f0b0051
 
-    :cond_1
-    new-instance v8, LIi/d$e;
+.field public static final action_menu_presenter:I = 0x7f0b0054
 
-    new-instance v10, Landroid/graphics/Rect;
+.field public static final action_mode_bar:I = 0x7f0b0055
 
-    invoke-direct {v10, v4, v5, v6, v7}, Landroid/graphics/Rect;-><init>(IIII)V
+.field public static final action_mode_bar_stub:I = 0x7f0b0056
 
-    iget v4, p0, LIi/e;->a:I
+.field public static final action_mode_close_button:I = 0x7f0b0057
 
-    iget p0, p0, LIi/e;->b:I
+.field public static final action_text:I = 0x7f0b0061
 
-    invoke-direct {v8, v2, v10, v4, p0}, LIi/d$e;-><init>(LIi/d;Landroid/graphics/Rect;II)V
+.field public static final actions:I = 0x7f0b0062
 
-    iput-object v8, v2, LIi/d;->i:LIi/d$e;
+.field public static final activity_chooser_view_content:I = 0x7f0b0063
 
-    new-array p0, v1, [Lmiuix/animation/listener/TransitionListener;
+.field public static final add:I = 0x7f0b0064
 
-    aput-object v8, p0, v0
+.field public static final alertTitle:I = 0x7f0b007c
 
-    invoke-virtual {v9, p0}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+.field public static final assertive:I = 0x7f0b00ac
 
-    sget-object p0, LIi/d;->p:LIi/d$c;
+.field public static final async:I = 0x7f0b00ad
 
-    const-wide/16 v4, 0x12c
+.field public static final blocking:I = 0x7f0b00f3
 
-    invoke-static {v4, v5}, Lmiuix/animation/FolmeEase;->sinOut(J)Lmiuix/animation/utils/EaseManager$EaseStyle;
+.field public static final both:I = 0x7f0b00fa
 
-    move-result-object v1
+.field public static final buttonPanel:I = 0x7f0b011e
 
-    new-array v4, v0, [F
+.field public static final checkbox:I = 0x7f0b0151
 
-    invoke-virtual {v9, p0, v1, v4}, Lmiuix/animation/base/AnimConfig;->setSpecial(Lmiuix/animation/property/FloatProperty;Lmiuix/animation/utils/EaseManager$EaseStyle;[F)Lmiuix/animation/base/AnimConfig;
+.field public static final checked:I = 0x7f0b0156
 
-    invoke-static {v3}, Lmiuix/animation/Folme;->use(Landroid/view/View;)Lmiuix/animation/IFolme;
+.field public static final chronometer:I = 0x7f0b015a
 
-    move-result-object v1
+.field public static final content:I = 0x7f0b01d2
 
-    sget-object v3, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
+.field public static final contentPanel:I = 0x7f0b01d3
 
-    const/4 v4, 0x0
+.field public static final content_wrapper:I = 0x7f0b01da
 
-    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+.field public static final custom:I = 0x7f0b01f4
 
-    move-result-object v4
+.field public static final customPanel:I = 0x7f0b01f5
 
-    filled-new-array {v3, v4}, [Ljava/lang/Object;
+.field public static final decor_content_parent:I = 0x7f0b021d
 
-    move-result-object v4
+.field public static final default_activity_button:I = 0x7f0b021f
 
-    invoke-interface {v1, v4}, Lmiuix/animation/FolmeStyle;->resetTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+.field public static final dialog_button:I = 0x7f0b024f
 
-    move-result-object v1
+.field public static final edit_query:I = 0x7f0b02a2
 
-    const/high16 v4, 0x3f800000    # 1.0f
+.field public static final expand_activities_button:I = 0x7f0b0315
 
-    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+.field public static final expanded_menu:I = 0x7f0b0316
 
-    move-result-object v4
+.field public static final folme_tag_animator:I = 0x7f0b038e
 
-    iget-object v5, v2, LIi/d;->a:Lmiuix/animation/base/AnimConfig;
+.field public static final forever:I = 0x7f0b038f
 
-    filled-new-array {v3, v4, v5}, [Ljava/lang/Object;
+.field public static final fragment_container_view_tag:I = 0x7f0b0390
 
-    move-result-object v3
+.field public static final group_divider:I = 0x7f0b03b6
 
-    invoke-interface {v1, v3}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+.field public static final home:I = 0x7f0b03e8
 
-    new-instance v1, Lmiuix/animation/controller/AnimState;
+.field public static final icon:I = 0x7f0b03f6
 
-    invoke-direct {v1}, Lmiuix/animation/controller/AnimState;-><init>()V
+.field public static final icon_group:I = 0x7f0b03f9
 
-    sget-object v3, LIi/d;->o:LIi/d$a;
+.field public static final image:I = 0x7f0b0403
 
-    const-wide/16 v4, 0x0
+.field public static final indicator_container:I = 0x7f0b041d
 
-    invoke-virtual {v1, v3, v4, v5}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+.field public static final indicator_locked_body:I = 0x7f0b041f
 
-    move-result-object v1
+.field public static final indicator_locked_header:I = 0x7f0b0420
 
-    invoke-virtual {v1, p0, v4, v5}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+.field public static final info:I = 0x7f0b042a
 
-    move-result-object v1
+.field public static final italic:I = 0x7f0b0433
 
-    new-instance v4, Lmiuix/animation/controller/AnimState;
+.field public static final label:I = 0x7f0b0463
 
-    const-string v5, "end"
+.field public static final landscape:I = 0x7f0b0467
 
-    invoke-direct {v4, v5}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
+.field public static final line1:I = 0x7f0b0488
 
-    const-wide/high16 v5, 0x3ff0000000000000L    # 1.0
+.field public static final line3:I = 0x7f0b0489
 
-    invoke-virtual {v4, v3, v5, v6}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+.field public static final listMode:I = 0x7f0b048b
 
-    move-result-object v3
+.field public static final list_item:I = 0x7f0b048c
 
-    iget v4, v2, LIi/d;->j:F
+.field public static final loading_progress:I = 0x7f0b04e0
 
-    float-to-double v4, v4
+.field public static final loading_progress_up:I = 0x7f0b04e1
 
-    invoke-virtual {v3, p0, v4, v5}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+.field public static final mask:I = 0x7f0b0542
 
-    move-result-object p0
+.field public static final message:I = 0x7f0b0569
 
-    invoke-static {v2}, Lmiuix/animation/Folme;->use(Lmiuix/animation/FolmeObject;)Lmiuix/animation/Folme$ObjectFolmeImpl;
+.field public static final mirrored_text_group:I = 0x7f0b057c
 
-    iget-object v2, v2, LIi/d;->c:Lmiuix/animation/Folme$ObjectFolmeImpl;
+.field public static final miuix_animation_tag_foreground_color:I = 0x7f0b0591
 
-    invoke-virtual {v2, v1}, Lmiuix/animation/Folme$SimpleFolmeImpl;->resetTo(Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+.field public static final miuix_animation_tag_hover_set_translation_x:I = 0x7f0b0592
 
-    move-result-object v1
+.field public static final miuix_animation_tag_init_layout:I = 0x7f0b0593
 
-    filled-new-array {v9}, [Lmiuix/animation/base/AnimConfig;
+.field public static final miuix_animation_tag_is_dragging:I = 0x7f0b0594
 
-    move-result-object v2
+.field public static final miuix_animation_tag_listview_pos:I = 0x7f0b0595
 
-    invoke-interface {v1, p0, v2}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
+.field public static final miuix_animation_tag_set_height:I = 0x7f0b0596
 
-    return v0
+.field public static final miuix_animation_tag_set_width:I = 0x7f0b0597
 
-    :cond_2
-    :goto_0
-    return v1
-.end method
+.field public static final miuix_animation_tag_touch_listener:I = 0x7f0b0598
+
+.field public static final miuix_animation_tag_view_hover_corners:I = 0x7f0b0599
+
+.field public static final miuix_animation_tag_view_touch_corners:I = 0x7f0b059a
+
+.field public static final miuix_animation_tag_view_touch_padding_rect:I = 0x7f0b059b
+
+.field public static final miuix_animation_tag_view_touch_rect:I = 0x7f0b059c
+
+.field public static final miuix_animation_tag_view_touch_rect_gravity:I = 0x7f0b059d
+
+.field public static final miuix_animation_tag_view_touch_rect_location_mode:I = 0x7f0b059e
+
+.field public static final miuix_animation_tag_view_touch_rect_offset_x:I = 0x7f0b059f
+
+.field public static final miuix_animation_tag_view_touch_rect_offset_y:I = 0x7f0b05a0
+
+.field public static final miuix_textinput_error:I = 0x7f0b05ad
+
+.field public static final miuix_textinput_helper_text:I = 0x7f0b05ae
+
+.field public static final multiply:I = 0x7f0b0600
+
+.field public static final none:I = 0x7f0b062e
+
+.field public static final normal:I = 0x7f0b062f
+
+.field public static final notification_background:I = 0x7f0b0631
+
+.field public static final notification_main_column:I = 0x7f0b0632
+
+.field public static final notification_main_column_container:I = 0x7f0b0633
+
+.field public static final off:I = 0x7f0b0637
+
+.field public static final on:I = 0x7f0b063a
+
+.field public static final parentPanel:I = 0x7f0b068f
+
+.field public static final polite:I = 0x7f0b06ac
+
+.field public static final popup_arrow:I = 0x7f0b06ad
+
+.field public static final portrait:I = 0x7f0b06b9
+
+.field public static final progress_circular:I = 0x7f0b0700
+
+.field public static final progress_horizontal:I = 0x7f0b0701
+
+.field public static final radio:I = 0x7f0b0706
+
+.field public static final right_icon:I = 0x7f0b0730
+
+.field public static final right_side:I = 0x7f0b0731
+
+.field public static final screen:I = 0x7f0b0767
+
+.field public static final scrollIndicatorDown:I = 0x7f0b0775
+
+.field public static final scrollIndicatorUp:I = 0x7f0b0776
+
+.field public static final scrollView:I = 0x7f0b0777
+
+.field public static final search_badge:I = 0x7f0b077a
+
+.field public static final search_bar:I = 0x7f0b077b
+
+.field public static final search_button:I = 0x7f0b077c
+
+.field public static final search_close_btn:I = 0x7f0b077d
+
+.field public static final search_edit_frame:I = 0x7f0b077f
+
+.field public static final search_go_btn:I = 0x7f0b0780
+
+.field public static final search_mag_icon:I = 0x7f0b0781
+
+.field public static final search_plate:I = 0x7f0b0786
+
+.field public static final search_src_text:I = 0x7f0b0787
+
+.field public static final search_voice_btn:I = 0x7f0b0789
+
+.field public static final select_dialog_listview:I = 0x7f0b0796
+
+.field public static final shortcut:I = 0x7f0b07aa
+
+.field public static final spacer:I = 0x7f0b07f7
+
+.field public static final special_effects_controller_view_tag:I = 0x7f0b07f9
+
+.field public static final split_action_bar:I = 0x7f0b0805
+
+.field public static final spring_back:I = 0x7f0b080b
+
+.field public static final src_atop:I = 0x7f0b0811
+
+.field public static final src_in:I = 0x7f0b0812
+
+.field public static final src_over:I = 0x7f0b0813
+
+.field public static final submenuarrow:I = 0x7f0b0848
+
+.field public static final submit_area:I = 0x7f0b0849
+
+.field public static final tabMode:I = 0x7f0b0852
+
+.field public static final tag_accessibility_actions:I = 0x7f0b0853
+
+.field public static final tag_accessibility_clickable_spans:I = 0x7f0b0854
+
+.field public static final tag_accessibility_heading:I = 0x7f0b0855
+
+.field public static final tag_accessibility_pane_title:I = 0x7f0b0856
+
+.field public static final tag_on_apply_window_listener:I = 0x7f0b0859
+
+.field public static final tag_on_receive_content_listener:I = 0x7f0b085a
+
+.field public static final tag_on_receive_content_mime_types:I = 0x7f0b085b
+
+.field public static final tag_screen_reader_focusable:I = 0x7f0b085d
+
+.field public static final tag_state_description:I = 0x7f0b0861
+
+.field public static final tag_transition_group:I = 0x7f0b0862
+
+.field public static final tag_unhandled_key_event_manager:I = 0x7f0b0863
+
+.field public static final tag_unhandled_key_listeners:I = 0x7f0b0864
+
+.field public static final tag_window_insets_animation_callback:I = 0x7f0b0865
+
+.field public static final text:I = 0x7f0b0866
+
+.field public static final text2:I = 0x7f0b0867
+
+.field public static final textSpacerNoButtons:I = 0x7f0b086a
+
+.field public static final textSpacerNoTitle:I = 0x7f0b086b
+
+.field public static final text_group:I = 0x7f0b087e
+
+.field public static final time:I = 0x7f0b089c
+
+.field public static final title:I = 0x7f0b08bd
+
+.field public static final titleDividerNoCustom:I = 0x7f0b08be
+
+.field public static final title_layout:I = 0x7f0b08c0
+
+.field public static final title_template:I = 0x7f0b08c2
+
+.field public static final topPanel:I = 0x7f0b08c9
+
+.field public static final tracking_progress:I = 0x7f0b0905
+
+.field public static final tracking_progress_label:I = 0x7f0b0906
+
+.field public static final tracking_progress_up:I = 0x7f0b0907
+
+.field public static final tracking_progress_up_container:I = 0x7f0b0908
+
+.field public static final tracking_progress_up_label:I = 0x7f0b0909
+
+.field public static final unchecked:I = 0x7f0b094f
+
+.field public static final uniform:I = 0x7f0b0950
+
+.field public static final up:I = 0x7f0b0953
+
+.field public static final view_tree_lifecycle_owner:I = 0x7f0b09a0
+
+.field public static final view_tree_saved_state_registry_owner:I = 0x7f0b09a2
+
+.field public static final view_tree_view_model_store_owner:I = 0x7f0b09a3
+
+.field public static final visible_removing_fragment_view_tag:I = 0x7f0b09a6
+
+.field public static final wrap_content:I = 0x7f0b0a75

@@ -115,7 +115,7 @@
 
     if-nez v1, :cond_1
 
-    invoke-static {v3}, Lcom/android/camera/data/data/l;->v0(Z)V
+    invoke-static {v3}, Lcom/android/camera/data/data/k;->v0(Z)V
 
     iget-object p1, p0, Lcom/android/camera/VolumeControlPanel;->o:Lcom/android/camera/VolumeControlPanel$a;
 
@@ -128,7 +128,7 @@
 
     if-lez p1, :cond_2
 
-    invoke-static {v2}, Lcom/android/camera/data/data/l;->v0(Z)V
+    invoke-static {v2}, Lcom/android/camera/data/data/k;->v0(Z)V
 
     iget-object p1, p0, Lcom/android/camera/VolumeControlPanel;->o:Lcom/android/camera/VolumeControlPanel$a;
 
@@ -148,23 +148,23 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setClipToOutline(Z)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v2, v1, Le0/o;->s:I
+    iget v2, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v2}, Le0/o;->B(I)I
+    invoke-virtual {v1, v2}, Lg0/s;->B(I)I
 
     move-result v1
 
-    invoke-static {v1}, Lcom/android/camera/data/data/l;->m(I)F
+    invoke-static {v1}, Lcom/android/camera/data/data/k;->m(I)F
 
     move-result v1
 
     iput v1, p0, Lcom/android/camera/VolumeControlPanel;->a:F
 
-    sget-object v1, LA/H3;->VolumeControl:[I
+    sget-object v1, LC/g3;->VolumeControl:[I
 
     const/4 v2, 0x0
 
@@ -392,7 +392,7 @@
 
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v5, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return-void
 .end method
@@ -457,13 +457,13 @@
 
     if-gtz v0, :cond_1
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->r()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->r()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {v4}, Lcom/android/camera/data/data/l;->v0(Z)V
+    invoke-static {v4}, Lcom/android/camera/data/data/k;->v0(Z)V
 
     iget-object v0, p0, Lcom/android/camera/VolumeControlPanel;->o:Lcom/android/camera/VolumeControlPanel$a;
 
@@ -482,13 +482,13 @@
 
     if-lez v0, :cond_2
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->r()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->r()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    invoke-static {v3}, Lcom/android/camera/data/data/l;->v0(Z)V
+    invoke-static {v3}, Lcom/android/camera/data/data/k;->v0(Z)V
 
     iget-object v0, p0, Lcom/android/camera/VolumeControlPanel;->o:Lcom/android/camera/VolumeControlPanel$a;
 
@@ -517,13 +517,13 @@
 
     if-ltz v1, :cond_4
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->r()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->r()Z
 
     move-result v1
 
     if-eqz v1, :cond_4
 
-    invoke-static {v4}, Lcom/android/camera/data/data/l;->v0(Z)V
+    invoke-static {v4}, Lcom/android/camera/data/data/k;->v0(Z)V
 
     iget-object v1, p0, Lcom/android/camera/VolumeControlPanel;->o:Lcom/android/camera/VolumeControlPanel$a;
 
@@ -542,13 +542,13 @@
 
     if-gez v1, :cond_5
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->r()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->r()Z
 
     move-result v1
 
     if-nez v1, :cond_5
 
-    invoke-static {v3}, Lcom/android/camera/data/data/l;->v0(Z)V
+    invoke-static {v3}, Lcom/android/camera/data/data/k;->v0(Z)V
 
     iget-object v1, p0, Lcom/android/camera/VolumeControlPanel;->o:Lcom/android/camera/VolumeControlPanel$a;
 
@@ -561,15 +561,15 @@
     goto :goto_2
 
     :cond_6
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "M_proVideo_"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -577,21 +577,21 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -599,7 +599,7 @@
 
     const-string v2, "attr_pro_mode_adjust_volume_control_click"
 
-    invoke-virtual {v0, v1, v2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, v2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     iget v1, p0, Lcom/android/camera/VolumeControlPanel;->a:F
 
@@ -609,9 +609,9 @@
 
     const-string v2, "attr_pro_mode_adjust_volume_control_value"
 
-    invoke-virtual {v0, v1, v2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, v2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     iget-object v0, p0, Lcom/android/camera/VolumeControlPanel;->o:Lcom/android/camera/VolumeControlPanel$a;
 
@@ -627,7 +627,7 @@
     :cond_7
     const-string p1, "VolumeControlPanel"
 
-    const-string v2, "onTouchEvent:ACTION_DOWN"
+    const-string/jumbo v2, "onTouchEvent:ACTION_DOWN"
 
     invoke-static {p1, v2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -647,7 +647,7 @@
 
     const-string/jumbo v1, "slide"
 
-    invoke-static {p1, v0, v1, p0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1, p0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     return v3
 .end method
@@ -791,13 +791,13 @@
     iput v2, p0, Lcom/android/camera/VolumeControlPanel;->a:F
 
     :goto_4
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget v0, p1, Le0/o;->s:I
+    iget v0, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, v0}, Le0/o;->B(I)I
+    invoke-virtual {p1, v0}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -810,17 +810,17 @@
     if-ne p1, v0, :cond_8
 
     :cond_7
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/g;
+    const-class v1, Ld0/g;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/g;
+    check-cast v0, Ld0/g;
 
     iget v1, p0, Lcom/android/camera/VolumeControlPanel;->a:F
 
@@ -834,19 +834,19 @@
 
     invoke-virtual {v0, p1, v1}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/s;
+    const-class v0, LX3/s;
 
-    invoke-virtual {p1, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p1, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/M0;
+    new-instance v0, LA2/t;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, LA/M0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LA2/t;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

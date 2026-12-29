@@ -161,11 +161,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
-
     :cond_0
     iget v3, p0, Lcom/google/android/exoplayer2/text/SubtitleExtractor;->bytesRead:I
 
@@ -272,7 +267,9 @@
 
     return-void
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     const-string v0, "SubtitleDecoder failed."
 
     invoke-static {v0, p0}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
@@ -377,12 +374,11 @@
     :cond_3
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_4
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -428,12 +424,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 

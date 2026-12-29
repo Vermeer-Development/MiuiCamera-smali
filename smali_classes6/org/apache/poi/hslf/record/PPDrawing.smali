@@ -108,9 +108,9 @@
     invoke-direct {v6}, Lorg/apache/poi/ddf/DefaultEscherRecordFactory;-><init>()V
 
     .line 8
-    new-instance p1, Ljava/util/Vector;
+    new-instance v10, Ljava/util/Vector;
 
-    invoke-direct {p1}, Ljava/util/Vector;-><init>()V
+    invoke-direct {v10}, Ljava/util/Vector;-><init>()V
 
     const/16 v8, 0x8
 
@@ -118,89 +118,86 @@
 
     move-object v5, p0
 
-    move-object v10, p1
-
     .line 9
     invoke-direct/range {v5 .. v10}, Lorg/apache/poi/hslf/record/PPDrawing;->findEscherChildren(Lorg/apache/poi/ddf/DefaultEscherRecordFactory;[BIILjava/util/Vector;)V
 
     .line 10
-    invoke-virtual {p1}, Ljava/util/Vector;->size()I
+    invoke-virtual {v10}, Ljava/util/Vector;->size()I
 
-    move-result p2
+    move-result p0
 
-    new-array p2, p2, [Lorg/apache/poi/ddf/EscherRecord;
+    new-array p0, p0, [Lorg/apache/poi/ddf/EscherRecord;
 
-    invoke-virtual {p1, p2}, Ljava/util/Vector;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {v10, p0}, Ljava/util/Vector;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    check-cast p1, [Lorg/apache/poi/ddf/EscherRecord;
+    check-cast p0, [Lorg/apache/poi/ddf/EscherRecord;
 
-    iput-object p1, p0, Lorg/apache/poi/hslf/record/PPDrawing;->childRecords:[Lorg/apache/poi/ddf/EscherRecord;
+    iput-object p0, v5, Lorg/apache/poi/hslf/record/PPDrawing;->childRecords:[Lorg/apache/poi/ddf/EscherRecord;
 
-    const/4 p2, 0x1
+    const/4 p1, 0x1
 
     .line 11
-    array-length p3, p1
+    array-length p2, p0
 
-    if-ne p2, p3, :cond_0
+    if-ne p1, p2, :cond_0
 
-    aget-object p1, p1, v2
+    aget-object p0, p0, v2
 
-    invoke-virtual {p1}, Lorg/apache/poi/ddf/EscherRecord;->getRecordId()S
+    invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherRecord;->getRecordId()S
 
-    move-result p1
+    move-result p0
 
-    const/16 p2, -0xffe
+    const/16 p1, -0xffe
 
-    if-ne p2, p1, :cond_0
+    if-ne p1, p0, :cond_0
 
-    iget-object p1, p0, Lorg/apache/poi/hslf/record/PPDrawing;->childRecords:[Lorg/apache/poi/ddf/EscherRecord;
+    iget-object p0, v5, Lorg/apache/poi/hslf/record/PPDrawing;->childRecords:[Lorg/apache/poi/ddf/EscherRecord;
 
-    aget-object p1, p1, v2
+    aget-object p0, p0, v2
 
-    instance-of p2, p1, Lorg/apache/poi/ddf/EscherContainerRecord;
+    instance-of p1, p0, Lorg/apache/poi/ddf/EscherContainerRecord;
 
-    if-eqz p2, :cond_0
+    if-eqz p1, :cond_0
 
     .line 12
-    check-cast p1, Lorg/apache/poi/ddf/EscherContainerRecord;
+    check-cast p0, Lorg/apache/poi/ddf/EscherContainerRecord;
 
-    invoke-direct {p0, p1}, Lorg/apache/poi/hslf/record/PPDrawing;->findInDgContainer(Lorg/apache/poi/ddf/EscherContainerRecord;)[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
+    invoke-direct {v5, p0}, Lorg/apache/poi/hslf/record/PPDrawing;->findInDgContainer(Lorg/apache/poi/ddf/EscherContainerRecord;)[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lorg/apache/poi/hslf/record/PPDrawing;->textboxWrappers:[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
+    iput-object p0, v5, Lorg/apache/poi/hslf/record/PPDrawing;->textboxWrappers:[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
 
-    goto :goto_0
+    return-void
 
     .line 13
     :cond_0
-    new-instance p1, Ljava/util/Vector;
+    new-instance p0, Ljava/util/Vector;
 
-    invoke-direct {p1}, Ljava/util/Vector;-><init>()V
+    invoke-direct {p0}, Ljava/util/Vector;-><init>()V
 
     .line 14
-    iget-object p2, p0, Lorg/apache/poi/hslf/record/PPDrawing;->childRecords:[Lorg/apache/poi/ddf/EscherRecord;
+    iget-object p1, v5, Lorg/apache/poi/hslf/record/PPDrawing;->childRecords:[Lorg/apache/poi/ddf/EscherRecord;
 
-    invoke-direct {p0, p2, p1}, Lorg/apache/poi/hslf/record/PPDrawing;->findEscherTextboxRecord([Lorg/apache/poi/ddf/EscherRecord;Ljava/util/Vector;)V
+    invoke-direct {v5, p1, p0}, Lorg/apache/poi/hslf/record/PPDrawing;->findEscherTextboxRecord([Lorg/apache/poi/ddf/EscherRecord;Ljava/util/Vector;)V
 
     .line 15
-    invoke-virtual {p1}, Ljava/util/Vector;->size()I
+    invoke-virtual {p0}, Ljava/util/Vector;->size()I
 
-    move-result p2
+    move-result p1
 
-    new-array p2, p2, [Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
+    new-array p1, p1, [Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
 
-    invoke-virtual {p1, p2}, Ljava/util/Vector;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Ljava/util/Vector;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    check-cast p1, [Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
+    check-cast p0, [Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
 
-    iput-object p1, p0, Lorg/apache/poi/hslf/record/PPDrawing;->textboxWrappers:[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
+    iput-object p0, v5, Lorg/apache/poi/hslf/record/PPDrawing;->textboxWrappers:[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
 
-    :goto_0
     return-void
 .end method
 
@@ -449,7 +446,7 @@
 
     const-string v7, " - "
 
-    invoke-static {p3, v3, v6, v7}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v3, v6, v7}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -464,7 +461,7 @@
 
     const-string v6, " but getRecordSize() returned "
 
-    invoke-static {v0, v5, v6}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v5, v6}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -496,21 +493,13 @@
     move v0, v3
 
     :goto_0
-    add-int v5, p3, v0
+    add-int/2addr p3, v0
 
-    sub-int v6, p4, v0
+    sub-int/2addr p4, v0
 
-    if-lt v6, v1, :cond_2
+    if-lt p4, v1, :cond_2
 
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move-object v4, p2
-
-    move-object v7, p5
-
-    invoke-direct/range {v2 .. v7}, Lorg/apache/poi/hslf/record/PPDrawing;->findEscherChildren(Lorg/apache/poi/ddf/DefaultEscherRecordFactory;[BIILjava/util/Vector;)V
+    invoke-direct/range {p0 .. p5}, Lorg/apache/poi/hslf/record/PPDrawing;->findEscherChildren(Lorg/apache/poi/ddf/DefaultEscherRecordFactory;[BIILjava/util/Vector;)V
 
     :cond_2
     return-void

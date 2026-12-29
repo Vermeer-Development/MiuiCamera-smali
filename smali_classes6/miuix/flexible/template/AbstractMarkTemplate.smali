@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Lmiuix/flexible/template/b;
-.implements Lbi/b$a;
+.implements Lfi/b$a;
 
 
 # static fields
@@ -26,11 +26,11 @@
 
 .field private mLevelCallback:Lmiuix/flexible/view/HyperCellLayout$b;
 
-.field private mLevelSupplier:Lci/a;
+.field private mLevelSupplier:Lgi/a;
 
 .field private mRowSpacing:I
 
-.field private mViewList:Lbi/c;
+.field private mViewList:Lfi/c;
 
 
 # direct methods
@@ -52,10 +52,10 @@
     return-void
 .end method
 
-.method public static synthetic a(Lmiuix/flexible/template/AbstractMarkTemplate;Lbi/d;Lbi/d;)I
+.method public static synthetic a(Lmiuix/flexible/template/AbstractMarkTemplate;Lfi/d;Lfi/d;)I
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->lambda$measureViewList$0(Lbi/d;Lbi/d;)I
+    invoke-direct {p0, p1, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->lambda$measureViewList$0(Lfi/d;Lfi/d;)I
 
     move-result p0
 
@@ -196,14 +196,14 @@
     return-object v0
 .end method
 
-.method private synthetic lambda$measureViewList$0(Lbi/d;Lbi/d;)I
+.method private synthetic lambda$measureViewList$0(Lfi/d;Lfi/d;)I
     .locals 0
 
-    invoke-virtual {p0, p1}, Lmiuix/flexible/template/AbstractMarkTemplate;->getViewNodePriority(Lbi/d;)I
+    invoke-virtual {p0, p1}, Lmiuix/flexible/template/AbstractMarkTemplate;->getViewNodePriority(Lfi/d;)I
 
     move-result p1
 
-    invoke-virtual {p0, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->getViewNodePriority(Lbi/d;)I
+    invoke-virtual {p0, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->getViewNodePriority(Lfi/d;)I
 
     move-result p0
 
@@ -212,525 +212,480 @@
     return p0
 .end method
 
-.method private layoutViewList(Lbi/c;ZIII)V
-    .locals 18
+.method private layoutViewList(Lfi/c;ZIII)V
+    .locals 17
 
-    move-object/from16 v8, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v9, p1
+    move-object/from16 v8, p1
 
-    iget v0, v9, Lbi/d;->c:I
+    iget v1, v8, Lfi/d;->c:I
 
-    add-int v0, p4, v0
+    add-int v1, p4, v1
 
-    iget v1, v9, Lbi/d;->d:I
+    iget v2, v8, Lfi/d;->d:I
 
-    add-int v1, p5, v1
+    add-int v2, p5, v2
 
-    new-instance v2, Ljava/util/ArrayList;
+    new-instance v3, Ljava/util/ArrayList;
 
-    iget-object v3, v9, Lbi/c;->g:Ljava/util/ArrayList;
+    iget-object v4, v8, Lfi/c;->g:Ljava/util/ArrayList;
 
-    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v3, v4}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
 
-    move-result v3
+    move-result v4
 
-    const/4 v10, 0x1
+    const/4 v9, 0x1
 
-    sub-int/2addr v3, v10
+    sub-int/2addr v4, v9
 
     :goto_0
-    const/16 v11, 0x50
+    const/16 v10, 0x50
 
-    const/4 v12, 0x5
+    const/4 v11, 0x5
 
-    if-ltz v3, :cond_3
+    if-ltz v4, :cond_3
 
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Lbi/d;
-
-    iget-object v5, v4, Lbi/d;->b:Landroid/view/View;
-
-    if-eqz v5, :cond_2
-
-    invoke-virtual {v8, v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v5
 
-    iget v5, v5, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+    check-cast v5, Lfi/d;
 
-    iget v6, v9, Lbi/c;->f:I
+    iget-object v6, v5, Lfi/d;->b:Landroid/view/View;
 
-    if-ne v6, v10, :cond_0
+    if-eqz v6, :cond_2
 
-    and-int/lit8 v7, v5, 0x7
+    invoke-virtual {v0, v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
 
-    if-eq v7, v12, :cond_1
+    move-result-object v6
+
+    iget v6, v6, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+
+    iget v7, v8, Lfi/c;->f:I
+
+    if-ne v7, v9, :cond_0
+
+    and-int/lit8 v12, v6, 0x7
+
+    if-eq v12, v11, :cond_1
 
     :cond_0
-    if-nez v6, :cond_2
+    if-nez v7, :cond_2
 
-    and-int/lit8 v5, v5, 0x70
+    and-int/lit8 v6, v6, 0x70
 
-    if-ne v5, v11, :cond_2
+    if-ne v6, v10, :cond_2
 
     :cond_1
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
-    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_2
-    add-int/lit8 v3, v3, -0x1
+    add-int/lit8 v4, v4, -0x1
 
     goto :goto_0
 
     :cond_3
-    invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v3}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v13
+    move-result-object v12
 
     move/from16 v6, p4
 
     move/from16 v7, p5
 
-    move v14, v0
+    move v13, v1
 
-    move v15, v1
+    move v14, v2
 
     :goto_1
-    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v12}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_10
+    if-eqz v1, :cond_10
 
-    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lbi/d;
+    check-cast v1, Lfi/d;
 
-    instance-of v1, v0, Lbi/c;
+    instance-of v2, v1, Lfi/c;
 
-    const/16 v2, 0x10
+    const/16 v3, 0x10
 
-    const/4 v3, 0x2
+    const/4 v4, 0x2
 
-    if-eqz v1, :cond_8
+    if-eqz v2, :cond_7
 
-    move-object v5, v0
+    check-cast v1, Lfi/c;
 
-    check-cast v5, Lbi/c;
+    iget-object v2, v1, Lfi/c;->g:Ljava/util/ArrayList;
 
-    iget-object v0, v5, Lbi/c;->g:Ljava/util/ArrayList;
+    const/4 v5, 0x0
 
-    const/4 v1, 0x0
+    invoke-virtual {v2, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    move-result-object v2
 
-    move-result-object v0
+    check-cast v2, Lfi/d;
 
-    check-cast v0, Lbi/d;
+    iget-object v2, v2, Lfi/d;->b:Landroid/view/View;
 
-    iget-object v0, v0, Lbi/d;->b:Landroid/view/View;
+    invoke-virtual {v0, v2}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
 
-    invoke-virtual {v8, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
+    move-result-object v2
 
-    move-result-object v0
+    iget v5, v8, Lfi/c;->f:I
 
-    iget v1, v9, Lbi/c;->f:I
+    if-ne v5, v9, :cond_4
 
-    if-ne v1, v10, :cond_4
+    iget v15, v2, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
 
-    iget v4, v0, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+    and-int/lit8 v15, v15, 0x70
 
-    and-int/lit8 v4, v4, 0x70
+    if-ne v15, v3, :cond_4
 
-    if-ne v4, v2, :cond_4
+    iget v2, v8, Lfi/d;->d:I
 
-    iget v0, v9, Lbi/d;->d:I
+    iget v3, v1, Lfi/d;->d:I
 
-    iget v1, v5, Lbi/d;->d:I
+    invoke-static {v2, v3, v4, v7}, LC/g2;->c(IIII)I
 
-    invoke-static {v0, v1, v3, v7}, LFa/b;->b(IIII)I
+    move-result v2
 
-    move-result v0
+    move/from16 v3, p3
 
-    move/from16 v16, v0
+    move v5, v2
 
     move v4, v6
+
+    :goto_2
+    move/from16 v2, p2
 
     goto :goto_3
 
     :cond_4
-    if-nez v1, :cond_5
+    if-nez v5, :cond_5
 
-    iget v0, v0, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+    iget v2, v2, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
 
-    and-int/lit8 v0, v0, 0x7
+    and-int/lit8 v2, v2, 0x7
 
-    if-ne v0, v10, :cond_5
+    if-ne v2, v9, :cond_5
 
-    iget v0, v9, Lbi/d;->c:I
+    iget v2, v8, Lfi/d;->c:I
 
-    iget v1, v5, Lbi/d;->c:I
+    iget v3, v1, Lfi/d;->c:I
 
-    invoke-static {v0, v1, v3, v6}, LFa/b;->b(IIII)I
+    invoke-static {v2, v3, v4, v6}, LC/g2;->c(IIII)I
 
-    move-result v0
+    move-result v2
 
-    move v4, v0
+    move/from16 v3, p3
 
-    :goto_2
-    move/from16 v16, v7
+    move v4, v2
 
-    goto :goto_3
-
-    :cond_5
-    move v4, v6
+    move v5, v7
 
     goto :goto_2
 
-    :goto_3
-    move-object/from16 v0, p0
-
-    move-object v1, v5
-
+    :cond_5
     move/from16 v2, p2
 
     move/from16 v3, p3
 
-    move-object v11, v5
+    move v4, v6
 
-    move/from16 v5, v16
+    move v5, v7
 
-    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->layoutViewList(Lbi/c;ZIII)V
+    :goto_3
+    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->layoutViewList(Lfi/c;ZIII)V
 
-    iget v0, v9, Lbi/c;->f:I
+    iget v2, v8, Lfi/c;->f:I
 
-    if-ne v0, v10, :cond_6
+    if-ne v2, v9, :cond_6
 
-    iget v0, v11, Lbi/d;->c:I
+    iget v1, v1, Lfi/d;->c:I
 
-    iget v1, v8, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+    iget v2, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
 
-    add-int/2addr v0, v1
+    add-int/2addr v1, v2
 
-    add-int/2addr v6, v0
+    add-int/2addr v6, v1
 
-    goto :goto_4
+    goto/16 :goto_9
 
     :cond_6
-    iget v0, v11, Lbi/d;->d:I
+    iget v1, v1, Lfi/d;->d:I
 
-    iget v1, v8, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    iget v2, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    add-int/2addr v0, v1
+    add-int/2addr v1, v2
 
-    add-int/2addr v7, v0
+    add-int/2addr v7, v1
+
+    goto/16 :goto_9
 
     :cond_7
-    :goto_4
-    move/from16 v17, v10
+    iget-object v2, v1, Lfi/d;->b:Landroid/view/View;
 
-    const/16 v10, 0x50
+    if-eqz v2, :cond_f
 
-    goto/16 :goto_c
+    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
 
-    :cond_8
-    iget-object v1, v0, Lbi/d;->b:Landroid/view/View;
+    move-result v2
 
-    if-eqz v1, :cond_7
+    const/16 v5, 0x8
 
-    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
+    if-eq v2, v5, :cond_f
 
-    move-result v1
+    iget-object v2, v1, Lfi/d;->b:Landroid/view/View;
 
-    const/16 v4, 0x8
+    invoke-virtual {v0, v2}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
 
-    if-eq v1, v4, :cond_7
+    move-result-object v5
 
-    iget-object v1, v0, Lbi/d;->b:Landroid/view/View;
+    invoke-virtual {v5}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginStart()I
 
-    invoke-virtual {v8, v1}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
+    move-result v15
 
-    move-result-object v4
+    add-int/2addr v15, v6
 
-    invoke-virtual {v4}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginStart()I
+    iget v4, v5, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    move-result v5
+    add-int/2addr v4, v7
 
-    add-int/2addr v5, v6
+    iget v3, v8, Lfi/c;->f:I
 
-    iget v11, v4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    if-ne v3, v9, :cond_b
 
-    add-int/2addr v11, v7
-
-    iget v3, v9, Lbi/c;->f:I
-
-    if-ne v3, v10, :cond_c
-
-    iget v3, v4, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+    iget v3, v5, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
 
     and-int/lit8 v3, v3, 0x7
 
-    if-ne v3, v12, :cond_9
+    if-ne v3, v11, :cond_8
 
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v3
+
+    sub-int v3, v13, v3
+
+    invoke-virtual {v5}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginEnd()I
+
+    move-result v15
+
+    sub-int v15, v3, v15
+
+    iget v3, v1, Lfi/d;->c:I
+
+    iget v9, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+
+    add-int/2addr v3, v9
+
+    sub-int/2addr v13, v3
+
+    goto :goto_4
+
+    :cond_8
+    iget v3, v1, Lfi/d;->c:I
+
+    iget v9, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+
+    add-int/2addr v3, v9
+
+    add-int/2addr v6, v3
+
+    :goto_4
+    iget v3, v5, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+
+    and-int/lit8 v3, v3, 0x70
+
+    if-ne v3, v10, :cond_a
+
+    iget v1, v8, Lfi/d;->d:I
+
+    add-int/2addr v1, v7
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v3
+
+    sub-int/2addr v1, v3
+
+    iget v3, v5, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+
+    sub-int v4, v1, v3
+
+    :cond_9
+    :goto_5
+    move v5, v4
+
+    move/from16 v16, v14
+
+    move v4, v15
+
+    const/4 v9, 0x1
+
+    :goto_6
+    move v14, v7
+
+    move v15, v13
+
+    move v13, v6
+
+    goto :goto_8
+
+    :cond_a
+    const/16 v9, 0x10
+
+    if-ne v3, v9, :cond_9
+
+    iget v3, v8, Lfi/d;->d:I
+
+    iget v1, v1, Lfi/d;->d:I
+
+    const/4 v4, 0x2
+
+    invoke-static {v3, v1, v4, v7}, LC/g2;->c(IIII)I
+
+    move-result v1
+
+    iget v3, v5, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    add-int v4, v1, v3
+
+    goto :goto_5
+
+    :cond_b
+    iget v3, v5, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+
+    and-int/lit8 v3, v3, 0x70
+
+    if-ne v3, v10, :cond_c
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v3
 
     sub-int v3, v14, v3
 
-    invoke-virtual {v4}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginEnd()I
+    iget v4, v5, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    move-result v5
+    sub-int v4, v3, v4
 
-    sub-int v5, v3, v5
+    iget v3, v1, Lfi/d;->d:I
 
-    iget v3, v0, Lbi/d;->c:I
+    iget v9, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    iget v10, v8, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
-
-    add-int/2addr v3, v10
+    add-int/2addr v3, v9
 
     sub-int/2addr v14, v3
-
-    goto :goto_5
-
-    :cond_9
-    iget v3, v0, Lbi/d;->c:I
-
-    iget v10, v8, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
-
-    add-int/2addr v3, v10
-
-    add-int/2addr v6, v3
-
-    :goto_5
-    iget v3, v4, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
-
-    and-int/lit8 v3, v3, 0x70
-
-    const/16 v10, 0x50
-
-    if-ne v3, v10, :cond_a
-
-    iget v0, v9, Lbi/d;->d:I
-
-    add-int/2addr v0, v7
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v2
-
-    sub-int/2addr v0, v2
-
-    iget v2, v4, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
-
-    sub-int/2addr v0, v2
-
-    :goto_6
-    move v4, v5
-
-    move v11, v6
-
-    move/from16 v16, v15
-
-    const/4 v3, 0x1
-
-    const/16 v10, 0x50
-
-    move v5, v0
-
-    :goto_7
-    move v15, v14
-
-    move v14, v7
-
-    goto/16 :goto_b
-
-    :cond_a
-    if-ne v3, v2, :cond_b
-
-    iget v2, v9, Lbi/d;->d:I
-
-    iget v0, v0, Lbi/d;->d:I
-
-    const/4 v3, 0x2
-
-    invoke-static {v2, v0, v3, v7}, LFa/b;->b(IIII)I
-
-    move-result v0
-
-    iget v2, v4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    add-int/2addr v0, v2
-
-    goto :goto_6
-
-    :cond_b
-    move v4, v5
-
-    move v5, v11
-
-    move/from16 v16, v15
-
-    const/4 v3, 0x1
-
-    const/16 v10, 0x50
-
-    :goto_8
-    move v11, v6
 
     goto :goto_7
 
     :cond_c
-    iget v2, v4, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+    iget v3, v1, Lfi/d;->d:I
 
-    and-int/lit8 v2, v2, 0x70
+    iget v9, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    const/16 v10, 0x50
+    add-int/2addr v3, v9
 
-    if-ne v2, v10, :cond_d
+    add-int/2addr v7, v3
 
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+    :goto_7
+    iget v3, v5, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
 
-    move-result v2
+    and-int/lit8 v3, v3, 0x7
 
-    sub-int v2, v15, v2
+    if-ne v3, v11, :cond_d
 
-    iget v3, v4, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v1, v8, Lfi/d;->c:I
 
-    sub-int v11, v2, v3
+    add-int/2addr v1, v6
 
-    iget v2, v0, Lbi/d;->d:I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    iget v3, v8, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    move-result v3
 
-    add-int/2addr v2, v3
+    sub-int/2addr v1, v3
 
-    sub-int/2addr v15, v2
+    invoke-virtual {v5}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginEnd()I
 
-    goto :goto_9
+    move-result v3
+
+    sub-int v15, v1, v3
+
+    goto :goto_5
 
     :cond_d
-    iget v2, v0, Lbi/d;->d:I
+    const/4 v9, 0x1
 
-    iget v3, v8, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    if-ne v3, v9, :cond_e
 
-    add-int/2addr v2, v3
+    iget v3, v8, Lfi/d;->c:I
 
-    add-int/2addr v7, v2
+    iget v1, v1, Lfi/d;->c:I
 
-    :goto_9
-    iget v2, v4, Lmiuix/flexible/view/HyperCellLayout$a;->d:I
+    const/4 v15, 0x2
 
-    and-int/lit8 v2, v2, 0x7
+    invoke-static {v3, v1, v15, v6}, LC/g2;->c(IIII)I
 
-    if-ne v2, v12, :cond_e
+    move-result v1
 
-    iget v0, v9, Lbi/d;->c:I
+    invoke-virtual {v5}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginStart()I
 
-    add-int/2addr v0, v6
+    move-result v3
 
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v2
-
-    sub-int/2addr v0, v2
-
-    invoke-virtual {v4}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginEnd()I
-
-    move-result v2
-
-    sub-int/2addr v0, v2
-
-    move v4, v0
-
-    move v5, v11
-
-    move/from16 v16, v15
-
-    const/4 v3, 0x1
-
-    goto :goto_8
+    add-int v15, v3, v1
 
     :cond_e
-    const/4 v3, 0x1
+    move v5, v4
 
-    if-ne v2, v3, :cond_f
+    move/from16 v16, v14
 
-    iget v2, v9, Lbi/d;->c:I
+    move v4, v15
 
-    iget v0, v0, Lbi/d;->c:I
+    goto :goto_6
 
-    const/4 v5, 0x2
+    :goto_8
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    invoke-static {v2, v0, v5, v6}, LFa/b;->b(IIII)I
+    move-result v1
 
-    move-result v0
+    add-int v6, v1, v4
 
-    invoke-virtual {v4}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginStart()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v2
+    move-result v1
 
-    add-int/2addr v2, v0
-
-    move v4, v2
-
-    :goto_a
-    move v5, v11
-
-    move/from16 v16, v15
-
-    goto :goto_8
-
-    :cond_f
-    move v4, v5
-
-    goto :goto_a
-
-    :goto_b
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    add-int v6, v0, v4
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    add-int v7, v0, v5
-
-    move-object/from16 v0, p0
-
-    move/from16 v2, p2
-
-    move/from16 v17, v3
+    add-int v7, v1, v5
 
     move/from16 v3, p3
 
+    move-object v1, v2
+
+    move/from16 v2, p2
+
     invoke-virtual/range {v0 .. v7}, Lmiuix/flexible/template/AbstractMarkTemplate;->layoutChildView(Landroid/view/View;ZIIIII)V
 
-    move v6, v11
+    move v6, v13
 
     move v7, v14
 
-    move v14, v15
+    move v13, v15
 
-    move/from16 v15, v16
+    move/from16 v14, v16
 
-    :goto_c
-    move v11, v10
-
-    move/from16 v10, v17
+    :cond_f
+    :goto_9
+    move-object/from16 v0, p0
 
     goto/16 :goto_1
 
@@ -738,10 +693,10 @@
     return-void
 .end method
 
-.method private measureChildView(Lbi/d;IIII)V
+.method private measureChildView(Lfi/d;IIII)V
     .locals 7
 
-    iget-object v0, p1, Lbi/d;->b:Landroid/view/View;
+    iget-object v0, p1, Lfi/d;->b:Landroid/view/View;
 
     invoke-virtual {p0, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
 
@@ -897,735 +852,713 @@
 
     add-int/2addr p3, p0
 
-    iput p2, p1, Lbi/d;->c:I
+    iput p2, p1, Lfi/d;->c:I
 
-    iput p3, p1, Lbi/d;->d:I
+    iput p3, p1, Lfi/d;->d:I
 
     :cond_8
     return-void
 .end method
 
-.method private measureViewList(Lbi/c;Lbi/c;IIII)V
-    .locals 19
+.method private measureViewList(Lfi/c;Lfi/c;IIII)V
+    .locals 18
 
-    move-object/from16 v7, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v8, p1
+    move-object/from16 v7, p1
 
-    move-object/from16 v9, p2
+    move-object/from16 v1, p2
 
-    new-instance v10, Ljava/util/ArrayList;
+    new-instance v8, Ljava/util/ArrayList;
 
-    invoke-direct {v10}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v8}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    iget-object v1, v9, Lbi/c;->g:Ljava/util/ArrayList;
+    iget-object v3, v1, Lfi/c;->g:Ljava/util/ArrayList;
 
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    new-instance v1, Lmiuix/flexible/template/a;
+    new-instance v3, Lmiuix/flexible/template/a;
 
-    invoke-direct {v1, v7}, Lmiuix/flexible/template/a;-><init>(Lmiuix/flexible/template/AbstractMarkTemplate;)V
+    invoke-direct {v3, v0}, Lmiuix/flexible/template/a;-><init>(Lmiuix/flexible/template/AbstractMarkTemplate;)V
 
-    invoke-static {v0, v1}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+    invoke-static {v2, v3}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v11
+    move-result-object v9
 
-    const/4 v13, 0x0
+    const/4 v10, 0x0
 
-    move/from16 v16, v13
+    const/4 v11, 0x0
 
-    const/4 v14, 0x0
+    move v12, v10
 
-    const/4 v15, 0x0
+    move v13, v12
+
+    move v14, v11
 
     :goto_0
-    invoke-interface {v11}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v2
 
-    const/16 v6, 0x8
+    const/16 v15, 0x8
 
-    const/4 v5, 0x1
+    const/4 v3, 0x1
 
-    if-eqz v0, :cond_7
+    if-eqz v2, :cond_7
 
-    invoke-interface {v11}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    move-object v4, v0
+    check-cast v2, Lfi/d;
 
-    check-cast v4, Lbi/d;
+    iget v4, v2, Lfi/d;->e:F
 
-    iget v0, v4, Lbi/d;->e:F
+    cmpl-float v5, v4, v11
 
-    cmpl-float v1, v0, v13
+    if-lez v5, :cond_0
 
-    if-lez v1, :cond_0
+    add-float/2addr v14, v4
 
-    add-float v16, v16, v0
-
-    invoke-virtual {v10, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v8, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_0
-    iget v0, v9, Lbi/c;->f:I
+    iget v4, v1, Lfi/c;->f:I
 
-    if-ne v0, v5, :cond_1
+    if-ne v4, v3, :cond_1
 
-    sub-int v1, p3, v14
-
-    move v3, v1
+    sub-int v5, p3, v12
 
     goto :goto_1
 
     :cond_1
-    move/from16 v3, p3
+    move/from16 v5, p3
 
     :goto_1
-    if-ne v0, v5, :cond_2
+    if-ne v4, v3, :cond_2
 
-    move/from16 v17, p4
+    move/from16 v4, p4
 
     goto :goto_2
 
     :cond_2
-    sub-int v0, p4, v15
-
-    move/from16 v17, v0
+    sub-int v4, p4, v13
 
     :goto_2
-    instance-of v0, v4, Lbi/c;
+    instance-of v6, v2, Lfi/c;
 
-    if-eqz v0, :cond_4
+    if-eqz v6, :cond_4
 
-    move-object v6, v4
-
-    check-cast v6, Lbi/c;
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p2
-
-    move-object v2, v6
-
-    move/from16 v4, v17
-
-    move v12, v5
-
-    move/from16 v5, p5
-
-    move-object v13, v6
+    check-cast v2, Lfi/c;
 
     move/from16 v6, p6
 
-    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lbi/c;Lbi/c;IIII)V
+    move v15, v3
 
-    iget v0, v9, Lbi/c;->f:I
+    move v3, v5
 
-    if-ne v0, v12, :cond_3
+    move/from16 v5, p5
 
-    iget v0, v13, Lbi/d;->c:I
+    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lfi/c;Lfi/c;IIII)V
 
-    iget v1, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+    move-object v6, v1
 
-    add-int/2addr v0, v1
+    iget v1, v6, Lfi/c;->f:I
 
-    add-int/2addr v0, v14
+    if-ne v1, v15, :cond_3
 
-    iget v1, v13, Lbi/d;->d:I
+    iget v1, v2, Lfi/d;->c:I
 
-    invoke-static {v15, v1}, Ljava/lang/Math;->max(II)I
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
 
-    move-result v1
+    add-int/2addr v1, v3
+
+    add-int/2addr v1, v12
+
+    iget v2, v2, Lfi/d;->d:I
+
+    invoke-static {v13, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
 
     goto :goto_3
 
     :cond_3
-    iget v0, v13, Lbi/d;->c:I
+    iget v1, v2, Lfi/d;->c:I
 
-    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v12, v1}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    move-result v1
 
-    iget v1, v13, Lbi/d;->d:I
+    iget v2, v2, Lfi/d;->d:I
 
-    iget v2, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    goto :goto_4
+    add-int/2addr v2, v3
+
+    add-int/2addr v2, v13
 
     :goto_3
-    move v14, v0
+    move v12, v1
 
-    move v15, v1
+    move v13, v2
 
     goto :goto_5
 
     :cond_4
-    move v12, v5
+    move-object v6, v1
 
-    iget-object v0, v4, Lbi/d;->b:Landroid/view/View;
+    move v1, v3
 
-    if-eqz v0, :cond_6
+    move v3, v5
 
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+    iget-object v5, v2, Lfi/d;->b:Landroid/view/View;
 
-    move-result v0
+    if-eqz v5, :cond_6
 
-    if-eq v0, v6, :cond_6
+    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
 
-    move-object/from16 v0, p0
+    move-result v5
 
-    move-object v1, v4
-
-    move v2, v3
-
-    move/from16 v3, v17
-
-    move-object v6, v4
-
-    move/from16 v4, p5
+    if-eq v5, v15, :cond_6
 
     move/from16 v5, p6
 
-    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lbi/d;IIII)V
+    move v15, v1
 
-    iget v0, v9, Lbi/c;->f:I
+    move-object v1, v2
 
-    if-ne v0, v12, :cond_5
+    move v2, v3
 
-    iget v0, v6, Lbi/d;->c:I
+    move v3, v4
 
-    iget v1, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+    move/from16 v4, p5
 
-    add-int/2addr v0, v1
+    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lfi/d;IIII)V
 
-    add-int/2addr v0, v14
+    iget v2, v6, Lfi/c;->f:I
 
-    iget v1, v6, Lbi/d;->d:I
+    if-ne v2, v15, :cond_5
 
-    invoke-static {v15, v1}, Ljava/lang/Math;->max(II)I
+    iget v2, v1, Lfi/d;->c:I
+
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+
+    add-int/2addr v2, v3
+
+    add-int/2addr v2, v12
+
+    iget v1, v1, Lfi/d;->d:I
+
+    invoke-static {v13, v1}, Ljava/lang/Math;->max(II)I
 
     move-result v1
 
-    goto :goto_3
+    :goto_4
+    move v13, v1
+
+    move v12, v2
+
+    goto :goto_5
 
     :cond_5
-    iget v0, v6, Lbi/d;->c:I
+    iget v2, v1, Lfi/d;->c:I
 
-    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v12, v2}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    move-result v2
 
-    iget v1, v6, Lbi/d;->d:I
+    iget v1, v1, Lfi/d;->d:I
 
-    iget v2, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    :goto_4
-    add-int/2addr v1, v2
+    add-int/2addr v1, v3
 
-    add-int/2addr v1, v15
+    add-int/2addr v1, v13
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_6
     :goto_5
-    const/4 v13, 0x0
+    move-object v1, v6
 
     goto/16 :goto_0
 
     :cond_7
-    move v12, v5
+    move-object v6, v1
 
-    invoke-virtual {v10}, Ljava/util/ArrayList;->isEmpty()Z
+    move v1, v3
 
-    move-result v0
+    invoke-virtual {v8}, Ljava/util/ArrayList;->isEmpty()Z
 
-    if-nez v0, :cond_e
+    move-result v2
 
-    sub-int v0, p3, v14
+    if-nez v2, :cond_e
 
-    invoke-virtual {v10}, Ljava/util/ArrayList;->size()I
+    sub-int v2, p3, v12
 
-    move-result v1
+    invoke-virtual {v8}, Ljava/util/ArrayList;->size()I
 
-    sub-int/2addr v1, v12
+    move-result v3
 
-    iget v2, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+    sub-int/2addr v3, v1
 
-    mul-int/2addr v1, v2
+    iget v4, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
 
-    sub-int v11, v0, v1
+    mul-int/2addr v3, v4
 
-    sub-int v0, p4, v15
+    sub-int v9, v2, v3
 
-    invoke-virtual {v10}, Ljava/util/ArrayList;->size()I
+    sub-int v2, p4, v13
 
-    move-result v1
+    invoke-virtual {v8}, Ljava/util/ArrayList;->size()I
 
-    sub-int/2addr v1, v12
+    move-result v3
 
-    iget v2, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    sub-int/2addr v3, v1
 
-    mul-int/2addr v1, v2
+    iget v4, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    sub-int v13, v0, v1
+    mul-int/2addr v3, v4
 
-    invoke-virtual {v10}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    sub-int/2addr v2, v3
 
-    move-result-object v10
+    invoke-virtual {v8}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v8
 
     :goto_6
-    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v3
 
-    if-eqz v0, :cond_e
+    if-eqz v3, :cond_e
 
-    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v3
 
-    move-object v5, v0
+    check-cast v3, Lfi/d;
 
-    check-cast v5, Lbi/d;
+    iget v4, v6, Lfi/c;->f:I
 
-    iget v0, v9, Lbi/c;->f:I
+    if-ne v4, v1, :cond_8
 
-    if-ne v0, v12, :cond_8
+    int-to-float v5, v9
 
-    int-to-float v1, v11
+    move/from16 v16, v11
 
-    iget v2, v5, Lbi/d;->e:F
+    iget v11, v3, Lfi/d;->e:F
 
-    mul-float/2addr v1, v2
+    mul-float/2addr v5, v11
 
-    div-float v1, v1, v16
+    div-float/2addr v5, v14
 
-    float-to-int v1, v1
-
-    move v3, v1
+    float-to-int v5, v5
 
     goto :goto_7
 
     :cond_8
-    move/from16 v3, p3
+    move/from16 v16, v11
+
+    move/from16 v5, p3
 
     :goto_7
-    if-ne v0, v12, :cond_9
+    if-ne v4, v1, :cond_9
 
     move/from16 v4, p4
 
     goto :goto_8
 
     :cond_9
-    int-to-float v0, v13
+    int-to-float v4, v2
 
-    iget v1, v5, Lbi/d;->e:F
+    iget v11, v3, Lfi/d;->e:F
 
-    mul-float/2addr v0, v1
+    mul-float/2addr v4, v11
 
-    div-float v0, v0, v16
+    div-float/2addr v4, v14
 
-    float-to-int v0, v0
-
-    move v4, v0
+    float-to-int v4, v4
 
     :goto_8
-    instance-of v0, v5, Lbi/c;
+    instance-of v11, v3, Lfi/c;
 
-    if-eqz v0, :cond_b
+    if-eqz v11, :cond_b
 
-    check-cast v5, Lbi/c;
+    check-cast v3, Lfi/c;
 
-    move-object/from16 v0, p0
+    move v11, v1
 
-    move-object/from16 v1, p2
+    move/from16 v17, v2
 
-    move-object v2, v5
+    move-object v2, v3
 
-    move-object/from16 v18, v5
+    move v3, v5
+
+    move-object v1, v6
 
     move/from16 v5, p5
 
     move/from16 v6, p6
 
-    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lbi/c;Lbi/c;IIII)V
+    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lfi/c;Lfi/c;IIII)V
 
-    iget v0, v9, Lbi/c;->f:I
+    move-object v6, v1
 
-    if-ne v0, v12, :cond_a
+    iget v1, v6, Lfi/c;->f:I
 
-    move-object/from16 v5, v18
+    if-ne v1, v11, :cond_a
 
-    iget v0, v5, Lbi/d;->c:I
+    iget v1, v2, Lfi/d;->c:I
 
-    iget v1, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
 
-    add-int/2addr v0, v1
+    add-int/2addr v1, v3
 
-    add-int/2addr v0, v14
+    add-int/2addr v1, v12
 
-    iget v1, v5, Lbi/d;->d:I
+    iget v2, v2, Lfi/d;->d:I
 
-    invoke-static {v15, v1}, Ljava/lang/Math;->max(II)I
+    invoke-static {v13, v2}, Ljava/lang/Math;->max(II)I
 
-    move-result v1
+    move-result v2
 
     goto :goto_9
 
     :cond_a
-    move-object/from16 v5, v18
+    iget v1, v2, Lfi/d;->c:I
 
-    iget v0, v5, Lbi/d;->c:I
+    invoke-static {v12, v1}, Ljava/lang/Math;->max(II)I
 
-    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
+    move-result v1
 
-    move-result v0
+    iget v2, v2, Lfi/d;->d:I
 
-    iget v1, v5, Lbi/d;->d:I
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    iget v2, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    add-int/2addr v2, v3
 
-    goto :goto_a
+    add-int/2addr v2, v13
 
     :goto_9
-    move v14, v0
+    move v12, v1
 
-    move v15, v1
+    move v13, v2
 
     goto :goto_b
 
     :cond_b
-    iget-object v0, v5, Lbi/d;->b:Landroid/view/View;
+    move v11, v1
 
-    if-eqz v0, :cond_d
+    move/from16 v17, v2
 
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+    move v2, v5
 
-    move-result v0
+    iget-object v1, v3, Lfi/d;->b:Landroid/view/View;
 
-    const/16 v6, 0x8
+    if-eqz v1, :cond_d
 
-    if-eq v0, v6, :cond_d
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
 
-    move-object/from16 v0, p0
+    move-result v1
 
-    move-object v1, v5
+    if-eq v1, v15, :cond_d
 
-    move v2, v3
+    move/from16 v5, p6
+
+    move-object v1, v3
 
     move v3, v4
 
     move/from16 v4, p5
 
-    move-object v6, v5
+    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lfi/d;IIII)V
 
-    move/from16 v5, p6
+    iget v2, v6, Lfi/c;->f:I
 
-    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lbi/d;IIII)V
+    if-ne v2, v11, :cond_c
 
-    iget v0, v9, Lbi/c;->f:I
+    iget v2, v1, Lfi/d;->c:I
 
-    if-ne v0, v12, :cond_c
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
 
-    iget v0, v6, Lbi/d;->c:I
+    add-int/2addr v2, v3
 
-    iget v1, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+    add-int/2addr v2, v12
 
-    add-int/2addr v0, v1
+    iget v1, v1, Lfi/d;->d:I
 
-    add-int/2addr v0, v14
-
-    iget v1, v6, Lbi/d;->d:I
-
-    invoke-static {v15, v1}, Ljava/lang/Math;->max(II)I
+    invoke-static {v13, v1}, Ljava/lang/Math;->max(II)I
 
     move-result v1
 
-    goto :goto_9
+    :goto_a
+    move v13, v1
+
+    move v12, v2
+
+    goto :goto_b
 
     :cond_c
-    iget v0, v6, Lbi/d;->c:I
+    iget v2, v1, Lfi/d;->c:I
 
-    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v12, v2}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    move-result v2
 
-    iget v1, v6, Lbi/d;->d:I
+    iget v1, v1, Lfi/d;->d:I
 
-    iget v2, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    iget v3, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    :goto_a
-    add-int/2addr v1, v2
+    add-int/2addr v1, v3
 
-    add-int/2addr v1, v15
+    add-int/2addr v1, v13
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_d
     :goto_b
-    const/16 v6, 0x8
+    move v1, v11
+
+    move/from16 v11, v16
+
+    move/from16 v2, v17
 
     goto/16 :goto_6
 
     :cond_e
-    iget v0, v9, Lbi/d;->e:F
+    move/from16 v16, v11
 
-    const/4 v1, 0x0
+    move v11, v1
 
-    cmpl-float v0, v0, v1
+    iget v1, v6, Lfi/d;->e:F
 
-    if-lez v0, :cond_f
+    cmpl-float v1, v1, v16
 
-    move v5, v12
+    if-lez v1, :cond_f
+
+    move v3, v11
 
     goto :goto_c
 
     :cond_f
-    const/4 v5, 0x0
+    move v3, v10
 
     :goto_c
-    iget v0, v9, Lbi/c;->f:I
+    iget v1, v6, Lfi/c;->f:I
 
-    if-ne v0, v12, :cond_10
+    if-ne v1, v11, :cond_10
 
-    iget v0, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
+    iget v1, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mColumnSpacing:I
 
-    sub-int/2addr v14, v0
+    sub-int/2addr v12, v1
 
     goto :goto_d
 
     :cond_10
-    iget v0, v7, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
+    iget v1, v0, Lmiuix/flexible/template/AbstractMarkTemplate;->mRowSpacing:I
 
-    sub-int/2addr v15, v0
+    sub-int/2addr v13, v1
 
     :goto_d
-    const/high16 v0, 0x40000000    # 2.0f
+    const/high16 v1, 0x40000000    # 2.0f
 
-    if-eqz v5, :cond_12
+    if-eqz v3, :cond_12
 
-    move/from16 v1, p5
+    move/from16 v4, p5
 
-    if-ne v1, v0, :cond_12
+    if-ne v4, v1, :cond_12
 
-    if-eqz v8, :cond_11
+    if-eqz v7, :cond_11
 
-    iget v1, v8, Lbi/c;->f:I
+    iget v2, v7, Lfi/c;->f:I
 
-    if-ne v1, v12, :cond_12
+    if-ne v2, v11, :cond_12
 
     :cond_11
-    move/from16 v14, p3
+    move/from16 v12, p3
 
     :cond_12
-    iput v14, v9, Lbi/d;->c:I
+    iput v12, v6, Lfi/d;->c:I
 
-    if-eqz v5, :cond_14
+    if-eqz v3, :cond_14
 
-    move/from16 v1, p6
+    move/from16 v5, p6
 
-    if-ne v1, v0, :cond_14
+    if-ne v5, v1, :cond_14
 
-    if-eqz v8, :cond_13
+    if-eqz v7, :cond_13
 
-    iget v0, v8, Lbi/c;->f:I
+    iget v1, v7, Lfi/c;->f:I
 
-    if-nez v0, :cond_14
+    if-nez v1, :cond_14
 
     :cond_13
-    move/from16 v15, p4
+    move/from16 v13, p4
 
     :cond_14
-    iput v15, v9, Lbi/d;->d:I
+    iput v13, v6, Lfi/d;->d:I
 
-    iget-object v0, v9, Lbi/c;->g:Ljava/util/ArrayList;
+    iget-object v1, v6, Lfi/c;->g:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v8
+    move-result-object v7
 
-    :cond_15
     :goto_e
-    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_1a
+    if-eqz v1, :cond_1a
 
-    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    move-object v1, v0
+    check-cast v1, Lfi/d;
 
-    check-cast v1, Lbi/d;
+    instance-of v2, v1, Lfi/c;
 
-    instance-of v0, v1, Lbi/c;
-
-    if-eqz v0, :cond_18
+    if-eqz v2, :cond_17
 
     move-object v2, v1
 
-    check-cast v2, Lbi/c;
+    check-cast v2, Lfi/c;
 
-    iget v0, v9, Lbi/c;->f:I
+    iget v1, v6, Lfi/c;->f:I
 
-    if-ne v0, v12, :cond_17
+    if-ne v1, v11, :cond_16
 
-    iget v0, v2, Lbi/d;->d:I
+    iget v1, v2, Lfi/d;->d:I
 
-    iget v1, v9, Lbi/d;->d:I
+    iget v3, v6, Lfi/d;->d:I
 
-    if-ge v0, v1, :cond_17
+    if-ge v1, v3, :cond_16
 
-    const/4 v10, 0x0
+    invoke-virtual {v0, v2, v10}, Lmiuix/flexible/template/AbstractMarkTemplate;->hasMatchParentChild(Lfi/c;I)Z
 
-    invoke-virtual {v7, v2, v10}, Lmiuix/flexible/template/AbstractMarkTemplate;->hasMatchParentChild(Lbi/c;I)Z
+    move-result v1
 
-    move-result v0
+    if-eqz v1, :cond_16
 
-    if-eqz v0, :cond_16
+    iget v3, v2, Lfi/d;->c:I
 
-    iget v3, v2, Lbi/d;->c:I
-
-    iget v4, v9, Lbi/d;->d:I
+    iget v4, v6, Lfi/d;->d:I
 
     const/high16 v5, 0x40000000    # 2.0f
 
     const/high16 v6, 0x40000000    # 2.0f
 
-    move-object/from16 v0, p0
-
     move-object/from16 v1, p2
 
-    const/16 v11, 0x8
+    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lfi/c;Lfi/c;IIII)V
 
-    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lbi/c;Lbi/c;IIII)V
-
-    goto :goto_e
-
-    :cond_16
+    :cond_15
     :goto_f
-    const/16 v11, 0x8
+    move-object v6, v1
 
     goto :goto_10
 
-    :cond_17
-    const/4 v10, 0x0
+    :cond_16
+    move-object v1, v6
+
+    iget v3, v1, Lfi/c;->f:I
+
+    if-nez v3, :cond_15
+
+    iget v3, v2, Lfi/d;->c:I
+
+    iget v4, v1, Lfi/d;->c:I
+
+    if-ge v3, v4, :cond_15
+
+    invoke-virtual {v0, v2, v11}, Lmiuix/flexible/template/AbstractMarkTemplate;->hasMatchParentChild(Lfi/c;I)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_15
+
+    iget v3, v1, Lfi/d;->c:I
+
+    iget v4, v2, Lfi/d;->d:I
+
+    const/high16 v5, 0x40000000    # 2.0f
+
+    const/high16 v6, 0x40000000    # 2.0f
+
+    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lfi/c;Lfi/c;IIII)V
 
     goto :goto_f
 
-    :goto_10
-    iget v0, v9, Lbi/c;->f:I
+    :cond_17
+    iget-object v2, v1, Lfi/d;->b:Landroid/view/View;
 
-    if-nez v0, :cond_15
+    if-eqz v2, :cond_19
 
-    iget v0, v2, Lbi/d;->c:I
+    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
 
-    iget v1, v9, Lbi/d;->c:I
+    move-result v2
 
-    if-ge v0, v1, :cond_15
+    if-eq v2, v15, :cond_19
 
-    invoke-virtual {v7, v2, v12}, Lmiuix/flexible/template/AbstractMarkTemplate;->hasMatchParentChild(Lbi/c;I)Z
+    iget-object v2, v1, Lfi/d;->b:Landroid/view/View;
 
-    move-result v0
+    invoke-virtual {v0, v2}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
 
-    if-eqz v0, :cond_15
+    move-result-object v2
 
-    iget v3, v9, Lbi/d;->c:I
+    iget v3, v2, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    iget v4, v2, Lbi/d;->d:I
+    const/4 v4, -0x1
+
+    if-ne v3, v4, :cond_18
+
+    iget v3, v6, Lfi/c;->f:I
+
+    if-ne v3, v11, :cond_18
+
+    iget v3, v1, Lfi/d;->d:I
+
+    iget v5, v6, Lfi/d;->d:I
+
+    if-ge v3, v5, :cond_18
+
+    iget v2, v1, Lfi/d;->c:I
+
+    const/high16 v4, 0x40000000    # 2.0f
+
+    move v3, v5
 
     const/high16 v5, 0x40000000    # 2.0f
 
-    const/high16 v6, 0x40000000    # 2.0f
+    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lfi/d;IIII)V
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p2
-
-    invoke-direct/range {v0 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lbi/c;Lbi/c;IIII)V
-
-    goto :goto_e
+    goto :goto_10
 
     :cond_18
-    const/4 v10, 0x0
+    iget v0, v2, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    const/16 v11, 0x8
+    if-ne v0, v4, :cond_19
 
-    iget-object v0, v1, Lbi/d;->b:Landroid/view/View;
+    iget v0, v6, Lfi/c;->f:I
 
-    if-eqz v0, :cond_15
+    if-nez v0, :cond_19
 
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+    iget v0, v1, Lfi/d;->c:I
 
-    move-result v0
+    iget v2, v6, Lfi/d;->c:I
 
-    if-eq v0, v11, :cond_15
+    if-ge v0, v2, :cond_19
 
-    iget-object v0, v1, Lbi/d;->b:Landroid/view/View;
-
-    invoke-virtual {v7, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->getChildViewLayoutParamsSafe(Landroid/view/View;)Lmiuix/flexible/view/HyperCellLayout$a;
-
-    move-result-object v0
-
-    iget v2, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    const/4 v3, -0x1
-
-    if-ne v2, v3, :cond_19
-
-    iget v2, v9, Lbi/c;->f:I
-
-    if-ne v2, v12, :cond_19
-
-    iget v2, v1, Lbi/d;->d:I
-
-    iget v4, v9, Lbi/d;->d:I
-
-    if-ge v2, v4, :cond_19
-
-    iget v2, v1, Lbi/d;->c:I
-
-    const/high16 v5, 0x40000000    # 2.0f
-
-    const/high16 v6, 0x40000000    # 2.0f
-
-    move-object/from16 v0, p0
-
-    move v3, v4
-
-    move v4, v5
-
-    move v5, v6
-
-    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lbi/d;IIII)V
-
-    goto/16 :goto_e
-
-    :cond_19
-    iget v0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    if-ne v0, v3, :cond_15
-
-    iget v0, v9, Lbi/c;->f:I
-
-    if-nez v0, :cond_15
-
-    iget v0, v1, Lbi/d;->c:I
-
-    iget v2, v9, Lbi/d;->c:I
-
-    if-ge v0, v2, :cond_15
-
-    iget v3, v1, Lbi/d;->d:I
+    iget v3, v1, Lfi/d;->d:I
 
     const/high16 v4, 0x40000000    # 2.0f
 
@@ -1633,7 +1566,11 @@
 
     move-object/from16 v0, p0
 
-    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lbi/d;IIII)V
+    invoke-direct/range {v0 .. v5}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureChildView(Lfi/d;IIII)V
+
+    :cond_19
+    :goto_10
+    move-object/from16 v0, p0
 
     goto/16 :goto_e
 
@@ -1676,34 +1613,34 @@
     goto :goto_0
 
     :cond_0
-    new-instance p1, Lbi/a;
+    new-instance p1, Lfi/a;
 
-    invoke-direct {p1, p0}, Lbi/a;-><init>(Lmiuix/flexible/template/AbstractMarkTemplate;)V
+    invoke-direct {p1, p0}, Lfi/a;-><init>(Lmiuix/flexible/template/AbstractMarkTemplate;)V
 
     invoke-static {v1, p1}, Ljava/util/Arrays;->sort([Ljava/lang/Object;Ljava/util/Comparator;)V
 
-    new-instance p1, Lbi/c;
+    new-instance p1, Lfi/c;
 
-    invoke-direct {p1}, Lbi/c;-><init>()V
+    invoke-direct {p1}, Lfi/c;-><init>()V
 
     const/4 v0, 0x1
 
-    iput v0, p1, Lbi/d;->a:I
+    iput v0, p1, Lfi/d;->a:I
 
     const/high16 v3, 0x3f800000    # 1.0f
 
-    iput v3, p1, Lbi/d;->e:F
+    iput v3, p1, Lfi/d;->e:F
 
-    iput v0, p1, Lbi/c;->f:I
+    iput v0, p1, Lfi/c;->f:I
 
-    invoke-static {v1, v2, p1, p0}, Lbi/b;->a([Landroid/view/View;ILbi/c;Lmiuix/flexible/template/AbstractMarkTemplate;)I
+    invoke-static {v1, v2, p1, p0}, Lfi/b;->a([Landroid/view/View;ILfi/c;Lmiuix/flexible/template/AbstractMarkTemplate;)I
 
-    iput-object p1, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iput-object p1, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
     return-void
 .end method
 
-.method public createLevelSupplier()Lci/a;
+.method public createLevelSupplier()Lgi/a;
     .locals 1
 
     new-instance v0, Lmiuix/flexible/template/level/FontLevelSupplier;
@@ -1720,7 +1657,7 @@
 
     iget p0, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mDensity:F
 
-    invoke-static {p0, p1}, LWh/k;->b(FF)I
+    invoke-static {p0, p1}, Lai/k;->b(FF)I
 
     move-result p0
 
@@ -1848,9 +1785,9 @@
 .method public final getLevel()I
     .locals 1
 
-    iget-object v0, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mLevelSupplier:Lci/a;
+    iget-object v0, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mLevelSupplier:Lgi/a;
 
-    invoke-interface {v0}, Lci/a;->getLevel()I
+    invoke-interface {v0}, Lgi/a;->getLevel()I
 
     move-result v0
 
@@ -1891,10 +1828,10 @@
     return p0
 .end method
 
-.method public getViewNodePriority(Lbi/d;)I
+.method public getViewNodePriority(Lfi/d;)I
     .locals 2
 
-    iget-object v0, p1, Lbi/d;->b:Landroid/view/View;
+    iget-object v0, p1, Lfi/d;->b:Landroid/view/View;
 
     if-eqz v0, :cond_0
 
@@ -1904,36 +1841,33 @@
 
     iget p0, p0, Lmiuix/flexible/view/HyperCellLayout$a;->f:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    instance-of v0, p1, Lbi/c;
+    instance-of v0, p1, Lfi/c;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_1
 
-    check-cast p1, Lbi/c;
+    check-cast p1, Lfi/c;
 
-    iget-object p1, p1, Lbi/c;->g:Ljava/util/ArrayList;
+    iget-object p1, p1, Lfi/c;->g:Ljava/util/ArrayList;
 
     invoke-virtual {p1, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lbi/d;
+    check-cast p1, Lfi/d;
 
-    invoke-virtual {p0, p1}, Lmiuix/flexible/template/AbstractMarkTemplate;->getViewNodePriority(Lbi/d;)I
+    invoke-virtual {p0, p1}, Lmiuix/flexible/template/AbstractMarkTemplate;->getViewNodePriority(Lfi/d;)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
-    move p0, v1
-
-    :goto_0
-    return p0
+    return v1
 .end method
 
 .method public getWeight(Landroid/view/View;)F
@@ -1963,10 +1897,10 @@
     return p0
 .end method
 
-.method public hasMatchParentChild(Lbi/c;I)Z
+.method public hasMatchParentChild(Lfi/c;I)Z
     .locals 3
 
-    iget-object p1, p1, Lbi/c;->g:Ljava/util/ArrayList;
+    iget-object p1, p1, Lfi/c;->g:Ljava/util/ArrayList;
 
     invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -1983,26 +1917,26 @@
 
     move-result-object v0
 
-    check-cast v0, Lbi/d;
+    check-cast v0, Lfi/d;
 
-    instance-of v1, v0, Lbi/c;
+    instance-of v1, v0, Lfi/c;
 
     const/4 v2, 0x1
 
     if-eqz v1, :cond_1
 
-    check-cast v0, Lbi/c;
+    check-cast v0, Lfi/c;
 
-    invoke-virtual {p0, v0, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->hasMatchParentChild(Lbi/c;I)Z
+    invoke-virtual {p0, v0, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->hasMatchParentChild(Lfi/c;I)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    return v2
+    goto :goto_0
 
     :cond_1
-    iget-object v0, v0, Lbi/d;->b:Landroid/view/View;
+    iget-object v0, v0, Lfi/d;->b:Landroid/view/View;
 
     if-eqz v0, :cond_0
 
@@ -2053,7 +1987,7 @@
 
     if-eqz p3, :cond_4
 
-    sget-object p1, Lai/c;->HyperCellLayout:[I
+    sget-object p1, Lei/c;->HyperCellLayout:[I
 
     invoke-virtual {p2, p3, p1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -2074,7 +2008,7 @@
 
     move-result v1
 
-    sget v2, Lai/c;->HyperCellLayout_android_gravity:I
+    sget v2, Lei/c;->HyperCellLayout_android_gravity:I
 
     if-ne v1, v2, :cond_0
 
@@ -2087,7 +2021,7 @@
     goto :goto_1
 
     :cond_0
-    sget v2, Lai/c;->HyperCellLayout_column_spacing:I
+    sget v2, Lei/c;->HyperCellLayout_column_spacing:I
 
     const/high16 v3, 0x3f000000    # 0.5f
 
@@ -2108,7 +2042,7 @@
     goto :goto_1
 
     :cond_1
-    sget v2, Lai/c;->HyperCellLayout_row_spacing:I
+    sget v2, Lei/c;->HyperCellLayout_row_spacing:I
 
     if-ne v1, v2, :cond_2
 
@@ -2132,11 +2066,11 @@
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
     :cond_4
-    invoke-virtual {p0}, Lmiuix/flexible/template/AbstractMarkTemplate;->createLevelSupplier()Lci/a;
+    invoke-virtual {p0}, Lmiuix/flexible/template/AbstractMarkTemplate;->createLevelSupplier()Lgi/a;
 
     move-result-object p1
 
-    iput-object p1, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mLevelSupplier:Lci/a;
+    iput-object p1, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mLevelSupplier:Lgi/a;
 
     return-void
 .end method
@@ -2261,7 +2195,7 @@
 .method public onLayout(Landroid/view/ViewGroup;ZIIII)V
     .locals 7
 
-    iget-object p2, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object p2, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
     if-eqz p2, :cond_5
 
@@ -2323,27 +2257,28 @@
 
     sub-int/2addr p6, p5
 
-    iget-object p5, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object p5, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
-    iget p5, p5, Lbi/d;->d:I
+    iget p5, p5, Lfi/d;->d:I
 
-    invoke-static {p6, p5, v2, p3}, LFa/b;->b(IIII)I
+    invoke-static {p6, p5, v2, p3}, LC/g2;->c(IIII)I
 
     move-result p3
 
     :cond_1
+    :goto_1
     move v6, p3
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_2
     const/16 v1, 0x50
 
     if-ne p5, v1, :cond_1
 
-    iget-object p3, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object p3, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
-    iget p3, p3, Lbi/d;->d:I
+    iget p3, p3, Lfi/d;->d:I
 
     sub-int/2addr p6, p3
 
@@ -2351,12 +2286,12 @@
 
     move-result p3
 
-    sub-int/2addr p6, p3
+    sub-int p3, p6, p3
 
-    move v6, p6
+    goto :goto_1
 
-    :goto_1
-    if-ne p4, v0, :cond_3
+    :goto_2
+    if-ne p4, v0, :cond_4
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingStart()I
 
@@ -2374,26 +2309,28 @@
 
     sub-int/2addr p3, p1
 
-    iget-object p1, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object p1, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
-    iget p1, p1, Lbi/d;->c:I
+    iget p1, p1, Lfi/d;->c:I
 
-    invoke-static {p3, p1, v2, p2}, LFa/b;->b(IIII)I
+    invoke-static {p3, p1, v2, p2}, LC/g2;->c(IIII)I
 
-    move-result p1
-
-    move v5, p1
-
-    goto :goto_2
+    move-result p2
 
     :cond_3
+    :goto_3
+    move v5, p2
+
+    goto :goto_4
+
+    :cond_4
     const/4 p3, 0x5
 
-    if-ne p4, p3, :cond_4
+    if-ne p4, p3, :cond_3
 
-    iget-object p2, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object p2, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
-    iget p2, p2, Lbi/d;->c:I
+    iget p2, p2, Lfi/d;->c:I
 
     sub-int p2, v4, p2
 
@@ -2403,15 +2340,14 @@
 
     sub-int/2addr p2, p1
 
-    :cond_4
-    move v5, p2
+    goto :goto_3
 
-    :goto_2
-    iget-object v2, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    :goto_4
+    iget-object v2, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
     move-object v1, p0
 
-    invoke-direct/range {v1 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->layoutViewList(Lbi/c;ZIII)V
+    invoke-direct/range {v1 .. v6}, Lmiuix/flexible/template/AbstractMarkTemplate;->layoutViewList(Lfi/c;ZIII)V
 
     :cond_5
     return-void
@@ -2430,82 +2366,78 @@
 
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result p2
+    move-result v7
 
     invoke-static {p3}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result p3
+    move-result v8
 
-    iget-object v4, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object v4, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
     if-eqz v4, :cond_2
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingStart()I
 
-    move-result v2
+    move-result p2
 
-    sub-int v2, v0, v2
+    sub-int p2, v0, p2
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingEnd()I
 
-    move-result v3
+    move-result p3
 
-    sub-int v5, v2, v3
+    sub-int v5, p2, p3
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
 
-    move-result v2
+    move-result p2
 
-    sub-int v2, v1, v2
+    sub-int p2, v1, p2
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result v3
+    move-result p3
 
-    sub-int v6, v2, v3
+    sub-int v6, p2, p3
 
     const/4 v3, 0x0
 
     move-object v2, p0
 
-    move v7, p2
+    invoke-direct/range {v2 .. v8}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lfi/c;Lfi/c;IIII)V
 
-    move v8, p3
+    const/high16 p0, 0x40000000    # 2.0f
 
-    invoke-direct/range {v2 .. v8}, Lmiuix/flexible/template/AbstractMarkTemplate;->measureViewList(Lbi/c;Lbi/c;IIII)V
-
-    const/high16 v2, 0x40000000    # 2.0f
-
-    if-ne p2, v2, :cond_0
+    if-ne v7, p0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object p2, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object p2, v2, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
-    iget p2, p2, Lbi/d;->c:I
+    iget p2, p2, Lfi/d;->c:I
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingStart()I
 
-    move-result v0
+    move-result p3
 
-    add-int/2addr v0, p2
+    add-int/2addr p3, p2
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingEnd()I
 
     move-result p2
 
-    add-int/2addr v0, p2
+    add-int v0, p2, p3
 
     :goto_0
-    if-ne p3, v2, :cond_1
+    if-ne v8, p0, :cond_1
 
     goto :goto_1
 
     :cond_1
-    iget-object p0, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lbi/c;
+    iget-object p0, v2, Lmiuix/flexible/template/AbstractMarkTemplate;->mViewList:Lfi/c;
 
-    iget p0, p0, Lbi/d;->d:I
+    iget p0, p0, Lfi/d;->d:I
 
     invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
 

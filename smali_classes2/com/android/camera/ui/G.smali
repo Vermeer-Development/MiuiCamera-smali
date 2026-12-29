@@ -42,23 +42,23 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/G;->a:Lcom/android/camera/ui/HorizontalScopeZoomView;
 
-    iget-object p0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz p0, :cond_0
 
-    instance-of p1, p0, Lcom/android/camera/ui/c$c;
+    instance-of p1, p0, Lcom/android/camera/ui/b$c;
 
     if-eqz p1, :cond_0
 
     move-object p1, p0
 
-    check-cast p1, Lcom/android/camera/ui/c$c;
+    check-cast p1, Lcom/android/camera/ui/b$c;
 
-    iget-object p0, p0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/ui/b$a;->mCurrentValue:Ljava/lang/String;
 
     const/4 v0, 0x3
 
-    invoke-interface {p1, p0, v0}, Lcom/android/camera/ui/c$c;->onChangeValue(Ljava/lang/String;I)V
+    invoke-interface {p1, p0, v0}, Lcom/android/camera/ui/b$c;->onChangeValue(Ljava/lang/String;I)V
 
     :cond_0
     return-void

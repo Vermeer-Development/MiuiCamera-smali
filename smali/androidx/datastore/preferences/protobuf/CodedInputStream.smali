@@ -415,14 +415,12 @@
 .end method
 
 .method public static newInstance([BIIZ)Landroidx/datastore/preferences/protobuf/CodedInputStream;
-    .locals 7
+    .locals 6
 
     .line 16
-    new-instance v6, Landroidx/datastore/preferences/protobuf/CodedInputStream$ArrayDecoder;
+    new-instance v0, Landroidx/datastore/preferences/protobuf/CodedInputStream$ArrayDecoder;
 
     const/4 v5, 0x0
-
-    move-object v0, v6
 
     move-object v1, p0
 
@@ -436,14 +434,16 @@
 
     .line 17
     :try_start_0
-    invoke-virtual {v6, p2}, Landroidx/datastore/preferences/protobuf/CodedInputStream$ArrayDecoder;->pushLimit(I)I
+    invoke-virtual {v0, v3}, Landroidx/datastore/preferences/protobuf/CodedInputStream$ArrayDecoder;->pushLimit(I)I
     :try_end_0
     .catch Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
 
-    return-object v6
+    return-object v0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 18
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -962,7 +962,7 @@
 
     const-string v0, "Recursion limit cannot be negative: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -987,7 +987,7 @@
 
     const-string v0, "Size limit cannot be negative: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1039,7 +1039,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     .line 2
     :cond_1
@@ -1066,6 +1066,7 @@
 
     if-nez v0, :cond_0
 
+    :goto_0
     return-void
 .end method
 
@@ -1085,7 +1086,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     .line 7
     :cond_1
@@ -1112,6 +1113,7 @@
 
     if-nez v0, :cond_0
 
+    :goto_0
     return-void
 .end method
 

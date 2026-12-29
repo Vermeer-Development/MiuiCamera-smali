@@ -125,20 +125,20 @@
 
     const/4 v1, 0x0
 
-    if-nez v0, :cond_4
+    if-nez v0, :cond_3
 
     .line 7
     iget v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mSliceHeight:I
 
     iget v2, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mHeight:I
 
-    if-ne v0, v2, :cond_8
+    if-ne v0, v2, :cond_7
 
     iget v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mStride:I
 
     iget v2, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mWidth:I
 
-    if-ne v0, v2, :cond_8
+    if-ne v0, v2, :cond_7
 
     .line 8
     iget-boolean v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mPanesReversed:Z
@@ -184,7 +184,7 @@
     :cond_2
     iget v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mYPadding:I
 
-    if-lez v0, :cond_3
+    if-lez v0, :cond_7
 
     .line 14
     iget-object v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mBuffer:[B
@@ -211,27 +211,24 @@
 
     return-object p0
 
-    :cond_3
-    return-object p1
-
     .line 17
-    :cond_4
+    :cond_3
     iget v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mSliceHeight:I
 
     iget v2, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mHeight:I
 
-    if-ne v0, v2, :cond_8
+    if-ne v0, v2, :cond_7
 
     iget v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mStride:I
 
     iget v2, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mWidth:I
 
-    if-ne v0, v2, :cond_8
+    if-ne v0, v2, :cond_7
 
     .line 18
     iget-boolean v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mPanesReversed:Z
 
-    if-nez v0, :cond_5
+    if-nez v0, :cond_4
 
     move v0, v1
 
@@ -241,7 +238,7 @@
 
     div-int/lit8 v3, v2, 0x4
 
-    if-ge v0, v3, :cond_6
+    if-ge v0, v3, :cond_5
 
     .line 20
     iget-object v3, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mBuffer:[B
@@ -271,7 +268,7 @@
 
     goto :goto_1
 
-    :cond_5
+    :cond_4
     move v0, v1
 
     .line 22
@@ -280,7 +277,7 @@
 
     div-int/lit8 v3, v2, 0x4
 
-    if-ge v0, v3, :cond_6
+    if-ge v0, v3, :cond_5
 
     .line 23
     iget-object v3, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mBuffer:[B
@@ -311,10 +308,10 @@
     goto :goto_2
 
     .line 25
-    :cond_6
+    :cond_5
     iget v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mYPadding:I
 
-    if-nez v0, :cond_7
+    if-nez v0, :cond_6
 
     .line 26
     iget-object v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mBuffer:[B
@@ -328,7 +325,7 @@
     return-object p1
 
     .line 27
-    :cond_7
+    :cond_6
     iget-object v0, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mBuffer:[B
 
     iget v2, p0, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->mSize:I
@@ -353,7 +350,7 @@
 
     return-object p0
 
-    :cond_8
+    :cond_7
     return-object p1
 .end method
 
@@ -430,14 +427,14 @@
 
     packed-switch p1, :pswitch_data_0
 
-    goto :goto_0
+    return-void
 
     :pswitch_0
     const/4 p1, 0x1
 
     invoke-virtual {p0, p1}, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->setPlanar(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     :pswitch_1
@@ -445,7 +442,6 @@
 
     invoke-virtual {p0, p1}, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->setPlanar(Z)V
 
-    :goto_0
     return-void
 
     nop

@@ -48,7 +48,7 @@
     :goto_0
     monitor-exit p0
 
-    goto :goto_2
+    return-object v0
 
     :goto_1
     monitor-exit p0
@@ -56,6 +56,5 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-object v0
 .end method

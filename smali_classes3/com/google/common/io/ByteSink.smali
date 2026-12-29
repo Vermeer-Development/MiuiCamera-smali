@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -58,17 +61,14 @@
 
     check-cast p0, Ljava/io/BufferedOutputStream;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/io/BufferedOutputStream;
 
     invoke-direct {v0, p0}, Ljava/io/BufferedOutputStream;-><init>(Ljava/io/OutputStream;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public abstract openStream()Ljava/io/OutputStream;

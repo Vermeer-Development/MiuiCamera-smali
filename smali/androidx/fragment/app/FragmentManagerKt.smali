@@ -14,14 +14,14 @@
         "allowStateLoss",
         "Lkotlin/Function1;",
         "Landroidx/fragment/app/FragmentTransaction;",
-        "Lkf/A;",
+        "Lnf/x;",
         "body",
         "commit",
-        "(Landroidx/fragment/app/FragmentManager;ZLzf/l;)V",
+        "(Landroidx/fragment/app/FragmentManager;ZLCf/l;)V",
         "commitNow",
         "now",
         "transaction",
-        "(Landroidx/fragment/app/FragmentManager;ZZLzf/l;)V",
+        "(Landroidx/fragment/app/FragmentManager;ZZLCf/l;)V",
         "fragment-ktx_release"
     }
     k = 0x2
@@ -35,17 +35,17 @@
 
 
 # direct methods
-.method public static final commit(Landroidx/fragment/app/FragmentManager;ZLzf/l;)V
+.method public static final commit(Landroidx/fragment/app/FragmentManager;ZLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/fragment/app/FragmentManager;",
             "Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/fragment/app/FragmentTransaction;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -66,22 +66,21 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_0
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commit()I
 
-    :goto_0
     return-void
 .end method
 
-.method public static synthetic commit$default(Landroidx/fragment/app/FragmentManager;ZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic commit$default(Landroidx/fragment/app/FragmentManager;ZLCf/l;ILjava/lang/Object;)V
     .locals 0
 
     and-int/lit8 p3, p3, 0x1
@@ -107,22 +106,21 @@
 
     invoke-static {p0, p3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_1
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commit()I
 
-    :goto_0
     return-void
 .end method
 
-.method public static final commitNow(Landroidx/fragment/app/FragmentManager;ZLzf/l;)V
+.method public static final commitNow(Landroidx/fragment/app/FragmentManager;ZLCf/l;)V
     .locals 1
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -132,10 +130,10 @@
             "(",
             "Landroidx/fragment/app/FragmentManager;",
             "Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/fragment/app/FragmentTransaction;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -156,22 +154,21 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_0
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNowAllowingStateLoss()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNow()V
 
-    :goto_0
     return-void
 .end method
 
-.method public static synthetic commitNow$default(Landroidx/fragment/app/FragmentManager;ZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic commitNow$default(Landroidx/fragment/app/FragmentManager;ZLCf/l;ILjava/lang/Object;)V
     .locals 0
 
     and-int/lit8 p3, p3, 0x1
@@ -197,32 +194,31 @@
 
     invoke-static {p0, p3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_1
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNowAllowingStateLoss()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNow()V
 
-    :goto_0
     return-void
 .end method
 
-.method public static final transaction(Landroidx/fragment/app/FragmentManager;ZZLzf/l;)V
+.method public static final transaction(Landroidx/fragment/app/FragmentManager;ZZLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/fragment/app/FragmentManager;",
             "ZZ",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/fragment/app/FragmentTransaction;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -243,7 +239,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_1
 
@@ -251,28 +247,27 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNowAllowingStateLoss()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNow()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-eqz p2, :cond_2
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commit()I
 
-    :goto_0
     return-void
 .end method
 
-.method public static synthetic transaction$default(Landroidx/fragment/app/FragmentManager;ZZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic transaction$default(Landroidx/fragment/app/FragmentManager;ZZLCf/l;ILjava/lang/Object;)V
     .locals 1
 
     and-int/lit8 p5, p4, 0x1
@@ -307,7 +302,7 @@
 
     invoke-static {p0, p4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_3
 
@@ -315,23 +310,22 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNowAllowingStateLoss()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitNow()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     if-eqz p2, :cond_4
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    goto :goto_0
+    return-void
 
     :cond_4
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commit()I
 
-    :goto_0
     return-void
 .end method

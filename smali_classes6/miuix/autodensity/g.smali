@@ -36,7 +36,7 @@
 
     new-array v1, v1, [Ljava/lang/Object;
 
-    invoke-static {v0, v2, v1}, LQi/a;->a(Ljava/lang/Class;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0, v2, v1}, LUi/a;->a(Ljava/lang/Class;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -54,7 +54,7 @@
 
     const-string v2, "mResourceImpls"
 
-    invoke-static {v0, v1, v2}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, v1, v2}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -82,7 +82,7 @@
 
     const-string v3, "mLock"
 
-    invoke-static {v1, v0, v3}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v1, v0, v3}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -138,7 +138,7 @@
 
     move-result-object v5
 
-    invoke-static {v0, v2, v3, v4, v5}, LQi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0, v2, v3, v4, v5}, LUi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -252,7 +252,7 @@
 
     const-string v3, "mResourcesImpl"
 
-    invoke-static {p1, v2, v3}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v2, v3}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -317,7 +317,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     if-eqz v5, :cond_4
 
@@ -329,7 +329,7 @@
 
     const-class v2, Landroid/content/res/Resources;
 
-    const-string/jumbo v3, "setImpl"
+    const-string v3, "setImpl"
 
     const-class v4, Landroid/content/res/ResourcesImpl;
 
@@ -341,7 +341,7 @@
 
     move-result-object v5
 
-    invoke-static {v2, p1, v3, v4, v5}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
+    invoke-static {v2, p1, v3, v4, v5}, LUi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -357,7 +357,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     goto :goto_2
 
@@ -387,7 +387,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "tryToCreateAndSetResourcesImpl failed "
+    const-string v2, "tryToCreateAndSetResourcesImpl failed "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -401,7 +401,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_5
     :goto_4
@@ -494,7 +494,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {p0}, LBf/a;->q(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -549,7 +549,7 @@
 .end method
 
 .method public static d(Landroid/content/res/ResourcesKey;Lmiuix/autodensity/d;)Landroid/content/res/ResourcesImpl;
-    .locals 21
+    .locals 20
 
     move-object/from16 v0, p0
 
@@ -559,34 +559,32 @@
 
     const-string v3, "newKey "
 
-    const/4 v4, 0x0
-
     :try_start_0
-    new-instance v10, Landroid/content/res/Configuration;
+    new-instance v9, Landroid/content/res/Configuration;
 
-    invoke-direct {v10}, Landroid/content/res/Configuration;-><init>()V
+    invoke-direct {v9}, Landroid/content/res/Configuration;-><init>()V
 
-    const-string v5, "mOverrideConfiguration"
+    const-string v4, "mOverrideConfiguration"
 
-    invoke-static {v0, v2, v5}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, v2, v4}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    check-cast v5, Landroid/content/res/Configuration;
+    check-cast v4, Landroid/content/res/Configuration;
 
-    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
+    sget v5, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    const/16 v7, 0x23
+    const/16 v6, 0x23
 
-    if-lt v6, v7, :cond_0
+    if-lt v5, v6, :cond_0
 
-    invoke-virtual {v10, v5}, Landroid/content/res/Configuration;->equals(Landroid/content/res/Configuration;)Z
+    invoke-virtual {v9, v4}, Landroid/content/res/Configuration;->equals(Landroid/content/res/Configuration;)Z
 
-    move-result v7
+    move-result v6
 
-    if-eqz v7, :cond_0
+    if-eqz v6, :cond_0
 
-    return-object v4
+    goto/16 :goto_5
 
     :catch_0
     move-exception v0
@@ -599,78 +597,123 @@
     goto/16 :goto_4
 
     :cond_0
-    invoke-virtual {v10, v5}, Landroid/content/res/Configuration;->setTo(Landroid/content/res/Configuration;)V
+    invoke-virtual {v9, v4}, Landroid/content/res/Configuration;->setTo(Landroid/content/res/Configuration;)V
 
-    move-object/from16 v5, p1
+    move-object/from16 v4, p1
 
-    iget v5, v5, Lmiuix/view/d;->d:I
+    iget v4, v4, Lmiuix/view/d;->d:I
 
-    iput v5, v10, Landroid/content/res/Configuration;->densityDpi:I
+    iput v4, v9, Landroid/content/res/Configuration;->densityDpi:I
 
-    const-string v5, "mDisplayId"
+    const-string v4, "mDisplayId"
 
-    invoke-static {v0, v2, v5}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, v2, v4}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    move-object v9, v5
+    move-object v8, v4
 
-    check-cast v9, Ljava/lang/Integer;
+    check-cast v8, Ljava/lang/Integer;
 
-    invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v5, "mLibDirs"
+    const-string v4, "mLibDirs"
 
-    invoke-static {v0, v2, v5}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, v2, v4}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    move-object v8, v5
+    move-object v7, v4
 
-    check-cast v8, [Ljava/lang/String;
+    check-cast v7, [Ljava/lang/String;
 
-    const-string v5, "mCompatInfo"
+    const-string v4, "mCompatInfo"
 
-    invoke-static {v0, v2, v5}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, v2, v4}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    move-object v11, v5
+    move-object v10, v4
 
-    check-cast v11, Landroid/content/res/CompatibilityInfo;
+    check-cast v10, Landroid/content/res/CompatibilityInfo;
 
-    const/16 v5, 0x1e
+    const/16 v4, 0x1e
 
-    if-gt v6, v5, :cond_1
+    if-gt v5, v4, :cond_1
 
-    const-string v5, "mOverlayDirs"
+    const-string v4, "mOverlayDirs"
 
-    invoke-static {v0, v2, v5}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, v2, v4}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    check-cast v5, [Ljava/lang/String;
+    check-cast v4, [Ljava/lang/String;
 
     :goto_0
-    move-object v7, v5
+    move-object v6, v4
 
     goto :goto_1
 
     :cond_1
-    const-string v5, "mOverlayPaths"
+    const-string v4, "mOverlayPaths"
 
-    invoke-static {v0, v2, v5}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, v2, v4}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    check-cast v5, [Ljava/lang/String;
+    check-cast v4, [Ljava/lang/String;
 
     goto :goto_0
 
     :goto_1
-    const/16 v5, 0x1d
+    const/16 v4, 0x1d
 
-    if-gt v6, v5, :cond_2
+    if-gt v5, v4, :cond_2
+
+    const-class v11, Ljava/lang/String;
+
+    const-class v12, [Ljava/lang/String;
+
+    const-class v13, [Ljava/lang/String;
+
+    const-class v14, [Ljava/lang/String;
+
+    sget-object v15, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    const-class v16, Landroid/content/res/Configuration;
+
+    const-class v17, Landroid/content/res/CompatibilityInfo;
+
+    filled-new-array/range {v11 .. v17}, [Ljava/lang/Class;
+
+    move-result-object v11
+
+    iget-object v4, v0, Landroid/content/res/ResourcesKey;->mResDir:Ljava/lang/String;
+
+    iget-object v5, v0, Landroid/content/res/ResourcesKey;->mSplitResDirs:[Ljava/lang/String;
+
+    filled-new-array/range {v4 .. v10}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v2, v11, v0}, LUi/a;->a(Ljava/lang/Class;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/content/res/ResourcesKey;
+
+    goto :goto_2
+
+    :cond_2
+    const-string v4, "mLoaders"
+
+    invoke-static {v0, v2, v4}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    move-object v11, v4
+
+    check-cast v11, [Landroid/content/res/loader/ResourcesLoader;
 
     const-class v12, Ljava/lang/String;
 
@@ -686,89 +729,44 @@
 
     const-class v18, Landroid/content/res/CompatibilityInfo;
 
-    filled-new-array/range {v12 .. v18}, [Ljava/lang/Class;
+    const-class v19, [Landroid/content/res/loader/ResourcesLoader;
+
+    filled-new-array/range {v12 .. v19}, [Ljava/lang/Class;
 
     move-result-object v12
 
-    iget-object v5, v0, Landroid/content/res/ResourcesKey;->mResDir:Ljava/lang/String;
+    iget-object v4, v0, Landroid/content/res/ResourcesKey;->mResDir:Ljava/lang/String;
 
-    iget-object v6, v0, Landroid/content/res/ResourcesKey;->mSplitResDirs:[Ljava/lang/String;
+    iget-object v5, v0, Landroid/content/res/ResourcesKey;->mSplitResDirs:[Ljava/lang/String;
 
-    filled-new-array/range {v5 .. v11}, [Ljava/lang/Object;
-
-    move-result-object v0
-
-    invoke-static {v2, v12, v0}, LQi/a;->a(Ljava/lang/Class;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    filled-new-array/range {v4 .. v11}, [Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Landroid/content/res/ResourcesKey;
-
-    goto :goto_2
-
-    :cond_2
-    const-string v5, "mLoaders"
-
-    invoke-static {v0, v2, v5}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v5
-
-    move-object v12, v5
-
-    check-cast v12, [Landroid/content/res/loader/ResourcesLoader;
-
-    const-class v13, Ljava/lang/String;
-
-    const-class v14, [Ljava/lang/String;
-
-    const-class v15, [Ljava/lang/String;
-
-    const-class v16, [Ljava/lang/String;
-
-    sget-object v17, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    const-class v18, Landroid/content/res/Configuration;
-
-    const-class v19, Landroid/content/res/CompatibilityInfo;
-
-    const-class v20, [Landroid/content/res/loader/ResourcesLoader;
-
-    filled-new-array/range {v13 .. v20}, [Ljava/lang/Class;
-
-    move-result-object v13
-
-    iget-object v5, v0, Landroid/content/res/ResourcesKey;->mResDir:Ljava/lang/String;
-
-    iget-object v6, v0, Landroid/content/res/ResourcesKey;->mSplitResDirs:[Ljava/lang/String;
-
-    filled-new-array/range {v5 .. v12}, [Ljava/lang/Object;
-
-    move-result-object v0
-
-    invoke-static {v2, v13, v0}, LQi/a;->a(Ljava/lang/Class;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v2, v12, v0}, LUi/a;->a(Ljava/lang/Class;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroid/content/res/ResourcesKey;
 
     :goto_2
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-static {v3}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v3}, LBf/a;->q(Ljava/lang/String;)V
 
     const-class v3, Landroid/app/ResourcesManager;
 
-    sget-object v5, Lmiuix/autodensity/g;->a:Landroid/app/ResourcesManager;
+    sget-object v4, Lmiuix/autodensity/g;->a:Landroid/app/ResourcesManager;
 
-    const-string v6, "findOrCreateResourcesImplForKeyLocked"
+    const-string v5, "findOrCreateResourcesImplForKeyLocked"
 
     filled-new-array {v2}, [Ljava/lang/Class;
 
@@ -778,7 +776,7 @@
 
     move-result-object v0
 
-    invoke-static {v3, v5, v6, v2, v0}, LQi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v3, v4, v5, v2, v0}, LUi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -804,7 +802,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     goto :goto_5
 
@@ -823,10 +821,12 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :goto_5
-    return-object v4
+    const/4 v0, 0x0
+
+    return-object v0
 .end method
 
 .method public static e(Landroid/content/Context;)Landroid/view/Display;
@@ -979,11 +979,13 @@
 
     const-string v2, "restoreDensity success"
 
-    invoke-static {v2}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v2}, LBf/a;->q(Ljava/lang/String;)V
 
     invoke-static {v1, p0, v0}, Lmiuix/autodensity/g;->b(Lmiuix/autodensity/d;Landroid/content/res/Resources;I)V
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_5
     return v0
@@ -1028,12 +1030,12 @@
 
     iget v2, p0, Lmiuix/view/d;->c:I
 
-    const-string/jumbo v3, "setDefaultBitmapDensity "
+    const-string v3, "setDefaultBitmapDensity "
 
     :try_start_0
     const-class v4, Landroid/graphics/Bitmap;
 
-    const-string/jumbo v5, "setDefaultDensity"
+    const-string v5, "setDefaultDensity"
 
     sget-object v6, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
@@ -1051,7 +1053,7 @@
 
     const/4 v8, 0x0
 
-    invoke-static {v4, v8, v5, v6, v7}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
+    invoke-static {v4, v8, v5, v6, v7}, LUi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -1063,7 +1065,7 @@
 
     move-result-object v2
 
-    invoke-static {v2}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v2}, LBf/a;->q(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1088,12 +1090,12 @@
 
     move-result-object v2
 
-    invoke-static {v2}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v2}, LBf/a;->q(Ljava/lang/String;)V
 
     :goto_0
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v3, "setSystemResources "
+    const-string v3, "setSystemResources "
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1117,7 +1119,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {p0}, LBf/a;->q(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1129,14 +1131,14 @@
 
     const-string p0, "AutoDensity"
 
-    const-string/jumbo v0, "updateCustomDensity context should not null"
+    const-string v0, "updateCustomDensity context should not null"
 
     invoke-static {p0, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
 
     :cond_0
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
@@ -1144,7 +1146,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "updateCustomDensity context is "
+    const-string v1, "updateCustomDensity context is "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1154,7 +1156,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_1
     invoke-static {}, Lmiuix/autodensity/e;->c()Lmiuix/autodensity/e;
@@ -1210,21 +1212,21 @@
 
     move-result-object v4
 
-    invoke-static {v2, v0}, Lwi/b;->b(Landroid/content/Context;Landroid/view/Display;)Z
+    invoke-static {v2, v0}, LAi/b;->b(Landroid/content/Context;Landroid/view/Display;)Z
 
     move-result v5
 
     if-eqz v5, :cond_5
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v3
 
     if-eqz v3, :cond_4
 
-    const-string/jumbo v3, "shouldProcessDensity isCarWithScreen"
+    const-string v3, "shouldProcessDensity isCarWithScreen"
 
-    invoke-static {v3}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v3}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_4
     :goto_1
@@ -1233,11 +1235,11 @@
     goto :goto_3
 
     :cond_5
-    invoke-static {v2}, Lwi/b;->e(Landroid/content/Context;)Z
+    invoke-static {v2}, LAi/b;->e(Landroid/content/Context;)Z
 
     move-result v5
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v6
 
@@ -1245,7 +1247,7 @@
 
     new-instance v6, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v7, "shouldProcessDensity isSynergy "
+    const-string v7, "shouldProcessDensity isSynergy "
 
     invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1255,7 +1257,7 @@
 
     move-result-object v6
 
-    invoke-static {v6}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v6}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_6
     if-eqz v5, :cond_b
@@ -1310,7 +1312,7 @@
 
     if-eqz v5, :cond_a
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v5
 
@@ -1337,7 +1339,7 @@
 
     :cond_b
     :goto_3
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v5
 
@@ -1349,7 +1351,7 @@
 
     new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v8, "updateCustomDensity -> display is "
+    const-string v8, "updateCustomDensity -> display is "
 
     invoke-direct {v5, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1409,7 +1411,7 @@
 
     move-result-object v5
 
-    invoke-static {v5}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v5}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_e
     if-nez v3, :cond_14
@@ -1471,7 +1473,7 @@
     :goto_7
     if-ne v5, v8, :cond_14
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v5
 
@@ -1479,7 +1481,7 @@
 
     new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v8, "updateCustomDensity -> will not changeDensity cause display is "
+    const-string v8, "updateCustomDensity -> will not changeDensity cause display is "
 
     invoke-direct {v5, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1506,7 +1508,7 @@
 
     move-result-object v4
 
-    invoke-static {v4}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v4}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_13
     invoke-static {v2}, Lmiuix/autodensity/g;->f(Landroid/content/Context;)Z

@@ -92,7 +92,7 @@
 
     invoke-static {p0, v0, p1, v1, p2}, Landroidx/core/view/ViewCompat;->setPaddingRelative(Landroid/view/View;IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
@@ -105,7 +105,6 @@
 
     invoke-virtual {p0, v0, p1, v1, p2}, Landroid/view/View;->setPadding(IIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -149,9 +148,7 @@
     goto :goto_1
 
     :cond_1
-    move v1, p1
-
-    goto :goto_2
+    return p1
 
     :cond_2
     :goto_1
@@ -159,7 +156,6 @@
 
     invoke-static {p0, p2, p3}, Lcom/google/android/material/snackbar/SnackbarContentLayout;->updateTopBottomPadding(Landroid/view/View;II)V
 
-    :goto_2
     return v1
 .end method
 
@@ -388,7 +384,7 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -480,6 +476,7 @@
     invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
 
     :cond_4
+    :goto_3
     return-void
 .end method
 

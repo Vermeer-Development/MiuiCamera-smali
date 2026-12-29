@@ -1,68 +1,190 @@
-.class public final synthetic LS1/a;
+.class public final LS1/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/Function;
 
-
-# instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
-
-.field public final synthetic b:Ljava/lang/String;
-
-.field public final synthetic c:I
-
-.field public final synthetic d:LH/m;
+# static fields
+.field public static final a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;Ljava/lang/String;ILH/m;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lu0/d;->e()I
 
-    iput-object p1, p0, LS1/a;->a:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
+    move-result v0
 
-    iput-object p2, p0, LS1/a;->b:Ljava/lang/String;
-
-    iput p3, p0, LS1/a;->c:I
-
-    iput-object p4, p0, LS1/a;->d:LH/m;
+    sput v0, LS1/a;->a:I
 
     return-void
 .end method
 
+.method public static a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    .locals 6
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isFoldingPhone"
+        type = 0x0
+    .end annotation
 
-# virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 4
+    invoke-static {}, LI7/d;->d()Z
 
-    check-cast p1, LX3/g;
+    move-result v0
 
-    iget-object v0, p0, LS1/a;->a:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
+    if-nez v0, :cond_0
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget-boolean v0, LI7/d;->c:Z
 
-    new-instance v1, LS1/c;
+    if-nez v0, :cond_0
 
-    iget-object v2, p0, LS1/a;->d:LH/m;
+    return-void
 
-    iget-object v3, p0, LS1/a;->b:Ljava/lang/String;
+    :cond_0
+    const-string v0, "enableRequestedOrientation: + "
 
-    iget p0, p0, LS1/a;->c:I
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
-    invoke-direct {v1, v0, v3, p0, v2}, LS1/c;-><init>(Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;Ljava/lang/String;ILH/m;)V
+    move-result-object v0
 
-    const/4 p0, 0x0
+    const/4 v1, 0x0
 
-    invoke-interface {p1, p0, v1}, LX3/g;->Z7(Landroidx/fragment/app/FragmentActivity;LS1/c;)Z
+    new-array v2, v1, [Ljava/lang/Object;
 
-    move-result p0
+    const-string v3, "FoldHelper"
 
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    xor-int/lit8 v0, p1, 0x1
+
+    :try_start_0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v2
+
+    const-string v4, "setOrientationOptions"
+
+    sget-object v5, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    filled-new-array {v5}, [Ljava/lang/Class;
+
+    move-result-object v5
+
+    invoke-virtual {v2, v4, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v2
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v2, v4}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    filled-new-array {v0}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v2, p0, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v2, "enableRequestedOrientation: "
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0, v0}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
-    return-object p0
+    new-array v0, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, p0, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :goto_0
+    const-string p0, "enableRequestedOrientation: - "
+
+    invoke-static {p0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public static b()I
+    .locals 4
+
+    invoke-static {}, LI7/d;->d()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    invoke-static {}, LI7/d;->c()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    :try_start_0
+    sget-object v0, Lu0/b;->c:Lcom/android/camera/CameraAppImpl;
+
+    invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v0
+
+    const-string v2, "device_posture"
+
+    invoke-static {v0, v2}, Landroid/provider/Settings$Global;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;)I
+
+    move-result v0
+    :try_end_0
+    .catch Landroid/provider/Settings$SettingNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v0
+
+    :catch_0
+    move-exception v0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "getDevicePosture: "
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const-string v3, "FoldHelper"
+
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :goto_0
+    return v1
 .end method

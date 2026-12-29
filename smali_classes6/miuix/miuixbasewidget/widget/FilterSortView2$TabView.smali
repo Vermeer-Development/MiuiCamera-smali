@@ -39,7 +39,7 @@
 
 .field public final g:Landroid/graphics/drawable/Drawable;
 
-.field public h:Lhj/a;
+.field public h:Llj/a;
 
 .field public i:I
 
@@ -51,7 +51,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lri/a;->filterSortTabView2Style:I
+    sget v0, Lvi/a;->filterSortTabView2Style:I
 
     invoke-direct {p0, p1, p2, v0}, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -103,7 +103,7 @@
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
     .line 9
-    sget v1, Lri/e;->arrow:I
+    sget v1, Lvi/e;->arrow:I
 
     invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -116,30 +116,30 @@
     if-eqz p2, :cond_0
 
     .line 10
-    sget-object v1, Lri/j;->FilterSortTabView2:[I
+    sget-object v1, Lvi/j;->FilterSortTabView2:[I
 
-    sget v2, Lri/i;->Widget_FilterSortTabView2_DayNight:I
+    sget v2, Lvi/i;->Widget_FilterSortTabView2_DayNight:I
 
     invoke-virtual {p1, p2, v1, p3, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     .line 11
-    sget p2, Lri/j;->FilterSortTabView2_android_text:I
+    sget p2, Lvi/j;->FilterSortTabView2_android_text:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object p2
 
     .line 12
-    sget p3, Lri/j;->FilterSortTabView2_descending:I
+    sget p3, Lvi/j;->FilterSortTabView2_descending:I
 
     invoke-virtual {p1, p3, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result p3
 
     .line 13
-    sget v1, Lri/j;->FilterSortTabView2_indicatorVisibility:I
+    sget v1, Lvi/j;->FilterSortTabView2_indicatorVisibility:I
 
     const/4 v2, 0x0
 
@@ -150,7 +150,7 @@
     iput v1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->f:I
 
     .line 14
-    sget v1, Lri/j;->FilterSortTabView2_arrowFilterSortTabView:I
+    sget v1, Lvi/j;->FilterSortTabView2_arrowFilterSortTabView:I
 
     invoke-virtual {p1, v1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -159,7 +159,7 @@
     iput-object v1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->g:Landroid/graphics/drawable/Drawable;
 
     .line 15
-    sget v1, Lri/j;->FilterSortTabView2_filterSortTabViewBackground:I
+    sget v1, Lvi/j;->FilterSortTabView2_filterSortTabViewBackground:I
 
     invoke-virtual {p1, v1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -168,7 +168,7 @@
     invoke-virtual {p0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     .line 16
-    sget v1, Lri/j;->FilterSortTabView2_filterSortTabViewForeground:I
+    sget v1, Lvi/j;->FilterSortTabView2_filterSortTabViewForeground:I
 
     invoke-virtual {p1, v1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -177,25 +177,25 @@
     invoke-virtual {p0, v1}, Landroid/view/View;->setForeground(Landroid/graphics/drawable/Drawable;)V
 
     .line 17
-    sget v1, Lri/j;->FilterSortTabView2_filterSortTabViewHorizontalPadding:I
+    sget v1, Lvi/j;->FilterSortTabView2_filterSortTabViewHorizontalPadding:I
 
-    sget v3, Lri/c;->miuix_appcompat_filter_sort_tab_view2_padding_horizontal:I
+    sget v3, Lvi/c;->miuix_appcompat_filter_sort_tab_view2_padding_horizontal:I
 
     invoke-virtual {p1, v1, v3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v1
 
     .line 18
-    sget v3, Lri/j;->FilterSortTabView2_filterSortTabViewVerticalPadding:I
+    sget v3, Lvi/j;->FilterSortTabView2_filterSortTabViewVerticalPadding:I
 
-    sget v4, Lri/c;->miuix_appcompat_filter_sort_tab_view2_padding_vertical:I
+    sget v4, Lvi/c;->miuix_appcompat_filter_sort_tab_view2_padding_vertical:I
 
     invoke-virtual {p1, v3, v4}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v3
 
     .line 19
-    sget v4, Lri/e;->container:I
+    sget v4, Lvi/e;->container:I
 
     invoke-virtual {p0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -205,7 +205,7 @@
     invoke-virtual {v4, v1, v3, v1, v3}, Landroid/view/View;->setPadding(IIII)V
 
     .line 21
-    sget v1, Lri/j;->FilterSortTabView2_filterSortTabViewTabTextAppearance:I
+    sget v1, Lvi/j;->FilterSortTabView2_filterSortTabViewTabTextAppearance:I
 
     invoke-virtual {p1, v1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -214,7 +214,7 @@
     iput v1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->i:I
 
     .line 22
-    sget v1, Lri/j;->FilterSortTabView2_filterSortTabViewTabActivatedTextAppearance:I
+    sget v1, Lvi/j;->FilterSortTabView2_filterSortTabViewTabActivatedTextAppearance:I
 
     invoke-virtual {p1, v1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -297,22 +297,21 @@
 
     if-eqz p1, :cond_2
 
-    invoke-direct {p0}, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->getHapticFeedbackCompat()Lhj/a;
+    invoke-direct {p0}, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->getHapticFeedbackCompat()Llj/a;
 
     move-result-object p0
 
     const/16 p1, 0xcc
 
-    invoke-virtual {p0, p1}, Lhj/a;->a(I)V
+    invoke-virtual {p0, p1}, Llj/a;->a(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     sget p0, Lmiuix/view/g;->k:I
 
     invoke-static {p2, p0}, Lmiuix/view/HapticCompat;->performHapticFeedback(Landroid/view/View;I)Z
 
-    :goto_1
     return-void
 .end method
 
@@ -326,25 +325,25 @@
     return-void
 .end method
 
-.method private getHapticFeedbackCompat()Lhj/a;
+.method private getHapticFeedbackCompat()Llj/a;
     .locals 2
 
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->h:Lhj/a;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->h:Llj/a;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lhj/a;
+    new-instance v0, Llj/a;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lhj/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Llj/a;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->h:Lhj/a;
+    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->h:Llj/a;
 
     :cond_0
-    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->h:Lhj/a;
+    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->h:Llj/a;
 
     return-object p0
 .end method
@@ -362,7 +361,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setRotationX(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->b:Landroid/widget/ImageView;
@@ -371,7 +370,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setRotationX(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -439,20 +437,21 @@
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     if-eqz p1, :cond_3
 
-    new-instance p1, Ll2/a;
+    new-instance p1, Lgd/d;
 
-    const/4 v1, 0x4
+    const/16 v1, 0xb
 
-    invoke-direct {p1, p0, v1}, Ll2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v1}, Lgd/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -540,7 +539,7 @@
 .method public getTabLayoutResource()I
     .locals 0
 
-    sget p0, Lri/f;->miuix_appcompat_filter_sort_tab_view_2:I
+    sget p0, Lvi/f;->miuix_appcompat_filter_sort_tab_view_2:I
 
     return p0
 .end method
@@ -604,11 +603,11 @@
 .method public setOnClickListener(Landroid/view/View$OnClickListener;)V
     .locals 2
 
-    new-instance v0, LU1/g;
+    new-instance v0, LN2/d;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1, p0, p1}, LU1/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p1}, LN2/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-super {p0, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 

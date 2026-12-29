@@ -122,7 +122,7 @@
 
     const-string v6, "1"
 
-    invoke-static {v3, v6, v2}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v3, v6, v2}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v6
 
@@ -235,13 +235,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -314,12 +313,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -352,7 +350,9 @@
 
     invoke-virtual {p0}, Lokhttp3/Response$Builder;->build()Lokhttp3/Response;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object p1

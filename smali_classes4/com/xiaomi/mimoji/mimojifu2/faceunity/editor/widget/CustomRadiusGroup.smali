@@ -45,9 +45,9 @@
 
     iput-object p1, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomRadiusGroup;->b:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomRadiusImageView;
 
-    new-instance p1, Lgd/v;
+    new-instance p1, Lid/u;
 
-    invoke-direct {p1}, Lgd/v;-><init>()V
+    invoke-direct {p1}, Lid/u;-><init>()V
 
     invoke-static {p1}, Lcom/bumptech/glide/request/RequestOptions;->bitmapTransform(Lcom/bumptech/glide/load/Transformation;)Lcom/bumptech/glide/request/RequestOptions;
 

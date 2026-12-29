@@ -130,15 +130,11 @@
 .end method
 
 .method public static inferFileTypeFromMimeType(Ljava/lang/String;)I
-    .locals 18
+    .locals 19
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-
-    const/16 v0, 0x10
-
-    const/16 v1, 0xf
 
     const/16 v2, 0xe
 
@@ -147,6 +143,8 @@
     const/16 v4, 0xc
 
     const/16 v5, 0xb
+
+    const/16 v6, 0xa
 
     const/16 v7, 0x9
 
@@ -164,6 +162,8 @@
 
     const/4 v14, 0x1
 
+    const/4 v15, 0x0
+
     const/16 v16, -0x1
 
     if-nez p0, :cond_0
@@ -171,439 +171,497 @@
     return v16
 
     :cond_0
+    const/16 v17, 0x10
+
     invoke-static/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/MimeTypes;->normalizeMimeType(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v15
+    move-result-object v0
 
-    invoke-virtual {v15}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v15}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
-    move-result v17
+    move-result v18
 
-    sparse-switch v17, :sswitch_data_0
+    sparse-switch v18, :sswitch_data_0
 
-    :goto_0
-    move/from16 v6, v16
+    move/from16 v0, v16
+
+    const/16 v18, 0xf
 
     goto/16 :goto_1
 
     :sswitch_0
-    const-string/jumbo v6, "video/x-matroska"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "video/x-matroska"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_1
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_1
+
+    goto/16 :goto_0
 
     :cond_1
-    const/16 v6, 0x19
+    const/16 v0, 0x19
 
     goto/16 :goto_1
 
     :sswitch_1
-    const-string v6, "audio/webm"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/webm"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_2
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_2
+
+    goto/16 :goto_0
 
     :cond_2
-    const/16 v6, 0x18
+    const/16 v0, 0x18
 
     goto/16 :goto_1
 
     :sswitch_2
-    const-string v6, "audio/mpeg"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/mpeg"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_3
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_3
+
+    goto/16 :goto_0
 
     :cond_3
-    const/16 v6, 0x17
+    const/16 v0, 0x17
 
     goto/16 :goto_1
 
     :sswitch_3
-    const-string v6, "audio/midi"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/midi"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_4
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_4
+
+    goto/16 :goto_0
 
     :cond_4
-    const/16 v6, 0x16
+    const/16 v0, 0x16
 
     goto/16 :goto_1
 
     :sswitch_4
-    const-string v6, "audio/flac"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/flac"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_5
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_5
+
+    goto/16 :goto_0
 
     :cond_5
-    const/16 v6, 0x15
+    const/16 v0, 0x15
 
     goto/16 :goto_1
 
     :sswitch_5
-    const-string v6, "audio/eac3"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/eac3"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_6
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_6
+
+    goto/16 :goto_0
 
     :cond_6
-    const/16 v6, 0x14
+    const/16 v0, 0x14
 
     goto/16 :goto_1
 
     :sswitch_6
-    const-string v6, "audio/3gpp"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/3gpp"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_7
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_7
+
+    goto/16 :goto_0
 
     :cond_7
-    const/16 v6, 0x13
+    const/16 v0, 0x13
 
     goto/16 :goto_1
 
     :sswitch_7
-    const-string/jumbo v6, "video/mp4"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "video/mp4"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_8
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_8
+
+    goto/16 :goto_0
 
     :cond_8
-    const/16 v6, 0x12
+    const/16 v0, 0x12
 
     goto/16 :goto_1
 
     :sswitch_8
-    const-string v6, "audio/wav"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/wav"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_9
+    move-result v0
 
-    goto :goto_0
+    if-nez v0, :cond_9
+
+    goto/16 :goto_0
 
     :cond_9
-    const/16 v6, 0x11
+    const/16 v0, 0x11
 
     goto/16 :goto_1
 
     :sswitch_9
-    const-string v6, "audio/ogg"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/ogg"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_a
+    move-result v0
+
+    if-nez v0, :cond_a
 
     goto/16 :goto_0
 
     :cond_a
-    move v6, v0
+    move/from16 v0, v17
 
     goto/16 :goto_1
 
     :sswitch_a
-    const-string v6, "audio/mp4"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/mp4"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_b
+    move-result v0
+
+    if-nez v0, :cond_b
 
     goto/16 :goto_0
 
     :cond_b
-    move v6, v1
+    move/from16 v0, v18
 
     goto/16 :goto_1
 
     :sswitch_b
-    const-string v6, "audio/amr"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/amr"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_c
+    move-result v0
+
+    if-nez v0, :cond_c
 
     goto/16 :goto_0
 
     :cond_c
-    move v6, v2
+    move v0, v2
 
     goto/16 :goto_1
 
     :sswitch_c
-    const-string v6, "audio/ac4"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/ac4"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_d
+    move-result v0
+
+    if-nez v0, :cond_d
 
     goto/16 :goto_0
 
     :cond_d
-    move v6, v3
+    move v0, v3
 
     goto/16 :goto_1
 
     :sswitch_d
-    const-string v6, "audio/ac3"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/ac3"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_e
+    move-result v0
+
+    if-nez v0, :cond_e
 
     goto/16 :goto_0
 
     :cond_e
-    move v6, v4
+    move v0, v4
 
     goto/16 :goto_1
 
     :sswitch_e
-    const-string/jumbo v6, "video/x-flv"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "video/x-flv"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_f
+    move-result v0
+
+    if-nez v0, :cond_f
 
     goto/16 :goto_0
 
     :cond_f
-    move v6, v5
+    move v0, v5
 
     goto/16 :goto_1
 
     :sswitch_f
-    const-string v6, "application/webm"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "application/webm"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_10
+    move-result v0
+
+    if-nez v0, :cond_10
 
     goto/16 :goto_0
 
     :cond_10
-    const/16 v6, 0xa
+    move v0, v6
 
     goto/16 :goto_1
 
     :sswitch_10
-    const-string v6, "audio/x-matroska"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/x-matroska"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_11
+    move-result v0
+
+    if-nez v0, :cond_11
 
     goto/16 :goto_0
 
     :cond_11
-    move v6, v7
+    move v0, v7
 
     goto/16 :goto_1
 
     :sswitch_11
-    const-string/jumbo v6, "text/vtt"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "text/vtt"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_12
+    move-result v0
+
+    if-nez v0, :cond_12
 
     goto/16 :goto_0
 
     :cond_12
-    move v6, v8
+    move v0, v8
 
     goto/16 :goto_1
 
     :sswitch_12
-    const-string/jumbo v6, "video/x-msvideo"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "video/x-msvideo"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_13
+    move-result v0
+
+    if-nez v0, :cond_13
 
     goto/16 :goto_0
 
     :cond_13
-    move v6, v9
+    move v0, v9
 
-    goto :goto_1
+    goto/16 :goto_1
 
     :sswitch_13
-    const-string v6, "application/mp4"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "application/mp4"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_14
+    move-result v0
 
-    goto/16 :goto_0
+    if-nez v0, :cond_14
+
+    goto :goto_0
 
     :cond_14
-    move v6, v10
+    move v0, v10
 
     goto :goto_1
 
     :sswitch_14
-    const-string v6, "image/jpeg"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "image/jpeg"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_15
+    move-result v0
 
-    goto/16 :goto_0
+    if-nez v0, :cond_15
+
+    goto :goto_0
 
     :cond_15
-    move v6, v11
+    move v0, v11
 
     goto :goto_1
 
     :sswitch_15
-    const-string v6, "audio/amr-wb"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/amr-wb"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_16
+    move-result v0
 
-    goto/16 :goto_0
+    if-nez v0, :cond_16
+
+    goto :goto_0
 
     :cond_16
-    move v6, v12
+    move v0, v12
 
     goto :goto_1
 
     :sswitch_16
-    const-string/jumbo v6, "video/webm"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "video/webm"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_17
+    move-result v0
 
-    goto/16 :goto_0
+    if-nez v0, :cond_17
+
+    goto :goto_0
 
     :cond_17
-    move v6, v13
+    move v0, v13
 
     goto :goto_1
 
     :sswitch_17
-    const-string/jumbo v6, "video/mp2t"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "video/mp2t"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_18
+    move-result v0
 
-    goto/16 :goto_0
+    if-nez v0, :cond_18
+
+    goto :goto_0
 
     :cond_18
-    const/4 v6, 0x2
+    const/4 v0, 0x2
 
     goto :goto_1
 
     :sswitch_18
-    const-string/jumbo v6, "video/mp2p"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v1, "video/mp2p"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_19
+    move-result v0
 
-    goto/16 :goto_0
+    if-nez v0, :cond_19
+
+    goto :goto_0
 
     :cond_19
-    move v6, v14
+    move v0, v14
 
     goto :goto_1
 
     :sswitch_19
-    const-string v6, "audio/eac3-joc"
+    const/16 v18, 0xf
 
-    invoke-virtual {v15, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v1, "audio/eac3-joc"
 
-    move-result v6
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v6, :cond_1a
+    move-result v0
 
-    goto/16 :goto_0
+    if-nez v0, :cond_1a
+
+    :goto_0
+    move/from16 v0, v16
+
+    goto :goto_1
 
     :cond_1a
-    const/4 v6, 0x0
+    move v0, v15
 
     :goto_1
-    packed-switch v6, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
     return v16
 
@@ -611,7 +669,7 @@
     return v9
 
     :pswitch_1
-    return v1
+    return v18
 
     :pswitch_2
     return v12
@@ -632,7 +690,7 @@
     return v3
 
     :pswitch_8
-    return v0
+    return v17
 
     :pswitch_9
     return v8
@@ -650,14 +708,10 @@
     return v5
 
     :pswitch_e
-    const/16 v0, 0xa
-
-    return v0
+    return v6
 
     :pswitch_f
-    const/4 v0, 0x0
-
-    return v0
+    return v15
 
     :sswitch_data_0
     .sparse-switch

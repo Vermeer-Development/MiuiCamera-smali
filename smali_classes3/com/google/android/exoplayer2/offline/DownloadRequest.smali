@@ -339,9 +339,9 @@
 
 # virtual methods
 .method public copyWithId(Ljava/lang/String;)Lcom/google/android/exoplayer2/offline/DownloadRequest;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    new-instance v0, Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest;->uri:Landroid/net/Uri;
 
@@ -355,23 +355,21 @@
 
     iget-object v7, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest;->data:[B
 
-    move-object v0, v8
-
     move-object v1, p1
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/offline/DownloadRequest;-><init>(Ljava/lang/String;Landroid/net/Uri;Ljava/lang/String;Ljava/util/List;[BLjava/lang/String;[B)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public copyWithKeySetId([B)Lcom/google/android/exoplayer2/offline/DownloadRequest;
-    .locals 9
+    .locals 8
     .param p1    # [B
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
-    new-instance v8, Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    new-instance v0, Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
 
@@ -385,13 +383,11 @@
 
     iget-object v7, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest;->data:[B
 
-    move-object v0, v8
-
     move-object v5, p1
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/offline/DownloadRequest;-><init>(Ljava/lang/String;Landroid/net/Uri;Ljava/lang/String;Ljava/util/List;[BLjava/lang/String;[B)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public copyWithMergedRequest(Lcom/google/android/exoplayer2/offline/DownloadRequest;)Lcom/google/android/exoplayer2/offline/DownloadRequest;
@@ -472,14 +468,12 @@
 
     :cond_3
     :goto_2
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     goto :goto_1
 
     :goto_3
-    new-instance v0, Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    new-instance v1, Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
 
@@ -493,11 +487,9 @@
 
     iget-object v8, p1, Lcom/google/android/exoplayer2/offline/DownloadRequest;->data:[B
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/offline/DownloadRequest;-><init>(Ljava/lang/String;Landroid/net/Uri;Ljava/lang/String;Ljava/util/List;[BLjava/lang/String;[B)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public describeContents()I
@@ -596,7 +588,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1

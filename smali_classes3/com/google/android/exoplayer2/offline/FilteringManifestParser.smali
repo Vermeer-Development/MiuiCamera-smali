@@ -118,9 +118,9 @@
 
     move-result-object p0
 
-    move-object p1, p0
+    check-cast p0, Lcom/google/android/exoplayer2/offline/FilterableManifest;
 
-    check-cast p1, Lcom/google/android/exoplayer2/offline/FilterableManifest;
+    return-object p0
 
     :cond_1
     :goto_0

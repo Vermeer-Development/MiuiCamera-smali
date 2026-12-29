@@ -55,7 +55,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
@@ -66,7 +66,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     const/4 v0, 0x6
@@ -183,6 +183,7 @@
     invoke-virtual {p0, v2}, Landroid/util/SparseArray;->remove(I)V
 
     :cond_5
+    :goto_2
     return-void
 .end method
 

@@ -9,7 +9,7 @@
 
 
 # static fields
-.field private static final PREFIX_JOINER:Lcom/google/common/base/Joiner;
+.field private static final DIRECT_JOINER:Lcom/google/common/base/Joiner;
 
 
 # direct methods
@@ -22,7 +22,7 @@
 
     move-result-object v0
 
-    sput-object v0, Lcom/google/thirdparty/publicsuffix/TrieParser;->PREFIX_JOINER:Lcom/google/common/base/Joiner;
+    sput-object v0, Lcom/google/thirdparty/publicsuffix/TrieParser;->DIRECT_JOINER:Lcom/google/common/base/Joiner;
 
     return-void
 .end method
@@ -115,7 +115,7 @@
     if-ne v1, v5, :cond_3
 
     :cond_2
-    sget-object v3, Lcom/google/thirdparty/publicsuffix/TrieParser;->PREFIX_JOINER:Lcom/google/common/base/Joiner;
+    sget-object v3, Lcom/google/thirdparty/publicsuffix/TrieParser;->DIRECT_JOINER:Lcom/google/common/base/Joiner;
 
     invoke-virtual {v3, p0}, Lcom/google/common/base/Joiner;->join(Ljava/lang/Iterable;)Ljava/lang/String;
 
@@ -172,12 +172,15 @@
     return v2
 .end method
 
-.method public static parseTrie(Ljava/lang/CharSequence;)Lcom/google/common/collect/ImmutableMap;
+.method public static parseFullString(Ljava/lang/String;)Lcom/google/common/collect/ImmutableMap;
     .locals 4
+    .annotation build Lcom/google/common/annotations/VisibleForTesting;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljava/lang/CharSequence;",
+            "Ljava/lang/String;",
             ")",
             "Lcom/google/common/collect/ImmutableMap<",
             "Ljava/lang/String;",
@@ -190,7 +193,7 @@
 
     move-result-object v0
 
-    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result v1
 
@@ -212,7 +215,34 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static varargs parseTrie([Ljava/lang/CharSequence;)Lcom/google/common/collect/ImmutableMap;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([",
+            "Ljava/lang/CharSequence;",
+            ")",
+            "Lcom/google/common/collect/ImmutableMap<",
+            "Ljava/lang/String;",
+            "Lcom/google/thirdparty/publicsuffix/PublicSuffixType;",
+            ">;"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/google/thirdparty/publicsuffix/TrieParser;->DIRECT_JOINER:Lcom/google/common/base/Joiner;
+
+    invoke-virtual {v0, p0}, Lcom/google/common/base/Joiner;->join([Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/google/thirdparty/publicsuffix/TrieParser;->parseFullString(Ljava/lang/String;)Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p0
 

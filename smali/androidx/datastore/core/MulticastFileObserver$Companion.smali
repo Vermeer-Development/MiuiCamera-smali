@@ -26,15 +26,15 @@
         "parent",
         "Lkotlin/Function1;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "Landroidx/datastore/core/FileMoveObserver;",
         "observer",
-        "LSg/X;",
+        "LVg/V;",
         "observe",
-        "(Ljava/io/File;Lzf/l;)LSg/X;",
+        "(Ljava/io/File;LCf/l;)LVg/V;",
         "file",
-        "LVg/e;",
-        "(Ljava/io/File;)LVg/e;",
+        "LYg/f;",
+        "(Ljava/io/File;)LYg/f;",
         "removeAllObservers$datastore_core_release",
         "removeAllObservers",
         "",
@@ -77,18 +77,18 @@
     return-void
 .end method
 
-.method public static synthetic a(Ljava/lang/String;Lzf/l;)V
+.method public static synthetic a(Ljava/lang/String;LCf/l;)V
     .locals 0
 
-    invoke-static {p0, p1}, Landroidx/datastore/core/MulticastFileObserver$Companion;->observe$lambda$4(Ljava/lang/String;Lzf/l;)V
+    invoke-static {p0, p1}, Landroidx/datastore/core/MulticastFileObserver$Companion;->observe$lambda$4(Ljava/lang/String;LCf/l;)V
 
     return-void
 .end method
 
-.method public static final synthetic access$observe(Landroidx/datastore/core/MulticastFileObserver$Companion;Ljava/io/File;Lzf/l;)LSg/X;
+.method public static final synthetic access$observe(Landroidx/datastore/core/MulticastFileObserver$Companion;Ljava/io/File;LCf/l;)LVg/V;
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Landroidx/datastore/core/MulticastFileObserver$Companion;->observe(Ljava/io/File;Lzf/l;)LSg/X;
+    invoke-direct {p0, p1, p2}, Landroidx/datastore/core/MulticastFileObserver$Companion;->observe(Ljava/io/File;LCf/l;)LVg/V;
 
     move-result-object p0
 
@@ -103,7 +103,7 @@
     return-void
 .end method
 
-.method private final observe(Ljava/io/File;Lzf/l;)LSg/X;
+.method private final observe(Ljava/io/File;LCf/l;)LVg/V;
     .locals 3
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
@@ -112,12 +112,12 @@
         value = {
             "(",
             "Ljava/io/File;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/String;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
-            "LSg/X;"
+            "LVg/V;"
         }
     .end annotation
 
@@ -203,7 +203,7 @@
 
     .line 16
     :cond_1
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -213,7 +213,7 @@
     .line 18
     new-instance p1, Landroidx/datastore/core/a;
 
-    invoke-direct {p1, p0, p2}, Landroidx/datastore/core/a;-><init>(Ljava/lang/String;Lzf/l;)V
+    invoke-direct {p1, p0, p2}, Landroidx/datastore/core/a;-><init>(Ljava/lang/String;LCf/l;)V
 
     return-object p1
 
@@ -224,7 +224,7 @@
     throw p0
 .end method
 
-.method private static final observe$lambda$4(Ljava/lang/String;Lzf/l;)V
+.method private static final observe$lambda$4(Ljava/lang/String;LCf/l;)V
     .locals 4
 
     const-string v0, "$observer"
@@ -285,7 +285,7 @@
 
     :cond_0
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -320,7 +320,7 @@
     return-object p0
 .end method
 
-.method public final observe(Ljava/io/File;)LVg/e;
+.method public final observe(Ljava/io/File;)LYg/f;
     .locals 3
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
@@ -330,8 +330,8 @@
             "(",
             "Ljava/io/File;",
             ")",
-            "LVg/e<",
-            "Lkf/A;",
+            "LYg/f<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -345,21 +345,21 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, p1, v0}, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1;-><init>(Ljava/io/File;Lof/e;)V
+    invoke-direct {p0, p1, v0}, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1;-><init>(Ljava/io/File;Lrf/e;)V
 
     .line 2
-    new-instance p1, LVg/c;
+    new-instance p1, LYg/d;
 
     .line 3
-    sget-object v0, Lof/i;->a:Lof/i;
+    sget-object v0, Lrf/h;->a:Lrf/h;
 
     .line 4
-    sget-object v1, LUg/a;->a:LUg/a;
+    sget-object v1, LXg/a;->a:LXg/a;
 
     const/4 v2, -0x2
 
     .line 5
-    invoke-direct {p1, p0, v0, v2, v1}, LVg/c;-><init>(Lzf/p;Lof/h;ILUg/a;)V
+    invoke-direct {p1, p0, v0, v2, v1}, LYg/d;-><init>(LCf/p;Lrf/g;ILXg/a;)V
 
     return-object p1
 .end method
@@ -423,7 +423,7 @@
 
     invoke-interface {v0}, Ljava/util/Map;->clear()V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

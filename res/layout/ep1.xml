@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TextView android:layout_width="@dimen/d38" android:layout_height="@dimen/d34" style="?ad1"
+<TextView android:ellipsize="marquee" android:gravity="center_vertical" android:id="@android:id/text1" android:paddingLeft="?abs" android:paddingRight="?abt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?abq" style="?acu"
   xmlns:android="http://schemas.android.com/apk/res/android" />

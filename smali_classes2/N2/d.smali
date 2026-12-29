@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Consumer;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
@@ -11,14 +11,18 @@
 
 .field public final synthetic b:Ljava/lang/Object;
 
+.field public final synthetic c:Ljava/lang/Object;
+
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
     .locals 0
 
-    iput p2, p0, LN2/d;->a:I
+    iput p1, p0, LN2/d;->a:I
 
-    iput-object p1, p0, LN2/d;->b:Ljava/lang/Object;
+    iput-object p2, p0, LN2/d;->b:Ljava/lang/Object;
+
+    iput-object p3, p0, LN2/d;->c:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,64 +31,70 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 1
+.method public final onClick(Landroid/view/View;)V
+    .locals 2
+
+    iget v0, p0, LN2/d;->a:I
+
+    packed-switch v0, :pswitch_data_0
 
     iget-object v0, p0, LN2/d;->b:Ljava/lang/Object;
 
-    iget p0, p0, LN2/d;->a:I
+    check-cast v0, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;
 
-    packed-switch p0, :pswitch_data_0
+    iget-object p0, p0, LN2/d;->c:Ljava/lang/Object;
 
-    check-cast p1, Lcom/android/camera/litegallery/a;
+    check-cast p0, Landroid/view/View$OnClickListener;
 
-    check-cast v0, Lm3/q;
-
-    iget-object p0, v0, Lm3/q;->f:Ljava/util/LinkedList;
-
-    invoke-virtual {p0, p1}, Ljava/util/LinkedList;->addLast(Ljava/lang/Object;)V
+    invoke-static {v0, p0, p1}, Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;->a(Lmiuix/miuixbasewidget/widget/FilterSortView2$TabView;Landroid/view/View$OnClickListener;Landroid/view/View;)V
 
     return-void
 
     :pswitch_0
-    check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;
+    new-instance p1, Lmiuix/appcompat/app/AlertDialog$a;
 
-    invoke-virtual {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object v0, p0, LN2/d;->b:Ljava/lang/Object;
+
+    check-cast v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+
+    iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->a:Landroidx/fragment/app/FragmentActivity;
+
+    invoke-direct {p1, v1}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
+
+    const v1, 0x7f1412b8
+
+    invoke-virtual {p1, v1}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
+
+    const/4 v1, 0x1
+
+    invoke-virtual {p1, v1}, Lmiuix/appcompat/app/AlertDialog$a;->f(Z)V
+
+    new-instance v1, LN2/e;
+
+    iget-object p0, p0, LN2/d;->c:Ljava/lang/Object;
+
+    check-cast p0, Lmiuix/visual/check/VisualCheckBox;
+
+    invoke-direct {v1, v0, p0}, LN2/e;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;Landroid/view/View;)V
+
+    const p0, 0x7f1408bb
+
+    invoke-virtual {p1, p0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    new-instance p0, LC/m3;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const v0, 0x7f1405e2
+
+    invoke-virtual {p1, v0, p0}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
+
+    invoke-virtual {p1}, Lmiuix/appcompat/app/AlertDialog$a;->N()Lmiuix/appcompat/app/AlertDialog;
 
     return-void
-
-    :pswitch_1
-    check-cast v0, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;
-
-    check-cast p1, Ljava/lang/Throwable;
-
-    invoke-static {v0, p1}, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->Wc(Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;Ljava/lang/Throwable;)V
-
-    return-void
-
-    :pswitch_2
-    check-cast v0, LPd/a;
-
-    invoke-virtual {v0, p1}, LPd/a;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-
-    :pswitch_3
-    sget p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->p:I
-
-    check-cast v0, LN2/c;
-
-    invoke-virtual {v0, p1}, LN2/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

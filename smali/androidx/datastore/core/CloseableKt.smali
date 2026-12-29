@@ -15,7 +15,7 @@
         "Lkotlin/Function1;",
         "block",
         "use",
-        "(Landroidx/datastore/core/Closeable;Lzf/l;)Ljava/lang/Object;",
+        "(Landroidx/datastore/core/Closeable;LCf/l;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x2
@@ -29,7 +29,7 @@
 
 
 # direct methods
-.method public static final use(Landroidx/datastore/core/Closeable;Lzf/l;)Ljava/lang/Object;
+.method public static final use(Landroidx/datastore/core/Closeable;LCf/l;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -38,7 +38,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">(TT;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;+TR;>;)TR;"
         }
     .end annotation
@@ -52,7 +52,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     :try_start_0
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0
@@ -91,7 +91,7 @@
     :catchall_2
     move-exception p0
 
-    invoke-static {p1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :goto_1
     throw p1

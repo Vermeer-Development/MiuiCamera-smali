@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Consumer;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
@@ -27,79 +27,63 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 1
 
-    iget v0, p0, LZ1/b;->a:I
+    iget-object v0, p0, LZ1/b;->b:Ljava/lang/Object;
 
-    packed-switch v0, :pswitch_data_0
+    iget p0, p0, LZ1/b;->a:I
 
-    iget-object p0, p0, LZ1/b;->b:Ljava/lang/Object;
+    packed-switch p0, :pswitch_data_0
 
-    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+    sget p0, Lcom/android/camera/ui/FocusView;->L0:I
 
-    check-cast p1, Ljava/lang/Boolean;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Df(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Ljava/lang/Boolean;)V
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Float;
+
+    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
+
+    move-result p0
+
+    check-cast v0, Lcom/android/camera/ui/FocusView;
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setAlpha(F)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, LE3/h;
+    check-cast v0, Lcom/android/camera/fragment/FragmentViewPagerContainer;
 
-    iget-object p0, p0, LZ1/b;->b:Ljava/lang/Object;
+    invoke-static {v0, p1}, Lcom/android/camera/fragment/FragmentViewPagerContainer;->Nf(Lcom/android/camera/fragment/FragmentViewPagerContainer;Landroid/animation/ValueAnimator;)V
 
-    check-cast p0, Lcom/android/camera/fragment/film/FragmentTimeBackflowProcess;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-interface {p1}, LE3/h;->b()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {p1}, LE3/h;->get()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/graphics/Bitmap;
-
-    iget-object p0, p0, Lcom/android/camera/fragment/film/FragmentTimeBackflowProcess;->g:Landroid/widget/ImageView;
-
-    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    :cond_0
     return-void
 
     :pswitch_1
-    check-cast p1, LE3/h;
+    check-cast v0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;
 
-    iget-object p0, p0, LZ1/b;->b:Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    check-cast p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object p0
 
-    if-eqz p1, :cond_1
+    check-cast p0, Ljava/lang/Integer;
 
-    invoke-interface {p1}, LE3/h;->b()Z
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_1
+    iput p0, v0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->x:I
 
-    invoke-interface {p1}, LE3/h;->get()Ljava/lang/Object;
+    iget-object p1, v0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->a:Landroid/widget/FrameLayout;
 
-    move-result-object p1
+    int-to-float p0, p0
 
-    check-cast p1, Landroid/graphics/Bitmap;
+    invoke-virtual {p1, p0}, Landroid/view/View;->setRotation(F)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->M:Landroid/widget/ImageView;
-
-    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    :cond_1
     return-void
 
     nop

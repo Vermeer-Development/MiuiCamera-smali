@@ -15,7 +15,7 @@
         "call",
         "Ljava/io/IOException;",
         "e",
-        "Lkf/A;",
+        "Lnf/x;",
         "onFailure",
         "(Lokhttp3/Call;Ljava/io/IOException;)V",
         "Lokhttp3/Response;",

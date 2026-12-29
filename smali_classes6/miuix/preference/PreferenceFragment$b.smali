@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lmiuix/preference/PreferenceFragment;->Ha(Ljava/lang/String;)V
+    value = Lmiuix/preference/PreferenceFragment;->Na(Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -43,7 +43,7 @@
 
     iget-object v0, p0, Lmiuix/preference/PreferenceFragment$b;->b:Lcom/android/camera/fragment/settings/BasePreferenceFragment;
 
-    iget-object v1, v0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object v1, v0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     if-eqz v1, :cond_8
 
@@ -51,13 +51,13 @@
 
     move-result-object v0
 
-    iget v2, v1, LJi/l;->i:I
+    iget v2, v1, LNi/l;->i:I
 
     const/4 v3, -0x1
 
     if-eq v2, v3, :cond_0
 
-    goto/16 :goto_1
+    return-void
 
     :cond_0
     if-eqz v0, :cond_8
@@ -82,33 +82,33 @@
     goto :goto_1
 
     :cond_2
-    iget-object v2, v1, LJi/l;->l:LJi/o;
+    iget-object v2, v1, LNi/l;->l:LNi/o;
 
     if-nez v2, :cond_3
 
-    new-instance v2, LJi/o;
+    new-instance v2, LNi/o;
 
-    invoke-direct {v2, v1}, LJi/o;-><init>(LJi/l;)V
+    invoke-direct {v2, v1}, LNi/o;-><init>(LNi/l;)V
 
-    iput-object v2, v1, LJi/l;->l:LJi/o;
+    iput-object v2, v1, LNi/l;->l:LNi/o;
 
     :cond_3
-    iget-object v2, v1, LJi/l;->m:LJi/p;
+    iget-object v2, v1, LNi/l;->m:LNi/p;
 
     if-nez v2, :cond_4
 
-    new-instance v2, LJi/p;
+    new-instance v2, LNi/p;
 
-    invoke-direct {v2, v1}, LJi/p;-><init>(LJi/l;)V
+    invoke-direct {v2, v1}, LNi/p;-><init>(LNi/l;)V
 
-    iput-object v2, v1, LJi/l;->m:LJi/p;
+    iput-object v2, v1, LNi/l;->m:LNi/p;
 
     :cond_4
-    iget-object v2, v1, LJi/l;->l:LJi/o;
+    iget-object v2, v1, LNi/l;->l:LNi/o;
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    iget-object v2, v1, LJi/l;->m:LJi/p;
+    iget-object v2, v1, LNi/l;->m:LNi/p;
 
     invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->addOnItemTouchListener(Landroidx/recyclerview/widget/RecyclerView$OnItemTouchListener;)V
 
@@ -141,9 +141,9 @@
     goto :goto_0
 
     :cond_5
-    iput p0, v1, LJi/l;->i:I
+    iput p0, v1, LNi/l;->i:I
 
-    iget-object p0, v1, LJi/l;->e:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p0, v1, LNi/l;->e:Landroidx/recyclerview/widget/RecyclerView;
 
     if-eqz p0, :cond_6
 
@@ -151,28 +151,28 @@
 
     move-result-object p0
 
-    iput-object p0, v1, LJi/l;->f:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
+    iput-object p0, v1, LNi/l;->f:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
 
-    iget-object p0, v1, LJi/l;->e:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p0, v1, LNi/l;->e:Landroidx/recyclerview/widget/RecyclerView;
 
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
     :cond_6
-    iget p0, v1, LJi/l;->i:I
+    iget p0, v1, LNi/l;->i:I
 
     invoke-virtual {v1, p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_7
     :goto_0
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView;->smoothScrollToPosition(I)V
 
-    new-instance v2, LJi/q;
+    new-instance v2, LNi/q;
 
-    invoke-direct {v2, v1, p0}, LJi/q;-><init>(LJi/l;I)V
+    invoke-direct {v2, v1, p0}, LNi/q;-><init>(LNi/l;I)V
 
     invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->addOnScrollListener(Landroidx/recyclerview/widget/RecyclerView$OnScrollListener;)V
 

@@ -14,7 +14,7 @@
 
 .field private final mRetryCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field private mService:LRj/b;
+.field private mService:LUj/b;
 
 
 # direct methods
@@ -163,11 +163,11 @@
 
     invoke-static {v0, v3, v4}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LRj/b;->d()LRj/b;
+    invoke-static {}, LUj/b;->d()LUj/b;
 
     move-result-object v3
 
-    iput-object v3, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LRj/b;
+    iput-object v3, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LUj/b;
 
     if-nez v3, :cond_0
 
@@ -197,7 +197,7 @@
 
     invoke-static {v0, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v3, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LRj/b;
+    iget-object v3, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LUj/b;
 
     invoke-static {}, Landroid/os/Process;->myPid()I
 
@@ -207,7 +207,7 @@
 
     invoke-direct {v5, p0}, Lcom/xiaomi/camera/mivi/MIVIParallelService$1;-><init>(Lcom/xiaomi/camera/mivi/MIVIParallelService;)V
 
-    invoke-interface {v3, v4, v5}, LRj/b;->e(ILRj/c;)I
+    invoke-interface {v3, v4, v5}, LUj/b;->f(ILUj/c;)I
 
     move-result v3
 
@@ -223,13 +223,13 @@
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LRj/b;
+    iget-object v1, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LUj/b;
 
-    new-instance v3, Lcom/xiaomi/camera/mivi/c;
+    new-instance v3, Lcom/xiaomi/camera/mivi/b;
 
-    invoke-direct {v3, p0}, Lcom/xiaomi/camera/mivi/c;-><init>(Lcom/xiaomi/camera/mivi/MIVIParallelService;)V
+    invoke-direct {v3, p0}, Lcom/xiaomi/camera/mivi/b;-><init>(Lcom/xiaomi/camera/mivi/MIVIParallelService;)V
 
-    invoke-interface {v1, v3}, LRj/b;->f(Lcom/xiaomi/camera/mivi/c;)Z
+    invoke-interface {v1, v3}, LUj/b;->e(Lcom/xiaomi/camera/mivi/b;)Z
 
     const-string p0, "registerCallback: X"
 
@@ -240,7 +240,7 @@
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/util/NoSuchElementException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     new-instance v1, Ljava/lang/StringBuilder;
@@ -249,7 +249,7 @@
 
     invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v1}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v1}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -257,7 +257,6 @@
 
     invoke-static {v0, p0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -355,18 +354,18 @@
     .end param
 
     :try_start_0
-    invoke-static {}, LRj/b;->d()LRj/b;
+    invoke-static {}, LUj/b;->d()LUj/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p0}, LRj/b;->b(Ljava/lang/String;)V
+    invoke-interface {v0, p0}, LUj/b;->b(Ljava/lang/String;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/util/NoSuchElementException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -376,7 +375,6 @@
     invoke-static {v0, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -425,13 +423,13 @@
 
     move-result-object v0
 
-    new-instance v1, LA/K1;
+    new-instance v1, LC3/u2;
 
-    const/16 v2, 0x18
+    const/16 v2, 0x13
 
-    invoke-direct {v1, p0, v2}, LA/K1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -453,7 +451,7 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LRj/b;
+    iget-object v1, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService;->mService:LUj/b;
 
     if-eqz v1, :cond_0
 
@@ -464,7 +462,7 @@
 
     const/4 v5, 0x0
 
-    invoke-interface {v1, v4, v5}, LRj/b;->e(ILRj/c;)I
+    invoke-interface {v1, v4, v5}, LUj/b;->f(ILUj/c;)I
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 

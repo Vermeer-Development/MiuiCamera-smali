@@ -32,12 +32,12 @@
         "toRelativePath",
         "(Lokio/Path;)Ljava/lang/String;",
         "",
-        "Lkf/j;",
+        "Lnf/h;",
         "toClasspathRoots",
         "(Ljava/lang/ClassLoader;)Ljava/util/List;",
         "Ljava/net/URL;",
         "toFileRoot",
-        "(Ljava/net/URL;)Lkf/j;",
+        "(Ljava/net/URL;)Lnf/h;",
         "toJarRoot",
         "canonicalize",
         "dir",
@@ -62,7 +62,7 @@
         "sink",
         "(Lokio/Path;Z)Lokio/Sink;",
         "appendingSink",
-        "Lkf/A;",
+        "Lnf/x;",
         "createDirectory",
         "(Lokio/Path;Z)V",
         "target",
@@ -73,7 +73,7 @@
         "Ljava/lang/ClassLoader;",
         "Lokio/FileSystem;",
         "roots$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getRoots",
         "()Ljava/util/List;",
         "roots",
@@ -99,7 +99,7 @@
 # instance fields
 .field private final classLoader:Ljava/lang/ClassLoader;
 
-.field private final roots$delegate:Lkf/f;
+.field private final roots$delegate:Lnf/e;
 
 .field private final systemFileSystem:Lokio/FileSystem;
 
@@ -140,7 +140,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "systemFileSystem"
+    const-string v0, "systemFileSystem"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -158,11 +158,11 @@
 
     invoke-direct {p1, p0}, Lokio/internal/ResourceFileSystem$roots$2;-><init>(Lokio/internal/ResourceFileSystem;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Lokio/internal/ResourceFileSystem;->roots$delegate:Lkf/f;
+    iput-object p1, p0, Lokio/internal/ResourceFileSystem;->roots$delegate:Lnf/e;
 
     if-eqz p2, :cond_0
 
@@ -248,16 +248,16 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lkf/j<",
+            "Lnf/h<",
             "Lokio/FileSystem;",
             "Lokio/Path;",
             ">;>;"
         }
     .end annotation
 
-    iget-object p0, p0, Lokio/internal/ResourceFileSystem;->roots$delegate:Lkf/f;
+    iget-object p0, p0, Lokio/internal/ResourceFileSystem;->roots$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -274,7 +274,7 @@
             "Ljava/lang/ClassLoader;",
             ")",
             "Ljava/util/List<",
-            "Lkf/j<",
+            "Lnf/h<",
             "Lokio/FileSystem;",
             "Lokio/Path;",
             ">;>;"
@@ -323,7 +323,7 @@
 
     invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-direct {p0, v4}, Lokio/internal/ResourceFileSystem;->toFileRoot(Ljava/net/URL;)Lkf/j;
+    invoke-direct {p0, v4}, Lokio/internal/ResourceFileSystem;->toFileRoot(Ljava/net/URL;)Lnf/h;
 
     move-result-object v4
 
@@ -372,7 +372,7 @@
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-direct {p0, v1}, Lokio/internal/ResourceFileSystem;->toJarRoot(Ljava/net/URL;)Lkf/j;
+    invoke-direct {p0, v1}, Lokio/internal/ResourceFileSystem;->toJarRoot(Ljava/net/URL;)Lnf/h;
 
     move-result-object v1
 
@@ -383,21 +383,21 @@
     goto :goto_1
 
     :cond_3
-    invoke-static {v3, v0}, Llf/t;->c0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {v3, v0}, Lof/u;->e0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private final toFileRoot(Ljava/net/URL;)Lkf/j;
+.method private final toFileRoot(Ljava/net/URL;)Lnf/h;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/net/URL;",
             ")",
-            "Lkf/j<",
+            "Lnf/h<",
             "Lokio/FileSystem;",
             "Lokio/Path;",
             ">;"
@@ -441,21 +441,21 @@
 
     move-result-object p1
 
-    new-instance v0, Lkf/j;
+    new-instance v0, Lnf/h;
 
-    invoke-direct {v0, p0, p1}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p1}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
 
-.method private final toJarRoot(Ljava/net/URL;)Lkf/j;
+.method private final toJarRoot(Ljava/net/URL;)Lnf/h;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/net/URL;",
             ")",
-            "Lkf/j<",
+            "Lnf/h<",
             "Lokio/FileSystem;",
             "Lokio/Path;",
             ">;"
@@ -466,7 +466,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "toString(...)"
+    const-string v0, "toString(...)"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -474,7 +474,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p1, v0, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v0, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -482,14 +482,14 @@
 
     if-nez v0, :cond_0
 
-    return-object v2
+    goto :goto_0
 
     :cond_0
     const/4 v0, 0x6
 
     const-string v3, "!"
 
-    invoke-static {v0, p1, v3}, LQg/p;->S(ILjava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, p1, v3}, LTg/p;->H(ILjava/lang/String;Ljava/lang/String;)I
 
     move-result v0
 
@@ -497,6 +497,7 @@
 
     if-ne v0, v3, :cond_1
 
+    :goto_0
     return-object v2
 
     :cond_1
@@ -510,7 +511,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "substring(...)"
+    const-string v0, "substring(...)"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -530,15 +531,15 @@
 
     sget-object v0, Lokio/internal/ResourceFileSystem$toJarRoot$zip$1;->INSTANCE:Lokio/internal/ResourceFileSystem$toJarRoot$zip$1;
 
-    invoke-static {p1, p0, v0}, Lokio/internal/ZipFilesKt;->openZip(Lokio/Path;Lokio/FileSystem;Lzf/l;)Lokio/ZipFileSystem;
+    invoke-static {p1, p0, v0}, Lokio/internal/ZipFilesKt;->openZip(Lokio/Path;Lokio/FileSystem;LCf/l;)Lokio/ZipFileSystem;
 
     move-result-object p0
 
     sget-object p1, Lokio/internal/ResourceFileSystem;->ROOT:Lokio/Path;
 
-    new-instance v0, Lkf/j;
+    new-instance v0, Lnf/h;
 
-    invoke-direct {v0, p0, p1}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p1}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
@@ -596,11 +597,11 @@
 .method public atomicMove(Lokio/Path;Lokio/Path;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p1, "target"
+    const-string p1, "target"
 
     invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -670,11 +671,11 @@
 .method public createSymlink(Lokio/Path;Lokio/Path;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p1, "target"
+    const-string p1, "target"
 
     invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -774,13 +775,13 @@
 
     move-result-object v3
 
-    check-cast v3, Lkf/j;
+    check-cast v3, Lnf/h;
 
-    iget-object v4, v3, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v4, v3, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v4, Lokio/FileSystem;
 
-    iget-object v3, v3, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v3, v3, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast v3, Lokio/Path;
 
@@ -836,7 +837,7 @@
 
     const/16 v6, 0xa
 
-    invoke-static {v5, v6}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v5, v6}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v6
 
@@ -870,7 +871,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-static {v1, v4}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v1, v4}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -881,7 +882,7 @@
     :cond_3
     if-eqz v2, :cond_4
 
-    invoke-static {v1}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v1}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
 
@@ -892,7 +893,7 @@
 
     const-string v0, "file not found: "
 
-    invoke-static {p1, v0}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -950,13 +951,13 @@
 
     move-result-object v2
 
-    check-cast v2, Lkf/j;
+    check-cast v2, Lnf/h;
 
-    iget-object v4, v2, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v4, v2, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v4, Lokio/FileSystem;
 
-    iget-object v2, v2, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v2, v2, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast v2, Lokio/Path;
 
@@ -1013,7 +1014,7 @@
 
     const/16 v5, 0xa
 
-    invoke-static {v3, v5}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v3, v5}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v5
 
@@ -1052,7 +1053,7 @@
     :cond_4
     if-eqz v3, :cond_0
 
-    invoke-static {v0, v3}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, v3}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     const/4 v1, 0x1
 
@@ -1061,9 +1062,11 @@
     :cond_5
     if-eqz v1, :cond_6
 
-    invoke-static {v0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
-    move-result-object v3
+    move-result-object p0
+
+    return-object p0
 
     :cond_6
     return-object v3
@@ -1112,13 +1115,13 @@
 
     move-result-object v0
 
-    check-cast v0, Lkf/j;
+    check-cast v0, Lnf/h;
 
-    iget-object v2, v0, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v2, v0, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v2, Lokio/FileSystem;
 
-    iget-object v0, v0, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast v0, Lokio/Path;
 
@@ -1181,13 +1184,13 @@
 
     move-result-object v2
 
-    check-cast v2, Lkf/j;
+    check-cast v2, Lnf/h;
 
-    iget-object v3, v2, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v3, v2, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v3, Lokio/FileSystem;
 
-    iget-object v2, v2, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v2, v2, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast v2, Lokio/Path;
 
@@ -1207,7 +1210,7 @@
     :cond_0
     new-instance p0, Ljava/io/FileNotFoundException;
 
-    invoke-static {p1, v1}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1218,7 +1221,7 @@
     :cond_1
     new-instance p0, Ljava/io/FileNotFoundException;
 
-    invoke-static {p1, v1}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1327,7 +1330,7 @@
     :cond_0
     new-instance p0, Ljava/io/FileNotFoundException;
 
-    invoke-static {p1, v1}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1338,7 +1341,7 @@
     :cond_1
     new-instance p0, Ljava/io/FileNotFoundException;
 
-    invoke-static {p1, v1}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

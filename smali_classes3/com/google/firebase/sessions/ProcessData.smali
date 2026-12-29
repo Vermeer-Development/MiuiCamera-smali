@@ -25,17 +25,17 @@
         "<init>",
         "(ILjava/lang/String;)V",
         "seen0",
-        "Lhh/t;",
+        "Llh/u;",
         "serializationConstructorMarker",
-        "(IILjava/lang/String;Lhh/t;)V",
+        "(IILjava/lang/String;Llh/u;)V",
         "self",
-        "Lgh/a;",
+        "Lkh/a;",
         "output",
-        "Lfh/d;",
+        "Ljh/d;",
         "serialDesc",
-        "Lkf/A;",
+        "Lnf/x;",
         "write$Self$com_google_firebase_firebase_sessions",
-        "(Lcom/google/firebase/sessions/ProcessData;Lgh/a;Lfh/d;)V",
+        "(Lcom/google/firebase/sessions/ProcessData;Lkh/a;Ljh/d;)V",
         "write$Self",
         "component1",
         "()I",
@@ -92,7 +92,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(IILjava/lang/String;Lhh/t;)V
+.method public synthetic constructor <init>(IILjava/lang/String;Llh/u;)V
     .locals 1
 
     and-int/lit8 p4, p1, 0x3
@@ -113,11 +113,11 @@
     :cond_0
     sget-object p0, Lcom/google/firebase/sessions/ProcessData$$serializer;->INSTANCE:Lcom/google/firebase/sessions/ProcessData$$serializer;
 
-    invoke-virtual {p0}, Lcom/google/firebase/sessions/ProcessData$$serializer;->getDescriptor()Lfh/d;
+    invoke-virtual {p0}, Lcom/google/firebase/sessions/ProcessData$$serializer;->getDescriptor()Ljh/d;
 
     move-result-object p0
 
-    invoke-static {p1, v0, p0}, LSg/I;->p(IILfh/d;)V
+    invoke-static {p1, v0, p0}, Llc/c;->C(IILjh/d;)V
 
     const/4 p0, 0x0
 
@@ -165,20 +165,20 @@
     return-object p0
 .end method
 
-.method public static final synthetic write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/ProcessData;Lgh/a;Lfh/d;)V
+.method public static final synthetic write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/ProcessData;Lkh/a;Ljh/d;)V
     .locals 2
 
     iget v0, p0, Lcom/google/firebase/sessions/ProcessData;->pid:I
 
     const/4 v1, 0x0
 
-    invoke-interface {p1, v1, v0, p2}, Lgh/a;->b(IILfh/d;)V
+    invoke-interface {p1, v1, v0, p2}, Lkh/a;->l(IILjh/d;)V
 
     const/4 v0, 0x1
 
     iget-object p0, p0, Lcom/google/firebase/sessions/ProcessData;->uuid:Ljava/lang/String;
 
-    invoke-interface {p1, p2, v0, p0}, Lgh/a;->j(Lfh/d;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v0, p0}, Lkh/a;->h(Ljh/d;ILjava/lang/String;)V
 
     return-void
 .end method
@@ -320,7 +320,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->X9(Z)V
+    value = Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->Ga(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -51,10 +51,10 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
-    iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->c:LJ5/e;
+    iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->c:LL5/h;
 
     const/4 v2, 0x1
 
@@ -70,21 +70,21 @@
 
     invoke-direct {v5}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
 
-    iget-object v6, v1, LJ5/e;->b:LM5/b$b;
+    iget-object v6, v1, LL5/h;->b:LO5/b$b;
 
-    iput v3, v6, LM5/b$b;->h:I
+    iput v3, v6, LO5/b$b;->h:I
 
-    iget-object v3, v1, LJ5/e;->c:LM5/b;
+    iget-object v3, v1, LL5/h;->c:LO5/b;
 
     if-eqz v3, :cond_1
 
-    new-instance v6, LA3/z2;
+    new-instance v6, LCb/z;
 
     const/4 v7, 0x1
 
-    invoke-direct {v6, v7, v1, v5, v4}, LA3/z2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v6, v7, v1, v5, v4}, LCb/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-virtual {v3, v6}, LM5/b;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v3, v6}, LO5/b;->b(Ljava/lang/Runnable;)V
 
     :try_start_0
     invoke-virtual {v4}, Ljava/util/concurrent/CountDownLatch;->await()V
@@ -120,7 +120,7 @@
 
     const-string v3, "WatermarkEffect"
 
-    invoke-static {v3, v1}, LK3/a;->k(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v1}, Llj/b;->e(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     :goto_0

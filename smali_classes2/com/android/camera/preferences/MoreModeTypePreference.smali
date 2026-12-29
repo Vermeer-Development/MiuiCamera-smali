@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/r;
+.implements LNi/r;
 
 
 # instance fields
@@ -30,7 +30,7 @@
 
     const/4 v0, 0x0
 
-    const v1, 0x7f04068e
+    const v1, 0x7f040690
 
     invoke-direct {p0, p1, p2, v0, v1}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
@@ -59,7 +59,7 @@
     return p0
 .end method
 
-.method public final h()V
+.method public final g()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/preferences/MoreModeTypePreference;->c:Lmiuix/visual/check/VisualCheckedTextView;
@@ -111,7 +111,7 @@
     return-void
 .end method
 
-.method public final i()V
+.method public final h()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/preferences/MoreModeTypePreference;->c:Lmiuix/visual/check/VisualCheckedTextView;
@@ -196,9 +196,9 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/VideoView;->setVideoURI(Landroid/net/Uri;)V
 
-    new-instance p0, LO3/d;
+    new-instance p0, LQ3/d;
 
-    invoke-direct {p0, p1, p2}, LO3/d;-><init>(Landroid/widget/VideoView;Landroid/view/View;)V
+    invoke-direct {p0, p1, p2}, LQ3/d;-><init>(Landroid/widget/VideoView;Landroid/view/View;)V
 
     invoke-virtual {p1, p0}, Landroid/widget/VideoView;->setOnPreparedListener(Landroid/media/MediaPlayer$OnPreparedListener;)V
 
@@ -212,17 +212,17 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->c(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->c(Landroid/content/Context;)Z
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->n()Ls0/c;
+    invoke-static {}, Lu0/b;->n()Lu0/c;
 
     move-result-object v1
 
-    iget-object v1, v1, Ls0/c;->b:Ls0/i;
+    iget-object v1, v1, Lu0/c;->b:Lu0/h;
 
-    invoke-interface {v1, v0}, Ls0/i;->a(Z)[I
+    invoke-interface {v1, v0}, Lu0/h;->a(Z)[I
 
     move-result-object v0
 
@@ -376,7 +376,7 @@
 
     invoke-virtual {v1, v3}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera/preferences/MoreModeTypePreference;->i()V
+    invoke-virtual {p0}, Lcom/android/camera/preferences/MoreModeTypePreference;->h()V
 
     goto :goto_0
 
@@ -385,15 +385,15 @@
 
     invoke-virtual {v2, v3}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera/preferences/MoreModeTypePreference;->h()V
+    invoke-virtual {p0}, Lcom/android/camera/preferences/MoreModeTypePreference;->g()V
 
     :cond_1
     :goto_0
-    new-instance p1, LA/z1;
+    new-instance p1, LAc/e;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x5
 
-    invoke-direct {p1, p0, v1}, LA/z1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v1}, LAc/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p1}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 

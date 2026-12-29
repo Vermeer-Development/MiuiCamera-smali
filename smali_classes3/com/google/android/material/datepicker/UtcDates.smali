@@ -683,7 +683,7 @@
 
     invoke-virtual {v0}, Ljava/util/Calendar;->clear()V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/Calendar;->getTimeInMillis()J
@@ -692,7 +692,6 @@
 
     invoke-virtual {v0, v1, v2}, Ljava/util/Calendar;->setTimeInMillis(J)V
 
-    :goto_0
     return-object v0
 .end method
 

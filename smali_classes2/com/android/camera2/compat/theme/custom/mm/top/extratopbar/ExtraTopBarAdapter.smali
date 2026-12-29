@@ -60,7 +60,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    goto :goto_1
 
     .line 4
     :cond_0
@@ -91,25 +91,25 @@
 
     move-result-object p2
 
-    check-cast p2, Lr2/f;
+    check-cast p2, Lt2/e;
 
     .line 7
-    iget-object p2, p2, Lr2/f;->g:Lr2/f$c;
+    iget-object p2, p2, Lt2/e;->g:Lt2/e$c;
 
     .line 8
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/BaseExtraTopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {p2, p0}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {p2, p0}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p0
 
     if-nez p0, :cond_2
 
-    return-void
+    goto :goto_0
 
     .line 9
     :cond_2
-    iget p0, p0, Lr2/g;->d:I
+    iget p0, p0, Lt2/f;->d:I
 
     if-ltz p0, :cond_3
 
@@ -119,14 +119,15 @@
     invoke-virtual {p1, p0}, Landroid/view/View;->setBackgroundResource(I)V
 
     :cond_3
+    :goto_0
     return-void
 
     .line 11
     :cond_4
-    :goto_0
+    :goto_1
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/BaseExtraTopBarAdapter;->TAG:Ljava/lang/String;
 
-    const-string/jumbo p1, "support config is null!"
+    const-string p1, "support config is null!"
 
     new-array p2, v1, [Ljava/lang/Object;
 
@@ -166,7 +167,7 @@
     const/4 p2, 0x0
 
     .line 1
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lci/a;
+.implements Lgi/a;
 
 
 # static fields
@@ -34,7 +34,7 @@
 
     iget-object p0, p0, Lmiuix/flexible/template/level/FontLevelSupplier;->mContext:Landroid/content/Context;
 
-    invoke-static {p0}, LWh/k;->e(Landroid/content/Context;)I
+    invoke-static {p0}, Lai/k;->e(Landroid/content/Context;)I
 
     move-result p0
 
@@ -42,11 +42,10 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x2
+    const/4 p0, 0x2
 
-    :goto_0
-    return v0
+    return p0
 .end method

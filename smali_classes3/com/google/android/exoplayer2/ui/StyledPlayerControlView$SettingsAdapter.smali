@@ -143,7 +143,7 @@
 
     invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     .line 8
     :cond_1
@@ -157,7 +157,6 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_1
     return-void
 .end method
 

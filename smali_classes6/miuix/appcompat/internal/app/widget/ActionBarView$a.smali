@@ -51,7 +51,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$a;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->i0:Ljava/lang/CharSequence;
+    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->h0:Ljava/lang/CharSequence;
 
     invoke-virtual {p1, p2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -59,14 +59,14 @@
 
     if-nez p2, :cond_0
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->k0:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->j0:Ljava/lang/CharSequence;
 
     :cond_0
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->D0:LKh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->C0:LOh/b;
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0, p1}, LKh/b;->b(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, p1}, LOh/b;->b(Ljava/lang/CharSequence;)V
 
     :cond_1
     return-void

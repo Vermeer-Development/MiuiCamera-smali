@@ -834,7 +834,9 @@
 
     add-int/2addr v1, p0
 
-    add-int/2addr v0, v1
+    add-int/2addr v1, v0
+
+    return v1
 
     :cond_1
     return v0
@@ -874,7 +876,9 @@
 
     add-int/2addr v1, p0
 
-    add-int/2addr v0, v1
+    add-int/2addr v1, v0
+
+    return v1
 
     :cond_1
     return v0
@@ -1420,7 +1424,7 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getId()I
@@ -1436,7 +1440,6 @@
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1537,13 +1540,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1893,15 +1895,20 @@
 
     add-int/2addr p0, v3
 
-    if-le v0, v2, :cond_2
+    if-le v0, v2, :cond_3
 
-    if-gt v1, p0, :cond_3
+    if-gt v1, p0, :cond_2
+
+    goto :goto_2
 
     :cond_2
-    const/4 v4, 0x1
+    return v4
 
     :cond_3
-    return v4
+    :goto_2
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 
@@ -1925,12 +1932,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1958,7 +1964,7 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->hideController()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->uxState:I
@@ -1969,7 +1975,7 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->hideProgressBar()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->hideAllBars()V
@@ -2029,12 +2035,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2120,7 +2125,7 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->removeHideCallbacks()V
@@ -2143,7 +2148,7 @@
 
     invoke-direct {p0, v1, v2, v3}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->postDelayedRunnable(Ljava/lang/Runnable;J)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->uxState:I
@@ -2158,7 +2163,7 @@
 
     invoke-direct {p0, v0, v1, v2}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->postDelayedRunnable(Ljava/lang/Runnable;J)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->hideMainBarRunnable:Ljava/lang/Runnable;

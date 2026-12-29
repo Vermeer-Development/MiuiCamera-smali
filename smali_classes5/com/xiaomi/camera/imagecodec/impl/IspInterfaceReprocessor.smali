@@ -771,35 +771,35 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v3, p1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getYuvInputSize()Landroid/util/Size;
+    invoke-virtual {v3}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getYuvInputSize()Landroid/util/Size;
 
     move-result-object v1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getRawInputSize()Landroid/util/Size;
+    invoke-virtual {v3}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getRawInputSize()Landroid/util/Size;
 
     move-result-object v2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getPicOutputConfiguration()Lcom/xiaomi/camera/imagecodec/OutputConfiguration;
+    invoke-virtual {v3}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getPicOutputConfiguration()Lcom/xiaomi/camera/imagecodec/OutputConfiguration;
 
-    move-result-object v3
+    move-result-object v4
 
-    new-instance v4, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string v5, "createIspInterface>>"
+    const-string v6, "createIspInterface>>"
 
-    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v5, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    sget-object v6, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
     invoke-virtual {v1}, Landroid/util/Size;->getWidth()I
 
-    move-result v5
+    move-result v6
 
     invoke-virtual {v1}, Landroid/util/Size;->getHeight()I
 
-    move-result v6
+    move-result v7
 
     const-string v8, "yuvInput["
 
@@ -807,40 +807,40 @@
 
     const-string v10, "]"
 
-    invoke-static {v5, v6, v8, v9, v10}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v7, v8, v9, v10}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     if-eqz v2, :cond_0
 
     invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
 
-    move-result v5
+    move-result v6
 
     invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
 
-    move-result v6
+    move-result v7
 
     const-string v8, " rawInput["
 
-    invoke-static {v5, v6, v8, v9, v10}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v7, v8, v9, v10}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     :cond_0
-    invoke-virtual {v3}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getWidth()I
-
-    move-result v5
-
-    invoke-virtual {v3}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getHeight()I
+    invoke-virtual {v4}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getWidth()I
 
     move-result v6
 
-    invoke-virtual {v3}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getFormat()I
+    invoke-virtual {v4}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getHeight()I
+
+    move-result v7
+
+    invoke-virtual {v4}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getFormat()I
 
     move-result v8
 
@@ -848,49 +848,49 @@
 
     const-string v12, "@"
 
-    invoke-static {v5, v6, v11, v9, v12}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v6, v7, v11, v9, v12}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v6, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v5
 
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v6, v5}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    iget-object v5, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    new-instance v7, Ljava/util/ArrayList;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-static {v5, v4}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    new-instance v8, Ljava/util/ArrayList;
-
-    invoke-direct {v8}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
 
     invoke-virtual {v1}, Landroid/util/Size;->getWidth()I
 
-    move-result v4
+    move-result v5
 
     invoke-virtual {v1}, Landroid/util/Size;->getHeight()I
 
-    move-result v5
+    move-result v6
 
-    const/16 v6, 0x23
+    const/16 v8, 0x23
 
-    invoke-direct {v0, v4, v5, v6}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getRowStride(III)[I
+    invoke-direct {v0, v5, v6, v8}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getRowStride(III)[I
 
     move-result-object v14
 
-    new-instance v4, Lcom/xiaomi/camera/isp/IspStream;
+    new-instance v9, Lcom/xiaomi/camera/isp/IspStream;
 
-    invoke-direct/range {p0 .. p0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getNextStreamId()I
+    invoke-direct {v0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getNextStreamId()I
 
     move-result v5
 
@@ -906,39 +906,37 @@
 
     const/16 v15, 0x23
 
-    move-object v9, v4
-
     invoke-direct/range {v9 .. v15}, Lcom/xiaomi/camera/isp/IspStream;-><init>(JII[II)V
 
-    invoke-virtual {v8, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     new-instance v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$PicImageListener;
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    invoke-direct {v1, v0, v4}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$PicImageListener;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
+    invoke-direct {v1, v0, v5}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$PicImageListener;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
 
-    iput-object v7, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$PicImageListener;->mIO:Lcom/xiaomi/camera/isp/IspInterfaceIO;
+    iput-object v3, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$PicImageListener;->mIO:Lcom/xiaomi/camera/isp/IspInterfaceIO;
 
-    invoke-virtual {v3}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getWidth()I
+    invoke-virtual {v4}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getWidth()I
 
-    move-result v5
+    move-result v6
 
-    invoke-virtual {v3}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getHeight()I
+    invoke-virtual {v4}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getHeight()I
 
     move-result v9
 
-    invoke-virtual {v3}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getFormat()I
+    invoke-virtual {v4}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getFormat()I
 
-    move-result v3
+    move-result v4
 
-    invoke-direct {v0, v5, v9, v3, v1}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->initImageReader(IIILandroid/media/ImageReader$OnImageAvailableListener;)Landroid/media/ImageReader;
+    invoke-direct {v0, v6, v9, v4, v1}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->initImageReader(IIILandroid/media/ImageReader$OnImageAvailableListener;)Landroid/media/ImageReader;
 
-    move-result-object v5
+    move-result-object v4
 
     if-eqz v2, :cond_1
 
-    iget v15, v7, Lcom/xiaomi/camera/isp/IspInterfaceIO;->mRawFormat:I
+    iget v15, v3, Lcom/xiaomi/camera/isp/IspInterfaceIO;->mRawFormat:I
 
     invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
 
@@ -946,23 +944,23 @@
 
     invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
 
-    move-result v3
+    move-result v6
 
-    invoke-direct {v0, v1, v3, v15}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getRowStride(III)[I
+    invoke-direct {v0, v1, v6, v15}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getRowStride(III)[I
 
     move-result-object v14
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getYuvOutputConfiguration()Lcom/xiaomi/camera/imagecodec/OutputConfiguration;
+    invoke-virtual {v3}, Lcom/xiaomi/camera/isp/IspInterfaceIO;->getYuvOutputConfiguration()Lcom/xiaomi/camera/imagecodec/OutputConfiguration;
 
     move-result-object v1
 
-    new-instance v3, Lcom/xiaomi/camera/isp/IspStream;
+    new-instance v9, Lcom/xiaomi/camera/isp/IspStream;
 
-    invoke-direct/range {p0 .. p0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getNextStreamId()I
+    invoke-direct {v0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->getNextStreamId()I
 
-    move-result v9
+    move-result v6
 
-    int-to-long v10, v9
+    int-to-long v10, v6
 
     invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
 
@@ -972,17 +970,15 @@
 
     move-result v13
 
-    move-object v9, v3
-
     invoke-direct/range {v9 .. v15}, Lcom/xiaomi/camera/isp/IspStream;-><init>(JII[II)V
 
-    invoke-virtual {v8, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v3, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$YuvImageListener;
+    new-instance v6, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$YuvImageListener;
 
-    invoke-direct {v3, v0, v4}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$YuvImageListener;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
+    invoke-direct {v6, v0, v5}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$YuvImageListener;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
 
-    iput-object v7, v3, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$YuvImageListener;->mIO:Lcom/xiaomi/camera/isp/IspInterfaceIO;
+    iput-object v3, v6, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$YuvImageListener;->mIO:Lcom/xiaomi/camera/isp/IspInterfaceIO;
 
     invoke-virtual {v1}, Lcom/xiaomi/camera/imagecodec/OutputConfiguration;->getWidth()I
 
@@ -992,119 +988,110 @@
 
     move-result v1
 
-    invoke-direct {v0, v9, v1, v6, v3}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->initImageReader(IIILandroid/media/ImageReader$OnImageAvailableListener;)Landroid/media/ImageReader;
+    invoke-direct {v0, v9, v1, v8, v6}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->initImageReader(IIILandroid/media/ImageReader$OnImageAvailableListener;)Landroid/media/ImageReader;
 
     move-result-object v1
-
-    move-object v6, v1
 
     goto :goto_0
 
     :cond_1
-    move-object v6, v4
+    move-object v1, v5
 
     :goto_0
     if-eqz v2, :cond_2
 
-    iget-object v1, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mYuvTuningBufferSize:Landroid/util/Size;
-
-    invoke-virtual {v1}, Landroid/util/Size;->getWidth()I
-
-    move-result v1
-
     iget-object v2, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mYuvTuningBufferSize:Landroid/util/Size;
 
-    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
 
     move-result v2
 
-    new-instance v3, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$TuningImageListener;
+    iget-object v6, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mYuvTuningBufferSize:Landroid/util/Size;
 
-    invoke-direct {v3, v0, v4}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$TuningImageListener;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
+    invoke-virtual {v6}, Landroid/util/Size;->getHeight()I
 
-    iput-object v7, v3, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$TuningImageListener;->mIO:Lcom/xiaomi/camera/isp/IspInterfaceIO;
+    move-result v6
+
+    new-instance v8, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$TuningImageListener;
+
+    invoke-direct {v8, v0, v5}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$TuningImageListener;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
+
+    iput-object v3, v8, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$TuningImageListener;->mIO:Lcom/xiaomi/camera/isp/IspInterfaceIO;
 
     const v9, 0x32315659
 
-    invoke-direct {v0, v1, v2, v9, v3}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->initImageReader(IIILandroid/media/ImageReader$OnImageAvailableListener;)Landroid/media/ImageReader;
+    invoke-direct {v0, v2, v6, v9, v8}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->initImageReader(IIILandroid/media/ImageReader$OnImageAvailableListener;)Landroid/media/ImageReader;
 
-    move-result-object v1
+    move-result-object v2
 
-    move-object v15, v1
+    move-object v6, v2
 
     goto :goto_1
 
     :cond_2
-    move-object v15, v4
+    move-object v6, v5
 
     :goto_1
-    invoke-virtual {v5}, Landroid/media/ImageReader;->getSurface()Landroid/view/Surface;
+    invoke-virtual {v4}, Landroid/media/ImageReader;->getSurface()Landroid/view/Surface;
 
-    move-result-object v9
+    move-result-object v8
 
-    if-nez v6, :cond_3
+    if-nez v1, :cond_3
 
-    move-object v10, v4
+    move-object v9, v5
 
     goto :goto_2
 
     :cond_3
-    invoke-virtual {v6}, Landroid/media/ImageReader;->getSurface()Landroid/view/Surface;
-
-    move-result-object v1
-
-    move-object v10, v1
-
-    :goto_2
-    if-nez v15, :cond_4
-
-    move-object v11, v4
-
-    goto :goto_3
-
-    :cond_4
-    invoke-virtual {v15}, Landroid/media/ImageReader;->getSurface()Landroid/view/Surface;
-
-    move-result-object v1
-
-    move-object v11, v1
-
-    :goto_3
-    iget v12, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mMaxJpegSize:I
-
-    iget-object v14, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRequestDispatchHandler:Landroid/os/Handler;
-
-    move-object/from16 v13, p2
-
-    invoke-static/range {v8 .. v14}, Lcom/xiaomi/camera/isp/IspInterface;->create(Ljava/util/ArrayList;Landroid/view/Surface;Landroid/view/Surface;Landroid/view/Surface;ILandroid/os/Parcelable;Landroid/os/Handler;)Lcom/xiaomi/camera/isp/IspInterface;
+    invoke-virtual {v1}, Landroid/media/ImageReader;->getSurface()Landroid/view/Surface;
 
     move-result-object v2
 
-    new-instance v8, Lcom/xiaomi/camera/isp/IspInterfaceInfo;
+    move-object v9, v2
 
-    move-object v1, v8
+    :goto_2
+    if-nez v6, :cond_4
 
-    move-object/from16 v3, p1
+    :goto_3
+    move-object v10, v5
 
-    move-object v4, v5
+    goto :goto_4
 
-    move-object v5, v6
+    :cond_4
+    invoke-virtual {v6}, Landroid/media/ImageReader;->getSurface()Landroid/view/Surface;
 
-    move-object v6, v15
+    move-result-object v5
+
+    goto :goto_3
+
+    :goto_4
+    iget v11, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mMaxJpegSize:I
+
+    iget-object v13, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRequestDispatchHandler:Landroid/os/Handler;
+
+    move-object/from16 v12, p2
+
+    invoke-static/range {v7 .. v13}, Lcom/xiaomi/camera/isp/IspInterface;->create(Ljava/util/ArrayList;Landroid/view/Surface;Landroid/view/Surface;Landroid/view/Surface;ILandroid/os/Parcelable;Landroid/os/Handler;)Lcom/xiaomi/camera/isp/IspInterface;
+
+    move-result-object v2
+
+    move-object v5, v1
+
+    new-instance v1, Lcom/xiaomi/camera/isp/IspInterfaceInfo;
 
     invoke-direct/range {v1 .. v6}, Lcom/xiaomi/camera/isp/IspInterfaceInfo;-><init>(Lcom/xiaomi/camera/isp/IspInterface;Lcom/xiaomi/camera/isp/IspInterfaceIO;Landroid/media/ImageReader;Landroid/media/ImageReader;Landroid/media/ImageReader;)V
 
-    invoke-direct/range {p0 .. p0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->trimIspInterfaceListIfNeeded()V
+    invoke-direct {v0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->trimIspInterfaceListIfNeeded()V
 
-    invoke-direct {v0, v7, v8}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->cacheIspInterface(Lcom/xiaomi/camera/isp/IspInterfaceIO;Lcom/xiaomi/camera/isp/IspInterfaceInfo;)V
+    invoke-direct {v0, v3, v1}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->cacheIspInterface(Lcom/xiaomi/camera/isp/IspInterfaceIO;Lcom/xiaomi/camera/isp/IspInterfaceInfo;)V
 
     iget-object v0, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
-    const-string v1, "createIspInterface<<"
+    const-string v2, "createIspInterface<<"
 
-    invoke-static {v0, v1}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, v2}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    return-object v8
+    return-object v1
 .end method
 
 .method private getCachedIspInterfaceInfo(Lcom/xiaomi/camera/isp/IspInterfaceIO;)Lcom/xiaomi/camera/isp/IspInterfaceInfo;
@@ -1233,7 +1220,7 @@
 
     const-string v3, "@"
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1420,7 +1407,7 @@
 
     invoke-direct {p0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->onServiceDied()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
@@ -1439,7 +1426,6 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/engine/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -1553,26 +1539,26 @@
     .annotation build Landroidx/annotation/WorkerThread;
     .end annotation
 
-    move-object/from16 v0, p0
+    move-object/from16 v1, p0
 
-    const-string v1, "reprocessImage: skip task "
+    const-string v0, "reprocessImage: skip task "
 
     const-string v2, "reprocessImage: skip raw task "
 
     const-string v3, "reprocessImage: tag="
 
-    iget-object v4, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v4, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     const-string v5, "reprocessImage>>"
 
     invoke-static {v4, v5}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    iget-object v4, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mDataLock:Ljava/lang/Object;
+    iget-object v4, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mDataLock:Ljava/lang/Object;
 
     monitor-enter v4
 
     :try_start_0
-    iget-object v5, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mTaskDataList:Ljava/util/LinkedList;
+    iget-object v5, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mTaskDataList:Ljava/util/LinkedList;
 
     invoke-virtual {v5}, Ljava/util/LinkedList;->poll()Ljava/lang/Object;
 
@@ -1582,7 +1568,7 @@
 
     if-nez v5, :cond_0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     const-string v1, "processingData is null!"
 
@@ -1598,9 +1584,9 @@
     goto/16 :goto_a
 
     :cond_0
-    iput-object v5, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCurrentProcessingData:Lcom/xiaomi/camera/imagecodec/ReprocessData;
+    iput-object v5, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCurrentProcessingData:Lcom/xiaomi/camera/imagecodec/ReprocessData;
 
-    iget-object v6, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v6, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     new-instance v7, Ljava/lang/StringBuilder;
 
@@ -1628,7 +1614,7 @@
 
     if-nez v3, :cond_1
 
-    iget-object v0, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     const-string v1, "reprocessImage<<null metadata!"
 
@@ -1647,7 +1633,7 @@
 
     if-nez v6, :cond_2
 
-    iget-object v0, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     const-string v1, "reprocessImage<<null input buffer!"
 
@@ -1692,86 +1678,89 @@
 
     if-eqz v12, :cond_6
 
-    iget-object v14, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mDataLock:Ljava/lang/Object;
+    iget-object v14, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mDataLock:Ljava/lang/Object;
 
     monitor-enter v14
 
     :try_start_1
-    iget-object v1, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRaw2YuvStatusMap:Ljava/util/HashMap;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRaw2YuvStatusMap:Ljava/util/HashMap;
 
     new-instance v15, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$Raw2YuvStatus;
 
-    invoke-direct {v15, v0, v13}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$Raw2YuvStatus;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
+    invoke-direct {v15, v1, v13}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$Raw2YuvStatus;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;)V
 
-    invoke-virtual {v1, v5, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v5, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     monitor-exit v14
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
-    iget-object v1, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCodecLock:Ljava/lang/Object;
+    iget-object v15, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCodecLock:Ljava/lang/Object;
 
-    monitor-enter v1
+    monitor-enter v15
 
     :try_start_2
-    iget-object v14, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mActiveIspInterface:Lcom/xiaomi/camera/isp/IspInterface;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mActiveIspInterface:Lcom/xiaomi/camera/isp/IspInterface;
 
-    if-nez v14, :cond_5
+    if-nez v0, :cond_5
 
-    iget-object v0, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v8}, Landroid/media/Image;->getTimestamp()J
 
-    move-result-wide v4
+    move-result-wide v2
 
-    invoke-virtual {v3, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-static {v0, v2}, Lcom/xiaomi/engine/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, v1}, Lcom/xiaomi/engine/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    monitor-exit v1
+    monitor-exit v15
 
     return-void
 
     :catchall_1
     move-exception v0
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
-    iget-object v2, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRawInputSize:Landroid/util/Size;
+    iget-object v2, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRawInputSize:Landroid/util/Size;
 
     invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
 
     move-result v2
 
-    iget-object v15, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRawInputSize:Landroid/util/Size;
+    iget-object v14, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRawInputSize:Landroid/util/Size;
 
-    invoke-virtual {v15}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {v14}, Landroid/util/Size;->getHeight()I
 
-    move-result v15
+    move-result v14
 
     invoke-virtual {v8}, Landroid/media/Image;->getFormat()I
 
     move-result v7
 
-    invoke-virtual {v14, v2, v15, v7}, Lcom/xiaomi/camera/isp/IspInterface;->getInputStreamId(III)J
+    invoke-virtual {v0, v2, v14, v7}, Lcom/xiaomi/camera/isp/IspInterface;->getInputStreamId(III)J
 
-    move-result-wide v14
+    move-result-wide v17
 
-    monitor-exit v1
-
-    goto :goto_3
+    monitor-exit v15
 
     :goto_2
-    monitor-exit v1
+    move-wide/from16 v14, v17
+
+    goto :goto_4
+
+    :goto_3
+    monitor-exit v15
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -1788,20 +1777,20 @@
     throw v0
 
     :cond_6
-    iget-object v2, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCodecLock:Ljava/lang/Object;
+    iget-object v2, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCodecLock:Ljava/lang/Object;
 
     monitor-enter v2
 
     :try_start_4
-    iget-object v7, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mActiveIspInterface:Lcom/xiaomi/camera/isp/IspInterface;
+    iget-object v7, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mActiveIspInterface:Lcom/xiaomi/camera/isp/IspInterface;
 
     if-nez v7, :cond_7
 
-    iget-object v0, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v1, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v8}, Landroid/media/Image;->getTimestamp()J
 
@@ -1811,9 +1800,9 @@
 
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-static {v0, v1}, Lcom/xiaomi/engine/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v1, v0}, Lcom/xiaomi/engine/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
     monitor-exit v2
 
@@ -1827,7 +1816,7 @@
     :cond_7
     invoke-virtual {v8}, Landroid/media/Image;->getWidth()I
 
-    move-result v1
+    move-result v0
 
     invoke-virtual {v8}, Landroid/media/Image;->getHeight()I
 
@@ -1837,18 +1826,20 @@
 
     move-result v15
 
-    invoke-virtual {v7, v1, v14, v15}, Lcom/xiaomi/camera/isp/IspInterface;->getInputStreamId(III)J
+    invoke-virtual {v7, v0, v14, v15}, Lcom/xiaomi/camera/isp/IspInterface;->getInputStreamId(III)J
 
-    move-result-wide v14
+    move-result-wide v17
 
     monitor-exit v2
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_3
 
-    :goto_3
-    new-instance v1, Ljava/util/ArrayList;
+    goto :goto_2
 
-    invoke-direct {v1, v6}, Ljava/util/ArrayList;-><init>(I)V
+    :goto_4
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0, v6}, Ljava/util/ArrayList;-><init>(I)V
 
     invoke-virtual {v5}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->getTuningImage()Ljava/util/ArrayList;
 
@@ -1856,7 +1847,7 @@
 
     const/4 v7, 0x0
 
-    :goto_4
+    :goto_5
     if-ge v7, v6, :cond_9
 
     invoke-virtual {v4, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -1873,7 +1864,7 @@
 
     const/4 v11, 0x0
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_8
     invoke-virtual {v2, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -1884,10 +1875,10 @@
 
     move-object/from16 v11, v18
 
-    :goto_5
+    :goto_6
     invoke-direct {v10, v14, v15, v13, v11}, Lcom/xiaomi/camera/isp/IspBuffer;-><init>(JLandroid/media/Image;Landroid/media/Image;)V
 
-    invoke-virtual {v1, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     add-int/lit8 v7, v7, 0x1
 
@@ -1897,7 +1888,7 @@
 
     const/4 v13, 0x0
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_9
     invoke-virtual {v5}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->getReprocessFunctionType()I
@@ -1928,16 +1919,11 @@
 
     move-result v4
 
-    :goto_6
-    move v6, v4
-
     goto :goto_8
 
     :cond_c
     :goto_7
     const/16 v4, 0x23
-
-    goto :goto_6
 
     :goto_8
     invoke-virtual {v5}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->getCropRegion()[I
@@ -1948,13 +1934,13 @@
 
     move-result v24
 
-    new-instance v7, Lcom/xiaomi/camera/isp/IspRequest;
+    new-instance v17, Lcom/xiaomi/camera/isp/IspRequest;
 
     invoke-virtual {v3}, Lcom/xiaomi/protocol/ICustomCaptureResult;->getFrameNumber()J
 
-    move-result-wide v9
+    move-result-wide v6
 
-    long-to-int v4, v9
+    long-to-int v6, v6
 
     invoke-virtual {v5}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->isFrontMirror()Z
 
@@ -1968,66 +1954,58 @@
 
     move-result v25
 
-    move-object/from16 v17, v7
-
-    move/from16 v18, v4
-
-    move-object/from16 v21, v1
+    move-object/from16 v21, v0
 
     move/from16 v23, v2
 
+    move/from16 v18, v6
+
     invoke-direct/range {v17 .. v25}, Lcom/xiaomi/camera/isp/IspRequest;-><init>(IILandroid/os/Parcelable;Ljava/util/ArrayList;[IIII)V
 
-    iget-object v1, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v4, "reprocessImage: requestFrameNo="
+    const-string v5, "reprocessImage: requestFrameNo="
 
-    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v3}, Lcom/xiaomi/protocol/ICustomCaptureResult;->getFrameNumber()J
 
-    move-result-wide v3
+    move-result-wide v5
 
-    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v1, v2}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, v2}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    iput-wide v1, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mReprocessStartTime:J
+    iput-wide v2, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mReprocessStartTime:J
 
-    iget-object v9, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCodecOperationHandler:Landroid/os/Handler;
+    iget-object v6, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mCodecOperationHandler:Landroid/os/Handler;
 
-    if-eqz v9, :cond_d
+    if-eqz v6, :cond_d
 
-    new-instance v10, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;
+    new-instance v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;
 
-    move-object v1, v10
+    move-object v2, v8
 
-    move-object/from16 v2, p0
+    move v3, v12
 
-    move-object v3, v8
+    move-object/from16 v5, v17
 
-    move v4, v12
+    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Landroid/media/Image;ZILcom/xiaomi/camera/isp/IspRequest;)V
 
-    move v5, v6
-
-    move-object v6, v7
-
-    invoke-direct/range {v1 .. v6}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$1;-><init>(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;Landroid/media/Image;ZILcom/xiaomi/camera/isp/IspRequest;)V
-
-    invoke-virtual {v9, v10}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v6, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_d
-    iget-object v0, v0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
+    iget-object v0, v1, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
 
     const-string v1, "reprocessImage<<"
 
@@ -2108,7 +2086,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     iget-object v1, p0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->mRequestDispatchHandler:Landroid/os/Handler;
@@ -2144,7 +2122,7 @@
 
     invoke-static {p0, v0}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->TAG:Ljava/lang/String;
@@ -2159,10 +2137,9 @@
 
     invoke-virtual {p0, v1, v2, v3}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    :goto_0
     return-void
 
-    :goto_1
+    :goto_0
     :try_start_1
     monitor-exit v0
     :try_end_1

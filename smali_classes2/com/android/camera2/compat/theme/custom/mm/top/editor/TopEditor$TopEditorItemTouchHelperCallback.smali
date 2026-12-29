@@ -103,30 +103,30 @@
     return-void
 .end method
 
-.method public static synthetic a()Lkf/A;
+.method public static synthetic a()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$13$lambda$8()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$13$lambda$8()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic b(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;)Lkf/A;
+.method public static synthetic b(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;)Lnf/x;
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$10(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;)Lkf/A;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$10(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic c()Lkf/A;
+.method public static synthetic c()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$6$lambda$5()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$6$lambda$5()Lnf/x;
 
     move-result-object v0
 
@@ -167,30 +167,30 @@
     return-object p0
 .end method
 
-.method public static synthetic d()Lkf/A;
+.method public static synthetic d()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$9()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$9()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic e()Lkf/A;
+.method public static synthetic e()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$2()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$2()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic f()Lkf/A;
+.method public static synthetic f()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$1()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$1()Lnf/x;
 
     move-result-object v0
 
@@ -204,7 +204,7 @@
 
     const-string v1, " dstPos = "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -265,7 +265,7 @@
 
     move-result-object p1
 
-    const p2, 0x7f14113a
+    const p2, 0x7f1412c9
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -281,7 +281,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1, v2}, LA/g4;->d(Landroid/content/Context;Ljava/lang/String;Z)V
+    invoke-static {p0, p1, v2}, LC/E3;->e(Landroid/content/Context;Ljava/lang/String;Z)V
 
     return v2
 
@@ -338,7 +338,7 @@
 
     invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, p1, p2, v1}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, p2, v1}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -359,7 +359,7 @@
 
     const-string v1, " dstPos = "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -421,7 +421,7 @@
 
     const-string v1, " dstPos = "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -483,7 +483,7 @@
 
     const-string v1, " dstPos = "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -622,7 +622,7 @@
     return v5
 .end method
 
-.method private static final onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$10(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;)Lkf/A;
+.method private static final onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$10(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;)Lnf/x;
     .locals 1
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->currentDraggingHolder:Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;
@@ -640,47 +640,47 @@
     invoke-static {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->updateItemBackground(Landroid/view/View;Z)V
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$9()Lkf/A;
+.method private static final onSelectedChanged$lambda$13$lambda$12$lambda$11$lambda$9()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onSelectedChanged$lambda$13$lambda$8()Lkf/A;
+.method private static final onSelectedChanged$lambda$13$lambda$8()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$1()Lkf/A;
+.method private static final onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$1()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$2()Lkf/A;
+.method private static final onSelectedChanged$lambda$6$lambda$4$lambda$3$lambda$2()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onSelectedChanged$lambda$6$lambda$5()Lkf/A;
+.method private static final onSelectedChanged$lambda$6$lambda$5()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
@@ -688,7 +688,7 @@
 
 # virtual methods
 .method public chooseDropTarget(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/util/List;II)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
-    .locals 28
+    .locals 27
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -741,7 +741,7 @@
 
     const/16 v9, 0xa
 
-    invoke-static {v7, v9}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v7, v9}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v9
 
@@ -877,13 +877,13 @@
 
     const-string v4, " dx = "
 
-    invoke-static {v12, v0, v5, v8, v4}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v12, v0, v5, v8, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
     const-string v5, " dy = "
 
-    invoke-static {v4, v14, v15, v5}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v14, v15, v5}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -893,7 +893,7 @@
 
     invoke-static {v10, v4, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-interface/range {p2 .. p2}, Ljava/util/List;->size()I
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
     move-result v4
 
@@ -903,26 +903,26 @@
 
     const/4 v5, 0x0
 
-    const/16 v16, 0x0
+    const/16 v17, 0x0
 
     :goto_1
-    if-ge v5, v4, :cond_12
+    if-ge v5, v4, :cond_11
 
     invoke-interface {v1, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v17
+    move-result-object v18
 
-    move-object/from16 v1, v17
+    move-object/from16 v1, v18
 
     check-cast v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    move/from16 v17, v4
+    move/from16 v18, v4
 
     invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->getBindingAdapterPosition()I
 
     move-result v4
 
-    move/from16 v18, v5
+    move/from16 v19, v5
 
     instance-of v5, v1, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;
 
@@ -937,26 +937,18 @@
     if-eqz v5, :cond_3
 
     :cond_2
-    move v1, v0
+    move/from16 v24, v6
 
-    move/from16 v20, v6
+    move-object/from16 v23, v7
 
-    move-object/from16 v24, v7
-
-    move/from16 v26, v9
-
-    move/from16 v27, v13
-
-    move/from16 v6, p1
-
-    goto/16 :goto_8
+    goto/16 :goto_7
 
     :cond_3
     move-object v5, v1
 
     check-cast v5, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;
 
-    move-object/from16 v19, v1
+    move-object/from16 v20, v1
 
     invoke-virtual {v5}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;->getIcon()Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -964,51 +956,53 @@
 
     invoke-virtual {v1, v7}, Landroid/view/View;->getLocationOnScreen([I)V
 
-    move/from16 v20, v6
+    const/16 v16, 0x0
 
-    const/4 v1, 0x0
+    aget v1, v7, v16
 
-    aget v6, v7, v1
+    const/16 v21, 0x1
 
-    const/4 v1, 0x1
+    move-object/from16 v22, v5
 
-    move/from16 v21, v0
+    aget v5, v7, v21
 
-    aget v0, v7, v1
+    invoke-virtual/range {v22 .. v22}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;->getIcon()Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v5}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;->getIcon()Lcom/airbnb/lottie/LottieAnimationView;
+    move-result-object v23
+
+    invoke-virtual/range {v23 .. v23}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v23
+
+    move/from16 v24, v6
+
+    add-int v6, v23, v1
+
+    invoke-virtual/range {v22 .. v22}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;->getIcon()Lcom/airbnb/lottie/LottieAnimationView;
 
     move-result-object v22
 
-    invoke-virtual/range {v22 .. v22}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual/range {v22 .. v22}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v22
 
-    add-int v1, v22, v6
+    move-object/from16 v23, v7
 
-    invoke-virtual {v5}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorViewHolder;->getIcon()Lcom/airbnb/lottie/LottieAnimationView;
+    add-int v7, v22, v5
 
-    move-result-object v5
+    if-gt v1, v2, :cond_4
 
-    invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v5
-
-    add-int/2addr v5, v0
-
-    if-gt v6, v2, :cond_4
-
-    if-gt v2, v1, :cond_4
+    if-gt v2, v6, :cond_4
 
     goto :goto_2
 
     :cond_4
-    if-gt v6, v9, :cond_5
+    if-gt v1, v9, :cond_5
 
-    if-gt v9, v1, :cond_5
+    if-gt v9, v6, :cond_5
 
     :goto_2
-    const/16 v22, 0x1
+    move/from16 v22, v21
 
     goto :goto_3
 
@@ -1016,92 +1010,81 @@
     const/16 v22, 0x0
 
     :goto_3
-    if-gt v0, v3, :cond_6
+    if-gt v5, v3, :cond_6
 
-    if-gt v3, v5, :cond_6
+    if-gt v3, v7, :cond_6
 
     goto :goto_4
 
     :cond_6
-    if-gt v0, v11, :cond_7
+    if-gt v5, v11, :cond_7
 
-    if-gt v11, v5, :cond_7
+    if-gt v11, v7, :cond_7
 
-    :goto_4
-    move-object/from16 v24, v7
-
-    const/16 v23, 0x1
-
-    goto :goto_5
+    goto :goto_4
 
     :cond_7
-    move-object/from16 v24, v7
+    const/16 v21, 0x0
 
-    const/16 v23, 0x0
-
-    :goto_5
-    const-string v7, " winnerScore = "
+    :goto_4
+    const-string v2, " winnerScore = "
 
     if-lez v14, :cond_9
 
-    if-eqz v23, :cond_9
+    if-eqz v21, :cond_9
 
-    sub-int v25, v6, v9
+    sub-int v25, v1, v9
 
     if-gez v25, :cond_9
 
-    if-le v1, v13, :cond_9
-
-    move/from16 v26, v9
+    if-le v6, v13, :cond_9
 
     invoke-static/range {v25 .. v25}, Ljava/lang/Math;->abs(I)I
 
-    move-result v9
+    move-result v3
 
-    if-le v9, v8, :cond_8
+    if-le v3, v8, :cond_8
 
-    move v8, v9
+    move v8, v3
 
-    move-object/from16 v16, v19
+    move-object/from16 v17, v20
 
     :cond_8
-    const-string v9, "move right targetPos = "
+    const-string v3, "move right targetPos = "
 
-    invoke-static {v4, v8, v9, v7}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v8, v3, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v3
 
-    move/from16 v25, v8
+    move/from16 v25, v6
 
-    move/from16 v27, v13
+    move/from16 v26, v8
 
-    const/4 v8, 0x0
+    const/4 v6, 0x0
 
-    new-array v13, v8, [Ljava/lang/Object;
+    new-array v8, v6, [Ljava/lang/Object;
 
-    invoke-static {v10, v9, v13}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v3, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move/from16 v8, v25
+    move/from16 v8, v26
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_9
-    move/from16 v26, v9
+    move/from16 v25, v6
 
-    move/from16 v27, v13
-
-    :goto_6
+    :goto_5
     if-gez v14, :cond_b
 
-    if-eqz v23, :cond_b
+    if-eqz v21, :cond_b
 
-    sub-int/2addr v1, v2
+    sub-int v6, v25, p3
 
-    if-lez v1, :cond_b
+    if-lez v6, :cond_b
 
-    if-ge v6, v12, :cond_b
+    if-ge v1, v12, :cond_b
 
-    invoke-static {v1}, Ljava/lang/Math;->abs(I)I
+    invoke-static {v6}, Ljava/lang/Math;->abs(I)I
 
     move-result v1
 
@@ -1109,33 +1092,33 @@
 
     move v8, v1
 
-    move-object/from16 v16, v19
+    move-object/from16 v17, v20
 
     :cond_a
     const-string v1, "move left targetPos = "
 
-    invoke-static {v4, v8, v1, v7}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v8, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     const/4 v6, 0x0
 
-    new-array v9, v6, [Ljava/lang/Object;
+    new-array v3, v6, [Ljava/lang/Object;
 
-    invoke-static {v10, v1, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_b
-    if-lez v15, :cond_d
+    if-lez v15, :cond_e
 
-    if-eqz v22, :cond_d
+    if-eqz v22, :cond_e
 
-    sub-int v1, v0, v11
+    sub-int v1, v5, v11
 
-    if-gez v1, :cond_d
+    if-gez v1, :cond_e
 
-    move/from16 v6, p1
+    move/from16 v3, p1
 
-    if-le v5, v6, :cond_e
+    if-le v7, v3, :cond_d
 
     invoke-static {v1}, Ljava/lang/Math;->abs(I)I
 
@@ -1145,94 +1128,85 @@
 
     move v8, v1
 
-    move-object/from16 v16, v19
+    move-object/from16 v17, v20
 
     :cond_c
     const-string v1, "move bottom targetPos = "
 
-    invoke-static {v4, v8, v1, v7}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v8, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const/4 v9, 0x0
+    move/from16 p1, v3
 
-    new-array v13, v9, [Ljava/lang/Object;
+    const/4 v6, 0x0
 
-    invoke-static {v10, v1, v13}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    new-array v3, v6, [Ljava/lang/Object;
 
-    goto :goto_7
+    invoke-static {v10, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_6
 
     :cond_d
-    move/from16 v6, p1
+    move/from16 p1, v3
 
     :cond_e
-    :goto_7
+    :goto_6
     if-gez v15, :cond_10
 
     if-eqz v22, :cond_10
 
-    sub-int/2addr v5, v3
+    sub-int v7, v7, p4
 
-    if-lez v5, :cond_10
+    if-lez v7, :cond_10
 
-    move/from16 v1, v21
+    if-ge v5, v0, :cond_10
 
-    if-ge v0, v1, :cond_11
+    invoke-static {v7}, Ljava/lang/Math;->abs(I)I
 
-    invoke-static {v5}, Ljava/lang/Math;->abs(I)I
+    move-result v1
 
-    move-result v0
+    if-le v1, v8, :cond_f
 
-    if-le v0, v8, :cond_f
+    move v8, v1
 
-    move v8, v0
-
-    move-object/from16 v16, v19
+    move-object/from16 v17, v20
 
     :cond_f
-    const-string v0, "move top targetPos = "
+    const-string v1, "move top targetPos = "
 
-    invoke-static {v4, v8, v0, v7}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v8, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    const/4 v4, 0x0
+    const/4 v6, 0x0
 
-    new-array v5, v4, [Ljava/lang/Object;
+    new-array v2, v6, [Ljava/lang/Object;
 
-    invoke-static {v10, v0, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_8
+    invoke-static {v10, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_10
-    move/from16 v1, v21
-
-    :cond_11
-    :goto_8
-    add-int/lit8 v5, v18, 0x1
-
-    move v0, v1
-
-    move/from16 p1, v6
-
-    move/from16 v4, v17
-
-    move/from16 v6, v20
-
-    move-object/from16 v7, v24
-
-    move/from16 v9, v26
-
-    move/from16 v13, v27
+    :goto_7
+    add-int/lit8 v5, v19, 0x1
 
     move-object/from16 v1, p2
 
+    move/from16 v2, p3
+
+    move/from16 v3, p4
+
+    move/from16 v4, v18
+
+    move-object/from16 v7, v23
+
+    move/from16 v6, v24
+
     goto/16 :goto_1
 
-    :cond_12
-    if-eqz v16, :cond_13
+    :cond_11
+    if-eqz v17, :cond_12
 
-    invoke-virtual/range {v16 .. v16}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->getBindingAdapterPosition()I
+    invoke-virtual/range {v17 .. v17}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->getBindingAdapterPosition()I
 
     move-result v0
 
@@ -1240,25 +1214,25 @@
 
     move-result-object v5
 
-    goto :goto_9
+    goto :goto_8
 
-    :cond_13
+    :cond_12
     const/4 v5, 0x0
 
-    :goto_9
+    :goto_8
     const-string/jumbo v0, "winner = "
 
-    invoke-static {v0, v5}, LB3/d;->b(Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v0, v5}, LJ1/d;->g(Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     move-result-object v0
 
-    const/4 v1, 0x0
+    const/4 v6, 0x0
 
-    new-array v1, v1, [Ljava/lang/Object;
+    new-array v1, v6, [Ljava/lang/Object;
 
     invoke-static {v10, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    return-object v16
+    return-object v17
 .end method
 
 .method public getAnimationDuration(Landroidx/recyclerview/widget/RecyclerView;IFF)J
@@ -1387,7 +1361,7 @@
 
     const-string v1, " dstPos = "
 
-    invoke-static {p1, p2, p3, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -1405,9 +1379,7 @@
 
     if-eqz p3, :cond_0
 
-    move v0, v1
-
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->isPosInBar(I)Z
@@ -1424,9 +1396,9 @@
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onMoveInBar(II)Z
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->isPosInMenu(I)Z
@@ -1443,9 +1415,9 @@
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onMoveInMenu(II)Z
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_2
     invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->isPosInBar(I)Z
@@ -1456,9 +1428,9 @@
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onMoveBarToMenu(II)Z
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_3
     invoke-static {p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->isPosInBar(I)Z
@@ -1469,10 +1441,11 @@
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->onMoveMenuToBar(II)Z
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_4
-    :goto_0
     return v0
 .end method
 
@@ -1558,21 +1531,21 @@
 
     if-eqz v4, :cond_1
 
-    new-instance v5, LK4/j;
+    new-instance v5, LM4/s;
 
     const/4 v6, 0x3
 
-    invoke-direct {v5, v6}, LK4/j;-><init>(I)V
+    invoke-direct {v5, v6}, LM4/s;-><init>(I)V
 
-    invoke-static {p2, v4, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p2, v4, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
-    new-instance v5, LK4/k;
+    new-instance v5, LM4/f;
 
     const/4 v6, 0x4
 
-    invoke-direct {v5, v6}, LK4/k;-><init>(I)V
+    invoke-direct {v5, v6}, LM4/f;-><init>(I)V
 
-    invoke-static {p2, v4, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p2, v4, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -1627,17 +1600,17 @@
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->currentScaleRatio:F
 
-    new-instance v0, LK4/l;
+    new-instance v0, LM4/g;
 
-    const/4 v4, 0x5
+    const/4 v4, 0x4
 
-    invoke-direct {v0, v4}, LK4/l;-><init>(I)V
+    invoke-direct {v0, v4}, LM4/g;-><init>(I)V
 
-    invoke-static {p2, p1, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$animScale(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;FLzf/a;)V
+    invoke-static {p2, p1, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$animScale(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;FLCf/a;)V
 
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo p1, "start selected pos = "
+    const-string p1, "start selected pos = "
 
     invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1651,7 +1624,7 @@
 
     invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const/high16 p1, 0x3f800000    # 1.0f
@@ -1683,13 +1656,13 @@
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->currentScaleRatio:F
 
-    new-instance v4, LK4/m;
+    new-instance v4, LM4/h;
 
-    const/4 v5, 0x4
+    const/4 v5, 0x5
 
-    invoke-direct {v4, v5}, LK4/m;-><init>(I)V
+    invoke-direct {v4, v5}, LM4/h;-><init>(I)V
 
-    invoke-static {p2, p1, v0, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$animScale(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;FLzf/a;)V
+    invoke-static {p2, p1, v0, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$animScale(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;FLCf/a;)V
 
     invoke-static {v2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->isPosInBar(I)Z
 
@@ -1717,26 +1690,26 @@
 
     if-eqz p1, :cond_6
 
-    new-instance v0, LK4/n;
+    new-instance v0, LM4/i;
 
     const/4 v4, 0x5
 
-    invoke-direct {v0, v4}, LK4/n;-><init>(I)V
+    invoke-direct {v0, v4}, LM4/i;-><init>(I)V
 
-    invoke-static {p2, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p2, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;
+    new-instance v0, LE9/a;
 
-    const/4 v4, 0x0
+    const/4 v4, 0x2
 
-    invoke-direct {v0, p0, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v4}, LE9/a;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p2, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p2, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
     :cond_6
     const-string p0, "end selected pos = "
 
-    invoke-static {v2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

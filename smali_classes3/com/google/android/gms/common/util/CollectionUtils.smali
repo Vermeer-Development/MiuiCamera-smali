@@ -77,9 +77,7 @@
     .end annotation
 
     .line 1
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object v0
 .end method
@@ -183,9 +181,7 @@
 
     .line 6
     :cond_1
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -443,9 +439,7 @@
     return-object p0
 
     :cond_2
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     return-object p0
 
@@ -456,7 +450,7 @@
 
     const-string v2, " != "
 
-    invoke-static {v0, v1, p1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -489,7 +483,7 @@
 
     invoke-direct {p0}, Landroidx/collection/ArraySet;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 v0, 0x1
@@ -498,7 +492,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -708,9 +701,7 @@
 
     .line 24
     :cond_4
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     return-object p0
 .end method
@@ -726,7 +717,7 @@
 
     invoke-direct {p1, p0}, Landroidx/collection/ArrayMap;-><init>(I)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     new-instance p1, Ljava/util/HashMap;
@@ -735,7 +726,6 @@
 
     invoke-direct {p1, p0, v0}, Ljava/util/HashMap;-><init>(IF)V
 
-    :goto_0
     return-object p1
 .end method
 
@@ -760,7 +750,7 @@
 
     invoke-direct {p1, p0}, Landroidx/collection/ArraySet;-><init>(I)V
 
-    goto :goto_2
+    return-object p1
 
     :cond_1
     if-eq v0, p1, :cond_2
@@ -777,8 +767,5 @@
 
     invoke-direct {v0, p0, p1}, Ljava/util/HashSet;-><init>(IF)V
 
-    move-object p1, v0
-
-    :goto_2
-    return-object p1
+    return-object v0
 .end method

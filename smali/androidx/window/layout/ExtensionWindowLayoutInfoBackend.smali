@@ -31,7 +31,7 @@
         "Landroidx/core/util/Consumer;",
         "Landroidx/window/layout/WindowLayoutInfo;",
         "callback",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerLayoutChangeCallback",
         "(Landroid/app/Activity;Ljava/util/concurrent/Executor;Landroidx/core/util/Consumer;)V",
         "unregisterLayoutChangeCallback",
@@ -182,7 +182,7 @@
 
     invoke-interface {v0, p3, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     :goto_0
     if-nez v0, :cond_1
@@ -214,7 +214,7 @@
 
     :cond_1
     :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -305,7 +305,7 @@
 
     :cond_2
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 

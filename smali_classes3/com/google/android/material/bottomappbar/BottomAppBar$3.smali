@@ -147,11 +147,17 @@
     move v0, p3
 
     :cond_4
-    if-nez p1, :cond_5
+    if-nez p1, :cond_6
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
+
+    goto :goto_3
 
     :cond_5
+    return-object p2
+
+    :cond_6
+    :goto_3
     iget-object p1, p0, Lcom/google/android/material/bottomappbar/BottomAppBar$3;->this$0:Lcom/google/android/material/bottomappbar/BottomAppBar;
 
     invoke-static {p1}, Lcom/google/android/material/bottomappbar/BottomAppBar;->access$1300(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
@@ -164,6 +170,5 @@
 
     invoke-static {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->access$1500(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
 
-    :cond_6
     return-object p2
 .end method

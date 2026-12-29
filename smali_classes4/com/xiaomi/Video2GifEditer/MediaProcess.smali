@@ -123,7 +123,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v5, v3, v6}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -459,7 +459,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v5, v3, v6}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -605,7 +605,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v5, v3, v6}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -732,7 +732,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v5, v3, v6}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -864,19 +864,19 @@
 
     invoke-static/range {v2 .. v12}, Lcom/xiaomi/Video2GifEditer/MediaProcess;->ConvertGifJni(Ljava/lang/String;Ljava/io/FileDescriptor;Ljava/lang/String;IIJJFLcom/xiaomi/Video2GifEditer/MediaProcess$Callback;)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 
     .line 5
     :cond_0
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string v1, "ConvertGif failed, fd is null fd! "
+    const-string p1, "ConvertGif failed, fd is null fd! "
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method public static ConvertGif(Ljava/lang/String;Ljava/lang/String;IIJJFLcom/xiaomi/Video2GifEditer/MediaProcess$Callback;)I
@@ -910,9 +910,9 @@
     .line 2
     invoke-static/range {v2 .. v12}, Lcom/xiaomi/Video2GifEditer/MediaProcess;->ConvertGifJni(Ljava/lang/String;Ljava/io/FileDescriptor;Ljava/lang/String;IIJJFLcom/xiaomi/Video2GifEditer/MediaProcess$Callback;)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 .end method
 
 .method private static native ConvertGifJni(Ljava/lang/String;Ljava/io/FileDescriptor;Ljava/lang/String;IIJJFLcom/xiaomi/Video2GifEditer/MediaProcess$Callback;)I
@@ -951,9 +951,9 @@
 
     invoke-static/range {p0 .. p28}, Lcom/xiaomi/Video2GifEditer/MediaProcess;->mediaconvertJni(Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;FLjava/lang/String;FFFFZ[Lcom/xiaomi/Video2GifEditer/PngShowInfo;DIJJFLjava/lang/String;JJFFLcom/xiaomi/Video2GifEditer/MediaProcess$Callback;)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 .end method
 
 .method private static native mediaconvertJni(Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;FLjava/lang/String;FFFFZ[Lcom/xiaomi/Video2GifEditer/PngShowInfo;DIJJFLjava/lang/String;JJFFLcom/xiaomi/Video2GifEditer/MediaProcess$Callback;)I

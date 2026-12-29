@@ -842,7 +842,7 @@
 
     invoke-static {p0}, Lcom/google/firebase/FirebaseApp$UserUnlockReceiver;->access$100(Landroid/content/Context;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -881,7 +881,6 @@
 
     invoke-virtual {p0}, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;->registerHeartBeat()Lcom/google/android/gms/tasks/Task;
 
-    :goto_0
     return-void
 .end method
 
@@ -940,10 +939,10 @@
 
     invoke-static {p0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
+    const/4 p0, 0x0
+
     .line 6
     monitor-exit v0
-
-    const/4 p0, 0x0
 
     return-object p0
 
@@ -1624,7 +1623,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/firebase/FirebaseApp;->notifyBackgroundStateChangeListeners(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-nez p1, :cond_1
@@ -1636,7 +1635,6 @@
     invoke-direct {p0, p1}, Lcom/google/firebase/FirebaseApp;->notifyBackgroundStateChangeListeners(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

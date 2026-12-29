@@ -1,146 +1,107 @@
-.class public final LPh/a;
-.super Lmiuix/appcompat/internal/view/menu/d;
+.class public final synthetic LPh/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/ContextMenu;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public y:LPh/c;
+.field public final synthetic a:I
+
+.field public final synthetic b:I
+
+.field public final synthetic c:Ljava/lang/Object;
 
 
-# virtual methods
-.method public final close()V
-    .locals 3
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;II)V
+    .locals 0
 
-    const/4 v0, 0x1
+    iput p3, p0, LPh/a;->a:I
 
-    invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/view/menu/d;->d(Z)V
+    iput-object p1, p0, LPh/a;->c:Ljava/lang/Object;
 
-    iget-object v0, p0, LPh/a;->y:LPh/c;
+    iput p2, p0, LPh/a;->b:I
 
-    if-eqz v0, :cond_1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iget-object v1, v0, LPh/c;->c:LPh/f;
-
-    const/4 v2, 0x0
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, v1, LPh/f;->d:LRh/d;
-
-    invoke-virtual {v1}, LIi/l;->dismiss()V
-
-    iput-object v2, v0, LPh/c;->c:LPh/f;
-
-    :cond_0
-    iput-object v2, p0, LPh/a;->y:LPh/c;
-
-    :cond_1
     return-void
 .end method
 
-.method public final setHeaderIcon(I)Landroid/view/ContextMenu;
-    .locals 6
 
-    const/4 v1, 0x0
+# virtual methods
+.method public final run()V
+    .locals 3
 
-    const/4 v2, 0x0
+    iget v0, p0, LPh/a;->b:I
 
-    const/4 v4, 0x0
+    iget-object v1, p0, LPh/a;->c:Ljava/lang/Object;
 
-    const/4 v5, 0x0
+    iget p0, p0, LPh/a;->a:I
 
-    move-object v0, p0
+    packed-switch p0, :pswitch_data_0
 
-    move v3, p1
+    check-cast v1, Lcom/android/camera/features/mode/idcard/IdCardModule;
 
-    .line 2
-    invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
+    invoke-static {v1, v0}, Lcom/android/camera/features/mode/idcard/IdCardModule;->fj(Lcom/android/camera/features/mode/idcard/IdCardModule;I)V
 
-    return-object p0
-.end method
+    return-void
 
-.method public final setHeaderIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/ContextMenu;
-    .locals 6
+    :pswitch_0
+    check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;
 
-    const/4 v3, 0x0
+    invoke-static {v1, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->oh(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;I)V
 
-    const/4 v5, 0x0
+    return-void
 
-    const/4 v1, 0x0
+    :pswitch_1
+    sget p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->q0:I
 
-    const/4 v2, 0x0
+    check-cast v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    move-object v0, p0
+    invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
-    move-object v4, p1
+    move-result p0
 
-    .line 1
-    invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
+    if-eqz p0, :cond_0
 
-    return-object p0
-.end method
+    iget-object p0, v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->e:Lcom/android/camera/ui/CameraSnapView;
 
-.method public final setHeaderTitle(I)Landroid/view/ContextMenu;
-    .locals 6
+    invoke-virtual {v1, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
-    const/4 v2, 0x0
+    move-result-object v0
 
-    const/4 v3, 0x0
+    invoke-virtual {p0, v0}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
 
-    const/4 v4, 0x0
+    :cond_0
+    return-void
 
-    const/4 v5, 0x0
+    :pswitch_2
+    check-cast v1, Landroid/widget/FrameLayout;
 
-    move-object v0, p0
+    invoke-static {v1}, Lri/h;->c(Landroid/view/View;)Z
 
-    move v1, p1
-
-    .line 2
-    invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
-
-    return-object p0
-.end method
-
-.method public final setHeaderTitle(Ljava/lang/CharSequence;)Landroid/view/ContextMenu;
-    .locals 6
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x0
-
-    const/4 v1, 0x0
-
-    const/4 v3, 0x0
-
-    move-object v0, p0
-
-    move-object v2, p1
-
-    .line 1
-    invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
-
-    return-object p0
-.end method
-
-.method public final setHeaderView(Landroid/view/View;)Landroid/view/ContextMenu;
-    .locals 6
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    const/4 v1, 0x0
+    move-result p0
 
     const/4 v2, 0x0
 
-    move-object v0, p0
+    if-eqz p0, :cond_1
 
-    move-object v5, p1
+    invoke-virtual {v1, v0, v2, v2, v2}, Landroid/view/View;->setPadding(IIII)V
 
-    invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
+    goto :goto_0
 
-    return-object p0
+    :cond_1
+    invoke-virtual {v1, v2, v2, v0, v2}, Landroid/view/View;->setPadding(IIII)V
+
+    :goto_0
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

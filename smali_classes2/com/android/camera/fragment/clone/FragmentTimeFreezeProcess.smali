@@ -4,21 +4,21 @@
 
 
 # instance fields
+.field public o0:Z
+
 .field public p0:Z
 
 .field public q0:Z
 
 .field public r0:Z
 
-.field public s0:Z
+.field public s0:Lcom/android/camera/ui/TextureVideoView;
 
-.field public t0:Lcom/android/camera/ui/TextureVideoView;
+.field public t0:Landroid/widget/FrameLayout;
 
-.field public u0:Landroid/widget/FrameLayout;
+.field public final u0:[Landroid/widget/ImageView;
 
-.field public final v0:[Landroid/widget/ImageView;
-
-.field public w0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
+.field public v0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
 
 
 # direct methods
@@ -29,56 +29,48 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
 
     const/4 v0, 0x6
 
     new-array v0, v0, [Landroid/widget/ImageView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:[Landroid/widget/ImageView;
+    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:[Landroid/widget/ImageView;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final Cf()Z
-    .locals 1
-
-    const-string/jumbo v0, "tag_dialog_fragment_share"
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->uf(Ljava/lang/String;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final D3()V
+.method public final C3()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->p:Landroid/widget/ImageView;
 
-    new-instance v1, LA/o1;
+    new-instance v1, LC/r1;
 
-    const/16 v2, 0x9
+    const/4 v2, 0x7
 
-    invoke-direct {v1, p0, v2}, LA/o1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
 
-.method public final Fe()I
-    .locals 0
+.method public final Df()Z
+    .locals 1
 
-    const/16 p0, 0x3a98
+    const-string v0, "tag_dialog_fragment_share"
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->wf(Ljava/lang/String;)Z
+
+    move-result p0
 
     return p0
 .end method
 
-.method public final Ff(Lcom/xiaomi/fenshen/FenShenCam$Mode;)V
+.method public final Gf(Lcom/xiaomi/fenshen/FenShenCam$Mode;)V
     .locals 4
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -105,7 +97,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    iput-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->e0:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    iput-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->d0:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     sget-object v0, Lcom/xiaomi/fenshen/FenShenCam$Mode;->TIMEFREEZE:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
@@ -117,28 +109,36 @@
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Oi(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Pi(I)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ll5/b;
+    invoke-virtual {p0}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ln5/b;
 
     move-result-object p0
 
-    invoke-static {p0, v1, v1}, Lr5/c;->p(Ll5/b;ZZ)V
+    invoke-static {p0, v1, v1}, Lt5/c;->p(Ln5/b;ZZ)V
 
     :cond_0
     return-void
 .end method
 
-.method public final H4(F)V
+.method public final I4(F)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->w0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;->setPlayPos(F)V
 
     return-void
+.end method
+
+.method public final Je()I
+    .locals 0
+
+    const/16 p0, 0x3a98
+
+    return p0
 .end method
 
 .method public final Lg(Landroid/view/View;)Z
@@ -161,15 +161,15 @@
     goto :goto_0
 
     :sswitch_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->Cf()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->Df()Z
 
-    iput-boolean v3, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->f0:Z
+    iput-boolean v3, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->e0:Z
 
-    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
+    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
 
-    sget-object v0, LW1/j;->e:LW1/j;
+    sget-object v0, LY1/k;->e:LY1/k;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->k0:LW1/j;
+    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->j0:LY1/k;
 
     invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
@@ -177,7 +177,7 @@
 
     check-cast p1, Landroid/content/pm/ResolveInfo;
 
-    invoke-static {v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Si(Z)V
+    invoke-static {v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ti(Z)V
 
     iget-object p1, p1, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
 
@@ -197,7 +197,7 @@
 
     move-result v10
 
-    invoke-static/range {v5 .. v10}, Ljc/a;->f(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Landroid/net/Uri;Ljava/lang/String;Z)V
+    invoke-static/range {v5 .. v10}, Llc/a;->f(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Landroid/net/Uri;Ljava/lang/String;Z)V
 
     goto/16 :goto_3
 
@@ -218,7 +218,7 @@
 
     invoke-static {v1, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
@@ -226,28 +226,28 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ug(Z)V
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->fh(Z)V
 
     goto/16 :goto_3
 
     :cond_0
-    invoke-static {}, LV3/y;->a()LV3/y;
+    invoke-static {}, LX3/y;->a()LX3/y;
 
     move-result-object p1
 
     if-eqz p1, :cond_1
 
-    invoke-interface {p1}, LV3/y;->onSaveEditClicked()V
+    invoke-interface {p1}, LX3/y;->onSaveEditClicked()V
 
     :cond_1
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->B2(Z)V
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->A2(Z)V
 
     const-string/jumbo v4, "value_save_edit_click"
 
     goto/16 :goto_3
 
     :sswitch_2
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
@@ -262,21 +262,21 @@
 
     :cond_2
     :sswitch_3
-    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
 
     if-eqz p1, :cond_3
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
     if-nez p1, :cond_4
 
-    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {p1, v3}, Lcom/android/camera/ui/TextureVideoView;->setClearSurface(Z)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     iget-object p1, p1, Lcom/android/camera/ui/TextureVideoView;->m:Landroid/os/Handler;
 
@@ -288,30 +288,30 @@
 
     invoke-virtual {p1}, Landroid/os/Message;->sendToTarget()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->sf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->uf()V
 
     goto :goto_1
 
     :cond_3
-    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
     if-eqz p1, :cond_4
 
-    iput-boolean v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iput-boolean v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {p1}, Lcom/android/camera/ui/TextureVideoView;->e()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->pd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->rd()V
 
     :cond_4
     :goto_1
-    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
 
     xor-int/2addr p1, v2
 
-    iput-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Z
+    iput-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
 
     goto/16 :goto_3
 
@@ -320,13 +320,13 @@
 
     invoke-static {v1, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/y;->a()LV3/y;
+    invoke-static {}, LX3/y;->a()LX3/y;
 
     move-result-object p0
 
     if-eqz p0, :cond_5
 
-    invoke-interface {p0}, LV3/y;->onResetEditClicked()V
+    invoke-interface {p0}, LX3/y;->onResetEditClicked()V
 
     :cond_5
     const-string/jumbo v4, "value_reset_edit_click"
@@ -350,7 +350,7 @@
 
     invoke-static {v1, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
@@ -358,15 +358,15 @@
 
     if-nez p1, :cond_7
 
-    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->B2(Z)V
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->A2(Z)V
 
-    invoke-static {}, LV3/y;->a()LV3/y;
+    invoke-static {}, LX3/y;->a()LX3/y;
 
     move-result-object p0
 
     if-eqz p0, :cond_6
 
-    invoke-interface {p0}, LV3/y;->onGiveUpEditClicked()V
+    invoke-interface {p0}, LX3/y;->onGiveUpEditClicked()V
 
     :cond_6
     const-string/jumbo p0, "value_cancel_edit_click"
@@ -377,7 +377,7 @@
     goto :goto_3
 
     :cond_7
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->C6(Z)V
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->D6(Z)V
 
     const-string/jumbo p0, "value_clone_click_giveup"
 
@@ -398,13 +398,13 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    iget-object p1, p1, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p1, p1, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p1, Ll5/b;->f:Ll5/o;
+    iget-object v0, p1, Ln5/b;->f:Ln5/n;
 
     const/16 v1, 0x8
 
-    iput v1, v0, Lh5/c;->e:I
+    iput v1, v0, Lj5/c;->e:I
 
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -418,11 +418,11 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->w0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Si(Z)V
+    invoke-static {v3}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ti(Z)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->m:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -436,27 +436,27 @@
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setEnabled(Z)V
 
-    invoke-static {}, LV3/y;->a()LV3/y;
+    invoke-static {}, LX3/y;->a()LX3/y;
 
     move-result-object p0
 
     if-eqz p0, :cond_8
 
-    invoke-interface {p0}, LV3/y;->onAdjustClicked()V
+    invoke-interface {p0}, LX3/y;->onAdjustClicked()V
 
     :cond_8
     const-string/jumbo v4, "value_adjust_click"
 
     :goto_3
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "key_clone"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -464,27 +464,27 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_operate_state"
 
-    invoke-virtual {p0, v4, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v4, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return v2
 
@@ -502,28 +502,18 @@
     .end sparse-switch
 .end method
 
-.method public final M4()V
+.method public final N4()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->p:Landroid/widget/ImageView;
 
-    new-instance v1, LA/S1;
+    new-instance v1, LC/s1;
 
-    const/16 v2, 0xb
+    const/4 v2, 0x5
 
-    invoke-direct {v1, p0, v2}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    return-void
-.end method
-
-.method public final Mi()V
-    .locals 0
-
-    const/4 p0, 0x1
-
-    invoke-static {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Si(Z)V
 
     return-void
 .end method
@@ -531,7 +521,7 @@
 .method public final Nf()Z
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->e0:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->d0:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     sget-object v0, Lcom/xiaomi/fenshen/FenShenCam$Mode;->TIMEFREEZE:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
@@ -539,100 +529,108 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final Ni()V
+    .locals 0
+
+    const/4 p0, 0x1
+
+    invoke-static {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ti(Z)V
+
+    return-void
+.end method
+
+.method public final Oi()V
     .locals 4
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
 
     const/4 v1, 0x1
 
     const/4 v2, 0x0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->t:Ljava/lang/String;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_2
 
-    iget-boolean v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iget-boolean v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
-    if-nez v3, :cond_0
+    if-nez v3, :cond_2
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
-    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Z
+    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
 
-    iget-object v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v3, v1}, Lcom/android/camera/ui/TextureVideoView;->setClearSurface(Z)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v1, v0}, Lcom/android/camera/ui/TextureVideoView;->setVideoPath(Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0}, Lcom/android/camera/ui/TextureVideoView;->i()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->sf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->uf()V
 
-    :cond_0
     return-void
 
-    :cond_1
-    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
+    :cond_0
+    iput-boolean v2, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->o0:Z
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Ld0/j;->j:Z
+    iget-boolean v0, v0, Lf0/j;->j:Z
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->Oc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->Qc()V
 
-    sget-object v0, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sget-object v0, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     const/16 v3, 0xd5
 
-    if-ne v2, v3, :cond_2
+    if-ne v2, v3, :cond_1
 
     invoke-virtual {v0}, Ljava/lang/Enum;->name()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->md(Ljava/lang/String;Z)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->od(Ljava/lang/String;Z)V
 
-    :cond_2
-    invoke-static {}, LV3/y;->a()LV3/y;
+    :cond_1
+    invoke-static {}, LX3/y;->a()LX3/y;
 
     move-result-object p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
-    invoke-interface {p0}, LV3/y;->onFragmentResume()V
+    invoke-interface {p0}, LX3/y;->onFragmentResume()V
 
-    :cond_3
+    :cond_2
     return-void
 .end method
 
-.method public final Oc()V
+.method public final Qc()V
     .locals 3
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -659,7 +657,7 @@
 
     move-result v0
 
-    sget v2, Ls0/e;->g:I
+    sget v2, Lu0/d;->g:I
 
     iput v2, v1, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -671,11 +669,11 @@
 
     iput v2, v1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object p0
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v2
 
@@ -714,40 +712,45 @@
     return-void
 .end method
 
+.method public final Th()V
+    .locals 2
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->x:Landroid/widget/TextView;
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->m:Lcom/airbnb/lottie/LottieAnimationView;
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    return-void
+.end method
+
 .method public final V1(Lcom/android/camera/fragment/clone/DoubleSlideSeekBar$a;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->w0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;->setOnRangeListener(Lcom/android/camera/fragment/clone/DoubleSlideSeekBar$a;)V
 
     return-void
 .end method
 
-.method public final Ve()V
-    .locals 3
-
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->y:Landroid/widget/TextView;
-
-    new-instance v1, LA/b4;
-
-    const/4 v2, 0x6
-
-    invoke-direct {v1, p0, v2}, LA/b4;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    return-void
-.end method
-
-.method public final Vi()V
+.method public final Wi()V
     .locals 3
 
     const/4 v0, 0x0
 
-    invoke-static {v0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Si(Z)V
+    invoke-static {v0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ti(Z)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
 
     invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
 
@@ -757,18 +760,18 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->C:Lcom/android/camera/ui/ScrollTextview;
 
-    const v2, 0x7f14109d
+    const v2, 0x7f141225
 
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ri()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Si()V
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->r:Z
 
@@ -782,40 +785,130 @@
     return-void
 .end method
 
-.method public final Y(IZ)V
-    .locals 2
+.method public final Ze()V
+    .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->y:Landroid/widget/TextView;
 
-    new-instance v1, LW1/h;
+    new-instance v1, LC/g1;
 
-    invoke-direct {v1, p0, p1, p2}, LW1/h;-><init>(Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;IZ)V
+    const/16 v2, 0xc
+
+    invoke-direct {v1, p0, v2}, LC/g1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
 
-.method public final Yi()V
+.method public final Zi()V
     .locals 1
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->o0:Z
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->B2(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->A2(Z)V
 
     return-void
 .end method
 
-.method public final aj()V
+.method public final a0(IZ)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->y:Landroid/widget/TextView;
+
+    new-instance v1, LY1/i;
+
+    invoke-direct {v1, p0, p1, p2}, LY1/i;-><init>(Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;IZ)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method public final b()V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {v1, v0, v0, v0, v0}, LW1/b;->b(IZZZZ)LW1/b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LW1/b;->a()V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
+
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LW1/b;)V
+
+    sget-object v0, LC/a2;->f:LC/a2;
+
+    iget-boolean v0, v0, LC/a2;->d:Z
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
+
+    const v1, 0x7f140045
+
+    invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
+
+    const v1, 0x7f140108
+
+    invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final b2()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->ve(Z)V
+
+    invoke-static {}, LX3/y;->a()LX3/y;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, LX3/y;->onExitClicked()V
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Li()V
+
+    return-void
+.end method
+
+.method public final bj()V
     .locals 4
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, LV3/y;->a()LV3/y;
+    invoke-static {}, LX3/y;->a()LX3/y;
 
     move-result-object v0
 
@@ -840,67 +933,14 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
+    iget-boolean v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->o0:Z
 
     xor-int/lit8 v1, v1, 0x1
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->o0:Z
 
-    invoke-interface {v0}, LV3/y;->onTimeFreezeClicked()V
+    invoke-interface {v0}, LX3/y;->onTimeFreezeClicked()V
 
-    return-void
-.end method
-
-.method public final b()V
-    .locals 2
-
-    const/4 v0, 0x0
-
-    iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {v1, v0, v0, v0, v0}, LU1/c;->b(IZZZZ)LU1/c;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, LU1/c;->a()V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
-
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LU1/c;)V
-
-    sget-object v0, LA/t2;->f:LA/t2;
-
-    iget-boolean v0, v0, LA/t2;->d:Z
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
-
-    const v1, 0x7f140043
-
-    invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
-
-    const v1, 0x7f140105
-
-    invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    :cond_0
     return-void
 .end method
 
@@ -927,23 +967,23 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v1, v0, v2, v0, v0}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v1, v0, v2, v0, v0}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     const/16 v1, 0x3a98
 
-    invoke-virtual {v0, v1}, LU1/c;->d(I)V
+    invoke-virtual {v0, v1}, LW1/b;->d(I)V
 
     iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LU1/c;)V
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LW1/b;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
@@ -955,7 +995,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    const v1, 0x7f14010b
+    const v1, 0x7f14010e
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -972,17 +1012,17 @@
 
     if-eqz v0, :cond_4
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v1
 
-    iget-boolean v1, v1, Ld0/j;->j:Z
+    iget-boolean v1, v1, Lf0/j;->j:Z
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v2
 
-    iget-object v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v3, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -996,17 +1036,17 @@
 
     if-eqz v4, :cond_3
 
-    sget-boolean v4, Ls0/e;->n:Z
+    sget-boolean v4, Lu0/d;->n:Z
 
     if-eqz v4, :cond_1
 
-    sget-boolean v4, LG7/b;->i:Z
+    sget-boolean v4, LI7/c;->i:Z
 
-    sget-object v4, LG7/b$b;->a:LG7/b;
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v4
 
@@ -1028,7 +1068,7 @@
 
     iput v0, v3, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
@@ -1043,7 +1083,7 @@
 
     if-eqz v1, :cond_2
 
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
     iput v1, v3, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
@@ -1065,7 +1105,7 @@
 
     const/4 v5, 0x2
 
-    invoke-static {v2, v4, v5, v1}, LFa/b;->b(IIII)I
+    invoke-static {v2, v4, v5, v1}, LC/g2;->c(IIII)I
 
     move-result v1
 
@@ -1077,11 +1117,11 @@
 
     iput v4, v3, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v1, v3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     add-int/lit16 v0, v0, 0xb4
 
@@ -1091,7 +1131,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setRotation(F)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
@@ -1114,46 +1154,24 @@
 
     iput v1, v3, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v1, v3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     int-to-float v0, v0
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setRotation(F)V
 
     :cond_4
-    :goto_1
     return-void
 .end method
 
-.method public final c2()V
+.method public final configFragmentData(LV/b;)V
     .locals 1
 
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->re(Z)V
-
-    invoke-static {}, LV3/y;->a()LV3/y;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {v0}, LV3/y;->onExitClicked()V
-
-    :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ki()V
-
-    return-void
-.end method
-
-.method public final configFragmentData(LT/b;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/16 p0, 0xf1
 
@@ -1163,54 +1181,12 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
 
-.method public final getFragmentId()I
-    .locals 0
-
-    const p0, 0xfffff9
-
-    return p0
-.end method
-
-.method public final gh(Lcom/xiaomi/fenshen/FenShenCam$Mode;Landroid/net/Uri;)V
-    .locals 0
-
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->q:Z
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->C:Lcom/android/camera/ui/ScrollTextview;
-
-    const/16 p2, 0x8
-
-    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->s:Landroid/content/ContentValues;
-
-    if-eqz p1, :cond_1
-
-    const-string p2, "_data"
-
-    invoke-virtual {p1, p2}, Landroid/content/ContentValues;->getAsString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->t:Ljava/lang/String;
-
-    :cond_1
-    return-void
-.end method
-
-.method public final h4(I)V
+.method public final g4(I)V
     .locals 2
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -1228,7 +1204,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/CameraSnapView;->u(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x4
@@ -1241,42 +1217,39 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/CameraSnapView;->u(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p0, :cond_2
 
-    iget-object p1, p0, Ll5/b;->g:Ll5/p;
+    iget-object p1, p0, Ln5/b;->g:Ln5/o;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lh5/c;->i(I)V
+    invoke-virtual {p1, v0}, Lj5/c;->i(I)V
 
     const/16 v1, 0x8
 
-    iput v1, p1, Lh5/c;->e:I
+    iput v1, p1, Lj5/c;->e:I
 
-    iget-object p0, p0, Ll5/b;->d:Ll5/v;
+    iget-object p0, p0, Ln5/b;->d:Ln5/u;
 
-    iput-boolean v0, p0, Ll5/v;->Q:Z
+    iput-boolean v0, p0, Ln5/u;->Q:Z
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
-.method public final if(FF)V
+.method public final getFragmentId()I
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->w0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
+    const p0, 0xfffff9
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;->b(FF)V
-
-    return-void
+    return p0
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -1294,7 +1267,7 @@
 
     check-cast v0, Lcom/android/camera/ui/TextureVideoView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     const v0, 0x7f0b089b
 
@@ -1304,7 +1277,7 @@
 
     check-cast v0, Landroid/widget/FrameLayout;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
 
     const v0, 0x7f0b0893
 
@@ -1314,7 +1287,7 @@
 
     check-cast v0, Landroid/widget/ImageView;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:[Landroid/widget/ImageView;
+    iget-object v1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:[Landroid/widget/ImageView;
 
     const/4 v2, 0x0
 
@@ -1388,17 +1361,17 @@
 
     check-cast v0, Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->w0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
+    iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0, v4}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0, v3}, Lcom/android/camera/ui/TextureVideoView;->setLoop(Z)V
 
@@ -1406,7 +1379,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->x:Landroid/widget/TextView;
 
-    const v0, 0x7f1406b3
+    const v0, 0x7f14070f
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(I)V
 
@@ -1448,70 +1421,12 @@
     return-void
 .end method
 
-.method public final md(Ljava/lang/String;Z)V
-    .locals 1
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
-
-    if-eqz v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->md(Ljava/lang/String;Z)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
-
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
-
-    const/16 p2, 0x8
-
-    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_1
-    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
-
-    if-nez p1, :cond_2
-
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {p1}, Lcom/android/camera/ui/TextureVideoView;->c()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_3
-
-    :cond_2
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
-
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {p1}, Lcom/android/camera/ui/TextureVideoView;->j()V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
-
-    const/4 p1, 0x4
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_3
-    return-void
-.end method
-
-.method public final nh(LV3/p;)V
+.method public final kf(FF)V
     .locals 0
 
-    const/16 p0, 0xa
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
 
-    invoke-interface {p1, p0}, LV3/p;->onShutterButtonClick(I)Z
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;->b(FF)V
 
     return-void
 .end method
@@ -1521,13 +1436,13 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->notifyAfterFrameAvailable(I)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->e0:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->d0:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Mode;->TIMEFREEZE:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     if-ne p0, p1, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
@@ -1535,56 +1450,137 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, p1, v0}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {p0, p1, v0}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/Q1;
+    new-instance v0, LA2/r;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x16
 
     const/4 v2, 0x0
 
-    invoke-direct {v0, v1, v2}, LA/Q1;-><init>(IB)V
+    invoke-direct {v0, v1, v2}, LA2/r;-><init>(IB)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lea/a;->f()Lea/a;
+    invoke-virtual {p0}, Lga/a;->f()Lga/a;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, v0}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p0, p1, v0}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
-    invoke-virtual {p0}, Lea/a;->b()V
+    invoke-virtual {p0}, Lga/a;->b()V
 
     :cond_0
     return-void
 .end method
 
-.method public final oe()V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
+.method public final od(Ljava/lang/String;Z)V
+    .locals 1
 
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
 
-    const/16 v1, 0xd5
+    if-eqz v0, :cond_0
 
-    if-eq v0, v1, :cond_0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->y()V
+    goto :goto_0
 
     :cond_0
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->od(Ljava/lang/String;Z)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
+
+    const/16 p2, 0x8
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1
+    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
+
+    if-nez p1, :cond_3
+
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {p1}, Lcom/android/camera/ui/TextureVideoView;->c()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
+    :goto_1
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
+
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {p1}, Lcom/android/camera/ui/TextureVideoView;->j()V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
+
+    const/4 p1, 0x4
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+.end method
+
+.method public final oh(Lcom/xiaomi/fenshen/FenShenCam$Mode;Landroid/net/Uri;)V
+    .locals 0
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->o0:Z
+
+    iget-boolean p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->q:Z
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->C:Lcom/android/camera/ui/ScrollTextview;
+
+    const/16 p2, 0x8
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->s:Landroid/content/ContentValues;
+
+    if-eqz p1, :cond_1
+
+    const-string p2, "_data"
+
+    invoke-virtual {p1, p2}, Landroid/content/ContentValues;->getAsString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->t:Ljava/lang/String;
+
+    :cond_1
     return-void
 .end method
 
@@ -1593,41 +1589,46 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->onPause()V
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->p0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->o0:Z
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->aj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->bj()V
 
     :cond_0
-    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0}, Lcom/android/camera/ui/TextureVideoView;->c()Z
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->r0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0}, Lcom/android/camera/ui/TextureVideoView;->j()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->s0:Lcom/android/camera/ui/TextureVideoView;
 
     const/4 v0, 0x4
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_2
     return-void
 .end method
 
@@ -1640,7 +1641,7 @@
 
     const-string v2, ", height "
 
-    invoke-static {p2, p3, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1674,66 +1675,53 @@
 
     invoke-virtual {p3, p1}, Landroid/graphics/Bitmap;->copyPixelsFromBuffer(Ljava/nio/Buffer;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
 
-    new-instance p4, LW1/g;
+    new-instance p4, LY1/h;
 
     const/4 v0, 0x0
 
-    invoke-direct {p4, p0, p2, v0, p3}, LW1/g;-><init>(Ljava/lang/Object;IILjava/lang/Object;)V
+    invoke-direct {p4, p0, p2, p3, v0}, LY1/h;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
 
     invoke-virtual {p1, p4}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
 
-.method public final re(Z)V
-    .locals 1
+.method public final se()V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
-    invoke-static {}, LV3/h1;->a()LV3/h1;
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    move-result-object p0
+    const/16 v1, 0xd5
 
-    if-eqz p0, :cond_0
+    if-eq v0, v1, :cond_0
 
-    const/16 v0, 0xa4
-
-    filled-new-array {v0}, [I
-
-    move-result-object v0
-
-    invoke-interface {p0, p1, v0}, LV3/h1;->enableTopBarItem(Z[I)V
-
-    const/16 v0, 0xfb
-
-    filled-new-array {v0}, [I
-
-    move-result-object v0
-
-    invoke-interface {p0, p1, v0}, LV3/h1;->enableTopBarItem(Z[I)V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->y()V
 
     :cond_0
     return-void
 .end method
 
-.method public final sh()V
-    .locals 2
+.method public final th(LX3/p;)V
+    .locals 0
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->q0:Z
+    const/16 p0, 0xa
 
-    if-nez v0, :cond_0
+    invoke-interface {p1, p0}, LX3/p;->onShutterButtonClick(I)Z
 
-    iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->x:Landroid/widget/TextView;
+    return-void
+.end method
 
-    const/16 v1, 0x8
+.method public final ua()V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->bj()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_0
     return-void
 .end method
 
@@ -1746,9 +1734,9 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->t0:Landroid/widget/FrameLayout;
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-eqz p1, :cond_0
 
@@ -1765,12 +1753,31 @@
     return-void
 .end method
 
-.method public final wa()V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
+.method public final ve(Z)V
+    .locals 1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->aj()V
+    invoke-static {}, LX3/h1;->a()LX3/h1;
 
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    const/16 v0, 0xa4
+
+    filled-new-array {v0}, [I
+
+    move-result-object v0
+
+    invoke-interface {p0, p1, v0}, LX3/h1;->enableTopBarItem(Z[I)V
+
+    const/16 v0, 0xfb
+
+    filled-new-array {v0}, [I
+
+    move-result-object v0
+
+    invoke-interface {p0, p1, v0}, LX3/h1;->enableTopBarItem(Z[I)V
+
+    :cond_0
     return-void
 .end method

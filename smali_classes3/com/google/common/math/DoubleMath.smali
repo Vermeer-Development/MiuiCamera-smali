@@ -85,6 +85,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -229,13 +232,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -275,18 +277,20 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public static isPowerOfTwo(D)Z
     .locals 4
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-wide/16 v0, 0x0
@@ -319,7 +323,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -343,6 +349,9 @@
 .method public static log2(DLjava/math/RoundingMode;)I
     .locals 5
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-wide/16 v0, 0x0
@@ -490,10 +499,12 @@
     :pswitch_5
     if-eqz v1, :cond_5
 
-    add-int/lit8 v0, v0, 0x1
+    add-int/2addr v0, v2
 
     :cond_5
     return v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -511,6 +522,9 @@
 .method public static mean(Ljava/lang/Iterable;)D
     .locals 2
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -541,6 +555,9 @@
 .method public static mean(Ljava/util/Iterator;)D
     .locals 10
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -626,6 +643,9 @@
 .method public static varargs mean([D)D
     .locals 11
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation runtime Ljava/lang/Deprecated;
@@ -820,11 +840,14 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     invoke-static {p0, p1}, Lcom/google/common/math/DoubleUtils;->isFinite(D)Z
 
     move-result v0
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_7
 
     sget-object v0, Lcom/google/common/math/DoubleMath$1;->$SwitchMap$java$math$RoundingMode:[I
 
@@ -863,7 +886,7 @@
 
     if-nez p2, :cond_0
 
-    return-wide p0
+    goto :goto_1
 
     :cond_0
     return-wide v0
@@ -906,7 +929,7 @@
 
     if-eqz p2, :cond_2
 
-    return-wide p0
+    goto :goto_1
 
     :cond_2
     double-to-long v0, p0
@@ -929,13 +952,12 @@
 
     long-to-double p0, v0
 
-    :pswitch_4
     return-wide p0
 
-    :pswitch_5
+    :pswitch_4
     cmpg-double p2, p0, v2
 
-    if-lez p2, :cond_5
+    if-lez p2, :cond_6
 
     invoke-static {p0, p1}, Lcom/google/common/math/DoubleMath;->isMathematicalInteger(D)Z
 
@@ -952,32 +974,31 @@
 
     long-to-double p0, p0
 
-    :cond_5
-    :goto_1
     return-wide p0
 
-    :pswitch_6
+    :pswitch_5
     cmpl-double p2, p0, v2
 
-    if-gez p2, :cond_7
+    if-gez p2, :cond_6
 
     invoke-static {p0, p1}, Lcom/google/common/math/DoubleMath;->isMathematicalInteger(D)Z
 
     move-result p2
 
-    if-eqz p2, :cond_6
+    if-eqz p2, :cond_5
 
-    goto :goto_2
+    goto :goto_1
 
-    :cond_6
+    :cond_5
     double-to-long p0, p0
 
     sub-long/2addr p0, v0
 
     long-to-double p0, p0
 
-    :cond_7
-    :goto_2
+    :cond_6
+    :goto_1
+    :pswitch_6
     return-wide p0
 
     :pswitch_7
@@ -989,7 +1010,7 @@
 
     return-wide p0
 
-    :cond_8
+    :cond_7
     new-instance p0, Ljava/lang/ArithmeticException;
 
     const-string p1, "input is infinite or NaN"
@@ -1003,9 +1024,9 @@
     :pswitch_data_0
     .packed-switch 0x1
         :pswitch_7
-        :pswitch_6
         :pswitch_5
         :pswitch_4
+        :pswitch_6
         :pswitch_3
         :pswitch_2
         :pswitch_1
@@ -1016,6 +1037,9 @@
 .method public static roundToBigInteger(DLjava/math/RoundingMode;)Ljava/math/BigInteger;
     .locals 4
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     invoke-static {p0, p1, p2}, Lcom/google/common/math/DoubleMath;->roundIntermediate(DLjava/math/RoundingMode;)D
@@ -1092,7 +1116,9 @@
 
     invoke-virtual {p2}, Ljava/math/BigInteger;->negate()Ljava/math/BigInteger;
 
-    move-result-object p2
+    move-result-object p0
+
+    return-object p0
 
     :cond_3
     return-object p2
@@ -1101,6 +1127,9 @@
 .method public static roundToInt(DLjava/math/RoundingMode;)I
     .locals 7
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     invoke-static {p0, p1, p2}, Lcom/google/common/math/DoubleMath;->roundIntermediate(DLjava/math/RoundingMode;)D
@@ -1146,6 +1175,9 @@
 .method public static roundToLong(DLjava/math/RoundingMode;)J
     .locals 7
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     invoke-static {p0, p1, p2}, Lcom/google/common/math/DoubleMath;->roundIntermediate(DLjava/math/RoundingMode;)D

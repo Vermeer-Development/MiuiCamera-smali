@@ -3,320 +3,436 @@
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LR5/a$a;
-    }
-.end annotation
-
-
 # instance fields
-.field public final a:Ljava/util/Stack;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Stack<",
-            "LR5/a$a;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public a:I
 
-.field public b:[F
+.field public b:Ljava/lang/Object;
 
-.field public final c:[F
-
-.field public final d:[F
-
-.field public e:[F
-
-.field public final f:[F
-
-.field public g:F
-
-.field public h:F
+.field public c:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 5
+.method public constructor <init>(Landroid/util/Size;)V
+    .locals 7
+
+    const-string v0, "mSize"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Ljava/util/Stack;
+    iput-object p1, p0, LR5/a;->b:Ljava/lang/Object;
 
-    invoke-direct {v0}, Ljava/util/Stack;-><init>()V
+    new-instance v0, LR5/b;
 
-    iput-object v0, p0, LR5/a;->a:Ljava/util/Stack;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    const/16 v0, 0x10
+    new-instance v1, LEg/o;
 
-    new-array v1, v0, [F
+    const/4 v2, 0x2
 
-    iput-object v1, p0, LR5/a;->b:[F
+    const/4 v3, 0x0
 
-    new-array v2, v0, [F
+    invoke-direct {v1, v2, v3}, LEg/o;-><init>(IB)V
 
-    iput-object v2, p0, LR5/a;->c:[F
+    invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
 
-    new-array v3, v0, [F
+    move-result v2
 
-    iput-object v3, p0, LR5/a;->d:[F
+    invoke-virtual {p1}, Landroid/util/Size;->getHeight()I
 
-    new-array v4, v0, [F
+    move-result v3
 
-    iput-object v4, p0, LR5/a;->e:[F
+    const/4 v4, 0x1
 
-    new-array v0, v0, [F
+    const-wide/16 v5, 0x333
 
-    iput-object v0, p0, LR5/a;->f:[F
+    invoke-static {v4, v2, v3, v5, v6}, Lcom/android/camera/watermarkeffect/utils/JniGraphicBuffer;->createBuffer(IIIJ)Landroid/hardware/HardwareBuffer;
 
-    const/high16 v0, 0x3f800000    # 1.0f
+    move-result-object v2
 
-    iput v0, p0, LR5/a;->g:F
+    iput-object v2, v1, LEg/o;->b:Ljava/lang/Object;
 
-    const/high16 v0, -0x40800000    # -1.0f
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    iput v0, p0, LR5/a;->h:F
+    const-string v3, " create : mHardwareBuffer with Size\uff1a "
 
-    const/4 v0, 0x0
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1, v0}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-static {v2, v0}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-static {v3, v0}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+    move-result-object p1
 
-    iget-object p0, p0, LR5/a;->e:[F
+    const-string v2, "MiGraphicBufferRgba"
 
-    invoke-static {p0, v0}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+    invoke-static {v2, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    iput-object v1, v0, LR5/b;->a:LEg/o;
+
+    iput-object v0, p0, LR5/a;->c:Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()[F
-    .locals 12
+.method public a(I)V
+    .locals 2
 
-    iget-object v4, p0, LR5/a;->b:[F
+    iget-object v0, p0, LR5/a;->b:Ljava/lang/Object;
 
-    const/4 v5, 0x0
+    check-cast v0, [B
 
-    iget-object v0, p0, LR5/a;->f:[F
+    array-length v1, v0
+
+    if-le p1, v1, :cond_0
+
+    array-length p1, v0
+
+    mul-int/lit8 p1, p1, 0x2
+
+    new-array p1, p1, [B
+
+    iput-object p1, p0, LR5/a;->b:Ljava/lang/Object;
+
+    array-length p0, v0
 
     const/4 v1, 0x0
 
-    iget-object v2, p0, LR5/a;->c:[F
+    invoke-static {v0, v1, p1, v1, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    const/4 v3, 0x0
-
-    invoke-static/range {v0 .. v5}, Landroid/opengl/Matrix;->multiplyMM([FI[FI[FI)V
-
-    const/4 v9, 0x0
-
-    const/4 v11, 0x0
-
-    iget-object v10, p0, LR5/a;->f:[F
-
-    const/4 v7, 0x0
-
-    iget-object v8, p0, LR5/a;->d:[F
-
-    move-object v6, v10
-
-    invoke-static/range {v6 .. v11}, Landroid/opengl/Matrix;->multiplyMM([FI[FI[FI)V
-
-    iget-object p0, p0, LR5/a;->f:[F
-
-    return-object p0
+    :cond_0
+    return-void
 .end method
 
-.method public final b(FF)V
-    .locals 8
+.method public b()Ljava/lang/String;
+    .locals 12
 
-    iget-object v0, p0, LR5/a;->d:[F
+    iget-object v0, p0, LR5/a;->c:Ljava/lang/Object;
 
-    const/4 v1, 0x0
+    check-cast v0, Ljava/lang/String;
 
-    const/4 v2, 0x0
+    if-nez v0, :cond_c
+
+    iget v0, p0, LR5/a;->a:I
+
+    const-string v1, "UTF-8"
+
+    const/4 v2, 0x2
+
+    if-ge v0, v2, :cond_0
+
+    :goto_0
+    iput-object v1, p0, LR5/a;->c:Ljava/lang/Object;
+
+    goto/16 :goto_5
+
+    :cond_0
+    iget-object v3, p0, LR5/a;->b:Ljava/lang/Object;
+
+    check-cast v3, [B
 
     const/4 v4, 0x0
 
-    const/high16 v6, -0x40800000    # -1.0f
+    aget-byte v4, v3, v4
 
-    const/high16 v7, 0x3f800000    # 1.0f
+    const-string v5, "UTF-32"
 
-    move v3, p1
+    const/16 v6, 0xfe
 
-    move v5, p2
+    const/4 v7, 0x1
 
-    invoke-static/range {v0 .. v7}, Landroid/opengl/Matrix;->orthoM([FIFFFFFF)V
+    const/4 v8, 0x4
 
-    return-void
-.end method
+    const/16 v9, 0xff
 
-.method public final c()V
-    .locals 2
+    if-nez v4, :cond_4
 
-    iget-object v0, p0, LR5/a;->a:Ljava/util/Stack;
+    if-lt v0, v8, :cond_3
 
-    invoke-virtual {v0}, Ljava/util/AbstractCollection;->isEmpty()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {v0}, Ljava/util/Stack;->pop()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, LR5/a$a;
+    aget-byte v0, v3, v7
 
     if-eqz v0, :cond_1
 
-    iget-object v1, v0, LR5/a$a;->a:[F
-
-    iput-object v1, p0, LR5/a;->b:[F
-
-    iget-object v1, v0, LR5/a$a;->b:[F
-
-    iput-object v1, p0, LR5/a;->e:[F
-
-    iget v1, v0, LR5/a$a;->c:F
-
-    iput v1, p0, LR5/a;->g:F
-
-    iget v0, v0, LR5/a$a;->d:F
-
-    iput v0, p0, LR5/a;->h:F
-
-    return-void
+    goto :goto_2
 
     :cond_1
-    new-instance p0, Ljava/lang/IllegalStateException;
+    aget-byte v0, v3, v2
 
-    const-string v0, "matrixObject null"
+    and-int/2addr v0, v9
 
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    if-ne v0, v6, :cond_2
 
-    throw p0
-.end method
+    const/4 v0, 0x3
 
-.method public final d()V
-    .locals 9
+    aget-byte v0, v3, v0
 
-    iget-object v0, p0, LR5/a;->a:Ljava/util/Stack;
+    and-int/2addr v0, v9
 
-    new-instance v1, LR5/a$a;
+    if-ne v0, v9, :cond_2
 
-    iget-object v2, p0, LR5/a;->b:[F
+    const-string v0, "UTF-32BE"
 
-    iget-object v3, p0, LR5/a;->e:[F
+    :goto_1
+    iput-object v0, p0, LR5/a;->c:Ljava/lang/Object;
 
-    iget v4, p0, LR5/a;->g:F
+    goto :goto_5
 
-    iget p0, p0, LR5/a;->h:F
+    :cond_2
+    iput-object v5, p0, LR5/a;->c:Ljava/lang/Object;
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    goto :goto_5
 
-    const/16 v5, 0x10
+    :cond_3
+    :goto_2
+    const-string v0, "UTF-16BE"
 
-    new-array v6, v5, [F
+    goto :goto_1
 
-    iput-object v6, v1, LR5/a$a;->a:[F
+    :cond_4
+    and-int/lit16 v10, v4, 0xff
 
-    new-array v7, v5, [F
+    const/16 v11, 0x80
 
-    iput-object v7, v1, LR5/a$a;->b:[F
+    if-ge v10, v11, :cond_8
 
-    const/high16 v8, 0x3f800000    # 1.0f
+    aget-byte v4, v3, v7
 
-    iput v8, v1, LR5/a$a;->c:F
-
-    const/high16 v8, -0x40800000    # -1.0f
-
-    iput v8, v1, LR5/a$a;->d:F
-
-    const/4 v8, 0x0
-
-    invoke-static {v2, v8, v6, v8, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    invoke-static {v3, v8, v7, v8, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    iput v4, v1, LR5/a$a;->c:F
-
-    iput p0, v1, LR5/a$a;->d:F
-
-    invoke-virtual {v0, v1}, Ljava/util/Stack;->push(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 6
-
-    invoke-virtual {p0}, LR5/a;->a()[F
-
-    move-result-object p0
-
-    array-length v0, p0
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "["
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    const/4 v2, 0x0
-
-    :goto_0
-    if-ge v2, v0, :cond_1
-
-    sget-object v3, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    aget v4, p0, v2
-
-    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v4
-
-    filled-new-array {v4}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    const-string v5, "%f"
-
-    invoke-static {v3, v5, v4}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    add-int/lit8 v3, v0, -0x1
-
-    if-eq v2, v3, :cond_0
-
-    const-string v3, " "
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    :cond_0
-    add-int/lit8 v2, v2, 0x1
+    if-eqz v4, :cond_5
 
     goto :goto_0
 
-    :cond_1
-    const-string p0, "]"
+    :cond_5
+    if-lt v0, v8, :cond_7
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    aget-byte v0, v3, v2
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    if-eqz v0, :cond_6
 
-    move-result-object p0
+    goto :goto_3
+
+    :cond_6
+    const-string v0, "UTF-32LE"
+
+    goto :goto_1
+
+    :cond_7
+    :goto_3
+    const-string v0, "UTF-16LE"
+
+    goto :goto_1
+
+    :cond_8
+    and-int/lit16 v7, v4, 0xff
+
+    const/16 v10, 0xef
+
+    if-ne v7, v10, :cond_9
+
+    goto :goto_0
+
+    :cond_9
+    and-int/lit16 v1, v4, 0xff
+
+    const-string v4, "UTF-16"
+
+    if-ne v1, v6, :cond_b
+
+    :cond_a
+    :goto_4
+    iput-object v4, p0, LR5/a;->c:Ljava/lang/Object;
+
+    goto :goto_5
+
+    :cond_b
+    if-lt v0, v8, :cond_a
+
+    aget-byte v0, v3, v2
+
+    if-eqz v0, :cond_2
+
+    goto :goto_4
+
+    :cond_c
+    :goto_5
+    iget-object p0, p0, LR5/a;->c:Ljava/lang/Object;
+
+    check-cast p0, Ljava/lang/String;
 
     return-object p0
+.end method
+
+.method public c()V
+    .locals 6
+
+    const-string v0, "ProgramUtil"
+
+    invoke-static {v0}, LP5/b;->k(Ljava/lang/String;)I
+
+    move-result v0
+
+    const/16 v1, 0xde1
+
+    invoke-static {v1, v0}, Landroid/opengl/GLES20;->glBindTexture(II)V
+
+    const/16 v2, 0x2801
+
+    const/high16 v3, 0x46180000    # 9728.0f
+
+    invoke-static {v1, v2, v3}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
+
+    const/16 v2, 0x2800
+
+    const v3, 0x46180400    # 9729.0f
+
+    invoke-static {v1, v2, v3}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
+
+    const/16 v2, 0x2802
+
+    const v3, 0x47012f00    # 33071.0f
+
+    invoke-static {v1, v2, v3}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
+
+    const/16 v2, 0x2803
+
+    invoke-static {v1, v2, v3}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
+
+    iget-object v2, p0, LR5/a;->c:Ljava/lang/Object;
+
+    check-cast v2, LR5/b;
+
+    if-eqz v2, :cond_1
+
+    iput v0, v2, LR5/b;->b:I
+
+    iget-object v0, v2, LR5/b;->a:LEg/o;
+
+    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    iget v3, v2, LR5/b;->b:I
+
+    iget-object v0, v0, LEg/o;->b:Ljava/lang/Object;
+
+    check-cast v0, Landroid/hardware/HardwareBuffer;
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v0, v3, v1}, Lcom/android/camera/watermarkeffect/utils/JniGraphicBuffer;->bindTexId(Landroid/hardware/HardwareBuffer;II)J
+
+    move-result-wide v3
+
+    goto :goto_0
+
+    :cond_0
+    const-wide/16 v3, 0x0
+
+    :goto_0
+    iput-wide v3, v2, LR5/b;->c:J
+
+    :cond_1
+    iget-object v0, p0, LR5/a;->c:Ljava/lang/Object;
+
+    check-cast v0, LR5/b;
+
+    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    iget v0, v0, LR5/b;->b:I
+
+    const/4 v2, 0x1
+
+    new-array v3, v2, [I
+
+    const/4 v4, 0x0
+
+    invoke-static {v2, v3, v4}, Landroid/opengl/GLES20;->glGenFramebuffers(I[II)V
+
+    aget v2, v3, v4
+
+    const v5, 0x8d40
+
+    invoke-static {v5, v2}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+
+    const v2, 0x8ce0
+
+    invoke-static {v5, v2, v1, v0, v4}, Landroid/opengl/GLES20;->glFramebufferTexture2D(IIIII)V
+
+    invoke-static {v5, v4}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+
+    aget v0, v3, v4
+
+    iput v0, p0, LR5/a;->a:I
+
+    return-void
+.end method
+
+.method public d()V
+    .locals 7
+
+    iget-object v0, p0, LR5/a;->c:Ljava/lang/Object;
+
+    check-cast v0, LR5/b;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_3
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_2
+
+    iget-object v3, v0, LR5/b;->a:LEg/o;
+
+    if-eqz v3, :cond_0
+
+    const-string v4, "MiGraphicBufferRgba"
+
+    const-string v5, "release:"
+
+    invoke-static {v4, v5}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    iget-object v4, v3, LEg/o;->b:Ljava/lang/Object;
+
+    check-cast v4, Landroid/hardware/HardwareBuffer;
+
+    invoke-static {v4}, Lcom/android/camera/watermarkeffect/utils/JniGraphicBuffer;->release(Landroid/hardware/HardwareBuffer;)V
+
+    iput-object v2, v3, LEg/o;->b:Ljava/lang/Object;
+
+    :cond_0
+    iget-wide v3, v0, LR5/b;->c:J
+
+    const-wide/16 v5, 0x0
+
+    cmp-long v5, v3, v5
+
+    if-eqz v5, :cond_1
+
+    invoke-static {v3, v4}, Lcom/android/camera/watermarkeffect/utils/JniGraphicBuffer;->releaseEglImageKHR(J)V
+
+    :cond_1
+    iput-object v2, v0, LR5/b;->a:LEg/o;
+
+    iget v3, v0, LR5/b;->b:I
+
+    const-string v4, "MiTexture2D"
+
+    invoke-static {v3, v4}, LP5/b;->i(ILjava/lang/String;)V
+
+    iput v1, v0, LR5/b;->b:I
+
+    :cond_2
+    iput-object v2, p0, LR5/a;->c:Ljava/lang/Object;
+
+    :cond_3
+    iget v0, p0, LR5/a;->a:I
+
+    const-string v2, "MiFrameBufferTex2D"
+
+    invoke-static {v0, v2}, LP5/b;->f(ILjava/lang/String;)V
+
+    iput v1, p0, LR5/a;->a:I
+
+    return-void
 .end method

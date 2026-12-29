@@ -39,7 +39,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f080673
+    const v0, 0x7f080674
 
     const/4 v1, 0x0
 
@@ -203,7 +203,7 @@
 
     iget v7, p0, Lcom/android/camera/ui/BatteryView;->a:F
 
-    invoke-static {v6, v7, v3, v5}, LA/y3;->a(FFFF)F
+    invoke-static {v6, v7, v3, v5}, LA2/l;->c(FFFF)F
 
     move-result v10
 

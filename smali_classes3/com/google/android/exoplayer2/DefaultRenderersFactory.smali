@@ -80,7 +80,7 @@
 
 # virtual methods
 .method public buildAudioRenderers(Landroid/content/Context;ILcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;ZLcom/google/android/exoplayer2/audio/AudioSink;Landroid/os/Handler;Lcom/google/android/exoplayer2/audio/AudioRendererEventListener;Ljava/util/ArrayList;)V
-    .locals 16
+    .locals 14
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -99,326 +99,298 @@
 
     move/from16 v0, p2
 
-    move-object/from16 v9, p5
+    move-object/from16 v9, p8
 
-    move-object/from16 v10, p6
+    const-class v10, Lcom/google/android/exoplayer2/audio/AudioSink;
 
-    move-object/from16 v11, p7
+    const-class v11, Lcom/google/android/exoplayer2/audio/AudioRendererEventListener;
 
-    move-object/from16 v12, p8
+    const-class v12, Landroid/os/Handler;
 
-    const-class v13, Lcom/google/android/exoplayer2/audio/AudioSink;
+    const-string v13, "DefaultRenderersFactory"
 
-    const-class v14, Lcom/google/android/exoplayer2/audio/AudioRendererEventListener;
+    new-instance v1, Lcom/google/android/exoplayer2/audio/MediaCodecAudioRenderer;
 
-    const-class v15, Landroid/os/Handler;
-
-    const-string v8, "DefaultRenderersFactory"
-
-    new-instance v7, Lcom/google/android/exoplayer2/audio/MediaCodecAudioRenderer;
-
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->getCodecAdapterFactory()Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Factory;
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->getCodecAdapterFactory()Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Factory;
 
     move-result-object v3
 
-    move-object v1, v7
-
-    move-object/from16 v2, p1
+    move-object v2, p1
 
     move-object/from16 v4, p3
 
     move/from16 v5, p4
 
-    move-object/from16 v6, p6
+    move-object/from16 v8, p5
 
-    move-object v9, v7
+    move-object/from16 v6, p6
 
     move-object/from16 v7, p7
 
-    move-object v10, v8
-
-    move-object/from16 v8, p5
-
     invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/audio/MediaCodecAudioRenderer;-><init>(Landroid/content/Context;Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Factory;Lcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;ZLandroid/os/Handler;Lcom/google/android/exoplayer2/audio/AudioRendererEventListener;Lcom/google/android/exoplayer2/audio/AudioSink;)V
 
-    invoke-virtual {v12, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v9, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_6
 
     :cond_0
-    invoke-virtual/range {p8 .. p8}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v9}, Ljava/util/ArrayList;->size()I
 
-    move-result v1
+    move-result p0
 
-    const/4 v2, 0x2
+    const/4 p1, 0x2
 
-    if-ne v0, v2, :cond_1
+    if-ne v0, p1, :cond_1
 
-    add-int/lit8 v1, v1, -0x1
+    add-int/lit8 p0, p0, -0x1
 
     :cond_1
     :try_start_0
-    const-string v0, "com.google.android.exoplayer2.decoder.midi.MidiRenderer"
+    const-string p1, "com.google.android.exoplayer2.decoder.midi.MidiRenderer"
 
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {p1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object p1
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    invoke-virtual {v0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v1, v0, [Ljava/lang/Class;
 
-    move-result-object v0
+    invoke-virtual {p1, v1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
-    invoke-virtual {v0, v2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p1
 
-    move-result-object v0
+    new-array v0, v0, [Ljava/lang/Object;
 
-    check-cast v0, Lcom/google/android/exoplayer2/Renderer;
+    invoke-virtual {p1, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/google/android/exoplayer2/Renderer;
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
-    add-int/lit8 v2, v1, 0x1
+    add-int/lit8 v0, p0, 0x1
 
     :try_start_1
-    invoke-virtual {v12, v1, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    invoke-virtual {v9, p0, p1}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
-    const-string v0, "Loaded MidiRenderer."
+    const-string p0, "Loaded MidiRenderer."
 
-    invoke-static {v10, v0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v13, p0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_1
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_0
-    move-exception v0
+    move p0, v0
 
     goto :goto_0
 
     :catch_1
-    move v1, v2
+    move-exception v0
 
-    goto :goto_1
+    move-object p0, v0
 
-    :goto_0
-    new-instance v1, Ljava/lang/RuntimeException;
+    new-instance p1, Ljava/lang/RuntimeException;
 
-    const-string v2, "Error instantiating MIDI extension"
+    const-string v0, "Error instantiating MIDI extension"
 
-    invoke-direct {v1, v2, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {p1, v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    throw v1
+    throw p1
 
     :catch_2
+    :goto_0
+    move v0, p0
+
     :goto_1
-    move v2, v1
-
-    :goto_2
     :try_start_2
-    const-string v0, "com.google.android.exoplayer2.ext.opus.LibopusAudioRenderer"
+    const-string p0, "com.google.android.exoplayer2.ext.opus.LibopusAudioRenderer"
 
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object p0
 
-    filled-new-array {v15, v14, v13}, [Ljava/lang/Class;
+    filled-new-array {v12, v11, v10}, [Ljava/lang/Class;
 
-    move-result-object v1
+    move-result-object p1
 
-    invoke-virtual {v0, v1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    invoke-virtual {p0, p1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
-    move-result-object v0
+    move-result-object p0
+
+    filled-new-array {v6, v7, v8}, [Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/google/android/exoplayer2/Renderer;
     :try_end_2
     .catch Ljava/lang/ClassNotFoundException; {:try_start_2 .. :try_end_2} :catch_5
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_4
 
-    move-object/from16 v1, p5
-
-    move-object/from16 v3, p6
-
-    move-object v4, v10
+    add-int/lit8 p1, v0, 0x1
 
     :try_start_3
-    filled-new-array {v3, v11, v1}, [Ljava/lang/Object;
+    invoke-virtual {v9, v0, p0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
-    move-result-object v5
+    const-string p0, "Loaded LibopusAudioRenderer."
 
-    invoke-virtual {v0, v5}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/google/android/exoplayer2/Renderer;
+    invoke-static {v13, p0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_3
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_3 .. :try_end_3} :catch_6
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
-
-    add-int/lit8 v5, v2, 0x1
-
-    :try_start_4
-    invoke-virtual {v12, v2, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
-
-    const-string v0, "Loaded LibopusAudioRenderer."
-
-    invoke-static {v4, v0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_4
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_4 .. :try_end_4} :catch_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_3
-
-    goto :goto_5
-
-    :catch_3
-    move-exception v0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_3 .. :try_end_3} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_4
 
     goto :goto_3
 
-    :catch_4
-    move v2, v5
+    :catch_3
+    move v0, p1
 
-    goto :goto_4
+    goto :goto_2
+
+    :catch_4
+    move-exception v0
+
+    move-object p0, v0
+
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string v0, "Error instantiating Opus extension"
+
+    invoke-direct {p1, v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
 
     :catch_5
-    move-object/from16 v1, p5
-
-    move-object/from16 v3, p6
-
-    move-object v4, v10
-
-    goto :goto_4
+    :goto_2
+    move p1, v0
 
     :goto_3
-    new-instance v1, Ljava/lang/RuntimeException;
+    :try_start_4
+    const-string p0, "com.google.android.exoplayer2.ext.flac.LibflacAudioRenderer"
 
-    const-string v2, "Error instantiating Opus extension"
+    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    invoke-direct {v1, v2, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    move-result-object p0
 
-    throw v1
+    filled-new-array {v12, v11, v10}, [Ljava/lang/Class;
 
-    :catch_6
-    :goto_4
-    move v5, v2
+    move-result-object v0
 
-    :goto_5
+    invoke-virtual {p0, v0}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    move-result-object p0
+
+    filled-new-array {v6, v7, v8}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/google/android/exoplayer2/Renderer;
+    :try_end_4
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_4 .. :try_end_4} :catch_8
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_7
+
+    add-int/lit8 v0, p1, 0x1
+
     :try_start_5
-    const-string v0, "com.google.android.exoplayer2.ext.flac.LibflacAudioRenderer"
+    invoke-virtual {v9, p1, p0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    const-string p0, "Loaded LibflacAudioRenderer."
 
-    move-result-object v0
-
-    filled-new-array {v15, v14, v13}, [Ljava/lang/Class;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
-
-    move-result-object v0
-
-    filled-new-array {v3, v11, v1}, [Ljava/lang/Object;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/google/android/exoplayer2/Renderer;
+    invoke-static {v13, p0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_5
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_5 .. :try_end_5} :catch_9
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_5 .. :try_end_5} :catch_6
     .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_7
 
-    add-int/lit8 v2, v5, 0x1
+    goto :goto_5
 
-    :try_start_6
-    invoke-virtual {v12, v5, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    :catch_6
+    move p1, v0
 
-    const-string v0, "Loaded LibflacAudioRenderer."
-
-    invoke-static {v4, v0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_6
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_6 .. :try_end_6} :catch_8
-    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_7
-
-    goto :goto_8
+    goto :goto_4
 
     :catch_7
     move-exception v0
 
-    goto :goto_6
+    move-object p0, v0
+
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    const-string v0, "Error instantiating FLAC extension"
+
+    invoke-direct {p1, v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
 
     :catch_8
-    move v5, v2
+    :goto_4
+    move v0, p1
 
-    goto :goto_7
+    :goto_5
+    :try_start_6
+    const-string p0, "com.google.android.exoplayer2.ext.ffmpeg.FfmpegAudioRenderer"
 
-    :goto_6
-    new-instance v1, Ljava/lang/RuntimeException;
+    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    const-string v2, "Error instantiating FLAC extension"
+    move-result-object p0
 
-    invoke-direct {v1, v2, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    filled-new-array {v12, v11, v10}, [Ljava/lang/Class;
 
-    throw v1
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    move-result-object p0
+
+    filled-new-array {v6, v7, v8}, [Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/google/android/exoplayer2/Renderer;
+
+    invoke-virtual {v9, v0, p0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+
+    const-string p0, "Loaded FfmpegAudioRenderer."
+
+    invoke-static {v13, p0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_6
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_6 .. :try_end_6} :catch_a
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_9
+
+    goto :goto_6
 
     :catch_9
-    :goto_7
-    move v2, v5
-
-    :goto_8
-    :try_start_7
-    const-string v0, "com.google.android.exoplayer2.ext.ffmpeg.FfmpegAudioRenderer"
-
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
-
-    move-result-object v0
-
-    filled-new-array {v15, v14, v13}, [Ljava/lang/Class;
-
-    move-result-object v5
-
-    invoke-virtual {v0, v5}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
-
-    move-result-object v0
-
-    filled-new-array {v3, v11, v1}, [Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/google/android/exoplayer2/Renderer;
-
-    invoke-virtual {v12, v2, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
-
-    const-string v0, "Loaded FfmpegAudioRenderer."
-
-    invoke-static {v4, v0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_7
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_7 .. :try_end_7} :catch_b
-    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_a
-
-    goto :goto_9
-
-    :catch_a
     move-exception v0
 
-    new-instance v1, Ljava/lang/RuntimeException;
+    move-object p0, v0
 
-    const-string v2, "Error instantiating FFmpeg extension"
+    new-instance p1, Ljava/lang/RuntimeException;
 
-    invoke-direct {v1, v2, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    const-string v0, "Error instantiating FFmpeg extension"
 
-    throw v1
+    invoke-direct {p1, v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :catch_b
-    :goto_9
+    throw p1
+
+    :catch_a
+    :goto_6
     return-void
 .end method
 
@@ -546,7 +518,7 @@
 .end method
 
 .method public buildVideoRenderers(Landroid/content/Context;ILcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;ZLandroid/os/Handler;Lcom/google/android/exoplayer2/video/VideoRendererEventListener;JLjava/util/ArrayList;)V
-    .locals 18
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -565,58 +537,54 @@
 
     move/from16 v0, p2
 
-    move-object/from16 v11, p5
+    move-object/from16 v11, p9
 
-    move-object/from16 v12, p6
+    const-string v12, "DefaultRenderersFactory"
 
-    move-object/from16 v13, p9
+    sget-object v13, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
-    const-string v14, "DefaultRenderersFactory"
+    const-class v14, Lcom/google/android/exoplayer2/video/VideoRendererEventListener;
 
-    const-class v15, Lcom/google/android/exoplayer2/video/VideoRendererEventListener;
+    const-class v15, Landroid/os/Handler;
 
-    const-class v10, Landroid/os/Handler;
+    sget-object v1, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
-    new-instance v9, Lcom/google/android/exoplayer2/video/MediaCodecVideoRenderer;
+    move-object v2, v1
+
+    new-instance v1, Lcom/google/android/exoplayer2/video/MediaCodecVideoRenderer;
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->getCodecAdapterFactory()Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Factory;
 
     move-result-object v3
 
-    const/16 v16, 0x32
-
-    move-object v1, v9
-
-    move-object/from16 v2, p1
+    const/16 v10, 0x32
 
     move-object/from16 v4, p3
-
-    move-wide/from16 v5, p7
 
     move/from16 v7, p4
 
     move-object/from16 v8, p5
 
-    move-object/from16 v17, v14
-
-    move-object v14, v9
-
     move-object/from16 v9, p6
 
-    move-object v11, v10
+    move-wide/from16 v5, p7
 
-    move/from16 v10, v16
+    move-object/from16 v16, v12
+
+    move-object v12, v2
+
+    move-object/from16 v2, p1
 
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/video/MediaCodecVideoRenderer;-><init>(Landroid/content/Context;Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Factory;Lcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;JZLandroid/os/Handler;Lcom/google/android/exoplayer2/video/VideoRendererEventListener;I)V
 
-    invoke-virtual {v13, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v11, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
-    invoke-virtual/range {p9 .. p9}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v11}, Ljava/util/ArrayList;->size()I
 
     move-result v1
 
@@ -636,11 +604,7 @@
 
     move-result-object v2
 
-    sget-object v3, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
-    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v3, v11, v15, v4}, [Ljava/lang/Class;
+    filled-new-array {v12, v15, v14, v13}, [Ljava/lang/Class;
 
     move-result-object v3
 
@@ -655,16 +619,8 @@
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
-    :try_end_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_4
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object/from16 v5, p5
-
-    move-object v6, v11
-
-    :try_start_1
-    filled-new-array {v3, v5, v12, v4}, [Ljava/lang/Object;
+    filled-new-array {v3, v8, v9, v4}, [Ljava/lang/Object;
 
     move-result-object v3
 
@@ -673,60 +629,49 @@
     move-result-object v2
 
     check-cast v2, Lcom/google/android/exoplayer2/Renderer;
-    :try_end_1
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_3
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+    :try_end_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_3
 
     add-int/lit8 v3, v1, 0x1
 
-    :try_start_2
-    invoke-virtual {v13, v1, v2}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    :try_start_1
+    invoke-virtual {v11, v1, v2}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
     const-string v1, "Loaded LibvpxVideoRenderer."
-    :try_end_2
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_2 .. :try_end_2} :catch_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
+    :try_end_1
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_3
 
-    move-object/from16 v2, v17
+    move-object/from16 v2, v16
 
-    :try_start_3
+    :try_start_2
     invoke-static {v2, v1}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_3
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_3 .. :try_end_3} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
-
-    goto :goto_4
-
-    :catch_0
-    move-exception v0
+    :try_end_2
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_3
 
     goto :goto_2
 
-    :catch_1
+    :catch_0
     :goto_0
     move v1, v3
 
-    goto :goto_3
+    goto :goto_1
 
-    :catch_2
-    move-object/from16 v2, v17
+    :catch_1
+    move-object/from16 v2, v16
 
     goto :goto_0
 
-    :catch_3
-    :goto_1
-    move-object/from16 v2, v17
-
-    goto :goto_3
-
-    :catch_4
-    move-object/from16 v5, p5
-
-    move-object v6, v11
+    :catch_2
+    move-object/from16 v2, v16
 
     goto :goto_1
 
-    :goto_2
+    :catch_3
+    move-exception v0
+
     new-instance v1, Ljava/lang/RuntimeException;
 
     const-string v2, "Error instantiating VP9 extension"
@@ -735,22 +680,18 @@
 
     throw v1
 
-    :goto_3
+    :goto_1
     move v3, v1
 
-    :goto_4
-    :try_start_4
+    :goto_2
+    :try_start_3
     const-string v1, "com.google.android.exoplayer2.ext.av1.Libgav1VideoRenderer"
 
     invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
     move-result-object v1
 
-    sget-object v4, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
-    sget-object v7, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v4, v6, v15, v7}, [Ljava/lang/Class;
+    filled-new-array {v12, v15, v14, v13}, [Ljava/lang/Class;
 
     move-result-object v4
 
@@ -766,7 +707,7 @@
 
     move-result-object v0
 
-    filled-new-array {v4, v5, v12, v0}, [Ljava/lang/Object;
+    filled-new-array {v4, v8, v9, v0}, [Ljava/lang/Object;
 
     move-result-object v0
 
@@ -776,18 +717,18 @@
 
     check-cast v0, Lcom/google/android/exoplayer2/Renderer;
 
-    invoke-virtual {v13, v3, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    invoke-virtual {v11, v3, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
     const-string v0, "Loaded Libgav1VideoRenderer."
 
     invoke-static {v2, v0}, Lcom/google/android/exoplayer2/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_4
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_4 .. :try_end_4} :catch_6
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_5
+    :try_end_3
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_3 .. :try_end_3} :catch_5
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_4
 
-    goto :goto_5
+    goto :goto_3
 
-    :catch_5
+    :catch_4
     move-exception v0
 
     new-instance v1, Ljava/lang/RuntimeException;
@@ -798,126 +739,129 @@
 
     throw v1
 
-    :catch_6
-    :goto_5
+    :catch_5
+    :goto_3
     return-void
 .end method
 
 .method public createRenderers(Landroid/os/Handler;Lcom/google/android/exoplayer2/video/VideoRendererEventListener;Lcom/google/android/exoplayer2/audio/AudioRendererEventListener;Lcom/google/android/exoplayer2/text/TextOutput;Lcom/google/android/exoplayer2/metadata/MetadataOutput;)[Lcom/google/android/exoplayer2/Renderer;
-    .locals 12
+    .locals 10
 
-    move-object v10, p0
+    new-instance v5, Ljava/util/ArrayList;
 
-    new-instance v11, Ljava/util/ArrayList;
+    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-direct {v11}, Ljava/util/ArrayList;-><init>()V
+    iget-object v1, p0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
 
-    iget-object v1, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+    iget v2, p0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
 
-    iget v2, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
+    iget-object v3, p0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->mediaCodecSelector:Lcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;
 
-    iget-object v3, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->mediaCodecSelector:Lcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;
+    iget-boolean v4, p0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableDecoderFallback:Z
 
-    iget-boolean v4, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableDecoderFallback:Z
-
-    iget-wide v7, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->allowedVideoJoiningTimeMs:J
+    iget-wide v7, p0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->allowedVideoJoiningTimeMs:J
 
     move-object v0, p0
-
-    move-object v5, p1
 
     move-object v6, p2
 
-    move-object v9, v11
+    move-object v9, v5
+
+    move-object v5, p1
 
     invoke-virtual/range {v0 .. v9}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildVideoRenderers(Landroid/content/Context;ILcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;ZLandroid/os/Handler;Lcom/google/android/exoplayer2/video/VideoRendererEventListener;JLjava/util/ArrayList;)V
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+    move-object v8, v9
 
-    iget-boolean v1, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableFloatOutput:Z
+    iget-object p0, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
 
-    iget-boolean v2, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableAudioTrackPlaybackParams:Z
+    iget-boolean p1, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableFloatOutput:Z
 
-    iget-boolean v3, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableOffload:Z
+    iget-boolean p2, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableAudioTrackPlaybackParams:Z
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildAudioSink(Landroid/content/Context;ZZZ)Lcom/google/android/exoplayer2/audio/AudioSink;
+    iget-boolean v1, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableOffload:Z
 
-    move-result-object v5
+    invoke-virtual {v0, p0, p1, p2, v1}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildAudioSink(Landroid/content/Context;ZZZ)Lcom/google/android/exoplayer2/audio/AudioSink;
 
-    if-eqz v5, :cond_0
+    move-result-object p0
 
-    iget-object v1, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+    if-eqz p0, :cond_0
 
-    iget v2, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
+    iget-object v1, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
 
-    iget-object v3, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->mediaCodecSelector:Lcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;
+    iget v2, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
 
-    iget-boolean v4, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableDecoderFallback:Z
+    iget-object v3, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->mediaCodecSelector:Lcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;
 
-    move-object v0, p0
-
-    move-object v6, p1
+    iget-boolean v4, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->enableDecoderFallback:Z
 
     move-object v7, p3
 
-    move-object v8, v11
+    move-object v6, v5
+
+    move-object v5, p0
 
     invoke-virtual/range {v0 .. v8}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildAudioRenderers(Landroid/content/Context;ILcom/google/android/exoplayer2/mediacodec/MediaCodecSelector;ZLcom/google/android/exoplayer2/audio/AudioSink;Landroid/os/Handler;Lcom/google/android/exoplayer2/audio/AudioRendererEventListener;Ljava/util/ArrayList;)V
 
-    :cond_0
-    iget-object v1, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+    goto :goto_0
 
-    invoke-virtual {p1}, Landroid/os/Handler;->getLooper()Landroid/os/Looper;
+    :cond_0
+    move-object v6, v5
+
+    :goto_0
+    iget-object v1, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+
+    invoke-virtual {v6}, Landroid/os/Handler;->getLooper()Landroid/os/Looper;
 
     move-result-object v3
 
-    iget v4, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
+    iget v4, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
 
-    move-object v0, p0
+    move-object v2, p4
 
-    move-object/from16 v2, p4
-
-    move-object v5, v11
+    move-object v5, v8
 
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildTextRenderers(Landroid/content/Context;Lcom/google/android/exoplayer2/text/TextOutput;Landroid/os/Looper;ILjava/util/ArrayList;)V
 
-    iget-object v1, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+    iget-object p1, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
 
-    invoke-virtual {p1}, Landroid/os/Handler;->getLooper()Landroid/os/Looper;
+    invoke-virtual {v6}, Landroid/os/Handler;->getLooper()Landroid/os/Looper;
 
-    move-result-object v3
+    move-result-object p3
 
-    iget v4, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
+    iget p4, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
 
-    move-object/from16 v2, p5
+    move-object p2, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildMetadataRenderers(Landroid/content/Context;Lcom/google/android/exoplayer2/metadata/MetadataOutput;Landroid/os/Looper;ILjava/util/ArrayList;)V
+    move-object p0, v0
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+    move-object p5, v8
 
-    iget v1, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildMetadataRenderers(Landroid/content/Context;Lcom/google/android/exoplayer2/metadata/MetadataOutput;Landroid/os/Looper;ILjava/util/ArrayList;)V
 
-    invoke-virtual {p0, v0, v1, v11}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildCameraMotionRenderers(Landroid/content/Context;ILjava/util/ArrayList;)V
+    iget-object p0, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
+    iget p1, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
 
-    iget v1, v10, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
+    invoke-virtual {v0, p0, p1, v8}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildCameraMotionRenderers(Landroid/content/Context;ILjava/util/ArrayList;)V
 
-    move-object v2, p1
+    iget-object p0, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->context:Landroid/content/Context;
 
-    invoke-virtual {p0, v0, p1, v1, v11}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildMiscellaneousRenderers(Landroid/content/Context;Landroid/os/Handler;ILjava/util/ArrayList;)V
+    iget p1, v0, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->extensionRendererMode:I
 
-    const/4 v0, 0x0
+    invoke-virtual {v0, p0, v6, p1, v8}, Lcom/google/android/exoplayer2/DefaultRenderersFactory;->buildMiscellaneousRenderers(Landroid/content/Context;Landroid/os/Handler;ILjava/util/ArrayList;)V
 
-    new-array v0, v0, [Lcom/google/android/exoplayer2/Renderer;
+    const/4 p0, 0x0
 
-    invoke-virtual {v11, v0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    new-array p0, p0, [Lcom/google/android/exoplayer2/Renderer;
 
-    move-result-object v0
+    invoke-virtual {v8, p0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    check-cast v0, [Lcom/google/android/exoplayer2/Renderer;
+    move-result-object p0
 
-    return-object v0
+    check-cast p0, [Lcom/google/android/exoplayer2/Renderer;
+
+    return-object p0
 .end method
 
 .method public experimentalSetSynchronizeCodecInteractionsWithQueueingEnabled(Z)Lcom/google/android/exoplayer2/DefaultRenderersFactory;

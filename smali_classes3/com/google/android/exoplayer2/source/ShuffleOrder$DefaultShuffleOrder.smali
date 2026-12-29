@@ -387,12 +387,11 @@
 
     aget p0, p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -411,12 +410,11 @@
 
     aget p0, p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -447,12 +445,11 @@
 
     aget p0, p0, p1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -471,7 +468,9 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/ShuffleOrder$DefaultShuffleOrder;->shuffled:[I
 
-    aget v0, p0, p1
+    aget p0, p0, p1
+
+    return p0
 
     :cond_0
     return v0

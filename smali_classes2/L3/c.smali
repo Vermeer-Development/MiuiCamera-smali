@@ -1,189 +1,82 @@
 .class public final LL3/c;
-.super Lia/b;
+.super Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitLoadReporter;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lia/b<",
-        "Ljava/lang/String;",
-        ">;"
-    }
-.end annotation
+# virtual methods
+.method public final onLoadFailed(Ljava/lang/String;Ljava/util/List;Ljava/util/List;J)V
+    .locals 0
+    .param p2    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;",
+            ">;",
+            "Ljava/util/List<",
+            "Lcom/iqiyi/android/qigsaw/core/splitreport/SplitLoadError;",
+            ">;J)V"
+        }
+    .end annotation
 
+    invoke-super/range {p0 .. p5}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitLoadReporter;->onLoadFailed(Ljava/lang/String;Ljava/util/List;Ljava/util/List;J)V
 
-# static fields
-.field public static volatile b:LL3/c;
+    const-string p0, "onLoadFailed: cost = "
 
-.field public static final c:Ljava/lang/String;
+    invoke-static {p4, p5, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
+    move-result-object p0
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 6
+    const/4 p1, 0x0
 
-    const-string v0, "ro.boot.hwc"
+    new-array p1, p1, [Ljava/lang/Object;
 
-    const-string/jumbo v1, "undefine"
+    const-string p2, "SampleSplitLoadReporter"
 
-    invoke-static {v0, v1}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "ro.ril.oem.sno"
-
-    const-string v2, "null"
-
-    invoke-static {v1, v2}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/String;->toCharArray()[C
-
-    move-result-object v1
-
-    invoke-static {v1}, Ljava/util/Arrays;->sort([C)V
-
-    invoke-static {v1}, Ljava/lang/String;->valueOf([C)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
-
-    move-result-object v2
-
-    const-string v3, "camera"
-
-    invoke-virtual {v2, v3}, Landroid/app/Application;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Landroid/hardware/camera2/CameraManager;
-
-    :try_start_0
-    invoke-virtual {v2}, Landroid/hardware/camera2/CameraManager;->getCameraIdList()[Ljava/lang/String;
-
-    move-result-object v2
-
-    array-length v2, v2
-    :try_end_0
-    .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    const-string v2, "CameraCache"
-
-    const-string v3, "CameraCache checkCameraIdList occur CameraAccessException"
-
-    invoke-static {v2, v3}, Lcom/android/camera/log/LogK;->e(Ljava/lang/String;Ljava/lang/String;)V
-
-    const v2, 0x7fffffff
-
-    :goto_0
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    sget-object v4, Landroid/os/Build;->DEVICE:Ljava/lang/String;
-
-    const-string v5, "_"
-
-    invoke-static {v3, v4, v5, v0, v5}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, "_camera_cache"
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, LL3/c;->c:Ljava/lang/String;
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 4
+.method public final onLoadOK(Ljava/lang/String;Ljava/util/List;J)V
+    .locals 0
+    .param p2    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;",
+            ">;J)V"
+        }
+    .end annotation
 
-    new-instance v0, Lia/d;
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitLoadReporter;->onLoadOK(Ljava/lang/String;Ljava/util/List;J)V
 
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+    const-string p0, "onLoadOK: cost = "
 
-    move-result-object v1
+    invoke-static {p3, p4, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+    move-result-object p0
 
-    const/4 v2, 0x0
+    const/4 p1, 0x0
 
-    sget-object v3, LL3/c;->c:Ljava/lang/String;
+    new-array p1, p1, [Ljava/lang/Object;
 
-    invoke-direct {v0, v1, v3, v2}, Lia/d;-><init>(Landroid/content/Context;Ljava/lang/String;I)V
+    const-string p2, "SampleSplitLoadReporter"
 
-    const/4 v1, 0x1
-
-    new-array v1, v1, [Lia/a;
-
-    aput-object v0, v1, v2
-
-    invoke-direct {p0, v1}, Lia/b;-><init>([Lia/a;)V
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
-.end method
-
-.method public static c()LL3/c;
-    .locals 2
-
-    sget-object v0, LL3/c;->b:LL3/c;
-
-    if-nez v0, :cond_1
-
-    const-class v0, LL3/c;
-
-    monitor-enter v0
-
-    :try_start_0
-    sget-object v1, LL3/c;->b:LL3/c;
-
-    if-nez v1, :cond_0
-
-    new-instance v1, LL3/c;
-
-    invoke-direct {v1}, LL3/c;-><init>()V
-
-    sput-object v1, LL3/c;->b:LL3/c;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception v1
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    goto :goto_2
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw v1
-
-    :cond_1
-    :goto_2
-    sget-object v0, LL3/c;->b:LL3/c;
-
-    return-object v0
 .end method

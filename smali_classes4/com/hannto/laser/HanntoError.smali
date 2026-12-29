@@ -6,7 +6,7 @@
 # instance fields
 .field public a:J
 
-.field public final networkResponse:Lg/b;
+.field public final networkResponse:Li/b;
 
 
 # direct methods
@@ -18,18 +18,18 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Lg/b;
+    iput-object v0, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Li/b;
 
     return-void
 .end method
 
-.method public constructor <init>(Lg/b;)V
+.method public constructor <init>(Li/b;)V
     .locals 0
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Exception;-><init>()V
 
-    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Lg/b;
+    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Li/b;
 
     return-void
 .end method
@@ -42,7 +42,7 @@
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Lg/b;
+    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Li/b;
 
     return-void
 .end method
@@ -55,7 +55,7 @@
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Lg/b;
+    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Li/b;
 
     return-void
 .end method
@@ -68,7 +68,7 @@
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Lg/b;
+    iput-object p1, p0, Lcom/hannto/laser/HanntoError;->networkResponse:Li/b;
 
     return-void
 .end method

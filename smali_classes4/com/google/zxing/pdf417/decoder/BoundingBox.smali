@@ -283,7 +283,7 @@
 .end method
 
 .method public static merge(Lcom/google/zxing/pdf417/decoder/BoundingBox;Lcom/google/zxing/pdf417/decoder/BoundingBox;)Lcom/google/zxing/pdf417/decoder/BoundingBox;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;
@@ -300,7 +300,7 @@
     return-object p0
 
     :cond_1
-    new-instance v6, Lcom/google/zxing/pdf417/decoder/BoundingBox;
+    new-instance v0, Lcom/google/zxing/pdf417/decoder/BoundingBox;
 
     iget-object v1, p0, Lcom/google/zxing/pdf417/decoder/BoundingBox;->image:Lcom/google/zxing/common/BitMatrix;
 
@@ -312,11 +312,9 @@
 
     iget-object v5, p1, Lcom/google/zxing/pdf417/decoder/BoundingBox;->bottomRight:Lcom/google/zxing/ResultPoint;
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/pdf417/decoder/BoundingBox;-><init>(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 
@@ -463,15 +461,13 @@
     goto :goto_4
 
     :goto_5
-    new-instance p1, Lcom/google/zxing/pdf417/decoder/BoundingBox;
+    new-instance v6, Lcom/google/zxing/pdf417/decoder/BoundingBox;
 
     iget-object v7, p0, Lcom/google/zxing/pdf417/decoder/BoundingBox;->image:Lcom/google/zxing/common/BitMatrix;
 
-    move-object v6, p1
-
     invoke-direct/range {v6 .. v11}, Lcom/google/zxing/pdf417/decoder/BoundingBox;-><init>(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)V
 
-    return-object p1
+    return-object v6
 .end method
 
 .method public getBottomLeft()Lcom/google/zxing/ResultPoint;

@@ -40,11 +40,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/Q;
+    new-instance v0, LAc/d0;
 
-    const/16 v1, 0xd
+    const/16 v1, 0xc
 
-    invoke-direct {v0, v1}, LA/Q;-><init>(I)V
+    invoke-direct {v0, v1}, LAc/d0;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/source/TrackGroup;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -225,7 +225,7 @@
 
     const-string v3, "\' (track 0) and \'"
 
-    invoke-static {v1, p0, v2, p1, v3}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p0, v2, p1, v3}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -263,7 +263,7 @@
         .end annotation
     .end param
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     const-string/jumbo v0, "und"
 
@@ -271,12 +271,17 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const-string p0, ""
+    return-object p0
 
     :cond_1
+    :goto_0
+    const-string p0, ""
+
     return-object p0
 .end method
 
@@ -385,7 +390,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v1, "role flags"
+    const-string v1, "role flags"
 
     invoke-static {v1, v0, p0, v3}, Lcom/google/android/exoplayer2/source/TrackGroup;->logErrorMessage(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
@@ -432,7 +437,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -442,7 +447,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/source/TrackGroup;
@@ -467,16 +472,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -503,7 +502,7 @@
 
     const/16 v2, 0x1f
 
-    invoke-static {v1, v2, v0}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v1, v2, v0}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 

@@ -98,10 +98,6 @@
 
 .method public final zzc(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;)V
     .locals 0
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iput-object p2, p1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;->next:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
 
@@ -118,10 +114,6 @@
 
 .method public final zze(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;)Z
     .locals 0
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     monitor-enter p1
 
@@ -162,10 +154,6 @@
 
 .method public final zzf(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 0
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     monitor-enter p1
 
@@ -206,14 +194,6 @@
 
 .method public final zzg(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;)Z
     .locals 0
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p3    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     monitor-enter p1
 

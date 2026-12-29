@@ -1050,7 +1050,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 10
     :cond_1
@@ -1058,7 +1058,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     .line 11

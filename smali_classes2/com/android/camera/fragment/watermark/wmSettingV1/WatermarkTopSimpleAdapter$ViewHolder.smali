@@ -54,7 +54,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter$ViewHolder;->b:Landroid/widget/TextView;
 
-    invoke-static {p1}, Lq6/a;->h(Landroid/widget/TextView;)V
+    invoke-static {p1}, Ls6/a;->h(Landroid/widget/TextView;)V
 
     return-void
 .end method

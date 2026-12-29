@@ -1,4 +1,4 @@
-.class final Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;
+.class Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;
 .super Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;
 .source "SourceFile"
 
@@ -12,13 +12,14 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x19
+    accessFlags = 0x9
     name = "StrongKeyDummyValueEntry"
 .end annotation
 
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry$Helper;
+        Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry$Helper;,
+        Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry$LinkedStrongKeyDummyValueEntry;
     }
 .end annotation
 
@@ -42,51 +43,32 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;)V
+.method private constructor <init>(Ljava/lang/Object;I)V
     .locals 0
-    .param p3    # Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "(TK;I",
-            "Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry<",
-            "TK;>;)V"
+            "(TK;I)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;-><init>(Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$InternalEntry;)V
+    .line 2
+    invoke-direct {p0, p1, p2}, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;-><init>(Ljava/lang/Object;I)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;-><init>(Ljava/lang/Object;I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public copy(Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;)Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry<",
-            "TK;>;)",
-            "Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry<",
-            "TK;>;"
-        }
-    .end annotation
-
-    new-instance v0, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;
-
-    iget-object v1, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;->key:Ljava/lang/Object;
-
-    iget p0, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;->hash:I
-
-    invoke-direct {v0, v1, p0, p1}, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;-><init>(Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$StrongKeyDummyValueEntry;)V
-
-    return-object v0
-.end method
-
-.method public getValue()Lcom/google/common/collect/MapMaker$Dummy;
+.method public final getValue()Lcom/google/common/collect/MapMaker$Dummy;
     .locals 0
 
     .line 2
@@ -104,10 +86,4 @@
     move-result-object p0
 
     return-object p0
-.end method
-
-.method public setValue(Lcom/google/common/collect/MapMaker$Dummy;)V
-    .locals 0
-
-    return-void
 .end method

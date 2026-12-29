@@ -33,7 +33,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/WatermarkItemView;->a:Landroid/content/Context;
 
-    sget-object v1, LA/H3;->WatermarkItemView:[I
+    sget-object v1, LC/g3;->WatermarkItemView:[I
 
     invoke-virtual {p1, p2, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 

@@ -7,24 +7,24 @@
 
 
 # instance fields
-.field public final synthetic a:Lkotlin/jvm/internal/B;
+.field public final synthetic a:Ljava/lang/String;
 
-.field public final synthetic b:LX2/k;
+.field public final synthetic b:LY2/d;
 
-.field public final synthetic c:Lkotlin/jvm/internal/B;
+.field public final synthetic c:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/B;LX2/k;Lkotlin/jvm/internal/B;)V
+.method public synthetic constructor <init>(Ljava/lang/String;LY2/d;Ljava/lang/String;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LX2/e;->a:Lkotlin/jvm/internal/B;
+    iput-object p1, p0, LX2/e;->a:Ljava/lang/String;
 
-    iput-object p2, p0, LX2/e;->b:LX2/k;
+    iput-object p2, p0, LX2/e;->b:LY2/d;
 
-    iput-object p3, p0, LX2/e;->c:Lkotlin/jvm/internal/B;
+    iput-object p3, p0, LX2/e;->c:Ljava/lang/String;
 
     return-void
 .end method
@@ -32,69 +32,35 @@
 
 # virtual methods
 .method public final run()V
-    .locals 7
+    .locals 3
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    new-instance v0, Lb3/d;
 
-    move-result-wide v0
+    invoke-direct {v0}, Landroid/os/AsyncTask;-><init>()V
 
-    iget-object v2, p0, LX2/e;->a:Lkotlin/jvm/internal/B;
+    iget-object v1, p0, LX2/e;->a:Ljava/lang/String;
 
-    iget-wide v2, v2, Lkotlin/jvm/internal/B;->a:J
+    iput-object v1, v0, Lb3/d;->a:Ljava/lang/String;
 
-    sub-long/2addr v0, v2
+    const-string v1, "mtz"
 
-    iget-object v2, p0, LX2/e;->b:LX2/k;
+    iput-object v1, v0, Lb3/d;->d:Ljava/lang/String;
 
-    iget-object v2, v2, LX2/k;->a:LX2/a;
+    new-instance v1, LAc/M;
 
-    iget-object v2, v2, LX2/a;->c:Ljava/lang/String;
+    iget-object v2, p0, LX2/e;->b:LY2/d;
 
-    iget-object p0, p0, LX2/e;->c:Lkotlin/jvm/internal/B;
+    iget-object p0, p0, LX2/e;->c:Ljava/lang/String;
 
-    iget-wide v3, p0, Lkotlin/jvm/internal/B;->a:J
+    invoke-direct {v1, v2, p0}, LAc/M;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {v3, v4}, LE2/w;->g(J)Ljava/lang/String;
+    iput-object v1, v0, Lb3/d;->c:LAc/M;
 
-    move-result-object v3
+    const/4 p0, 0x0
 
-    iget-wide v4, p0, Lkotlin/jvm/internal/B;->a:J
+    new-array p0, p0, [Ljava/lang/Void;
 
-    div-long/2addr v4, v0
-
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v6, "\n----------\n    download success!\n    [total length]: "
-
-    invoke-direct {p0, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v3, " \n    [total time]: "
-
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v0, " ms \n    [average speed]:"
-
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v0, " kps\n----------\n"
-
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, p0}, Landroid/os/AsyncTask;->execute([Ljava/lang/Object;)Landroid/os/AsyncTask;
 
     return-void
 .end method

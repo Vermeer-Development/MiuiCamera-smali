@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lj9/d;
+.field public a:Ll9/c;
 
 .field public b:Ljava/lang/String;
 
@@ -84,18 +84,23 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/ai/android/codec/AudioEncoder;->c()V
 
-    iget-object v0, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->a:Lj9/d;
+    iget-object v0, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->a:Ll9/c;
 
-    iget-object v0, v0, Lj9/d;->b:LJj/o;
+    iget-object v0, v0, Ll9/c;->b:Lt9/a;
 
     const-string v1, "asr.codec"
 
-    const-string v2, "PCM"
-
-    invoke-virtual {v0, v1, v2}, LJj/o;->f(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lt9/a;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
+    const-string v2, "PCM"
+
+    if-nez v1, :cond_0
+
+    move-object v1, v2
+
+    :cond_0
     iput-object v1, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->b:Ljava/lang/String;
 
     invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -106,15 +111,15 @@
 
     const-string v3, "AudioEncoder"
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_1
 
     const-string p0, "init: no need encode pcm"
 
-    invoke-static {v3, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     return v2
 
-    :cond_0
+    :cond_1
     invoke-direct {p0}, Lcom/xiaomi/ai/android/codec/AudioEncoder;->native_new()J
 
     move-result-wide v4
@@ -125,15 +130,15 @@
 
     cmp-long v1, v4, v6
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     const-string p0, "init: failed to new native instance"
 
-    invoke-static {v3, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     return v2
 
-    :cond_1
+    :cond_2
     iget-object v1, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->b:Ljava/lang/String;
 
     const-string v2, "BV32_FLOAT"
@@ -144,7 +149,7 @@
 
     const/4 v2, 0x1
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_3
 
     iget-wide v0, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->c:J
 
@@ -152,7 +157,7 @@
 
     goto :goto_2
 
-    :cond_2
+    :cond_3
     iget-object v1, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->b:Ljava/lang/String;
 
     const-string v3, "OPUS"
@@ -161,7 +166,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
     iget-wide v3, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->c:J
 
@@ -173,11 +178,11 @@
 
     const/16 v3, 0x7d00
 
-    invoke-virtual {v0, v1, v3}, LJj/o;->d(Ljava/lang/String;I)I
+    invoke-virtual {v0, v1, v3}, Lt9/a;->b(Ljava/lang/String;I)I
 
     move-result v0
 
-    if-ne v3, v0, :cond_3
+    if-ne v3, v0, :cond_4
 
     iget-wide v0, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->c:J
 
@@ -186,7 +191,7 @@
 
     goto :goto_1
 
-    :cond_3
+    :cond_4
     iget-wide v0, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->c:J
 
     const v3, 0xfa00
@@ -200,7 +205,7 @@
 
     iput-object v0, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->d:[B
 
-    :cond_4
+    :cond_5
     :goto_2
     iget-wide v0, p0, Lcom/xiaomi/ai/android/codec/AudioEncoder;->c:J
 

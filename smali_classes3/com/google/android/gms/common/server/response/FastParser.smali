@@ -752,7 +752,7 @@
 
     if-le v0, v4, :cond_9
 
-    goto :goto_3
+    return v6
 
     :cond_9
     new-instance p0, Lcom/google/android/gms/common/server/response/FastParser$ParseException;
@@ -764,10 +764,9 @@
     throw p0
 
     :cond_a
-    neg-int v6, v6
+    neg-int p0, v6
 
-    :goto_3
-    return v6
+    return p0
 
     :cond_b
     new-instance p0, Lcom/google/android/gms/common/server/response/FastParser$ParseException;
@@ -1134,7 +1133,7 @@
 
     if-le v2, v9, :cond_9
 
-    goto :goto_2
+    return-wide v10
 
     :cond_9
     new-instance v0, Lcom/google/android/gms/common/server/response/FastParser$ParseException;
@@ -1146,10 +1145,9 @@
     throw v0
 
     :cond_a
-    neg-long v10, v10
+    neg-long v0, v10
 
-    :goto_2
-    return-wide v10
+    return-wide v0
 
     :cond_b
     new-instance v0, Lcom/google/android/gms/common/server/response/FastParser$ParseException;
@@ -2125,7 +2123,7 @@
 
     const-string v2, " but had "
 
-    invoke-static {p1, p0, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2138,7 +2136,7 @@
 
     const-string v0, " but had empty stack"
 
-    invoke-static {v1, p1, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2331,7 +2329,7 @@
 .end method
 
 .method private final zaz(Ljava/io/BufferedReader;Lcom/google/android/gms/common/server/response/FastJsonResponse;)Z
-    .locals 16
+    .locals 17
     .annotation runtime Lcom/google/errorprone/annotations/ResultIgnorabilityUnspecified;
     .end annotation
 
@@ -2350,7 +2348,7 @@
 
     const-string v3, "Error instantiating inner object"
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/common/server/response/FastJsonResponse;->getFieldMappings()Ljava/util/Map;
+    invoke-virtual {v2}, Lcom/google/android/gms/common/server/response/FastJsonResponse;->getFieldMappings()Ljava/util/Map;
 
     move-result-object v4
 
@@ -2412,7 +2410,7 @@
 
     const-string v1, "Invalid field type "
 
-    invoke-static {v9, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v9}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3009,11 +3007,9 @@
     :cond_1a
     invoke-direct {v0, v7}, Lcom/google/android/gms/common/server/response/FastParser;->zaw(I)V
 
-    const/4 v0, 0x0
+    const/16 v16, 0x0
 
-    return v0
-
-    nop
+    return v16
 
     :pswitch_data_0
     .packed-switch 0x0

@@ -29,7 +29,7 @@
 .method public static final createSingleProcessCoordinator(Lokio/Path;)Landroidx/datastore/core/InterProcessCoordinator;
     .locals 1
 
-    const-string v0, "path"
+    const-string/jumbo v0, "path"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

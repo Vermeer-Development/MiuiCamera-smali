@@ -20,7 +20,7 @@
     d2 = {
         "okhttp3/Cache$CacheResponseBody$1",
         "Lokio/ForwardingSource;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "okhttp"

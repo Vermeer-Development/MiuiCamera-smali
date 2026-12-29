@@ -47,7 +47,7 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result p1
 

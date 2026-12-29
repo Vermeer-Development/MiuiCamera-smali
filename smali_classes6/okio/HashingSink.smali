@@ -39,7 +39,7 @@
         "source",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Lokio/Buffer;J)V",
         "-deprecated_hash",
@@ -89,7 +89,7 @@
 .method public constructor <init>(Lokio/Sink;Ljava/lang/String;)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -114,7 +114,7 @@
 .method public constructor <init>(Lokio/Sink;Ljava/security/MessageDigest;)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -139,7 +139,7 @@
 .method public constructor <init>(Lokio/Sink;Ljavax/crypto/Mac;)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -164,7 +164,7 @@
 .method public constructor <init>(Lokio/Sink;Lokio/ByteString;Ljava/lang/String;)V
     .locals 2
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -194,7 +194,7 @@
     invoke-virtual {v0, v1}, Ljavax/crypto/Mac;->init(Ljava/security/Key;)V
 
     .line 10
-    sget-object p2, Lkf/A;->a:Lkf/A;
+    sget-object p2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catch Ljava/security/InvalidKeyException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -343,14 +343,14 @@
 .end method
 
 .method public write(Lokio/Buffer;J)V
-    .locals 7
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -364,69 +364,69 @@
 
     invoke-static/range {v1 .. v6}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
-    iget-object v0, p1, Lokio/Buffer;->head:Lokio/Segment;
+    iget-object p2, p1, Lokio/Buffer;->head:Lokio/Segment;
 
-    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {p2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const-wide/16 v1, 0x0
+    const-wide/16 v0, 0x0
 
     :goto_0
-    cmp-long v3, v1, p2
+    cmp-long p3, v0, v5
 
-    if-gez v3, :cond_1
+    if-gez p3, :cond_1
 
-    sub-long v3, p2, v1
+    sub-long v2, v5, v0
 
-    iget v5, v0, Lokio/Segment;->limit:I
+    iget p3, p2, Lokio/Segment;->limit:I
 
-    iget v6, v0, Lokio/Segment;->pos:I
+    iget v4, p2, Lokio/Segment;->pos:I
 
-    sub-int/2addr v5, v6
+    sub-int/2addr p3, v4
 
-    int-to-long v5, v5
+    int-to-long v7, p3
 
-    invoke-static {v3, v4, v5, v6}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v2, v3, v7, v8}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    long-to-int v3, v3
+    long-to-int p3, v2
 
-    iget-object v4, p0, Lokio/HashingSink;->messageDigest:Ljava/security/MessageDigest;
+    iget-object v2, p0, Lokio/HashingSink;->messageDigest:Ljava/security/MessageDigest;
 
-    if-eqz v4, :cond_0
+    if-eqz v2, :cond_0
 
-    iget-object v5, v0, Lokio/Segment;->data:[B
+    iget-object v3, p2, Lokio/Segment;->data:[B
 
-    iget v6, v0, Lokio/Segment;->pos:I
+    iget v4, p2, Lokio/Segment;->pos:I
 
-    invoke-virtual {v4, v5, v6, v3}, Ljava/security/MessageDigest;->update([BII)V
+    invoke-virtual {v2, v3, v4, p3}, Ljava/security/MessageDigest;->update([BII)V
 
     goto :goto_1
 
     :cond_0
-    iget-object v4, p0, Lokio/HashingSink;->mac:Ljavax/crypto/Mac;
+    iget-object v2, p0, Lokio/HashingSink;->mac:Ljavax/crypto/Mac;
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v5, v0, Lokio/Segment;->data:[B
+    iget-object v3, p2, Lokio/Segment;->data:[B
 
-    iget v6, v0, Lokio/Segment;->pos:I
+    iget v4, p2, Lokio/Segment;->pos:I
 
-    invoke-virtual {v4, v5, v6, v3}, Ljavax/crypto/Mac;->update([BII)V
+    invoke-virtual {v2, v3, v4, p3}, Ljavax/crypto/Mac;->update([BII)V
 
     :goto_1
-    int-to-long v3, v3
+    int-to-long v2, p3
 
-    add-long/2addr v1, v3
+    add-long/2addr v0, v2
 
-    iget-object v0, v0, Lokio/Segment;->next:Lokio/Segment;
+    iget-object p2, p2, Lokio/Segment;->next:Lokio/Segment;
 
-    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {p2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_1
-    invoke-super {p0, p1, p2, p3}, Lokio/ForwardingSink;->write(Lokio/Buffer;J)V
+    invoke-super {p0, p1, v5, v6}, Lokio/ForwardingSink;->write(Lokio/Buffer;J)V
 
     return-void
 .end method

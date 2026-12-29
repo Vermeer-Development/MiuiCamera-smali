@@ -35,7 +35,7 @@
         "source",
         "Landroidx/lifecycle/Lifecycle$Event;",
         "event",
-        "Lkf/A;",
+        "Lnf/x;",
         "onStateChanged",
         "(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V",
         "cancel",
@@ -82,7 +82,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onBackPressedCallback"
+    const-string/jumbo v0, "onBackPressedCallback"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -151,7 +151,7 @@
 
     iput-object p1, p0, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->currentCancellable:Landroidx/activity/Cancellable;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p1, Landroidx/lifecycle/Lifecycle$Event;->ON_STOP:Landroidx/lifecycle/Lifecycle$Event;
@@ -164,7 +164,7 @@
 
     invoke-interface {p0}, Landroidx/activity/Cancellable;->cancel()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sget-object p1, Landroidx/lifecycle/Lifecycle$Event;->ON_DESTROY:Landroidx/lifecycle/Lifecycle$Event;
@@ -174,6 +174,5 @@
     invoke-virtual {p0}, Landroidx/activity/OnBackPressedDispatcher$LifecycleOnBackPressedCancellable;->cancel()V
 
     :cond_2
-    :goto_0
     return-void
 .end method

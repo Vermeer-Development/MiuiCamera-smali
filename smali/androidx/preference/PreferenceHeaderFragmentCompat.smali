@@ -30,7 +30,7 @@
         "(Landroid/view/LayoutInflater;)Landroidx/slidingpanelayout/widget/SlidingPaneLayout;",
         "Landroidx/preference/Preference;",
         "header",
-        "Lkf/A;",
+        "Lnf/x;",
         "openPreferenceHeader",
         "(Landroidx/preference/Preference;)V",
         "Landroid/content/Intent;",
@@ -94,7 +94,7 @@
     return-void
 .end method
 
-.method public static synthetic J9(Landroidx/preference/PreferenceHeaderFragmentCompat;)V
+.method public static synthetic V9(Landroidx/preference/PreferenceHeaderFragmentCompat;)V
     .locals 0
 
     invoke-static {p0}, Landroidx/preference/PreferenceHeaderFragmentCompat;->onViewCreated$lambda-10(Landroidx/preference/PreferenceHeaderFragmentCompat;)V
@@ -458,7 +458,7 @@
 
     move-result-object p1
 
-    const-string v0, "parentFragmentManager"
+    const-string/jumbo v0, "parentFragmentManager"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -579,7 +579,7 @@
     :goto_1
     if-nez v2, :cond_3
 
-    goto :goto_2
+    return-object v2
 
     :cond_3
     invoke-virtual {v3}, Landroidx/preference/Preference;->getExtras()Landroid/os/Bundle;
@@ -589,7 +589,6 @@
     invoke-virtual {v2, p0}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
 
     :cond_4
-    :goto_2
     return-object v2
 
     :cond_5
@@ -675,7 +674,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "pref"
+    const-string/jumbo v0, "pref"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -880,7 +879,8 @@
 
     if-nez p1, :cond_3
 
-    goto :goto_2
+    :goto_2
+    return-void
 
     :cond_3
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/LifecycleOwner;
@@ -893,7 +893,6 @@
 
     invoke-virtual {p1, p2, p0}, Landroidx/activity/OnBackPressedDispatcher;->addCallback(Landroidx/lifecycle/LifecycleOwner;Landroidx/activity/OnBackPressedCallback;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -910,7 +909,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getChildFragmentManager()Landroidx/fragment/app/FragmentManager;
@@ -940,6 +939,5 @@
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commit()I
 
     :cond_1
-    :goto_0
     return-void
 .end method

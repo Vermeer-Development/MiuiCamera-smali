@@ -124,761 +124,803 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 58
+    .locals 57
 
     new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v0, v1
+    const-string v0, "NO_ERROR"
 
-    const-string v2, "NO_ERROR"
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
-
-    invoke-direct {v1, v2, v3, v3}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v1, v0, v2, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v1, v2
+    const-string v0, "INCOMPATIBLE_INPUT"
 
-    const-string v3, "INCOMPATIBLE_INPUT"
+    const/4 v3, 0x1
 
-    const/4 v4, 0x1
-
-    invoke-direct {v2, v3, v4, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v0, v3, v3}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v3, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v2, v3
+    const-string v0, "INCOMPATIBLE_OUTPUT"
 
-    const-string v4, "INCOMPATIBLE_OUTPUT"
+    const/4 v4, 0x2
 
-    const/4 v5, 0x2
-
-    invoke-direct {v3, v4, v5, v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v0, v4, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v3, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v4, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v3, v4
+    const-string v0, "INCOMPATIBLE_TFLITE_VERSION"
 
-    const-string v5, "INCOMPATIBLE_TFLITE_VERSION"
+    const/4 v5, 0x3
 
-    const/4 v6, 0x3
-
-    invoke-direct {v4, v5, v6, v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v0, v5, v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v4, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzd:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v5, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v4, v5
+    const-string v0, "MISSING_OP"
 
-    const-string v6, "MISSING_OP"
+    const/4 v6, 0x4
 
-    const/4 v7, 0x4
-
-    invoke-direct {v5, v6, v7, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v5, v0, v6, v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v5, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zze:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v6, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v5, v6
+    const-string v0, "DATA_TYPE_ERROR"
 
-    const-string v7, "DATA_TYPE_ERROR"
-
-    const/4 v10, 0x5
+    const/4 v7, 0x5
 
     const/4 v8, 0x6
 
-    invoke-direct {v6, v7, v10, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v0, v7, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v6, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v7, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
-
-    move-object v6, v7
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     const-string v9, "TFLITE_INTERNAL_ERROR"
 
-    const/4 v11, 0x7
+    const/4 v10, 0x7
 
-    invoke-direct {v7, v9, v8, v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v9, v8, v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v7, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v7, v8
-
     const-string v9, "TFLITE_UNKNOWN_ERROR"
 
-    const/16 v12, 0x8
+    const/16 v11, 0x8
 
-    invoke-direct {v8, v9, v11, v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v8, v9, v10, v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v8, v9
+    const-string v10, "MEDIAPIPE_ERROR"
 
-    const-string v11, "MEDIAPIPE_ERROR"
+    const/16 v12, 0x9
 
-    const/16 v13, 0x9
-
-    invoke-direct {v9, v11, v12, v13}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v9, v10, v11, v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v11, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v9, v11
+    const-string v11, "TIME_OUT_FETCHING_MODEL_METADATA"
 
-    const-string v12, "TIME_OUT_FETCHING_MODEL_METADATA"
+    invoke-direct {v10, v11, v12, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v11, v12, v13, v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v11, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v10, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v11, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v10, v11
+    const/16 v7, 0xa
 
-    const/16 v12, 0xa
+    const/16 v12, 0x64
 
-    const/16 v13, 0x64
+    const-string v13, "MODEL_NOT_DOWNLOADED"
 
-    const-string v14, "MODEL_NOT_DOWNLOADED"
-
-    invoke-direct {v11, v14, v12, v13}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v13, v7, v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v11, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzk:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v12, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v11, v12
+    const/16 v7, 0xb
 
-    const/16 v13, 0xb
+    const/16 v13, 0x65
 
-    const/16 v14, 0x65
+    const-string v14, "URI_EXPIRED"
 
-    const-string v15, "URI_EXPIRED"
-
-    invoke-direct {v12, v15, v13, v14}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v12, v14, v7, v13}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v12, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzl:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v13, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v12, v13
+    const/16 v7, 0xc
 
-    const/16 v14, 0xc
+    const/16 v14, 0x66
 
-    const/16 v15, 0x66
+    const-string v15, "NO_NETWORK_CONNECTION"
 
-    move-object/from16 v54, v0
-
-    const-string v0, "NO_NETWORK_CONNECTION"
-
-    invoke-direct {v13, v0, v14, v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v13, v15, v7, v14}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v13, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzm:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v13, v0
-
-    const/16 v14, 0xd
+    const/16 v7, 0xd
 
     const/16 v15, 0x67
 
-    move-object/from16 v55, v1
+    move-object/from16 v16, v0
 
-    const-string v1, "METERED_NETWORK"
+    const-string v0, "METERED_NETWORK"
 
-    invoke-direct {v0, v1, v14, v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v14, v0, v7, v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v14, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v15, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object v14, v0
+    const/16 v0, 0xe
 
-    const/16 v1, 0xe
+    const/16 v7, 0x68
 
-    const/16 v15, 0x68
+    move-object/from16 v17, v1
 
-    move-object/from16 v56, v2
+    const-string v1, "DOWNLOAD_FAILED"
 
-    const-string v2, "DOWNLOAD_FAILED"
+    invoke-direct {v15, v1, v0, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v2, v1, v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzo:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v15, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzo:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
-
-    move-object v15, v0
 
     const/16 v1, 0xf
 
-    const/16 v2, 0x69
+    const/16 v7, 0x69
 
-    move-object/from16 v57, v3
+    move-object/from16 v18, v2
 
-    const-string v3, "MODEL_INFO_DOWNLOAD_UNSUCCESSFUL_HTTP_STATUS"
+    const-string v2, "MODEL_INFO_DOWNLOAD_UNSUCCESSFUL_HTTP_STATUS"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v2, v1, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzp:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v16, v0
+    const/16 v2, 0x10
 
-    const/16 v1, 0x10
-
-    const/16 v2, 0x6a
-
-    const-string v3, "MODEL_INFO_DOWNLOAD_NO_HASH"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzq:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
-
-    move-object/from16 v17, v0
-
-    const/16 v1, 0x11
-
-    const/16 v2, 0x6b
-
-    const-string v3, "MODEL_INFO_DOWNLOAD_CONNECTION_FAILED"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzr:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
-
-    move-object/from16 v18, v0
-
-    const/16 v1, 0x12
-
-    const/16 v2, 0x6c
-
-    const-string v3, "NO_VALID_MODEL"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzs:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
-
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    const/16 v7, 0x6a
 
     move-object/from16 v19, v0
 
-    const/16 v1, 0x13
+    const-string v0, "MODEL_INFO_DOWNLOAD_NO_HASH"
 
-    const/16 v2, 0x6d
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "LOCAL_MODEL_INVALID"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzt:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzq:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v20, v0
+    const/16 v2, 0x11
 
-    const/16 v1, 0x14
+    const/16 v7, 0x6b
 
-    const/16 v2, 0x6e
+    move-object/from16 v20, v1
 
-    const-string v3, "REMOTE_MODEL_INVALID"
+    const-string v1, "MODEL_INFO_DOWNLOAD_CONNECTION_FAILED"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzu:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzr:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x12
+
+    const/16 v7, 0x6c
 
     move-object/from16 v21, v0
 
-    const/16 v1, 0x15
+    const-string v0, "NO_VALID_MODEL"
 
-    const/16 v2, 0x6f
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "REMOTE_MODEL_LOADER_ERROR"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzv:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzs:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v22, v0
+    const/16 v2, 0x13
 
-    const/16 v1, 0x16
+    const/16 v7, 0x6d
 
-    const/16 v2, 0x70
+    move-object/from16 v22, v1
 
-    const-string v3, "REMOTE_MODEL_LOADER_LOADS_NO_MODEL"
+    const-string v1, "LOCAL_MODEL_INVALID"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzw:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzt:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x14
+
+    const/16 v7, 0x6e
 
     move-object/from16 v23, v0
 
-    const/16 v1, 0x17
+    const-string v0, "REMOTE_MODEL_INVALID"
 
-    const/16 v2, 0x71
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "SMART_REPLY_LANG_ID_DETECTAION_FAILURE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzx:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzu:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v24, v0
+    const/16 v2, 0x15
 
-    const/16 v1, 0x18
+    const/16 v7, 0x6f
 
-    const/16 v2, 0x72
+    move-object/from16 v24, v1
 
-    const-string v3, "MODEL_NOT_REGISTERED"
+    const-string v1, "REMOTE_MODEL_LOADER_ERROR"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzy:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzv:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x16
+
+    const/16 v7, 0x70
 
     move-object/from16 v25, v0
 
-    const/16 v1, 0x19
+    const-string v0, "REMOTE_MODEL_LOADER_LOADS_NO_MODEL"
 
-    const/16 v2, 0x73
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "MODEL_TYPE_MISUSE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzz:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzw:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v26, v0
+    const/16 v2, 0x17
 
-    const/16 v1, 0x1a
+    const/16 v7, 0x71
 
-    const/16 v2, 0x74
+    move-object/from16 v26, v1
 
-    const-string v3, "MODEL_HASH_MISMATCH"
+    const-string v1, "SMART_REPLY_LANG_ID_DETECTAION_FAILURE"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzA:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzx:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x18
+
+    const/16 v7, 0x72
 
     move-object/from16 v27, v0
 
-    const/16 v1, 0x1b
+    const-string v0, "MODEL_NOT_REGISTERED"
 
-    const/16 v2, 0xc9
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "OPTIONAL_MODULE_NOT_AVAILABLE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzB:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzy:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v28, v0
+    const/16 v2, 0x19
 
-    const/16 v1, 0x1c
+    const/16 v7, 0x73
 
-    const/16 v2, 0xca
+    move-object/from16 v28, v1
 
-    const-string v3, "OPTIONAL_MODULE_INIT_ERROR"
+    const-string v1, "MODEL_TYPE_MISUSE"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzC:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzz:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x1a
+
+    const/16 v7, 0x74
 
     move-object/from16 v29, v0
 
-    const/16 v1, 0x1d
+    const-string v0, "MODEL_HASH_MISMATCH"
 
-    const/16 v2, 0xcb
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "OPTIONAL_MODULE_INFERENCE_ERROR"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzD:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzA:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v30, v0
+    const/16 v2, 0x1b
 
-    const/16 v1, 0x1e
+    const/16 v7, 0xc9
 
-    const/16 v2, 0xcc
+    move-object/from16 v30, v1
 
-    const-string v3, "OPTIONAL_MODULE_RELEASE_ERROR"
+    const-string v1, "OPTIONAL_MODULE_NOT_AVAILABLE"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzE:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzB:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x1c
+
+    const/16 v7, 0xca
 
     move-object/from16 v31, v0
 
-    const/16 v1, 0x1f
+    const-string v0, "OPTIONAL_MODULE_INIT_ERROR"
 
-    const/16 v2, 0xcd
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "OPTIONAL_TFLITE_MODULE_INIT_ERROR"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzF:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzC:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v32, v0
+    const/16 v2, 0x1d
 
-    const/16 v1, 0x20
+    const/16 v7, 0xcb
 
-    const/16 v2, 0xce
+    move-object/from16 v32, v1
 
-    const-string v3, "NATIVE_LIBRARY_LOAD_ERROR"
+    const-string v1, "OPTIONAL_MODULE_INFERENCE_ERROR"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzG:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzD:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x1e
+
+    const/16 v7, 0xcc
 
     move-object/from16 v33, v0
 
-    const/16 v1, 0x21
+    const-string v0, "OPTIONAL_MODULE_RELEASE_ERROR"
 
-    const/16 v2, 0xcf
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "OPTIONAL_MODULE_CREATE_ERROR"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzH:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzE:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v34, v0
+    const/16 v2, 0x1f
 
-    const/16 v1, 0x22
+    const/16 v7, 0xcd
 
-    const/16 v2, 0x12d
+    move-object/from16 v34, v1
 
-    const-string v3, "CAMERAX_SOURCE_ERROR"
+    const-string v1, "OPTIONAL_TFLITE_MODULE_INIT_ERROR"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzI:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzF:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x20
+
+    const/16 v7, 0xce
 
     move-object/from16 v35, v0
 
-    const/16 v1, 0x23
+    const-string v0, "NATIVE_LIBRARY_LOAD_ERROR"
 
-    const/16 v2, 0x12e
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "CAMERA1_SOURCE_CANT_START_ERROR"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzJ:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzG:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v36, v0
+    const/16 v2, 0x21
 
-    const/16 v1, 0x24
+    const/16 v7, 0xcf
 
-    const/16 v2, 0x12f
+    move-object/from16 v36, v1
 
-    const-string v3, "CAMERA1_SOURCE_NO_SUITABLE_SIZE_ERROR"
+    const-string v1, "OPTIONAL_MODULE_CREATE_ERROR"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzK:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzH:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x22
+
+    const/16 v7, 0x12d
 
     move-object/from16 v37, v0
 
-    const/16 v1, 0x25
+    const-string v0, "CAMERAX_SOURCE_ERROR"
 
-    const/16 v2, 0x130
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "CAMERA1_SOURCE_NO_SUITABLE_FPS_ERROR"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzL:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzI:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v38, v0
+    const/16 v2, 0x23
 
-    const/16 v1, 0x26
+    const/16 v7, 0x12e
 
-    const/16 v2, 0x131
+    move-object/from16 v38, v1
 
-    const-string v3, "CAMERA1_SOURCE_NO_BYTE_SOURCE_FOUND_ERROR"
+    const-string v1, "CAMERA1_SOURCE_CANT_START_ERROR"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzM:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzJ:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x24
+
+    const/16 v7, 0x12f
 
     move-object/from16 v39, v0
 
-    const/16 v1, 0x27
+    const-string v0, "CAMERA1_SOURCE_NO_SUITABLE_SIZE_ERROR"
 
-    const/16 v2, 0x190
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "CODE_SCANNER_UNAVAILABLE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzN:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzK:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v40, v0
+    const/16 v2, 0x25
 
-    const/16 v1, 0x28
+    const/16 v7, 0x130
 
-    const/16 v2, 0x191
+    move-object/from16 v40, v1
 
-    const-string v3, "CODE_SCANNER_CANCELLED"
+    const-string v1, "CAMERA1_SOURCE_NO_SUITABLE_FPS_ERROR"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzO:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzL:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x26
+
+    const/16 v7, 0x131
 
     move-object/from16 v41, v0
 
-    const/16 v1, 0x29
+    const-string v0, "CAMERA1_SOURCE_NO_BYTE_SOURCE_FOUND_ERROR"
 
-    const/16 v2, 0x192
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "CODE_SCANNER_CAMERA_PERMISSION_NOT_GRANTED"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzP:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzM:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v42, v0
+    const/16 v2, 0x27
 
-    const/16 v1, 0x2a
+    const/16 v7, 0x190
 
-    const/16 v2, 0x193
+    move-object/from16 v42, v1
 
-    const-string v3, "CODE_SCANNER_APP_NAME_UNAVAILABLE"
+    const-string v1, "CODE_SCANNER_UNAVAILABLE"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzQ:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzN:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x28
+
+    const/16 v7, 0x191
 
     move-object/from16 v43, v0
 
-    const/16 v1, 0x2b
+    const-string v0, "CODE_SCANNER_CANCELLED"
 
-    const/16 v2, 0x194
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "CODE_SCANNER_TASK_IN_PROGRESS"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzR:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzO:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v44, v0
+    const/16 v2, 0x29
 
-    const/16 v1, 0x2c
+    const/16 v7, 0x192
 
-    const/16 v2, 0x195
+    move-object/from16 v44, v1
 
-    const-string v3, "CODE_SCANNER_PIPELINE_INITIALIZATION_ERROR"
+    const-string v1, "CODE_SCANNER_CAMERA_PERMISSION_NOT_GRANTED"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzS:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzP:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x2a
+
+    const/16 v7, 0x193
 
     move-object/from16 v45, v0
 
-    const/16 v1, 0x2d
+    const-string v0, "CODE_SCANNER_APP_NAME_UNAVAILABLE"
 
-    const/16 v2, 0x196
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "CODE_SCANNER_PIPELINE_INFERENCE_ERROR"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzT:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzQ:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v46, v0
+    const/16 v2, 0x2b
 
-    const/16 v1, 0x2e
+    const/16 v7, 0x194
 
-    const/16 v2, 0x197
+    move-object/from16 v46, v1
 
-    const-string v3, "CODE_SCANNER_GOOGLE_PLAY_SERVICES_VERSION_TOO_OLD"
+    const-string v1, "CODE_SCANNER_TASK_IN_PROGRESS"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzU:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzR:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x2c
+
+    const/16 v7, 0x195
 
     move-object/from16 v47, v0
 
-    const/16 v1, 0x2f
+    const-string v0, "CODE_SCANNER_PIPELINE_INITIALIZATION_ERROR"
 
-    const/16 v2, 0x1f4
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "LOW_LIGHT_AUTO_EXPOSURE_COMPUTATION_FAILURE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzV:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzS:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v48, v0
+    const/16 v2, 0x2d
 
-    const/16 v1, 0x30
+    const/16 v7, 0x196
 
-    const/16 v2, 0x1f5
+    move-object/from16 v48, v1
 
-    const-string v3, "LOW_LIGHT_IMAGE_CAPTURE_PROCESSING_FAILURE"
+    const-string v1, "CODE_SCANNER_PIPELINE_INFERENCE_ERROR"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzW:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzT:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x2e
+
+    const/16 v7, 0x197
 
     move-object/from16 v49, v0
 
-    const/16 v1, 0x31
+    const-string v0, "CODE_SCANNER_GOOGLE_PLAY_SERVICES_VERSION_TOO_OLD"
 
-    const/16 v2, 0x258
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "PERMISSION_DENIED"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzX:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzU:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v50, v0
+    const/16 v2, 0x2f
 
-    const/16 v1, 0x32
+    const/16 v7, 0x1f4
 
-    const/16 v2, 0x259
+    move-object/from16 v50, v1
 
-    const-string v3, "CANCELLED"
+    const-string v1, "LOW_LIGHT_AUTO_EXPOSURE_COMPUTATION_FAILURE"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzY:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzV:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x30
+
+    const/16 v7, 0x1f5
 
     move-object/from16 v51, v0
 
-    const/16 v1, 0x33
+    const-string v0, "LOW_LIGHT_IMAGE_CAPTURE_PROCESSING_FAILURE"
 
-    const/16 v2, 0x25a
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "GOOGLE_PLAY_SERVICES_VERSION_TOO_OLD"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzZ:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzW:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v52, v0
+    const/16 v2, 0x31
 
-    const/16 v1, 0x34
+    const/16 v7, 0x258
 
-    const/16 v2, 0x25b
+    move-object/from16 v52, v1
 
-    const-string v3, "LOW_MEMORY"
+    const-string v1, "PERMISSION_DENIED"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzaa:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzX:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x32
+
+    const/16 v7, 0x259
 
     move-object/from16 v53, v0
 
-    const/16 v1, 0x35
+    const-string v0, "CANCELLED"
 
-    const/16 v2, 0x270f
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "UNKNOWN_ERROR"
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzY:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x33
+
+    const/16 v7, 0x25a
+
+    move-object/from16 v54, v1
+
+    const-string v1, "GOOGLE_PLAY_SERVICES_VERSION_TOO_OLD"
+
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzZ:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x34
+
+    const/16 v7, 0x25b
+
+    move-object/from16 v55, v0
+
+    const-string v0, "LOW_MEMORY"
+
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
+
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzaa:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+
+    const/16 v2, 0x35
+
+    const/16 v7, 0x270f
+
+    move-object/from16 v56, v1
+
+    const-string v1, "UNKNOWN_ERROR"
+
+    invoke-direct {v0, v1, v2, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;-><init>(Ljava/lang/String;II)V
 
     sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;->zzab:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
-    move-object/from16 v0, v54
+    move-object/from16 v7, v16
 
-    move-object/from16 v1, v55
+    move-object/from16 v1, v17
 
-    move-object/from16 v2, v56
+    move-object/from16 v2, v18
 
-    move-object/from16 v3, v57
+    move-object/from16 v16, v19
 
-    filled-new-array/range {v0 .. v53}, [Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
+    move-object/from16 v17, v20
+
+    move-object/from16 v18, v21
+
+    move-object/from16 v19, v22
+
+    move-object/from16 v20, v23
+
+    move-object/from16 v21, v24
+
+    move-object/from16 v22, v25
+
+    move-object/from16 v23, v26
+
+    move-object/from16 v24, v27
+
+    move-object/from16 v25, v28
+
+    move-object/from16 v26, v29
+
+    move-object/from16 v27, v30
+
+    move-object/from16 v28, v31
+
+    move-object/from16 v29, v32
+
+    move-object/from16 v30, v33
+
+    move-object/from16 v31, v34
+
+    move-object/from16 v32, v35
+
+    move-object/from16 v33, v36
+
+    move-object/from16 v34, v37
+
+    move-object/from16 v35, v38
+
+    move-object/from16 v36, v39
+
+    move-object/from16 v37, v40
+
+    move-object/from16 v38, v41
+
+    move-object/from16 v39, v42
+
+    move-object/from16 v40, v43
+
+    move-object/from16 v41, v44
+
+    move-object/from16 v42, v45
+
+    move-object/from16 v43, v46
+
+    move-object/from16 v44, v47
+
+    move-object/from16 v45, v48
+
+    move-object/from16 v46, v49
+
+    move-object/from16 v47, v50
+
+    move-object/from16 v48, v51
+
+    move-object/from16 v49, v52
+
+    move-object/from16 v50, v53
+
+    move-object/from16 v51, v54
+
+    move-object/from16 v52, v55
+
+    move-object/from16 v53, v56
+
+    move-object/from16 v54, v0
+
+    filled-new-array/range {v1 .. v54}, [Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrb;
 
     move-result-object v0
 

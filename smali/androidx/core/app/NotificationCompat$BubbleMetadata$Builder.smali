@@ -141,7 +141,7 @@
 
     iput p1, p0, Landroidx/core/app/NotificationCompat$BubbleMetadata$Builder;->mFlags:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget p2, p0, Landroidx/core/app/NotificationCompat$BubbleMetadata$Builder;->mFlags:I
@@ -152,14 +152,13 @@
 
     iput p1, p0, Landroidx/core/app/NotificationCompat$BubbleMetadata$Builder;->mFlags:I
 
-    :goto_0
     return-object p0
 .end method
 
 
 # virtual methods
 .method public build()Landroidx/core/app/NotificationCompat$BubbleMetadata;
-    .locals 10
+    .locals 9
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
@@ -203,7 +202,7 @@
 
     :cond_3
     :goto_1
-    new-instance v9, Landroidx/core/app/NotificationCompat$BubbleMetadata;
+    new-instance v0, Landroidx/core/app/NotificationCompat$BubbleMetadata;
 
     iget-object v1, p0, Landroidx/core/app/NotificationCompat$BubbleMetadata$Builder;->mPendingIntent:Landroid/app/PendingIntent;
 
@@ -219,15 +218,13 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Landroidx/core/app/NotificationCompat$BubbleMetadata;-><init>(Landroid/app/PendingIntent;Landroid/app/PendingIntent;Landroidx/core/graphics/drawable/IconCompat;IIILjava/lang/String;Landroidx/core/app/NotificationCompat$1;)V
 
     iget p0, p0, Landroidx/core/app/NotificationCompat$BubbleMetadata$Builder;->mFlags:I
 
-    invoke-virtual {v9, p0}, Landroidx/core/app/NotificationCompat$BubbleMetadata;->setFlags(I)V
+    invoke-virtual {v0, p0}, Landroidx/core/app/NotificationCompat$BubbleMetadata;->setFlags(I)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public setAutoExpandBubble(Z)Landroidx/core/app/NotificationCompat$BubbleMetadata$Builder;

@@ -47,7 +47,7 @@
 
     move-result p1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->i()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->h()Z
 
     move-result v0
 
@@ -191,7 +191,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/manually/adapter/a;->a:Landroid/content/Context;
 
-    const p1, 0x7f0804f2
+    const p1, 0x7f0804f3
 
     invoke-virtual {p0, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -208,7 +208,7 @@
 .method public final getItemAngle(I)F
     .locals 1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->i()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->h()Z
 
     move-result v0
 
@@ -246,7 +246,7 @@
 .method public final getRotateAngle()F
     .locals 2
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->i()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->h()Z
 
     move-result v0
 
@@ -277,7 +277,7 @@
 .method public final getScaleTextValue(I)Ljava/lang/String;
     .locals 1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->i()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/g;->h()Z
 
     move-result v0
 
@@ -291,11 +291,13 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/manually/adapter/a;->h(I)Z
+    if-ltz p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/a;->getItemCount()I
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-ge p1, v0, :cond_0
 
     iget-object v0, p0, Lcom/android/camera/fragment/manually/adapter/a;->i:Ljava/util/List;
 
@@ -329,7 +331,7 @@
     return-object p0
 .end method
 
-.method public final i()Z
+.method public final h()Z
     .locals 2
 
     const/4 v0, 0x0
@@ -414,7 +416,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0

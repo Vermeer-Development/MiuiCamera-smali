@@ -48,7 +48,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope$KaleidoscopeAdapterCV$KaleidoItemHolder;->a:Lcom/android/camera/ui/NormalRoundView;
 
-    invoke-static {p2}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {p2}, LO/h;->i(Landroid/view/View;)V
 
     return-void
 .end method
@@ -96,7 +96,7 @@
 
     iget-object p2, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope$KaleidoscopeAdapterCV$KaleidoItemHolder;->a:Lcom/android/camera/ui/NormalRoundView;
 
-    const v0, 0x7f0808b4
+    const v0, 0x7f0808b8
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -122,7 +122,7 @@
 
     invoke-virtual {p2, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mNameTextView:Lcom/android/camera/ui/AdaptiveTextView;
@@ -131,6 +131,5 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_1
     return-void
 .end method

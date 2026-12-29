@@ -124,9 +124,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object v0, p0, Lcom/google/common/collect/ArrayTable$2;->this$0:Lcom/google/common/collect/ArrayTable;
 
     iget v1, p0, Lcom/google/common/collect/ArrayTable$2;->rowIndex:I

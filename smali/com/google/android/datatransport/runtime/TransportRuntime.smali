@@ -320,7 +320,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -330,7 +330,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-void
 .end method
 

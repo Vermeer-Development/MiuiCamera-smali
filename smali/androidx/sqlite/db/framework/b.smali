@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Lzf/r;
+.field public final synthetic a:LCf/r;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lzf/r;)V
+.method public synthetic constructor <init>(LCf/r;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/sqlite/db/framework/b;->a:Lzf/r;
+    iput-object p1, p0, Landroidx/sqlite/db/framework/b;->a:LCf/r;
 
     return-void
 .end method
@@ -26,9 +26,9 @@
 .method public final newCursor(Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
     .locals 0
 
-    iget-object p0, p0, Landroidx/sqlite/db/framework/b;->a:Lzf/r;
+    iget-object p0, p0, Landroidx/sqlite/db/framework/b;->a:LCf/r;
 
-    invoke-static {p0, p1, p2, p3, p4}, Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;->b(Lzf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
+    invoke-static {p0, p1, p2, p3, p4}, Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;->b(LCf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
 
     move-result-object p0
 

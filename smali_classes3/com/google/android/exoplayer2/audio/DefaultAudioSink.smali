@@ -392,11 +392,6 @@
 
 .method private constructor <init>(Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Builder;)V
     .locals 13
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "#1.audioProcessorChain"
-        }
-    .end annotation
 
     .line 18
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -595,9 +590,9 @@
     iput-object p1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->auxEffectInfo:Lcom/google/android/exoplayer2/audio/AuxEffectInfo;
 
     .line 38
-    new-instance p1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    new-instance v5, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
-    sget-object v0, Lcom/google/android/exoplayer2/PlaybackParameters;->DEFAULT:Lcom/google/android/exoplayer2/PlaybackParameters;
+    sget-object v6, Lcom/google/android/exoplayer2/PlaybackParameters;->DEFAULT:Lcom/google/android/exoplayer2/PlaybackParameters;
 
     const-wide/16 v10, 0x0
 
@@ -607,16 +602,12 @@
 
     const-wide/16 v8, 0x0
 
-    move-object v5, p1
-
-    move-object v6, v0
-
     invoke-direct/range {v5 .. v12}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;-><init>(Lcom/google/android/exoplayer2/PlaybackParameters;ZJJLcom/google/android/exoplayer2/audio/DefaultAudioSink$1;)V
 
-    iput-object p1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    iput-object v5, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
     .line 39
-    iput-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackPlaybackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+    iput-object v6, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackPlaybackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
     const/4 p1, -0x1
 
@@ -739,7 +730,7 @@
 .end method
 
 .method private applyAudioProcessorPlaybackParametersAndSkipSilence(J)V
-    .locals 11
+    .locals 9
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->shouldApplyAudioProcessorPlaybackParameters()Z
 
@@ -784,19 +775,24 @@
 
     move-result v0
 
-    goto :goto_2
+    :goto_2
+    move v3, v0
+
+    goto :goto_3
 
     :cond_1
     const/4 v0, 0x0
 
-    :goto_2
-    iget-object v9, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParametersCheckpoints:Ljava/util/ArrayDeque;
+    goto :goto_2
 
-    new-instance v10, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    :goto_3
+    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParametersCheckpoints:Ljava/util/ArrayDeque;
 
-    const-wide/16 v3, 0x0
+    new-instance v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
-    invoke-static {v3, v4, p1, p2}, Ljava/lang/Math;->max(JJ)J
+    const-wide/16 v4, 0x0
+
+    invoke-static {v4, v5, p1, p2}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v4
 
@@ -812,13 +808,9 @@
 
     const/4 v8, 0x0
 
-    move-object v1, v10
-
-    move v3, v0
-
     invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;-><init>(Lcom/google/android/exoplayer2/PlaybackParameters;ZJJLcom/google/android/exoplayer2/audio/DefaultAudioSink$1;)V
 
-    invoke-virtual {v9, v10}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->setupAudioProcessors()V
 
@@ -826,7 +818,7 @@
 
     if-eqz p0, :cond_2
 
-    invoke-interface {p0, v0}, Lcom/google/android/exoplayer2/audio/AudioSink$Listener;->onSkipSilenceEnabledChanged(Z)V
+    invoke-interface {p0, v3}, Lcom/google/android/exoplayer2/audio/AudioSink$Listener;->onSkipSilenceEnabledChanged(Z)V
 
     :cond_2
     return-void
@@ -1261,7 +1253,7 @@
 
     const-string v0, "Unexpected audio encoding: "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1293,7 +1285,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p1, p0}, Lcom/google/android/exoplayer2/audio/Ac3Util;->parseTrueHdSyncframeAudioSampleCount(Ljava/nio/ByteBuffer;I)I
@@ -1302,7 +1294,6 @@
 
     mul-int/lit8 p0, p0, 0x10
 
-    :goto_0
     return p0
 
     :pswitch_5
@@ -1379,7 +1370,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParametersCheckpoints:Ljava/util/ArrayDeque;
@@ -1396,17 +1387,14 @@
 
     move-result-object p0
 
-    move-object v0, p0
+    check-cast p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
-    check-cast v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
-
-    goto :goto_0
+    return-object p0
 
     :cond_1
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method private getOffloadedPlaybackSupport(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)I
@@ -1486,13 +1474,12 @@
 
     div-long/2addr v1, v3
 
-    goto :goto_0
+    return-wide v1
 
     :cond_0
-    iget-wide v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->submittedEncodedFrames:J
+    iget-wide v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->submittedEncodedFrames:J
 
-    :goto_0
-    return-wide v1
+    return-wide v0
 .end method
 
 .method private getWrittenFrames()J
@@ -1512,13 +1499,12 @@
 
     div-long/2addr v1, v3
 
-    goto :goto_0
+    return-wide v1
 
     :cond_0
-    iget-wide v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
+    iget-wide v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
 
-    :goto_0
-    return-wide v1
+    return-wide v0
 .end method
 
 .method private initializeAudioTrack()V
@@ -1668,12 +1654,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1686,12 +1671,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1712,12 +1696,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1855,7 +1838,7 @@
 
     if-eqz v2, :cond_5
 
-    return-void
+    goto :goto_3
 
     :cond_5
     add-int/lit8 v1, v1, -0x1
@@ -1863,6 +1846,7 @@
     goto :goto_0
 
     :cond_6
+    :goto_3
     return-void
 .end method
 
@@ -1891,7 +1875,7 @@
 .end method
 
 .method private resetSinkStateForFlush()V
-    .locals 12
+    .locals 11
 
     const-wide/16 v0, 0x0
 
@@ -1909,7 +1893,7 @@
 
     iput v2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->framesPerEncodedSample:I
 
-    new-instance v11, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    new-instance v3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getAudioProcessorPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
 
@@ -1925,11 +1909,9 @@
 
     const-wide/16 v6, 0x0
 
-    move-object v3, v11
-
     invoke-direct/range {v3 .. v10}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;-><init>(Lcom/google/android/exoplayer2/PlaybackParameters;ZJJLcom/google/android/exoplayer2/audio/DefaultAudioSink$1;)V
 
-    iput-object v11, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    iput-object v3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->startMediaTimeUs:J
 
@@ -1981,22 +1963,26 @@
 
     move-result v1
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_1
 
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;->skipSilence:Z
 
-    if-eq p2, v0, :cond_2
+    if-eq p2, v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    return-void
+
+    :cond_1
+    :goto_0
+    new-instance v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
     const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
 
     const/4 v8, 0x0
 
     const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
-
-    move-object v1, v0
 
     move-object v2, p1
 
@@ -2008,17 +1994,15 @@
 
     move-result p1
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
-    iput-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->afterDrainParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    iput-object v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->afterDrainParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
 
-    goto :goto_0
-
-    :cond_1
-    iput-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+    return-void
 
     :cond_2
-    :goto_0
+    iput-object v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->mediaPositionParameters:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$MediaPositionParameters;
+
     return-void
 .end method
 
@@ -2124,7 +2108,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget v0, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
@@ -2139,7 +2123,7 @@
 
     invoke-static {v0, p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->setVolumeInternalV21(Landroid/media/AudioTrack;F)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrack:Landroid/media/AudioTrack;
@@ -2148,7 +2132,6 @@
 
     invoke-static {v0, p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->setVolumeInternalV3(Landroid/media/AudioTrack;F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2268,12 +2251,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2292,12 +2274,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2310,13 +2291,13 @@
 
     const/4 v2, 0x0
 
-    if-lt v0, v1, :cond_9
+    if-lt v0, v1, :cond_a
 
     iget v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->offloadMode:I
 
     if-nez v0, :cond_0
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_0
     iget-object v0, p1, Lcom/google/android/exoplayer2/Format;->sampleMimeType:Ljava/lang/String;
@@ -2365,7 +2346,7 @@
 
     move-result p2
 
-    if-eqz p2, :cond_9
+    if-eqz p2, :cond_a
 
     const/4 v0, 0x1
 
@@ -2417,15 +2398,21 @@
     move p0, v2
 
     :goto_2
-    if-eqz p1, :cond_8
+    if-eqz p1, :cond_9
 
-    if-nez p0, :cond_9
+    if-nez p0, :cond_8
+
+    goto :goto_3
 
     :cond_8
-    move v2, v0
+    return v2
 
     :cond_9
     :goto_3
+    return v0
+
+    :cond_a
+    :goto_4
     return v2
 .end method
 
@@ -2443,7 +2430,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_6
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->outputBuffer:Ljava/nio/ByteBuffer;
@@ -2511,37 +2498,37 @@
     :goto_1
     invoke-virtual {p1}, Ljava/nio/Buffer;->remaining()I
 
-    move-result v0
+    move-result v9
 
-    sget v4, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
+    sget v0, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
 
-    if-ge v4, v1, :cond_7
+    if-ge v0, v1, :cond_8
 
     iget-object p2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackPositionTracker:Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;
 
-    iget-wide v4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenPcmBytes:J
+    iget-wide v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenPcmBytes:J
 
-    invoke-virtual {p2, v4, v5}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->getAvailableBufferSize(J)I
+    invoke-virtual {p2, v0, v1}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->getAvailableBufferSize(J)I
 
     move-result p2
 
     if-lez p2, :cond_6
 
-    invoke-static {v0, p2}, Ljava/lang/Math;->min(II)I
+    invoke-static {v9, p2}, Ljava/lang/Math;->min(II)I
 
     move-result p2
 
     iget-object p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrack:Landroid/media/AudioTrack;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->preV21OutputBuffer:[B
+    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->preV21OutputBuffer:[B
 
-    iget v4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->preV21OutputBufferOffset:I
+    iget v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->preV21OutputBufferOffset:I
 
-    invoke-virtual {p3, v1, v4, p2}, Landroid/media/AudioTrack;->write([BII)I
+    invoke-virtual {p3, v0, v1, p2}, Landroid/media/AudioTrack;->write([BII)I
 
     move-result p2
 
-    if-lez p2, :cond_a
+    if-lez p2, :cond_7
 
     iget p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->preV21OutputBufferOffset:I
 
@@ -2557,33 +2544,39 @@
 
     invoke-virtual {p1, p3}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_6
     move p2, v3
 
-    goto :goto_3
-
     :cond_7
-    iget-boolean v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->tunneling:Z
+    :goto_2
+    move-object v6, p0
 
-    if-eqz v1, :cond_9
+    move-object v8, p1
 
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
-
-    cmp-long v1, p2, v4
-
-    if-eqz v1, :cond_8
-
-    move v1, v2
-
-    goto :goto_2
+    goto :goto_4
 
     :cond_8
-    move v1, v3
+    iget-boolean v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->tunneling:Z
 
-    :goto_2
-    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    if-eqz v0, :cond_a
+
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    cmp-long v0, p2, v0
+
+    if-eqz v0, :cond_9
+
+    move v0, v2
+
+    goto :goto_3
+
+    :cond_9
+    move v0, v3
+
+    :goto_3
+    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
     iget-object v7, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrack:Landroid/media/AudioTrack;
 
@@ -2591,164 +2584,166 @@
 
     move-object v8, p1
 
-    move v9, v0
-
     move-wide v10, p2
 
     invoke-direct/range {v6 .. v11}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeNonBlockingWithAvSyncV21(Landroid/media/AudioTrack;Ljava/nio/ByteBuffer;IJ)I
 
     move-result p2
 
-    goto :goto_3
+    goto :goto_4
 
-    :cond_9
-    iget-object p2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrack:Landroid/media/AudioTrack;
+    :cond_a
+    move-object v6, p0
 
-    invoke-static {p2, p1, v0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeNonBlockingV21(Landroid/media/AudioTrack;Ljava/nio/ByteBuffer;I)I
+    move-object v8, p1
+
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrack:Landroid/media/AudioTrack;
+
+    invoke-static {p0, v8, v9}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeNonBlockingV21(Landroid/media/AudioTrack;Ljava/nio/ByteBuffer;I)I
 
     move-result p2
 
-    :cond_a
-    :goto_3
+    :goto_4
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v4
+    move-result-wide p0
 
-    iput-wide v4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->lastFeedElapsedRealtimeMs:J
+    iput-wide p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->lastFeedElapsedRealtimeMs:J
 
     if-gez p2, :cond_e
 
     invoke-static {p2}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isAudioTrackDeadObject(I)Z
 
-    move-result p1
+    move-result p0
 
-    if-eqz p1, :cond_b
+    if-eqz p0, :cond_b
 
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->maybeDisableOffload()V
+    invoke-direct {v6}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->maybeDisableOffload()V
 
     :cond_b
-    new-instance p3, Lcom/google/android/exoplayer2/audio/AudioSink$WriteException;
+    new-instance p1, Lcom/google/android/exoplayer2/audio/AudioSink$WriteException;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->configuration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
+    iget-object p3, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->configuration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
 
-    iget-object v0, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->inputFormat:Lcom/google/android/exoplayer2/Format;
+    iget-object p3, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->inputFormat:Lcom/google/android/exoplayer2/Format;
 
-    invoke-direct {p3, p2, v0, p1}, Lcom/google/android/exoplayer2/audio/AudioSink$WriteException;-><init>(ILcom/google/android/exoplayer2/Format;Z)V
+    invoke-direct {p1, p2, p3, p0}, Lcom/google/android/exoplayer2/audio/AudioSink$WriteException;-><init>(ILcom/google/android/exoplayer2/Format;Z)V
 
-    iget-object p1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->listener:Lcom/google/android/exoplayer2/audio/AudioSink$Listener;
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->listener:Lcom/google/android/exoplayer2/audio/AudioSink$Listener;
 
-    if-eqz p1, :cond_c
+    if-eqz p0, :cond_c
 
-    invoke-interface {p1, p3}, Lcom/google/android/exoplayer2/audio/AudioSink$Listener;->onAudioSinkError(Ljava/lang/Exception;)V
+    invoke-interface {p0, p1}, Lcom/google/android/exoplayer2/audio/AudioSink$Listener;->onAudioSinkError(Ljava/lang/Exception;)V
 
     :cond_c
-    iget-boolean p1, p3, Lcom/google/android/exoplayer2/audio/AudioSink$WriteException;->isRecoverable:Z
+    iget-boolean p0, p1, Lcom/google/android/exoplayer2/audio/AudioSink$WriteException;->isRecoverable:Z
 
-    if-nez p1, :cond_d
+    if-nez p0, :cond_d
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeExceptionPendingExceptionHolder:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeExceptionPendingExceptionHolder:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;
 
-    invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;->throwExceptionIfDeadlineIsReached(Ljava/lang/Exception;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;->throwExceptionIfDeadlineIsReached(Ljava/lang/Exception;)V
 
     return-void
 
     :cond_d
-    throw p3
+    throw p1
 
     :cond_e
-    iget-object p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeExceptionPendingExceptionHolder:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeExceptionPendingExceptionHolder:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;
 
-    invoke-virtual {p3}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;->clear()V
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;->clear()V
 
-    iget-object p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrack:Landroid/media/AudioTrack;
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrack:Landroid/media/AudioTrack;
 
-    invoke-static {p3}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isOffloadedPlayback(Landroid/media/AudioTrack;)Z
+    invoke-static {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isOffloadedPlayback(Landroid/media/AudioTrack;)Z
 
-    move-result p3
+    move-result p0
 
-    if-eqz p3, :cond_10
+    if-eqz p0, :cond_10
 
-    iget-wide v4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
+    iget-wide p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
 
-    const-wide/16 v6, 0x0
+    const-wide/16 v0, 0x0
 
-    cmp-long p3, v4, v6
+    cmp-long p0, p0, v0
 
-    if-lez p3, :cond_f
+    if-lez p0, :cond_f
 
-    iput-boolean v3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isWaitingForOffloadEndOfStreamHandled:Z
+    iput-boolean v3, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isWaitingForOffloadEndOfStreamHandled:Z
 
     :cond_f
-    iget-boolean p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->playing:Z
+    iget-boolean p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->playing:Z
 
-    if-eqz p3, :cond_10
+    if-eqz p0, :cond_10
 
-    iget-object p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->listener:Lcom/google/android/exoplayer2/audio/AudioSink$Listener;
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->listener:Lcom/google/android/exoplayer2/audio/AudioSink$Listener;
 
-    if-eqz p3, :cond_10
+    if-eqz p0, :cond_10
 
-    if-ge p2, v0, :cond_10
+    if-ge p2, v9, :cond_10
 
-    iget-boolean v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isWaitingForOffloadEndOfStreamHandled:Z
+    iget-boolean p1, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isWaitingForOffloadEndOfStreamHandled:Z
 
-    if-nez v1, :cond_10
+    if-nez p1, :cond_10
 
-    invoke-interface {p3}, Lcom/google/android/exoplayer2/audio/AudioSink$Listener;->onOffloadBufferFull()V
+    invoke-interface {p0}, Lcom/google/android/exoplayer2/audio/AudioSink$Listener;->onOffloadBufferFull()V
 
     :cond_10
-    iget-object p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->configuration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->configuration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
 
-    iget p3, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputMode:I
+    iget p0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;->outputMode:I
 
-    if-nez p3, :cond_11
+    if-nez p0, :cond_11
 
-    iget-wide v4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenPcmBytes:J
+    iget-wide v0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenPcmBytes:J
 
-    int-to-long v6, p2
+    int-to-long v4, p2
 
-    add-long/2addr v4, v6
+    add-long/2addr v0, v4
 
-    iput-wide v4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenPcmBytes:J
+    iput-wide v0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenPcmBytes:J
 
     :cond_11
-    if-ne p2, v0, :cond_14
+    if-ne p2, v9, :cond_14
 
-    if-eqz p3, :cond_13
+    if-eqz p0, :cond_13
 
-    iget-object p2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->inputBuffer:Ljava/nio/ByteBuffer;
+    iget-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->inputBuffer:Ljava/nio/ByteBuffer;
 
-    if-ne p1, p2, :cond_12
+    if-ne v8, p0, :cond_12
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_12
     move v2, v3
 
-    :goto_4
+    :goto_5
     invoke-static {v2}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    iget-wide p1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
+    iget-wide p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
 
-    iget p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->framesPerEncodedSample:I
+    iget p2, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->framesPerEncodedSample:I
 
-    int-to-long v0, p3
+    int-to-long p2, p2
 
-    iget p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->inputBufferAccessUnitCount:I
+    iget v0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->inputBufferAccessUnitCount:I
 
-    int-to-long v2, p3
+    int-to-long v0, v0
 
-    mul-long/2addr v0, v2
+    mul-long/2addr p2, v0
 
-    add-long/2addr v0, p1
+    add-long/2addr p2, p0
 
-    iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
+    iput-wide p2, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writtenEncodedFrames:J
 
     :cond_13
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    iput-object p1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->outputBuffer:Ljava/nio/ByteBuffer;
+    iput-object p0, v6, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->outputBuffer:Ljava/nio/ByteBuffer;
 
     :cond_14
+    :goto_6
     return-void
 .end method
 
@@ -2768,7 +2763,7 @@
 .end method
 
 .method private writeNonBlockingWithAvSyncV21(Landroid/media/AudioTrack;Ljava/nio/ByteBuffer;IJ)I
-    .locals 10
+    .locals 6
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x15
     .end annotation
@@ -2781,24 +2776,34 @@
 
     if-lt v0, v1, :cond_0
 
-    const/4 v7, 0x1
+    move-object p0, p1
 
-    mul-long v8, p4, v2
+    move-object p1, p2
 
-    move-object v4, p1
+    move p2, p3
 
-    move-object v5, p2
+    const/4 p3, 0x1
 
-    move v6, p3
+    mul-long/2addr p4, v2
 
-    invoke-virtual/range {v4 .. v9}, Landroid/media/AudioTrack;->write(Ljava/nio/ByteBuffer;IIJ)I
+    invoke-virtual/range {p0 .. p5}, Landroid/media/AudioTrack;->write(Ljava/nio/ByteBuffer;IIJ)I
 
     move-result p0
 
     return p0
 
     :cond_0
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    move v5, p3
+
+    move-object p3, p0
+
+    move-object p0, p1
+
+    move-object p1, p2
+
+    move p2, v5
+
+    iget-object v0, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     if-nez v0, :cond_1
 
@@ -2808,32 +2813,32 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    iput-object v0, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     sget-object v1, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
 
     invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    iget-object v0, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     const v1, 0x55550001
 
     invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
 
     :cond_1
-    iget v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
+    iget v0, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
 
     const/4 v1, 0x0
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    iget-object v0, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     const/4 v4, 0x4
 
-    invoke-virtual {v0, v4, p3}, Ljava/nio/ByteBuffer;->putInt(II)Ljava/nio/ByteBuffer;
+    invoke-virtual {v0, v4, p2}, Ljava/nio/ByteBuffer;->putInt(II)Ljava/nio/ByteBuffer;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    iget-object v0, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     const/16 v4, 0x8
 
@@ -2841,14 +2846,14 @@
 
     invoke-virtual {v0, v4, p4, p5}, Ljava/nio/ByteBuffer;->putLong(IJ)Ljava/nio/ByteBuffer;
 
-    iget-object p4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    iget-object p4, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     invoke-virtual {p4, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    iput p3, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
+    iput p2, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
 
     :cond_2
-    iget-object p4, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    iget-object p4, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     invoke-virtual {p4}, Ljava/nio/Buffer;->remaining()I
 
@@ -2856,17 +2861,17 @@
 
     if-lez p4, :cond_4
 
-    iget-object p5, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
+    iget-object p5, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->avSyncHeader:Ljava/nio/ByteBuffer;
 
     const/4 v0, 0x1
 
-    invoke-virtual {p1, p5, p4, v0}, Landroid/media/AudioTrack;->write(Ljava/nio/ByteBuffer;II)I
+    invoke-virtual {p0, p5, p4, v0}, Landroid/media/AudioTrack;->write(Ljava/nio/ByteBuffer;II)I
 
     move-result p5
 
     if-gez p5, :cond_3
 
-    iput v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
+    iput v1, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
 
     return p5
 
@@ -2876,30 +2881,30 @@
     return v1
 
     :cond_4
-    invoke-static {p1, p2, p3}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeNonBlockingV21(Landroid/media/AudioTrack;Ljava/nio/ByteBuffer;I)I
+    invoke-static {p0, p1, p2}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->writeNonBlockingV21(Landroid/media/AudioTrack;Ljava/nio/ByteBuffer;I)I
 
-    move-result p1
+    move-result p0
 
-    if-gez p1, :cond_5
+    if-gez p0, :cond_5
 
-    iput v1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
+    iput v1, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
 
-    return p1
+    return p0
 
     :cond_5
-    iget p2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
+    iget p1, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
 
-    sub-int/2addr p2, p1
+    sub-int/2addr p1, p0
 
-    iput p2, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
+    iput p1, p3, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->bytesUntilNextAvSync:I
 
-    return p1
+    return p0
 .end method
 
 
 # virtual methods
 .method public configure(Lcom/google/android/exoplayer2/Format;I[I)V
-    .locals 20
+    .locals 17
     .param p3    # [I
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -3068,203 +3073,171 @@
 
     move-result v5
 
-    move-object/from16 v16, v4
-
-    move v13, v6
-
-    move v15, v7
-
-    move v6, v1
-
-    move v4, v3
-
-    move v1, v8
-
-    goto :goto_4
-
-    :cond_5
-    new-array v1, v3, [Lcom/google/android/exoplayer2/audio/AudioProcessor;
-
-    iget v4, v2, Lcom/google/android/exoplayer2/Format;->sampleRate:I
-
-    iget-object v5, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioAttributes:Lcom/google/android/exoplayer2/audio/AudioAttributes;
-
-    invoke-direct {v0, v2, v5}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->useOffloadedPlayback(Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/audio/AudioAttributes;)Z
-
-    move-result v5
-
-    const/4 v6, -0x1
-
-    if-eqz v5, :cond_6
-
-    iget-object v5, v2, Lcom/google/android/exoplayer2/Format;->sampleMimeType:Ljava/lang/String;
-
-    invoke-static {v5}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/String;
-
-    iget-object v7, v2, Lcom/google/android/exoplayer2/Format;->codecs:Ljava/lang/String;
-
-    invoke-static {v5, v7}, Lcom/google/android/exoplayer2/util/MimeTypes;->getEncoding(Ljava/lang/String;Ljava/lang/String;)I
-
-    move-result v5
-
-    iget v7, v2, Lcom/google/android/exoplayer2/Format;->channelCount:I
-
-    invoke-static {v7}, Lcom/google/android/exoplayer2/util/Util;->getAudioTrackChannelConfig(I)I
-
-    move-result v7
-
-    const/4 v8, 0x1
-
-    move-object/from16 v16, v1
-
-    move v15, v4
+    move v12, v3
 
     move v13, v5
 
-    move v5, v6
-
-    move v1, v7
-
     :goto_3
-    move v4, v8
+    move v14, v7
 
-    goto :goto_4
+    move v7, v8
 
-    :cond_6
-    iget-object v5, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioCapabilities:Lcom/google/android/exoplayer2/audio/AudioCapabilities;
+    move v8, v6
 
-    invoke-virtual {v5, v2}, Lcom/google/android/exoplayer2/audio/AudioCapabilities;->getEncodingAndChannelConfigForPassthrough(Lcom/google/android/exoplayer2/Format;)Landroid/util/Pair;
+    goto :goto_5
 
-    move-result-object v5
+    :cond_5
+    new-array v4, v3, [Lcom/google/android/exoplayer2/audio/AudioProcessor;
 
-    if-eqz v5, :cond_c
+    iget v7, v2, Lcom/google/android/exoplayer2/Format;->sampleRate:I
 
-    iget-object v7, v5, Landroid/util/Pair;->first:Ljava/lang/Object;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioAttributes:Lcom/google/android/exoplayer2/audio/AudioAttributes;
 
-    check-cast v7, Ljava/lang/Integer;
+    invoke-direct {v0, v2, v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->useOffloadedPlayback(Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/audio/AudioAttributes;)Z
 
-    invoke-virtual {v7}, Ljava/lang/Integer;->intValue()I
+    move-result v1
 
-    move-result v7
+    const/4 v5, -0x1
 
-    iget-object v5, v5, Landroid/util/Pair;->second:Ljava/lang/Object;
+    if-eqz v1, :cond_6
 
-    check-cast v5, Ljava/lang/Integer;
+    iget-object v1, v2, Lcom/google/android/exoplayer2/Format;->sampleMimeType:Ljava/lang/String;
 
-    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result v5
+    move-result-object v1
 
-    const/4 v8, 0x2
+    check-cast v1, Ljava/lang/String;
 
-    move-object/from16 v16, v1
+    iget-object v6, v2, Lcom/google/android/exoplayer2/Format;->codecs:Ljava/lang/String;
 
-    move v15, v4
+    invoke-static {v1, v6}, Lcom/google/android/exoplayer2/util/MimeTypes;->getEncoding(Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result v6
+
+    iget v1, v2, Lcom/google/android/exoplayer2/Format;->channelCount:I
+
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Util;->getAudioTrackChannelConfig(I)I
+
+    move-result v8
+
+    const/4 v1, 0x1
+
+    :goto_4
+    move v12, v1
 
     move v1, v5
 
-    move v5, v6
-
-    move v13, v7
+    move v13, v1
 
     goto :goto_3
 
-    :goto_4
+    :cond_6
+    iget-object v1, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioCapabilities:Lcom/google/android/exoplayer2/audio/AudioCapabilities;
+
+    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/audio/AudioCapabilities;->getEncodingAndChannelConfigForPassthrough(Lcom/google/android/exoplayer2/Format;)Landroid/util/Pair;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_c
+
+    iget-object v6, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v6, Ljava/lang/Integer;
+
+    invoke-virtual {v6}, Ljava/lang/Integer;->intValue()I
+
+    move-result v6
+
+    iget-object v1, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/Integer;
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v8
+
+    const/4 v1, 0x2
+
+    goto :goto_4
+
+    :goto_5
     if-eqz p2, :cond_7
 
     move/from16 v9, p2
 
-    move/from16 v19, v13
+    goto :goto_8
+
+    :cond_7
+    iget-object v9, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackBufferSizeProvider:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$AudioTrackBufferSizeProvider;
+
+    invoke-static {v14, v7, v8}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getAudioTrackMinBufferSize(III)I
+
+    move-result v10
+
+    iget-boolean v5, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->enableAudioTrackPlaybackParams:Z
+
+    if-eqz v5, :cond_8
+
+    const-wide/high16 v5, 0x4020000000000000L    # 8.0
+
+    :goto_6
+    move-wide v15, v5
+
+    move v11, v8
 
     goto :goto_7
 
-    :cond_7
-    iget-object v7, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackBufferSizeProvider:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$AudioTrackBufferSizeProvider;
-
-    invoke-static {v15, v1, v13}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getAudioTrackMinBufferSize(III)I
-
-    move-result v8
-
-    iget-boolean v9, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->enableAudioTrackPlaybackParams:Z
-
-    if-eqz v9, :cond_8
-
-    const-wide/high16 v9, 0x4020000000000000L    # 8.0
-
-    :goto_5
-    move-wide/from16 v17, v9
+    :cond_8
+    const-wide/high16 v5, 0x3ff0000000000000L    # 1.0
 
     goto :goto_6
 
-    :cond_8
-    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
-
-    goto :goto_5
-
-    :goto_6
-    move v9, v13
-
-    move v10, v4
-
-    move v11, v5
-
-    move v12, v15
-
-    move/from16 v19, v13
-
-    move-wide/from16 v13, v17
-
-    invoke-interface/range {v7 .. v14}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$AudioTrackBufferSizeProvider;->getBufferSizeInBytes(IIIIID)I
-
-    move-result v7
-
-    move v9, v7
-
     :goto_7
-    const-string v7, ") for: "
+    invoke-interface/range {v9 .. v16}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$AudioTrackBufferSizeProvider;->getBufferSizeInBytes(IIIIID)I
 
-    if-eqz v19, :cond_b
+    move-result v5
 
-    if-eqz v1, :cond_a
+    move v8, v11
+
+    move v9, v5
+
+    :goto_8
+    const-string v5, ") for: "
+
+    if-eqz v8, :cond_b
+
+    if-eqz v7, :cond_a
 
     iput-boolean v3, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->offloadDisabledUntilNextConfiguration:Z
 
-    new-instance v11, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
+    move v3, v1
 
-    move v7, v1
+    new-instance v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
 
-    move-object v1, v11
+    move-object v10, v4
 
-    move-object/from16 v2, p1
+    move v4, v12
 
-    move v3, v6
+    move v5, v13
 
-    move v6, v15
-
-    move/from16 v8, v19
-
-    move-object/from16 v10, v16
+    move v6, v14
 
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;-><init>(Lcom/google/android/exoplayer2/Format;IIIIIII[Lcom/google/android/exoplayer2/audio/AudioProcessor;)V
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isAudioTrackInitialized()Z
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isAudioTrackInitialized()Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_9
+    if-eqz v2, :cond_9
 
-    iput-object v11, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->pendingConfiguration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
+    iput-object v1, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->pendingConfiguration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
 
-    goto :goto_8
+    return-void
 
     :cond_9
-    iput-object v11, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->configuration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
+    iput-object v1, v0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->configuration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
 
-    :goto_8
     return-void
 
     :cond_a
@@ -3276,9 +3249,9 @@
 
     invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -3299,9 +3272,9 @@
 
     invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -3748,14 +3721,13 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackPlaybackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getAudioProcessorPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -3818,7 +3790,7 @@
 
     if-eqz v5, :cond_7
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->drainToEndOfStream()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->drainToEndOfStream()Z
 
     move-result v5
 
@@ -3837,9 +3809,9 @@
 
     if-nez v5, :cond_4
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->playPendingData()V
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->playPendingData()V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->hasPendingData()Z
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->hasPendingData()Z
 
     move-result v5
 
@@ -3848,7 +3820,7 @@
     return v7
 
     :cond_3
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->flush()V
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->flush()V
 
     goto :goto_2
 
@@ -3905,14 +3877,14 @@
     invoke-direct {v1, v2, v3}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->applyAudioProcessorPlaybackParametersAndSkipSilence(J)V
 
     :cond_7
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isAudioTrackInitialized()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->isAudioTrackInitialized()Z
 
     move-result v5
 
     if-nez v5, :cond_9
 
     :try_start_0
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->initializeAudioTrack()V
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->initializeAudioTrack()V
     :try_end_0
     .catch Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3921,20 +3893,18 @@
     :catch_0
     move-exception v0
 
-    move-object v2, v0
+    iget-boolean v2, v0, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;->isRecoverable:Z
 
-    iget-boolean v0, v2, Lcom/google/android/exoplayer2/audio/AudioSink$InitializationException;->isRecoverable:Z
+    if-nez v2, :cond_8
 
-    if-nez v0, :cond_8
+    iget-object v1, v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->initializationExceptionPendingExceptionHolder:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->initializationExceptionPendingExceptionHolder:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;
-
-    invoke-virtual {v0, v2}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;->throwExceptionIfDeadlineIsReached(Ljava/lang/Exception;)V
+    invoke-virtual {v1, v0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink$PendingExceptionHolder;->throwExceptionIfDeadlineIsReached(Ljava/lang/Exception;)V
 
     return v7
 
     :cond_8
-    throw v2
+    throw v0
 
     :cond_9
     :goto_3
@@ -3979,12 +3949,12 @@
 
     if-eqz v5, :cond_b
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->play()V
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->play()V
 
     :cond_b
     iget-object v5, v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackPositionTracker:Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getWrittenFrames()J
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getWrittenFrames()J
 
     move-result-wide v11
 
@@ -4001,7 +3971,7 @@
 
     if-nez v5, :cond_16
 
-    invoke-virtual/range {p1 .. p1}, Ljava/nio/ByteBuffer;->order()Ljava/nio/ByteOrder;
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->order()Ljava/nio/ByteOrder;
 
     move-result-object v5
 
@@ -4019,7 +3989,7 @@
     :goto_4
     invoke-static {v5}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
-    invoke-virtual/range {p1 .. p1}, Ljava/nio/Buffer;->hasRemaining()Z
+    invoke-virtual {v0}, Ljava/nio/Buffer;->hasRemaining()Z
 
     move-result v5
 
@@ -4055,7 +4025,7 @@
 
     if-eqz v5, :cond_11
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->drainToEndOfStream()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->drainToEndOfStream()Z
 
     move-result v5
 
@@ -4073,7 +4043,7 @@
 
     iget-object v5, v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->configuration:Lcom/google/android/exoplayer2/audio/DefaultAudioSink$Configuration;
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getSubmittedFrames()J
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getSubmittedFrames()J
 
     move-result-wide v13
 
@@ -4122,7 +4092,7 @@
 
     if-eqz v5, :cond_14
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->drainToEndOfStream()Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->drainToEndOfStream()Z
 
     move-result v5
 
@@ -4162,7 +4132,7 @@
 
     iget-wide v9, v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->submittedPcmBytes:J
 
-    invoke-virtual/range {p1 .. p1}, Ljava/nio/Buffer;->remaining()I
+    invoke-virtual {v0}, Ljava/nio/Buffer;->remaining()I
 
     move-result v5
 
@@ -4214,7 +4184,7 @@
     :cond_17
     iget-object v0, v1, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioTrackPositionTracker:Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getWrittenFrames()J
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getWrittenFrames()J
 
     move-result-wide v2
 
@@ -4230,7 +4200,7 @@
 
     invoke-static {v0, v2}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->flush()V
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->flush()V
 
     return v6
 
@@ -4271,12 +4241,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -4304,13 +4273,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -4463,7 +4431,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput-object p1, p0, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->audioAttributes:Lcom/google/android/exoplayer2/audio/AudioAttributes;
@@ -4472,6 +4440,7 @@
 
     if-eqz p1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -4593,7 +4562,7 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->setAudioTrackPlaybackParametersV23(Lcom/google/android/exoplayer2/PlaybackParameters;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->getSkipSilenceEnabled()Z
@@ -4602,7 +4571,6 @@
 
     invoke-direct {p0, v0, p1}, Lcom/google/android/exoplayer2/audio/DefaultAudioSink;->setAudioProcessorPlaybackParametersAndSkipSilence(Lcom/google/android/exoplayer2/PlaybackParameters;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4658,11 +4626,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

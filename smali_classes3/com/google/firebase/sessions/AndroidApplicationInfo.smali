@@ -137,7 +137,7 @@
 .end method
 
 .method public static synthetic copy$default(Lcom/google/firebase/sessions/AndroidApplicationInfo;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/sessions/ProcessDetails;Ljava/util/List;ILjava/lang/Object;)Lcom/google/firebase/sessions/AndroidApplicationInfo;
-    .locals 4
+    .locals 0
 
     and-int/lit8 p8, p7, 0x1
 
@@ -153,57 +153,47 @@
     iget-object p2, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->versionName:Ljava/lang/String;
 
     :cond_1
-    move-object p8, p2
+    and-int/lit8 p8, p7, 0x4
 
-    and-int/lit8 p2, p7, 0x4
-
-    if-eqz p2, :cond_2
+    if-eqz p8, :cond_2
 
     iget-object p3, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->appBuildVersion:Ljava/lang/String;
 
     :cond_2
-    move-object v0, p3
+    and-int/lit8 p8, p7, 0x8
 
-    and-int/lit8 p2, p7, 0x8
-
-    if-eqz p2, :cond_3
+    if-eqz p8, :cond_3
 
     iget-object p4, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->deviceManufacturer:Ljava/lang/String;
 
     :cond_3
-    move-object v1, p4
+    and-int/lit8 p8, p7, 0x10
 
-    and-int/lit8 p2, p7, 0x10
-
-    if-eqz p2, :cond_4
+    if-eqz p8, :cond_4
 
     iget-object p5, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->currentProcessDetails:Lcom/google/firebase/sessions/ProcessDetails;
 
     :cond_4
-    move-object v2, p5
+    and-int/lit8 p7, p7, 0x20
 
-    and-int/lit8 p2, p7, 0x20
-
-    if-eqz p2, :cond_5
+    if-eqz p7, :cond_5
 
     iget-object p6, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->appProcessDetails:Ljava/util/List;
 
     :cond_5
-    move-object v3, p6
+    move-object p7, p5
 
-    move-object p2, p0
+    move-object p8, p6
+
+    move-object p5, p3
+
+    move-object p6, p4
 
     move-object p3, p1
 
-    move-object p4, p8
+    move-object p4, p2
 
-    move-object p5, v0
-
-    move-object p6, v1
-
-    move-object p7, v2
-
-    move-object p8, v3
+    move-object p2, p0
 
     invoke-virtual/range {p2 .. p8}, Lcom/google/firebase/sessions/AndroidApplicationInfo;->copy(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/sessions/ProcessDetails;Ljava/util/List;)Lcom/google/firebase/sessions/AndroidApplicationInfo;
 
@@ -311,9 +301,7 @@
 
     invoke-static {p6, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/firebase/sessions/AndroidApplicationInfo;
 
     move-object v1, p1
 
@@ -329,7 +317,7 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/firebase/sessions/AndroidApplicationInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/sessions/ProcessDetails;Ljava/util/List;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -505,19 +493,19 @@
 
     iget-object v2, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->versionName:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->appBuildVersion:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/google/firebase/sessions/AndroidApplicationInfo;->deviceManufacturer:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 

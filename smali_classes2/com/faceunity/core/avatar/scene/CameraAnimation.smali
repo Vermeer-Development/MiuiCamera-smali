@@ -24,7 +24,7 @@
         "newBundle",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "doCameraAnimationReplace",
         "(Lcom/faceunity/core/entity/FUAnimationBundleData;Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V",
         "data",

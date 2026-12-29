@@ -61,7 +61,7 @@
 
     iput p0, p1, Lcom/google/gson/stream/JsonReader;->peeked:I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/16 v0, 0xc
@@ -72,7 +72,7 @@
 
     iput p0, p1, Lcom/google/gson/stream/JsonReader;->peeked:I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const/16 v0, 0xe
@@ -83,7 +83,6 @@
 
     iput p0, p1, Lcom/google/gson/stream/JsonReader;->peeked:I
 
-    :goto_0
     return-void
 
     :cond_4

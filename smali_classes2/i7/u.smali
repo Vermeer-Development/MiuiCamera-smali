@@ -1,152 +1,256 @@
 .class public final Li7/u;
-.super Ljava/lang/Object;
+.super Li7/w;
 .source "SourceFile"
 
 
+# static fields
+.field public static final b:Li7/u;
+
+
 # instance fields
-.field public final a:LI6/K;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "LI6/K<",
-            "*>;"
-        }
-    .end annotation
-.end field
-
-.field public b:Ljava/lang/Object;
-
-.field public c:Z
+.field public final a:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(LI6/K;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "LI6/K<",
-            "*>;)V"
-        }
-    .end annotation
+.method static constructor <clinit>()V
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Li7/u;
 
-    const/4 v0, 0x0
+    const-string v1, ""
 
-    iput-boolean v0, p0, Li7/u;->c:Z
+    invoke-direct {v0, v1}, Li7/u;-><init>(Ljava/lang/String;)V
 
-    iput-object p1, p0, Li7/u;->a:LI6/K;
+    sput-object v0, Li7/u;->b:Li7/u;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Li7/b;-><init>()V
+
+    iput-object p1, p0, Li7/u;->a:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(LJ6/f;LT6/C;Li7/j;)V
-    .locals 1
+.method public final B()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final C(LL6/a;)[B
+    .locals 3
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    const/4 v0, 0x1
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
 
-    iput-boolean v0, p0, Li7/u;->c:Z
-
-    invoke-virtual {p1}, LJ6/f;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    iget-object p0, p0, Li7/u;->b:Ljava/lang/Object;
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
-    invoke-virtual {p1, p0}, LJ6/f;->D(Ljava/lang/Object;)V
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
 
-    return-void
+    move-result v0
 
-    :cond_1
-    iget-object v0, p3, Li7/j;->b:LM6/j;
+    shr-int/lit8 v0, v0, 0x2
 
-    if-eqz v0, :cond_2
+    mul-int/lit8 v0, v0, 0x3
 
-    invoke-virtual {p1, v0}, LJ6/f;->r(LJ6/o;)V
+    add-int/lit8 v0, v0, 0x4
 
-    iget-object p3, p3, Li7/j;->d:LT6/n;
+    new-instance v1, LU6/c;
 
-    iget-object p0, p0, Li7/u;->b:Ljava/lang/Object;
+    const/high16 v2, 0x10000
 
-    invoke-virtual {p3, p0, p1, p2}, LT6/n;->f(Ljava/lang/Object;LJ6/f;LT6/C;)V
+    invoke-static {v2, v0}, Ljava/lang/Math;->min(II)I
 
-    :cond_2
-    return-void
+    move-result v0
+
+    const/16 v2, 0x10
+
+    invoke-static {v2, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    invoke-direct {v1, v0}, LU6/c;-><init>(I)V
+
+    :try_start_0
+    invoke-virtual {p1, p0, v1}, LL6/a;->b(Ljava/lang/String;LU6/c;)V
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+
+    invoke-virtual {v1}, LU6/c;->f()[B
+
+    move-result-object p0
+
+    return-object p0
+
+    :catch_0
+    move-exception p1
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "Cannot access contents of TextNode as binary due to broken Base64 encoding: "
+
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v0, Lb7/c;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1, p1, p0}, Lb7/c;-><init>(LL6/i;Ljava/lang/String;Ljava/lang/Object;)V
+
+    throw v0
 .end method
 
-.method public final b(LJ6/f;LT6/C;Li7/j;)Z
-    .locals 1
+.method public final b(LL6/f;LV6/C;)V
+    .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    iget-object v0, p0, Li7/u;->b:Ljava/lang/Object;
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
 
-    if-eqz v0, :cond_2
+    if-nez p0, :cond_0
 
-    iget-boolean v0, p0, Li7/u;->c:Z
+    invoke-virtual {p1}, LL6/f;->p()V
 
-    if-nez v0, :cond_0
-
-    iget-boolean v0, p3, Li7/j;->e:Z
-
-    if-eqz v0, :cond_2
+    return-void
 
     :cond_0
-    invoke-virtual {p1}, LJ6/f;->c()Z
+    invoke-virtual {p1, p0}, LL6/f;->L(Ljava/lang/String;)V
 
-    move-result v0
+    return-void
+.end method
 
-    if-nez v0, :cond_1
+.method public final c()LL6/l;
+    .locals 0
 
-    iget-object p3, p3, Li7/j;->d:LT6/n;
+    sget-object p0, LL6/l;->p:LL6/l;
 
-    iget-object p0, p0, Li7/u;->b:Ljava/lang/Object;
+    return-object p0
+.end method
 
-    invoke-virtual {p3, p0, p1, p2}, LT6/n;->f(Ljava/lang/Object;LJ6/f;LT6/C;)V
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-ne p1, p0, :cond_0
 
     const/4 p0, 0x1
 
     return p0
 
+    :cond_0
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_1
+
+    return v0
+
     :cond_1
-    iget-object p0, p0, Li7/u;->b:Ljava/lang/Object;
+    instance-of v1, p1, Li7/u;
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    if-eqz v1, :cond_2
 
-    new-instance p0, LJ6/e;
+    check-cast p1, Li7/u;
 
-    const-string p2, "No native support for writing Object Ids"
+    iget-object p1, p1, Li7/u;->a:Ljava/lang/String;
 
-    invoke-direct {p0, p2, p1}, LJ6/e;-><init>(Ljava/lang/String;LJ6/f;)V
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
 
-    throw p0
+    invoke-virtual {p1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    :cond_2
-    const/4 p0, 0x0
+    move-result p0
 
     return p0
+
+    :cond_2
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
+
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final i()I
+    .locals 0
+
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
+
+    invoke-static {p0}, LO6/g;->a(Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final k()J
+    .locals 2
+
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
+
+    invoke-static {p0}, LO6/g;->b(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final l()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Li7/u;->a:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final n()[B
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    sget-object v0, LL6/b;->a:LL6/a;
+
+    invoke-virtual {p0, v0}, Li7/u;->C(LL6/a;)[B
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final u()Li7/m;
+    .locals 0
+
+    sget-object p0, Li7/m;->i:Li7/m;
+
+    return-object p0
 .end method

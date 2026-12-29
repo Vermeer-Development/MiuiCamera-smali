@@ -15,9 +15,9 @@
 
 
 # static fields
-.field public static final common_google_play_services_unknown_issue:I = 0x7f1404e6
+.field public static final common_google_play_services_unknown_issue:I = 0x7f14052d
 
-.field public static final status_bar_notification_info_overflow:I = 0x7f141013
+.field public static final status_bar_notification_info_overflow:I = 0x7f14119a
 
 
 # direct methods

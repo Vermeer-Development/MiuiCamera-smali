@@ -125,7 +125,7 @@
 
     iput-wide p1, p0, Lcom/xiaomi/mediacodec/MoviePlayer$SpeedControlCallback;->mPrevPresentUsec:J
 
-    goto/16 :goto_4
+    return-void
 
     :cond_0
     iget-boolean v0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$SpeedControlCallback;->mLoopReset:Z
@@ -281,7 +281,6 @@
 
     iput-wide p1, p0, Lcom/xiaomi/mediacodec/MoviePlayer$SpeedControlCallback;->mPrevPresentUsec:J
 
-    :goto_4
     return-void
 .end method
 

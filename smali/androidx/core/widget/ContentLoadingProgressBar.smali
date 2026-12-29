@@ -70,20 +70,20 @@
     iput-boolean v0, p0, Landroidx/core/widget/ContentLoadingProgressBar;->mDismissed:Z
 
     .line 7
-    new-instance p1, LA/h0;
+    new-instance p1, LC/e0;
 
-    const/16 p2, 0xa
+    const/16 p2, 0xc
 
-    invoke-direct {p1, p0, p2}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/core/widget/ContentLoadingProgressBar;->mDelayedHide:Ljava/lang/Runnable;
 
     .line 8
-    new-instance p1, LA/S1;
+    new-instance p1, LC/r1;
 
-    const/16 p2, 0xd
+    const/16 p2, 0x9
 
-    invoke-direct {p1, p0, p2}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/core/widget/ContentLoadingProgressBar;->mDelayedShow:Ljava/lang/Runnable;
 
@@ -151,7 +151,7 @@
 
     cmp-long v7, v1, v5
 
-    if-gez v7, :cond_1
+    if-gez v7, :cond_2
 
     const-wide/16 v7, -0x1
 
@@ -164,7 +164,7 @@
     :cond_0
     iget-boolean v3, p0, Landroidx/core/widget/ContentLoadingProgressBar;->mPostedHide:Z
 
-    if-nez v3, :cond_2
+    if-nez v3, :cond_1
 
     iget-object v3, p0, Landroidx/core/widget/ContentLoadingProgressBar;->mDelayedHide:Ljava/lang/Runnable;
 
@@ -174,16 +174,15 @@
 
     iput-boolean v0, p0, Landroidx/core/widget/ContentLoadingProgressBar;->mPostedHide:Z
 
-    goto :goto_1
-
     :cond_1
+    return-void
+
+    :cond_2
     :goto_0
     const/16 v0, 0x8
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -284,11 +283,11 @@
 .method public hide()V
     .locals 2
 
-    new-instance v0, LA/b4;
+    new-instance v0, LC/s1;
 
-    const/16 v1, 0xa
+    const/4 v1, 0x7
 
-    invoke-direct {v0, p0, v1}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -318,11 +317,11 @@
 .method public show()V
     .locals 2
 
-    new-instance v0, LA3/L0;
+    new-instance v0, LC3/u2;
 
-    const/16 v1, 0x9
+    const/4 v1, 0x6
 
-    invoke-direct {v0, p0, v1}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 

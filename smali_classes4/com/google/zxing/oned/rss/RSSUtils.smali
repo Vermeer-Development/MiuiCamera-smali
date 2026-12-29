@@ -61,7 +61,7 @@
 .end method
 
 .method public static getRSSvalue([IIZ)I
-    .locals 17
+    .locals 18
 
     move-object/from16 v0, p0
 
@@ -157,11 +157,13 @@
 
     sub-int v16, v12, v3
 
-    add-int/lit8 v0, v16, -0x1
+    move/from16 v17, v9
 
-    add-int/lit8 v9, v14, -0x3
+    add-int/lit8 v9, v16, -0x1
 
-    invoke-static {v0, v9}, Lcom/google/zxing/oned/rss/RSSUtils;->combins(II)I
+    add-int/lit8 v0, v14, -0x3
+
+    invoke-static {v9, v0}, Lcom/google/zxing/oned/rss/RSSUtils;->combins(II)I
 
     move-result v0
 
@@ -171,11 +173,13 @@
 
     move-object/from16 v0, p0
 
-    const/4 v9, 0x1
+    move/from16 v9, v17
 
     goto :goto_3
 
     :cond_2
+    move/from16 v17, v9
+
     sub-int v0, v8, v4
 
     mul-int/2addr v0, v15
@@ -185,6 +189,8 @@
     goto :goto_4
 
     :cond_3
+    move/from16 v17, v9
+
     if-le v12, v1, :cond_4
 
     add-int/lit8 v13, v13, -0x1
@@ -199,9 +205,9 @@
 
     and-int/2addr v7, v0
 
-    const/4 v9, 0x1
-
     move-object/from16 v0, p0
+
+    move/from16 v9, v17
 
     goto :goto_2
 

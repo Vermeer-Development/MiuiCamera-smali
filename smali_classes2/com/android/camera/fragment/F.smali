@@ -1,44 +1,94 @@
-.class public final synthetic Lcom/android/camera/fragment/F;
-.super Ljava/lang/Object;
+.class public final Lcom/android/camera/fragment/F;
+.super Landroid/animation/AnimatorListenerAdapter;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/animation/Interpolator;
+
+# instance fields
+.field public final synthetic a:Lcom/android/camera/fragment/FragmentPanorama;
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/camera/fragment/FragmentPanorama;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/camera/fragment/F;->a:Lcom/android/camera/fragment/FragmentPanorama;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 2
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 4
 
-    const/high16 p0, 0x3f800000    # 1.0f
+    iget-object p0, p0, Lcom/android/camera/fragment/F;->a:Lcom/android/camera/fragment/FragmentPanorama;
 
-    cmpl-float v0, p1, p0
+    iget-object p1, p0, Lcom/android/camera/fragment/FragmentPanorama;->r:Lcom/android/camera/ui/GLTextureView;
 
-    if-nez v0, :cond_0
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/widget/RelativeLayout$LayoutParams;
+
+    iget v0, p0, Lcom/android/camera/fragment/FragmentPanorama;->d:I
+
+    const/4 v1, 0x4
+
+    const/16 v2, 0xb
+
+    const/16 v3, 0x9
+
+    if-ne v0, v1, :cond_0
+
+    invoke-virtual {p1, v3}, Landroid/widget/RelativeLayout$LayoutParams;->removeRule(I)V
+
+    invoke-virtual {p1, v2}, Landroid/widget/RelativeLayout$LayoutParams;->addRule(I)V
 
     goto :goto_0
 
     :cond_0
-    const/high16 p0, -0x3ee00000    # -10.0f
+    const/4 v1, 0x3
 
-    mul-float/2addr p1, p0
+    if-ne v0, v1, :cond_1
 
-    float-to-double p0, p1
+    invoke-virtual {p1, v2}, Landroid/widget/RelativeLayout$LayoutParams;->removeRule(I)V
 
-    const-wide/high16 v0, 0x4000000000000000L    # 2.0
+    invoke-virtual {p1, v3}, Landroid/widget/RelativeLayout$LayoutParams;->addRule(I)V
 
-    invoke-static {v0, v1, p0, p1}, Ljava/lang/Math;->pow(DD)D
+    goto :goto_0
 
-    move-result-wide p0
+    :cond_1
+    const/4 v1, 0x5
 
-    neg-double p0, p0
+    const/16 v2, 0xc
 
-    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
+    const/16 v3, 0xa
 
-    add-double/2addr p0, v0
+    if-ne v0, v1, :cond_2
 
-    double-to-float p0, p0
+    invoke-virtual {p1, v3}, Landroid/widget/RelativeLayout$LayoutParams;->removeRule(I)V
 
+    invoke-virtual {p1, v2}, Landroid/widget/RelativeLayout$LayoutParams;->addRule(I)V
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v1, 0x6
+
+    if-ne v0, v1, :cond_3
+
+    invoke-virtual {p1, v2}, Landroid/widget/RelativeLayout$LayoutParams;->removeRule(I)V
+
+    invoke-virtual {p1, v3}, Landroid/widget/RelativeLayout$LayoutParams;->addRule(I)V
+
+    :cond_3
     :goto_0
-    return p0
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanorama;->r:Lcom/android/camera/ui/GLTextureView;
+
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    return-void
 .end method

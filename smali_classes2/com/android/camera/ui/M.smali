@@ -28,12 +28,12 @@
     return p0
 .end method
 
-.method public initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+.method public initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ls5/d;",
+            "Lu5/d;",
             "Ljava/util/List<",
             "Ljava/lang/String;",
             ">;",

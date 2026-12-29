@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/google/common/net/InetAddresses;
 .end annotation
@@ -30,14 +27,6 @@
 # direct methods
 .method public constructor <init>(Ljava/net/Inet4Address;Ljava/net/Inet4Address;II)V
     .locals 5
-    .param p1    # Ljava/net/Inet4Address;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p2    # Ljava/net/Inet4Address;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

@@ -37,7 +37,7 @@
     d2 = {
         "Landroidx/room/ForeignKey;",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "entity",
         "",
         "",
@@ -49,7 +49,7 @@
         "",
         "deferred",
         "<init>",
-        "(LGf/d;Lkotlin/Array;Lkotlin/Array;IIZ)V",
+        "(LJf/d;Lkotlin/Array;Lkotlin/Array;IIZ)V",
         "()Ljava/lang/Class;",
         "()[Ljava/lang/String;",
         "()I",

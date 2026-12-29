@@ -60,9 +60,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     .line 2
     iget-object v0, p0, Lcom/google/common/collect/RegularContiguousSet$1;->last:Ljava/lang/Comparable;
 
@@ -74,7 +71,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/RegularContiguousSet$1;->this$0:Lcom/google/common/collect/RegularContiguousSet;
@@ -85,14 +82,11 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public bridge synthetic computeNext(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     check-cast p1, Ljava/lang/Comparable;

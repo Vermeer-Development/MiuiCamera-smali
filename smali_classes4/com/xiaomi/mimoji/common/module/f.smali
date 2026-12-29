@@ -3,22 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;
+.field public final synthetic b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;I)V
+.method public synthetic constructor <init>(Ljava/lang/String;I)V
     .locals 0
 
     iput p2, p0, Lcom/xiaomi/mimoji/common/module/f;->a:I
 
-    iput-object p1, p0, Lcom/xiaomi/mimoji/common/module/f;->b:Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;
+    iput-object p1, p0, Lcom/xiaomi/mimoji/common/module/f;->b:Ljava/lang/String;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,25 +27,33 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 1
+.method public final run()V
+    .locals 3
 
     iget v0, p0, Lcom/xiaomi/mimoji/common/module/f;->a:I
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/f;->b:Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;
-
     packed-switch v0, :pswitch_data_0
 
-    check-cast p1, LS3/e;
+    invoke-static {}, Lgd/h;->impl()Ljava/util/Optional;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->q8(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;LS3/e;)V
+    move-result-object v0
+
+    new-instance v1, LC3/M0;
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/f;->b:Ljava/lang/String;
+
+    const/4 v2, 0x5
+
+    invoke-direct {v1, p0, v2}, LC3/M0;-><init>(Ljava/lang/String;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, Landroidx/fragment/app/FragmentActivity;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/f;->b:Ljava/lang/String;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->V8(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->Na(Ljava/lang/String;)V
 
     return-void
 

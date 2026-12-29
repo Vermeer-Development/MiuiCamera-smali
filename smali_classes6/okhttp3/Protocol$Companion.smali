@@ -82,7 +82,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lokhttp3/Protocol;->HTTP_1_1:Lokhttp3/Protocol;
@@ -97,7 +97,7 @@
 
     if-eqz v0, :cond_1
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     sget-object p0, Lokhttp3/Protocol;->H2_PRIOR_KNOWLEDGE:Lokhttp3/Protocol;
@@ -112,7 +112,7 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     sget-object p0, Lokhttp3/Protocol;->HTTP_2:Lokhttp3/Protocol;
@@ -127,7 +127,7 @@
 
     if-eqz v0, :cond_3
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     sget-object p0, Lokhttp3/Protocol;->SPDY_3:Lokhttp3/Protocol;
@@ -142,7 +142,7 @@
 
     if-eqz v0, :cond_4
 
-    goto :goto_0
+    return-object p0
 
     :cond_4
     sget-object p0, Lokhttp3/Protocol;->QUIC:Lokhttp3/Protocol;
@@ -157,7 +157,6 @@
 
     if-eqz v0, :cond_5
 
-    :goto_0
     return-object p0
 
     :cond_5

@@ -2,910 +2,5276 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/io/Serializable;
+.implements Ljava/lang/Cloneable;
+.implements Ljava/lang/Comparable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/io/Serializable;",
+        "Ljava/lang/Cloneable;",
+        "Ljava/lang/Comparable<",
+        "LEi/a;",
+        ">;"
+    }
+.end annotation
+
 
 # static fields
-.field public static final actionBarDivider:I = 0x7f040012
+.field public static final e:[B
 
-.field public static final actionBarItemBackground:I = 0x7f04001c
+.field public static final f:[I
 
-.field public static final actionBarPopupTheme:I = 0x7f040026
+.field public static final g:[Ljava/lang/String;
 
-.field public static final actionBarSize:I = 0x7f040033
+.field public static final h:[I
 
-.field public static final actionBarSplitStyle:I = 0x7f040036
+.field public static final i:[I
 
-.field public static final actionBarStyle:I = 0x7f04003c
+.field public static final j:[I
 
-.field public static final actionBarTabBarStyle:I = 0x7f040041
+.field public static final k:[I
 
-.field public static final actionBarTabStyle:I = 0x7f040044
+.field public static final l:[B
 
-.field public static final actionBarTabTextStyle:I = 0x7f040048
+.field public static final m:[B
 
-.field public static final actionBarTheme:I = 0x7f040049
 
-.field public static final actionBarWidgetTheme:I = 0x7f040051
+# instance fields
+.field public a:J
 
-.field public static final actionButtonStyle:I = 0x7f040052
+.field public b:Ljava/util/TimeZone;
 
-.field public static final actionDropDownStyle:I = 0x7f040053
+.field public c:[I
 
-.field public static final actionIconDisabledAlpha:I = 0x7f040055
+.field public final transient d:I
 
-.field public static final actionIconHeight:I = 0x7f040056
 
-.field public static final actionIconNormalAlpha:I = 0x7f040057
+# direct methods
+.method static constructor <clinit>()V
+    .locals 26
 
-.field public static final actionIconPressedAlpha:I = 0x7f040058
+    const/16 v0, 0xc
 
-.field public static final actionIconWidth:I = 0x7f040059
+    new-array v0, v0, [B
 
-.field public static final actionLayout:I = 0x7f04005a
+    fill-array-data v0, :array_0
 
-.field public static final actionMenuTextAppearance:I = 0x7f04005c
+    sput-object v0, LEi/a;->e:[B
 
-.field public static final actionMenuTextColor:I = 0x7f04005d
+    const/16 v0, 0xd
 
-.field public static final actionModeBackground:I = 0x7f04005f
+    new-array v0, v0, [I
 
-.field public static final actionModeCloseButtonStyle:I = 0x7f040062
+    fill-array-data v0, :array_1
 
-.field public static final actionModeCloseContentDescription:I = 0x7f040063
+    sput-object v0, LEi/a;->f:[I
 
-.field public static final actionModeCloseDrawable:I = 0x7f040064
+    const-string v24, "ZONE_OFFSET"
 
-.field public static final actionModeCopyDrawable:I = 0x7f040066
+    const-string v25, "DST_OFFSET"
 
-.field public static final actionModeCutDrawable:I = 0x7f040067
+    const-string v1, "ERA"
 
-.field public static final actionModeFindDrawable:I = 0x7f040068
+    const-string v2, "YEAR"
 
-.field public static final actionModePasteDrawable:I = 0x7f04006a
+    const-string v3, "CHINESE_YEAR"
 
-.field public static final actionModePopupWindowStyle:I = 0x7f04006b
+    const-string v4, "CHINESE_YEAR_SYMBOL_ANIMAL"
 
-.field public static final actionModeSelectAllDrawable:I = 0x7f04006c
+    const-string v5, "CHINESE_ERA_YEAR"
 
-.field public static final actionModeShareDrawable:I = 0x7f04006e
+    const-string v6, "MONTH"
 
-.field public static final actionModeSplitBackground:I = 0x7f04006f
+    const-string v7, "CHINESE_MONTH"
 
-.field public static final actionModeStyle:I = 0x7f040070
+    const-string v8, "CHINESE_ERA_MONTH"
 
-.field public static final actionModeTheme:I = 0x7f040071
+    const-string v9, "CHINESE_MONTH_IS_LEAP"
 
-.field public static final actionModeWebSearchDrawable:I = 0x7f040073
+    const-string v10, "DAY_OF_MONTH"
 
-.field public static final actionOverflowButtonStyle:I = 0x7f040074
+    const-string v11, "DAY_OF_CHINESE_MONTH"
 
-.field public static final actionOverflowMenuStyle:I = 0x7f040075
+    const-string v12, "CHINESE_ERA_DAY"
 
-.field public static final actionProviderClass:I = 0x7f040076
+    const-string v13, "DAY_OF_YEAR"
 
-.field public static final actionViewClass:I = 0x7f040080
+    const-string v14, "DAY_OF_CHINESE_YEAR"
 
-.field public static final activatedAlpha:I = 0x7f040083
+    const-string v15, "DAY_OF_WEEK"
 
-.field public static final activatedColor:I = 0x7f040084
+    const-string v16, "SOLAR_TERM"
 
-.field public static final activityChooserViewStyle:I = 0x7f040087
+    const-string v17, "DETAIL_AM_PM"
 
-.field public static final alertDialogButtonGroupStyle:I = 0x7f04008e
+    const-string v18, "AM_PM"
 
-.field public static final alertDialogCenterButtons:I = 0x7f04008f
+    const-string v19, "HOUR"
 
-.field public static final alertDialogStyle:I = 0x7f040090
+    const-string v20, "CHINESE_ERA_HOUR"
 
-.field public static final alertDialogTheme:I = 0x7f040091
+    const-string v21, "MINUTE"
 
-.field public static final allowStacking:I = 0x7f040097
+    const-string v22, "SECOND"
 
-.field public static final alpha:I = 0x7f040098
+    const-string v23, "MILLISECOND"
 
-.field public static final alphabeticModifiers:I = 0x7f040099
+    filled-new-array/range {v1 .. v25}, [Ljava/lang/String;
 
-.field public static final arrowBackgroundColor:I = 0x7f0400a9
+    move-result-object v0
 
-.field public static final arrowHeadLength:I = 0x7f0400ab
+    sput-object v0, LEi/a;->g:[Ljava/lang/String;
 
-.field public static final arrowPopupViewStyle:I = 0x7f0400ac
+    const/16 v0, 0x3a
 
-.field public static final arrowShaftLength:I = 0x7f0400af
+    new-array v0, v0, [I
 
-.field public static final autoCompleteTextViewStyle:I = 0x7f0400b3
+    fill-array-data v0, :array_2
 
-.field public static final autoSizeMaxTextSize:I = 0x7f0400b5
+    sput-object v0, LEi/a;->h:[I
 
-.field public static final autoSizeMinTextSize:I = 0x7f0400b6
+    const/16 v0, 0xca
 
-.field public static final autoSizePresetSizes:I = 0x7f0400b7
+    new-array v0, v0, [I
 
-.field public static final autoSizeStepGranularity:I = 0x7f0400b8
+    fill-array-data v0, :array_3
 
-.field public static final autoSizeTextType:I = 0x7f0400b9
+    sput-object v0, LEi/a;->i:[I
 
-.field public static final background:I = 0x7f0400bf
+    const/16 v0, 0xc9
 
-.field public static final backgroundLeft:I = 0x7f0400c5
+    new-array v0, v0, [I
 
-.field public static final backgroundPrimaryColor:I = 0x7f0400c7
+    fill-array-data v0, :array_4
+
+    sput-object v0, LEi/a;->j:[I
+
+    const/16 v0, 0x18
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_5
+
+    sput-object v0, LEi/a;->k:[I
+
+    const-string v0, "0123415341536789:;<9:=<>:=1>?012@015@015@015AB78CDE8CD=1FD01GH01GH01IH01IJ0KLMN;LMBEOPDQRST0RUH0RVH0RWH0RWM0XYMNZ[MB\\]PT^_ST`_WH`_WH`_WM`_WM`aYMbc[Mde]Sfe]gfh_gih_Wih_WjhaWjka[jkl[jmn]ope]qph_qrh_sth_W"
+
+    invoke-virtual {v0}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object v0
+
+    sput-object v0, LEi/a;->l:[B
+
+    const-string v0, "211122112122112121222211221122122222212222222221222122222232222222222222222233223232223232222222322222112122112121222211222122222222222222222222322222112122112121222111211122122222212221222221221122122222222222222222222223222232222232222222222222112122112121122111211122122122212221222221221122122222222222222221211122112122212221222211222122222232222232222222222222112122112121111111222222112121112121111111222222111121112121111111211122112122112121122111222212111121111121111111111122112122112121122111211122112122212221222221222211111121111121111111222111111121111111111111111122112121112121111111222111111111111111111111111122111121112121111111221122122222212221222221222111011111111111111111111122111121111121111111211122112122112121122211221111011111101111111111111112111121111121111111211122112122112221222211221111011111101111111110111111111121111111111111111122112121112121122111111011111121111111111111111011111111112111111111111011111111111111111111221111011111101110111110111011011111111111111111221111011011101110111110111011011111101111111111211111001011101110111110110011011111101111111111211111001011001010111110110011011111101111111110211111001011001010111100110011011011101110111110211111001011001010011100110011001011101110111110211111001010001010011000100011001011001010111110111111001010001010011000111111111111111111111111100011001011001010111100111111001010001010000000111111000010000010000000100011001011001010011100110011001011001110111110100011001010001010011000110011001011001010111110111100000010000000000000000011001010001010011000111100000000000000000000000011001010001010000000111000000000000000000000000011001010000010000000"
+
+    invoke-virtual {v0}, Ljava/lang/String;->getBytes()[B
+
+    move-result-object v0
+
+    sput-object v0, LEi/a;->m:[B
+
+    return-void
+
+    nop
+
+    :array_0
+    .array-data 1
+        0x1ft
+        0x1ct
+        0x1ft
+        0x1et
+        0x1ft
+        0x1et
+        0x1ft
+        0x1ft
+        0x1et
+        0x1ft
+        0x1et
+        0x1ft
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x0
+        0x1f
+        0x3b
+        0x5a
+        0x78
+        0x97
+        0xb5
+        0xd4
+        0xf3
+        0x111
+        0x130
+        0x14e
+        0x16d
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x3
+        -0x1
+        -0x1
+        0xc
+        0xe
+        0x1a
+        0x0
+        0x12
+        0x13
+        -0x1
+        0x12
+        0x5
+        0x5
+        0x7
+        -0x1
+        -0x1
+        -0x1
+        -0x1
+        0x16
+        -0x1
+        -0x1
+        -0x1
+        0x1a
+        -0x1
+        0x4
+        0x19
+        -0x1
+        -0x1
+        -0x1
+        -0x1
+        -0x1
+        -0x1
+        0x10
+        -0x1
+        0xe
+        0x9
+        0x7
+        -0x1
+        -0x1
+        0x12
+        -0x1
+        -0x1
+        0x12
+        -0x1
+        0x14
+        -0x1
+        -0x1
+        -0x1
+        -0x1
+        -0x1
+        0x15
+        0xf
+        -0x1
+        -0x1
+        0x1a
+        -0x1
+        0x1
+        0x19
+    .end array-data
+
+    :array_3
+    .array-data 4
+        0x0
+        0x180
+        0x2e2
+        0x445
+        0x5c4
+        0x726
+        0x889
+        0xa09
+        0xb6b
+        0xcce
+        0xe4e
+        0xfb0
+        0x1130
+        0x1292
+        0x13f4
+        0x1574
+        0x16d6
+        0x1839
+        0x19b9
+        0x1b1c
+        0x1c9c
+        0x1dfe
+        0x1f60
+        0x20e0
+        0x2242
+        0x23a4
+        0x2525
+        0x2687
+        0x27ea
+        0x296a
+        0x2acc
+        0x2c4b
+        0x2dad
+        0x2f10
+        0x3090
+        0x31f3
+        0x3355
+        0x34d5
+        0x3637
+        0x37b7
+        0x3919
+        0x3a7b
+        0x3bfb
+        0x3d5e
+        0x3ec0
+        0x4041
+        0x41a3
+        0x4305
+        0x4485
+        0x45e7
+        0x4767
+        0x48c9
+        0x4a2c
+        0x4bac
+        0x4d0e
+        0x4e71
+        0x4ff1
+        0x5153
+        0x52d2
+        0x5435
+        0x5597
+        0x5717
+        0x587a
+        0x59dc
+        0x5b5c
+        0x5cbf
+        0x5e20
+        0x5fa0
+        0x6103
+        0x6283
+        0x63e5
+        0x6548
+        0x66c8
+        0x682a
+        0x698c
+        0x6b0c
+        0x6c6e
+        0x6dee
+        0x6f50
+        0x70b3
+        0x7233
+        0x7396
+        0x74f8
+        0x7678
+        0x77da
+        0x795a
+        0x7abc
+        0x7c1e
+        0x7d9e
+        0x7f01
+        0x8064
+        0x81e4
+        0x8346
+        0x84a8
+        0x8627
+        0x878a
+        0x890a
+        0x8a6c
+        0x8bcf
+        0x8d4f
+        0x8eb1
+        0x9013
+        0x9193
+        0x92f5
+        0x9458
+        0x95d8
+        0x973a
+        0x98bb
+        0x9a1d
+        0x9b7f
+        0x9cff
+        0x9e61
+        0x9fc3
+        0xa143
+        0xa2a6
+        0xa426
+        0xa588
+        0xa6eb
+        0xa86b
+        0xa9cd
+        0xab2f
+        0xacaf
+        0xae11
+        0xaf74
+        0xb0f4
+        0xb256
+        0xb3d6
+        0xb538
+        0xb69a
+        0xb81a
+        0xb97d
+        0xbadf
+        0xbc5f
+        0xbdc2
+        0xbf42
+        0xc0a4
+        0xc206
+        0xc386
+        0xc4e8
+        0xc64a
+        0xc7ca
+        0xc92d
+        0xca90
+        0xcc10
+        0xcd72
+        0xcef2
+        0xd054
+        0xd1b6
+        0xd336
+        0xd498
+        0xd5fb
+        0xd77b
+        0xd8de
+        0xda5e
+        0xdbc0
+        0xdd22
+        0xdea1
+        0xe004
+        0xe166
+        0xe2e6
+        0xe449
+        0xe5ab
+        0xe72b
+        0xe88d
+        0xea0d
+        0xeb6f
+        0xecd2
+        0xee52
+        0xefb4
+        0xf117
+        0xf297
+        0xf3f9
+        0xf579
+        0xf6db
+        0xf83d
+        0xf9bd
+        0xfb20
+        0xfc82
+        0xfe02
+        0xff65
+        0x100c7
+        0x10247
+        0x103a9
+        0x10529
+        0x1068b
+        0x107ee
+        0x1096e
+        0x10ad0
+        0x10c33
+        0x10db2
+        0x10f14
+        0x11094
+        0x111f6
+        0x11359
+        0x114d9
+        0x1163c
+        0x1179e
+        0x1191e
+        0x11a80
+        0x11be2
+        0x11d62
+        0x11ec4
+    .end array-data
+
+    :array_4
+    .array-data 4
+        0x4bd8
+        0x4ae0
+        0xa570
+        0x54d5
+        0xd260
+        0xd950
+        0x5554
+        0x56af
+        0x9ad0
+        0x55d2
+        0x4ae0
+        0xa5b6
+        0xa4d0
+        0xd250
+        0xd295
+        0xb54f
+        0xd6a0
+        0xada2
+        0x95b0
+        0x4977
+        0x497f
+        0xa4b0
+        0xb4b5
+        0x6a50
+        0x6d40
+        0xab54
+        0x2b6f
+        0x9570
+        0x52f2
+        0x4970
+        0x6566
+        0xd4a0
+        0xea50
+        0x6a95
+        0x5adf
+        0x2b60
+        0x86e3
+        0x92ef
+        0xc8d7
+        0xc95f
+        0xd4a0
+        0xd8a6
+        0xb55f
+        0x56a0
+        0xa5b4
+        0x25df
+        0x92d0
+        0xd2b2
+        0xa950
+        0xb557
+        0x6ca0
+        0xb550
+        0x5355
+        0x4daf
+        0xa5b0
+        0x4573
+        0x52bf
+        0xa9a8
+        0xe950
+        0x6aa0
+        0xaea6
+        0xab50
+        0x4b60
+        0xaae4
+        0xa570
+        0x5260
+        0xf263
+        0xd950
+        0x5b57
+        0x56a0
+        0x96d0
+        0x4dd5
+        0x4ad0
+        0xa4d0
+        0xd4d4
+        0xd250
+        0xd558
+        0xb540
+        0xb6a0
+        0x95a6
+        0x95bf
+        0x49b0
+        0xa974
+        0xa4b0
+        0xb27a
+        0x6a50
+        0x6d40
+        0xaf46
+        0xab60
+        0x9570
+        0x4af5
+        0x4970
+        0x64b0
+        0x74a3
+        0xea50
+        0x6b58
+        0x5ac0
+        0xab60
+        0x96d5
+        0x92e0
+        0xc960
+        0xd954
+        0xd4a0
+        0xda50
+        0x7552
+        0x56a0
+        0xabb7
+        0x25d0
+        0x92d0
+        0xcab5
+        0xa950
+        0xb4a0
+        0xbaa4
+        0xad50
+        0x55d9
+        0x4ba0
+        0xa5b0
+        0x5176
+        0x52bf
+        0xa930
+        0x7954
+        0x6aa0
+        0xad50
+        0x5b52
+        0x4b60
+        0xa6e6
+        0xa4e0
+        0xd260
+        0xea65
+        0xd530
+        0x5aa0
+        0x76a3
+        0x96d0
+        0x4afb
+        0x4ad0
+        0xa4d0
+        0xd0b6
+        0xd25f
+        0xd520
+        0xdd45
+        0xb5a0
+        0x56d0
+        0x55b2
+        0x49b0
+        0xa577
+        0xa4b0
+        0xaa50
+        0xb255
+        0x6d2f
+        0xada0
+        0x4b63
+        0x937f
+        0x49f8
+        0x4970
+        0x64b0
+        0x68a6
+        0xea5f
+        0x6b20
+        0xa6c4
+        0xaaef
+        0x92e0
+        0xd2e3
+        0xc960
+        0xd557
+        0xd4a0
+        0xda50
+        0x5d55
+        0x56a0
+        0xa6d0
+        0x55d4
+        0x52d0
+        0xa9b8
+        0xa950
+        0xb4a0
+        0xb6a6
+        0xad50
+        0x55a0
+        0xaba4
+        0xa5b0
+        0x52b0
+        0xb273
+        0x6930
+        0x7337
+        0x6aa0
+        0xad50
+        0x4b55
+        0x4b6f
+        0xa570
+        0x54e4
+        0xd260
+        0xe968
+        0xd520
+        0xdaa0
+        0x6aa6
+        0x56df
+        0x4ae0
+        0xa9d4
+        0xa4d0
+        0xd150
+        0xf252
+        0xd520
+    .end array-data
+
+    :array_5
+    .array-data 4
+        0x4
+        0x13
+        0x3
+        0x12
+        0x4
+        0x13
+        0x4
+        0x13
+        0x4
+        0x14
+        0x4
+        0x14
+        0x6
+        0x16
+        0x6
+        0x16
+        0x6
+        0x16
+        0x7
+        0x16
+        0x6
+        0x15
+        0x6
+        0x15
+    .end array-data
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x19
+
+    new-array v0, v0, [I
+
+    iput-object v0, p0, LEi/a;->c:[I
+
+    const/16 v0, 0xd
+
+    iput v0, p0, LEi/a;->d:I
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, LEi/a;->a:J
+
+    invoke-static {}, Ljava/util/TimeZone;->getDefault()Ljava/util/TimeZone;
+
+    move-result-object v0
+
+    iget-object v1, p0, LEi/a;->b:Ljava/util/TimeZone;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Ljava/util/TimeZone;->getID()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Ljava/util/TimeZone;->getID()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
+    iput-object v0, p0, LEi/a;->b:Ljava/util/TimeZone;
+
+    invoke-virtual {p0}, LEi/a;->g()V
+
+    return-void
+.end method
+
+.method public static A(I)I
+    .locals 1
+
+    sget-object v0, LEi/a;->j:[I
+
+    add-int/lit16 p0, p0, -0x76c
+
+    aget p0, v0, p0
+
+    const/16 v0, 0xf
+
+    and-int/2addr p0, v0
+
+    if-ne p0, v0, :cond_0
+
+    const/4 p0, -0x1
+
+    return p0
+
+    :cond_0
+    add-int/lit8 p0, p0, -0x1
+
+    return p0
+.end method
+
+.method public static B(I)I
+    .locals 1
+
+    invoke-static {p0}, LEi/a;->A(I)I
+
+    move-result v0
+
+    if-ltz v0, :cond_1
+
+    sget-object v0, LEi/a;->j:[I
+
+    add-int/lit16 p0, p0, -0x76b
+
+    aget p0, v0, p0
+
+    const/16 v0, 0xf
+
+    and-int/2addr p0, v0
+
+    if-ne p0, v0, :cond_0
+
+    const/16 p0, 0x1e
+
+    return p0
+
+    :cond_0
+    const/16 p0, 0x1d
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static C(JI)I
+    .locals 3
+
+    int-to-long v0, p2
+
+    rem-long v0, p0, v0
+
+    long-to-int v0, v0
+
+    const-wide/16 v1, 0x0
+
+    cmp-long p0, p0, v1
+
+    if-gez p0, :cond_0
+
+    if-gez v0, :cond_0
+
+    add-int/2addr v0, p2
+
+    :cond_0
+    return v0
+.end method
+
+.method public static K(II)I
+    .locals 4
+
+    const/16 v0, 0x834
+
+    if-le p0, v0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    add-int/lit16 p0, p0, -0x76c
+
+    sget-object v0, LEi/a;->l:[B
+
+    aget-byte p0, v0, p0
+
+    add-int/lit8 p0, p0, -0x30
+
+    mul-int/lit8 p1, p1, 0x2
+
+    mul-int/lit8 p0, p0, 0x18
+
+    add-int/2addr p0, p1
+
+    add-int/lit8 v0, p0, 0x1
+
+    sget-object v1, LEi/a;->m:[B
+
+    aget-byte p0, v1, p0
+
+    add-int/lit8 p0, p0, -0x30
+
+    sget-object v2, LEi/a;->k:[I
+
+    aget v3, v2, p1
+
+    add-int/2addr p0, v3
+
+    aget-byte v0, v1, v0
+
+    add-int/lit8 v0, v0, -0x30
+
+    add-int/lit8 p1, p1, 0x1
+
+    aget p1, v2, p1
+
+    add-int/2addr v0, p1
+
+    shl-int/lit8 p0, p0, 0x8
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public static f(Ljava/lang/StringBuilder;II)V
+    .locals 0
+
+    invoke-static {p1, p2}, LFi/a;->a(II)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    return-void
+.end method
+
+.method public static r(II)I
+    .locals 1
+
+    sget-object v0, LEi/a;->j:[I
+
+    add-int/lit16 p0, p0, -0x76c
+
+    aget p0, v0, p0
+
+    add-int/lit8 p1, p1, 0x1
+
+    const/high16 v0, 0x10000
+
+    shr-int p1, v0, p1
+
+    and-int/2addr p0, p1
+
+    if-eqz p0, :cond_0
+
+    const/16 p0, 0x1e
+
+    return p0
+
+    :cond_0
+    const/16 p0, 0x1d
+
+    return p0
+.end method
+
+.method public static s(I)I
+    .locals 2
+
+    sget-object v0, LEi/a;->i:[I
+
+    add-int/lit16 v1, p0, -0x76c
+
+    add-int/lit16 p0, p0, -0x76b
+
+    aget p0, v0, p0
+
+    aget v0, v0, v1
+
+    sub-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public static t(IZ)I
+    .locals 1
+
+    sget-object v0, LEi/a;->e:[B
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    aget-byte p0, v0, p0
+
+    add-int/2addr p0, p1
+
+    return p0
+
+    :cond_0
+    aget-byte p0, v0, p0
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final D()V
+    .locals 8
+
+    sget-object v0, LEi/a;->i:[I
+
+    iget-object v1, p0, LEi/a;->c:[I
+
+    const/4 v2, 0x2
+
+    aget v1, v1, v2
+
+    add-int/lit16 v1, v1, -0x76c
+
+    aget v0, v0, v1
+
+    int-to-long v0, v0
+
+    const-wide/16 v3, -0x63c1
+
+    add-long/2addr v0, v3
+
+    const/4 v3, 0x0
+
+    :goto_0
+    iget-object v4, p0, LEi/a;->c:[I
+
+    const/4 v5, 0x6
+
+    aget v6, v4, v5
+
+    if-ge v3, v6, :cond_0
+
+    aget v4, v4, v2
+
+    invoke-static {v4, v3}, LEi/a;->r(II)I
+
+    move-result v4
+
+    int-to-long v4, v4
+
+    add-long/2addr v0, v4
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/16 v3, 0x8
+
+    aget v3, v4, v3
+
+    const/4 v7, 0x1
+
+    if-ne v3, v7, :cond_1
+
+    aget v2, v4, v2
+
+    invoke-static {v2, v6}, LEi/a;->r(II)I
+
+    move-result v2
+
+    :goto_1
+    int-to-long v2, v2
+
+    add-long/2addr v0, v2
+
+    goto :goto_2
+
+    :cond_1
+    aget v3, v4, v2
+
+    invoke-static {v3}, LEi/a;->A(I)I
+
+    move-result v3
+
+    if-ltz v3, :cond_2
+
+    iget-object v4, p0, LEi/a;->c:[I
+
+    aget v5, v4, v5
+
+    if-ge v3, v5, :cond_2
+
+    aget v2, v4, v2
+
+    invoke-static {v2}, LEi/a;->B(I)I
+
+    move-result v2
+
+    goto :goto_1
+
+    :cond_2
+    :goto_2
+    iget-object v2, p0, LEi/a;->c:[I
+
+    const/16 v3, 0xa
+
+    aget v2, v2, v3
+
+    sub-int/2addr v2, v7
+
+    int-to-long v2, v2
+
+    add-long/2addr v0, v2
+
+    const-wide/16 v2, 0x0
+
+    invoke-virtual {p0, v0, v1, v2, v3}, LEi/a;->n(JJ)V
+
+    invoke-virtual {p0}, LEi/a;->E()V
+
+    return-void
+.end method
+
+.method public final E()V
+    .locals 8
+
+    iget-object v0, p0, LEi/a;->c:[I
+
+    const/4 v1, 0x1
+
+    aget v2, v0, v1
+
+    const/4 v3, 0x5
+
+    aget v3, v0, v3
+
+    const/16 v4, 0x9
+
+    aget v0, v0, v4
+
+    int-to-long v4, v2
+
+    invoke-virtual {p0, v4, v5}, LEi/a;->q(J)J
+
+    move-result-wide v4
+
+    invoke-virtual {p0, v2}, LEi/a;->z(I)Z
+
+    move-result v6
+
+    sget-object v7, LEi/a;->f:[I
+
+    if-eqz v6, :cond_0
+
+    if-le v3, v1, :cond_0
+
+    aget v3, v7, v3
+
+    add-int/2addr v3, v1
+
+    goto :goto_0
+
+    :cond_0
+    aget v3, v7, v3
+
+    :goto_0
+    add-int/2addr v3, v0
 
-.field public static final backgroundPrimaryDisableColor:I = 0x7f0400c8
+    sub-int/2addr v3, v1
 
-.field public static final backgroundRight:I = 0x7f0400c9
+    int-to-long v6, v3
 
-.field public static final backgroundSplit:I = 0x7f0400ca
+    add-long/2addr v4, v6
 
-.field public static final backgroundStacked:I = 0x7f0400cb
+    iget-object v0, p0, LEi/a;->c:[I
 
-.field public static final backgroundTint:I = 0x7f0400ce
+    const-wide/16 v6, 0x3
 
-.field public static final backgroundTintMode:I = 0x7f0400cf
+    sub-long v6, v4, v6
 
-.field public static final balanceEnable:I = 0x7f0400e2
+    const/4 v3, 0x7
 
-.field public static final balanceProgress:I = 0x7f0400e3
+    invoke-static {v6, v7, v3}, LEi/a;->C(JI)I
 
-.field public static final barLength:I = 0x7f0400e5
+    move-result v3
 
-.field public static final borderlessButtonStyle:I = 0x7f04010b
+    add-int/2addr v3, v1
 
-.field public static final bottomArrow:I = 0x7f04010d
+    const/16 v1, 0xe
 
-.field public static final bottomLeftArrow:I = 0x7f04010f
+    aput v3, v0, v1
 
-.field public static final bottomRightArrow:I = 0x7f040113
+    iget-object v0, p0, LEi/a;->c:[I
 
-.field public static final buttonBarButtonStyle:I = 0x7f040126
+    const/16 v1, 0x12
 
-.field public static final buttonBarNegativeButtonStyle:I = 0x7f040128
+    aget v1, v0, v1
 
-.field public static final buttonBarNeutralButtonStyle:I = 0x7f040129
+    const v3, 0x36ee80
 
-.field public static final buttonBarPositiveButtonStyle:I = 0x7f04012a
+    mul-int/2addr v1, v3
 
-.field public static final buttonBarStyle:I = 0x7f04012c
+    const/16 v3, 0x14
 
-.field public static final buttonCompat:I = 0x7f04012e
+    aget v3, v0, v3
 
-.field public static final buttonGravity:I = 0x7f04012f
+    const v6, 0xea60
 
-.field public static final buttonIconDimen:I = 0x7f040131
+    mul-int/2addr v3, v6
 
-.field public static final buttonPanelSideLayout:I = 0x7f04013b
+    add-int/2addr v3, v1
 
-.field public static final buttonStyle:I = 0x7f040140
+    const/16 v1, 0x15
 
-.field public static final buttonStyleSmall:I = 0x7f040141
+    aget v1, v0, v1
 
-.field public static final buttonTint:I = 0x7f040142
+    mul-int/lit16 v1, v1, 0x3e8
 
-.field public static final buttonTintMode:I = 0x7f040143
+    add-int/2addr v1, v3
 
-.field public static final checkMarkCompat:I = 0x7f040175
+    const/16 v3, 0x16
 
-.field public static final checkboxStyle:I = 0x7f040186
+    aget v0, v0, v3
 
-.field public static final checkedColor:I = 0x7f04018c
+    add-int/2addr v1, v0
 
-.field public static final checkedTextViewStyle:I = 0x7f040195
+    const-wide/32 v6, 0x5265c00
 
-.field public static final circleProgressBarColor:I = 0x7f0401ba
+    mul-long/2addr v4, v6
 
-.field public static final clearEditTextIcon:I = 0x7f0401c2
+    int-to-long v0, v1
 
-.field public static final clearableEditTextIcon:I = 0x7f0401c4
+    add-long/2addr v4, v0
 
-.field public static final clearableEditTextStyle:I = 0x7f0401c5
+    iput-wide v4, p0, LEi/a;->a:J
 
-.field public static final closeIcon:I = 0x7f0401cf
+    iget-object v0, p0, LEi/a;->b:Ljava/util/TimeZone;
 
-.field public static final closeItemLayout:I = 0x7f0401d7
+    invoke-virtual {v0, v4, v5}, Ljava/util/TimeZone;->getOffset(J)I
 
-.field public static final collapseContentDescription:I = 0x7f0401d8
+    move-result v0
 
-.field public static final collapseIcon:I = 0x7f0401d9
+    int-to-long v0, v0
 
-.field public static final color:I = 0x7f0401e6
+    iget-wide v3, p0, LEi/a;->a:J
 
-.field public static final colorAccent:I = 0x7f0401e7
+    if-gtz v2, :cond_1
 
-.field public static final colorBackgroundFloating:I = 0x7f0401e8
+    const-wide/16 v0, 0x0
 
-.field public static final colorButtonNormal:I = 0x7f0401e9
+    :cond_1
+    sub-long/2addr v3, v0
 
-.field public static final colorCaution:I = 0x7f0401ea
+    iput-wide v3, p0, LEi/a;->a:J
 
-.field public static final colorCautionContainer:I = 0x7f0401eb
+    invoke-virtual {p0}, LEi/a;->g()V
 
-.field public static final colorContainerList:I = 0x7f0401ed
+    return-void
+.end method
 
-.field public static final colorControlActivated:I = 0x7f0401ee
+.method public final F()Z
+    .locals 7
 
-.field public static final colorControlHighlight:I = 0x7f0401ef
+    iget-wide v0, p0, LEi/a;->a:J
 
-.field public static final colorControlNormal:I = 0x7f0401f0
+    iget-object p0, p0, LEi/a;->c:[I
 
-.field public static final colorError:I = 0x7f0401f2
+    const/16 v2, 0x17
 
-.field public static final colorErrorContainer:I = 0x7f0401f3
+    aget v2, p0, v2
 
-.field public static final colorMask:I = 0x7f0401f4
+    int-to-long v3, v2
 
-.field public static final colorMaskMenu:I = 0x7f0401f5
+    const-wide v5, -0x201b77f5c00L
 
-.field public static final colorOnCaution:I = 0x7f0401f7
+    sub-long/2addr v5, v3
 
-.field public static final colorOnError:I = 0x7f0401fa
+    const/16 v3, 0x18
 
-.field public static final colorOnPrimary:I = 0x7f0401fc
+    aget p0, p0, v3
 
-.field public static final colorOnSecondary:I = 0x7f040201
+    int-to-long v3, p0
 
-.field public static final colorOnSurface:I = 0x7f040205
+    sub-long/2addr v5, v3
 
-.field public static final colorOnSurfaceOctonary:I = 0x7f040207
+    cmp-long v3, v0, v5
 
-.field public static final colorOnSurfaceQuaternary:I = 0x7f040208
+    if-ltz v3, :cond_1
 
-.field public static final colorOnSurfaceSecondary:I = 0x7f040209
+    const-wide v3, 0x3c314a71400L
 
-.field public static final colorOnSurfaceTertiary:I = 0x7f04020a
+    int-to-long v5, v2
 
-.field public static final colorOnTertiary:I = 0x7f04020c
+    sub-long/2addr v3, v5
 
-.field public static final colorOutline:I = 0x7f040210
+    int-to-long v5, p0
 
-.field public static final colorPrimary:I = 0x7f040212
+    sub-long/2addr v3, v5
 
-.field public static final colorPrimaryDark:I = 0x7f040214
+    cmp-long p0, v0, v3
 
-.field public static final colorSecondary:I = 0x7f04021b
+    if-ltz p0, :cond_0
 
-.field public static final colorSurface:I = 0x7f040220
+    goto :goto_0
 
-.field public static final colorSurfaceContainer:I = 0x7f040222
+    :cond_0
+    const/4 p0, 0x0
 
-.field public static final colorSurfaceContainerHigh:I = 0x7f040223
+    return p0
 
-.field public static final colorSurfaceContainerLow:I = 0x7f040225
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
 
-.field public static final colorSurfaceContainerMedium:I = 0x7f040227
+    return p0
+.end method
 
-.field public static final colorSurfaceHigh:I = 0x7f040229
+.method public final G(II)V
+    .locals 8
 
-.field public static final colorSurfaceHighest:I = 0x7f04022a
+    const-string v0, "]: "
 
-.field public static final colorSurfaceLow:I = 0x7f04022c
+    const-string v1, "-"
 
-.field public static final colorSurfaceMedium:I = 0x7f04022d
+    const-string v2, "value is out of date range ["
 
-.field public static final colorSurfacePopWindow:I = 0x7f04022e
+    const/4 v3, 0x6
 
-.field public static final colorSwitchThumbNormal:I = 0x7f040230
+    if-ne p1, v3, :cond_6
 
-.field public static final colorTertiary:I = 0x7f040231
+    const/4 v4, 0x1
 
-.field public static final commitIcon:I = 0x7f04023a
+    const/16 v5, 0x8
 
-.field public static final contentBackground:I = 0x7f04024c
+    const/4 v6, 0x2
 
-.field public static final contentDescription:I = 0x7f04024d
+    if-gez p2, :cond_1
 
-.field public static final contentInsetEnd:I = 0x7f04024f
+    neg-int p2, p2
 
-.field public static final contentInsetEndWithActions:I = 0x7f040250
+    iget-object p1, p0, LEi/a;->c:[I
 
-.field public static final contentInsetLeft:I = 0x7f040251
+    aget p1, p1, v6
 
-.field public static final contentInsetRight:I = 0x7f040252
+    invoke-static {p1}, LEi/a;->A(I)I
 
-.field public static final contentInsetStart:I = 0x7f040253
+    move-result p1
 
-.field public static final contentInsetStartWithNavigation:I = 0x7f040254
+    if-ne p2, p1, :cond_0
 
-.field public static final controlBackground:I = 0x7f04025f
+    iget-object p1, p0, LEi/a;->c:[I
 
-.field public static final customNavigationLayout:I = 0x7f040285
+    aput v4, p1, v5
 
-.field public static final defaultQueryHint:I = 0x7f040295
+    goto :goto_1
 
-.field public static final dependencyType:I = 0x7f04029e
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalArgumentException;
 
-.field public static final dialogCornerRadius:I = 0x7f0402ab
+    new-instance v0, Ljava/lang/StringBuilder;
 
-.field public static final dialogPreferredPadding:I = 0x7f0402b7
+    const-string v1, "year "
 
-.field public static final dialogTheme:I = 0x7f0402bc
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.field public static final disabledAlpha:I = 0x7f0402c3
+    iget-object p0, p0, LEi/a;->c:[I
 
-.field public static final disabledColor:I = 0x7f0402c4
+    aget p0, p0, v6
 
-.field public static final disabledProgressAlpha:I = 0x7f0402c5
+    const-string v1, " has no such leap month:"
 
-.field public static final displayOptions:I = 0x7f0402c6
+    invoke-static {v0, p0, p2, v1}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
-.field public static final divider:I = 0x7f0402c7
+    move-result-object p0
 
-.field public static final dividerHorizontal:I = 0x7f0402cc
+    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final dividerPadding:I = 0x7f0402cf
+    throw p1
 
-.field public static final dividerVertical:I = 0x7f0402d4
+    :cond_1
+    invoke-virtual {p0, p1}, LEi/a;->y(I)I
 
-.field public static final dragAnimationEnable:I = 0x7f0402da
+    move-result v7
 
-.field public static final draggableMaxPercentProgress:I = 0x7f0402de
+    if-ge p2, v7, :cond_3
 
-.field public static final draggableMinPercentProgress:I = 0x7f0402df
+    invoke-virtual {p0, p1}, LEi/a;->x(I)I
 
-.field public static final drawableBottomCompat:I = 0x7f0402e1
+    move-result v7
 
-.field public static final drawableEndCompat:I = 0x7f0402e2
+    if-gt p2, v7, :cond_2
 
-.field public static final drawableLeftCompat:I = 0x7f0402e3
+    goto :goto_0
 
-.field public static final drawableRightCompat:I = 0x7f0402e4
+    :cond_2
+    new-instance v3, Ljava/lang/IllegalArgumentException;
 
-.field public static final drawableSize:I = 0x7f0402e5
+    new-instance v4, Ljava/lang/StringBuilder;
 
-.field public static final drawableStartCompat:I = 0x7f0402e6
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.field public static final drawableTint:I = 0x7f0402e7
+    invoke-virtual {p0, p1}, LEi/a;->y(I)I
 
-.field public static final drawableTintMode:I = 0x7f0402e8
+    move-result v2
 
-.field public static final drawableTopCompat:I = 0x7f0402e9
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-.field public static final drawerArrowStyle:I = 0x7f0402ea
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.field public static final dropDownListViewStyle:I = 0x7f0402ee
+    invoke-virtual {p0, p1}, LEi/a;->x(I)I
 
-.field public static final dropdownListPreferredItemHeight:I = 0x7f0402f1
+    move-result p0
 
-.field public static final editTextBackground:I = 0x7f0402f8
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-.field public static final editTextColor:I = 0x7f0402f9
+    invoke-static {v4, v0, p2}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
-.field public static final editTextColorHint:I = 0x7f0402fc
+    move-result-object p0
 
-.field public static final editTextStyle:I = 0x7f040301
+    invoke-direct {v3, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final effectiveScreenOrientation:I = 0x7f040302
+    throw v3
 
-.field public static final elevation:I = 0x7f040303
+    :cond_3
+    :goto_0
+    iget-object p1, p0, LEi/a;->c:[I
 
-.field public static final expandActivityOverflowButtonDrawable:I = 0x7f04032c
+    const/4 v0, 0x0
 
-.field public static final firstBaselineToTopHeight:I = 0x7f040367
+    aput v0, p1, v5
 
-.field public static final focusedAlpha:I = 0x7f040391
+    :goto_1
+    iget-object p1, p0, LEi/a;->c:[I
 
-.field public static final focusedColor:I = 0x7f040392
+    aput p2, p1, v3
 
-.field public static final font:I = 0x7f040393
+    aget v0, p1, v5
 
-.field public static final fontFamily:I = 0x7f040394
+    if-ne v0, v4, :cond_4
 
-.field public static final fontProviderAuthority:I = 0x7f040395
+    aget p1, p1, v6
 
-.field public static final fontProviderCerts:I = 0x7f040396
+    invoke-static {p1}, LEi/a;->B(I)I
 
-.field public static final fontProviderFetchStrategy:I = 0x7f040397
+    move-result p1
 
-.field public static final fontProviderFetchTimeout:I = 0x7f040398
+    goto :goto_2
 
-.field public static final fontProviderPackage:I = 0x7f040399
+    :cond_4
+    aget p1, p1, v6
 
-.field public static final fontProviderQuery:I = 0x7f04039a
+    invoke-static {p1, p2}, LEi/a;->r(II)I
 
-.field public static final fontProviderSystemFontFamily:I = 0x7f04039b
+    move-result p1
 
-.field public static final fontStyle:I = 0x7f04039c
+    :goto_2
+    iget-object p2, p0, LEi/a;->c:[I
 
-.field public static final fontVariationSettings:I = 0x7f04039d
+    const/16 v0, 0xa
 
-.field public static final fontWeight:I = 0x7f04039e
+    aget v1, p2, v0
 
-.field public static final foregroundPrimaryColor:I = 0x7f0403a2
+    if-le v1, p1, :cond_5
 
-.field public static final foregroundPrimaryDisableColor:I = 0x7f0403a3
+    aput p1, p2, v0
 
-.field public static final gapBetweenBars:I = 0x7f0403b0
+    :cond_5
+    invoke-virtual {p0}, LEi/a;->D()V
 
-.field public static final goIcon:I = 0x7f0403b2
+    return-void
 
-.field public static final guidePopupTextStyle:I = 0x7f0403c2
+    :cond_6
+    invoke-virtual {p0, p1}, LEi/a;->y(I)I
 
-.field public static final guidePopupViewStyle:I = 0x7f0403c3
+    move-result v3
 
-.field public static final height:I = 0x7f0403ce
+    if-ge p2, v3, :cond_8
 
-.field public static final hideInScreenMode:I = 0x7f0403d4
+    invoke-virtual {p0, p1}, LEi/a;->x(I)I
 
-.field public static final hideOnContentScroll:I = 0x7f0403d7
+    move-result v3
 
-.field public static final homeAsUpIndicator:I = 0x7f0403df
+    if-gt p2, v3, :cond_7
 
-.field public static final homeLayout:I = 0x7f0403e0
+    goto :goto_3
 
-.field public static final hoveredActivatedAlpha:I = 0x7f0403e7
+    :cond_7
+    new-instance v3, Ljava/lang/IllegalArgumentException;
 
-.field public static final hoveredActivatedColor:I = 0x7f0403e8
+    new-instance v4, Ljava/lang/StringBuilder;
 
-.field public static final hoveredAlpha:I = 0x7f0403e9
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.field public static final hoveredCheckedColor:I = 0x7f0403eb
+    invoke-virtual {p0, p1}, LEi/a;->y(I)I
 
-.field public static final hoveredColor:I = 0x7f0403ec
+    move-result v2
 
-.field public static final hyperMenuActionColor:I = 0x7f0403ef
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-.field public static final hyperMenuMask:I = 0x7f0403f3
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.field public static final icon:I = 0x7f0403f6
+    invoke-virtual {p0, p1}, LEi/a;->x(I)I
 
-.field public static final iconPrimaryColor:I = 0x7f0403fb
+    move-result p0
 
-.field public static final iconTint:I = 0x7f0403ff
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-.field public static final iconTintMode:I = 0x7f040400
+    invoke-static {v4, v0, p2}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
-.field public static final iconifiedByDefault:I = 0x7f040401
+    move-result-object p0
 
-.field public static final imageButtonStyle:I = 0x7f040407
+    invoke-direct {v3, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final immersionWindowBackground:I = 0x7f040415
+    throw v3
 
-.field public static final indeterminateFramesCount:I = 0x7f040417
+    :cond_8
+    :goto_3
+    :try_start_0
+    iget-object v0, p0, LEi/a;->c:[I
 
-.field public static final indeterminateFramesDuration:I = 0x7f040418
+    aget v0, v0, p1
 
-.field public static final indeterminateProgressStyle:I = 0x7f040419
+    sub-int/2addr p2, v0
 
-.field public static final initialActivityCount:I = 0x7f040423
+    invoke-virtual {p0, p1, p2}, LEi/a;->b(II)V
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-.field public static final isLightTheme:I = 0x7f04042a
+    return-void
 
-.field public static final itemPadding:I = 0x7f040440
+    :catch_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final lStar:I = 0x7f04045f
+    new-instance p2, Ljava/lang/StringBuilder;
 
-.field public static final largeProgressBarTextStyle:I = 0x7f040469
+    const-string v0, "unsupported set field:"
 
-.field public static final lastBaselineToBottomHeight:I = 0x7f04046c
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.field public static final layout:I = 0x7f04046e
+    sget-object v0, LEi/a;->g:[Ljava/lang/String;
 
-.field public static final leftArrow:I = 0x7f0404c3
+    aget-object p1, v0, p1
 
-.field public static final level:I = 0x7f0404c4
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.field public static final lineHeight:I = 0x7f0404cb
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-.field public static final lineLength:I = 0x7f0404cc
+    move-result-object p1
 
-.field public static final listChoiceBackgroundIndicator:I = 0x7f0404d2
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final listChoiceIndicatorMultipleAnimated:I = 0x7f0404d3
+    throw p0
+.end method
 
-.field public static final listChoiceIndicatorSingleAnimated:I = 0x7f0404d4
+.method public final H(III)V
+    .locals 3
 
-.field public static final listDividerAlertDialog:I = 0x7f0404d5
+    const-string v0, "Year "
 
-.field public static final listItemLayout:I = 0x7f0404d6
+    if-ltz p2, :cond_1
 
-.field public static final listLayout:I = 0x7f0404d7
+    const/16 v1, 0xb
 
-.field public static final listMenuViewStyle:I = 0x7f0404da
+    if-gt p2, v1, :cond_1
 
-.field public static final listPopupWindowStyle:I = 0x7f0404dc
+    if-lez p3, :cond_0
 
-.field public static final listPreferredItemHeight:I = 0x7f0404dd
+    invoke-virtual {p0, p1}, LEi/a;->z(I)Z
 
-.field public static final listPreferredItemHeightLarge:I = 0x7f0404de
+    move-result v1
 
-.field public static final listPreferredItemHeightSmall:I = 0x7f0404df
+    invoke-static {p2, v1}, LEi/a;->t(IZ)I
 
-.field public static final listPreferredItemPaddingEnd:I = 0x7f0404e0
+    move-result v1
 
-.field public static final listPreferredItemPaddingLeft:I = 0x7f0404e1
+    if-gt p3, v1, :cond_0
 
-.field public static final listPreferredItemPaddingRight:I = 0x7f0404e2
+    iget-object v0, p0, LEi/a;->c:[I
 
-.field public static final listPreferredItemPaddingStart:I = 0x7f0404e3
+    const/4 v1, 0x1
 
-.field public static final logo:I = 0x7f0404e9
+    aput p1, v0, v1
 
-.field public static final logoDescription:I = 0x7f0404eb
+    const/4 p1, 0x5
 
-.field public static final maxButtonHeight:I = 0x7f040539
+    aput p2, v0, p1
 
-.field public static final maxLevel:I = 0x7f040540
+    const/16 p1, 0x9
 
-.field public static final maxMiddle:I = 0x7f040543
+    aput p3, v0, p1
 
-.field public static final measureWithLargestChild:I = 0x7f040557
+    const/16 p1, 0x12
 
-.field public static final menu:I = 0x7f040558
+    const/16 p2, 0xc
 
-.field public static final middleEnabled:I = 0x7f04055c
+    aput p2, v0, p1
 
-.field public static final minLevel:I = 0x7f040562
+    const/16 p1, 0x14
 
-.field public static final minMiddle:I = 0x7f040563
+    const/4 p2, 0x0
 
-.field public static final miuixAppcompatLabel:I = 0x7f04057b
+    aput p2, v0, p1
 
-.field public static final miuixAppcompatLabelLineSpacingAdd:I = 0x7f04057c
+    const/16 p1, 0x15
 
-.field public static final miuixAppcompatLabelLineSpacingMulti:I = 0x7f04057d
+    aput p2, v0, p1
 
-.field public static final miuixAppcompatLabelMaxWidth:I = 0x7f04057e
+    const/16 p1, 0x16
 
-.field public static final miuixAppcompatStateEditTextStyle:I = 0x7f040586
+    aput p2, v0, p1
 
-.field public static final miuixAppcompatVisibilityIcon:I = 0x7f040587
+    invoke-virtual {p0}, LEi/a;->E()V
 
-.field public static final miuixAppcompatWidgetManager:I = 0x7f040588
+    return-void
 
-.field public static final miuixAppcompatWidgetPadding:I = 0x7f040589
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final miuixDrawableTintColor:I = 0x7f04058b
+    const-string v1, " month "
 
-.field public static final miuixDrawableTintRadius:I = 0x7f04058c
+    const-string v2, " has no day "
 
-.field public static final miuixError:I = 0x7f04058d
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.field public static final miuixErrorAccessibilityLiveRegion:I = 0x7f04058e
+    move-result-object p1
 
-.field public static final miuixErrorContentDescription:I = 0x7f04058f
+    invoke-virtual {p1, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-.field public static final miuixErrorEnabled:I = 0x7f040590
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-.field public static final miuixErrorTextAppearance:I = 0x7f040591
+    move-result-object p1
 
-.field public static final miuixErrorTextColor:I = 0x7f040592
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final miuixMarginLeftSystemWindowInsets:I = 0x7f040593
+    throw p0
 
-.field public static final miuixMarginRightSystemWindowInsets:I = 0x7f040594
+    :cond_1
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final miuixMarginTopSystemWindowInsets:I = 0x7f040595
+    const-string p3, " has no month "
 
-.field public static final miuixPaddingBottomSystemWindowInsets:I = 0x7f040596
+    invoke-static {p1, p2, v0, p3}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-.field public static final miuixPaddingLeftSystemWindowInsets:I = 0x7f040597
+    move-result-object p1
 
-.field public static final miuixPaddingRightSystemWindowInsets:I = 0x7f040598
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final miuixPaddingTopSystemWindowInsets:I = 0x7f040599
+    throw p0
+.end method
 
-.field public static final miuixTextInputLayoutErrorColor:I = 0x7f04059b
+.method public final I(II)V
+    .locals 3
 
-.field public static final miuixTextInputLayoutErrorStyle:I = 0x7f04059c
+    const/16 v0, 0x76c
 
-.field public static final miuixTextInputStyle:I = 0x7f04059d
+    if-lt p1, v0, :cond_1
 
-.field public static final miuix_solidColor:I = 0x7f0405a2
+    const/16 v0, 0x834
 
-.field public static final miuix_strokeColor:I = 0x7f0405a3
+    if-gt p1, v0, :cond_1
 
-.field public static final miuix_strokeWidth:I = 0x7f0405a6
+    if-lez p2, :cond_0
 
-.field public static final miuix_useSmooth:I = 0x7f0405a8
+    const/4 v0, 0x0
 
-.field public static final moduleContent:I = 0x7f0405b0
+    invoke-static {p1, v0}, LEi/a;->r(II)I
 
-.field public static final multiChoiceItemLayout:I = 0x7f0405df
+    move-result v1
 
-.field public static final name:I = 0x7f0405e1
+    if-gt p2, v1, :cond_0
 
-.field public static final navigationContentDescription:I = 0x7f0405e2
+    iget-object v1, p0, LEi/a;->c:[I
 
-.field public static final navigationIcon:I = 0x7f0405e3
+    const/4 v2, 0x2
 
-.field public static final navigationMode:I = 0x7f0405e5
+    aput p1, v1, v2
 
-.field public static final nestedScrollViewStyle:I = 0x7f0405f4
+    const/4 p1, 0x6
 
-.field public static final normalAlpha:I = 0x7f0405f9
+    aput v0, v1, p1
 
-.field public static final normalColor:I = 0x7f0405fa
+    const/16 p1, 0xa
 
-.field public static final numericModifiers:I = 0x7f0405ff
+    aput p2, v1, p1
 
-.field public static final overlapAnchor:I = 0x7f040615
+    const/16 p1, 0x8
 
-.field public static final paddingBottomNoButtons:I = 0x7f040618
+    aput v0, v1, p1
 
-.field public static final paddingEnd:I = 0x7f04061a
+    const/16 p1, 0x12
 
-.field public static final paddingStart:I = 0x7f040620
+    const/16 p2, 0xc
 
-.field public static final paddingTopNoTitle:I = 0x7f040623
+    aput p2, v1, p1
 
-.field public static final paintColor:I = 0x7f040625
+    const/16 p1, 0x14
 
-.field public static final panelBackground:I = 0x7f040627
+    aput v0, v1, p1
 
-.field public static final panelMenuListTheme:I = 0x7f040628
+    const/16 p1, 0x15
 
-.field public static final panelMenuListWidth:I = 0x7f040629
+    aput v0, v1, p1
 
-.field public static final popupMenuItemMaxLines:I = 0x7f04064e
+    const/16 p1, 0x16
 
-.field public static final popupMenuStyle:I = 0x7f04064f
+    aput v0, v1, p1
 
-.field public static final popupTheme:I = 0x7f040650
+    invoke-virtual {p0}, LEi/a;->D()V
 
-.field public static final popupWindowDimAmount:I = 0x7f040651
+    return-void
 
-.field public static final popupWindowElevation:I = 0x7f040652
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final popupWindowShadowAlpha:I = 0x7f040654
+    const-string v0, "Year "
 
-.field public static final popupWindowStyle:I = 0x7f040655
+    const-string v1, " month 0 has no day "
 
-.field public static final preserveIconSpacing:I = 0x7f040694
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-.field public static final pressedAlpha:I = 0x7f040695
+    move-result-object p1
 
-.field public static final pressedColor:I = 0x7f040696
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final progressBackgroundDrawable:I = 0x7f04069f
+    throw p0
 
-.field public static final progressBarHorizontalStyle:I = 0x7f0406a2
+    :cond_1
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final progressBarPadding:I = 0x7f0406a4
+    const-string p2, "Date out of range [1900 - 2100] expected, but year is "
 
-.field public static final progressBarStyle:I = 0x7f0406a5
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
-.field public static final progressBarStyleSmall:I = 0x7f0406a6
+    move-result-object p1
 
-.field public static final progressPrimaryColor:I = 0x7f0406a9
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final progressPrimaryDisableColor:I = 0x7f0406aa
+    throw p0
+.end method
 
-.field public static final queryBackground:I = 0x7f0406b2
+.method public final J(JZ)V
+    .locals 2
 
-.field public static final queryHint:I = 0x7f0406b3
+    if-nez p3, :cond_0
 
-.field public static final queryPatterns:I = 0x7f0406b4
+    iput-wide p1, p0, LEi/a;->a:J
 
-.field public static final radioButtonStyle:I = 0x7f0406ba
+    invoke-virtual {p0}, LEi/a;->g()V
 
-.field public static final ratingBarStyle:I = 0x7f0406c1
+    return-void
 
-.field public static final ratingBarStyleIndicator:I = 0x7f0406c2
+    :cond_0
+    iput-wide p1, p0, LEi/a;->a:J
 
-.field public static final ratingBarStyleSmall:I = 0x7f0406c3
+    invoke-virtual {p0}, LEi/a;->o()J
 
-.field public static final rightArrow:I = 0x7f0406d6
+    move-result-wide p1
 
-.field public static final scaleEnable:I = 0x7f0406de
+    const-wide/32 v0, 0xb9be
 
-.field public static final scrollOrientation:I = 0x7f0406e4
+    cmp-long p3, p1, v0
 
-.field public static final scrollableView:I = 0x7f0406e8
+    if-lez p3, :cond_1
 
-.field public static final searchHintIcon:I = 0x7f0406f5
+    const/16 p1, 0x834
 
-.field public static final searchIcon:I = 0x7f0406f6
+    const/16 p2, 0x1e
 
-.field public static final searchViewStyle:I = 0x7f0406f8
+    invoke-virtual {p0, p1, p2}, LEi/a;->I(II)V
 
-.field public static final seekBarProgressDrawable:I = 0x7f040700
+    move-wide p1, v0
 
-.field public static final seekBarStyle:I = 0x7f040701
+    :cond_1
+    const-wide/16 v0, -0x63c1
 
-.field public static final selectableItemBackground:I = 0x7f040707
+    cmp-long p3, p1, v0
 
-.field public static final selectableItemBackgroundBorderless:I = 0x7f040708
+    if-gez p3, :cond_2
 
-.field public static final shortcutMatchRequired:I = 0x7f04072d
+    const/16 p1, 0x76c
 
-.field public static final showAsAction:I = 0x7f040732
+    const/4 p2, 0x1
 
-.field public static final showDividers:I = 0x7f040738
+    invoke-virtual {p0, p1, p2}, LEi/a;->I(II)V
 
-.field public static final showText:I = 0x7f04073f
+    move-wide p1, v0
 
-.field public static final showTitle:I = 0x7f040740
+    :cond_2
+    invoke-virtual {p0}, LEi/a;->F()Z
 
-.field public static final singleChoiceItemLayout:I = 0x7f040754
+    move-result p3
 
-.field public static final smallProgressBarTextStyle:I = 0x7f040768
+    if-nez p3, :cond_3
 
-.field public static final spinBars:I = 0x7f040775
+    invoke-virtual {p0, p1, p2}, LEi/a;->l(J)V
 
-.field public static final spinnerDropDownItemStyle:I = 0x7f040778
+    invoke-virtual {p0}, LEi/a;->p()V
 
-.field public static final spinnerStyle:I = 0x7f04077c
+    invoke-virtual {p0, p1, p2}, LEi/a;->m(J)V
 
-.field public static final splitTrack:I = 0x7f040783
+    :cond_3
+    return-void
+.end method
 
-.field public static final springBackMode:I = 0x7f040784
+.method public final b(II)V
+    .locals 13
 
-.field public static final srcCompat:I = 0x7f0407a8
+    if-ltz p1, :cond_2d
 
-.field public static final startPointRadius:I = 0x7f0407cb
+    const/16 v0, 0x19
 
-.field public static final state_above_anchor:I = 0x7f0407d1
+    if-ge p1, v0, :cond_2d
 
-.field public static final subMenuArrow:I = 0x7f0407ef
+    const/4 v0, 0x1
 
-.field public static final submitBackground:I = 0x7f0407f4
+    const/4 v1, 0x2
 
-.field public static final subtitle:I = 0x7f0407f5
+    const/4 v2, 0x0
 
-.field public static final subtitleTextAppearance:I = 0x7f0407f7
+    if-eqz p1, :cond_2b
 
-.field public static final subtitleTextColor:I = 0x7f0407f8
+    const/16 v3, 0x9
 
-.field public static final subtitleTextStyle:I = 0x7f0407f9
+    const/4 v4, 0x5
 
-.field public static final suggestionRowLayout:I = 0x7f0407fd
+    if-eq p1, v0, :cond_28
 
-.field public static final switchMinWidth:I = 0x7f04080e
+    const/16 v5, 0xa
 
-.field public static final switchPadding:I = 0x7f04080f
+    const/16 v6, 0x76c
 
-.field public static final switchStyle:I = 0x7f040812
+    const/16 v7, 0x834
 
-.field public static final switchTextAppearance:I = 0x7f040813
+    const-string v8, "out of range of Chinese Lunar Year"
 
-.field public static final symbolAutoMirroredCompat:I = 0x7f040816
+    const/16 v9, 0x8
 
-.field public static final symbolDisabledAlpha:I = 0x7f040817
+    const/4 v10, 0x6
 
-.field public static final symbolIconHeight:I = 0x7f040818
+    if-eq p1, v1, :cond_23
 
-.field public static final symbolIconSize:I = 0x7f040819
+    const/16 v11, 0xc
 
-.field public static final symbolIconWidth:I = 0x7f04081a
+    if-eq p1, v4, :cond_1e
 
-.field public static final symbolNormalAlpha:I = 0x7f04081b
+    if-eq p1, v10, :cond_11
 
-.field public static final symbolPressedAlpha:I = 0x7f04081c
+    const-string v1, "out of range"
 
-.field public static final symbolRespectFont:I = 0x7f04081d
+    if-eq p1, v3, :cond_d
 
-.field public static final symbolShadowColor:I = 0x7f04081e
+    if-eq p1, v5, :cond_d
 
-.field public static final symbolShadowDx:I = 0x7f04081f
+    if-eq p1, v11, :cond_d
 
-.field public static final symbolShadowDy:I = 0x7f040820
+    const/16 v3, 0xd
 
-.field public static final symbolShadowRadius:I = 0x7f040821
+    if-eq p1, v3, :cond_d
 
-.field public static final symbolText:I = 0x7f040822
+    const/16 v3, 0x12
 
-.field public static final symbolTintColor:I = 0x7f040823
+    if-eq p1, v3, :cond_9
 
-.field public static final targetLevel:I = 0x7f040843
+    packed-switch p1, :pswitch_data_0
 
-.field public static final textAllCaps:I = 0x7f040849
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final textAppearanceLargePopupMenu:I = 0x7f040860
+    new-instance p2, Ljava/lang/StringBuilder;
 
-.field public static final textAppearanceListItem:I = 0x7f040862
+    const-string v0, "unsupported set field:"
 
-.field public static final textAppearanceListItemSecondary:I = 0x7f040863
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.field public static final textAppearanceListItemSmall:I = 0x7f040864
+    sget-object v0, LEi/a;->g:[Ljava/lang/String;
 
-.field public static final textAppearancePopupMenuHeader:I = 0x7f040866
+    aget-object p1, v0, p1
 
-.field public static final textAppearanceSearchResultSubtitle:I = 0x7f040867
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.field public static final textAppearanceSearchResultTitle:I = 0x7f040868
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-.field public static final textAppearanceSmallPopupMenu:I = 0x7f040869
+    move-result-object p1
 
-.field public static final textCircleRadius:I = 0x7f040876
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final textColorAlertDialogListItem:I = 0x7f040879
+    throw p0
 
-.field public static final textColorSearchUrl:I = 0x7f040883
+    :pswitch_0
+    if-eqz p2, :cond_2c
 
-.field public static final textHandleAndCursorColor:I = 0x7f040887
+    iget-wide v3, p0, LEi/a;->a:J
 
-.field public static final textLocale:I = 0x7f040890
+    int-to-long v5, p2
 
-.field public static final theme:I = 0x7f0408ab
+    add-long/2addr v5, v3
 
-.field public static final thickness:I = 0x7f0408ac
+    if-lez p2, :cond_0
 
-.field public static final thumbTextPadding:I = 0x7f0408ba
+    move p1, v0
 
-.field public static final thumbTint:I = 0x7f0408bb
+    goto :goto_0
 
-.field public static final thumbTintMode:I = 0x7f0408bc
+    :cond_0
+    move p1, v2
 
-.field public static final tickMark:I = 0x7f0408c2
+    :goto_0
+    cmp-long p2, v5, v3
 
-.field public static final tickMarkTint:I = 0x7f0408c3
+    if-lez p2, :cond_1
 
-.field public static final tickMarkTintMode:I = 0x7f0408c4
+    goto :goto_1
 
-.field public static final tint:I = 0x7f0408c9
+    :cond_1
+    move v0, v2
 
-.field public static final tintMode:I = 0x7f0408cb
+    :goto_1
+    if-ne p1, v0, :cond_2
 
-.field public static final title:I = 0x7f0408cf
+    iput-wide v5, p0, LEi/a;->a:J
 
-.field public static final titleBackground:I = 0x7f0408d0
+    invoke-virtual {p0}, LEi/a;->g()V
 
-.field public static final titleMargin:I = 0x7f0408d6
+    return-void
 
-.field public static final titleMarginBottom:I = 0x7f0408d7
+    :cond_2
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final titleMarginEnd:I = 0x7f0408d8
+    invoke-direct {p0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final titleMarginStart:I = 0x7f0408d9
+    throw p0
 
-.field public static final titleMarginTop:I = 0x7f0408da
+    :pswitch_1
+    if-eqz p2, :cond_2c
 
-.field public static final titleMargins:I = 0x7f0408db
+    iget-wide v3, p0, LEi/a;->a:J
 
-.field public static final titleTextAppearance:I = 0x7f0408dd
+    int-to-long v5, p2
 
-.field public static final titleTextColor:I = 0x7f0408de
+    const-wide/16 v7, 0x3e8
 
-.field public static final titleTextStyle:I = 0x7f0408e0
+    mul-long/2addr v5, v7
 
-.field public static final toolbarNavigationButtonStyle:I = 0x7f0408e5
+    add-long/2addr v5, v3
 
-.field public static final toolbarStyle:I = 0x7f0408e6
+    if-lez p2, :cond_3
 
-.field public static final tooltipForegroundColor:I = 0x7f0408e8
+    move p1, v0
 
-.field public static final tooltipFrameBackground:I = 0x7f0408e9
+    goto :goto_2
 
-.field public static final tooltipText:I = 0x7f0408eb
+    :cond_3
+    move p1, v2
 
-.field public static final topArrow:I = 0x7f0408ec
+    :goto_2
+    cmp-long p2, v5, v3
 
-.field public static final topArrowWithTitle:I = 0x7f0408ed
+    if-lez p2, :cond_4
 
-.field public static final topLeftArrow:I = 0x7f0408ef
+    goto :goto_3
 
-.field public static final topRightArrow:I = 0x7f0408f0
+    :cond_4
+    move v0, v2
 
-.field public static final touchAnimationEnable:I = 0x7f0408f5
+    :goto_3
+    if-ne p1, v0, :cond_5
 
-.field public static final track:I = 0x7f0408f8
+    iput-wide v5, p0, LEi/a;->a:J
 
-.field public static final trackTint:I = 0x7f040904
+    invoke-virtual {p0}, LEi/a;->g()V
 
-.field public static final trackTintMode:I = 0x7f040905
+    return-void
 
-.field public static final ttcIndex:I = 0x7f040934
+    :cond_5
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-.field public static final useCustomDrawables:I = 0x7f04093a
+    invoke-direct {p0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-.field public static final viewInflaterClass:I = 0x7f040946
+    throw p0
 
-.field public static final voiceIcon:I = 0x7f04094d
+    :pswitch_2
+    if-eqz p2, :cond_2c
 
-.field public static final windowActionBar:I = 0x7f04095a
+    iget-wide v3, p0, LEi/a;->a:J
 
-.field public static final windowActionBarOverlay:I = 0x7f04095c
+    int-to-long v5, p2
 
-.field public static final windowActionModeOverlay:I = 0x7f04095d
+    const-wide/32 v7, 0xea60
 
-.field public static final windowFixedHeightMajor:I = 0x7f040964
+    mul-long/2addr v5, v7
 
-.field public static final windowFixedHeightMinor:I = 0x7f040965
+    add-long/2addr v5, v3
 
-.field public static final windowFixedWidthMajor:I = 0x7f040966
+    if-lez p2, :cond_6
 
-.field public static final windowFixedWidthMinor:I = 0x7f040967
+    move p1, v0
 
-.field public static final windowMinWidthMajor:I = 0x7f04096f
+    goto :goto_4
 
-.field public static final windowMinWidthMinor:I = 0x7f040970
+    :cond_6
+    move p1, v2
 
-.field public static final windowNoTitle:I = 0x7f040971
+    :goto_4
+    cmp-long p2, v5, v3
+
+    if-lez p2, :cond_7
+
+    goto :goto_5
+
+    :cond_7
+    move v0, v2
+
+    :goto_5
+    if-ne p1, v0, :cond_8
+
+    iput-wide v5, p0, LEi/a;->a:J
+
+    invoke-virtual {p0}, LEi/a;->g()V
+
+    return-void
+
+    :cond_8
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_9
+    if-eqz p2, :cond_2c
+
+    iget-wide v3, p0, LEi/a;->a:J
+
+    int-to-long v5, p2
+
+    const-wide/32 v7, 0x36ee80
+
+    mul-long/2addr v5, v7
+
+    add-long/2addr v5, v3
+
+    if-lez p2, :cond_a
+
+    move p1, v0
+
+    goto :goto_6
+
+    :cond_a
+    move p1, v2
+
+    :goto_6
+    cmp-long p2, v5, v3
+
+    if-lez p2, :cond_b
+
+    goto :goto_7
+
+    :cond_b
+    move v0, v2
+
+    :goto_7
+    if-ne p1, v0, :cond_c
+
+    iput-wide v5, p0, LEi/a;->a:J
+
+    invoke-virtual {p0}, LEi/a;->g()V
+
+    return-void
+
+    :cond_c
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_d
+    if-eqz p2, :cond_2c
+
+    iget-wide v3, p0, LEi/a;->a:J
+
+    int-to-long v5, p2
+
+    const-wide/32 v7, 0x5265c00
+
+    mul-long/2addr v5, v7
+
+    add-long/2addr v5, v3
+
+    if-lez p2, :cond_e
+
+    move p1, v0
+
+    goto :goto_8
+
+    :cond_e
+    move p1, v2
+
+    :goto_8
+    cmp-long p2, v5, v3
+
+    if-lez p2, :cond_f
+
+    goto :goto_9
+
+    :cond_f
+    move v0, v2
+
+    :goto_9
+    if-ne p1, v0, :cond_10
+
+    iput-wide v5, p0, LEi/a;->a:J
+
+    invoke-virtual {p0}, LEi/a;->g()V
+
+    return-void
+
+    :cond_10
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_11
+    if-eqz p2, :cond_2c
+
+    invoke-virtual {p0}, LEi/a;->F()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1d
+
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget p1, p1, v1
+
+    invoke-static {p1}, LEi/a;->A(I)I
+
+    move-result p1
+
+    :goto_a
+    const/16 v3, 0xb
+
+    if-lez p2, :cond_15
+
+    iget-object v4, p0, LEi/a;->c:[I
+
+    aget v11, v4, v10
+
+    if-ne v11, p1, :cond_12
+
+    aget v12, v4, v9
+
+    if-nez v12, :cond_12
+
+    aput v0, v4, v9
+
+    goto :goto_b
+
+    :cond_12
+    add-int/lit8 v11, v11, 0x1
+
+    aput v11, v4, v10
+
+    aput v2, v4, v9
+
+    if-le v11, v3, :cond_14
+
+    aput v2, v4, v10
+
+    aget p1, v4, v1
+
+    add-int/2addr p1, v0
+
+    aput p1, v4, v1
+
+    if-gt p1, v7, :cond_13
+
+    invoke-static {p1}, LEi/a;->A(I)I
+
+    move-result p1
+
+    goto :goto_b
+
+    :cond_13
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, v8}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_14
+    :goto_b
+    add-int/lit8 p2, p2, -0x1
+
+    goto :goto_a
+
+    :cond_15
+    :goto_c
+    if-gez p2, :cond_1a
+
+    iget-object v4, p0, LEi/a;->c:[I
+
+    aget v7, v4, v10
+
+    if-ne v7, p1, :cond_16
+
+    aget v11, v4, v9
+
+    if-ne v11, v0, :cond_16
+
+    aput v2, v4, v9
+
+    goto :goto_e
+
+    :cond_16
+    add-int/lit8 v7, v7, -0x1
+
+    aput v7, v4, v10
+
+    if-gez v7, :cond_18
+
+    aput v3, v4, v10
+
+    aput v5, v4, v10
+
+    aget p1, v4, v1
+
+    if-lt p1, v6, :cond_17
+
+    aget p1, v4, v0
+
+    invoke-static {p1}, LEi/a;->A(I)I
+
+    move-result p1
+
+    goto :goto_d
+
+    :cond_17
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, v8}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_18
+    :goto_d
+    iget-object v4, p0, LEi/a;->c:[I
+
+    aget v7, v4, v10
+
+    if-ne v7, p1, :cond_19
+
+    aput v0, v4, v9
+
+    :cond_19
+    :goto_e
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_c
+
+    :cond_1a
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget p2, p1, v9
+
+    if-ne p2, v0, :cond_1b
+
+    aget p1, p1, v1
+
+    invoke-static {p1}, LEi/a;->B(I)I
+
+    move-result p1
+
+    goto :goto_f
+
+    :cond_1b
+    aget p2, p1, v1
+
+    aget p1, p1, v10
+
+    invoke-static {p2, p1}, LEi/a;->r(II)I
+
+    move-result p1
+
+    :goto_f
+    iget-object p2, p0, LEi/a;->c:[I
+
+    aget v0, p2, v5
+
+    if-le v0, p1, :cond_1c
+
+    aput p1, p2, v5
+
+    :cond_1c
+    invoke-virtual {p0}, LEi/a;->D()V
+
+    return-void
+
+    :cond_1d
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, v8}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1e
+    if-eqz p2, :cond_2c
+
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget v1, p1, v4
+
+    add-int/2addr p2, v1
+
+    div-int/lit8 v1, p2, 0xc
+
+    rem-int/2addr p2, v11
+
+    if-gez p2, :cond_1f
+
+    add-int/lit8 p2, p2, 0xc
+
+    add-int/lit8 v1, v1, -0x1
+
+    :cond_1f
+    aput p2, p1, v4
+
+    if-nez v1, :cond_22
+
+    aget p2, p1, v2
+
+    if-nez p2, :cond_20
+
+    aget p2, p1, v0
+
+    rsub-int/lit8 p2, p2, -0x1
+
+    aput p2, p1, v0
+
+    :cond_20
+    aget p1, p1, v0
+
+    invoke-virtual {p0, p1}, LEi/a;->z(I)Z
+
+    move-result p1
+
+    iget-object p2, p0, LEi/a;->c:[I
+
+    aget p2, p2, v4
+
+    invoke-static {p2, p1}, LEi/a;->t(IZ)I
+
+    move-result p1
+
+    iget-object p2, p0, LEi/a;->c:[I
+
+    aget v0, p2, v3
+
+    if-le v0, p1, :cond_21
+
+    aput p1, p2, v3
+
+    :cond_21
+    invoke-virtual {p0}, LEi/a;->E()V
+
+    return-void
+
+    :cond_22
+    invoke-virtual {p0, v0, v1}, LEi/a;->b(II)V
+
+    return-void
+
+    :cond_23
+    if-eqz p2, :cond_2c
+
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget p1, p1, v1
+
+    add-int/2addr p2, p1
+
+    invoke-virtual {p0}, LEi/a;->F()Z
+
+    move-result p1
+
+    if-nez p1, :cond_27
+
+    if-lt p2, v6, :cond_27
+
+    if-gt p2, v7, :cond_27
+
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aput p2, p1, v1
+
+    aget v3, p1, v9
+
+    if-ne v3, v0, :cond_24
+
+    aget p1, p1, v10
+
+    invoke-static {p2}, LEi/a;->A(I)I
+
+    move-result p2
+
+    if-ne p1, p2, :cond_24
+
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aput v2, p1, v9
+
+    :cond_24
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget p2, p1, v9
+
+    if-ne p2, v0, :cond_25
+
+    aget p1, p1, v1
+
+    invoke-static {p1}, LEi/a;->B(I)I
+
+    move-result p1
+
+    goto :goto_10
+
+    :cond_25
+    aget p2, p1, v1
+
+    aget p1, p1, v10
+
+    invoke-static {p2, p1}, LEi/a;->r(II)I
+
+    move-result p1
+
+    :goto_10
+    iget-object p2, p0, LEi/a;->c:[I
+
+    aget v0, p2, v5
+
+    if-le v0, p1, :cond_26
+
+    aput p1, p2, v5
+
+    :cond_26
+    invoke-virtual {p0}, LEi/a;->D()V
+
+    return-void
+
+    :cond_27
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p0, v8}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_28
+    if-eqz p2, :cond_2c
+
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget v1, p1, v2
+
+    if-nez v1, :cond_29
+
+    aget v1, p1, v0
+
+    rsub-int/lit8 v1, v1, -0x1
+
+    aput v1, p1, v0
+
+    :cond_29
+    aget v1, p1, v0
+
+    add-int/2addr v1, p2
+
+    aput v1, p1, v0
+
+    invoke-virtual {p0, v1}, LEi/a;->z(I)Z
+
+    move-result p1
+
+    iget-object p2, p0, LEi/a;->c:[I
+
+    aget p2, p2, v4
+
+    invoke-static {p2, p1}, LEi/a;->t(IZ)I
+
+    move-result p1
+
+    iget-object p2, p0, LEi/a;->c:[I
+
+    aget v0, p2, v3
+
+    if-le v0, p1, :cond_2a
+
+    aput p1, p2, v3
+
+    :cond_2a
+    invoke-virtual {p0}, LEi/a;->E()V
+
+    return-void
+
+    :cond_2b
+    if-eqz p2, :cond_2c
+
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget v2, p1, v2
+
+    add-int/2addr p2, v2
+
+    rem-int/2addr p2, v1
+
+    if-eq v2, p2, :cond_2c
+
+    if-nez v2, :cond_2c
+
+    aget p2, p1, v0
+
+    rsub-int/lit8 p2, p2, -0x1
+
+    aput p2, p1, v0
+
+    invoke-virtual {p0}, LEi/a;->E()V
+
+    :cond_2c
+    return-void
+
+    :cond_2d
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "Field out of range [0-25]: "
+
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x14
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final clone()Ljava/lang/Object;
+    .locals 2
+
+    :try_start_0
+    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LEi/a;
+
+    iget-object v1, p0, LEi/a;->c:[I
+
+    invoke-virtual {v1}, [I->clone()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, [I
+
+    iput-object v1, v0, LEi/a;->c:[I
+
+    iget-object p0, p0, LEi/a;->b:Ljava/util/TimeZone;
+
+    invoke-virtual {p0}, Ljava/util/TimeZone;->clone()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/TimeZone;
+
+    iput-object p0, v0, LEi/a;->b:Ljava/util/TimeZone;
+    :try_end_0
+    .catch Ljava/lang/CloneNotSupportedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :catch_0
+    move-exception p0
+
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+.end method
+
+.method public final compareTo(Ljava/lang/Object;)I
+    .locals 2
+
+    check-cast p1, LEi/a;
+
+    iget-wide v0, p0, LEi/a;->a:J
+
+    iget-wide p0, p1, LEi/a;->a:J
+
+    cmp-long p0, v0, p0
+
+    if-gez p0, :cond_0
+
+    const/4 p0, -0x1
+
+    return p0
+
+    :cond_0
+    if-nez p0, :cond_1
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final d(Ljava/lang/StringBuilder;ZZ)V
+    .locals 2
+
+    const/16 v0, 0x17
+
+    invoke-virtual {p0, v0}, LEi/a;->w(I)I
+
+    move-result v0
+
+    const/16 v1, 0x18
+
+    invoke-virtual {p0, v1}, LEi/a;->w(I)I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    if-gez p0, :cond_0
+
+    neg-int p0, p0
+
+    const/16 v0, 0x2d
+
+    goto :goto_0
+
+    :cond_0
+    const/16 v0, 0x2b
+
+    :goto_0
+    if-eqz p2, :cond_1
+
+    const-string p2, "GMT"
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_1
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    const p2, 0x36ee80
+
+    div-int v0, p0, p2
+
+    const/4 v1, 0x2
+
+    invoke-static {p1, v1, v0}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    if-eqz p3, :cond_2
+
+    const/16 p3, 0x3a
+
+    invoke-virtual {p1, p3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :cond_2
+    rem-int/2addr p0, p2
+
+    const p2, 0xea60
+
+    div-int/2addr p0, p2
+
+    invoke-static {p1, v1, p0}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-eq p1, p0, :cond_1
+
+    instance-of v0, p1, LEi/a;
+
+    if-eqz v0, :cond_0
+
+    iget-wide v0, p0, LEi/a;->a:J
+
+    check-cast p1, LEi/a;
+
+    iget-wide p0, p1, LEi/a;->a:J
+
+    cmp-long p0, v0, p0
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final g()V
+    .locals 3
+
+    invoke-virtual {p0}, LEi/a;->o()J
+
+    move-result-wide v0
+
+    invoke-virtual {p0}, LEi/a;->F()Z
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    invoke-virtual {p0, v0, v1}, LEi/a;->l(J)V
+
+    invoke-virtual {p0}, LEi/a;->p()V
+
+    invoke-virtual {p0, v0, v1}, LEi/a;->m(J)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    iget-wide v0, p0, LEi/a;->a:J
+
+    const/16 p0, 0x20
+
+    ushr-long v2, v0, p0
+
+    xor-long/2addr v0, v2
+
+    long-to-int p0, v0
+
+    return p0
+.end method
+
+.method public final l(J)V
+    .locals 7
+
+    const-wide/16 v0, -0x63c1
+
+    sub-long/2addr p1, v0
+
+    long-to-int p1, p1
+
+    iget-object p2, p0, LEi/a;->c:[I
+
+    const/4 v0, 0x1
+
+    aget p2, p2, v0
+
+    const/16 v1, 0x834
+
+    if-lt p2, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    add-int/lit8 v1, p2, 0x1
+
+    :goto_0
+    sget-object p2, LEi/a;->i:[I
+
+    add-int/lit16 v2, v1, -0x76c
+
+    aget p2, p2, v2
+
+    sub-int/2addr p1, p2
+
+    if-gez p1, :cond_1
+
+    add-int/lit8 v1, v1, -0x1
+
+    invoke-static {v1}, LEi/a;->s(I)I
+
+    move-result p2
+
+    add-int/2addr p1, p2
+
+    :cond_1
+    if-gez p1, :cond_2
+
+    add-int/lit8 v1, v1, -0x1
+
+    invoke-static {v1}, LEi/a;->s(I)I
+
+    move-result p2
+
+    add-int/2addr p1, p2
+
+    :cond_2
+    iget-object p2, p0, LEi/a;->c:[I
+
+    const/4 v2, 0x2
+
+    aput v1, p2, v2
+
+    add-int/lit8 v2, p1, 0x1
+
+    const/16 v3, 0xd
+
+    aput v2, p2, v3
+
+    invoke-static {v1}, LEi/a;->A(I)I
+
+    move-result p2
+
+    const/4 v2, 0x0
+
+    move v3, v2
+
+    move v4, v3
+
+    move v5, v4
+
+    :goto_1
+    const/16 v6, 0xc
+
+    if-ge v3, v6, :cond_5
+
+    if-lez p1, :cond_5
+
+    if-ltz p2, :cond_3
+
+    add-int/lit8 v5, p2, 0x1
+
+    if-ne v3, v5, :cond_3
+
+    if-nez v4, :cond_3
+
+    add-int/lit8 v3, v3, -0x1
+
+    invoke-static {v1}, LEi/a;->B(I)I
+
+    move-result v4
+
+    move v5, v4
+
+    move v4, v0
+
+    goto :goto_2
+
+    :cond_3
+    invoke-static {v1, v3}, LEi/a;->r(II)I
+
+    move-result v5
+
+    :goto_2
+    if-eqz v4, :cond_4
+
+    add-int/lit8 v6, p2, 0x1
+
+    if-ne v3, v6, :cond_4
+
+    move v4, v2
+
+    :cond_4
+    sub-int/2addr p1, v5
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_1
+
+    :cond_5
+    if-nez p1, :cond_7
+
+    if-lez p2, :cond_7
+
+    add-int/2addr p2, v0
+
+    if-ne v3, p2, :cond_7
+
+    if-eqz v4, :cond_6
+
+    goto :goto_3
+
+    :cond_6
+    add-int/lit8 v3, v3, -0x1
+
+    move v2, v0
+
+    goto :goto_3
+
+    :cond_7
+    move v2, v4
+
+    :goto_3
+    if-gez p1, :cond_8
+
+    add-int/2addr p1, v5
+
+    add-int/lit8 v3, v3, -0x1
+
+    :cond_8
+    iget-object p0, p0, LEi/a;->c:[I
+
+    const/16 p2, 0x8
+
+    aput v2, p0, p2
+
+    const/4 p2, 0x6
+
+    aput v3, p0, p2
+
+    const/16 p2, 0xa
+
+    add-int/2addr p1, v0
+
+    aput p1, p0, p2
+
+    return-void
+.end method
+
+.method public final m(J)V
+    .locals 8
+
+    iget-object v0, p0, LEi/a;->c:[I
+
+    const/4 v1, 0x2
+
+    aget v2, v0, v1
+
+    add-int/lit16 v3, v2, -0x760
+
+    int-to-long v3, v3
+
+    const/16 v5, 0xc
+
+    invoke-static {v3, v4, v5}, LEi/a;->C(JI)I
+
+    move-result v3
+
+    const/4 v4, 0x3
+
+    aput v3, v0, v4
+
+    iget-object v0, p0, LEi/a;->c:[I
+
+    add-int/lit16 v2, v2, -0x748
+
+    int-to-long v2, v2
+
+    const/16 v4, 0x3c
+
+    invoke-static {v2, v3, v4}, LEi/a;->C(JI)I
+
+    move-result v2
+
+    const/4 v3, 0x4
+
+    aput v2, v0, v3
+
+    iget-object v0, p0, LEi/a;->c:[I
+
+    const/4 v2, 0x1
+
+    aget v3, v0, v2
+
+    const/4 v6, 0x5
+
+    aget v0, v0, v6
+
+    invoke-static {v3, v0}, LEi/a;->K(II)I
+
+    move-result v0
+
+    shr-int/lit8 v0, v0, 0x8
+
+    iget-object v3, p0, LEi/a;->c:[I
+
+    aget v7, v3, v2
+
+    add-int/lit16 v7, v7, -0x76c
+
+    mul-int/2addr v7, v5
+
+    aget v6, v3, v6
+
+    add-int/2addr v7, v6
+
+    const/16 v6, 0x9
+
+    aget v6, v3, v6
+
+    if-lt v6, v0, :cond_0
+
+    add-int/lit8 v7, v7, 0x1
+
+    :cond_0
+    add-int/2addr v7, v5
+
+    int-to-long v6, v7
+
+    invoke-static {v6, v7, v4}, LEi/a;->C(JI)I
+
+    move-result v0
+
+    const/4 v6, 0x7
+
+    aput v0, v3, v6
+
+    const-wide/16 v6, -0x63c1
+
+    sub-long/2addr p1, v6
+
+    long-to-int p1, p1
+
+    iget-object p2, p0, LEi/a;->c:[I
+
+    add-int/lit8 v0, p1, 0x28
+
+    int-to-long v6, v0
+
+    invoke-static {v6, v7, v4}, LEi/a;->C(JI)I
+
+    move-result v0
+
+    const/16 v3, 0xb
+
+    aput v0, p2, v3
+
+    iget-object p0, p0, LEi/a;->c:[I
+
+    mul-int/2addr p1, v5
+
+    const/16 p2, 0x12
+
+    aget p2, p0, p2
+
+    add-int/2addr p2, v2
+
+    rem-int/lit8 p2, p2, 0x18
+
+    div-int/2addr p2, v1
+
+    add-int/2addr p2, p1
+
+    int-to-long p1, p2
+
+    invoke-static {p1, p2, v4}, LEi/a;->C(JI)I
+
+    move-result p1
+
+    const/16 p2, 0x13
+
+    aput p1, p0, p2
+
+    return-void
+.end method
+
+.method public final n(JJ)V
+    .locals 8
+
+    const-wide v0, -0xb1d069b5400L
+
+    cmp-long v2, p3, v0
+
+    const/16 v3, 0x7b2
+
+    if-gez v2, :cond_0
+
+    iget v2, p0, LEi/a;->d:I
+
+    int-to-long v4, v2
+
+    :goto_0
+    sub-long v4, p1, v4
+
+    goto :goto_1
+
+    :cond_0
+    move-wide v4, p1
+
+    :goto_1
+    const-wide/16 v6, 0x16d
+
+    div-long v6, v4, v6
+
+    long-to-int v2, v6
+
+    if-eqz v2, :cond_1
+
+    add-int/2addr v3, v2
+
+    int-to-long v4, v3
+
+    invoke-virtual {p0, v4, v5}, LEi/a;->q(J)J
+
+    move-result-wide v4
+
+    goto :goto_0
+
+    :cond_1
+    const-wide/16 v6, 0x0
+
+    cmp-long v2, v4, v6
+
+    if-gez v2, :cond_2
+
+    add-int/lit8 v3, v3, -0x1
+
+    invoke-virtual {p0, v3}, LEi/a;->u(I)I
+
+    move-result v2
+
+    int-to-long v6, v2
+
+    add-long/2addr v4, v6
+
+    :cond_2
+    iget-object v2, p0, LEi/a;->c:[I
+
+    const/4 v6, 0x1
+
+    aput v3, v2, v6
+
+    long-to-int v4, v4
+
+    add-int/lit8 v5, v4, 0x1
+
+    const/16 v7, 0xc
+
+    aput v5, v2, v7
+
+    const/16 v2, 0x62e
+
+    if-ne v3, v2, :cond_3
+
+    cmp-long p3, v0, p3
+
+    if-gtz p3, :cond_3
+
+    add-int/lit8 v5, v4, 0xb
+
+    :cond_3
+    div-int/lit8 p3, v5, 0x20
+
+    invoke-virtual {p0, v3}, LEi/a;->z(I)Z
+
+    move-result p4
+
+    sget-object v0, LEi/a;->f:[I
+
+    if-eqz p4, :cond_4
+
+    if-le p3, v6, :cond_4
+
+    aget v0, v0, p3
+
+    add-int/2addr v0, v6
+
+    goto :goto_2
+
+    :cond_4
+    aget v0, v0, p3
+
+    :goto_2
+    sub-int/2addr v5, v0
+
+    invoke-static {p3, p4}, LEi/a;->t(IZ)I
+
+    move-result v0
+
+    if-le v5, v0, :cond_5
+
+    invoke-static {p3, p4}, LEi/a;->t(IZ)I
+
+    move-result p4
+
+    sub-int/2addr v5, p4
+
+    add-int/lit8 p3, p3, 0x1
+
+    :cond_5
+    iget-object p0, p0, LEi/a;->c:[I
+
+    const/4 p4, 0x5
+
+    aput p3, p0, p4
+
+    const/16 p3, 0x9
+
+    aput v5, p0, p3
+
+    const-wide/16 p3, 0x3
+
+    sub-long/2addr p1, p3
+
+    const/4 p3, 0x7
+
+    invoke-static {p1, p2, p3}, LEi/a;->C(JI)I
+
+    move-result p1
+
+    add-int/2addr p1, v6
+
+    const/16 p2, 0xe
+
+    aput p1, p0, p2
+
+    return-void
+.end method
+
+.method public final o()J
+    .locals 24
+
+    move-object/from16 v0, p0
+
+    iget-object v1, v0, LEi/a;->c:[I
+
+    iget-object v2, v0, LEi/a;->b:Ljava/util/TimeZone;
+
+    invoke-virtual {v2}, Ljava/util/TimeZone;->getRawOffset()I
+
+    move-result v2
+
+    const/16 v3, 0x17
+
+    aput v2, v1, v3
+
+    iget-wide v1, v0, LEi/a;->a:J
+
+    const-wide/32 v4, 0x5265c00
+
+    div-long v6, v1, v4
+
+    rem-long/2addr v1, v4
+
+    long-to-int v1, v1
+
+    const-wide/16 v4, 0x1
+
+    const v2, 0x5265c00
+
+    if-gez v1, :cond_0
+
+    add-int/2addr v1, v2
+
+    sub-long/2addr v6, v4
+
+    :cond_0
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v3
+
+    add-int/2addr v1, v8
+
+    :goto_0
+    if-gez v1, :cond_1
+
+    add-int/2addr v1, v2
+
+    sub-long/2addr v6, v4
+
+    goto :goto_0
+
+    :cond_1
+    move v14, v1
+
+    :goto_1
+    if-lt v14, v2, :cond_2
+
+    sub-int/2addr v14, v2
+
+    add-long/2addr v6, v4
+
+    goto :goto_1
+
+    :cond_2
+    iget-object v1, v0, LEi/a;->c:[I
+
+    aget v1, v1, v3
+
+    iget-wide v8, v0, LEi/a;->a:J
+
+    int-to-long v10, v1
+
+    add-long/2addr v10, v8
+
+    const-wide/16 v15, 0x0
+
+    cmp-long v12, v8, v15
+
+    const-wide/high16 v17, -0x8000000000000000L
+
+    const-wide v19, 0x7fffffffffffffffL
+
+    if-lez v12, :cond_3
+
+    cmp-long v12, v10, v15
+
+    if-gez v12, :cond_3
+
+    if-lez v1, :cond_3
+
+    move-wide/from16 v10, v19
+
+    goto :goto_2
+
+    :cond_3
+    cmp-long v8, v8, v15
+
+    if-gez v8, :cond_4
+
+    cmp-long v8, v10, v15
+
+    if-lez v8, :cond_4
+
+    if-gez v1, :cond_4
+
+    move-wide/from16 v10, v17
+
+    :cond_4
+    :goto_2
+    invoke-virtual {v0, v6, v7, v10, v11}, LEi/a;->n(JJ)V
+
+    iget-object v1, v0, LEi/a;->c:[I
+
+    const/16 v21, 0x1
+
+    aget v10, v1, v21
+
+    const/16 v22, 0x5
+
+    const/16 v23, 0x0
+
+    if-gtz v10, :cond_5
+
+    move/from16 v1, v23
+
+    goto :goto_3
+
+    :cond_5
+    iget-object v8, v0, LEi/a;->b:Ljava/util/TimeZone;
+
+    aget v11, v1, v22
+
+    const/16 v9, 0x9
+
+    aget v12, v1, v9
+
+    const/16 v9, 0xe
+
+    aget v13, v1, v9
+
+    const/4 v9, 0x1
+
+    invoke-virtual/range {v8 .. v14}, Ljava/util/TimeZone;->getOffset(IIIIII)I
+
+    move-result v1
+
+    :goto_3
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v9, v8, v21
+
+    if-lez v9, :cond_6
+
+    aget v9, v8, v3
+
+    sub-int/2addr v1, v9
+
+    goto :goto_4
+
+    :cond_6
+    move/from16 v1, v23
+
+    :goto_4
+    const/16 v9, 0x18
+
+    aput v1, v8, v9
+
+    if-eqz v1, :cond_c
+
+    add-int/2addr v14, v1
+
+    if-gez v14, :cond_7
+
+    add-int/2addr v14, v2
+
+    sub-long v4, v6, v4
+
+    goto :goto_5
+
+    :cond_7
+    if-lt v14, v2, :cond_8
+
+    sub-int/2addr v14, v2
+
+    add-long/2addr v4, v6
+
+    goto :goto_5
+
+    :cond_8
+    move-wide v4, v6
+
+    :goto_5
+    cmp-long v2, v6, v4
+
+    if-eqz v2, :cond_b
+
+    aget v2, v8, v3
+
+    sub-int/2addr v1, v2
+
+    iget-wide v2, v0, LEi/a;->a:J
+
+    int-to-long v6, v1
+
+    add-long/2addr v6, v2
+
+    cmp-long v8, v2, v15
+
+    if-lez v8, :cond_9
+
+    cmp-long v8, v6, v15
+
+    if-gez v8, :cond_9
+
+    if-lez v1, :cond_9
+
+    move-wide/from16 v6, v19
+
+    goto :goto_6
+
+    :cond_9
+    cmp-long v2, v2, v15
+
+    if-gez v2, :cond_a
+
+    cmp-long v2, v6, v15
+
+    if-lez v2, :cond_a
+
+    if-gez v1, :cond_a
+
+    move-wide/from16 v6, v17
+
+    :cond_a
+    :goto_6
+    invoke-virtual {v0, v4, v5, v6, v7}, LEi/a;->n(JJ)V
+
+    :cond_b
+    move-wide v6, v4
+
+    :cond_c
+    iget-object v0, v0, LEi/a;->c:[I
+
+    aget v1, v0, v21
+
+    if-gtz v1, :cond_d
+
+    aput v23, v0, v23
+
+    rsub-int/lit8 v1, v1, 0x1
+
+    aput v1, v0, v21
+
+    goto :goto_7
+
+    :cond_d
+    aput v21, v0, v23
+
+    :goto_7
+    rem-int/lit16 v1, v14, 0x3e8
+
+    const/16 v2, 0x16
+
+    aput v1, v0, v2
+
+    div-int/lit16 v14, v14, 0x3e8
+
+    rem-int/lit8 v1, v14, 0x3c
+
+    const/16 v2, 0x15
+
+    aput v1, v0, v2
+
+    div-int/lit8 v14, v14, 0x3c
+
+    rem-int/lit8 v1, v14, 0x3c
+
+    const/16 v2, 0x14
+
+    aput v1, v0, v2
+
+    div-int/lit8 v14, v14, 0x3c
+
+    rem-int/2addr v14, v9
+
+    const/16 v1, 0x12
+
+    aput v14, v0, v1
+
+    const/16 v1, 0xb
+
+    if-le v14, v1, :cond_e
+
+    move/from16 v1, v21
+
+    goto :goto_8
+
+    :cond_e
+    move/from16 v1, v23
+
+    :goto_8
+    const/16 v2, 0x11
+
+    aput v1, v0, v2
+
+    const/16 v1, 0x10
+
+    packed-switch v14, :pswitch_data_0
+
+    return-wide v6
+
+    :pswitch_0
+    const/4 v2, 0x6
+
+    aput v2, v0, v1
+
+    return-wide v6
+
+    :pswitch_1
+    aput v22, v0, v1
+
+    return-wide v6
+
+    :pswitch_2
+    const/4 v2, 0x4
+
+    aput v2, v0, v1
+
+    return-wide v6
+
+    :pswitch_3
+    const/4 v2, 0x3
+
+    aput v2, v0, v1
+
+    return-wide v6
+
+    :pswitch_4
+    const/4 v2, 0x2
+
+    aput v2, v0, v1
+
+    return-wide v6
+
+    :pswitch_5
+    aput v21, v0, v1
+
+    return-wide v6
+
+    :pswitch_6
+    aput v23, v0, v1
+
+    return-wide v6
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_4
+        :pswitch_4
+        :pswitch_4
+        :pswitch_4
+        :pswitch_4
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final p()V
+    .locals 6
+
+    iget-object v0, p0, LEi/a;->c:[I
+
+    const/4 v1, 0x1
+
+    aget v2, v0, v1
+
+    const/4 v3, 0x5
+
+    aget v0, v0, v3
+
+    invoke-static {v2, v0}, LEi/a;->K(II)I
+
+    move-result v0
+
+    iget-object p0, p0, LEi/a;->c:[I
+
+    const/16 v2, 0x9
+
+    aget v2, p0, v2
+
+    shr-int/lit8 v4, v0, 0x8
+
+    const/16 v5, 0xf
+
+    if-ne v2, v4, :cond_0
+
+    aget v0, p0, v3
+
+    mul-int/lit8 v0, v0, 0x2
+
+    add-int/2addr v0, v1
+
+    aput v0, p0, v5
+
+    return-void
+
+    :cond_0
+    and-int/lit16 v0, v0, 0xff
+
+    if-ne v2, v0, :cond_1
+
+    aget v0, p0, v3
+
+    mul-int/lit8 v0, v0, 0x2
+
+    add-int/lit8 v0, v0, 0x2
+
+    aput v0, p0, v5
+
+    return-void
+
+    :cond_1
+    const/4 v0, 0x0
+
+    aput v0, p0, v5
+
+    return-void
+.end method
+
+.method public final q(J)J
+    .locals 14
+
+    const-wide/16 v0, 0x7b2
+
+    cmp-long v2, p1, v0
+
+    iget p0, p0, LEi/a;->d:I
+
+    const-wide/16 v3, 0x190
+
+    const-wide/16 v5, 0x64
+
+    const/16 v7, 0x62e
+
+    const-wide/16 v8, 0x4
+
+    const-wide/16 v10, 0x16d
+
+    if-ltz v2, :cond_3
+
+    sub-long v0, p1, v0
+
+    mul-long/2addr v0, v10
+
+    const-wide/16 v10, 0x7b1
+
+    sub-long v10, p1, v10
+
+    div-long/2addr v10, v8
+
+    add-long/2addr v10, v0
+
+    int-to-long v0, v7
+
+    cmp-long v0, p1, v0
+
+    if-lez v0, :cond_0
+
+    const-wide/16 v0, 0x76d
+
+    sub-long v0, p1, v0
+
+    div-long/2addr v0, v5
+
+    const-wide/16 v5, 0x641
+
+    sub-long v5, p1, v5
+
+    div-long/2addr v5, v3
+
+    sub-long/2addr v0, v5
+
+    sub-long/2addr v10, v0
+
+    return-wide v10
+
+    :cond_0
+    if-nez v0, :cond_1
+
+    const/16 p0, 0xa
+
+    int-to-long v0, p0
+
+    add-long/2addr v10, v0
+
+    return-wide v10
+
+    :cond_1
+    const/16 v0, 0x62d
+
+    int-to-long v0, v0
+
+    cmp-long v0, p1, v0
+
+    if-nez v0, :cond_2
+
+    const/4 p0, 0x0
+
+    int-to-long v0, p0
+
+    add-long/2addr v10, v0
+
+    return-wide v10
+
+    :cond_2
+    int-to-long v0, p0
+
+    add-long/2addr v10, v0
+
+    return-wide v10
+
+    :cond_3
+    int-to-long v12, v7
+
+    cmp-long v2, p1, v12
+
+    const-wide/16 v12, 0x7b4
+
+    if-gtz v2, :cond_4
+
+    sub-long v0, p1, v0
+
+    mul-long/2addr v0, v10
+
+    sub-long v2, p1, v12
+
+    div-long/2addr v2, v8
+
+    add-long/2addr v2, v0
+
+    int-to-long v0, p0
+
+    add-long/2addr v2, v0
+
+    return-wide v2
+
+    :cond_4
+    sub-long v0, p1, v0
+
+    mul-long/2addr v0, v10
+
+    sub-long v10, p1, v12
+
+    div-long/2addr v10, v8
+
+    add-long/2addr v10, v0
+
+    const-wide/16 v0, 0x7d0
+
+    sub-long v0, p1, v0
+
+    div-long v5, v0, v5
+
+    sub-long/2addr v10, v5
+
+    div-long/2addr v0, v3
+
+    add-long/2addr v0, v10
+
+    return-wide v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    sget-object v0, Lai/l;->b:Lai/l$e;
+
+    invoke-virtual {v0}, Lai/l$b;->a()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/StringBuilder;
+
+    const-class v1, LEi/a;
+
+    const-string v2, "[time"
+
+    invoke-static {v1, v0, v2}, LAc/u;->f(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+
+    iget-wide v1, p0, LEi/a;->a:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ",zone="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LEi/a;->b:Ljava/util/TimeZone;
+
+    invoke-virtual {v1}, Ljava/util/TimeZone;->getID()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/4 v1, 0x0
+
+    :goto_0
+    const/16 v2, 0x19
+
+    if-ge v1, v2, :cond_0
+
+    const/16 v2, 0x2c
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    sget-object v2, LEi/a;->g:[Ljava/lang/String;
+
+    aget-object v2, v2, v1
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v2, 0x3d
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, LEi/a;->c:[I
+
+    aget v2, v2, v1
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/16 p0, 0x5d
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v1, Lai/l;->b:Lai/l$e;
+
+    invoke-virtual {v1, v0}, Lai/l$b;->b(Ljava/lang/Object;)V
+
+    return-object p0
+.end method
+
+.method public final u(I)I
+    .locals 1
+
+    invoke-virtual {p0, p1}, LEi/a;->z(I)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/16 p0, 0x16e
+
+    goto :goto_0
+
+    :cond_0
+    const/16 p0, 0x16d
+
+    :goto_0
+    const/16 v0, 0x62e
+
+    if-ne p1, v0, :cond_1
+
+    add-int/lit8 p0, p0, -0xa
+
+    :cond_1
+    return p0
+.end method
+
+.method public final v(Landroid/content/Context;Ljava/lang/StringBuilder;Ljava/lang/CharSequence;)V
+    .locals 20
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p2
+
+    move-object/from16 v2, p3
+
+    invoke-static/range {p1 .. p1}, LEi/b;->a(Landroid/content/Context;)LEi/b;
+
+    move-result-object v3
+
+    invoke-interface {v2}, Ljava/lang/CharSequence;->length()I
+
+    move-result v4
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    :goto_0
+    if-ge v6, v4, :cond_24
+
+    invoke-interface {v2, v6}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v8
+
+    const/16 v10, 0x27
+
+    if-eqz v7, :cond_2
+
+    if-ne v8, v10, :cond_1
+
+    add-int/lit8 v10, v6, 0x1
+
+    if-ge v10, v4, :cond_0
+
+    invoke-interface {v2, v10}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v11
+
+    if-ne v11, v8, :cond_0
+
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :goto_1
+    move v6, v10
+
+    :goto_2
+    const/4 v8, 0x1
+
+    const/4 v10, 0x0
+
+    goto/16 :goto_c
+
+    :cond_0
+    const/4 v7, 0x0
+
+    goto :goto_2
+
+    :cond_1
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_7
+
+    :cond_2
+    if-ne v8, v10, :cond_4
+
+    add-int/lit8 v10, v6, 0x1
+
+    if-ge v10, v4, :cond_3
+
+    invoke-interface {v2, v10}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v11
+
+    if-ne v11, v8, :cond_3
+
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_1
+
+    :cond_3
+    const/4 v7, 0x1
+
+    goto :goto_2
+
+    :cond_4
+    const/16 v10, 0x41
+
+    if-lt v8, v10, :cond_23
+
+    const/16 v11, 0x7a
+
+    if-gt v8, v11, :cond_23
+
+    sget-object v12, LEi/a;->h:[I
+
+    add-int/lit8 v13, v8, -0x41
+
+    aget v14, v12, v13
+
+    if-ltz v14, :cond_23
+
+    const/4 v14, 0x1
+
+    :goto_3
+    add-int/lit8 v15, v6, 0x1
+
+    const/16 p1, 0x1
+
+    if-ge v15, v4, :cond_5
+
+    invoke-interface {v2, v15}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v9
+
+    if-ne v9, v8, :cond_5
+
+    add-int/lit8 v14, v14, 0x1
+
+    move v6, v15
+
+    goto :goto_3
+
+    :cond_5
+    aget v9, v12, v13
+
+    const/4 v12, 0x3
+
+    if-eq v8, v10, :cond_21
+
+    const/16 v10, 0x53
+
+    if-eq v8, v10, :cond_14
+
+    const/16 v10, 0x61
+
+    const/4 v13, 0x2
+
+    if-eq v8, v10, :cond_1f
+
+    const/16 v10, 0x68
+
+    const/16 v16, 0xc
+
+    if-eq v8, v10, :cond_1d
+
+    const/16 v10, 0x6b
+
+    if-eq v8, v10, :cond_1c
+
+    const/16 v10, 0x6d
+
+    if-eq v8, v10, :cond_14
+
+    const/16 v10, 0x44
+
+    if-eq v8, v10, :cond_14
+
+    const/16 v10, 0x45
+
+    const/16 v17, 0x12
+
+    const/4 v15, 0x4
+
+    const/16 v18, 0x0
+
+    const/4 v5, 0x5
+
+    if-eq v8, v10, :cond_7
+
+    const/16 v10, 0x59
+
+    const/16 v19, 0xa
+
+    if-eq v8, v10, :cond_18
+
+    const/16 v10, 0x5a
+
+    if-eq v8, v10, :cond_15
+
+    const/16 v10, 0x73
+
+    if-eq v8, v10, :cond_14
+
+    const/16 v10, 0x74
+
+    if-eq v8, v10, :cond_13
+
+    const/16 v10, 0x79
+
+    if-eq v8, v10, :cond_11
+
+    if-eq v8, v11, :cond_d
+
+    packed-switch v8, :pswitch_data_0
+
+    packed-switch v8, :pswitch_data_1
+
+    packed-switch v8, :pswitch_data_2
+
+    goto :goto_4
+
+    :pswitch_0
+    if-eq v14, v13, :cond_6
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->chinese_days:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v19
+
+    add-int/lit8 v8, v8, -0x1
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :goto_4
+    move/from16 v10, v18
+
+    goto/16 :goto_b
+
+    :cond_6
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->heavenly_stems:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/16 v9, 0xb
+
+    aget v8, v8, v9
+
+    rem-int/lit8 v8, v8, 0xa
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->earthly_branches:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v9
+
+    rem-int/lit8 v8, v8, 0xc
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_4
+
+    :pswitch_1
+    move/from16 v10, v18
+
+    goto/16 :goto_a
+
+    :cond_7
+    :pswitch_2
+    move/from16 v10, v18
+
+    goto/16 :goto_9
+
+    :pswitch_3
+    if-eq v14, v13, :cond_8
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->chinese_leap_months:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/16 v9, 0x8
+
+    aget v8, v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->chinese_months:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/4 v9, 0x6
+
+    aget v8, v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_4
+
+    :cond_8
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->heavenly_stems:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/4 v9, 0x7
+
+    aget v8, v8, v9
+
+    rem-int/lit8 v8, v8, 0xa
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->earthly_branches:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v9
+
+    rem-int/lit8 v8, v8, 0xc
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_4
+
+    :pswitch_4
+    if-ge v14, v12, :cond_9
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v5, v8, v5
+
+    add-int/lit8 v5, v5, 0x1
+
+    invoke-static {v1, v14, v5}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    goto/16 :goto_4
+
+    :cond_9
+    if-ne v14, v15, :cond_a
+
+    iget-object v8, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v9, LDi/a;->months:I
+
+    invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v9, v0, LEi/a;->c:[I
+
+    aget v5, v9, v5
+
+    aget-object v5, v8, v5
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_4
+
+    :cond_a
+    if-ne v14, v5, :cond_b
+
+    iget-object v8, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v9, LDi/a;->months_shortest:I
+
+    invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v9, v0, LEi/a;->c:[I
+
+    aget v5, v9, v5
+
+    aget-object v5, v8, v5
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_4
+
+    :cond_b
+    iget-object v8, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v9, LDi/a;->months_short:I
+
+    invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v9, v0, LEi/a;->c:[I
+
+    aget v5, v9, v5
+
+    aget-object v5, v8, v5
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_4
+
+    :pswitch_5
+    iget-object v5, v0, LEi/a;->c:[I
+
+    aget v5, v5, v17
+
+    rem-int/lit8 v5, v5, 0xc
+
+    invoke-static {v1, v14, v5}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    goto/16 :goto_4
+
+    :pswitch_6
+    const/16 v5, 0x13
+
+    if-ne v14, v13, :cond_c
+
+    iget-object v8, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v9, LDi/a;->heavenly_stems:I
+
+    invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v9, v0, LEi/a;->c:[I
+
+    aget v9, v9, v5
+
+    rem-int/lit8 v9, v9, 0xa
+
+    aget-object v8, v8, v9
+
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_c
+    iget-object v8, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v9, LDi/a;->earthly_branches:I
+
+    invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v9, v0, LEi/a;->c:[I
+
+    aget v5, v9, v5
+
+    rem-int/lit8 v5, v5, 0xc
+
+    aget-object v5, v8, v5
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_4
+
+    :pswitch_7
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->eras:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v18
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_4
+
+    :cond_d
+    iget-object v5, v0, LEi/a;->b:Ljava/util/TimeZone;
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/16 v9, 0x18
+
+    aget v8, v8, v9
+
+    if-eqz v8, :cond_e
+
+    move/from16 v8, p1
+
+    goto :goto_5
+
+    :cond_e
+    move/from16 v8, v18
+
+    :goto_5
+    if-eq v14, v15, :cond_f
+
+    move/from16 v9, v18
+
+    goto :goto_6
+
+    :cond_f
+    move/from16 v9, p1
+
+    :goto_6
+    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+
+    move-result-object v10
+
+    invoke-virtual {v5, v8, v9, v10}, Ljava/util/TimeZone;->getDisplayName(ZILjava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_10
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_4
+
+    :cond_10
+    move/from16 v5, v18
+
+    invoke-virtual {v0, v1, v5, v5}, LEi/a;->d(Ljava/lang/StringBuilder;ZZ)V
+
+    move v10, v5
+
+    goto/16 :goto_b
+
+    :cond_11
+    if-ne v14, v13, :cond_12
+
+    iget-object v5, v0, LEi/a;->c:[I
+
+    aget v5, v5, p1
+
+    rem-int/lit8 v5, v5, 0x64
+
+    invoke-static {v1, v14, v5}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    :goto_7
+    const/4 v10, 0x0
+
+    goto/16 :goto_b
+
+    :cond_12
+    iget-object v5, v0, LEi/a;->c:[I
+
+    aget v5, v5, p1
+
+    invoke-static {v1, v14, v5}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    goto :goto_7
+
+    :cond_13
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->solar_terms:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/16 v9, 0xf
+
+    aget v8, v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_7
+
+    :cond_14
+    const/4 v10, 0x0
+
+    goto/16 :goto_a
+
+    :cond_15
+    if-ne v14, v15, :cond_16
+
+    move/from16 v8, p1
+
+    invoke-virtual {v0, v1, v8, v8}, LEi/a;->d(Ljava/lang/StringBuilder;ZZ)V
+
+    goto :goto_7
+
+    :cond_16
+    move/from16 v8, p1
+
+    if-ne v14, v5, :cond_17
+
+    const/4 v10, 0x0
+
+    invoke-virtual {v0, v1, v10, v8}, LEi/a;->d(Ljava/lang/StringBuilder;ZZ)V
+
+    goto/16 :goto_b
+
+    :cond_17
+    const/4 v10, 0x0
+
+    invoke-virtual {v0, v1, v10, v10}, LEi/a;->d(Ljava/lang/StringBuilder;ZZ)V
+
+    goto/16 :goto_b
+
+    :cond_18
+    move/from16 v10, v18
+
+    if-eq v14, v13, :cond_19
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->chinese_digits:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v13
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v9
+
+    :goto_8
+    if-lez v8, :cond_22
+
+    rem-int/lit8 v11, v8, 0xa
+
+    div-int/lit8 v8, v8, 0xa
+
+    aget-object v11, v5, v11
+
+    invoke-virtual {v1, v9, v11}, Ljava/lang/StringBuilder;->insert(ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_8
+
+    :cond_19
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->heavenly_stems:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v15
+
+    rem-int/lit8 v8, v8, 0xa
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->earthly_branches:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v15
+
+    rem-int/lit8 v8, v8, 0xc
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_b
+
+    :goto_9
+    const/16 v8, 0xe
+
+    if-ne v14, v15, :cond_1a
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v9, LDi/a;->week_days:I
+
+    invoke-virtual {v5, v9}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v9, v0, LEi/a;->c:[I
+
+    aget v8, v9, v8
+
+    const/4 v9, 0x1
+
+    sub-int/2addr v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_b
+
+    :cond_1a
+    const/4 v9, 0x1
+
+    if-ne v14, v5, :cond_1b
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v11, LDi/a;->week_days_shortest:I
+
+    invoke-virtual {v5, v11}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v11, v0, LEi/a;->c:[I
+
+    aget v8, v11, v8
+
+    sub-int/2addr v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto/16 :goto_b
+
+    :cond_1b
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v11, LDi/a;->week_days_short:I
+
+    invoke-virtual {v5, v11}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v11, v0, LEi/a;->c:[I
+
+    aget v8, v11, v8
+
+    sub-int/2addr v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_b
+
+    :cond_1c
+    const/4 v10, 0x0
+
+    const/16 v17, 0x12
+
+    iget-object v5, v0, LEi/a;->c:[I
+
+    aget v5, v5, v17
+
+    invoke-static {v1, v14, v5}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    goto :goto_b
+
+    :cond_1d
+    const/4 v10, 0x0
+
+    const/16 v17, 0x12
+
+    iget-object v5, v0, LEi/a;->c:[I
+
+    aget v5, v5, v17
+
+    rem-int/lit8 v5, v5, 0xc
+
+    if-nez v5, :cond_1e
+
+    move/from16 v5, v16
+
+    :cond_1e
+    invoke-static {v1, v14, v5}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    goto :goto_b
+
+    :cond_1f
+    const/4 v10, 0x0
+
+    if-eq v14, v13, :cond_20
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->am_pms:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/16 v9, 0x11
+
+    aget v8, v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_b
+
+    :cond_20
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->detailed_am_pms:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    const/16 v9, 0x10
+
+    aget v8, v8, v9
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_b
+
+    :goto_a
+    iget-object v5, v0, LEi/a;->c:[I
+
+    aget v5, v5, v9
+
+    invoke-static {v1, v14, v5}, LEi/a;->f(Ljava/lang/StringBuilder;II)V
+
+    goto :goto_b
+
+    :cond_21
+    const/4 v10, 0x0
+
+    iget-object v5, v3, LEi/b;->a:Landroid/content/res/Resources;
+
+    sget v8, LDi/a;->chinese_symbol_animals:I
+
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    iget-object v8, v0, LEi/a;->c:[I
+
+    aget v8, v8, v12
+
+    aget-object v5, v5, v8
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_22
+    :goto_b
+    const/4 v8, 0x1
+
+    goto :goto_c
+
+    :cond_23
+    const/4 v10, 0x0
+
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_b
+
+    :goto_c
+    add-int/2addr v6, v8
+
+    goto/16 :goto_0
+
+    :cond_24
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x47
+        :pswitch_7
+        :pswitch_1
+        :pswitch_6
+    .end packed-switch
+
+    :pswitch_data_1
+    .packed-switch 0x4b
+        :pswitch_5
+        :pswitch_4
+        :pswitch_4
+        :pswitch_3
+    .end packed-switch
+
+    :pswitch_data_2
+    .packed-switch 0x63
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final w(I)I
+    .locals 1
+
+    if-ltz p1, :cond_0
+
+    const/16 v0, 0x19
+
+    if-ge p1, v0, :cond_0
+
+    iget-object p0, p0, LEi/a;->c:[I
+
+    aget p0, p0, p1
+
+    return p0
+
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Field out of range [0-25]: "
+
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final x(I)I
+    .locals 4
+
+    if-ltz p1, :cond_4
+
+    const/16 v0, 0x19
+
+    if-ge p1, v0, :cond_4
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x6
+
+    const/4 v2, 0x2
+
+    const/4 v3, 0x0
+
+    packed-switch p1, :pswitch_data_0
+
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "unsupported field: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    sget-object v1, LEi/a;->g:[Ljava/lang/String;
+
+    aget-object p1, v1, p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :pswitch_0
+    const/16 p0, 0x3e7
+
+    return p0
+
+    :pswitch_1
+    const/16 p0, 0x17
+
+    return p0
+
+    :pswitch_2
+    return v1
+
+    :pswitch_3
+    const/16 p0, 0x18
+
+    return p0
+
+    :pswitch_4
+    const/4 p0, 0x7
+
+    return p0
+
+    :pswitch_5
+    invoke-virtual {p0}, LEi/a;->F()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p0, p0, LEi/a;->c:[I
+
+    aget p0, p0, v2
+
+    invoke-static {p0}, LEi/a;->s(I)I
+
+    move-result p0
+
+    return p0
+
+    :pswitch_6
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget p1, p1, v0
+
+    invoke-virtual {p0, p1}, LEi/a;->u(I)I
+
+    move-result p0
+
+    return p0
+
+    :pswitch_7
+    invoke-virtual {p0}, LEi/a;->F()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    :goto_0
+    return v3
+
+    :cond_1
+    iget-object p0, p0, LEi/a;->c:[I
+
+    const/16 p1, 0x8
+
+    aget p1, p0, p1
+
+    if-ne p1, v0, :cond_2
+
+    aget p0, p0, v2
+
+    invoke-static {p0}, LEi/a;->B(I)I
+
+    move-result p0
+
+    return p0
+
+    :cond_2
+    aget p1, p0, v2
+
+    aget p0, p0, v1
+
+    invoke-static {p1, p0}, LEi/a;->r(II)I
+
+    move-result p0
+
+    return p0
+
+    :pswitch_8
+    iget-object p1, p0, LEi/a;->c:[I
+
+    aget p1, p1, v0
+
+    invoke-virtual {p0, p1}, LEi/a;->z(I)Z
+
+    move-result p1
+
+    iget-object p0, p0, LEi/a;->c:[I
+
+    const/4 v0, 0x5
+
+    aget p0, p0, v0
+
+    invoke-static {p0, p1}, LEi/a;->t(IZ)I
+
+    move-result p0
+
+    return p0
+
+    :pswitch_9
+    const/16 p0, 0x3b
+
+    return p0
+
+    :pswitch_a
+    const/16 p0, 0xb
+
+    return p0
+
+    :pswitch_b
+    const/16 p0, 0x834
+
+    return p0
+
+    :pswitch_c
+    iget-object p0, p0, LEi/a;->c:[I
+
+    aget p0, p0, v3
+
+    if-ne p0, v0, :cond_3
+
+    const p0, 0x116bd2d2
+
+    return p0
+
+    :cond_3
+    const p0, 0x116babff
+
+    return p0
+
+    :pswitch_d
+    return v0
+
+    :cond_4
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Field out of range [0-25]: "
+
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_a
+        :pswitch_a
+        :pswitch_9
+        :pswitch_d
+        :pswitch_8
+        :pswitch_7
+        :pswitch_9
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_d
+        :pswitch_1
+        :pswitch_9
+        :pswitch_9
+        :pswitch_9
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final y(I)I
+    .locals 2
+
+    if-ltz p1, :cond_0
+
+    const/16 v0, 0x19
+
+    if-ge p1, v0, :cond_0
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    packed-switch p1, :pswitch_data_0
+
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "unsupported field: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    sget-object v1, LEi/a;->g:[Ljava/lang/String;
+
+    aget-object p1, v1, p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :pswitch_0
+    return v1
+
+    :pswitch_1
+    return v0
+
+    :pswitch_2
+    invoke-virtual {p0}, LEi/a;->F()Z
+
+    move-result p0
+
+    xor-int/2addr p0, v0
+
+    return p0
+
+    :pswitch_3
+    return v0
+
+    :pswitch_4
+    invoke-virtual {p0}, LEi/a;->F()Z
+
+    move-result p0
+
+    xor-int/2addr p0, v0
+
+    return p0
+
+    :pswitch_5
+    return v0
+
+    :pswitch_6
+    return v1
+
+    :pswitch_7
+    const/16 p0, 0x76c
+
+    return p0
+
+    :pswitch_8
+    return v0
+
+    :pswitch_9
+    return v1
+
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string v0, "Field out of range [0-25]: "
+
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_6
+        :pswitch_6
+        :pswitch_6
+        :pswitch_6
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_6
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_6
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final z(I)Z
+    .locals 0
+
+    const/16 p0, 0x62e
+
+    if-le p1, p0, :cond_0
+
+    rem-int/lit8 p0, p1, 0x4
+
+    if-nez p0, :cond_2
+
+    rem-int/lit8 p0, p1, 0x64
+
+    if-nez p0, :cond_1
+
+    rem-int/lit16 p1, p1, 0x190
+
+    if-nez p1, :cond_2
+
+    goto :goto_0
+
+    :cond_0
+    rem-int/lit8 p1, p1, 0x4
+
+    if-nez p1, :cond_2
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    const/4 p0, 0x0
+
+    return p0
+.end method

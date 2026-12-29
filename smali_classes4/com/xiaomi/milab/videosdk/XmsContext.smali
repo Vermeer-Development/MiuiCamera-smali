@@ -572,8 +572,6 @@
 .method public exportTimeline(Lcom/xiaomi/milab/videosdk/XmsTimeline;IIIIIIIIII)V
     .locals 14
 
-    move-object v0, p1
-
     .line 7
     invoke-virtual {p0}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
 
@@ -581,7 +579,7 @@
 
     if-nez v1, :cond_1
 
-    if-eqz v0, :cond_1
+    if-eqz p1, :cond_1
 
     invoke-virtual {p1}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
 
@@ -591,19 +589,11 @@
 
     goto :goto_0
 
-    :cond_0
-    move-object v1, p0
-
     .line 8
-    iget-wide v1, v1, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+    :cond_0
+    iget-wide v1, p0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
-    iget-wide v3, v0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
-
-    move-wide v0, v1
-
-    move-wide v2, v3
-
-    move/from16 v4, p2
+    iget-wide v3, p1, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
     move/from16 v5, p3
 
@@ -623,6 +613,12 @@
 
     move/from16 v13, p11
 
+    move-wide v0, v1
+
+    move-wide v2, v3
+
+    move/from16 v4, p2
+
     invoke-static/range {v0 .. v13}, Lcom/xiaomi/milab/videosdk/XmsContext;->nativeExportTimelineFd(JJIIIIIIIIII)V
 
     :cond_1
@@ -631,7 +627,7 @@
 .end method
 
 .method public exportTimeline(Lcom/xiaomi/milab/videosdk/XmsTimeline;IIIIIIIIIIZI)V
-    .locals 21
+    .locals 20
 
     move-object/from16 v0, p1
 
@@ -644,7 +640,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
+    invoke-virtual {v0}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
 
     move-result v1
 
@@ -660,80 +656,19 @@
 
     iget-wide v3, v0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
-    const/4 v15, 0x0
-
-    const/16 v16, 0x1
-
-    const-string v5, ""
-
     const/4 v14, 0x0
 
-    move/from16 v6, p3
-
-    move/from16 v7, p4
-
-    move/from16 v8, p5
-
-    move/from16 v9, p6
-
-    move/from16 v10, p7
-
-    move/from16 v11, p8
-
-    move/from16 v12, p9
-
-    move/from16 v13, p10
-
-    move/from16 v17, p2
-
-    move/from16 v18, p11
-
-    move/from16 v19, p12
-
-    move/from16 v20, p13
-
-    invoke-static/range {v1 .. v20}, Lcom/xiaomi/milab/videosdk/XmsContext;->nativeTheExportTimeline(JJLjava/lang/String;IIIIIIIIZZZIIZI)V
-
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public exportTimeline(Lcom/xiaomi/milab/videosdk/XmsTimeline;Ljava/lang/String;IIIIIIII)V
-    .locals 13
-
-    move-object v0, p1
-
-    .line 1
-    invoke-virtual {p0}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p1}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    move-object v1, p0
-
-    .line 2
-    iget-wide v1, v1, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
-
-    iget-wide v3, v0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+    const/4 v15, 0x1
 
     move-wide v0, v1
 
     move-wide v2, v3
 
-    move-object v4, p2
+    const-string v4, ""
+
+    const/4 v13, 0x0
+
+    move/from16 v16, p2
 
     move/from16 v5, p3
 
@@ -751,6 +686,67 @@
 
     move/from16 v12, p10
 
+    move/from16 v17, p11
+
+    move/from16 v18, p12
+
+    move/from16 v19, p13
+
+    invoke-static/range {v0 .. v19}, Lcom/xiaomi/milab/videosdk/XmsContext;->nativeTheExportTimeline(JJLjava/lang/String;IIIIIIIIZZZIIZI)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public exportTimeline(Lcom/xiaomi/milab/videosdk/XmsTimeline;Ljava/lang/String;IIIIIIII)V
+    .locals 13
+
+    .line 1
+    invoke-virtual {p0}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    iget-wide v1, p0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+
+    iget-wide v3, p1, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+
+    move/from16 v5, p3
+
+    move/from16 v6, p4
+
+    move/from16 v7, p5
+
+    move/from16 v8, p6
+
+    move/from16 v9, p7
+
+    move/from16 v10, p8
+
+    move/from16 v11, p9
+
+    move/from16 v12, p10
+
+    move-wide v0, v1
+
+    move-wide v2, v3
+
+    move-object v4, p2
+
     invoke-static/range {v0 .. v12}, Lcom/xiaomi/milab/videosdk/XmsContext;->nativeExportTimeline(JJLjava/lang/String;IIIIIIII)V
 
     :cond_1
@@ -759,7 +755,7 @@
 .end method
 
 .method public exportTimeline(Lcom/xiaomi/milab/videosdk/XmsTimeline;Ljava/lang/String;IIIIIIIIZI)V
-    .locals 21
+    .locals 20
 
     move-object/from16 v0, p1
 
@@ -772,7 +768,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
+    invoke-virtual {v0}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
 
     move-result v1
 
@@ -788,78 +784,15 @@
 
     iget-wide v3, v0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
-    const/16 v17, -0x1
+    const/16 v16, -0x1
 
-    const/16 v18, 0x0
+    const/16 v17, 0x0
+
+    const/4 v13, 0x0
 
     const/4 v14, 0x0
 
     const/4 v15, 0x0
-
-    const/16 v16, 0x0
-
-    move-object/from16 v5, p2
-
-    move/from16 v6, p3
-
-    move/from16 v7, p4
-
-    move/from16 v8, p5
-
-    move/from16 v9, p6
-
-    move/from16 v10, p7
-
-    move/from16 v11, p8
-
-    move/from16 v12, p9
-
-    move/from16 v13, p10
-
-    move/from16 v19, p11
-
-    move/from16 v20, p12
-
-    invoke-static/range {v1 .. v20}, Lcom/xiaomi/milab/videosdk/XmsContext;->nativeTheExportTimeline(JJLjava/lang/String;IIIIIIIIZZZIIZI)V
-
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public exportTimelineCbr(Lcom/xiaomi/milab/videosdk/XmsTimeline;Ljava/lang/String;IIIIIIII)V
-    .locals 13
-
-    move-object v0, p1
-
-    invoke-virtual {p0}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p1}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    move-object v1, p0
-
-    iget-wide v1, v1, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
-
-    iget-wide v3, v0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
-
-    move-wide v0, v1
-
-    move-wide v2, v3
-
-    move-object v4, p2
 
     move/from16 v5, p3
 
@@ -876,6 +809,69 @@
     move/from16 v11, p9
 
     move/from16 v12, p10
+
+    move/from16 v18, p11
+
+    move/from16 v19, p12
+
+    move-wide v0, v1
+
+    move-wide v2, v3
+
+    move-object/from16 v4, p2
+
+    invoke-static/range {v0 .. v19}, Lcom/xiaomi/milab/videosdk/XmsContext;->nativeTheExportTimeline(JJLjava/lang/String;IIIIIIIIZZZIIZI)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public exportTimelineCbr(Lcom/xiaomi/milab/videosdk/XmsTimeline;Ljava/lang/String;IIIIIIII)V
+    .locals 13
+
+    invoke-virtual {p0}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->isNULL()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-wide v1, p0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+
+    iget-wide v3, p1, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+
+    move/from16 v5, p3
+
+    move/from16 v6, p4
+
+    move/from16 v7, p5
+
+    move/from16 v8, p6
+
+    move/from16 v9, p7
+
+    move/from16 v10, p8
+
+    move/from16 v11, p9
+
+    move/from16 v12, p10
+
+    move-wide v0, v1
+
+    move-wide v2, v3
+
+    move-object v4, p2
 
     invoke-static/range {v0 .. v12}, Lcom/xiaomi/milab/videosdk/XmsContext;->nativeExportTimelineCbr(JJLjava/lang/String;IIIIIIII)V
 
@@ -1631,7 +1627,7 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/milab/videosdk/message/IHandler;->setPreviewExportCallback(Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;)V
 
-    goto :goto_0
+    return-void
 
     .line 9
     :cond_2
@@ -1657,7 +1653,6 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/milab/videosdk/message/IHandler;->setPreviewExportCallback(Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1770,7 +1765,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lcom/xiaomi/milab/videosdk/XmsContext;->TAG:Ljava/lang/String;
@@ -1790,5 +1785,6 @@
     invoke-direct {p0, v0}, Lcom/xiaomi/milab/videosdk/XmsContext;->unregisterMessageHandler(Lcom/xiaomi/milab/videosdk/message/IHandler;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

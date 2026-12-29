@@ -48,7 +48,7 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/FunctionAdapter$FunctionViewHolder;->mText:Landroid/widget/TextView;
 
-    invoke-static {p1}, Lq6/a;->h(Landroid/widget/TextView;)V
+    invoke-static {p1}, Ls6/a;->h(Landroid/widget/TextView;)V
 
     const p1, 0x7f0b0508
 
@@ -60,7 +60,7 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/FunctionAdapter$FunctionViewHolder;->mBase:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p2}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p2}, LO/h;->e(Landroid/view/View;)V
 
     return-void
 .end method
@@ -178,7 +178,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     .line 14
     :cond_1
@@ -190,7 +190,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 

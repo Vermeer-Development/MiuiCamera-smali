@@ -1,56 +1,58 @@
-.class public interface abstract Lnb/a;
+.class public final Lnb/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LS3/a;
+
+# instance fields
+.field public final synthetic a:Landroid/util/Size;
+
+.field public final synthetic b:Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentDocPreview;
 
 
 # direct methods
-.method public static impl()Ljava/util/Optional;
-    .locals 2
+.method public constructor <init>(Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentDocPreview;Landroid/util/Size;)V
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "()",
-            "Ljava/util/Optional<",
-            "Lnb/a;",
-            ">;"
+            "()V"
         }
     .end annotation
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-class v1, Lnb/a;
+    iput-object p1, p0, Lnb/a;->b:Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentDocPreview;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    iput-object p2, p0, Lnb/a;->a:Landroid/util/Size;
 
-    move-result-object v0
-
-    return-object v0
+    return-void
 .end method
 
 
 # virtual methods
-.method public abstract F1(Z)V
-.end method
+.method public final a()Landroid/graphics/Rect;
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
 
-.method public abstract ba(Landroid/graphics/Bitmap;[FLandroid/util/Size;Led/b;)V
-.end method
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-.method public abstract hf(LL2/l;)V
-.end method
+    move-result-object p0
 
-.method public abstract ya([FLve/a$b;Landroid/util/Size;)V
-    .param p1    # [F
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Lve/a$b;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p3    # Landroid/util/Size;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+    const-class v0, Lh0/y0;
+
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lh0/y0;
+
+    invoke-virtual {p0}, Lh0/y0;->b()I
+
+    move-result p0
+
+    invoke-static {p0}, Lu0/b;->p(I)Landroid/graphics/Rect;
+
+    move-result-object p0
+
+    return-object p0
 .end method

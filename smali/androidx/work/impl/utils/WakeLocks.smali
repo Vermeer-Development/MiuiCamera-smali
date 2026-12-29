@@ -17,7 +17,7 @@
         "Landroid/os/PowerManager;",
         "newWakeLock",
         "(Landroid/content/Context;Ljava/lang/String;)Landroid/os/PowerManager$WakeLock;",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkWakeLocks",
         "()V",
         "TAG",
@@ -75,7 +75,7 @@
 
     invoke-interface {v0, v2}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
 
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -173,7 +173,7 @@
 
     move-result-object p0
 
-    const-string v0, "power"
+    const-string/jumbo v0, "power"
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 

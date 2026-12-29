@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/r;
+.implements LCf/r;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/util/LruCacheKt;->lruCache$default(ILzf/p;Lzf/l;Lzf/r;ILjava/lang/Object;)Landroid/util/LruCache;
+    value = Landroidx/core/util/LruCacheKt;->lruCache$default(ILCf/p;LCf/l;LCf/r;ILjava/lang/Object;)Landroid/util/LruCache;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -29,7 +29,7 @@
         "<anonymous parameter 1>",
         "<anonymous parameter 2>",
         "<anonymous parameter 3>",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V",
         "<anonymous>"
@@ -84,7 +84,7 @@
 
     invoke-virtual {p0, p1, p2, p3, p4}, Landroidx/core/util/LruCacheKt$lruCache$3;->invoke(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

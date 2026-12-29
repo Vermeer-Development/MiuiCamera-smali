@@ -33,10 +33,10 @@
     return-void
 .end method
 
-.method public static X9()V
+.method public static Ga()V
     .locals 3
 
-    invoke-static {}, Ls0/b;->W()Z
+    invoke-static {}, Lu0/b;->W()Z
 
     move-result v0
 
@@ -54,15 +54,15 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LV1/G;
+    new-instance v1, LR/b;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2}, LV1/G;-><init>(I)V
+    invoke-direct {v1, v2}, LR/b;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -72,7 +72,7 @@
 
 
 # virtual methods
-.method public J9(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Ljava/lang/String;)Landroid/view/View;
+.method public V9(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Ljava/lang/String;)Landroid/view/View;
     .locals 2
     .param p2    # Landroid/view/ViewGroup;
         .annotation build Landroidx/annotation/Nullable;
@@ -233,7 +233,7 @@
 .method public final notifyLayoutChange()V
     .locals 0
 
-    invoke-static {}, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->X9()V
+    invoke-static {}, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->Ga()V
 
     return-void
 .end method
@@ -255,7 +255,7 @@
 
     invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->X9()V
+    invoke-static {}, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->Ga()V
 
     return-void
 .end method
@@ -322,7 +322,7 @@
 
     check-cast p3, Ljava/lang/String;
 
-    invoke-virtual {p0, p1, p2, p3}, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->J9(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Ljava/lang/String;)Landroid/view/View;
+    invoke-virtual {p0, p1, p2, p3}, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->V9(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Ljava/lang/String;)Landroid/view/View;
 
     move-result-object p0
 
@@ -355,13 +355,13 @@
 
     move-result-object p1
 
-    invoke-static {}, Ls0/e;->r()Z
+    invoke-static {}, Lu0/d;->r()Z
 
     move-result p2
 
     if-eqz p2, :cond_1
 
-    invoke-static {p1}, Lt6/a;->e(Landroid/view/Window;)V
+    invoke-static {p1}, Lv6/a;->e(Landroid/view/Window;)V
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
@@ -386,7 +386,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -396,7 +396,7 @@
 
     if-nez v0, :cond_6
 
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result v0
 
@@ -405,7 +405,7 @@
     goto/16 :goto_0
 
     :cond_2
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -419,7 +419,7 @@
 
     iput v3, p2, Landroid/view/WindowManager$LayoutParams;->gravity:I
 
-    sget p0, Ls0/e;->g:I
+    sget p0, Lu0/d;->g:I
 
     div-int/lit8 p0, p0, 0x2
 
@@ -430,7 +430,7 @@
     goto/16 :goto_1
 
     :cond_3
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result v0
 
@@ -442,7 +442,7 @@
 
     const/4 v0, 0x7
 
-    invoke-static {v0}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -454,7 +454,7 @@
 
     iput v2, p2, Landroid/view/WindowManager$LayoutParams;->height:I
 
-    invoke-static {v0}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -462,7 +462,7 @@
 
     iput v0, p2, Landroid/view/WindowManager$LayoutParams;->x:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v0
 
@@ -517,7 +517,7 @@
 
     iput v4, p2, Landroid/view/WindowManager$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p0
 
@@ -527,11 +527,11 @@
 
     iput v1, p2, Landroid/view/WindowManager$LayoutParams;->x:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result p0
 
-    invoke-static {}, Ls0/b;->A()I
+    invoke-static {}, Lu0/b;->A()I
 
     move-result v0
 

@@ -20,7 +20,7 @@
         "(Lokio/FileSystem;Lokio/Path;)Z",
         "dir",
         "mustCreate",
-        "Lkf/A;",
+        "Lnf/x;",
         "commonCreateDirectories",
         "(Lokio/FileSystem;Lokio/Path;Z)V",
         "source",
@@ -31,16 +31,16 @@
         "mustExist",
         "commonDeleteRecursively",
         "followSymlinks",
-        "LPg/h;",
+        "LSg/h;",
         "commonListRecursively",
-        "(Lokio/FileSystem;Lokio/Path;Z)LPg/h;",
-        "LPg/j;",
+        "(Lokio/FileSystem;Lokio/Path;Z)LSg/h;",
+        "LSg/j;",
         "fileSystem",
-        "Llf/h;",
+        "Lof/h;",
         "stack",
         "postorder",
         "collectRecursively",
-        "(LPg/j;Lokio/FileSystem;Llf/h;Lokio/Path;ZZLof/e;)Ljava/lang/Object;",
+        "(LSg/j;Lokio/FileSystem;Lof/h;Lokio/Path;ZZLrf/e;)Ljava/lang/Object;",
         "symlinkTarget",
         "(Lokio/FileSystem;Lokio/Path;)Lokio/Path;",
         "okio"
@@ -56,24 +56,24 @@
 
 
 # direct methods
-.method public static final collectRecursively(LPg/j;Lokio/FileSystem;Llf/h;Lokio/Path;ZZLof/e;)Ljava/lang/Object;
+.method public static final collectRecursively(LSg/j;Lokio/FileSystem;Lof/h;Lokio/Path;ZZLrf/e;)Ljava/lang/Object;
     .locals 16
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LPg/j<",
+            "LSg/j<",
             "-",
             "Lokio/Path;",
             ">;",
             "Lokio/FileSystem;",
-            "Llf/h<",
+            "Lof/h<",
             "Lokio/Path;",
             ">;",
             "Lokio/Path;",
             "ZZ",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -114,12 +114,12 @@
     :cond_0
     new-instance v5, Lokio/internal/-FileSystem$collectRecursively$1;
 
-    invoke-direct {v5, v3}, Lokio/internal/-FileSystem$collectRecursively$1;-><init>(Lof/e;)V
+    invoke-direct {v5, v3}, Lokio/internal/-FileSystem$collectRecursively$1;-><init>(Lrf/e;)V
 
     :goto_0
     iget-object v3, v5, Lokio/internal/-FileSystem$collectRecursively$1;->result:Ljava/lang/Object;
 
-    sget-object v6, Lpf/a;->a:Lpf/a;
+    sget-object v6, Lsf/a;->a:Lsf/a;
 
     iget v7, v5, Lokio/internal/-FileSystem$collectRecursively$1;->label:I
 
@@ -135,9 +135,9 @@
 
     if-ne v7, v8, :cond_1
 
-    invoke-static {v3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v3}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 
@@ -165,7 +165,7 @@
 
     iget-object v7, v5, Lokio/internal/-FileSystem$collectRecursively$1;->L$2:Ljava/lang/Object;
 
-    check-cast v7, Llf/h;
+    check-cast v7, Lof/h;
 
     iget-object v10, v5, Lokio/internal/-FileSystem$collectRecursively$1;->L$1:Ljava/lang/Object;
 
@@ -173,12 +173,18 @@
 
     iget-object v11, v5, Lokio/internal/-FileSystem$collectRecursively$1;->L$0:Ljava/lang/Object;
 
-    check-cast v11, LPg/j;
+    check-cast v11, LSg/j;
 
     :try_start_0
-    invoke-static {v3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v3}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    move v15, v1
+
+    move v1, v0
+
+    move v0, v15
 
     goto/16 :goto_4
 
@@ -198,7 +204,7 @@
 
     iget-object v7, v5, Lokio/internal/-FileSystem$collectRecursively$1;->L$2:Ljava/lang/Object;
 
-    check-cast v7, Llf/h;
+    check-cast v7, Lof/h;
 
     iget-object v10, v5, Lokio/internal/-FileSystem$collectRecursively$1;->L$1:Ljava/lang/Object;
 
@@ -206,9 +212,9 @@
 
     iget-object v11, v5, Lokio/internal/-FileSystem$collectRecursively$1;->L$0:Ljava/lang/Object;
 
-    check-cast v11, LPg/j;
+    check-cast v11, LSg/j;
 
-    invoke-static {v3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v3}, Lnf/j;->b(Ljava/lang/Object;)V
 
     move-object v15, v2
 
@@ -221,7 +227,7 @@
     goto :goto_1
 
     :cond_4
-    invoke-static {v3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v3}, Lnf/j;->b(Ljava/lang/Object;)V
 
     if-nez v2, :cond_5
 
@@ -245,7 +251,7 @@
 
     iput v4, v5, Lokio/internal/-FileSystem$collectRecursively$1;->label:I
 
-    invoke-virtual {v0, v1, v5}, LPg/j;->b(Ljava/lang/Object;Lqf/a;)V
+    invoke-virtual {v0, v1, v5}, LSg/j;->a(Ljava/lang/Object;Ltf/a;)V
 
     return-object v6
 
@@ -269,7 +275,7 @@
 
     if-nez v3, :cond_6
 
-    sget-object v3, Llf/v;->a:Llf/v;
+    sget-object v3, Lof/w;->a:Lof/w;
 
     :cond_6
     move-object v12, v3
@@ -289,7 +295,7 @@
     :goto_2
     if-eqz v0, :cond_8
 
-    invoke-virtual {v7, v13}, Llf/h;->contains(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v13}, Lof/h;->contains(Ljava/lang/Object;)Z
 
     move-result v14
 
@@ -300,9 +306,9 @@
     :cond_7
     new-instance v0, Ljava/io/IOException;
 
-    const-string/jumbo v2, "symlink cycle at "
+    const-string v2, "symlink cycle at "
 
-    invoke-static {v1, v2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -323,7 +329,7 @@
     if-nez v12, :cond_d
 
     :cond_9
-    invoke-virtual {v7, v13}, Llf/h;->addLast(Ljava/lang/Object;)V
+    invoke-virtual {v7, v13}, Lof/h;->addLast(Ljava/lang/Object;)V
 
     :try_start_1
     invoke-interface {v3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -332,13 +338,10 @@
 
     move-object v4, v1
 
-    move v1, v0
-
-    move v0, v2
+    move v1, v2
 
     move-object v2, v3
 
-    :cond_a
     :goto_4
     invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
 
@@ -362,47 +365,74 @@
 
     iput-object v2, v5, Lokio/internal/-FileSystem$collectRecursively$1;->L$4:Ljava/lang/Object;
 
-    iput-boolean v1, v5, Lokio/internal/-FileSystem$collectRecursively$1;->Z$0:Z
+    iput-boolean v0, v5, Lokio/internal/-FileSystem$collectRecursively$1;->Z$0:Z
 
-    iput-boolean v0, v5, Lokio/internal/-FileSystem$collectRecursively$1;->Z$1:Z
+    iput-boolean v1, v5, Lokio/internal/-FileSystem$collectRecursively$1;->Z$1:Z
 
     iput v9, v5, Lokio/internal/-FileSystem$collectRecursively$1;->label:I
-
-    move-object/from16 p0, v11
-
-    move-object/from16 p1, v10
-
-    move-object/from16 p2, v7
-
-    move-object/from16 p3, v3
-
-    move/from16 p4, v1
-
-    move/from16 p5, v0
-
-    move-object/from16 p6, v5
-
-    invoke-static/range {p0 .. p6}, Lokio/internal/-FileSystem;->collectRecursively(LPg/j;Lokio/FileSystem;Llf/h;Lokio/Path;ZZLof/e;)Ljava/lang/Object;
-
-    move-result-object v3
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    if-ne v3, v6, :cond_a
+    move/from16 p4, v0
+
+    move/from16 p5, v1
+
+    move-object/from16 p3, v3
+
+    move-object/from16 p6, v5
+
+    move-object/from16 p2, v7
+
+    move-object/from16 p1, v10
+
+    move-object/from16 p0, v11
+
+    :try_start_2
+    invoke-static/range {p0 .. p6}, Lokio/internal/-FileSystem;->collectRecursively(LSg/j;Lokio/FileSystem;Lof/h;Lokio/Path;ZZLrf/e;)Ljava/lang/Object;
+
+    move-result-object v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    move-object/from16 v11, p0
+
+    move-object/from16 v10, p1
+
+    move-object/from16 v7, p2
+
+    move/from16 v3, p4
+
+    move/from16 v1, p5
+
+    move-object/from16 v5, p6
+
+    if-ne v0, v6, :cond_a
 
     return-object v6
 
-    :cond_b
-    invoke-virtual {v7}, Llf/h;->removeLast()Ljava/lang/Object;
+    :cond_a
+    move v0, v3
 
-    move v2, v0
+    goto :goto_4
+
+    :catchall_1
+    move-exception v0
+
+    move-object/from16 v7, p2
+
+    goto :goto_5
+
+    :cond_b
+    invoke-virtual {v7}, Lof/h;->removeLast()Ljava/lang/Object;
+
+    move v2, v1
 
     move-object v1, v4
 
     goto :goto_6
 
     :goto_5
-    invoke-virtual {v7}, Llf/h;->removeLast()Ljava/lang/Object;
+    invoke-virtual {v7}, Lof/h;->removeLast()Ljava/lang/Object;
 
     throw v0
 
@@ -431,14 +461,14 @@
 
     iput v8, v5, Lokio/internal/-FileSystem$collectRecursively$1;->label:I
 
-    invoke-virtual {v11, v1, v5}, LPg/j;->b(Ljava/lang/Object;Lqf/a;)V
+    invoke-virtual {v11, v1, v5}, LSg/j;->a(Ljava/lang/Object;Ltf/a;)V
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     return-object v6
 
     :cond_e
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
@@ -455,11 +485,11 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "target"
+    const-string v0, "target"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -527,7 +557,7 @@
     move-exception p0
 
     :try_start_4
-    invoke-static {p2, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p2, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     goto :goto_1
 
@@ -590,7 +620,7 @@
     :catchall_5
     move-exception p1
 
-    invoke-static {p0, p1}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_3
     :goto_4
@@ -628,9 +658,9 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Llf/h;
+    new-instance v0, Lof/h;
 
-    invoke-direct {v0}, Llf/h;-><init>()V
+    invoke-direct {v0}, Lof/h;-><init>()V
 
     move-object v1, p1
 
@@ -643,7 +673,7 @@
 
     if-nez v2, :cond_0
 
-    invoke-virtual {v0, v1}, Llf/h;->addFirst(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, Lof/h;->addFirst(Ljava/lang/Object;)V
 
     invoke-virtual {v1}, Lokio/Path;->parent()Lokio/Path;
 
@@ -654,7 +684,7 @@
     :cond_0
     if-eqz p2, :cond_2
 
-    invoke-virtual {v0}, Llf/h;->isEmpty()Z
+    invoke-virtual {v0}, Lof/h;->isEmpty()Z
 
     move-result p2
 
@@ -730,26 +760,20 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;-><init>(Lokio/FileSystem;Lokio/Path;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;-><init>(Lokio/FileSystem;Lokio/Path;Lrf/e;)V
 
-    new-instance p1, LPg/i;
+    invoke-static {v0}, LH2/a;->m(LCf/p;)LSg/i;
 
-    invoke-direct {p1}, LPg/j;-><init>()V
-
-    invoke-static {p1, p1, v0}, LF2/a;->h(Lof/e;Lof/e;Lzf/p;)Lof/e;
-
-    move-result-object v0
-
-    iput-object v0, p1, LPg/i;->d:Lof/e;
+    move-result-object p1
 
     :goto_0
-    invoke-virtual {p1}, LPg/i;->hasNext()Z
+    invoke-virtual {p1}, LSg/i;->hasNext()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, LPg/i;->next()Ljava/lang/Object;
+    invoke-virtual {p1}, LSg/i;->next()Ljava/lang/Object;
 
     move-result-object v0
 
@@ -757,7 +781,7 @@
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p1}, LPg/i;->hasNext()Z
+    invoke-virtual {p1}, LSg/i;->hasNext()Z
 
     move-result v1
 
@@ -803,16 +827,15 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final commonListRecursively(Lokio/FileSystem;Lokio/Path;Z)LPg/h;
+.method public static final commonListRecursively(Lokio/FileSystem;Lokio/Path;Z)LSg/h;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -820,7 +843,7 @@
             "Lokio/FileSystem;",
             "Lokio/Path;",
             "Z)",
-            "LPg/h<",
+            "LSg/h<",
             "Lokio/Path;",
             ">;"
         }
@@ -844,11 +867,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p0, p2, v1}, Lokio/internal/-FileSystem$commonListRecursively$1;-><init>(Lokio/Path;Lokio/FileSystem;ZLof/e;)V
+    invoke-direct {v0, p1, p0, p2, v1}, Lokio/internal/-FileSystem$commonListRecursively$1;-><init>(Lokio/Path;Lokio/FileSystem;ZLrf/e;)V
 
-    new-instance p0, LPg/k;
+    new-instance p0, LSg/k;
 
-    invoke-direct {p0, v0}, LPg/k;-><init>(Lzf/p;)V
+    invoke-direct {p0, v0}, LSg/k;-><init>(LCf/p;)V
 
     return-object p0
 .end method
@@ -882,7 +905,7 @@
 
     const-string v0, "no such file: "
 
-    invoke-static {p1, v0}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

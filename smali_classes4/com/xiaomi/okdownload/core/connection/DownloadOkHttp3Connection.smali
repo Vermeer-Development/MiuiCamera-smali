@@ -147,7 +147,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lokhttp3/Response;->headers()Lokhttp3/Headers;
@@ -158,7 +158,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -195,7 +194,7 @@
 
     move-result v0
 
-    invoke-static {v0}, Lwe/c;->a(I)Z
+    invoke-static {v0}, Lye/c;->a(I)Z
 
     move-result v0
 
@@ -263,14 +262,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0, p1}, Lokhttp3/Response;->header(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

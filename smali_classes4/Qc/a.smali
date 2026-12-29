@@ -1,40 +1,61 @@
-.class public interface abstract LQc/a;
+.class public final LQc/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/os/IInterface;
 
+# direct methods
+.method public static a(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    .locals 3
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LQc/a$a;
-    }
-.end annotation
+    const-string v0, " is not exist"
 
+    const-string v1, "filePath"
 
-# virtual methods
-.method public abstract S(Landroid/os/Bundle;)Landroid/os/Bundle;
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-.end method
+    invoke-static {p0, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-.method public abstract V()Z
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-.end method
+    const/4 v1, 0x0
 
-.method public abstract e()Z
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
+    :try_start_0
+    new-instance v2, Ljava/io/File;
+
+    invoke-direct {v2, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Ljava/io/File;->exists()Z
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    const-string v2, "FileUtil"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-object v1
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Landroid/graphics/BitmapFactory$Options;
+
+    invoke-direct {v0}, Landroid/graphics/BitmapFactory$Options;-><init>()V
+
+    invoke-static {p0}, Landroid/graphics/BitmapFactory;->decodeFile(Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :goto_0
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-object v1
 .end method

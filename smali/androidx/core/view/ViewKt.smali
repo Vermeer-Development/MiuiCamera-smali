@@ -11,14 +11,14 @@
     d2 = {
         "Landroid/view/View;",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "action",
         "doOnNextLayout",
-        "(Landroid/view/View;Lzf/l;)V",
+        "(Landroid/view/View;LCf/l;)V",
         "doOnLayout",
         "Landroidx/core/view/OneShotPreDrawListener;",
         "doOnPreDraw",
-        "(Landroid/view/View;Lzf/l;)Landroidx/core/view/OneShotPreDrawListener;",
+        "(Landroid/view/View;LCf/l;)Landroidx/core/view/OneShotPreDrawListener;",
         "doOnAttach",
         "doOnDetach",
         "",
@@ -39,7 +39,7 @@
         "Lkotlin/Function0;",
         "Ljava/lang/Runnable;",
         "postDelayed",
-        "(Landroid/view/View;JLzf/a;)Ljava/lang/Runnable;",
+        "(Landroid/view/View;JLCf/a;)Ljava/lang/Runnable;",
         "postOnAnimationDelayed",
         "Landroid/graphics/Bitmap$Config;",
         "config",
@@ -74,10 +74,10 @@
         "marginStart",
         "getMarginEnd",
         "marginEnd",
-        "LPg/h;",
+        "LSg/h;",
         "Landroid/view/ViewParent;",
         "getAncestors",
-        "(Landroid/view/View;)LPg/h;",
+        "(Landroid/view/View;)LSg/h;",
         "ancestors",
         "getAllViews",
         "allViews",
@@ -94,24 +94,24 @@
 
 
 # direct methods
-.method public static synthetic a(Lzf/a;)V
+.method public static synthetic a(LCf/a;)V
     .locals 0
 
-    invoke-static {p0}, Landroidx/core/view/ViewKt;->postOnAnimationDelayed$lambda$1(Lzf/a;)V
+    invoke-static {p0}, Landroidx/core/view/ViewKt;->postOnAnimationDelayed$lambda$1(LCf/a;)V
 
     return-void
 .end method
 
-.method public static final doOnAttach(Landroid/view/View;Lzf/l;)V
+.method public static final doOnAttach(Landroid/view/View;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -122,31 +122,30 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/core/view/ViewKt$doOnAttach$1;
 
-    invoke-direct {v0, p0, p1}, Landroidx/core/view/ViewKt$doOnAttach$1;-><init>(Landroid/view/View;Lzf/l;)V
+    invoke-direct {v0, p0, p1}, Landroidx/core/view/ViewKt$doOnAttach$1;-><init>(Landroid/view/View;LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public static final doOnDetach(Landroid/view/View;Lzf/l;)V
+.method public static final doOnDetach(Landroid/view/View;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -157,31 +156,30 @@
 
     if-nez v0, :cond_0
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/core/view/ViewKt$doOnDetach$1;
 
-    invoke-direct {v0, p0, p1}, Landroidx/core/view/ViewKt$doOnDetach$1;-><init>(Landroid/view/View;Lzf/l;)V
+    invoke-direct {v0, p0, p1}, Landroidx/core/view/ViewKt$doOnDetach$1;-><init>(Landroid/view/View;LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public static final doOnLayout(Landroid/view/View;Lzf/l;)V
+.method public static final doOnLayout(Landroid/view/View;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -198,54 +196,53 @@
 
     if-nez v0, :cond_0
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/core/view/ViewKt$doOnLayout$$inlined$doOnNextLayout$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/view/ViewKt$doOnLayout$$inlined$doOnNextLayout$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/view/ViewKt$doOnLayout$$inlined$doOnNextLayout$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->addOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public static final doOnNextLayout(Landroid/view/View;Lzf/l;)V
+.method public static final doOnNextLayout(Landroid/view/View;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
     new-instance v0, Landroidx/core/view/ViewKt$doOnNextLayout$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/view/ViewKt$doOnNextLayout$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/view/ViewKt$doOnNextLayout$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->addOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 
     return-void
 .end method
 
-.method public static final doOnPreDraw(Landroid/view/View;Lzf/l;)Landroidx/core/view/OneShotPreDrawListener;
+.method public static final doOnPreDraw(Landroid/view/View;LCf/l;)Landroidx/core/view/OneShotPreDrawListener;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroidx/core/view/OneShotPreDrawListener;"
         }
@@ -253,7 +250,7 @@
 
     new-instance v0, Landroidx/core/view/ViewKt$doOnPreDraw$1;
 
-    invoke-direct {v0, p1, p0}, Landroidx/core/view/ViewKt$doOnPreDraw$1;-><init>(Lzf/l;Landroid/view/View;)V
+    invoke-direct {v0, p1, p0}, Landroidx/core/view/ViewKt$doOnPreDraw$1;-><init>(LCf/l;Landroid/view/View;)V
 
     invoke-static {p0, v0}, Landroidx/core/view/OneShotPreDrawListener;->add(Landroid/view/View;Ljava/lang/Runnable;)Landroidx/core/view/OneShotPreDrawListener;
 
@@ -336,14 +333,14 @@
     return-object p0
 .end method
 
-.method public static final getAllViews(Landroid/view/View;)LPg/h;
+.method public static final getAllViews(Landroid/view/View;)LSg/h;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
             ")",
-            "LPg/h<",
+            "LSg/h<",
             "Landroid/view/View;",
             ">;"
         }
@@ -353,23 +350,23 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Landroidx/core/view/ViewKt$allViews$1;-><init>(Landroid/view/View;Lof/e;)V
+    invoke-direct {v0, p0, v1}, Landroidx/core/view/ViewKt$allViews$1;-><init>(Landroid/view/View;Lrf/e;)V
 
-    new-instance p0, LPg/k;
+    new-instance p0, LSg/k;
 
-    invoke-direct {p0, v0}, LPg/k;-><init>(Lzf/p;)V
+    invoke-direct {p0, v0}, LSg/k;-><init>(LCf/p;)V
 
     return-object p0
 .end method
 
-.method public static final getAncestors(Landroid/view/View;)LPg/h;
+.method public static final getAncestors(Landroid/view/View;)LSg/h;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
             ")",
-            "LPg/h<",
+            "LSg/h<",
             "Landroid/view/ViewParent;",
             ">;"
         }
@@ -381,7 +378,7 @@
 
     sget-object v0, Landroidx/core/view/ViewKt$ancestors$1;->INSTANCE:Landroidx/core/view/ViewKt$ancestors$1;
 
-    invoke-static {v0, p0}, LPg/m;->J(Lzf/l;Ljava/lang/Object;)LPg/h;
+    invoke-static {v0, p0}, LSg/m;->v(LCf/l;Ljava/lang/Object;)LSg/h;
 
     move-result-object p0
 
@@ -411,12 +408,11 @@
 
     iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -437,12 +433,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -469,12 +464,11 @@
 
     iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -501,12 +495,11 @@
 
     iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -527,12 +520,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -559,12 +551,11 @@
 
     iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -581,12 +572,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -603,12 +593,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -623,24 +612,23 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final postDelayed(Landroid/view/View;JLzf/a;)Ljava/lang/Runnable;
+.method public static final postDelayed(Landroid/view/View;JLCf/a;)Ljava/lang/Runnable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
             "J",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Runnable;"
         }
@@ -648,42 +636,42 @@
 
     new-instance v0, Landroidx/core/view/ViewKt$postDelayed$runnable$1;
 
-    invoke-direct {v0, p3}, Landroidx/core/view/ViewKt$postDelayed$runnable$1;-><init>(Lzf/a;)V
+    invoke-direct {v0, p3}, Landroidx/core/view/ViewKt$postDelayed$runnable$1;-><init>(LCf/a;)V
 
     invoke-virtual {p0, v0, p1, p2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     return-object v0
 .end method
 
-.method public static final postOnAnimationDelayed(Landroid/view/View;JLzf/a;)Ljava/lang/Runnable;
+.method public static final postOnAnimationDelayed(Landroid/view/View;JLCf/a;)Ljava/lang/Runnable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
             "J",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Runnable;"
         }
     .end annotation
 
-    new-instance v0, LG1/c;
+    new-instance v0, LC/m0;
 
-    const/16 v1, 0xf
+    const/16 v1, 0xe
 
-    invoke-direct {v0, p3, v1}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p3, v1}, LC/m0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0, p1, p2}, Landroid/view/View;->postOnAnimationDelayed(Ljava/lang/Runnable;J)V
 
     return-object v0
 .end method
 
-.method private static final postOnAnimationDelayed$lambda$1(Lzf/a;)V
+.method private static final postOnAnimationDelayed$lambda$1(LCf/a;)V
     .locals 0
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     return-void
 .end method
@@ -754,16 +742,16 @@
     return-void
 .end method
 
-.method public static final updateLayoutParams(Landroid/view/View;Lzf/l;)V
+.method public static final updateLayoutParams(Landroid/view/View;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/ViewGroup$LayoutParams;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -774,7 +762,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
@@ -790,7 +778,7 @@
     throw p0
 .end method
 
-.method public static final updateLayoutParamsTyped(Landroid/view/View;Lzf/l;)V
+.method public static final updateLayoutParamsTyped(Landroid/view/View;LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -798,9 +786,9 @@
             "Landroid/view/ViewGroup$LayoutParams;",
             ">(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation

@@ -118,7 +118,7 @@
 
     move-result-object v3
 
-    invoke-static {p0, v3}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p0, v3}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -132,7 +132,7 @@
 
     move-result-object v3
 
-    invoke-static {v1, v3}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v1, v3}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     iget-object v3, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mValueName:Ljava/lang/String;
 
@@ -260,12 +260,12 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-nez p3, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const v0, 0x7f0b043b
@@ -306,7 +306,7 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/4 p2, 0x0
@@ -366,7 +366,7 @@
 
     move-result-object p1
 
-    new-instance v0, Lij/g;
+    new-instance v0, Lmj/g;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -400,15 +400,15 @@
 
     if-nez p1, :cond_0
 
-    invoke-static {}, LV3/n1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/n1;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/y1;
+    new-instance v1, Lad/e;
 
-    const/16 v2, 0x1d
+    const/16 v2, 0xc
 
-    invoke-direct {v1, v2}, LA/y1;-><init>(I)V
+    invoke-direct {v1, v2}, Lad/e;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -431,17 +431,16 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result p0
 
-    add-int/2addr v1, p0
+    add-int/2addr p0, v1
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public final getItemViewType(I)I
@@ -478,7 +477,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/manually/adapter/ManualWorkspaceBatchAdapter;->b:Ljava/util/ArrayList;
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_3
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
@@ -502,7 +501,7 @@
 
     move-result v2
 
-    if-ge p1, v2, :cond_3
+    if-ge p1, v2, :cond_2
 
     invoke-interface {v1, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -537,12 +536,14 @@
     goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
     :goto_2
     invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :cond_3
     return-void
 .end method
 
@@ -770,7 +771,7 @@
 
     move-result-object p3
 
-    const v0, 0x7f140859
+    const v0, 0x7f140925
 
     invoke-virtual {p3, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -889,7 +890,7 @@
     move-result-object v11
 
     .line 28
-    invoke-static {v4, v11}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v4, v11}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 29
     iget-object v4, v6, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->mDisplayName:Ljava/lang/String;

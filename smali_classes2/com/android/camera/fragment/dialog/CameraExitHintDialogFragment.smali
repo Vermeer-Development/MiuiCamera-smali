@@ -26,7 +26,7 @@
 
 .field public b:Landroid/widget/TextView;
 
-.field public c:Ljc/i;
+.field public c:Llc/i;
 
 .field public d:Z
 
@@ -43,7 +43,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    invoke-static {}, LL3/b;->c()Z
+    invoke-static {}, LN3/b;->c()Z
 
     move-result v0
 
@@ -78,86 +78,33 @@
     return-void
 .end method
 
-.method public static J9(ZZ)V
-    .locals 4
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    const-string v0, "key_camera_exception"
-
-    invoke-static {v0}, LUb/h$a;->a(Ljava/lang/String;)LUb/h;
-
-    move-result-object v1
-
-    const-string v2, "attr_feature_name"
-
-    const-string v3, "camera_error_dialog_show"
-
-    invoke-virtual {v1, v3, v2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {v1}, LUb/h;->d()V
-
-    sget-boolean v1, Lt6/b;->l:Z
-
-    if-eqz v1, :cond_0
-
-    if-nez p1, :cond_0
-
-    sget-boolean p1, LG7/c;->j:Z
-
-    if-eqz p1, :cond_0
-
-    sget-boolean p1, Lt6/b;->c:Z
-
-    if-nez p1, :cond_0
-
-    invoke-static {p0}, LGb/a;->a(Z)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {v0}, LUb/h$a;->a(Ljava/lang/String;)LUb/h;
-
-    move-result-object p0
-
-    const-string p1, "camera_broadcast_kill_service"
-
-    invoke-virtual {p0, p1, v2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {p0}, LUb/h;->d()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public static X9(Landroidx/fragment/app/FragmentActivity;)V
+.method public static Ga(Landroidx/fragment/app/FragmentActivity;)V
     .locals 1
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, Lta/a;->b()V
+    invoke-static {}, Lva/a;->b()V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget-object v0, v0, Le0/o;->l:Ljava/util/HashMap;
+    iget-object v0, v0, Lg0/s;->l:Ljava/util/HashMap;
 
     invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LF3/f;->reset()V
+    invoke-virtual {v0}, LH3/f;->reset()V
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
     return-void
 .end method
 
-.method public static ib(Landroidx/fragment/app/FragmentManager;IZ)V
+.method public static Jb(Landroidx/fragment/app/FragmentManager;IZ)V
     .locals 2
 
     new-instance v0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;
@@ -180,7 +127,7 @@
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo p2, "showErrorScreen, fragment: "
+    const-string p2, "showErrorScreen, fragment: "
 
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -211,9 +158,62 @@
     return-void
 .end method
 
+.method public static V9(ZZ)V
+    .locals 4
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    const-string v0, "key_camera_exception"
+
+    invoke-static {v0}, LWb/h$a;->a(Ljava/lang/String;)LWb/h;
+
+    move-result-object v1
+
+    const-string v2, "attr_feature_name"
+
+    const-string v3, "camera_error_dialog_show"
+
+    invoke-virtual {v1, v3, v2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v1}, LWb/h;->d()V
+
+    sget-boolean v1, Lv6/b;->l:Z
+
+    if-eqz v1, :cond_0
+
+    if-nez p1, :cond_0
+
+    sget-boolean p1, LI7/d;->j:Z
+
+    if-eqz p1, :cond_0
+
+    sget-boolean p1, Lv6/b;->c:Z
+
+    if-nez p1, :cond_0
+
+    invoke-static {p0}, LIb/a;->a(Z)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-static {v0}, LWb/h$a;->a(Ljava/lang/String;)LWb/h;
+
+    move-result-object p0
+
+    const-string p1, "camera_broadcast_kill_service"
+
+    invoke-virtual {p0, p1, v2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, LWb/h;->d()V
+
+    :cond_0
+    return-void
+.end method
+
 
 # virtual methods
-.method public final Ha(Z)V
+.method public final Na(Z)V
     .locals 4
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -237,7 +237,7 @@
 
     if-ne v1, v2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const/4 v3, 0x1
@@ -265,12 +265,12 @@
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    invoke-static {v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->X9(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Ga(Landroidx/fragment/app/FragmentActivity;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-boolean v1, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->h:Z
@@ -283,34 +283,34 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Le0/o;->m:Z
+    iput-boolean p1, p0, Lg0/s;->m:Z
 
     check-cast v0, Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/Camera;->Fe()Z
+    invoke-virtual {v0}, Lcom/android/camera/Camera;->Je()Z
 
-    goto :goto_0
+    return-void
 
     :cond_5
-    invoke-static {v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->X9(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Ga(Landroidx/fragment/app/FragmentActivity;)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
-    invoke-static {v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->X9(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Ga(Landroidx/fragment/app/FragmentActivity;)V
 
     :cond_7
     :goto_0
     return-void
 .end method
 
-.method public final Qa(I)V
+.method public final ab(I)V
     .locals 3
 
     if-nez p1, :cond_0
@@ -390,7 +390,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     iget-object p0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->b:Landroid/widget/TextView;
@@ -399,11 +399,35 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_1
     return-void
 .end method
 
-.method public final bb()Z
+.method public final getBgColor()I
+    .locals 1
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->h:Z
+
+    if-eqz v0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    const v0, 0x7f06002f
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getColor(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final hb()Z
     .locals 8
 
     iget-boolean p0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->e:Z
@@ -418,13 +442,13 @@
 
     const-string v3, "0"
 
-    invoke-static {v2, v3}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3}, Lkc/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
     const-string v3, "providerRestartTime "
 
-    invoke-static {v3, v2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -480,9 +504,9 @@
     move p0, v5
 
     :cond_2
-    const-string/jumbo v2, "shouldDisableKillProvider="
+    const-string v2, "shouldDisableKillProvider="
 
-    invoke-static {v2, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v2, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v2
 
@@ -493,37 +517,12 @@
     return p0
 .end method
 
-.method public final getBgColor()I
-    .locals 1
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->h:Z
-
-    if-eqz v0, :cond_0
-
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p0
-
-    const v0, 0x7f06002f
-
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getColor(I)I
-
-    move-result p0
-
-    return p0
-.end method
-
 .method public final onComplete()V
     .locals 1
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Ha(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Na(Z)V
 
     return-void
 .end method
@@ -539,7 +538,7 @@
 
     const/4 p1, 0x0
 
-    invoke-static {p1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -571,13 +570,13 @@
 
     iput p1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget v0, p1, Le0/o;->s:I
+    iget v0, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, v0}, Le0/o;->B(I)I
+    invoke-virtual {p1, v0}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -628,7 +627,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->f:Landroid/view/ViewGroup;
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p2
 
@@ -642,7 +641,7 @@
     const/4 p2, 0x4
 
     :goto_0
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -674,13 +673,13 @@
 
     iput p2, p3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p2
 
-    iget p3, p2, Le0/o;->s:I
+    iget p3, p2, Lg0/s;->s:I
 
-    invoke-virtual {p2, p3}, Le0/o;->B(I)I
+    invoke-virtual {p2, p3}, Lg0/s;->B(I)I
 
     move-result p2
 
@@ -705,7 +704,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->b:Landroid/widget/TextView;
 
-    sget-boolean p2, LG7/c;->d:Z
+    sget-boolean p2, LI7/d;->d:Z
 
     const/4 p3, 0x2
 
@@ -715,7 +714,7 @@
 
     if-eqz p2, :cond_3
 
-    sget-boolean p2, Lt6/b;->j:Z
+    sget-boolean p2, Lv6/b;->j:Z
 
     if-nez p2, :cond_3
 
@@ -723,7 +722,7 @@
 
     const-string v3, "0"
 
-    invoke-static {p2, v3}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v3}, Lkc/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -731,9 +730,9 @@
 
     move-result-wide v3
 
-    const-string/jumbo v5, "stable providerRestartTime="
+    const-string v5, "stable providerRestartTime="
 
-    invoke-static {v5, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -757,11 +756,11 @@
     :goto_1
     iput-boolean p2, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->h:Z
 
-    sget-boolean p2, LG7/b;->i:Z
+    sget-boolean p2, LI7/c;->i:Z
 
-    sget-object p2, LG7/b$b;->a:LG7/b;
+    sget-object p2, LI7/c$b;->a:LI7/c;
 
-    iget-object p2, p2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p2, p2, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -798,7 +797,7 @@
     :goto_2
     const-string v3, "satelliteOn="
 
-    invoke-static {v3, p2}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v3, p2}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v3
 
@@ -821,23 +820,23 @@
 
     if-eq p2, p3, :cond_6
 
-    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Qa(I)V
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->ab(I)V
 
-    goto :goto_3
+    return-object p1
 
     :cond_6
     iget-boolean p2, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->h:Z
 
     if-eqz p2, :cond_7
 
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Qa(I)V
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->ab(I)V
 
-    goto :goto_3
+    return-object p1
 
     :cond_7
-    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Qa(I)V
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->ab(I)V
 
-    goto :goto_3
+    return-object p1
 
     :cond_8
     iget-boolean p2, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->h:Z
@@ -852,14 +851,13 @@
 
     iget p2, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->g:I
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Qa(I)V
+    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->ab(I)V
 
-    goto :goto_3
+    return-object p1
 
     :cond_9
-    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Qa(I)V
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->ab(I)V
 
-    :goto_3
     return-object p1
 .end method
 
@@ -868,7 +866,7 @@
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Ha(Z)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Na(Z)V
 
     return-void
 .end method
@@ -884,16 +882,15 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Ljava/lang/Long;->intValue()I
 
     move-result p1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Qa(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->ab(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -908,7 +905,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->c:Ljc/i;
+    iget-object v1, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->c:Llc/i;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -924,14 +921,14 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->c:Ljc/i;
+    iget-object v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->c:Llc/i;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Ljc/i;->a()V
+    invoke-virtual {v0}, Llc/i;->a()V
 
     :cond_0
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Ha(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Na(Z)V
 
     return-void
 .end method
@@ -984,18 +981,18 @@
 
     if-eq p1, v0, :cond_3
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->bb()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->hb()Z
 
     move-result p1
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->d:Z
 
-    invoke-static {v0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->J9(ZZ)V
+    invoke-static {v0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->V9(ZZ)V
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->bb()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->hb()Z
 
     move-result p1
 
@@ -1015,22 +1012,22 @@
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->d:Z
 
-    invoke-static {v0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->J9(ZZ)V
+    invoke-static {v0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->V9(ZZ)V
 
     goto :goto_0
 
     :cond_2
     iget-boolean v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->d:Z
 
-    invoke-static {v0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->J9(ZZ)V
+    invoke-static {v0, p1}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->V9(ZZ)V
 
     :cond_3
     :goto_0
-    new-instance p1, Ljc/i;
+    new-instance p1, Llc/i;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->c:Ljc/i;
+    iput-object p1, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->c:Llc/i;
 
     iget v0, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->a:I
 
@@ -1042,9 +1039,9 @@
 
     if-eq v0, p2, :cond_4
 
-    iput v1, p1, Ljc/i;->c:I
+    iput v1, p1, Llc/i;->c:I
 
-    iput v2, p1, Ljc/i;->e:I
+    iput v2, p1, Llc/i;->e:I
 
     goto :goto_1
 
@@ -1053,16 +1050,16 @@
 
     if-eqz p2, :cond_5
 
-    iput v2, p1, Ljc/i;->c:I
+    iput v2, p1, Llc/i;->c:I
 
-    iput v2, p1, Ljc/i;->e:I
+    iput v2, p1, Llc/i;->e:I
 
     goto :goto_1
 
     :cond_5
-    iput v1, p1, Ljc/i;->c:I
+    iput v1, p1, Llc/i;->c:I
 
-    iput v2, p1, Ljc/i;->e:I
+    iput v2, p1, Llc/i;->e:I
 
     goto :goto_1
 
@@ -1073,19 +1070,19 @@
 
     iget p2, p0, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->g:I
 
-    iput p2, p1, Ljc/i;->c:I
+    iput p2, p1, Llc/i;->c:I
 
-    iput v2, p1, Ljc/i;->e:I
+    iput v2, p1, Llc/i;->e:I
 
     goto :goto_1
 
     :cond_7
-    iput v1, p1, Ljc/i;->c:I
+    iput v1, p1, Llc/i;->c:I
 
-    iput v2, p1, Ljc/i;->e:I
+    iput v2, p1, Llc/i;->e:I
 
     :goto_1
-    invoke-virtual {p1, p0}, Ljc/i;->b(Lio/reactivex/Observer;)V
+    invoke-virtual {p1, p0}, Llc/i;->b(Lio/reactivex/Observer;)V
 
     :cond_8
     :goto_2

@@ -280,25 +280,21 @@
 .end method
 
 .method private getEglConfig(Ljavax/microedition/khronos/egl/EGLDisplay;[I)Ljavax/microedition/khronos/egl/EGLConfig;
-    .locals 8
+    .locals 6
 
     const/4 v4, 0x1
 
-    new-array v6, v4, [Ljavax/microedition/khronos/egl/EGLConfig;
+    new-array v3, v4, [Ljavax/microedition/khronos/egl/EGLConfig;
 
     const/4 v0, 0x1
 
-    new-array v7, v0, [I
+    new-array v5, v0, [I
 
     iget-object v0, p0, Lcom/xiaomi/mediacodec/EglBase10;->egl:Ljavax/microedition/khronos/egl/EGL10;
 
     move-object v1, p1
 
     move-object v2, p2
-
-    move-object v3, v6
-
-    move-object v5, v7
 
     invoke-interface/range {v0 .. v5}, Ljavax/microedition/khronos/egl/EGL10;->eglChooseConfig(Ljavax/microedition/khronos/egl/EGLDisplay;[I[Ljavax/microedition/khronos/egl/EGLConfig;I[I)Z
 
@@ -308,11 +304,11 @@
 
     const/4 p0, 0x0
 
-    aget p1, v7, p0
+    aget p1, v5, p0
 
     if-lez p1, :cond_1
 
-    aget-object p0, v6, p0
+    aget-object p0, v3, p0
 
     if-eqz p0, :cond_0
 
@@ -585,12 +581,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

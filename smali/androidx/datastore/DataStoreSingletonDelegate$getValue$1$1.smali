@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/DataStoreSingletonDelegate;->getValue(Landroid/content/Context;LGf/k;)Landroidx/datastore/core/DataStore;
+    value = Landroidx/datastore/DataStoreSingletonDelegate;->getValue(Landroid/content/Context;LJf/k;)Landroidx/datastore/core/DataStore;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Lokio/Path;",
         ">;"
     }

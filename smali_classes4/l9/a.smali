@@ -1,23 +1,43 @@
-.class public final Ll9/a;
+.class public abstract Ll9/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
+# static fields
+.field public static final synthetic a:I
+
+
 # direct methods
-.method public constructor <init>()V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "aivs_jni"
 
+    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    sget v1, Ls9/b;->d:I
+
+    const v2, 0x7fffffff
+
+    if-ne v1, v2, :cond_0
+
+    sput v0, Ls9/b;->d:I
+
+    :cond_0
+    sget v0, Ls9/b;->d:I
+
+    const/16 v1, 0x15
+
+    if-lt v0, v1, :cond_1
+
+    sget-object v0, Ls9/b;->b:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;->setRemoveOnCancelPolicy(Z)V
+
+    :cond_1
     return-void
-.end method
-
-
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    const-string p0, "AivsCloudConfigBean{version=0, clear=null, linkMode=, requestInterval=0, uploadLogSwitch=false}"
-
-    return-object p0
 .end method

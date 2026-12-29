@@ -268,7 +268,7 @@
 
     iget-object v1, p0, Lcom/google/android/gms/common/internal/zzo;->zzb:Ljava/lang/String;
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_3
 
     iget-boolean v1, p0, Lcom/google/android/gms/common/internal/zzo;->zzf:Z
 
@@ -282,7 +282,7 @@
 
     iget-object v3, p0, Lcom/google/android/gms/common/internal/zzo;->zzb:Ljava/lang/String;
 
-    const-string/jumbo v4, "serviceActionBundleKey"
+    const-string v4, "serviceActionBundleKey"
 
     invoke-virtual {v1, v4, v3}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -293,7 +293,7 @@
 
     sget-object v3, Lcom/google/android/gms/common/internal/zzo;->zza:Landroid/net/Uri;
 
-    const-string/jumbo v4, "serviceIntentCall"
+    const-string v4, "serviceIntentCall"
 
     invoke-virtual {p1, v3, v4, v2, v1}, Landroid/content/ContentResolver;->call(Landroid/net/Uri;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
 
@@ -326,7 +326,7 @@
     goto :goto_1
 
     :cond_0
-    const-string/jumbo v1, "serviceResponseIntentKey"
+    const-string v1, "serviceResponseIntentKey"
 
     invoke-virtual {p1, v1}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
 
@@ -354,7 +354,7 @@
     invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_1
-    if-nez v2, :cond_3
+    if-nez v2, :cond_2
 
     iget-object p1, p0, Lcom/google/android/gms/common/internal/zzo;->zzb:Ljava/lang/String;
 
@@ -371,6 +371,9 @@
     return-object p0
 
     :cond_2
+    return-object v2
+
+    :cond_3
     new-instance p1, Landroid/content/Intent;
 
     invoke-direct {p1}, Landroid/content/Intent;-><init>()V
@@ -379,10 +382,9 @@
 
     invoke-virtual {p1, p0}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
 
-    move-result-object v2
+    move-result-object p0
 
-    :cond_3
-    return-object v2
+    return-object p0
 .end method
 
 .method public final zzc()Ljava/lang/String;

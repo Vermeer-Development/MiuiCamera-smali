@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->setTrackResult(Ld5/m;)V
+    value = Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->setTrackResult(Lf5/i;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -15,18 +15,18 @@
 
 
 # instance fields
-.field public final synthetic a:Ld5/m;
+.field public final synthetic a:Lf5/i;
 
 .field public final synthetic b:Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;Ld5/m;)V
+.method public constructor <init>(Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;Lf5/i;)V
     .locals 0
 
     iput-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->b:Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;
 
-    iput-object p2, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->a:Ld5/m;
+    iput-object p2, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->a:Lf5/i;
 
     invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
@@ -44,9 +44,9 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->b:Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;
 
-    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->a:Ld5/m;
+    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->a:Lf5/i;
 
-    invoke-virtual {p1, p0}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b(Ld5/m;)V
+    invoke-virtual {p1, p0}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b(Lf5/i;)V
 
     const/high16 p0, 0x3f800000    # 1.0f
 
@@ -64,9 +64,9 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->b:Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;
 
-    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->a:Ld5/m;
+    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;->a:Lf5/i;
 
-    invoke-virtual {p1, p0}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b(Ld5/m;)V
+    invoke-virtual {p1, p0}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b(Lf5/i;)V
 
     const/high16 p0, 0x3f800000    # 1.0f
 

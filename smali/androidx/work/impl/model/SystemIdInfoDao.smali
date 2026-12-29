@@ -22,7 +22,7 @@
         "",
         "Landroidx/work/impl/model/SystemIdInfo;",
         "systemIdInfo",
-        "Lkf/A;",
+        "Lnf/x;",
         "insertSystemIdInfo",
         "(Landroidx/work/impl/model/SystemIdInfo;)V",
         "",

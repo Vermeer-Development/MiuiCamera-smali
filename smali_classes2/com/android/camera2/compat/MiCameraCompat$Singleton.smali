@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-boolean v0, LG7/c;->l:Z
+    sget-boolean v0, LI7/d;->l:Z
 
     if-eqz v0, :cond_0
 
@@ -32,10 +32,10 @@
 
     sput-object v0, Lcom/android/camera2/compat/MiCameraCompat$Singleton;->IMPL:Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    sget-boolean v0, LG7/c;->j:Z
+    sget-boolean v0, LI7/d;->j:Z
 
     if-eqz v0, :cond_1
 
@@ -45,10 +45,10 @@
 
     sput-object v0, Lcom/android/camera2/compat/MiCameraCompat$Singleton;->IMPL:Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    sget-boolean v0, LG7/c;->i:Z
+    sget-boolean v0, LI7/d;->i:Z
 
     if-eqz v0, :cond_2
 
@@ -58,10 +58,10 @@
 
     sput-object v0, Lcom/android/camera2/compat/MiCameraCompat$Singleton;->IMPL:Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    sget-boolean v0, LG7/c;->k:Z
+    sget-boolean v0, LI7/d;->k:Z
 
     if-eqz v0, :cond_3
 
@@ -71,7 +71,7 @@
 
     sput-object v0, Lcom/android/camera2/compat/MiCameraCompat$Singleton;->IMPL:Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     new-instance v0, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
@@ -80,7 +80,6 @@
 
     sput-object v0, Lcom/android/camera2/compat/MiCameraCompat$Singleton;->IMPL:Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
 
-    :goto_0
     return-void
 .end method
 

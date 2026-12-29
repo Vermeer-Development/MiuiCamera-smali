@@ -9,22 +9,26 @@
 # instance fields
 .field public final synthetic a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-.field public final synthetic b:Z
+.field public final synthetic b:Ljava/lang/String;
 
-.field public final synthetic c:I
+.field public final synthetic c:J
+
+.field public final synthetic d:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZ)V
+.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/analytics/k;->a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    iput-boolean p3, p0, Lcom/google/android/exoplayer2/analytics/k;->b:Z
+    iput-object p2, p0, Lcom/google/android/exoplayer2/analytics/k;->b:Ljava/lang/String;
 
-    iput p2, p0, Lcom/google/android/exoplayer2/analytics/k;->c:I
+    iput-wide p3, p0, Lcom/google/android/exoplayer2/analytics/k;->c:J
+
+    iput-wide p5, p0, Lcom/google/android/exoplayer2/analytics/k;->d:J
 
     return-void
 .end method
@@ -32,17 +36,21 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)V
-    .locals 2
+    .locals 7
 
-    check-cast p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
+    move-object v6, p1
+
+    check-cast v6, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
+
+    iget-object v1, p0, Lcom/google/android/exoplayer2/analytics/k;->b:Ljava/lang/String;
+
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/analytics/k;->c:J
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/k;->a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    iget-boolean v1, p0, Lcom/google/android/exoplayer2/analytics/k;->b:Z
+    iget-wide v4, p0, Lcom/google/android/exoplayer2/analytics/k;->d:J
 
-    iget p0, p0, Lcom/google/android/exoplayer2/analytics/k;->c:I
-
-    invoke-static {v0, p0, v1, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->l(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
+    invoke-static/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->m0(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
 
     return-void
 .end method

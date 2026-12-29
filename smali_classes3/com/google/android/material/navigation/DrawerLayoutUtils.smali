@@ -77,11 +77,11 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v0, Lcom/android/camera/ui/F;
+    new-instance v0, LX1/w;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera/ui/F;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LX1/w;-><init>(Ljava/lang/Object;I)V
 
     return-object v0
 .end method

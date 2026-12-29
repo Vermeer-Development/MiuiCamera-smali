@@ -93,12 +93,11 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object v1
 
     :cond_0
     return-object p0
 
     :cond_1
-    :goto_0
     return-object v1
 .end method

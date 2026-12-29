@@ -177,7 +177,7 @@
 
     const-string v1, "Unsupported FileSection Type "
 
-    invoke-static {p0, p1, v1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

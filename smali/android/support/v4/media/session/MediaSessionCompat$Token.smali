@@ -81,10 +81,14 @@
 
     iput-object p2, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Landroid/support/v4/media/session/b;
 
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->d:Landroidx/versionedparcelable/VersionedParcelable;
+
     return-void
 .end method
 
-.method public static b(Landroid/os/Parcelable;Landroid/support/v4/media/session/b;)Landroid/support/v4/media/session/MediaSessionCompat$Token;
+.method public static a(Landroid/os/Parcelable;Landroid/support/v4/media/session/b;)Landroid/support/v4/media/session/MediaSessionCompat$Token;
     .locals 1
     .annotation build Landroidx/annotation/RestrictTo;
         value = {
@@ -159,48 +163,45 @@
 .end method
 
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    const/4 v0, 0x1
+    .locals 1
 
     if-ne p0, p1, :cond_0
 
-    return v0
+    goto :goto_0
 
     :cond_0
-    instance-of v1, p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;
+    instance-of v0, p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;
 
-    const/4 v2, 0x0
+    if-nez v0, :cond_1
 
-    if-nez v1, :cond_1
-
-    return v2
+    goto :goto_1
 
     :cond_1
     check-cast p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;
 
     iget-object p0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
 
-    if-nez p0, :cond_3
+    if-nez p0, :cond_2
 
     iget-object p0, p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
 
-    if-nez p0, :cond_2
-
-    goto :goto_0
-
-    :cond_2
-    move v0, v2
+    if-nez p0, :cond_3
 
     :goto_0
-    return v0
+    const/4 p0, 0x1
 
-    :cond_3
+    return p0
+
+    :cond_2
     iget-object p1, p1, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b:Landroid/os/Parcelable;
 
     if-nez p1, :cond_4
 
-    return v2
+    :cond_3
+    :goto_1
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_4
     invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z

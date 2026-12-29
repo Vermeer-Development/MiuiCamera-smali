@@ -56,13 +56,11 @@
     move-result v5
 
     .line 5
-    new-instance p0, Lcom/google/android/exoplayer2/metadata/mp4/SlowMotionData$Segment;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/metadata/mp4/SlowMotionData$Segment;
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/metadata/mp4/SlowMotionData$Segment;-><init>(JJI)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public bridge synthetic createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;

@@ -50,7 +50,7 @@
 
 
 # virtual methods
-.method public final J9(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Ljava/lang/String;)Landroid/view/View;
+.method public final V9(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Ljava/lang/String;)Landroid/view/View;
     .locals 6
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -234,11 +234,11 @@
 
     if-eq p2, v1, :cond_1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p2
 
-    iget-boolean p2, p2, Lf0/q0;->F:Z
+    iget-boolean p2, p2, Lh0/w0;->F:Z
 
     if-eqz p2, :cond_1
 
@@ -273,7 +273,7 @@
 
     move-result-object v0
 
-    invoke-static {p2, v0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->a:Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
@@ -317,7 +317,7 @@
 
     move-result-object p2
 
-    invoke-static {p2}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {p2}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result p2
 
@@ -341,7 +341,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/BlurBackgroundView;->setBlurAlpha(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/dialog/DetailWorkSpaceDialogFragment;->g:Landroid/view/View;
@@ -350,6 +350,5 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    :goto_0
     return-void
 .end method

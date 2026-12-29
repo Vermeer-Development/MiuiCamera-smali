@@ -191,7 +191,7 @@
     and-int/lit8 p6, p5, 0x1
 
     .line 7
-    sget-object v0, Llf/v;->a:Llf/v;
+    sget-object v0, Lof/w;->a:Lof/w;
 
     if-eqz p6, :cond_0
 

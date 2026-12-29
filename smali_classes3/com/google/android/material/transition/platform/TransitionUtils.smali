@@ -96,13 +96,13 @@
 .end method
 
 .method public static createColorShader(I)Landroid/graphics/Shader;
-    .locals 9
+    .locals 8
     .param p0    # I
         .annotation build Landroidx/annotation/ColorInt;
         .end annotation
     .end param
 
-    new-instance v8, Landroid/graphics/LinearGradient;
+    new-instance v0, Landroid/graphics/LinearGradient;
 
     const/4 v4, 0x0
 
@@ -114,15 +114,13 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v8
+    move v6, p0
 
     move v5, p0
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static defaultIfNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -148,13 +146,10 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, p1
-
-    :goto_0
-    return-object p0
+    return-object p1
 .end method
 
 .method public static findAncestorById(Landroid/view/View;I)Landroid/view/View;
@@ -201,7 +196,7 @@
 
     const-string p1, " is not a valid ancestor"
 
-    invoke-static {v0, p1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -395,13 +390,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -419,7 +413,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1, p0, p2, p0}, LA/y3;->a(FFFF)F
+    invoke-static {p1, p0, p2, p0}, LA2/l;->c(FFFF)F
 
     move-result p0
 
@@ -629,9 +623,7 @@
 
     .line 6
     :cond_1
-    new-instance v0, Lcom/google/android/material/transition/platform/TransitionUtils$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/google/android/material/transition/platform/TransitionUtils$1;
 
     move-object v2, p2
 
@@ -645,7 +637,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/android/material/transition/platform/TransitionUtils$1;-><init>(Landroid/graphics/RectF;Landroid/graphics/RectF;FFF)V
 
-    invoke-static {p0, p1, p2, v0}, Lcom/google/android/material/transition/platform/TransitionUtils;->transformCornerSizes(Lcom/google/android/material/shape/ShapeAppearanceModel;Lcom/google/android/material/shape/ShapeAppearanceModel;Landroid/graphics/RectF;Lcom/google/android/material/transition/platform/TransitionUtils$CornerSizeBinaryOperator;)Lcom/google/android/material/shape/ShapeAppearanceModel;
+    invoke-static {p0, p1, v2, v1}, Lcom/google/android/material/transition/platform/TransitionUtils;->transformCornerSizes(Lcom/google/android/material/shape/ShapeAppearanceModel;Lcom/google/android/material/shape/ShapeAppearanceModel;Landroid/graphics/RectF;Lcom/google/android/material/transition/platform/TransitionUtils$CornerSizeBinaryOperator;)Lcom/google/android/material/shape/ShapeAppearanceModel;
 
     move-result-object p0
 
@@ -834,7 +826,7 @@
 
     const-string v0, "Invalid motion path type: "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

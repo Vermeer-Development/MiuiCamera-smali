@@ -12,7 +12,7 @@
         "Landroidx/work/Operation;",
         "Landroidx/work/Operation$State$SUCCESS;",
         "await",
-        "(Landroidx/work/Operation;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/work/Operation;Lrf/e;)Ljava/lang/Object;",
         "Landroidx/work/Tracer;",
         "tracer",
         "",
@@ -20,10 +20,10 @@
         "Ljava/util/concurrent/Executor;",
         "executor",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "launchOperation",
-        "(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;",
+        "(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;",
         "work-runtime_release"
     }
     k = 0x2
@@ -37,23 +37,23 @@
 
 
 # direct methods
-.method public static synthetic a(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lkf/A;
+.method public static synthetic a(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lnf/x;
     .locals 0
 
-    invoke-static/range {p0 .. p5}, Landroidx/work/OperationKt;->launchOperation$lambda$2(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lkf/A;
+    invoke-static/range {p0 .. p5}, Landroidx/work/OperationKt;->launchOperation$lambda$2(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final await(Landroidx/work/Operation;Lof/e;)Ljava/lang/Object;
+.method public static final await(Landroidx/work/Operation;Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/Operation;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/Operation$State$SUCCESS;",
             ">;)",
@@ -86,12 +86,12 @@
     :cond_0
     new-instance v0, Landroidx/work/OperationKt$await$1;
 
-    invoke-direct {v0, p1}, Landroidx/work/OperationKt$await$1;-><init>(Lof/e;)V
+    invoke-direct {v0, p1}, Landroidx/work/OperationKt$await$1;-><init>(Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Landroidx/work/OperationKt$await$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/work/OperationKt$await$1;->label:I
 
@@ -101,7 +101,7 @@
 
     if-ne v2, v3, :cond_1
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
@@ -115,7 +115,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     invoke-interface {p0}, Landroidx/work/Operation;->getResult()Lcom/google/common/util/concurrent/ListenableFuture;
 
@@ -127,7 +127,7 @@
 
     iput v3, v0, Landroidx/work/OperationKt$await$1;->label:I
 
-    invoke-static {p0, v0}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, v0}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -144,13 +144,13 @@
     return-object p1
 .end method
 
-.method private static final await$$forInline(Landroidx/work/Operation;Lof/e;)Ljava/lang/Object;
+.method private static final await$$forInline(Landroidx/work/Operation;Lrf/e;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/Operation;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/Operation$State$SUCCESS;",
             ">;)",
@@ -166,7 +166,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0, p1}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -177,24 +177,24 @@
     return-object p0
 .end method
 
-.method public static synthetic b(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
+.method public static synthetic b(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
     .locals 0
 
-    invoke-static {p0, p1, p2, p3, p4}, Landroidx/work/OperationKt;->launchOperation$lambda$2$lambda$1(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
+    invoke-static {p0, p1, p2, p3, p4}, Landroidx/work/OperationKt;->launchOperation$lambda$2$lambda$1(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
 
     return-void
 .end method
 
-.method public static final launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;
-    .locals 8
+.method public static final launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/Tracer;",
             "Ljava/lang/String;",
             "Ljava/util/concurrent/Executor;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)",
             "Landroidx/work/Operation;"
         }
@@ -216,29 +216,25 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/lifecycle/MutableLiveData;
+    new-instance v6, Landroidx/lifecycle/MutableLiveData;
 
-    sget-object v1, Landroidx/work/Operation;->IN_PROGRESS:Landroidx/work/Operation$State$IN_PROGRESS;
+    sget-object v0, Landroidx/work/Operation;->IN_PROGRESS:Landroidx/work/Operation$State$IN_PROGRESS;
 
-    invoke-direct {v0, v1}, Landroidx/lifecycle/MutableLiveData;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v6, v0}, Landroidx/lifecycle/MutableLiveData;-><init>(Ljava/lang/Object;)V
 
-    new-instance v7, Landroidx/work/b;
-
-    move-object v1, v7
-
-    move-object v2, p2
+    new-instance v1, Landroidx/work/b;
 
     move-object v3, p0
 
     move-object v4, p1
 
+    move-object v2, p2
+
     move-object v5, p3
 
-    move-object v6, v0
+    invoke-direct/range {v1 .. v6}, Landroidx/work/b;-><init>(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;)V
 
-    invoke-direct/range {v1 .. v6}, Landroidx/work/b;-><init>(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;)V
-
-    invoke-static {v7}, Landroidx/concurrent/futures/CallbackToFutureAdapter;->getFuture(Landroidx/concurrent/futures/CallbackToFutureAdapter$Resolver;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {v1}, Landroidx/concurrent/futures/CallbackToFutureAdapter;->getFuture(Landroidx/concurrent/futures/CallbackToFutureAdapter$Resolver;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -248,21 +244,19 @@
 
     new-instance p1, Landroidx/work/OperationImpl;
 
-    invoke-direct {p1, v0, p0}, Landroidx/work/OperationImpl;-><init>(Landroidx/lifecycle/LiveData;Lcom/google/common/util/concurrent/ListenableFuture;)V
+    invoke-direct {p1, v6, p0}, Landroidx/work/OperationImpl;-><init>(Landroidx/lifecycle/LiveData;Lcom/google/common/util/concurrent/ListenableFuture;)V
 
     return-object p1
 .end method
 
-.method private static final launchOperation$lambda$2(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lkf/A;
+.method private static final launchOperation$lambda$2(Ljava/util/concurrent/Executor;Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lnf/x;
     .locals 7
 
     const-string v0, "completer"
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/work/c;
-
-    move-object v1, v0
+    new-instance v1, LJd/a;
 
     move-object v2, p1
 
@@ -274,16 +268,16 @@
 
     move-object v6, p5
 
-    invoke-direct/range {v1 .. v6}, Landroidx/work/c;-><init>(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
+    invoke-direct/range {v1 .. v6}, LJd/a;-><init>(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
 
-    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    invoke-interface {p0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final launchOperation$lambda$2$lambda$1(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
+.method private static final launchOperation$lambda$2$lambda$1(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
     .locals 1
 
     invoke-interface {p0}, Landroidx/work/Tracer;->isEnabled()Z
@@ -307,7 +301,7 @@
     :cond_0
     :goto_0
     :try_start_1
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     sget-object p1, Landroidx/work/Operation;->SUCCESS:Landroidx/work/Operation$State$SUCCESS;
 
@@ -332,7 +326,7 @@
     invoke-virtual {p4, p1}, Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;->setException(Ljava/lang/Throwable;)Z
 
     :goto_1
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 

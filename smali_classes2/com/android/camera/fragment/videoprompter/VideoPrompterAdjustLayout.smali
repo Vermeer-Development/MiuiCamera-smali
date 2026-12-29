@@ -30,7 +30,7 @@
 
 .field public i:Z
 
-.field public j:LE2/b;
+.field public j:LG2/b;
 
 
 # direct methods
@@ -71,9 +71,9 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->a:Landroid/graphics/drawable/GradientDrawable;
 
-    sget-object p2, LY/a;->f:LY/a;
+    sget-object p2, La0/a;->f:La0/a;
 
-    invoke-virtual {p2}, LY/a;->h()Z
+    invoke-virtual {p2}, La0/a;->h()Z
 
     move-result p2
 
@@ -175,25 +175,25 @@
 
     check-cast v1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->n()Ls0/c;
+    invoke-static {}, Lu0/b;->n()Lu0/c;
 
     move-result-object v2
 
-    iget-object v2, v2, Ls0/c;->b:Ls0/i;
+    iget-object v2, v2, Lu0/c;->b:Lu0/h;
 
-    invoke-interface {v2}, Ls0/i;->E()I
+    invoke-interface {v2}, Lu0/h;->E()I
 
     move-result v2
 
     invoke-virtual {v1, v2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
-    invoke-static {}, Ls0/b;->n()Ls0/c;
+    invoke-static {}, Lu0/b;->n()Lu0/c;
 
     move-result-object v2
 
-    iget-object v2, v2, Ls0/c;->b:Ls0/i;
+    iget-object v2, v2, Lu0/c;->b:Lu0/h;
 
-    invoke-interface {v2}, Ls0/i;->E()I
+    invoke-interface {v2}, Lu0/h;->E()I
 
     move-result v2
 
@@ -217,14 +217,13 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setTranslationY(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setTranslationY(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -246,13 +245,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -379,7 +377,7 @@
     :cond_1
     iput-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->i:Z
 
-    goto/16 :goto_3
+    return-void
 
     :cond_2
     :goto_2
@@ -401,7 +399,7 @@
 
     const-string/jumbo v3, "toY1"
 
-    invoke-static {v3, v2, v5, v6}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v3, v2, v5, v6}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v3
 
@@ -421,7 +419,7 @@
 
     const-string/jumbo v9, "toY2"
 
-    invoke-static {v9, v2, v5, v6}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v9, v2, v5, v6}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v2
 
@@ -441,7 +439,7 @@
 
     const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
 
-    invoke-static {v6, v10, v11, v12}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v6, v10, v11, v12}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v6
 
@@ -545,7 +543,7 @@
 
     invoke-interface {p1, v8, v2, p0}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_3
+    return-void
 
     :cond_3
     sget-object p1, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout$c;->b:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout$c;
@@ -582,10 +580,7 @@
 
     invoke-interface {p1, v3, v2, p0}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    :goto_3
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -597,9 +592,9 @@
 .method public final d()V
     .locals 4
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
@@ -611,11 +606,11 @@
 
     check-cast v1, Landroid/widget/TextView;
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060ad6
 
-    invoke-virtual {v2, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v0}, La0/d;->a(IZ)I
 
     move-result v2
 
@@ -629,9 +624,9 @@
 
     check-cast p0, Landroid/widget/TextView;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
-    invoke-virtual {v1, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v3, v0}, La0/d;->a(IZ)I
 
     move-result v0
 

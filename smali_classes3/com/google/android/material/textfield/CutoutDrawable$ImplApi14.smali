@@ -116,7 +116,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_1
 
     check-cast v0, Landroid/view/View;
 
@@ -126,19 +126,18 @@
 
     const/4 p1, 0x2
 
-    if-eq p0, p1, :cond_1
+    if-eq p0, p1, :cond_0
 
     const/4 p0, 0x0
 
     invoke-virtual {v0, p1, p0}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
 
-    goto :goto_0
-
     :cond_0
-    invoke-direct {p0, p1}, Lcom/google/android/material/textfield/CutoutDrawable$ImplApi14;->saveCanvasLayer(Landroid/graphics/Canvas;)V
+    return-void
 
     :cond_1
-    :goto_0
+    invoke-direct {p0, p1}, Lcom/google/android/material/textfield/CutoutDrawable$ImplApi14;->saveCanvasLayer(Landroid/graphics/Canvas;)V
+
     return-void
 .end method
 

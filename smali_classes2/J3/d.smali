@@ -1,51 +1,64 @@
 .class public final LJ3/d;
-.super Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUninstallReporter;
+.super LJ3/f;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final onSplitUninstallOK(Ljava/util/List;J)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
-            ">;J)V"
-        }
-    .end annotation
+.method public final d()Z
+    .locals 0
 
-    invoke-super {p0, p1, p2, p3}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUninstallReporter;->onSplitUninstallOK(Ljava/util/List;J)V
+    const/4 p0, 0x1
 
-    new-instance p0, Ljava/lang/StringBuilder;
+    return p0
+.end method
 
-    const-string v0, "onSplitUninstallOK: uninstalledSplits="
+.method public final i()Ljava/lang/Object;
+    .locals 3
 
-    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p1, ", cost="
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, p2, p3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string p1, "ms"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    const/4 p1, 0x0
+    iget v0, p0, Lg0/s;->s:I
 
-    new-array p1, p1, [Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lg0/s;->B(I)I
 
-    const-string p2, "SampleSplitUninstallRep"
+    move-result p0
 
-    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const/16 v0, 0xa3
 
-    return-void
+    const/16 v1, 0x65
+
+    if-eq p0, v0, :cond_1
+
+    const/16 v0, 0xab
+
+    if-eq p0, v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/16 v1, 0x66
+
+    :cond_1
+    :goto_0
+    const-string p0, "mtk mivi2 shotType: "
+
+    invoke-static {p0, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v2, "ShotTypeHandler"
+
+    invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
 .end method

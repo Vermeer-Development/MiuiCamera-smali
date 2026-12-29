@@ -39,13 +39,13 @@
 
     iget-object p0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView$c;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    iget-boolean p2, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->n0:Z
+    iget-boolean p2, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->m0:Z
 
     if-eqz p2, :cond_0
 
     if-eqz p1, :cond_0
 
-    iget-object p0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->o0:LA/h0;
+    iget-object p0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->n0:LC/w1;
 
     invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 

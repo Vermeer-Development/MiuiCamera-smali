@@ -30,7 +30,7 @@
 
 
 # instance fields
-.field protected mComponentRunningShine:Lf0/b0;
+.field protected mComponentRunningShine:Lh0/g0;
 
 .field public mContext:Landroid/content/Context;
 
@@ -52,7 +52,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;"
         }
     .end annotation
@@ -71,7 +71,7 @@
             "(",
             "Landroid/content/Context;",
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;II)V"
         }
     .end annotation
@@ -96,19 +96,19 @@
 
     iput p4, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mPositionLastItem:I
 
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result p1
 
     sput-boolean p1, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mIsGallery:Z
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p1
 
@@ -120,21 +120,21 @@
     :cond_1
     sput-boolean v0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mIsVertical:Z
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p1
 
     sput-boolean p1, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mIsLaptop:Z
 
-    invoke-static {}, LV3/r0;->a()LV3/r0;
+    invoke-static {}, LX3/r0;->a()LX3/r0;
 
     move-result-object p1
 
-    invoke-interface {p1}, LV3/r0;->N9()Lf0/b0;
+    invoke-interface {p1}, LX3/r0;->L9()Lh0/g0;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mComponentRunningShine:Lf0/b0;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mComponentRunningShine:Lh0/g0;
 
     return-void
 .end method
@@ -147,10 +147,10 @@
     return-void
 .end method
 
-.method public static synthetic f(LV3/h1;)V
+.method public static synthetic f(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->lambda$onItemHolderClick$0(LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->lambda$onItemHolderClick$0(LX3/h1;)V
 
     return-void
 .end method
@@ -163,7 +163,7 @@
     return p0
 .end method
 
-.method private static synthetic lambda$onItemHolderClick$0(LV3/h1;)V
+.method private static synthetic lambda$onItemHolderClick$0(LX3/h1;)V
     .locals 1
 
     const/16 v0, 0xd0
@@ -172,7 +172,7 @@
 
     move-result-object v0
 
-    invoke-interface {p0, v0}, LV3/h1;->updateConfigItem([I)V
+    invoke-interface {p0, v0}, LX3/h1;->updateConfigItem([I)V
 
     return-void
 .end method
@@ -210,15 +210,15 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/data/data/B;
+    check-cast v0, Lcom/android/camera/data/data/A;
 
-    iget-boolean v1, v0, Lcom/android/camera/data/data/B;->d:Z
+    iget-boolean v1, v0, Lcom/android/camera/data/data/A;->d:Z
 
     if-eqz v1, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mComponentRunningShine:Lf0/b0;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mComponentRunningShine:Lh0/g0;
 
-    iget-boolean p0, p0, Lf0/b0;->Z:Z
+    iget-boolean p0, p0, Lh0/g0;->c0:Z
 
     if-eqz p0, :cond_0
 
@@ -228,15 +228,15 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->m([Landroid/view/View;)V
 
     :cond_0
     :try_start_0
-    invoke-virtual {p1, v0, p2}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->setDataToView(Lcom/android/camera/data/data/B;I)V
+    invoke-virtual {p1, v0, p2}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->setDataToView(Lcom/android/camera/data/data/A;I)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -245,7 +245,6 @@
 
     invoke-static {p1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -306,9 +305,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/data/data/B;
+    check-cast v0, Lcom/android/camera/data/data/A;
 
-    iget-object v0, v0, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object v0, v0, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
     const-string v1, "NONE"
 
@@ -324,9 +323,9 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/android/camera/data/data/B;
+    check-cast p0, Lcom/android/camera/data/data/A;
 
-    iget-object p0, p0, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
     const-string p1, "AI_BEAUTY"
 
@@ -339,12 +338,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -400,20 +398,20 @@
     .end param
 
     .line 3
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result p0
 
     sput-boolean p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mIsGallery:Z
 
     .line 4
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
     if-nez p0, :cond_1
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p0
 
@@ -434,7 +432,7 @@
     sput-boolean p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->mIsVertical:Z
 
     .line 5
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p0
 
@@ -474,13 +472,12 @@
     .line 7
     invoke-super {p0, p1, p2, p3}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILjava/util/List;)V
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->onBindViewHolder(Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -505,17 +502,15 @@
 
     invoke-interface/range {v0 .. v5}, Landroid/widget/AdapterView$OnItemClickListener;->onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/features/mode/cinematic/h;
+    new-instance p1, LXe/b;
 
-    const/4 v0, 0x2
+    const/16 v0, 0xb
 
-    const/4 v1, 0x0
-
-    invoke-direct {p1, v0, v1}, Lcom/android/camera/features/mode/cinematic/h;-><init>(IB)V
+    invoke-direct {p1, v0}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -555,7 +550,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f140102
+    const v0, 0x7f140105
 
     invoke-virtual {p2, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -569,17 +564,17 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
     if-eqz p0, :cond_2
 
-    new-instance p0, LA3/P;
+    new-instance p0, Lcom/android/camera/fragment/beauty/u;
 
-    const/16 p2, 0xe
+    const/4 p2, 0x0
 
-    invoke-direct {p0, p1, p2}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera/fragment/beauty/u;-><init>(Landroid/view/View;I)V
 
     const-wide/16 v0, 0x64
 

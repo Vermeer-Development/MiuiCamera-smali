@@ -211,7 +211,7 @@
 
     invoke-virtual {p0, p1}, Landroid/app/job/JobInfo$Builder;->setRequiredNetwork(Landroid/net/NetworkRequest;)Landroid/app/job/JobInfo$Builder;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p1}, Landroidx/work/impl/background/systemjob/SystemJobInfoConverter;->convertNetworkType(Landroidx/work/NetworkType;)I
@@ -220,7 +220,6 @@
 
     invoke-virtual {p0, p1}, Landroid/app/job/JobInfo$Builder;->setRequiredNetworkType(I)Landroid/app/job/JobInfo$Builder;
 
-    :goto_0
     return-void
 .end method
 
@@ -463,7 +462,7 @@
 
     if-nez v2, :cond_9
 
-    invoke-static {p2}, Landroidx/core/os/a;->b(Landroid/app/job/JobInfo$Builder;)V
+    invoke-static {p2}, Landroidx/appfunctions/g;->i(Landroid/app/job/JobInfo$Builder;)V
 
     :cond_9
     const/16 v0, 0x23
@@ -476,7 +475,7 @@
 
     if-eqz p0, :cond_a
 
-    invoke-static {p2, p0}, Landroidx/work/impl/background/systemjob/b;->a(Landroid/app/job/JobInfo$Builder;Ljava/lang/String;)V
+    invoke-static {p2, p0}, Landroidx/appsearch/platformstorage/converter/w;->c(Landroid/app/job/JobInfo$Builder;Ljava/lang/String;)V
 
     :cond_a
     invoke-virtual {p2}, Landroid/app/job/JobInfo$Builder;->build()Landroid/app/job/JobInfo;

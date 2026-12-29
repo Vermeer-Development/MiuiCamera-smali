@@ -137,12 +137,6 @@
 
 .method private assertTracksCreated()V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "output",
-            "sampleReader"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -157,12 +151,6 @@
 
 .method private endNalUnit(JIIJ)V
     .locals 2
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output",
-            "sampleReader"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->sampleReader:Lcom/google/android/exoplayer2/extractor/ts/H265Reader$SampleReader;
 
@@ -312,11 +300,6 @@
 
 .method private nalUnitData([BII)V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "sampleReader"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->sampleReader:Lcom/google/android/exoplayer2/extractor/ts/H265Reader$SampleReader;
 
@@ -351,7 +334,7 @@
 .end method
 
 .method private static parseMediaFormat(Ljava/lang/String;Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;)Lcom/google/android/exoplayer2/Format;
-    .locals 21
+    .locals 22
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -446,7 +429,7 @@
 
     const/4 v13, 0x1
 
-    if-ge v11, v12, :cond_1
+    if-ge v10, v12, :cond_1
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readBit()Z
 
@@ -454,32 +437,34 @@
 
     if-eqz v12, :cond_0
 
-    shl-int v12, v13, v11
+    shl-int v12, v13, v10
 
-    or-int/2addr v10, v12
+    or-int/2addr v11, v12
 
     :cond_0
-    add-int/lit8 v11, v11, 0x1
+    add-int/lit8 v10, v10, 0x1
 
     goto :goto_0
 
     :cond_1
-    const/4 v11, 0x6
+    const/4 v10, 0x6
 
-    new-array v12, v11, [I
+    move v12, v11
+
+    new-array v11, v10, [I
 
     move v14, v6
 
     :goto_1
     const/16 v15, 0x8
 
-    if-ge v14, v11, :cond_2
+    if-ge v14, v10, :cond_2
 
     invoke-virtual {v0, v15}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readBits(I)I
 
     move-result v15
 
-    aput v15, v12, v14
+    aput v15, v11, v14
 
     add-int/lit8 v14, v14, 0x1
 
@@ -488,12 +473,16 @@
     :cond_2
     invoke-virtual {v0, v15}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readBits(I)I
 
-    move-result v14
+    move-result v10
 
-    move v11, v6
+    move/from16 p1, v5
+
+    move v5, v6
+
+    move v14, v5
 
     :goto_2
-    if-ge v11, v2, :cond_5
+    if-ge v14, v2, :cond_5
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readBit()Z
 
@@ -501,7 +490,7 @@
 
     if-eqz v16, :cond_3
 
-    add-int/lit8 v6, v6, 0x59
+    add-int/lit8 v5, v5, 0x59
 
     :cond_3
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readBit()Z
@@ -510,32 +499,32 @@
 
     if-eqz v16, :cond_4
 
-    add-int/lit8 v6, v6, 0x8
+    add-int/lit8 v5, v5, 0x8
 
     :cond_4
-    add-int/lit8 v11, v11, 0x1
+    add-int/lit8 v14, v14, 0x1
 
     goto :goto_2
 
     :cond_5
-    invoke-virtual {v0, v6}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->skipBits(I)V
+    invoke-virtual {v0, v5}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->skipBits(I)V
 
     if-lez v2, :cond_6
 
-    rsub-int/lit8 v6, v2, 0x8
+    rsub-int/lit8 v5, v2, 0x8
 
-    mul-int/2addr v6, v3
+    mul-int/2addr v5, v3
 
-    invoke-virtual {v0, v6}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->skipBits(I)V
+    invoke-virtual {v0, v5}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->skipBits(I)V
 
     :cond_6
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readUnsignedExpGolombCodedInt()I
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readUnsignedExpGolombCodedInt()I
 
-    move-result v6
+    move-result v5
 
-    if-ne v6, v1, :cond_7
+    if-ne v5, v1, :cond_7
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->skipBit()V
 
@@ -546,7 +535,7 @@
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readUnsignedExpGolombCodedInt()I
 
-    move-result v11
+    move-result v14
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readBit()Z
 
@@ -570,9 +559,9 @@
 
     move-result v19
 
-    if-eq v6, v13, :cond_9
+    if-eq v5, v13, :cond_9
 
-    if-ne v6, v3, :cond_8
+    if-ne v5, v3, :cond_8
 
     goto :goto_3
 
@@ -586,7 +575,7 @@
     move/from16 v20, v3
 
     :goto_4
-    if-ne v6, v13, :cond_a
+    if-ne v5, v13, :cond_a
 
     move v13, v3
 
@@ -601,7 +590,7 @@
 
     mul-int v18, v18, v13
 
-    sub-int v11, v11, v18
+    sub-int v14, v14, v18
 
     :cond_b
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readUnsignedExpGolombCodedInt()I
@@ -610,7 +599,7 @@
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readUnsignedExpGolombCodedInt()I
 
-    move-result v6
+    move-result v5
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readBit()Z
 
@@ -618,7 +607,7 @@
 
     if-eqz v13, :cond_c
 
-    const/4 v13, 0x0
+    move v13, v6
 
     goto :goto_5
 
@@ -691,20 +680,18 @@
 
     if-eqz v2, :cond_10
 
-    const/4 v2, 0x0
-
     :goto_6
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->readUnsignedExpGolombCodedInt()I
 
-    move-result v13
+    move-result v2
 
-    if-ge v2, v13, :cond_10
+    if-ge v6, v2, :cond_10
 
-    add-int/lit8 v13, v6, 0x5
+    add-int/lit8 v2, v5, 0x5
 
-    invoke-virtual {v0, v13}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->skipBits(I)V
+    invoke-virtual {v0, v2}, Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;->skipBits(I)V
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v6, v6, 0x1
 
     goto :goto_6
 
@@ -771,7 +758,7 @@
 
     const-string v6, "H265Reader"
 
-    invoke-static {v2, v5, v6}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v5, v6}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     :cond_13
     :goto_7
@@ -824,44 +811,44 @@
 
     if-eqz v0, :cond_17
 
-    mul-int/lit8 v11, v11, 0x2
+    mul-int/lit8 v14, v14, 0x2
 
     :cond_17
-    move v0, v11
+    move/from16 v21, v12
 
-    move-object v11, v12
+    move v12, v10
 
-    move v12, v14
+    move/from16 v10, v21
 
     invoke-static/range {v7 .. v12}, Lcom/google/android/exoplayer2/util/CodecSpecificDataUtil;->buildHevcCodecString(IZII[II)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    new-instance v5, Lcom/google/android/exoplayer2/Format$Builder;
+    new-instance v2, Lcom/google/android/exoplayer2/Format$Builder;
 
-    invoke-direct {v5}, Lcom/google/android/exoplayer2/Format$Builder;-><init>()V
+    invoke-direct {v2}, Lcom/google/android/exoplayer2/Format$Builder;-><init>()V
 
-    move-object/from16 v6, p0
+    move-object/from16 v5, p0
 
-    invoke-virtual {v5, v6}, Lcom/google/android/exoplayer2/Format$Builder;->setId(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
-
-    move-result-object v5
-
-    const-string/jumbo v6, "video/hevc"
-
-    invoke-virtual {v5, v6}, Lcom/google/android/exoplayer2/Format$Builder;->setSampleMimeType(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v2}, Lcom/google/android/exoplayer2/Format$Builder;->setCodecs(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {v2, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setId(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
 
     move-result-object v2
 
-    invoke-virtual {v2, v1}, Lcom/google/android/exoplayer2/Format$Builder;->setWidth(I)Lcom/google/android/exoplayer2/Format$Builder;
+    const-string/jumbo v5, "video/hevc"
 
-    move-result-object v1
+    invoke-virtual {v2, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setSampleMimeType(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
 
-    invoke-virtual {v1, v0}, Lcom/google/android/exoplayer2/Format$Builder;->setHeight(I)Lcom/google/android/exoplayer2/Format$Builder;
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Lcom/google/android/exoplayer2/Format$Builder;->setCodecs(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/Format$Builder;->setWidth(I)Lcom/google/android/exoplayer2/Format$Builder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v14}, Lcom/google/android/exoplayer2/Format$Builder;->setHeight(I)Lcom/google/android/exoplayer2/Format$Builder;
 
     move-result-object v0
 
@@ -1067,11 +1054,6 @@
 
 .method private startNalUnit(JIIJ)V
     .locals 8
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "sampleReader"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->sampleReader:Lcom/google/android/exoplayer2/extractor/ts/H265Reader$SampleReader;
 
@@ -1093,24 +1075,24 @@
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->vps:Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;
 
-    invoke-virtual {p1, p4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
+    invoke-virtual {p1, v4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->sps:Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;
 
-    invoke-virtual {p1, p4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
+    invoke-virtual {p1, v4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->pps:Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;
 
-    invoke-virtual {p1, p4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
+    invoke-virtual {p1, v4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
 
     :cond_0
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->prefixSei:Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;
 
-    invoke-virtual {p1, p4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
+    invoke-virtual {p1, v4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->suffixSei:Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;
 
-    invoke-virtual {p0, p4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
+    invoke-virtual {p0, v4}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
 
     return-void
 .end method
@@ -1118,120 +1100,116 @@
 
 # virtual methods
 .method public consume(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
-    .locals 16
+    .locals 13
 
-    move-object/from16 v7, p0
-
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->assertTracksCreated()V
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->assertTracksCreated()V
 
     :cond_0
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
-    move-result v0
+    move-result v1
 
-    if-lez v0, :cond_4
+    if-lez v1, :cond_4
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
-    move-result v0
+    move-result v1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
 
-    move-result v8
+    move-result v7
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    move-result-object v9
+    move-result-object v8
 
-    iget-wide v1, v7, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->totalBytesWritten:J
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->totalBytesWritten:J
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+
+    move-result v4
+
+    int-to-long v4, v4
+
+    add-long/2addr v2, v4
+
+    iput-wide v2, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->totalBytesWritten:J
+
+    iget-object v2, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
+
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
     move-result v3
 
-    int-to-long v3, v3
-
-    add-long/2addr v1, v3
-
-    iput-wide v1, v7, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->totalBytesWritten:J
-
-    iget-object v1, v7, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
-
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
-
-    move-result v2
-
-    move-object/from16 v10, p1
-
-    invoke-interface {v1, v10, v2}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
+    invoke-interface {v2, p1, v3}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
 
     :goto_0
-    if-ge v0, v8, :cond_0
+    if-ge v1, v7, :cond_0
 
-    iget-object v1, v7, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->prefixFlags:[Z
+    iget-object v2, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->prefixFlags:[Z
 
-    invoke-static {v9, v0, v8, v1}, Lcom/google/android/exoplayer2/util/NalUnitUtil;->findNalUnit([BII[Z)I
+    invoke-static {v8, v1, v7, v2}, Lcom/google/android/exoplayer2/util/NalUnitUtil;->findNalUnit([BII[Z)I
 
-    move-result v11
+    move-result v9
 
-    if-ne v11, v8, :cond_1
+    if-ne v9, v7, :cond_1
 
-    invoke-direct {v7, v9, v0, v8}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->nalUnitData([BII)V
+    invoke-direct {p0, v8, v1, v7}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->nalUnitData([BII)V
 
     return-void
 
     :cond_1
-    invoke-static {v9, v11}, Lcom/google/android/exoplayer2/util/NalUnitUtil;->getH265NalUnitType([BI)I
+    invoke-static {v8, v9}, Lcom/google/android/exoplayer2/util/NalUnitUtil;->getH265NalUnitType([BI)I
 
-    move-result v12
+    move-result v10
 
-    sub-int v1, v11, v0
+    sub-int v2, v9, v1
 
-    if-lez v1, :cond_2
+    if-lez v2, :cond_2
 
-    invoke-direct {v7, v9, v0, v11}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->nalUnitData([BII)V
+    invoke-direct {p0, v8, v1, v9}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->nalUnitData([BII)V
 
     :cond_2
-    sub-int v13, v8, v11
+    sub-int v3, v7, v9
 
-    iget-wide v2, v7, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->totalBytesWritten:J
+    iget-wide v4, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->totalBytesWritten:J
 
-    int-to-long v4, v13
+    int-to-long v11, v3
 
-    sub-long v14, v2, v4
+    sub-long/2addr v4, v11
 
-    if-gez v1, :cond_3
+    if-gez v2, :cond_3
 
-    neg-int v0, v1
+    neg-int v1, v2
 
     :goto_1
-    move v4, v0
+    move-wide v11, v4
 
     goto :goto_2
 
     :cond_3
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     goto :goto_1
 
     :goto_2
-    iget-wide v5, v7, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->pesTimeUs:J
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->pesTimeUs:J
 
-    move-object/from16 v0, p0
+    move-object v0, p0
 
-    move-wide v1, v14
+    move v4, v1
 
-    move v3, v13
+    move-wide v1, v11
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->endNalUnit(JIIJ)V
 
-    iget-wide v5, v7, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->pesTimeUs:J
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->pesTimeUs:J
 
-    move v4, v12
+    move v4, v10
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/extractor/ts/H265Reader;->startNalUnit(JIIJ)V
 
-    add-int/lit8 v0, v11, 0x3
+    add-int/lit8 v1, v9, 0x3
 
     goto :goto_0
 

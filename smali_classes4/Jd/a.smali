@@ -1,306 +1,201 @@
-.class public final LJd/a;
+.class public final synthetic LJd/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/lang/Runnable;
+
 
 # instance fields
-.field public final a:LUd/c;
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/String;
+
+.field public final synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Ljava/lang/Object;
+
+.field public final synthetic e:Ljava/lang/Object;
+
+.field public final synthetic f:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
     .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    iput v0, p0, LJd/a;->a:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    sget-object v0, LUd/c;->h:LUd/c;
+    iput-object p1, p0, LJd/a;->c:Ljava/lang/Object;
 
-    iput-object v0, p0, LJd/a;->a:LUd/c;
+    iput-object p2, p0, LJd/a;->b:Ljava/lang/String;
+
+    iput-object p3, p0, LJd/a;->d:Ljava/lang/Object;
+
+    iput-object p4, p0, LJd/a;->e:Ljava/lang/Object;
+
+    iput-object p5, p0, LJd/a;->f:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/util/concurrent/locks/ReentrantLock;Ljava/util/concurrent/atomic/AtomicInteger;Lwd/d$a;Ljava/util/concurrent/atomic/AtomicBoolean;)V
+    .locals 1
+
+    .line 2
+    const/4 v0, 0x0
+
+    iput v0, p0, LJd/a;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LJd/a;->b:Ljava/lang/String;
+
+    iput-object p2, p0, LJd/a;->c:Ljava/lang/Object;
+
+    iput-object p3, p0, LJd/a;->d:Ljava/lang/Object;
+
+    iput-object p4, p0, LJd/a;->e:Ljava/lang/Object;
+
+    iput-object p5, p0, LJd/a;->f:Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Lcom/faceunity/core/avatar/model/Scene;
-    .locals 4
+.method public final run()V
+    .locals 7
 
-    iget-object p0, p0, LJd/a;->a:LUd/c;
+    iget v0, p0, LJd/a;->a:I
 
-    invoke-virtual {p0}, LUd/c;->f()Ljava/lang/String;
+    packed-switch v0, :pswitch_data_0
 
-    move-result-object p0
+    iget-object v0, p0, LJd/a;->f:Ljava/lang/Object;
 
-    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    check-cast v0, Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;
+
+    iget-object v1, p0, LJd/a;->b:Ljava/lang/String;
+
+    iget-object v2, p0, LJd/a;->d:Ljava/lang/Object;
+
+    check-cast v2, LCf/a;
+
+    iget-object v3, p0, LJd/a;->c:Ljava/lang/Object;
+
+    check-cast v3, Landroidx/work/Tracer;
+
+    iget-object p0, p0, LJd/a;->e:Ljava/lang/Object;
+
+    check-cast p0, Landroidx/lifecycle/MutableLiveData;
+
+    invoke-static {v3, v1, v2, p0, v0}, Landroidx/work/OperationKt;->b(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
+
+    return-void
+
+    :pswitch_0
+    iget-object v0, p0, LJd/a;->d:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    iget-object v1, p0, LJd/a;->e:Ljava/lang/Object;
+
+    check-cast v1, Lwd/d$a;
+
+    iget-object v2, p0, LJd/a;->f:Ljava/lang/Object;
+
+    check-cast v2, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "initFaceUnity DataCenter initDir starts sourcePath:"
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v4, p0, LJd/a;->b:Ljava/lang/String;
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v5, 0x0
+
+    const-string v6, "FaceUnityHelper"
+
+    invoke-static {v5, v6, v3}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+
+    sget-object v3, LWd/c;->h:LWd/c;
+
+    invoke-virtual {v3, v4}, LWd/c;->k(Ljava/lang/String;)V
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v5, "initFaceUnity DataCenter initDir finishes sourcePath:"
+
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x1
+
+    invoke-static {v4, v6, v3}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+
+    iget-object p0, p0, LJd/a;->c:Ljava/lang/Object;
+
+    check-cast p0, Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+
+    :try_start_0
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
     move-result v0
 
-    const/4 v1, 0x4
+    const/4 v3, 0x2
 
-    const/4 v2, 0x0
+    if-ne v0, v3, :cond_0
 
-    const-string v3, "SceneAvatarData"
+    invoke-static {v1}, LJd/d;->a(Lwd/d$a;)V
 
-    if-eqz v0, :cond_0
+    const-string v0, "initFaceUnity registerFURender finishes SUCCESS "
 
-    const-string p0, "createScene configPath isEmpty"
-
-    invoke-static {v1, v3, p0}, LFg/k;->b(ILjava/lang/String;Ljava/lang/String;)V
-
-    return-object v2
-
-    :cond_0
-    invoke-static {p0}, Ljc/y;->j(Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    const-string p0, "createScene configFile not exists"
-
-    invoke-static {v1, v3, p0}, LFg/k;->b(ILjava/lang/String;Ljava/lang/String;)V
-
-    return-object v2
-
-    :cond_1
-    new-instance v0, Lcom/faceunity/core/entity/FUBundleData;
-
-    invoke-direct {v0, p0}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;)V
-
-    new-instance p0, Lcom/faceunity/core/avatar/model/Scene;
-
-    invoke-direct {p0, v0}, Lcom/faceunity/core/avatar/model/Scene;-><init>(Lcom/faceunity/core/entity/FUBundleData;)V
-
-    iget-object v0, p0, Lcom/faceunity/core/avatar/model/Scene;->camera:Lcom/faceunity/core/avatar/scene/Camera;
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/avatar/scene/Camera;->setEnableRenderCamera(Z)V
-
-    invoke-static {}, Lcom/faceunity/core/faceunity/FURenderKit;->getInstance()Lcom/faceunity/core/faceunity/FURenderKit;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v1}, Lcom/faceunity/core/faceunity/FURenderKit;->setMultiSamples(I)V
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Scene;->setEnableShadow(Z)V
-
-    return-object p0
-.end method
-
-.method public final b(I)LE2/v;
-    .locals 8
-
-    new-instance v0, LE2/v;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    iget-object p0, p0, LJd/a;->a:LUd/c;
-
-    invoke-virtual {p0}, LUd/c;->g()Ljava/util/ArrayList;
-
-    move-result-object v1
-
-    invoke-static {p1, v1}, LA8/b;->j(ILjava/util/ArrayList;)Z
-
-    move-result v2
-
-    const/4 v3, 0x4
-
-    const/4 v4, 0x0
-
-    const-string v5, "SceneAvatarData"
-
-    const-string v6, " isIllegalIndex"
-
-    if-eqz v2, :cond_0
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "getAvatarItemByIndex index:"
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v3, v5, v1}, LFg/k;->b(ILjava/lang/String;Ljava/lang/String;)V
-
-    move-object v1, v4
+    invoke-static {v4, v6, v0}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
-    :cond_0
-    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Lcom/xiaomi/mimoji/common/bean/AvatarItem;
-
-    :goto_0
-    iput-object v1, v0, LE2/v;->a:Ljava/lang/Object;
-
-    invoke-virtual {p0}, LUd/c;->g()Ljava/util/ArrayList;
-
-    move-result-object v1
-
-    invoke-static {p1, v1}, LA8/b;->j(ILjava/util/ArrayList;)Z
-
-    move-result v1
-
-    const-string v2, "getAvatarByIndex index:"
-
-    if-eqz v1, :cond_1
-
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {v3, v5, p0}, LFg/k;->b(ILjava/lang/String;Ljava/lang/String;)V
-
-    goto/16 :goto_3
-
-    :cond_1
-    iget-object v1, p0, LUd/c;->e:Ljava/util/concurrent/locks/ReentrantLock;
-
-    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
-
-    :try_start_0
-    iget-object v6, p0, LUd/c;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    move-result v6
-
-    if-nez v6, :cond_2
-
-    const-string v6, "FUDataCenter"
-
-    const-string v7, "getAvatar Uninitialized"
-
-    invoke-static {v3, v6, v7}, LFg/k;->b(ILjava/lang/String;Ljava/lang/String;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
-
-    move-object v6, v4
+    :catchall_0
+    move-exception v0
 
     goto :goto_1
 
-    :catchall_0
-    move-exception p0
+    :cond_0
+    :goto_0
+    invoke-virtual {v2, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_4
+    invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
-    :cond_2
-    :try_start_1
-    iget-object v6, p0, LUd/c;->c:Lbe/a;
-
-    invoke-virtual {v6, p1}, Lbe/a;->f(I)Lcom/faceunity/core/avatar/model/Avatar;
-
-    move-result-object v6
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+    return-void
 
     :goto_1
-    if-nez v6, :cond_3
+    invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
-    new-instance p0, Ljava/lang/StringBuilder;
+    throw v0
 
-    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p1, " avatar isEmpty"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {v3, v5, p0}, LFg/k;->b(ILjava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_3
-
-    :cond_3
-    const-string v1, "animLogic_xiaoai.json"
-
-    invoke-virtual {p0, v1}, LUd/c;->i(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "animGraph_xiaoai.json"
-
-    invoke-virtual {p0, v2}, LUd/c;->i(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v2
-
-    if-nez v2, :cond_4
-
-    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v2
-
-    if-nez v2, :cond_4
-
-    iget-object p1, v6, Lcom/faceunity/core/avatar/model/Avatar;->animationGraph:Lcom/faceunity/core/avatar/avatar/AnimationGraph;
-
-    invoke-virtual {p1, p0, v1}, Lcom/faceunity/core/avatar/avatar/AnimationGraph;->setAnimationGraphAndLogic(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_2
-
-    :cond_4
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v1, "getAvatarByIndex index :"
-
-    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p1, " mAnimLogic or mAnimGraph isEmpty"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {v3, v5, p0}, LFg/k;->b(ILjava/lang/String;Ljava/lang/String;)V
-
-    :goto_2
-    move-object v4, v6
-
-    :goto_3
-    iput-object v4, v0, LE2/v;->b:Ljava/lang/Object;
-
-    return-object v0
-
-    :goto_4
-    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
-
-    throw p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

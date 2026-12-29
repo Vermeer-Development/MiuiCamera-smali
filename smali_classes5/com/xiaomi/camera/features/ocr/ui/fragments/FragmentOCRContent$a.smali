@@ -2,13 +2,10 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lkc/b;
-
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;->Nb()V
+    value = Lcom/xiaomi/camera/features/ocr/ui/fragments/FragmentOCRContent;->Tc()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

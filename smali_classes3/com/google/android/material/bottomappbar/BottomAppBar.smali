@@ -208,9 +208,9 @@
     .end param
 
     .line 3
-    sget v6, Lcom/google/android/material/bottomappbar/BottomAppBar;->DEF_STYLE_RES:I
+    sget v4, Lcom/google/android/material/bottomappbar/BottomAppBar;->DEF_STYLE_RES:I
 
-    invoke-static {p1, p2, p3, v6}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, p3, v4}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     move-result-object p1
 
@@ -223,21 +223,21 @@
 
     iput-object p1, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->materialShapeDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
     .line 5
-    iput v7, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->animatingModeChangeCounter:I
+    iput v6, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->animatingModeChangeCounter:I
 
     .line 6
-    iput v7, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->pendingMenuResId:I
+    iput v6, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->pendingMenuResId:I
 
     .line 7
-    iput-boolean v7, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->menuAnimatingWithFabAlignmentMode:Z
+    iput-boolean v6, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->menuAnimatingWithFabAlignmentMode:Z
 
-    const/4 v8, 0x1
+    const/4 v7, 0x1
 
     .line 8
-    iput-boolean v8, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->fabAttached:Z
+    iput-boolean v7, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->fabAttached:Z
 
     .line 9
     new-instance v0, Lcom/google/android/material/bottomappbar/BottomAppBar$1;
@@ -256,47 +256,43 @@
     .line 11
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v9
+    move-result-object v0
 
     .line 12
     sget-object v2, Lcom/google/android/material/R$styleable;->BottomAppBar:[I
 
-    new-array v5, v7, [I
-
-    move-object v0, v9
+    new-array v5, v6, [I
 
     move-object v1, p2
 
     move v3, p3
 
-    move v4, v6
-
     .line 13
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    move-result-object v0
+    move-result-object p2
 
     .line 14
-    sget v1, Lcom/google/android/material/R$styleable;->BottomAppBar_backgroundTint:I
+    sget p3, Lcom/google/android/material/R$styleable;->BottomAppBar_backgroundTint:I
 
     .line 15
-    invoke-static {v9, v0, v1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object p3
 
     .line 16
     sget v2, Lcom/google/android/material/R$styleable;->BottomAppBar_navigationIconTint:I
 
-    invoke-virtual {v0, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v3
+    move-result v5
 
-    const/4 v4, -0x1
+    const/4 v8, -0x1
 
-    if-eqz v3, :cond_0
+    if-eqz v5, :cond_0
 
     .line 17
-    invoke-virtual {v0, v2, v4}, Landroid/content/res/TypedArray;->getColor(II)I
+    invoke-virtual {p2, v2, v8}, Landroid/content/res/TypedArray;->getColor(II)I
 
     move-result v2
 
@@ -306,34 +302,34 @@
     :cond_0
     sget v2, Lcom/google/android/material/R$styleable;->BottomAppBar_elevation:I
 
-    invoke-virtual {v0, v2, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, v2, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v2
 
     .line 19
-    sget v3, Lcom/google/android/material/R$styleable;->BottomAppBar_fabCradleMargin:I
+    sget v5, Lcom/google/android/material/R$styleable;->BottomAppBar_fabCradleMargin:I
 
-    invoke-virtual {v0, v3, v7}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    .line 20
-    sget v5, Lcom/google/android/material/R$styleable;->BottomAppBar_fabCradleRoundedCornerRadius:I
-
-    .line 21
-    invoke-virtual {v0, v5, v7}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p2, v5, v6}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result v5
 
     int-to-float v5, v5
 
+    .line 20
+    sget v9, Lcom/google/android/material/R$styleable;->BottomAppBar_fabCradleRoundedCornerRadius:I
+
+    .line 21
+    invoke-virtual {p2, v9, v6}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+
+    move-result v9
+
+    int-to-float v9, v9
+
     .line 22
     sget v10, Lcom/google/android/material/R$styleable;->BottomAppBar_fabCradleVerticalOffset:I
 
     .line 23
-    invoke-virtual {v0, v10, v7}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p2, v10, v6}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result v10
 
@@ -343,7 +339,7 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_fabAlignmentMode:I
 
     .line 25
-    invoke-virtual {v0, v11, v7}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, v11, v6}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result v11
 
@@ -353,7 +349,7 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_fabAnimationMode:I
 
     .line 27
-    invoke-virtual {v0, v11, v7}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, v11, v6}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result v11
 
@@ -362,7 +358,7 @@
     .line 28
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_fabAnchorMode:I
 
-    invoke-virtual {v0, v11, v8}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, v11, v7}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result v11
 
@@ -372,7 +368,7 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_removeEmbeddedFabElevation:I
 
     .line 30
-    invoke-virtual {v0, v11, v8}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v11, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v11
 
@@ -382,7 +378,7 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_menuAlignmentMode:I
 
     .line 32
-    invoke-virtual {v0, v11, v7}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, v11, v6}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result v11
 
@@ -391,7 +387,7 @@
     .line 33
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_hideOnScroll:I
 
-    invoke-virtual {v0, v11, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v11, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v11
 
@@ -401,7 +397,7 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_paddingBottomSystemWindowInsets:I
 
     .line 35
-    invoke-virtual {v0, v11, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v11, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v11
 
@@ -411,7 +407,7 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_paddingLeftSystemWindowInsets:I
 
     .line 37
-    invoke-virtual {v0, v11, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v11, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v11
 
@@ -421,7 +417,7 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_paddingRightSystemWindowInsets:I
 
     .line 39
-    invoke-virtual {v0, v11, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v11, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v11
 
@@ -431,91 +427,91 @@
     sget v11, Lcom/google/android/material/R$styleable;->BottomAppBar_fabAlignmentModeEndMargin:I
 
     .line 41
-    invoke-virtual {v0, v11, v4}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p2, v11, v8}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
-    move-result v4
+    move-result v8
 
-    iput v4, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->fabAlignmentModeEndMargin:I
+    iput v8, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->fabAlignmentModeEndMargin:I
 
     .line 42
-    sget v4, Lcom/google/android/material/R$styleable;->BottomAppBar_addElevationShadow:I
+    sget v8, Lcom/google/android/material/R$styleable;->BottomAppBar_addElevationShadow:I
 
-    invoke-virtual {v0, v4, v8}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v8, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v4
+    move-result v8
 
     .line 43
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 44
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object p2
 
     sget v11, Lcom/google/android/material/R$dimen;->mtrl_bottomappbar_fabOffsetEndMode:I
 
-    invoke-virtual {v0, v11}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {p2, v11}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result v0
+    move-result p2
 
-    iput v0, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->fabOffsetEndMode:I
+    iput p2, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->fabOffsetEndMode:I
 
     .line 45
-    new-instance v0, Lcom/google/android/material/bottomappbar/BottomAppBarTopEdgeTreatment;
+    new-instance p2, Lcom/google/android/material/bottomappbar/BottomAppBarTopEdgeTreatment;
 
-    invoke-direct {v0, v3, v5, v10}, Lcom/google/android/material/bottomappbar/BottomAppBarTopEdgeTreatment;-><init>(FFF)V
+    invoke-direct {p2, v5, v9, v10}, Lcom/google/android/material/bottomappbar/BottomAppBarTopEdgeTreatment;-><init>(FFF)V
 
     .line 46
     invoke-static {}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder()Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
-    move-result-object v3
+    move-result-object v5
 
-    invoke-virtual {v3, v0}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setTopEdge(Lcom/google/android/material/shape/EdgeTreatment;)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-virtual {v5, p2}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setTopEdge(Lcom/google/android/material/shape/EdgeTreatment;)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
-    move-result-object v0
+    move-result-object p2
 
-    invoke-virtual {v0}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
+    invoke-virtual {p2}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    move-result-object v0
+    move-result-object p2
 
     .line 47
-    invoke-virtual {p1, v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setShapeAppearanceModel(Lcom/google/android/material/shape/ShapeAppearanceModel;)V
+    invoke-virtual {p1, p2}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setShapeAppearanceModel(Lcom/google/android/material/shape/ShapeAppearanceModel;)V
 
-    if-eqz v4, :cond_1
+    if-eqz v8, :cond_1
 
-    const/4 v0, 0x2
+    const/4 p2, 0x2
 
     .line 48
-    invoke-virtual {p1, v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setShadowCompatibilityMode(I)V
+    invoke-virtual {p1, p2}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setShadowCompatibilityMode(I)V
 
     goto :goto_0
 
     .line 49
     :cond_1
-    invoke-virtual {p1, v8}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setShadowCompatibilityMode(I)V
+    invoke-virtual {p1, v7}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setShadowCompatibilityMode(I)V
 
     .line 50
-    invoke-virtual {p0, v7}, Landroid/view/View;->setOutlineAmbientShadowColor(I)V
+    invoke-virtual {p0, v6}, Landroid/view/View;->setOutlineAmbientShadowColor(I)V
 
     .line 51
-    invoke-virtual {p0, v7}, Landroid/view/View;->setOutlineSpotShadowColor(I)V
+    invoke-virtual {p0, v6}, Landroid/view/View;->setOutlineSpotShadowColor(I)V
 
     .line 52
     :goto_0
-    sget-object v0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+    sget-object p2, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
-    invoke-virtual {p1, v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setPaintStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {p1, p2}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setPaintStyle(Landroid/graphics/Paint$Style;)V
 
     .line 53
-    invoke-virtual {p1, v9}, Lcom/google/android/material/shape/MaterialShapeDrawable;->initializeElevationOverlay(Landroid/content/Context;)V
+    invoke-virtual {p1, v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->initializeElevationOverlay(Landroid/content/Context;)V
 
-    int-to-float v0, v2
+    int-to-float p2, v2
 
     .line 54
-    invoke-virtual {p0, v0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->setElevation(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/bottomappbar/BottomAppBar;->setElevation(F)V
 
     .line 55
-    invoke-static {p1, v1}, Landroidx/core/graphics/drawable/DrawableCompat;->setTintList(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;)V
+    invoke-static {p1, p3}, Landroidx/core/graphics/drawable/DrawableCompat;->setTintList(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;)V
 
     .line 56
     invoke-static {p0, p1}, Landroidx/core/view/ViewCompat;->setBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
@@ -525,7 +521,7 @@
 
     invoke-direct {p1, p0}, Lcom/google/android/material/bottomappbar/BottomAppBar$3;-><init>(Lcom/google/android/material/bottomappbar/BottomAppBar;)V
 
-    invoke-static {p0, p2, p3, v6, p1}, Lcom/google/android/material/internal/ViewUtils;->doOnApplyWindowInsets(Landroid/view/View;Landroid/util/AttributeSet;IILcom/google/android/material/internal/ViewUtils$OnApplyWindowInsetsListener;)V
+    invoke-static {p0, v1, v3, v4, p1}, Lcom/google/android/material/internal/ViewUtils;->doOnApplyWindowInsets(Landroid/view/View;Landroid/util/AttributeSet;IILcom/google/android/material/internal/ViewUtils$OnApplyWindowInsetsListener;)V
 
     return-void
 .end method
@@ -961,7 +957,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/bottomappbar/BottomAppBar;->getFabAlignmentAnimationDuration()I
@@ -1050,7 +1046,7 @@
 
     invoke-interface {p3, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v2}, Landroid/view/View;->getAlpha()F
@@ -1163,12 +1159,11 @@
 
     check-cast p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1505,12 +1500,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1727,7 +1721,7 @@
 
     invoke-direct {p0, v0, v1, v1}, Lcom/google/android/material/bottomappbar/BottomAppBar;->translateActionMenuView(Landroidx/appcompat/widget/ActionMenuView;IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v1, p0, Lcom/google/android/material/bottomappbar/BottomAppBar;->fabAlignmentMode:I
@@ -1737,7 +1731,6 @@
     invoke-direct {p0, v0, v1, v2}, Lcom/google/android/material/bottomappbar/BottomAppBar;->translateActionMenuView(Landroidx/appcompat/widget/ActionMenuView;IZ)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1836,13 +1829,12 @@
     .line 3
     invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
     invoke-interface {v0}, Ljava/lang/Runnable;->run()V
 
-    :goto_0
     return-void
 .end method
 
@@ -2374,11 +2366,11 @@
 
     if-eqz p2, :cond_0
 
-    new-instance p2, LV1/p;
+    new-instance p2, Lcom/android/camera2/compat/theme/custom/mm/top/j;
 
-    const/4 p3, 0x2
+    const/4 p3, 0x1
 
-    invoke-direct {p2, p1, p3}, LV1/p;-><init>(Landroid/view/View;I)V
+    invoke-direct {p2, p1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/j;-><init>(Landroid/view/View;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 

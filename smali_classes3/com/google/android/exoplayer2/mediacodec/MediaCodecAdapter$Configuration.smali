@@ -64,19 +64,17 @@
 .end method
 
 .method public static createForAudioDecoding(Lcom/google/android/exoplayer2/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Lcom/google/android/exoplayer2/Format;Landroid/media/MediaCrypto;)Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;
-    .locals 8
+    .locals 7
     .param p3    # Landroid/media/MediaCrypto;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
-    new-instance v7, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;
+    new-instance v0, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;
 
     const/4 v4, 0x0
 
     const/4 v6, 0x0
-
-    move-object v0, v7
 
     move-object v1, p0
 
@@ -88,11 +86,11 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;-><init>(Lcom/google/android/exoplayer2/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Lcom/google/android/exoplayer2/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;I)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public static createForVideoDecoding(Lcom/google/android/exoplayer2/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Lcom/google/android/exoplayer2/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;)Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;
-    .locals 8
+    .locals 7
     .param p3    # Landroid/view/Surface;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -102,11 +100,9 @@
         .end annotation
     .end param
 
-    new-instance v7, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;
+    new-instance v0, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;
 
     const/4 v6, 0x0
-
-    move-object v0, v7
 
     move-object v1, p0
 
@@ -120,5 +116,5 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;-><init>(Lcom/google/android/exoplayer2/mediacodec/MediaCodecInfo;Landroid/media/MediaFormat;Lcom/google/android/exoplayer2/Format;Landroid/view/Surface;Landroid/media/MediaCrypto;I)V
 
-    return-object v7
+    return-object v0
 .end method

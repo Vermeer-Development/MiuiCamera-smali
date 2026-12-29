@@ -76,7 +76,7 @@
 
     iput-boolean p1, p0, Lcom/google/android/exoplayer2/AudioBecomingNoisyManager;->receiverRegistered:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-nez p1, :cond_1
@@ -96,6 +96,5 @@
     iput-boolean p1, p0, Lcom/google/android/exoplayer2/AudioBecomingNoisyManager;->receiverRegistered:Z
 
     :cond_1
-    :goto_0
     return-void
 .end method

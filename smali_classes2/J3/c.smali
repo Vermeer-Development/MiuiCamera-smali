@@ -1,82 +1,144 @@
 .class public final LJ3/c;
-.super Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitLoadReporter;
+.super LJ3/f;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final onLoadFailed(Ljava/lang/String;Ljava/util/List;Ljava/util/List;J)V
-    .locals 0
-    .param p2    # Ljava/util/List;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p3    # Ljava/util/List;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            "Ljava/util/List<",
-            "Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;",
-            ">;",
-            "Ljava/util/List<",
-            "Lcom/iqiyi/android/qigsaw/core/splitreport/SplitLoadError;",
-            ">;J)V"
-        }
-    .end annotation
+.method public final d()Z
+    .locals 3
 
-    invoke-super/range {p0 .. p5}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitLoadReporter;->onLoadFailed(Ljava/lang/String;Ljava/util/List;Ljava/util/List;J)V
+    iget-object p0, p0, LJ3/f;->a:Ljava/lang/Object;
 
-    const-string p0, "onLoadFailed: cost = "
+    check-cast p0, LJ3/g;
 
-    invoke-static {p4, p5, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    iget-boolean p0, p0, LJ3/g;->b:Z
 
-    move-result-object p0
+    if-eqz p0, :cond_0
 
-    const/4 p1, 0x0
+    const/4 v0, 0x0
 
-    new-array p1, p1, [Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    const-string p2, "SampleSplitLoadReporter"
+    const-string v1, "ShotTypeHandler"
 
-    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const-string v2, "intent shot type could handle"
 
-    return-void
+    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_0
+    return p0
 .end method
 
-.method public final onLoadOK(Ljava/lang/String;Ljava/util/List;J)V
-    .locals 0
-    .param p2    # Ljava/util/List;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            "Ljava/util/List<",
-            "Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;",
-            ">;J)V"
-        }
-    .end annotation
+.method public final i()Ljava/lang/Object;
+    .locals 3
 
-    invoke-super {p0, p1, p2, p3, p4}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitLoadReporter;->onLoadOK(Ljava/lang/String;Ljava/util/List;J)V
+    sget-boolean v0, LI7/c;->i:Z
 
-    const-string p0, "onLoadOK: cost = "
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-static {p3, p4, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, LI7/c;->v0()Z
+
+    move-result v1
+
+    iget-object p0, p0, LJ3/f;->a:Ljava/lang/Object;
+
+    if-eqz v1, :cond_1
+
+    check-cast p0, LJ3/g;
+
+    iget-boolean p0, p0, LJ3/g;->j:Z
+
+    if-eqz p0, :cond_0
+
+    const/16 p0, -0xa
+
+    goto :goto_0
+
+    :cond_0
+    const/16 p0, -0x9
+
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p0
 
-    const/4 p1, 0x0
+    return-object p0
 
-    new-array p1, p1, [Ljava/lang/Object;
+    :cond_1
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    const-string p2, "SampleSplitLoadReporter"
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F4()Z
 
-    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result v0
 
-    return-void
+    if-eqz v0, :cond_2
+
+    const/16 p0, -0xb
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_2
+    check-cast p0, LJ3/g;
+
+    iget v0, p0, LJ3/g;->f:I
+
+    const/4 v1, 0x2
+
+    iget-boolean v2, p0, LJ3/g;->j:Z
+
+    if-eq v0, v1, :cond_4
+
+    if-eqz v2, :cond_3
+
+    const/4 p0, -0x3
+
+    goto :goto_1
+
+    :cond_3
+    const/4 p0, -0x2
+
+    :goto_1
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4
+    iget p0, p0, LJ3/g;->d:I
+
+    invoke-static {p0}, LJ3/f;->g(I)Z
+
+    move-result p0
+
+    const/4 v0, -0x5
+
+    if-eqz p0, :cond_6
+
+    if-eqz v2, :cond_5
+
+    const/4 v0, -0x7
+
+    :cond_5
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_6
+    if-eqz v2, :cond_7
+
+    const/4 v0, -0x6
+
+    :cond_7
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
 .end method

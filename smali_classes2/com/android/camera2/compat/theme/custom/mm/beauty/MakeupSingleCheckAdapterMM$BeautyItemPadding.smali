@@ -48,7 +48,7 @@
 
     iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM$BeautyItemPadding;->padding:I
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -129,7 +129,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v0
 
@@ -163,18 +163,19 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     div-int/lit8 p3, p3, 0x2
 
     invoke-virtual {p1, p3, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-nez p2, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -182,7 +183,6 @@
 
     invoke-virtual {p1, p3, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -221,14 +221,14 @@
     :cond_2
     if-nez p2, :cond_3
 
-    return-void
+    goto :goto_2
 
     :cond_3
     div-int/lit8 p3, p3, 0x2
 
     invoke-virtual {p1, p3, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;->access$700()Z
@@ -237,7 +237,7 @@
 
     if-eqz p4, :cond_6
 
-    sget-boolean p4, Ls0/e;->n:Z
+    sget-boolean p4, Lu0/d;->n:Z
 
     if-eqz p4, :cond_6
 
@@ -271,6 +271,7 @@
     :cond_7
     if-nez p2, :cond_8
 
+    :goto_2
     return-void
 
     :cond_8
@@ -278,7 +279,6 @@
 
     invoke-virtual {p1, p3, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_2
     return-void
 .end method
 

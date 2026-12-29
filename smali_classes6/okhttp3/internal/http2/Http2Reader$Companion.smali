@@ -101,7 +101,7 @@
 
     const-string v0, " > remaining length "
 
-    invoke-static {p3, p1, p2, v0}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p1, p2, v0}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

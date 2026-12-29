@@ -71,7 +71,7 @@
     const-string v0, " in the supplied menu"
 
     .line 12
-    invoke-static {p2, p1, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -212,9 +212,9 @@
 
     move-result-object p0
 
-    move-object v0, p0
+    check-cast p0, Landroid/content/ComponentName;
 
-    check-cast v0, Landroid/content/ComponentName;
+    return-object p0
 
     :cond_0
     return-object v0
@@ -275,7 +275,9 @@
 
     invoke-virtual {p0, v0}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0

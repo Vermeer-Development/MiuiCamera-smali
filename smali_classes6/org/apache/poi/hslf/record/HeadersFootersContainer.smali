@@ -173,7 +173,7 @@
     const-string v0, "Unexpected CString.Options in HeadersFootersContainer: "
 
     .line 11
-    invoke-static {v0, p2, p1, p3}, LB3/d;->e(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
+    invoke-static {v0, p2, p1, p3}, LA2/l;->p(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
 
     goto :goto_1
 

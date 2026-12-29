@@ -107,12 +107,11 @@
 
     sget p0, Landroidx/media/R$layout;->notification_template_big_media_narrow_custom:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     sget p0, Landroidx/media/R$layout;->notification_template_big_media_custom:I
 
-    :goto_0
     return p0
 .end method
 
@@ -129,14 +128,13 @@
 
     sget p0, Landroidx/media/R$layout;->notification_template_media_custom:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-super {p0}, Landroidx/media/app/NotificationCompat$MediaStyle;->getContentViewLayoutResource()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 

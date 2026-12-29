@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements LN3/a;
-.implements LQ1/d$d;
-.implements LS3/a;
+.implements LP3/a;
+.implements LS1/d$d;
+.implements LU3/a;
 
 
 # instance fields
@@ -13,7 +13,7 @@
 
 .field public f:I
 
-.field public g:LN3/b;
+.field public g:LP3/b;
 
 
 # direct methods
@@ -27,27 +27,19 @@
 
 
 # virtual methods
-.method public final Q3(LN3/b;)LN3/a;
-    .locals 0
-
-    iput-object p1, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->g:LN3/b;
-
-    return-object p0
+.method public abstract fj()Ljava/lang/String;
 .end method
 
-.method public abstract ej()Ljava/lang/String;
-.end method
-
-.method public fj()V
+.method public gj()V
     .locals 7
 
-    invoke-static {p0}, Lr5/c;->f(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lt5/c;->f(Landroid/app/Activity;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
@@ -64,7 +56,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->f:I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->ej()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->fj()Ljava/lang/String;
 
     move-result-object v0
 
@@ -168,7 +160,7 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->e:Lcom/android/camera/fragment/settings/BasePreferenceFragment;
 
-    invoke-virtual {v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->sf()I
+    invoke-virtual {v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->uf()I
 
     move-result v1
 
@@ -191,7 +183,16 @@
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/ActionBar;->k(Lcom/android/camera/fragment/settings/SettingsActionBarStrategy;)V
 
     :cond_3
+    :goto_2
     return-void
+.end method
+
+.method public final id(LP3/b;)LP3/a;
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->g:LP3/b;
+
+    return-object p0
 .end method
 
 .method public onBackPressed()V
@@ -234,41 +235,41 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->registerProtocol()V
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ls0/j;->c()Z
+    invoke-static {}, Lu0/i;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
     :cond_0
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_1
     invoke-super {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->onCreate(Landroid/os/Bundle;)V
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object p1
 
-    invoke-static {p0}, Lq3/b;->h(Landroid/content/Context;)Z
+    invoke-static {p0}, Ls3/b;->h(Landroid/content/Context;)Z
 
     move-result v0
 
-    iput-boolean v0, p1, Lq3/b;->b:Z
+    iput-boolean v0, p1, Ls3/b;->b:Z
 
-    invoke-virtual {p1}, Lq3/b;->i()V
+    invoke-virtual {p1}, Ls3/b;->i()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->fj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->gj()V
 
     invoke-static {p0}, Lmiuix/appcompat/app/u;->a(Landroid/app/Activity;)V
 
@@ -290,11 +291,11 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->unRegisterProtocol()V
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
@@ -302,7 +303,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     :cond_0
     return-void
@@ -317,7 +318,7 @@
 
     const-string v2, " baseStateChange = "
 
-    invoke-static {p1, p2, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -417,13 +418,13 @@
 
     invoke-direct {p1, p0, p2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p2
 
     const/16 v0, 0xa2
 
-    invoke-virtual {p2, v0}, Le0/o;->Y(I)V
+    invoke-virtual {p2, v0}, Lg0/s;->Y(I)V
 
     const-string p2, "quick_video_handle_key"
 
@@ -456,19 +457,19 @@
 
     invoke-super {p0, p1, p2, p3}, Landroidx/fragment/app/FragmentActivity;->onRequestPermissionsResult(I[Ljava/lang/String;[I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->g:LN3/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->g:LP3/b;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LN3/b;->c5()Z
+    invoke-interface {v0}, LP3/b;->h5()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->g:LN3/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->g:LP3/b;
 
-    invoke-interface {p0, p1, p2, p3}, LN3/b;->onRequestPermissionsResult(I[Ljava/lang/String;[I)V
+    invoke-interface {p0, p1, p2, p3}, LP3/b;->onRequestPermissionsResult(I[Ljava/lang/String;[I)V
 
     :cond_0
     return-void
@@ -485,9 +486,9 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->u:LO3/a;
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->u:LQ3/a;
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->nh(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->th(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
 
     :cond_0
     return-void
@@ -496,25 +497,25 @@
 .method public final registerProtocol()V
     .locals 1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LQ1/e;->c()LQ1/e;
+    invoke-static {}, LS1/e;->c()LS1/e;
 
     move-result-object v0
 
-    iget-object v0, v0, LQ1/e;->a:LQ1/d;
+    iget-object v0, v0, LS1/e;->a:LS1/d;
 
-    invoke-virtual {v0, p0}, LQ1/d;->c(LQ1/d$d;)V
+    invoke-virtual {v0, p0}, LS1/d;->c(LS1/d$d;)V
 
     :cond_0
     return-void
@@ -523,7 +524,7 @@
 .method public final setRequestedOrientation(I)V
     .locals 1
 
-    sget v0, LQ1/a;->a:I
+    sget v0, LS1/a;->a:I
 
     if-ne p1, v0, :cond_0
 
@@ -535,7 +536,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     invoke-super {p0, p1}, Landroid/app/Activity;->setRequestedOrientation(I)V
 
@@ -545,25 +546,25 @@
 .method public final unRegisterProtocol()V
     .locals 1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LQ1/e;->c()LQ1/e;
+    invoke-static {}, LS1/e;->c()LS1/e;
 
     move-result-object v0
 
-    iget-object v0, v0, LQ1/e;->a:LQ1/d;
+    iget-object v0, v0, LS1/e;->a:LS1/d;
 
-    invoke-virtual {v0, p0}, LQ1/d;->d(LQ1/d$d;)V
+    invoke-virtual {v0, p0}, LS1/d;->d(LS1/d$d;)V
 
     :cond_0
     return-void

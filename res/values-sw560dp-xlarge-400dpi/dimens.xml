@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <dimen name="d8j">156.88dip</dimen>
-    <dimen name="dmm">85.0dip</dimen>
-    <dimen name="dmq">9.0dip</dimen>
-    <dimen name="e40">34.0dip</dimen>
+    <dimen name="d8n">156.88dip</dimen>
+    <dimen name="dmq">85.0dip</dimen>
+    <dimen name="dmu">9.0dip</dimen>
+    <dimen name="e44">34.0dip</dimen>
 </resources>

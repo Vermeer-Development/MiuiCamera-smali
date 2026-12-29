@@ -169,81 +169,75 @@
 
 # virtual methods
 .method public final a(IIII)V
-    .locals 15
+    .locals 13
 
-    move-object v0, p0
+    iput p1, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->i:I
 
-    move/from16 v1, p1
+    iput p2, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->j:I
 
-    iput v1, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->i:I
+    move/from16 p1, p3
 
-    move/from16 v1, p2
+    iput p1, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->f:I
 
-    iput v1, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->j:I
+    move/from16 p1, p4
 
-    move/from16 v1, p3
+    iput p1, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->g:I
 
-    iput v1, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->f:I
+    iget-boolean p1, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->o:Z
 
-    move/from16 v1, p4
-
-    iput v1, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->g:I
-
-    iget-boolean v1, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->o:Z
-
-    if-nez v1, :cond_0
+    if-nez p1, :cond_0
 
     invoke-virtual {p0}, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->k()V
 
-    iget v2, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->i:I
+    iget v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->i:I
 
-    iget v3, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->j:I
+    iget v1, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->j:I
 
-    iget-wide v4, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->k:D
+    iget-wide v2, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->k:D
 
-    iget-wide v6, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->l:D
+    iget-wide v4, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->l:D
 
-    iget-wide v8, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->m:D
+    iget-wide v6, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->m:D
 
-    iget-wide v10, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->n:D
+    iget-wide v8, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->n:D
 
-    iget v13, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->f:I
+    iget v11, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->f:I
 
-    iget v14, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->g:I
+    iget v12, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->g:I
 
-    const/4 v12, 0x3
+    const/4 v10, 0x3
 
-    invoke-static/range {v2 .. v14}, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->ConstructRenderAndPipelineJni(IIDDDDIII)J
+    invoke-static/range {v0 .. v12}, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->ConstructRenderAndPipelineJni(IIDDDDIII)J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    iput-wide v1, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->b:J
+    iput-wide v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->b:J
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string v2, "construct mDollyZoomBlock: "
+    const-string v0, "construct mDollyZoomBlock: "
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v2, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->b:J
+    iget-wide v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->b:J
 
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {p1, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p1
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    new-array v2, v2, [Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    const-string v3, "DollyZoomCamera"
+    const-string v1, "DollyZoomCamera"
 
-    invoke-static {v3, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const/4 v1, 0x1
+    const/4 p1, 0x1
 
-    iput-boolean v1, v0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->o:Z
+    iput-boolean p1, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->o:Z
 
     :cond_0
     return-void
@@ -480,24 +474,30 @@
 
     iget v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->h:I
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     const/16 v1, 0xb4
 
     if-ne v0, v1, :cond_0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     const/16 v1, 0x5a
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v1, :cond_2
 
     const/16 v1, 0x10e
 
-    if-ne v0, v1, :cond_3
+    if-ne v0, v1, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
     const-wide v0, 0x3fcd70a3d70a3d71L    # 0.23
 
     iput-wide v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->k:D
@@ -514,10 +514,10 @@
 
     iput-wide v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->n:D
 
-    goto :goto_1
+    return-void
 
-    :cond_2
-    :goto_0
+    :cond_3
+    :goto_1
     const-wide v0, 0x3fd999999999999aL    # 0.4
 
     iput-wide v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->k:D
@@ -534,8 +534,6 @@
 
     iput-wide v0, p0, Lcom/xiaomi/dollyzoomprocess/MediaEffectCamera;->n:D
 
-    :cond_3
-    :goto_1
     return-void
 .end method
 

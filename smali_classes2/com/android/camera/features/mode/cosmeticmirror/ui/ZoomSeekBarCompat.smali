@@ -8,7 +8,7 @@
 
 
 # static fields
-.field public static final synthetic g0:I
+.field public static final synthetic f0:I
 
 
 # instance fields
@@ -28,9 +28,7 @@
 
 .field public final c:F
 
-.field public final d:I
-
-.field public final d0:Ljava/lang/ref/WeakReference;
+.field public final c0:Ljava/lang/ref/WeakReference;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
@@ -40,13 +38,15 @@
     .end annotation
 .end field
 
+.field public final d:I
+
+.field public final d0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$a;
+
 .field public final e:Landroid/graphics/Paint;
 
-.field public final e0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$a;
+.field public final e0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;
 
 .field public f:Lcom/android/camera/ui/SeekBarCompat$d;
-
-.field public final f0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;
 
 .field public final g:Landroid/graphics/Paint;
 
@@ -80,9 +80,9 @@
 
 .field public final w:I
 
-.field public x:LA/l1;
+.field public x:LC/u;
 
-.field public final y:LA/f2;
+.field public final y:LC3/u2;
 
 
 # direct methods
@@ -107,21 +107,21 @@
 
     invoke-direct {v2, p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$a;-><init>(Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;)V
 
-    iput-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->e0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$a;
+    iput-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->d0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$a;
 
     new-instance v2, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;
 
     invoke-direct {v2, p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;-><init>(Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;)V
 
-    iput-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->f0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;
+    iput-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->e0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;
 
     new-instance v2, Ljava/lang/ref/WeakReference;
 
     invoke-direct {v2, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    iput-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->d0:Ljava/lang/ref/WeakReference;
+    iput-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->c0:Ljava/lang/ref/WeakReference;
 
-    sget-object v2, LA/H3;->SliderBar:[I
+    sget-object v2, LC/g3;->SliderBar:[I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -210,7 +210,7 @@
 
     const p1, 0x416851ec    # 14.52f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -218,7 +218,7 @@
 
     const p1, 0x3fe8b439    # 1.818f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -228,7 +228,7 @@
 
     const p1, 0x413451ec    # 11.27f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -238,7 +238,7 @@
 
     const p1, 0x4188b852    # 17.09f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -248,7 +248,7 @@
 
     const p1, 0x400b9581    # 2.181f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -416,7 +416,7 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->e:Landroid/graphics/Paint;
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     iget-boolean v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->i:Z
 
@@ -430,7 +430,7 @@
     const v0, 0x7f060b0e
 
     :goto_1
-    invoke-virtual {p2, v0, v3}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v0, v3}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -440,13 +440,13 @@
 
     invoke-virtual {p1, v3}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    new-instance p1, LA/f2;
+    new-instance p1, LC3/u2;
 
-    const/16 p2, 0x1d
+    const/16 p2, 0x1a
 
-    invoke-direct {p1, p0, p2}, LA/f2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
-    iput-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LA/f2;
+    iput-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LC3/u2;
 
     return-void
 
@@ -483,20 +483,20 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LA/l1;
+    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LC/u;
 
     if-eqz v0, :cond_0
 
     invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_0
-    new-instance v0, LA/l1;
+    new-instance v0, LC/u;
 
-    const/16 v1, 0xb
+    const/16 v1, 0xc
 
-    invoke-direct {v0, v1, p0, p1}, LA/l1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p1}, LC/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    iput-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LA/l1;
+    iput-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LC/u;
 
     const-wide/16 v1, 0x1f4
 
@@ -540,7 +540,7 @@
 
     move-result-object v3
 
-    iget-object v4, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->f0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;
+    iget-object v4, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->e0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$b;
 
     iget v5, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->n:F
 
@@ -624,7 +624,7 @@
 
     move-result v1
 
-    iget-object v3, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->e0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$a;
+    iget-object v3, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->d0:Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat$a;
 
     if-nez v1, :cond_0
 
@@ -674,7 +674,7 @@
 
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->s:Lmiuix/animation/IFolme;
@@ -695,7 +695,6 @@
 
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    :goto_0
     return-void
 .end method
 
@@ -757,14 +756,14 @@
 
     invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LA/l1;
+    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LC/u;
 
     if-eqz v0, :cond_0
 
     invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LA/f2;
+    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LC3/u2;
 
     if-eqz v0, :cond_1
 
@@ -775,30 +774,28 @@
 .end method
 
 .method public final declared-synchronized onDraw(Landroid/graphics/Canvas;)V
-    .locals 18
+    .locals 16
 
     move-object/from16 v1, p0
-
-    move-object/from16 v0, p1
 
     monitor-enter p0
 
     :try_start_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v1}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
 
     move-result v8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
-
-    move-result v9
-
-    div-int/lit8 v10, v9, 0x2
+    div-int/lit8 v9, v8, 0x2
 
     iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
 
     mul-int/lit8 v3, v2, 0x2
 
-    sub-int v3, v8, v3
+    sub-int v3, v0, v3
 
     add-int/lit8 v3, v3, -0x28
 
@@ -806,27 +803,27 @@
 
     iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
 
-    const/high16 v11, 0x40800000    # 4.0f
+    const/high16 v10, 0x40800000    # 4.0f
 
-    mul-float v5, v4, v11
+    mul-float v5, v4, v10
 
     sub-float/2addr v3, v5
 
     float-to-int v3, v3
 
-    div-int/lit8 v5, v8, 0x2
+    div-int/lit8 v5, v0, 0x2
 
     div-int/lit8 v6, v3, 0x2
 
     sub-int/2addr v5, v6
 
-    add-int v12, v5, v3
+    add-int v11, v5, v3
 
     div-int/lit8 v3, v2, 0x2
 
-    sub-int v13, v10, v3
+    sub-int v12, v9, v3
 
-    add-int v14, v13, v2
+    add-int v13, v12, v2
 
     add-int/lit8 v5, v5, -0x14
 
@@ -834,35 +831,33 @@
 
     int-to-float v2, v2
 
-    const/high16 v15, 0x40000000    # 2.0f
+    const/high16 v14, 0x40000000    # 2.0f
 
-    div-float/2addr v2, v15
+    div-float/2addr v2, v14
 
     sub-float/2addr v3, v2
 
-    sub-float v16, v3, v4
+    sub-float/2addr v3, v4
 
     iget-boolean v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->h:Z
 
     if-eqz v2, :cond_0
 
-    int-to-float v2, v13
+    int-to-float v2, v12
 
-    sub-float v5, v2, v4
+    sub-float/2addr v2, v4
 
-    int-to-float v2, v14
+    int-to-float v5, v13
 
-    add-float v6, v2, v4
+    add-float v6, v5, v4
 
     iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->g:Landroid/graphics/Paint;
 
+    move v5, v3
+
+    move v4, v2
+
     move-object/from16 v2, p1
-
-    move/from16 v3, v16
-
-    move v4, v5
-
-    move/from16 v5, v16
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
@@ -871,118 +866,110 @@
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_3
+    goto/16 :goto_4
 
     :cond_0
     :goto_0
-    int-to-float v13, v13
+    int-to-float v4, v12
 
-    int-to-float v14, v14
+    int-to-float v6, v13
 
     iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->k:Landroid/graphics/Paint;
 
+    move v5, v3
+
     move-object/from16 v2, p1
-
-    move/from16 v3, v16
-
-    move v4, v13
-
-    move/from16 v5, v16
-
-    move v6, v14
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    int-to-float v2, v8
+    move v12, v4
 
-    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->m:F
+    move v13, v6
 
-    mul-float v4, v3, v15
+    int-to-float v0, v0
 
-    sub-float v4, v2, v4
+    iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->m:F
 
-    iget v5, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
+    mul-float v3, v2, v14
 
-    int-to-float v6, v5
+    sub-float v3, v0, v3
 
-    mul-float/2addr v6, v15
+    iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
 
-    sub-float/2addr v4, v6
+    int-to-float v5, v4
 
-    iget v6, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
+    mul-float/2addr v5, v14
 
-    mul-float/2addr v11, v6
+    sub-float/2addr v3, v5
 
-    sub-float/2addr v4, v11
+    iget v5, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
 
-    iput v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->p:F
+    mul-float/2addr v10, v5
 
-    iget v8, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->q:F
+    sub-float/2addr v3, v10
 
-    int-to-float v4, v5
+    iput v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->p:F
 
-    mul-float v7, v6, v15
+    iget v10, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->q:F
 
-    add-float/2addr v7, v4
+    int-to-float v3, v4
 
-    add-float/2addr v7, v3
+    mul-float v6, v5, v14
 
-    iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->l:F
+    add-float/2addr v6, v3
 
-    sub-float v11, v7, v4
+    add-float/2addr v6, v2
 
-    sub-float/2addr v3, v4
+    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->l:F
 
-    sub-float/2addr v2, v3
-
-    int-to-float v3, v5
+    sub-float v15, v6, v3
 
     sub-float/2addr v2, v3
 
-    mul-float v3, v6, v15
+    sub-float/2addr v0, v2
 
-    sub-float v16, v2, v3
+    int-to-float v2, v4
+
+    sub-float/2addr v0, v2
+
+    mul-float v2, v5, v14
+
+    sub-float/2addr v0, v2
 
     iget-boolean v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->h:Z
 
     if-eqz v2, :cond_1
 
-    sub-float v3, v11, v6
+    sub-float v3, v15, v5
 
-    int-to-float v7, v10
+    int-to-float v4, v9
 
-    add-float v5, v16, v6
+    add-float/2addr v5, v0
 
-    iget-object v6, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->g:Landroid/graphics/Paint;
+    iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->g:Landroid/graphics/Paint;
+
+    move v6, v4
 
     move-object/from16 v2, p1
-
-    move v4, v7
-
-    move-object/from16 v17, v6
-
-    move v6, v7
-
-    move-object/from16 v7, v17
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :cond_1
-    int-to-float v10, v10
+    int-to-float v4, v9
 
     iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->k:Landroid/graphics/Paint;
 
+    move v6, v4
+
     move-object/from16 v2, p1
 
-    move v3, v11
+    move v5, v0
 
-    move v4, v10
-
-    move/from16 v5, v16
-
-    move v6, v10
+    move v3, v15
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    move v0, v4
 
     iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->r:Landroid/graphics/Rect;
 
@@ -995,17 +982,17 @@
     iput-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->r:Landroid/graphics/Rect;
 
     :cond_2
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v1}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v2
 
     int-to-float v2, v2
 
-    div-float v2, v8, v2
+    div-float v2, v10, v2
 
     iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->p:F
 
-    mul-float v11, v2, v3
+    mul-float v9, v2, v3
 
     iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->m:F
 
@@ -1013,7 +1000,7 @@
 
     iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->n:F
 
-    sub-float v4, v11, v4
+    sub-float v4, v9, v4
 
     iget v5, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->b:I
 
@@ -1037,7 +1024,7 @@
 
     iget v5, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->n:F
 
-    add-float/2addr v5, v11
+    add-float/2addr v5, v9
 
     iget v6, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->b:I
 
@@ -1059,7 +1046,7 @@
 
     const/4 v5, 0x0
 
-    invoke-virtual {v4, v2, v5, v3, v9}, Landroid/graphics/Rect;->set(IIII)V
+    invoke-virtual {v4, v2, v5, v3, v8}, Landroid/graphics/Rect;->set(IIII)V
 
     iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->r:Landroid/graphics/Rect;
 
@@ -1077,7 +1064,7 @@
 
     int-to-float v5, v2
 
-    int-to-float v6, v9
+    int-to-float v6, v8
 
     iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->a:Landroid/graphics/Paint;
 
@@ -1087,120 +1074,120 @@
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->m:F
+    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->m:F
 
-    add-float/2addr v2, v11
+    add-float/2addr v3, v9
 
-    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
+    iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    add-float/2addr v2, v3
+    add-float/2addr v3, v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMin()I
+    invoke-virtual {v1}, Landroid/widget/ProgressBar;->getMin()I
 
-    move-result v3
+    move-result v4
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    cmpl-float v3, v8, v3
+    cmpl-float v4, v10, v4
 
-    const/high16 v4, 0x3f800000    # 1.0f
+    const/high16 v5, 0x3f800000    # 1.0f
 
-    if-nez v3, :cond_3
+    if-nez v4, :cond_3
 
-    add-float/2addr v2, v4
+    add-float/2addr v3, v5
 
     goto :goto_1
 
     :cond_3
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    cmpl-float v3, v8, v3
-
-    if-nez v3, :cond_4
-
-    sub-float/2addr v2, v4
-
-    :cond_4
-    :goto_1
-    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->n:F
-
-    iget-object v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->j:Landroid/graphics/Paint;
-
-    invoke-virtual {v4}, Landroid/graphics/Paint;->getStrokeWidth()F
+    invoke-virtual {v1}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v4
 
-    div-float/2addr v4, v15
-
-    sub-float/2addr v3, v4
-
-    iget-object v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->j:Landroid/graphics/Paint;
-
-    invoke-virtual {v0, v2, v10, v3, v4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    add-int/lit8 v12, v12, 0x14
-
-    int-to-float v2, v12
-
-    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
-
-    add-float v8, v2, v3
-
-    iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
-
-    int-to-float v5, v4
-
-    add-float v9, v8, v5
-
     int-to-float v4, v4
 
-    div-float/2addr v4, v15
+    cmpl-float v4, v10, v4
 
-    add-float/2addr v4, v2
+    if-nez v4, :cond_4
 
-    add-float v11, v4, v3
+    sub-float/2addr v3, v5
 
-    iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+    :cond_4
+    :goto_1
+    iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->n:F
 
-    if-nez v2, :cond_5
+    iget-object v5, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->j:Landroid/graphics/Paint;
 
-    new-instance v2, Landroid/graphics/Path;
+    invoke-virtual {v5}, Landroid/graphics/Paint;->getStrokeWidth()F
 
-    invoke-direct {v2}, Landroid/graphics/Path;-><init>()V
+    move-result v5
 
-    iput-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+    div-float/2addr v5, v14
+
+    sub-float/2addr v4, v5
+
+    iget-object v5, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->j:Landroid/graphics/Paint;
+
+    invoke-virtual {v2, v3, v0, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    add-int/lit8 v11, v11, 0x14
+
+    int-to-float v3, v11
+
+    iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
+
+    add-float v8, v3, v4
+
+    iget v5, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
+
+    int-to-float v6, v5
+
+    add-float v9, v8, v6
+
+    int-to-float v5, v5
+
+    div-float/2addr v5, v14
+
+    add-float/2addr v5, v3
+
+    add-float v3, v5, v4
+
+    iget-object v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+
+    if-nez v4, :cond_5
+
+    new-instance v4, Landroid/graphics/Path;
+
+    invoke-direct {v4}, Landroid/graphics/Path;-><init>()V
+
+    iput-object v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
 
     goto :goto_2
 
     :cond_5
-    invoke-virtual {v2}, Landroid/graphics/Path;->reset()V
+    invoke-virtual {v4}, Landroid/graphics/Path;->reset()V
 
     :goto_2
-    iget-boolean v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->h:Z
+    iget-boolean v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->h:Z
 
-    if-eqz v2, :cond_6
+    if-eqz v4, :cond_6
 
-    iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
+    iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
 
-    sub-float v4, v13, v2
+    sub-float v5, v12, v4
 
-    add-float v6, v14, v2
+    add-float v6, v13, v4
 
     iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->g:Landroid/graphics/Paint;
 
-    move-object/from16 v2, p1
+    move v4, v5
 
-    move v3, v11
-
-    move v5, v11
+    move v5, v3
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    move v10, v3
 
     iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
 
@@ -1208,100 +1195,103 @@
 
     iget v4, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->o:F
 
-    div-float/2addr v4, v15
+    div-float/2addr v4, v14
 
-    sub-float v4, v11, v4
+    sub-float v4, v10, v4
 
     add-float v5, v4, v2
 
     iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->g:Landroid/graphics/Paint;
 
+    move v6, v0
+
     move-object/from16 v2, p1
 
-    move v4, v10
-
-    move v6, v10
+    move v4, v0
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->o:F
+    iget v0, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->o:F
 
-    div-float/2addr v2, v15
+    div-float/2addr v0, v14
 
-    add-float/2addr v2, v11
+    add-float/2addr v0, v10
 
-    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
+    iget v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->u:F
 
-    add-float v4, v2, v3
+    add-float v3, v0, v2
 
-    add-float v5, v9, v3
+    add-float v5, v9, v2
 
     iget-object v7, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->g:Landroid/graphics/Paint;
 
+    move v6, v4
+
     move-object/from16 v2, p1
-
-    move v3, v4
-
-    move v4, v10
-
-    move v6, v10
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
+    goto :goto_3
+
     :cond_6
-    iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+    move v4, v0
+
+    move v10, v3
+
+    :goto_3
+    iget-object v0, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
 
     iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
 
     int-to-float v3, v3
 
-    div-float/2addr v3, v15
+    div-float/2addr v3, v14
+
+    sub-float v3, v4, v3
+
+    invoke-virtual {v0, v10, v3}, Landroid/graphics/Path;->moveTo(FF)V
+
+    iget-object v0, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+
+    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
+
+    int-to-float v3, v3
+
+    div-float/2addr v3, v14
+
+    add-float/2addr v3, v4
+
+    invoke-virtual {v0, v10, v3}, Landroid/graphics/Path;->lineTo(FF)V
+
+    iget-object v0, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+
+    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
+
+    int-to-float v3, v3
+
+    div-float/2addr v3, v14
 
     sub-float v3, v10, v3
 
-    invoke-virtual {v2, v11, v3}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v3, v4}, Landroid/graphics/Path;->moveTo(FF)V
 
-    iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+    iget-object v0, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
 
     iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
 
     int-to-float v3, v3
 
-    div-float/2addr v3, v15
+    div-float/2addr v3, v14
 
     add-float/2addr v3, v10
 
-    invoke-virtual {v2, v11, v3}, Landroid/graphics/Path;->lineTo(FF)V
+    invoke-virtual {v0, v3, v4}, Landroid/graphics/Path;->lineTo(FF)V
 
-    iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
-
-    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
-
-    int-to-float v3, v3
-
-    div-float/2addr v3, v15
-
-    sub-float v3, v11, v3
-
-    invoke-virtual {v2, v3, v10}, Landroid/graphics/Path;->moveTo(FF)V
-
-    iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
-
-    iget v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->A:I
-
-    int-to-float v3, v3
-
-    div-float/2addr v3, v15
-
-    add-float/2addr v3, v11
-
-    invoke-virtual {v2, v3, v10}, Landroid/graphics/Path;->lineTo(FF)V
-
-    iget-object v2, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
+    iget-object v0, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->Q:Landroid/graphics/Path;
 
     iget-object v3, v1, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->k:Landroid/graphics/Paint;
 
-    invoke-virtual {v0, v2, v3}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {v2, v0, v3}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1309,7 +1299,7 @@
 
     return-void
 
-    :goto_3
+    :goto_4
     :try_start_1
     monitor-exit p0
     :try_end_1
@@ -1479,7 +1469,7 @@
 
     const/4 v3, 0x2
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_9
 
     if-eq v0, v2, :cond_6
 
@@ -1502,7 +1492,7 @@
 
     if-nez p2, :cond_4
 
-    return v2
+    goto :goto_1
 
     :cond_4
     iget-boolean p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->C:Z
@@ -1528,10 +1518,10 @@
     :cond_5
     invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->c(I)V
 
-    goto :goto_1
+    return v2
 
     :cond_6
-    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LA/f2;
+    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LC3/u2;
 
     if-eqz p2, :cond_7
 
@@ -1548,38 +1538,40 @@
 
     iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->f:Lcom/android/camera/ui/SeekBarCompat$d;
 
-    if-eqz p0, :cond_c
+    if-eqz p0, :cond_8
 
     invoke-interface {p0}, Lcom/android/camera/ui/SeekBarCompat$d;->o()V
 
-    goto :goto_1
-
     :cond_8
-    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LA/f2;
+    :goto_1
+    return v2
 
-    if-eqz v0, :cond_9
+    :cond_9
+    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LC3/u2;
+
+    if-eqz v0, :cond_a
 
     invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
-    :cond_9
+    :cond_a
     iget v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->t:I
 
     and-int/lit8 v1, v0, 0x1
 
-    if-eqz v1, :cond_a
+    if-eqz v1, :cond_b
 
     or-int/2addr v0, v3
 
     iput v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->t:I
 
-    :cond_a
+    :cond_b
     iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->f:Lcom/android/camera/ui/SeekBarCompat$d;
 
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_c
 
     invoke-interface {v0}, Lcom/android/camera/ui/SeekBarCompat$d;->j()V
 
-    :cond_b
+    :cond_c
     invoke-virtual {p0, v2}, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->b(Z)V
 
     invoke-virtual {p0}, Landroid/widget/ProgressBar;->getProgress()I
@@ -1596,8 +1588,6 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->c(I)V
 
-    :cond_c
-    :goto_1
     return v2
 .end method
 
@@ -1643,7 +1633,7 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->e:Landroid/graphics/Paint;
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     iget-boolean v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->i:Z
 
@@ -1659,7 +1649,7 @@
     :goto_1
     const/4 v2, 0x1
 
-    invoke-virtual {v0, v1, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, v2}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -1805,7 +1795,7 @@
 
     .line 10
     :cond_1
-    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LA/l1;
+    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LC/u;
 
     if-eqz v1, :cond_2
 
@@ -1814,7 +1804,7 @@
 
     .line 12
     :cond_2
-    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LA/f2;
+    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LC3/u2;
 
     if-eqz v1, :cond_3
 
@@ -1864,33 +1854,32 @@
 
     if-eqz p0, :cond_3
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const v1, 0x7f060b0e
 
-    invoke-virtual {p1, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v1, v0}, La0/d;->a(IZ)I
 
     move-result p1
 
     invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setColor(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LA/l1;
+    iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->x:LC/u;
 
     if-eqz p1, :cond_2
 
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_2
-    iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LA/f2;
+    iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/ZoomSeekBarCompat;->y:LC3/u2;
 
     if-eqz p1, :cond_3
 
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_3
-    :goto_0
     return-void
 .end method

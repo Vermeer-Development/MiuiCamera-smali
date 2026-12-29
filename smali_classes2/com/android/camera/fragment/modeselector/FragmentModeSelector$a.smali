@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->t0(Z)V
+    value = Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->s0(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -43,7 +43,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector$a;->b:Lcom/android/camera/fragment/modeselector/FragmentModeSelector;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->Pd(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->Rd(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -55,7 +55,7 @@
 
     invoke-static {v1, v4, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->f:Lcom/android/camera/ui/i;
+    iget-object v1, v0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->f:Lcom/android/camera/ui/h;
 
     iget-object p0, p0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector$a;->a:Landroid/widget/FrameLayout;
 
@@ -83,7 +83,7 @@
 
     if-ne v1, v3, :cond_1
 
-    invoke-static {v0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->fe(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->je(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -95,7 +95,7 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, p0, v1}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->oe(Landroid/view/View;Z)V
+    invoke-virtual {v0, p0, v1}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->se(Landroid/view/View;Z)V
 
     :cond_1
     return-void
@@ -110,7 +110,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector$a;->b:Lcom/android/camera/fragment/modeselector/FragmentModeSelector;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->me(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->qe(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -134,7 +134,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector$a;->b:Lcom/android/camera/fragment/modeselector/FragmentModeSelector;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->vd(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->yd(Lcom/android/camera/fragment/modeselector/FragmentModeSelector;)Ljava/lang/String;
 
     move-result-object p0
 

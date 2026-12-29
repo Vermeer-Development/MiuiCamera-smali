@@ -23,14 +23,14 @@
         "<init>",
         "()V",
         "Ljava/util/Date;",
-        "Lkf/j;",
+        "Lnf/h;",
         "",
         "",
         "toPreciseTime",
-        "(Ljava/util/Date;)Lkf/j;",
+        "(Ljava/util/Date;)Lnf/h;",
         "seconds",
         "nanoseconds",
-        "Lkf/A;",
+        "Lnf/x;",
         "validateRange",
         "(JI)V",
         "Lcom/google/firebase/Timestamp;",
@@ -70,10 +70,10 @@
     return-void
 .end method
 
-.method public static final synthetic access$toPreciseTime(Lcom/google/firebase/Timestamp$Companion;Ljava/util/Date;)Lkf/j;
+.method public static final synthetic access$toPreciseTime(Lcom/google/firebase/Timestamp$Companion;Ljava/util/Date;)Lnf/h;
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/google/firebase/Timestamp$Companion;->toPreciseTime(Ljava/util/Date;)Lkf/j;
+    invoke-direct {p0, p1}, Lcom/google/firebase/Timestamp$Companion;->toPreciseTime(Ljava/util/Date;)Lnf/h;
 
     move-result-object p0
 
@@ -88,14 +88,14 @@
     return-void
 .end method
 
-.method private final toPreciseTime(Ljava/util/Date;)Lkf/j;
+.method private final toPreciseTime(Ljava/util/Date;)Lnf/h;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/Date;",
             ")",
-            "Lkf/j<",
+            "Lnf/h<",
             "Ljava/lang/Long;",
             "Ljava/lang/Integer;",
             ">;"
@@ -144,9 +144,9 @@
 
     move-result-object p0
 
-    new-instance v0, Lkf/j;
+    new-instance v0, Lnf/h;
 
-    invoke-direct {v0, p1, p0}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p1, p0}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 
@@ -159,9 +159,9 @@
 
     move-result-object p0
 
-    new-instance v0, Lkf/j;
+    new-instance v0, Lnf/h;
 
-    invoke-direct {v0, p1, p0}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p1, p0}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
@@ -192,7 +192,7 @@
     :cond_0
     const-string p0, "Timestamp seconds out of range: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -209,7 +209,7 @@
     :cond_1
     const-string p0, "Timestamp nanoseconds out of range: "
 
-    invoke-static {p3, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

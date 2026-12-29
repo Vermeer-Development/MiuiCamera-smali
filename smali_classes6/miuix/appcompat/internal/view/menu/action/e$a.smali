@@ -29,9 +29,9 @@
 
     invoke-direct {p0, p2, p3, p4, p5}, Lmiuix/appcompat/internal/view/menu/b;-><init>(Landroid/content/Context;Lmiuix/appcompat/internal/view/menu/d;Landroid/view/View;Landroid/view/View;)V
 
-    sget p3, LCh/a$c;->overflowMenuMaxHeight:I
+    sget p3, LGh/a$c;->overflowMenuMaxHeight:I
 
-    invoke-static {p2, p3}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {p2, p3}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object p3
 
@@ -103,15 +103,15 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LRh/d;
+    iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/b;->b:LVh/d;
 
-    new-instance v0, LNh/b;
+    new-instance v0, LRh/b;
 
-    invoke-direct {v0, p0}, LNh/b;-><init>(Lmiuix/appcompat/internal/view/menu/b;)V
+    invoke-direct {v0, p0}, LRh/b;-><init>(Lmiuix/appcompat/internal/view/menu/b;)V
 
-    iput-object v0, p1, LIi/l;->u:Landroid/widget/PopupWindow$OnDismissListener;
+    iput-object v0, p1, LMi/k;->u:Landroid/widget/PopupWindow$OnDismissListener;
 
-    invoke-virtual {p1}, LIi/l;->dismiss()V
+    invoke-virtual {p1}, LMi/k;->dismiss()V
 
     :cond_0
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/e$a;->l:Lmiuix/appcompat/internal/view/menu/action/e;

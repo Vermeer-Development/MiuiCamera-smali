@@ -181,11 +181,6 @@
 
 .method public ensureSpaceForWrite(I)V
     .locals 3
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "data"
-        }
-    .end annotation
 
     iget v0, p0, Lcom/google/android/exoplayer2/decoder/DecoderInputBuffer;->paddingSize:I
 
@@ -277,11 +272,6 @@
 
 .method public resetSupplementalData(I)V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "supplementalData"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/decoder/DecoderInputBuffer;->supplementalData:Ljava/nio/ByteBuffer;
 
@@ -300,7 +290,7 @@
 
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -310,6 +300,5 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/decoder/DecoderInputBuffer;->supplementalData:Ljava/nio/ByteBuffer;
 
-    :goto_1
     return-void
 .end method

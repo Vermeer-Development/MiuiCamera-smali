@@ -36,7 +36,7 @@
 
     const-string v0, "FriendWizardFragment"
 
-    invoke-static {v0}, LFb/b;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -53,7 +53,15 @@
     return-void
 .end method
 
-.method public static synthetic Ha(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;Landroid/view/View;)V
+.method public static synthetic Ga(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;LK0/c;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->lambda$onConnectivityStateChanged$2(LK0/c;)V
+
+    return-void
+.end method
+
+.method public static synthetic Na(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;Landroid/view/View;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->lambda$initTitleView$0(Landroid/view/View;)V
@@ -61,18 +69,10 @@
     return-void
 .end method
 
-.method public static synthetic J9(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;LI0/c;)V
+.method public static synthetic V9(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;LK0/c;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->lambda$onAvailabilityStateChanged$1(LI0/c;)V
-
-    return-void
-.end method
-
-.method public static synthetic X9(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;LI0/c;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->lambda$onConnectivityStateChanged$2(LI0/c;)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->lambda$onAvailabilityStateChanged$1(LK0/c;)V
 
     return-void
 .end method
@@ -104,7 +104,7 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->mGuideTipsView:Landroid/widget/ImageView;
 
-    const v0, 0x7f140718
+    const v0, 0x7f140774
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -114,11 +114,11 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->mGuideTipsView:Landroid/widget/ImageView;
 
-    new-instance v0, Lcom/android/camera/fragment/w;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/c;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera/fragment/w;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -133,27 +133,27 @@
     return-void
 .end method
 
-.method private synthetic lambda$onAvailabilityStateChanged$1(LI0/c;)V
+.method private synthetic lambda$onAvailabilityStateChanged$1(LK0/c;)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->mCurrScreen:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->onAvailabilityStateChanged(LI0/c;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->onAvailabilityStateChanged(LK0/c;)V
 
     :cond_0
     return-void
 .end method
 
-.method private synthetic lambda$onConnectivityStateChanged$2(LI0/c;)V
+.method private synthetic lambda$onConnectivityStateChanged$2(LK0/c;)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->mCurrScreen:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->onConnectivityStateChanged(LI0/c;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->onConnectivityStateChanged(LK0/c;)V
 
     :cond_0
     return-void
@@ -279,7 +279,7 @@
     return-object p0
 .end method
 
-.method public onAvailabilityStateChanged(LI0/c;)V
+.method public onAvailabilityStateChanged(LK0/c;)V
     .locals 3
 
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->TAG:Ljava/lang/String;
@@ -298,18 +298,18 @@
 
     move-result-object v0
 
-    new-instance v1, LN2/e;
+    new-instance v1, LCb/a;
 
-    const/4 v2, 0x7
+    const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LN2/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LCb/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public onConnectivityStateChanged(LI0/c;)V
+.method public onConnectivityStateChanged(LK0/c;)V
     .locals 3
 
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->TAG:Ljava/lang/String;
@@ -328,11 +328,11 @@
 
     move-result-object v0
 
-    new-instance v1, LAb/z;
+    new-instance v1, LD2/a;
 
-    const/4 v2, 0x7
+    const/4 v2, 0x5
 
-    invoke-direct {v1, v2, p0, p1}, LAb/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LD2/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
@@ -388,13 +388,13 @@
 
     invoke-direct {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
 
-    const v0, 0x7f140599
+    const v0, 0x7f1405e2
 
     const/4 v1, 0x0
 
     invoke-virtual {p1, v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    const v0, 0x7f14059a
+    const v0, 0x7f1405e3
 
     invoke-virtual {p1, v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -491,7 +491,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LBb/b;->d(Landroid/content/Context;)Z
+    invoke-static {v0}, LDb/b;->d(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -602,7 +602,7 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "showListView"
+    const-string v2, "showListView"
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -641,7 +641,7 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "showListView"
+    const-string v2, "showListView"
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -680,7 +680,7 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "showScanView"
+    const-string v2, "showScanView"
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -719,7 +719,7 @@
 
     const/4 v1, 0x3
 
-    const-string/jumbo v2, "showTipsView"
+    const-string v2, "showTipsView"
 
     invoke-static {v1, v0, v2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
@@ -729,7 +729,7 @@
 
     const/16 v0, 0xe2
 
-    invoke-static {p0, v0}, Lr0/g;->b(Landroidx/fragment/app/FragmentActivity;I)V
+    invoke-static {p0, v0}, Lt0/i;->b(Landroidx/fragment/app/FragmentActivity;I)V
 
     return-void
 .end method

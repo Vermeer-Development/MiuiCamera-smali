@@ -159,7 +159,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/recyclerview/widget/OrientationHelper;->getTotalSpace()I
@@ -168,10 +168,9 @@
 
     iget p0, p0, Landroidx/recyclerview/widget/OrientationHelper;->mLastTotalSpace:I
 
-    sub-int p0, v0, p0
+    sub-int/2addr v0, p0
 
-    :goto_0
-    return p0
+    return v0
 .end method
 
 .method public abstract getTransformedEndWithDecoration(Landroid/view/View;)I

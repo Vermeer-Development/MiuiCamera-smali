@@ -1,26 +1,25 @@
-.class public interface abstract Lnj/a;
+.class public final Lnj/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<K:",
-        "Ljava/lang/Object;",
-        "V:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
+# static fields
+.field public static final b:Lnj/a$a;
 
 
-# virtual methods
-.method public abstract a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TK;TV;)V"
-        }
-    .end annotation
+# instance fields
+.field public a:Landroid/view/inputmethod/InputMethodManager;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lnj/a$a;
+
+    invoke-direct {v0}, Lai/m;-><init>()V
+
+    sput-object v0, Lnj/a;->b:Lnj/a$a;
+
+    return-void
 .end method

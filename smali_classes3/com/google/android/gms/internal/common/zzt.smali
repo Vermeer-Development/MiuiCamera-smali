@@ -58,7 +58,7 @@
 
     if-eqz v2, :cond_0
 
-    goto :goto_1
+    return p1
 
     :cond_0
     add-int/lit8 p1, p1, 0x1
@@ -66,8 +66,7 @@
     goto :goto_0
 
     :cond_1
-    const/4 p1, -0x1
+    const/4 p0, -0x1
 
-    :goto_1
-    return p1
+    return p0
 .end method

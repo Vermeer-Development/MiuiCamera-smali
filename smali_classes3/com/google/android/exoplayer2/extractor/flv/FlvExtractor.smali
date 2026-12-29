@@ -137,11 +137,6 @@
 
 .method private ensureReadyForMediaOutput()V
     .locals 4
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "extractorOutput"
-        }
-    .end annotation
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/flv/FlvExtractor;->outputSeekMap:Z
 
@@ -178,7 +173,7 @@
 
     add-long/2addr v0, v2
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/flv/FlvExtractor;->metadataReader:Lcom/google/android/exoplayer2/extractor/flv/ScriptTagPayloadReader;
@@ -195,12 +190,11 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_1
     iget-wide v0, p0, Lcom/google/android/exoplayer2/extractor/flv/FlvExtractor;->tagTimestampUs:J
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -294,12 +288,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "extractorOutput"
         }
     .end annotation
 
@@ -425,12 +413,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "extractorOutput"
         }
     .end annotation
 
@@ -942,7 +924,9 @@
 
     if-nez p0, :cond_2
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     return v2

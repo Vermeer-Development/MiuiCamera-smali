@@ -40,7 +40,7 @@
 
 # virtual methods
 .method public onDraw(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V
-    .locals 11
+    .locals 20
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -54,194 +54,214 @@
         .end annotation
     .end param
 
-    invoke-super {p0, p1, p2, p3}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;->onDraw(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V
+    move-object/from16 v0, p0
 
-    iget-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
+    invoke-super/range {p0 .. p3}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;->onDraw(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V
 
-    invoke-virtual {p2}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    iget-object v1, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
 
-    move-result-object v0
-
-    const v1, 0x7f060b10
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getColor(I)I
-
-    move-result v0
-
-    invoke-virtual {p3, v0}, Landroid/graphics/Paint;->setColor(I)V
-
-    invoke-virtual {p2}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result p3
-
-    const/4 v0, 0x0
-
-    move v1, v0
-
-    :goto_0
-    if-ge v1, p3, :cond_3
-
-    invoke-virtual {p2, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Landroid/view/View;->getLeft()I
+    const v3, 0x7f060b10
 
-    move-result v3
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getColor(I)I
 
-    int-to-float v5, v3
+    move-result v2
 
-    invoke-virtual {v2}, Landroid/view/View;->getTop()I
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
 
-    move-result v3
+    invoke-virtual/range {p2 .. p2}, Landroid/view/ViewGroup;->getChildCount()I
 
-    int-to-float v6, v3
+    move-result v1
 
-    invoke-virtual {v2}, Landroid/view/View;->getRight()I
+    const/4 v2, 0x0
 
-    move-result v3
+    move v3, v2
 
-    int-to-float v7, v3
+    :goto_0
+    if-ge v3, v1, :cond_3
 
-    invoke-virtual {v2}, Landroid/view/View;->getTop()I
+    move-object/from16 v4, p2
 
-    move-result v3
+    invoke-virtual {v4, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    const/high16 v10, 0x3f800000    # 1.0f
+    move-result-object v5
 
-    invoke-static {v10}, Ls0/e;->b(F)I
+    invoke-virtual {v5}, Landroid/view/View;->getLeft()I
 
-    move-result v4
+    move-result v6
 
-    add-int/2addr v4, v3
+    int-to-float v8, v6
 
-    int-to-float v8, v4
+    invoke-virtual {v5}, Landroid/view/View;->getTop()I
 
-    iget-object v9, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
+    move-result v6
 
-    move-object v4, p1
+    int-to-float v9, v6
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual {v5}, Landroid/view/View;->getRight()I
 
-    invoke-virtual {p2}, Landroid/view/View;->getContext()Landroid/content/Context;
+    move-result v6
 
-    move-result-object v3
+    int-to-float v10, v6
 
-    invoke-static {v3}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-virtual {v5}, Landroid/view/View;->getTop()I
 
-    move-result v3
+    move-result v6
 
-    if-eqz v3, :cond_1
+    const/high16 v13, 0x3f800000    # 1.0f
 
-    invoke-virtual {v2}, Landroid/view/View;->getLeft()I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    move-result v3
+    move-result v7
 
-    add-int/lit8 v4, p3, -0x1
+    add-int/2addr v7, v6
 
-    if-ne v1, v4, :cond_0
+    int-to-float v11, v7
 
-    move v4, v0
+    iget-object v12, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
+
+    move-object/from16 v7, p1
+
+    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v4}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v6
+
+    invoke-static {v6}, Llc/N;->b(Landroid/content/Context;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_1
+
+    invoke-virtual {v5}, Landroid/view/View;->getLeft()I
+
+    move-result v6
+
+    add-int/lit8 v7, v1, -0x1
+
+    if-ne v3, v7, :cond_0
+
+    move v7, v2
 
     goto :goto_1
 
     :cond_0
-    invoke-static {v10}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    move-result v4
+    move-result v7
 
     :goto_1
-    add-int/2addr v3, v4
+    add-int/2addr v6, v7
 
-    int-to-float v5, v3
+    int-to-float v15, v6
 
-    invoke-virtual {v2}, Landroid/view/View;->getTop()I
+    invoke-virtual {v5}, Landroid/view/View;->getTop()I
 
-    move-result v3
+    move-result v6
 
-    invoke-static {v10}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    move-result v4
+    move-result v7
 
-    add-int/2addr v4, v3
+    add-int/2addr v7, v6
 
-    int-to-float v6, v4
+    int-to-float v6, v7
 
-    invoke-virtual {v2}, Landroid/view/View;->getLeft()I
+    invoke-virtual {v5}, Landroid/view/View;->getLeft()I
 
-    move-result v3
+    move-result v7
 
-    int-to-float v7, v3
+    int-to-float v7, v7
 
-    invoke-virtual {v2}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v5}, Landroid/view/View;->getBottom()I
 
-    move-result v2
+    move-result v5
 
-    int-to-float v8, v2
+    int-to-float v5, v5
 
-    iget-object v9, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
+    iget-object v8, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
 
-    move-object v4, p1
+    move-object/from16 v14, p1
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move/from16 v18, v5
+
+    move/from16 v16, v6
+
+    move/from16 v17, v7
+
+    move-object/from16 v19, v8
+
+    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_3
 
     :cond_1
-    invoke-virtual {v2}, Landroid/view/View;->getRight()I
+    invoke-virtual {v5}, Landroid/view/View;->getRight()I
 
-    move-result v3
+    move-result v6
 
-    int-to-float v5, v3
+    int-to-float v15, v6
 
-    invoke-virtual {v2}, Landroid/view/View;->getTop()I
+    invoke-virtual {v5}, Landroid/view/View;->getTop()I
 
-    move-result v3
+    move-result v6
 
-    invoke-static {v10}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    move-result v4
+    move-result v7
 
-    add-int/2addr v4, v3
+    add-int/2addr v7, v6
 
-    int-to-float v6, v4
+    int-to-float v6, v7
 
-    invoke-virtual {v2}, Landroid/view/View;->getRight()I
+    invoke-virtual {v5}, Landroid/view/View;->getRight()I
 
-    move-result v3
+    move-result v7
 
-    add-int/lit8 v4, p3, -0x1
+    add-int/lit8 v8, v1, -0x1
 
-    if-ne v1, v4, :cond_2
+    if-ne v3, v8, :cond_2
 
-    move v4, v0
+    move v8, v2
 
     goto :goto_2
 
     :cond_2
-    invoke-static {v10}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    move-result v4
+    move-result v8
 
     :goto_2
-    add-int/2addr v3, v4
+    add-int/2addr v7, v8
 
-    int-to-float v7, v3
+    int-to-float v7, v7
 
-    invoke-virtual {v2}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v5}, Landroid/view/View;->getBottom()I
 
-    move-result v2
+    move-result v5
 
-    int-to-float v8, v2
+    int-to-float v5, v5
 
-    iget-object v9, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
+    iget-object v8, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleAdapter$1;->mPaint:Landroid/graphics/Paint;
 
-    move-object v4, p1
+    move-object/from16 v14, p1
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move/from16 v18, v5
+
+    move/from16 v16, v6
+
+    move/from16 v17, v7
+
+    move-object/from16 v19, v8
+
+    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :goto_3
-    add-int/lit8 v1, v1, 0x1
+    add-int/lit8 v3, v3, 0x1
 
     goto/16 :goto_0
 

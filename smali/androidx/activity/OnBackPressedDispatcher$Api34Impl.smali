@@ -28,7 +28,7 @@
         "()V",
         "Lkotlin/Function1;",
         "Landroidx/activity/BackEventCompat;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onBackStarted",
         "onBackProgressed",
         "Lkotlin/Function0;",
@@ -36,7 +36,7 @@
         "onBackCancelled",
         "Landroid/window/OnBackInvokedCallback;",
         "createOnBackAnimationCallback",
-        "(Lzf/l;Lzf/l;Lzf/a;Lzf/a;)Landroid/window/OnBackInvokedCallback;",
+        "(LCf/l;LCf/l;LCf/a;LCf/a;)Landroid/window/OnBackInvokedCallback;",
         "activity_release"
     }
     k = 0x1
@@ -76,7 +76,7 @@
 
 
 # virtual methods
-.method public final createOnBackAnimationCallback(Lzf/l;Lzf/l;Lzf/a;Lzf/a;)Landroid/window/OnBackInvokedCallback;
+.method public final createOnBackAnimationCallback(LCf/l;LCf/l;LCf/a;LCf/a;)Landroid/window/OnBackInvokedCallback;
     .locals 0
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
@@ -84,45 +84,45 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/activity/BackEventCompat;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/activity/BackEventCompat;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)",
             "Landroid/window/OnBackInvokedCallback;"
         }
     .end annotation
 
-    const-string p0, "onBackStarted"
+    const-string/jumbo p0, "onBackStarted"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "onBackProgressed"
+    const-string/jumbo p0, "onBackProgressed"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "onBackInvoked"
+    const-string/jumbo p0, "onBackInvoked"
 
     invoke-static {p3, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "onBackCancelled"
+    const-string/jumbo p0, "onBackCancelled"
 
     invoke-static {p4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Landroidx/activity/OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1;
 
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/activity/OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1;-><init>(Lzf/l;Lzf/l;Lzf/a;Lzf/a;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/activity/OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1;-><init>(LCf/l;LCf/l;LCf/a;LCf/a;)V
 
     return-object p0
 .end method

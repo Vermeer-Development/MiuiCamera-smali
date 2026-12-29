@@ -308,7 +308,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 10
+    .locals 9
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -374,37 +374,35 @@
     .line 12
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v7
+    move-result-object v0
 
     .line 13
     invoke-virtual {p0, v6}, Landroid/view/View;->setHorizontalScrollBarEnabled(Z)V
 
     .line 14
-    new-instance v8, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;
+    new-instance v7, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;
 
-    invoke-direct {v8, p0, v7}, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;-><init>(Lcom/google/android/material/tabs/TabLayout;Landroid/content/Context;)V
+    invoke-direct {v7, p0, v0}, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;-><init>(Lcom/google/android/material/tabs/TabLayout;Landroid/content/Context;)V
 
-    iput-object v8, p0, Lcom/google/android/material/tabs/TabLayout;->slidingTabIndicator:Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;
+    iput-object v7, p0, Lcom/google/android/material/tabs/TabLayout;->slidingTabIndicator:Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;
 
     .line 15
-    new-instance v0, Landroid/widget/FrameLayout$LayoutParams;
+    new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
 
-    const/4 v1, -0x2
+    const/4 v2, -0x2
 
-    invoke-direct {v0, v1, p1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+    invoke-direct {v1, v2, p1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
-    invoke-super {p0, v8, v6, v0}, Landroid/widget/HorizontalScrollView;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+    invoke-super {p0, v7, v6, v1}, Landroid/widget/HorizontalScrollView;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
     .line 16
     sget-object v2, Lcom/google/android/material/R$styleable;->TabLayout:[I
 
-    sget v9, Lcom/google/android/material/R$styleable;->TabLayout_tabTextAppearance:I
+    sget v8, Lcom/google/android/material/R$styleable;->TabLayout_tabTextAppearance:I
 
-    filled-new-array {v9}, [I
+    filled-new-array {v8}, [I
 
     move-result-object v5
-
-    move-object v0, v7
 
     move-object v1, p2
 
@@ -427,32 +425,32 @@
     if-eqz p3, :cond_0
 
     .line 19
-    new-instance v0, Lcom/google/android/material/shape/MaterialShapeDrawable;
+    new-instance v1, Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    invoke-direct {v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;-><init>()V
+    invoke-direct {v1}, Lcom/google/android/material/shape/MaterialShapeDrawable;-><init>()V
 
     .line 20
-    invoke-virtual {v0, p3}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v1, p3}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
 
     .line 21
-    invoke-virtual {v0, v7}, Lcom/google/android/material/shape/MaterialShapeDrawable;->initializeElevationOverlay(Landroid/content/Context;)V
+    invoke-virtual {v1, v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->initializeElevationOverlay(Landroid/content/Context;)V
 
     .line 22
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->getElevation(Landroid/view/View;)F
 
     move-result p3
 
-    invoke-virtual {v0, p3}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setElevation(F)V
+    invoke-virtual {v1, p3}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setElevation(F)V
 
     .line 23
-    invoke-static {p0, v0}, Landroidx/core/view/ViewCompat;->setBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
+    invoke-static {p0, v1}, Landroidx/core/view/ViewCompat;->setBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
 
     .line 24
     :cond_0
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabIndicator:I
 
     .line 25
-    invoke-static {v7, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p3
 
@@ -479,7 +477,7 @@
     move-result p3
 
     .line 32
-    invoke-virtual {v8, p3}, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;->setSelectedIndicatorHeight(I)V
+    invoke-virtual {v7, p3}, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;->setSelectedIndicatorHeight(I)V
 
     .line 33
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabIndicatorGravity:I
@@ -506,9 +504,9 @@
     .line 39
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabIndicatorFullWidth:I
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result p3
 
@@ -531,10 +529,10 @@
     iput p3, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingStart:I
 
     .line 42
-    sget v1, Lcom/google/android/material/R$styleable;->TabLayout_tabPaddingStart:I
+    sget v2, Lcom/google/android/material/R$styleable;->TabLayout_tabPaddingStart:I
 
     .line 43
-    invoke-virtual {p2, v1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, v2, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p3
 
@@ -543,9 +541,9 @@
     .line 44
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabPaddingTop:I
 
-    iget v1, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingTop:I
+    iget v2, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingTop:I
 
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p3
 
@@ -554,9 +552,9 @@
     .line 45
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabPaddingEnd:I
 
-    iget v1, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingEnd:I
+    iget v2, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingEnd:I
 
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p3
 
@@ -565,17 +563,17 @@
     .line 46
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabPaddingBottom:I
 
-    iget v1, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingBottom:I
+    iget v2, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingBottom:I
 
     .line 47
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p3
 
     iput p3, p0, Lcom/google/android/material/tabs/TabLayout;->tabPaddingBottom:I
 
     .line 48
-    invoke-static {v7}, Lcom/google/android/material/internal/ThemeEnforcement;->isMaterial3Theme(Landroid/content/Context;)Z
+    invoke-static {v0}, Lcom/google/android/material/internal/ThemeEnforcement;->isMaterial3Theme(Landroid/content/Context;)Z
 
     move-result p3
 
@@ -599,59 +597,59 @@
     sget p3, Lcom/google/android/material/R$style;->TextAppearance_Design_Tab:I
 
     .line 52
-    invoke-virtual {p2, v9, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {p2, v8, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p3
 
     iput p3, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextAppearance:I
 
     .line 53
-    sget-object v1, Landroidx/appcompat/R$styleable;->TextAppearance:[I
+    sget-object v2, Landroidx/appcompat/R$styleable;->TextAppearance:[I
 
     .line 54
-    invoke-virtual {v7, p3, v1}, Landroid/content/Context;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
+    invoke-virtual {v0, p3, v2}, Landroid/content/Context;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
 
-    move-result-object v2
+    move-result-object v3
 
     .line 55
     :try_start_0
-    sget v3, Landroidx/appcompat/R$styleable;->TextAppearance_android_textSize:I
+    sget v4, Landroidx/appcompat/R$styleable;->TextAppearance_android_textSize:I
 
     .line 56
-    invoke-virtual {v2, v3, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, v4, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v4
+    move-result v5
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    iput v4, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextSize:F
+    iput v5, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextSize:F
 
     .line 57
-    sget v4, Landroidx/appcompat/R$styleable;->TextAppearance_android_textColor:I
+    sget v5, Landroidx/appcompat/R$styleable;->TextAppearance_android_textColor:I
 
     .line 58
-    invoke-static {v7, v2, v4}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, v3, v5}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v5
+    move-result-object v7
 
-    iput-object v5, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
+    iput-object v7, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     .line 59
-    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v3}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 60
-    sget v2, Lcom/google/android/material/R$styleable;->TabLayout_tabSelectedTextAppearance:I
+    sget v3, Lcom/google/android/material/R$styleable;->TabLayout_tabSelectedTextAppearance:I
 
-    invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p2, v3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v5
+    move-result v7
 
-    if-eqz v5, :cond_2
+    if-eqz v7, :cond_2
 
     .line 61
-    invoke-virtual {p2, v2, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {p2, v3, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p3
 
@@ -664,69 +662,71 @@
     if-eq p3, p1, :cond_4
 
     .line 63
-    invoke-virtual {v7, p3, v1}, Landroid/content/Context;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
+    invoke-virtual {v0, p3, v2}, Landroid/content/Context;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
 
     move-result-object p3
 
     .line 64
     :try_start_1
-    iget v1, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextSize:F
+    iget v2, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextSize:F
 
-    float-to-int v1, v1
+    float-to-int v2, v2
 
     .line 65
-    invoke-virtual {p3, v3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    iput v1, p0, Lcom/google/android/material/tabs/TabLayout;->selectedTabTextSize:F
-
-    .line 66
-    invoke-static {v7, p3, v4}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_3
-
-    .line 67
-    iget-object v2, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
-
-    .line 68
-    invoke-virtual {v2}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+    invoke-virtual {p3, v4, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v2
 
-    const v3, 0x10100a1
+    int-to-float v2, v2
 
-    filled-new-array {v3}, [I
+    iput v2, p0, Lcom/google/android/material/tabs/TabLayout;->selectedTabTextSize:F
 
-    move-result-object v3
+    .line 66
+    invoke-static {v0, p3, v5}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_3
+
+    .line 67
+    iget-object v3, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
+
+    .line 68
+    invoke-virtual {v3}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    move-result v3
+
+    const v4, 0x10100a1
+
+    filled-new-array {v4}, [I
+
+    move-result-object v4
 
     .line 69
-    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+    invoke-virtual {v2}, Landroid/content/res/ColorStateList;->getDefaultColor()I
 
-    move-result v4
+    move-result v5
 
     .line 70
-    invoke-virtual {v1, v3, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v2, v4, v5}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
-    move-result v1
+    move-result v2
 
     .line 71
-    invoke-static {v2, v1}, Lcom/google/android/material/tabs/TabLayout;->createColorStateList(II)Landroid/content/res/ColorStateList;
+    invoke-static {v3, v2}, Lcom/google/android/material/tabs/TabLayout;->createColorStateList(II)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object v2
 
-    iput-object v1, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
+    iput-object v2, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_1
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
@@ -750,12 +750,12 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_5
+    if-eqz v2, :cond_5
 
     .line 75
-    invoke-static {v7, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object p3
 
@@ -767,9 +767,9 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_6
+    if-eqz v2, :cond_6
 
     .line 77
     invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getColor(II)I
@@ -777,13 +777,13 @@
     move-result p3
 
     .line 78
-    iget-object v1, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
+    iget-object v2, p0, Lcom/google/android/material/tabs/TabLayout;->tabTextColors:Landroid/content/res/ColorStateList;
 
-    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+    invoke-virtual {v2}, Landroid/content/res/ColorStateList;->getDefaultColor()I
 
-    move-result v1
+    move-result v2
 
-    invoke-static {v1, p3}, Lcom/google/android/material/tabs/TabLayout;->createColorStateList(II)Landroid/content/res/ColorStateList;
+    invoke-static {v2, p3}, Lcom/google/android/material/tabs/TabLayout;->createColorStateList(II)Landroid/content/res/ColorStateList;
 
     move-result-object p3
 
@@ -794,7 +794,7 @@
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabIconTint:I
 
     .line 80
-    invoke-static {v7, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object p3
 
@@ -808,9 +808,9 @@
 
     move-result p3
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    invoke-static {p3, v1}, Lcom/google/android/material/internal/ViewUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p3, v2}, Lcom/google/android/material/internal/ViewUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
 
     move-result-object p3
 
@@ -820,7 +820,7 @@
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabRippleColor:I
 
     .line 84
-    invoke-static {v7, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object p3
 
@@ -829,10 +829,10 @@
     .line 85
     sget p3, Lcom/google/android/material/R$styleable;->TabLayout_tabIndicatorAnimationDuration:I
 
-    const/16 v1, 0x12c
+    const/16 v2, 0x12c
 
     .line 86
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p3
 
@@ -841,10 +841,10 @@
     .line 87
     sget p3, Lcom/google/android/material/R$attr;->motionEasingEmphasizedInterpolator:I
 
-    sget-object v1, Lcom/google/android/material/animation/AnimationUtils;->FAST_OUT_SLOW_IN_INTERPOLATOR:Landroid/animation/TimeInterpolator;
+    sget-object v2, Lcom/google/android/material/animation/AnimationUtils;->FAST_OUT_SLOW_IN_INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
     .line 88
-    invoke-static {v7, p3, v1}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v0, p3, v2}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     move-result-object p3
 
@@ -891,7 +891,7 @@
     .line 95
     sget p1, Lcom/google/android/material/R$styleable;->TabLayout_tabMode:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p1, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p1
 
@@ -958,10 +958,12 @@
     return-void
 
     :catchall_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 104
-    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v3}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 105
     throw p0
@@ -1212,14 +1214,14 @@
 
     if-eq p1, v0, :cond_2
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/tabs/TabLayout;->slidingTabIndicator:Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;
 
     invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string p1, "TabLayout"
@@ -1235,7 +1237,6 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1417,12 +1418,11 @@
 
     add-int/2addr v0, p1
 
-    goto :goto_2
+    return v0
 
     :cond_5
     sub-int/2addr v0, p1
 
-    :goto_2
     return v0
 .end method
 
@@ -1607,7 +1607,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-object v0
 
     :cond_2
     invoke-static {p1}, Lcom/google/android/material/tabs/TabLayout$Tab;->access$300(Lcom/google/android/material/tabs/TabLayout$Tab;)Ljava/lang/CharSequence;
@@ -1616,7 +1616,6 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_1
     return-object v0
 .end method
 
@@ -1814,7 +1813,7 @@
 
     const/16 p0, 0x48
 
-    goto :goto_1
+    return p0
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -1824,7 +1823,6 @@
     :cond_1
     const/16 p0, 0x30
 
-    :goto_1
     return p0
 .end method
 
@@ -1853,13 +1851,12 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_2
     :goto_0
     iget p0, p0, Lcom/google/android/material/tabs/TabLayout;->scrollableTabMinWidth:I
 
-    :goto_1
     return p0
 .end method
 
@@ -1921,13 +1918,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2273,7 +2269,7 @@
 
     iput p0, p1, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, -0x2
@@ -2284,7 +2280,6 @@
 
     iput p0, p1, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    :goto_0
     return-void
 .end method
 
@@ -2524,12 +2519,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -2557,13 +2551,12 @@
 
     check-cast p0, Lcom/google/android/material/tabs/TabLayout$Tab;
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -2860,12 +2853,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2989,7 +2981,7 @@
 
     move-result p1
 
-    if-ne p1, v5, :cond_7
+    if-ne p1, v5, :cond_8
 
     invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -2997,13 +2989,13 @@
 
     iget v0, p0, Lcom/google/android/material/tabs/TabLayout;->mode:I
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_7
 
     if-eq v0, v5, :cond_5
 
     const/4 v1, 0x2
 
-    if-eq v0, v1, :cond_6
+    if-eq v0, v1, :cond_7
 
     goto :goto_3
 
@@ -3016,11 +3008,14 @@
 
     move-result v1
 
-    if-eq v0, v1, :cond_7
+    if-eq v0, v1, :cond_6
 
     goto :goto_2
 
     :cond_6
+    return-void
+
+    :cond_7
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v0
@@ -3029,7 +3024,7 @@
 
     move-result v1
 
-    if-ge v0, v1, :cond_7
+    if-ge v0, v1, :cond_8
 
     :goto_2
     invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
@@ -3062,7 +3057,7 @@
 
     invoke-virtual {p1, p0, p2}, Landroid/view/View;->measure(II)V
 
-    :cond_7
+    :cond_8
     :goto_3
     return-void
 .end method
@@ -3461,7 +3456,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/material/tabs/TabLayout;->animateToTab(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_0
     const/4 v1, -0x1
@@ -3533,7 +3528,6 @@
     invoke-direct {p0, p1}, Lcom/google/android/material/tabs/TabLayout;->dispatchTabSelected(Lcom/google/android/material/tabs/TabLayout$Tab;)V
 
     :cond_6
-    :goto_2
     return-void
 .end method
 
@@ -3945,7 +3939,7 @@
     .line 8
     invoke-virtual {p0, p1}, Lcom/google/android/material/tabs/TabLayout;->setSelectedTabIndicator(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -3953,7 +3947,6 @@
     .line 9
     invoke-virtual {p0, p1}, Lcom/google/android/material/tabs/TabLayout;->setSelectedTabIndicator(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4137,14 +4130,14 @@
 
     iput-object p1, p0, Lcom/google/android/material/tabs/TabLayout;->tabIndicatorInterpolator:Lcom/google/android/material/tabs/TabIndicatorInterpolator;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
     const-string v0, " is not a valid TabIndicatorAnimationMode"
 
-    invoke-static {p1, v0}, LA/T;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LM4/w;->g(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -4159,7 +4152,7 @@
 
     iput-object p1, p0, Lcom/google/android/material/tabs/TabLayout;->tabIndicatorInterpolator:Lcom/google/android/material/tabs/TabIndicatorInterpolator;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     new-instance p1, Lcom/google/android/material/tabs/TabIndicatorInterpolator;
@@ -4168,7 +4161,6 @@
 
     iput-object p1, p0, Lcom/google/android/material/tabs/TabLayout;->tabIndicatorInterpolator:Lcom/google/android/material/tabs/TabIndicatorInterpolator;
 
-    :goto_0
     return-void
 .end method
 
@@ -4433,12 +4425,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

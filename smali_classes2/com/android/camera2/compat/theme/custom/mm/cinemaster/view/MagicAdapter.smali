@@ -207,15 +207,15 @@
 .method private static trackMiShotStopRecord(I)V
     .locals 3
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "M_cinemaster_"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -223,29 +223,29 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
-    new-instance v1, LR4/a;
+    new-instance v1, LT4/a;
 
-    invoke-direct {v1, p0}, LR4/a;-><init>(I)V
+    invoke-direct {v1, p0}, LT4/a;-><init>(I)V
 
-    invoke-virtual {v0, v1}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
@@ -398,7 +398,7 @@
         value = {
             "()",
             "Ljava/util/Set<",
-            "LI0/c;",
+            "LK0/c;",
             ">;"
         }
     .end annotation
@@ -455,13 +455,13 @@
 
     if-eqz v3, :cond_0
 
-    new-instance v4, LI0/c;
+    new-instance v4, LK0/c;
 
     invoke-virtual {v3}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->getLabel()Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-direct {v4, v2, v3}, LI0/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v4, v2, v3}, LK0/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v0, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
@@ -513,13 +513,12 @@
 
     if-eqz v2, :cond_0
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v1
+    return-object p0
 .end method
 
 .method public getLabelMap()Ljava/util/Map;
@@ -874,13 +873,13 @@
 
     check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;
 
-    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->getPlayer()LJ9/b;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->getPlayer()LK9/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, LJ9/b;->e()V
+    invoke-virtual {v0}, LK9/b;->e()V
 
     goto :goto_0
 
@@ -905,11 +904,11 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    const-string/jumbo v0, "startOrStopRecording: mode = "
+    const-string v0, "startOrStopRecording: mode = "
 
     const-string v1, ", ip = "
 
-    invoke-static {p1, v0, v1, p2}, LA/Q;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1, p2}, LC/L;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -927,7 +926,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string/jumbo p0, "startOrStopRecording: waiting"
+    const-string p0, "startOrStopRecording: waiting"
 
     new-array p1, v1, [Ljava/lang/Object;
 
@@ -950,13 +949,13 @@
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->startRecordingAll()V
 
-    new-instance p1, LUb/h;
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p2, LUb/f;
+    new-instance p2, LWb/f;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -964,23 +963,23 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p2, p1, LUb/h;->b:LUb/f;
+    iput-object p2, p1, LWb/h;->b:LWb/f;
 
-    new-instance p2, LZb/b;
+    new-instance p2, Lbc/b;
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->getDeviceList()Ljava/util/Set;
 
@@ -990,13 +989,13 @@
 
     move-result p0
 
-    invoke-direct {p2, p0, v1}, LZb/b;-><init>(II)V
+    invoke-direct {p2, p0, v1}, Lbc/b;-><init>(II)V
 
-    invoke-virtual {p1, p2}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {p1, p2}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, LUb/h;->d()V
+    invoke-virtual {p1}, LWb/h;->d()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->stopRecordingAll()V
@@ -1011,7 +1010,7 @@
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->trackMiShotStopRecord(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     if-eqz p2, :cond_6
@@ -1035,7 +1034,7 @@
 
     if-nez p1, :cond_4
 
-    return-void
+    goto :goto_0
 
     :cond_4
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->isRecoding()Z
@@ -1048,18 +1047,18 @@
 
     invoke-static {v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->trackMiShotStopRecord(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     invoke-virtual {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->startRecording(Ljava/lang/String;)V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -1067,29 +1066,29 @@
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance p2, Ljava/util/LinkedHashMap;
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance p2, Ljava/util/LinkedHashMap;
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
-    new-instance p1, LZb/b;
+    new-instance p1, Lbc/b;
 
-    invoke-direct {p1, v2, v1}, LZb/b;-><init>(II)V
+    invoke-direct {p1, v2, v1}, Lbc/b;-><init>(II)V
 
-    invoke-virtual {p0, p1}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {p0, p1}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     :cond_6
     :goto_0

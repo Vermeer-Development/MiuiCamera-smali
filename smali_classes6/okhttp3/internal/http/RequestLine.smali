@@ -75,12 +75,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -157,7 +156,7 @@
 .method public final requestPath(Lokhttp3/HttpUrl;)Ljava/lang/String;
     .locals 1
 
-    const-string/jumbo p0, "url"
+    const-string p0, "url"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

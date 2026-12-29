@@ -71,12 +71,10 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    move v0, v2
-
-    goto :goto_0
+    return v2
 
     :cond_2
     invoke-virtual {p1}, Lcom/google/android/datatransport/cct/internal/ExternalPRequestContext;->getOriginAssociatedProductId()Ljava/lang/Integer;
@@ -85,10 +83,9 @@
 
     invoke-virtual {p0, p1}, Ljava/lang/Integer;->equals(Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p0
 
-    :goto_0
-    return v0
+    return p0
 
     :cond_3
     return v2

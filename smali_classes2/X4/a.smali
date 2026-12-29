@@ -4,24 +4,56 @@
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final a:I
 
-.field public final b:Ljava/lang/String;
+.field public final b:Z
 
 .field public final c:I
 
+.field public final d:Ljava/lang/String;
+
+.field public final e:J
+
+.field public final f:Ljava/lang/String;
+
+.field public final g:Ljava/lang/String;
+
+.field public final h:I
+
+.field public final i:Z
+
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;I)V
-    .locals 0
+.method public constructor <init>(IZILjava/lang/String;JLjava/lang/String;Ljava/lang/String;IZ)V
+    .locals 1
+
+    const-string v0, "musicName"
+
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "filterValue"
+
+    invoke-static {p8, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LX4/a;->a:Ljava/lang/String;
+    iput p1, p0, LX4/a;->a:I
 
-    iput-object p2, p0, LX4/a;->b:Ljava/lang/String;
+    iput-boolean p2, p0, LX4/a;->b:Z
 
     iput p3, p0, LX4/a;->c:I
+
+    iput-object p4, p0, LX4/a;->d:Ljava/lang/String;
+
+    iput-wide p5, p0, LX4/a;->e:J
+
+    iput-object p7, p0, LX4/a;->f:Ljava/lang/String;
+
+    iput-object p8, p0, LX4/a;->g:Ljava/lang/String;
+
+    iput p9, p0, LX4/a;->h:I
+
+    iput-boolean p10, p0, LX4/a;->i:Z
 
     return-void
 .end method
@@ -29,7 +61,7 @@
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+    .locals 7
 
     const/4 v0, 0x1
 
@@ -49,122 +81,248 @@
     :cond_1
     check-cast p1, LX4/a;
 
-    iget-object v1, p1, LX4/a;->a:Ljava/lang/String;
+    iget v1, p1, LX4/a;->a:I
 
-    iget-object v3, p0, LX4/a;->a:Ljava/lang/String;
+    iget v3, p0, LX4/a;->a:I
 
-    invoke-static {v3, v1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
+    if-eq v3, v1, :cond_2
 
     return v2
 
     :cond_2
-    iget-object v1, p0, LX4/a;->b:Ljava/lang/String;
+    iget-boolean v1, p0, LX4/a;->b:Z
 
-    iget-object v3, p1, LX4/a;->b:Ljava/lang/String;
+    iget-boolean v3, p1, LX4/a;->b:Z
+
+    if-eq v1, v3, :cond_3
+
+    return v2
+
+    :cond_3
+    iget v1, p0, LX4/a;->c:I
+
+    iget v3, p1, LX4/a;->c:I
+
+    if-eq v1, v3, :cond_4
+
+    return v2
+
+    :cond_4
+    iget-object v1, p0, LX4/a;->d:Ljava/lang/String;
+
+    iget-object v3, p1, LX4/a;->d:Ljava/lang/String;
 
     invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_5
 
     return v2
 
-    :cond_3
-    iget p0, p0, LX4/a;->c:I
+    :cond_5
+    iget-wide v3, p0, LX4/a;->e:J
 
-    iget p1, p1, LX4/a;->c:I
+    iget-wide v5, p1, LX4/a;->e:J
 
-    if-eq p0, p1, :cond_4
+    cmp-long v1, v3, v5
+
+    if-eqz v1, :cond_6
 
     return v2
 
-    :cond_4
+    :cond_6
+    iget-object v1, p0, LX4/a;->f:Ljava/lang/String;
+
+    iget-object v3, p1, LX4/a;->f:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_7
+
+    return v2
+
+    :cond_7
+    iget-object v1, p0, LX4/a;->g:Ljava/lang/String;
+
+    iget-object v3, p1, LX4/a;->g:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    return v2
+
+    :cond_8
+    iget v1, p0, LX4/a;->h:I
+
+    iget v3, p1, LX4/a;->h:I
+
+    if-eq v1, v3, :cond_9
+
+    return v2
+
+    :cond_9
+    iget-boolean p0, p0, LX4/a;->i:Z
+
+    iget-boolean p1, p1, LX4/a;->i:Z
+
+    if-eq p0, p1, :cond_a
+
+    return v2
+
+    :cond_a
     return v0
 .end method
 
 .method public final hashCode()I
-    .locals 3
+    .locals 4
 
-    const/4 v0, 0x0
+    iget v0, p0, LX4/a;->a:I
 
-    iget-object v1, p0, LX4/a;->a:Ljava/lang/String;
-
-    if-nez v1, :cond_0
-
-    move v1, v0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
-
-    move-result v1
-
-    :goto_0
-    mul-int/lit8 v1, v1, 0x1f
-
-    iget-object v2, p0, LX4/a;->b:Ljava/lang/String;
-
-    if-nez v2, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     move-result v0
 
-    :goto_1
-    add-int/2addr v1, v0
+    const/16 v1, 0x1f
 
-    mul-int/lit8 v1, v1, 0x1f
+    mul-int/2addr v0, v1
 
-    iget p0, p0, LX4/a;->c:I
+    iget-boolean v2, p0, LX4/a;->b:Z
 
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-static {v0, v1, v2}, LAc/d0;->e(IIZ)I
+
+    move-result v0
+
+    iget v2, p0, LX4/a;->c:I
+
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
+
+    move-result v0
+
+    iget-object v2, p0, LX4/a;->d:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-wide v2, p0, LX4/a;->e:J
+
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
+
+    move-result v0
+
+    iget-object v2, p0, LX4/a;->f:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v2, p0, LX4/a;->g:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget v2, p0, LX4/a;->h:I
+
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
+
+    move-result v0
+
+    iget-boolean p0, p0, LX4/a;->i:Z
+
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
 
     move-result p0
 
-    add-int/2addr p0, v1
+    add-int/2addr p0, v0
 
     return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 3
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "MMovieTrackBean(focusType="
+    const-string v1, "KeyMiLiveVideoSegmentBean(quality="
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, LX4/a;->a:Ljava/lang/String;
+    iget v1, p0, LX4/a;->a:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", isFrontCamera="
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, ", algoStatus="
+    iget-boolean v1, p0, LX4/a;->b:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", count="
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LX4/a;->b:Ljava/lang/String;
+    iget v1, p0, LX4/a;->c:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", musicName="
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, ", mode="
+    iget-object v1, p0, LX4/a;->d:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget p0, p0, LX4/a;->c:I
+    const-string v1, ", totalDuration="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LX4/a;->e:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ", filterName="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LX4/a;->f:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", filterValue="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LX4/a;->g:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", speedId="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, LX4/a;->h:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", isFaceBeautyOn="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean p0, p0, LX4/a;->i:Z
 
     const-string v1, ")"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LM4/w;->i(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

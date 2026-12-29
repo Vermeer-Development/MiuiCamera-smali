@@ -40,13 +40,13 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/k;->d:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackInformation;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ui/k;->b:Lcom/google/android/exoplayer2/Player;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ui/k;->a:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;
 
-    iget-object v2, p0, Lcom/google/android/exoplayer2/ui/k;->a:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ui/k;->b:Lcom/google/android/exoplayer2/Player;
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/k;->c:Lcom/google/android/exoplayer2/source/TrackGroup;
 
-    invoke-static {v2, v1, p0, v0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;->e(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;Lcom/google/android/exoplayer2/Player;Lcom/google/android/exoplayer2/source/TrackGroup;Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackInformation;Landroid/view/View;)V
+    invoke-static {v1, v2, p0, v0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;->e(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;Lcom/google/android/exoplayer2/Player;Lcom/google/android/exoplayer2/source/TrackGroup;Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackInformation;Landroid/view/View;)V
 
     return-void
 .end method

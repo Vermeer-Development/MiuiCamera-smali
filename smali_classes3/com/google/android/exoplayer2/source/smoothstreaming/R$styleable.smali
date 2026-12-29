@@ -108,9 +108,9 @@
 .method public static constructor <clinit>()V
     .locals 5
 
-    const v0, 0x7f0406b4
+    const v0, 0x7f0406b6
 
-    const v1, 0x7f04072d
+    const v1, 0x7f04072f
 
     filled-new-array {v0, v1}, [I
 
@@ -120,7 +120,7 @@
 
     const v0, 0x7f040098
 
-    const v1, 0x7f04045f
+    const v1, 0x7f040461
 
     const v2, 0x10101a5
 
@@ -172,13 +172,13 @@
 
     :array_0
     .array-data 4
-        0x7f040395
-        0x7f040396
         0x7f040397
         0x7f040398
         0x7f040399
         0x7f04039a
         0x7f04039b
+        0x7f04039c
+        0x7f04039d
     .end array-data
 
     :array_1
@@ -188,11 +188,11 @@
         0x101053f
         0x101056f
         0x1010570
-        0x7f040393
-        0x7f04039c
-        0x7f04039d
+        0x7f040395
         0x7f04039e
-        0x7f040934
+        0x7f04039f
+        0x7f0403a0
+        0x7f040936
     .end array-data
 
     :array_2

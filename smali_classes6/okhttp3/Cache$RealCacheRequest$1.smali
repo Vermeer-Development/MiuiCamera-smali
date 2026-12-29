@@ -20,7 +20,7 @@
     d2 = {
         "okhttp3/Cache$RealCacheRequest$1",
         "Lokio/ForwardingSink;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "okhttp"

@@ -204,18 +204,24 @@
 
     invoke-virtual {p0}, Lcom/bumptech/glide/util/LruCache;->clearMemory()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 v0, 0x14
 
-    if-ge p1, v0, :cond_1
+    if-ge p1, v0, :cond_2
 
     const/16 v0, 0xf
 
-    if-ne p1, v0, :cond_2
+    if-ne p1, v0, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
     invoke-virtual {p0}, Lcom/bumptech/glide/util/LruCache;->getMaxSize()J
 
     move-result-wide v0
@@ -226,7 +232,5 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/bumptech/glide/util/LruCache;->trimToSize(J)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method

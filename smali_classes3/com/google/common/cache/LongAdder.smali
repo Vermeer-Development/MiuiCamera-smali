@@ -93,7 +93,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_2
+    if-nez v1, :cond_1
 
     :cond_0
     sget-object v1, Lcom/google/common/cache/Striped64;->threadHashCode:Ljava/lang/ThreadLocal;
@@ -106,13 +106,13 @@
 
     const/4 v2, 0x1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_2
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     array-length v3, v0
 
-    if-lt v3, v2, :cond_1
+    if-lt v3, v2, :cond_2
 
     sub-int/2addr v3, v2
 
@@ -124,7 +124,7 @@
 
     aget-object v0, v0, v3
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     iget-wide v2, v0, Lcom/google/common/cache/Striped64$Cell;->value:J
 
@@ -134,12 +134,17 @@
 
     move-result v2
 
-    if-nez v2, :cond_2
+    if-nez v2, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    invoke-virtual {p0, p1, p2, v1, v2}, Lcom/google/common/cache/Striped64;->retryUpdate(J[IZ)V
+    return-void
 
     :cond_2
+    :goto_0
+    invoke-virtual {p0, p1, p2, v1, v2}, Lcom/google/common/cache/Striped64;->retryUpdate(J[IZ)V
+
     return-void
 .end method
 

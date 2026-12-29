@@ -12,13 +12,13 @@
         "Landroidx/work/impl/constraints/WorkConstraintsTracker;",
         "Landroidx/work/impl/model/WorkSpec;",
         "spec",
-        "LSg/B;",
+        "LVg/B;",
         "dispatcher",
         "Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;",
         "listener",
-        "LSg/n0;",
+        "LVg/l0;",
         "listen",
-        "(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LSg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LSg/n0;",
+        "(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LVg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LVg/l0;",
         "Landroid/content/Context;",
         "context",
         "Landroidx/work/impl/constraints/NetworkRequestConstraintController;",
@@ -32,7 +32,7 @@
         "J",
         "Lkotlin/Function1;",
         "Landroidx/work/impl/constraints/ConstraintsState;",
-        "Lkf/A;",
+        "Lnf/x;",
         "OnConstraintState",
         "work-runtime_release"
     }
@@ -95,7 +95,7 @@
 
     check-cast v2, Landroid/net/ConnectivityManager;
 
-    new-instance p0, Landroidx/work/impl/constraints/NetworkRequestConstraintController;
+    new-instance v1, Landroidx/work/impl/constraints/NetworkRequestConstraintController;
 
     const/4 v5, 0x2
 
@@ -103,11 +103,9 @@
 
     const-wide/16 v3, 0x0
 
-    move-object v1, p0
-
     invoke-direct/range {v1 .. v6}, Landroidx/work/impl/constraints/NetworkRequestConstraintController;-><init>(Landroid/net/ConnectivityManager;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public static final synthetic access$getTAG$p()Ljava/lang/String;
@@ -118,7 +116,7 @@
     return-object v0
 .end method
 
-.method public static final listen(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LSg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LSg/n0;
+.method public static final listen(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LVg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LVg/l0;
     .locals 2
 
     const-string v0, "<this>"
@@ -137,7 +135,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p2}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p2}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object p2
 
@@ -145,11 +143,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, p3, v1}, Landroidx/work/impl/constraints/WorkConstraintsTrackerKt$listen$1;-><init>(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;Lof/e;)V
+    invoke-direct {v0, p0, p1, p3, v1}, Landroidx/work/impl/constraints/WorkConstraintsTrackerKt$listen$1;-><init>(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {p2, v1, v1, v0, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p2, v1, v1, v0, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object p0
 

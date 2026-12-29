@@ -17,7 +17,7 @@
         "cursor",
         "",
         "key",
-        "Lkf/A;",
+        "Lnf/x;",
         "toggleMask",
         "(Lokio/Buffer$UnsafeCursor;[B)V",
         "",
@@ -206,16 +206,16 @@
 
     const-string v0, " is reserved and may not be used."
 
-    invoke-static {p0, p1, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :cond_2
     const/4 p0, 0x0
 
-    goto :goto_2
+    return-object p0
 
     :cond_3
     :goto_1
@@ -229,7 +229,6 @@
 
     move-result-object p0
 
-    :goto_2
     return-object p0
 .end method
 

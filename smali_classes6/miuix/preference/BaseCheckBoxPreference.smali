@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/r;
-.implements LJi/g;
-.implements LJi/s;
+.implements LNi/r;
+.implements LNi/g;
+.implements LNi/s;
 
 
 # instance fields
@@ -36,7 +36,7 @@
     invoke-direct {p0, p1, p2}, Landroidx/preference/CheckBoxPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 4
-    invoke-virtual {p0, p2}, Lmiuix/preference/BaseCheckBoxPreference;->h(Landroid/util/AttributeSet;)V
+    invoke-virtual {p0, p2}, Lmiuix/preference/BaseCheckBoxPreference;->g(Landroid/util/AttributeSet;)V
 
     return-void
 .end method
@@ -56,7 +56,7 @@
     invoke-direct {p0, p1, p2, p3, p4}, Landroidx/preference/CheckBoxPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 2
-    invoke-virtual {p0, p2}, Lmiuix/preference/BaseCheckBoxPreference;->h(Landroid/util/AttributeSet;)V
+    invoke-virtual {p0, p2}, Lmiuix/preference/BaseCheckBoxPreference;->g(Landroid/util/AttributeSet;)V
 
     return-void
 .end method
@@ -95,18 +95,18 @@
     return p0
 .end method
 
-.method public final h(Landroid/util/AttributeSet;)V
+.method public final g(Landroid/util/AttributeSet;)V
     .locals 5
 
     invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    sget v1, LJi/t;->preferenceCardStyleEnable:I
+    sget v1, LNi/t;->preferenceCardStyleEnable:I
 
     const/4 v2, 0x1
 
-    invoke-static {v1, v0, v2}, Lni/d;->i(ILandroid/content/Context;I)I
+    invoke-static {v1, v0, v2}, Lri/d;->i(ILandroid/content/Context;I)I
 
     move-result v0
 
@@ -116,7 +116,7 @@
 
     if-eq v0, v1, :cond_1
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v1
 
@@ -142,13 +142,13 @@
 
     move-result-object v1
 
-    sget-object v4, LJi/B;->BasePreference:[I
+    sget-object v4, LNi/B;->BasePreference:[I
 
     invoke-virtual {v1, p1, v4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget v1, LJi/B;->BasePreference_clickable:I
+    sget v1, LNi/B;->BasePreference_clickable:I
 
     invoke-virtual {p1, v1, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -156,7 +156,7 @@
 
     iput-boolean v1, p0, Lmiuix/preference/BaseCheckBoxPreference;->a:Z
 
-    sget v1, LJi/B;->BasePreference_touchAnimationEnable:I
+    sget v1, LNi/B;->BasePreference_touchAnimationEnable:I
 
     invoke-virtual {p1, v1, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -164,7 +164,7 @@
 
     iput-boolean v1, p0, Lmiuix/preference/BaseCheckBoxPreference;->b:Z
 
-    sget v1, LJi/B;->BasePreference_cardEnable:I
+    sget v1, LNi/B;->BasePreference_cardEnable:I
 
     invoke-virtual {p1, v1, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -172,7 +172,7 @@
 
     iput-boolean v0, p0, Lmiuix/preference/BaseCheckBoxPreference;->c:Z
 
-    sget v0, LJi/B;->BasePreference_accessibilityEnable:I
+    sget v0, LNi/B;->BasePreference_accessibilityEnable:I
 
     invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -180,7 +180,7 @@
 
     iput-boolean v0, p0, Lmiuix/preference/BaseCheckBoxPreference;->d:Z
 
-    sget v0, LJi/B;->BasePreference_groupItemType:I
+    sget v0, LNi/B;->BasePreference_groupItemType:I
 
     invoke-virtual {p1, v0, v3}, Landroid/content/res/TypedArray;->getInteger(II)I
 
@@ -190,7 +190,7 @@
 
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     iput-boolean v2, p0, Lmiuix/preference/BaseCheckBoxPreference;->a:Z
@@ -203,7 +203,6 @@
 
     iput v3, p0, Lmiuix/preference/BaseCheckBoxPreference;->e:I
 
-    :goto_2
     return-void
 .end method
 

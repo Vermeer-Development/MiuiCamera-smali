@@ -42,11 +42,10 @@
 
     invoke-static {p0}, Lcom/xiaomi/milab/videosdk/utils/UiThreadExecutor;->access$000(Lcom/xiaomi/milab/videosdk/utils/UiThreadExecutor$Token;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/os/Handler;->handleMessage(Landroid/os/Message;)V
 
-    :goto_0
     return-void
 .end method

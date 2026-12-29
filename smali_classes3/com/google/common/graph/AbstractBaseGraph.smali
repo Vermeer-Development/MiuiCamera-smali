@@ -241,7 +241,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -284,12 +286,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -315,14 +316,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/google/common/graph/AbstractBaseGraph;->degree(Ljava/lang/Object;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -389,26 +389,19 @@
 
     move-result p1
 
-    if-nez p1, :cond_1
-
     invoke-interface {p0}, Lcom/google/common/graph/BaseGraph;->isDirected()Z
 
     move-result p0
 
-    if-nez p0, :cond_0
+    if-ne p1, p0, :cond_0
 
-    goto :goto_0
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
-
-    :goto_1
     return p0
 .end method
 
@@ -434,14 +427,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/google/common/graph/AbstractBaseGraph;->degree(Ljava/lang/Object;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -461,7 +453,7 @@
 
     move-result p0
 
-    const-string p1, "Mismatch: unordered endpoints cannot be used with directed graphs"
+    const-string p1, "Mismatch: endpoints\' ordering is not compatible with directionality of the graph"
 
     invoke-static {p0, p1}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/Object;)V
 

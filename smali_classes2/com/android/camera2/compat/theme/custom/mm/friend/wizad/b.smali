@@ -3,40 +3,32 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/String;
-
-.field public final synthetic b:Ljava/lang/String;
+.field public final synthetic a:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+.method public synthetic constructor <init>(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;->a:Ljava/lang/String;
-
-    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;->b:Ljava/lang/String;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;->a:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 1
+.method public final run()V
+    .locals 0
 
-    check-cast p1, LV3/U;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;->a:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;->a:Ljava/lang/String;
-
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;->b:Ljava/lang/String;
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$2;->a(Ljava/lang/String;Ljava/lang/String;LV3/U;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;->a(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;)V
 
     return-void
 .end method

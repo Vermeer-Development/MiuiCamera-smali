@@ -1,13 +1,12 @@
-.class public final Lja/a;
-.super Lia/b;
+.class public interface abstract Lja/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # annotations
-.annotation system Ldalvik/annotation/Signature;
+.annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        "Lia/b<",
-        "Ljava/lang/String;",
-        ">;"
+        Lja/a$a;,
+        Lja/a$b;
     }
 .end annotation

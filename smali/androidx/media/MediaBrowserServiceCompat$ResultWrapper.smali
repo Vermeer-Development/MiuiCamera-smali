@@ -140,7 +140,7 @@
 
     invoke-virtual {v0, p0}, Landroid/service/media/MediaBrowserService$Result;->sendResult(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p1, Landroid/os/Parcel;
@@ -165,7 +165,7 @@
 
     invoke-virtual {p1}, Landroid/os/Parcel;->recycle()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/media/MediaBrowserServiceCompat$ResultWrapper;->mResultFwk:Landroid/service/media/MediaBrowserService$Result;
@@ -174,6 +174,5 @@
 
     invoke-virtual {p0, p1}, Landroid/service/media/MediaBrowserService$Result;->sendResult(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

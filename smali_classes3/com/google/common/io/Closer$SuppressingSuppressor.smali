@@ -37,8 +37,6 @@
 
 .method public static tryCreate()Lcom/google/common/io/Closer$SuppressingSuppressor;
     .locals 3
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     const-class v0, Ljava/lang/Throwable;
 
@@ -74,7 +72,7 @@
 
     if-ne p2, p3, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -88,7 +86,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     sget-object p0, Lcom/google/common/io/Closer$LoggingSuppressor;->INSTANCE:Lcom/google/common/io/Closer$LoggingSuppressor;

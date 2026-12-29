@@ -58,209 +58,183 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 22
+    .locals 21
 
     new-instance v0, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
+
+    const-string v2, "none"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
+
     new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v1, v2
+    const-string v3, "words"
 
-    const-string v3, "none"
-
-    const/4 v4, 0x1
+    const/4 v4, 0x2
 
     invoke-direct {v2, v3, v4}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v3, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v2, v3
+    const-string v4, "sng"
 
-    const-string v4, "words"
-
-    const/4 v5, 0x2
+    const/4 v5, 0x3
 
     invoke-direct {v3, v4, v5}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v4, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v3, v4
+    const-string v5, "dbl"
 
-    const-string v5, "sng"
-
-    const/4 v6, 0x3
+    const/4 v6, 0x4
 
     invoke-direct {v4, v5, v6}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v5, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v4, v5
+    const-string v6, "heavy"
 
-    const-string v6, "dbl"
-
-    const/4 v7, 0x4
+    const/4 v7, 0x5
 
     invoke-direct {v5, v6, v7}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v6, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v5, v6
+    const-string v7, "dotted"
 
-    const-string v7, "heavy"
-
-    const/4 v8, 0x5
+    const/4 v8, 0x6
 
     invoke-direct {v6, v7, v8}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v7, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v6, v7
+    const-string v8, "dottedHeavy"
 
-    const-string v8, "dotted"
-
-    const/4 v9, 0x6
+    const/4 v9, 0x7
 
     invoke-direct {v7, v8, v9}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v8, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v7, v8
+    const-string v9, "dash"
 
-    const-string v9, "dottedHeavy"
-
-    const/4 v10, 0x7
+    const/16 v10, 0x8
 
     invoke-direct {v8, v9, v10}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v9, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v8, v9
+    const-string v10, "dashHeavy"
 
-    const-string v10, "dash"
-
-    const/16 v11, 0x8
+    const/16 v11, 0x9
 
     invoke-direct {v9, v10, v11}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v10, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v9, v10
+    const-string v11, "dashLong"
 
-    const-string v11, "dashHeavy"
-
-    const/16 v12, 0x9
+    const/16 v12, 0xa
 
     invoke-direct {v10, v11, v12}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v11, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v10, v11
+    const-string v12, "dashLongHeavy"
 
-    const-string v12, "dashLong"
-
-    const/16 v13, 0xa
+    const/16 v13, 0xb
 
     invoke-direct {v11, v12, v13}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v12, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v11, v12
+    const-string v13, "dotDash"
 
-    const-string v13, "dashLongHeavy"
-
-    const/16 v14, 0xb
+    const/16 v14, 0xc
 
     invoke-direct {v12, v13, v14}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v13, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v12, v13
+    const-string v14, "dotDashHeavy"
 
-    const-string v14, "dotDash"
-
-    const/16 v15, 0xc
+    const/16 v15, 0xd
 
     invoke-direct {v13, v14, v15}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v14, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object v13, v14
-
-    const-string v15, "dotDashHeavy"
-
-    move-object/from16 v19, v0
-
-    const/16 v0, 0xd
-
-    invoke-direct {v14, v15, v0}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
-
-    move-object v14, v0
-
     const-string v15, "dotDotDash"
 
-    move-object/from16 v20, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v14, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
-
-    move-object v15, v0
+    new-instance v15, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
     const-string v1, "dotDotDashHeavy"
 
-    move-object/from16 v21, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xf
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v15, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object/from16 v16, v0
+    const-string v2, "wavy"
 
-    const-string v1, "wavy"
+    move-object/from16 v18, v3
 
-    const/16 v2, 0x10
+    const/16 v3, 0x10
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object/from16 v17, v0
+    const-string v3, "wavyHeavy"
 
-    const-string v1, "wavyHeavy"
+    move-object/from16 v19, v1
 
-    const/16 v2, 0x11
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-object/from16 v18, v0
+    const-string v3, "wavyDbl"
 
-    const-string v1, "wavyDbl"
+    move-object/from16 v20, v2
 
     const/16 v2, 0x12
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;-><init>(Ljava/lang/String;I)V
 
-    move-object/from16 v1, v20
+    move-object/from16 v2, v17
 
-    move-object/from16 v2, v21
+    move-object/from16 v3, v18
+
+    move-object/from16 v17, v20
+
+    move-object/from16 v18, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v19
 
     filled-new-array/range {v1 .. v18}, [Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;
 
-    move-result-object v0
+    move-result-object v1
 
-    move-object/from16 v1, v19
+    invoke-direct {v0, v1}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
 
-    invoke-direct {v1, v0}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
-
-    sput-object v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextUnderlineType$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
     return-void
 .end method

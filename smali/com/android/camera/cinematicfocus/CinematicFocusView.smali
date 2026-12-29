@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:LV/b;
+.field public final a:LX/b;
 
 .field public b:Ljava/util/ArrayList;
 
@@ -33,7 +33,7 @@
 
     iput-boolean p2, p0, Lcom/android/camera/cinematicfocus/CinematicFocusView;->c:Z
 
-    new-instance p2, LV/b;
+    new-instance p2, LX/b;
 
     invoke-direct {p2}, Landroid/graphics/drawable/Drawable;-><init>()V
 
@@ -41,45 +41,45 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p2, LV/b;->a:Ljava/util/ArrayList;
+    iput-object v0, p2, LX/b;->a:Ljava/util/ArrayList;
 
     new-instance v0, Ljava/util/HashMap;
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    iput-object v0, p2, LV/b;->g:Ljava/util/HashMap;
+    iput-object v0, p2, LX/b;->g:Ljava/util/HashMap;
 
     new-instance v0, Ljava/util/HashMap;
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    iput-object v0, p2, LV/b;->h:Ljava/util/HashMap;
+    iput-object v0, p2, LX/b;->h:Ljava/util/HashMap;
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    iput v0, p2, LV/b;->i:F
+    iput v0, p2, LX/b;->i:F
 
     const/4 v0, 0x0
 
-    iput v0, p2, LV/b;->j:F
+    iput v0, p2, LX/b;->j:F
 
-    iput v0, p2, LV/b;->k:F
+    iput v0, p2, LX/b;->k:F
 
     const/16 v0, 0x18
 
-    iput v0, p2, LV/b;->l:I
+    iput v0, p2, LX/b;->l:I
 
     const/4 v0, 0x0
 
-    iput v0, p2, LV/b;->m:I
+    iput v0, p2, LX/b;->m:I
 
-    iput-object p1, p2, LV/b;->b:Landroid/content/Context;
+    iput-object p1, p2, LX/b;->b:Landroid/content/Context;
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object v1, p2, LV/b;->c:Landroid/graphics/Paint;
+    iput-object v1, p2, LX/b;->c:Landroid/graphics/Paint;
 
     const v2, 0x7f060b14
 
@@ -101,7 +101,7 @@
 
     invoke-direct {v1}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object v1, p2, LV/b;->d:Landroid/graphics/Paint;
+    iput-object v1, p2, LX/b;->d:Landroid/graphics/Paint;
 
     const v4, 0x7f060b0e
 
@@ -119,7 +119,7 @@
 
     invoke-direct {v1}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object v1, p2, LV/b;->e:Landroid/graphics/Paint;
+    iput-object v1, p2, LX/b;->e:Landroid/graphics/Paint;
 
     const v4, 0x7f060332
 
@@ -137,7 +137,7 @@
 
     invoke-direct {p1}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object p1, p2, LV/b;->f:Landroid/graphics/Paint;
+    iput-object p1, p2, LX/b;->f:Landroid/graphics/Paint;
 
     const/high16 v1, 0x42200000    # 40.0f
 
@@ -149,13 +149,13 @@
 
     const-string p1, "camera_debug_cinematic"
 
-    invoke-static {p1, v0}, Lic/f;->e(Ljava/lang/String;I)I
+    invoke-static {p1, v0}, Lkc/f;->e(Ljava/lang/String;I)I
 
     move-result p1
 
-    iput p1, p2, LV/b;->m:I
+    iput p1, p2, LX/b;->m:I
 
-    iput-object p2, p0, Lcom/android/camera/cinematicfocus/CinematicFocusView;->a:LV/b;
+    iput-object p2, p0, Lcom/android/camera/cinematicfocus/CinematicFocusView;->a:LX/b;
 
     return-void
 .end method
@@ -195,12 +195,11 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    :goto_0
     return-void
 .end method
 
@@ -220,13 +219,13 @@
     :cond_0
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-object v0, p0, Lcom/android/camera/cinematicfocus/CinematicFocusView;->a:LV/b;
+    iget-object v0, p0, Lcom/android/camera/cinematicfocus/CinematicFocusView;->a:LX/b;
 
     iget-object p0, p0, Lcom/android/camera/cinematicfocus/CinematicFocusView;->b:Ljava/util/ArrayList;
 
-    iput-object p0, v0, LV/b;->a:Ljava/util/ArrayList;
+    iput-object p0, v0, LX/b;->a:Ljava/util/ArrayList;
 
-    invoke-virtual {v0, p1}, LV/b;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v0, p1}, LX/b;->draw(Landroid/graphics/Canvas;)V
 
     :cond_1
     :goto_0

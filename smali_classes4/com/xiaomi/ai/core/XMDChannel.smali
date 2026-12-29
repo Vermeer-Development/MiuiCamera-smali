@@ -1,5 +1,5 @@
 .class public Lcom/xiaomi/ai/core/XMDChannel;
-.super Ls9/a;
+.super Lt9/b;
 .source "SourceFile"
 
 
@@ -18,9 +18,9 @@
 # instance fields
 .field public j:J
 
-.field public k:Lw9/a;
+.field public k:Lx9/a;
 
-.field public l:Lg7/s;
+.field public l:Li7/s;
 
 .field public m:I
 
@@ -120,7 +120,7 @@
 
     const-string v2, "isConnected: not available"
 
-    invoke-static {v0, v2}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -167,7 +167,7 @@
 
     const-string p2, "postData2: not available"
 
-    invoke-static {p1, p2}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -214,6 +214,8 @@
 
     :try_start_0
     iget-wide v1, p0, Lcom/xiaomi/ai/core/XMDChannel;->j:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     const-wide/16 v3, 0x0
 
@@ -223,26 +225,36 @@
 
     if-nez v1, :cond_0
 
+    :try_start_1
     const-string p1, "XMDChannel"
 
     const-string v0, "postData: not available"
 
-    invoke-static {p1, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-static {p1, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     monitor-exit p0
 
     return v2
 
-    :catchall_0
-    move-exception p1
+    :goto_0
+    move-object v3, p0
 
-    goto :goto_5
+    goto/16 :goto_9
+
+    :catchall_0
+    move-exception v0
+
+    move-object p1, v0
+
+    goto :goto_0
 
     :cond_0
-    :try_start_1
+    :try_start_2
     iget v8, p0, Lcom/xiaomi/ai/core/XMDChannel;->p:I
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     const v1, 0x895440
 
@@ -250,16 +262,20 @@
 
     const v1, 0x6acfc0
 
+    :try_start_3
     iput v1, p0, Lcom/xiaomi/ai/core/XMDChannel;->p:I
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_1
     add-int/lit8 v1, v8, 0x1
 
+    :try_start_4
     iput v1, p0, Lcom/xiaomi/ai/core/XMDChannel;->p:I
 
-    :goto_0
+    :goto_1
     iget-object v1, p0, Lcom/xiaomi/ai/core/XMDChannel;->t:Ljava/util/concurrent/ConcurrentHashMap;
 
     int-to-long v3, v8
@@ -298,86 +314,126 @@
 
     move-result-object v0
 
-    invoke-static {v1, v0}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-static {v1, v0}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
-    :try_start_2
-    iget-object v0, p0, Lcom/xiaomi/ai/core/XMDChannel;->k:Lw9/a;
+    :try_start_5
+    iget-object v0, p0, Lcom/xiaomi/ai/core/XMDChannel;->k:Lx9/a;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1, p1}, Lw9/a;->f(I[B)[B
+    invoke-virtual {v0, v1, p1}, Lx9/a;->f(I[B)[B
 
     move-result-object v6
 
     iget-wide v4, p0, Lcom/xiaomi/ai/core/XMDChannel;->j:J
 
     array-length v7, v6
+    :try_end_5
+    .catch Ljava/security/GeneralSecurityException; {:try_start_5 .. :try_end_5} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_2
+    .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
     move-object v3, p0
 
+    :try_start_6
     invoke-direct/range {v3 .. v8}, Lcom/xiaomi/ai/core/XMDChannel;->post_data(J[BII)Z
 
-    move-result p1
-    :try_end_2
-    .catch Ljava/security/GeneralSecurityException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    move-result p0
+    :try_end_6
+    .catch Ljava/security/GeneralSecurityException; {:try_start_6 .. :try_end_6} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_0
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
-    monitor-exit p0
+    monitor-exit v3
 
-    return p1
+    return p0
 
-    :catch_0
-    move-exception p1
-
-    goto :goto_1
-
-    :catch_1
-    move-exception p1
-
-    goto :goto_3
-
-    :goto_1
-    :try_start_3
-    const-string v0, "XMDChannel"
-
-    invoke-static {p1}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
-
-    move-result-object p1
+    :catchall_1
+    move-exception v0
 
     :goto_2
-    invoke-static {v0, p1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    move-object p1, v0
 
-    goto :goto_4
+    goto :goto_9
+
+    :catch_0
+    move-exception v0
 
     :goto_3
-    const-string v0, "XMDChannel"
+    move-object p0, v0
 
-    invoke-static {p1}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    goto :goto_5
 
-    move-result-object p1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    :catch_1
+    move-exception v0
+
+    :goto_4
+    move-object p0, v0
+
+    goto :goto_7
+
+    :catchall_2
+    move-exception v0
+
+    move-object v3, p0
 
     goto :goto_2
 
-    :goto_4
-    monitor-exit p0
+    :catch_2
+    move-exception v0
+
+    move-object v3, p0
+
+    goto :goto_3
+
+    :catch_3
+    move-exception v0
+
+    move-object v3, p0
+
+    goto :goto_4
+
+    :goto_5
+    :try_start_7
+    const-string p1, "XMDChannel"
+
+    invoke-static {p0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_6
+    invoke-static {p1, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_8
+
+    :goto_7
+    const-string p1, "XMDChannel"
+
+    invoke-static {p0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+
+    goto :goto_6
+
+    :goto_8
+    monitor-exit v3
 
     return v2
 
-    :goto_5
-    :try_start_4
-    monitor-exit p0
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+    :goto_9
+    :try_start_8
+    monitor-exit v3
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_1
 
     throw p1
 .end method
 
-.method public final declared-synchronized j(Lq9/d;)Z
+.method public final declared-synchronized j(Lr9/d;)Z
     .locals 6
 
     const-string v0, "postEvent: "
@@ -399,7 +455,7 @@
 
     const-string v0, "postEvent: not available"
 
-    invoke-static {p1, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -414,13 +470,15 @@
 
     :cond_0
     :try_start_1
-    invoke-virtual {p0, p1}, Ls9/a;->n(Lq9/d;)V
+    invoke-virtual {p0, p1}, Lt9/b;->n(Lr9/d;)V
 
     const-string v1, "System.Ack"
 
-    iget-object v3, p1, Lq9/h;->a:Lq9/i;
+    iget-object v3, p1, LCg/a;->b:Ljava/lang/Object;
 
-    invoke-virtual {v3}, Lq9/i;->d()Ljava/lang/String;
+    check-cast v3, Lr9/h;
+
+    invoke-virtual {v3}, Lr9/h;->a()Ljava/lang/String;
 
     move-result-object v3
 
@@ -432,9 +490,11 @@
 
     const-string v1, "General.ContextUpdate"
 
-    iget-object v3, p1, Lq9/h;->a:Lq9/i;
+    iget-object v3, p1, LCg/a;->b:Ljava/lang/Object;
 
-    invoke-virtual {v3}, Lq9/i;->d()Ljava/lang/String;
+    check-cast v3, Lr9/h;
+
+    invoke-virtual {v3}, Lr9/h;->a()Ljava/lang/String;
 
     move-result-object v3
 
@@ -449,9 +509,11 @@
     :cond_1
     const-string v1, "Settings.ConnectionChallengeAck"
 
-    iget-object v3, p1, Lq9/h;->a:Lq9/i;
+    iget-object v3, p1, LCg/a;->b:Ljava/lang/Object;
 
-    invoke-virtual {v3}, Lq9/i;->d()Ljava/lang/String;
+    check-cast v3, Lr9/h;
+
+    invoke-virtual {v3}, Lr9/h;->a()Ljava/lang/String;
 
     move-result-object v3
 
@@ -523,7 +585,7 @@
 
     :goto_1
     :try_start_2
-    invoke-static {p1}, Lq9/a;->d(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1}, Lr9/a;->e(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -533,9 +595,11 @@
 
     invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v0, p1, Lq9/h;->a:Lq9/i;
+    iget-object v0, p1, LCg/a;->b:Ljava/lang/Object;
 
-    invoke-virtual {v0}, Lq9/i;->d()Ljava/lang/String;
+    check-cast v0, Lr9/h;
+
+    invoke-virtual {v0}, Lr9/h;->a()Ljava/lang/String;
 
     move-result-object v0
 
@@ -545,7 +609,7 @@
 
     invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1}, Lq9/d;->a()Ljava/lang/String;
+    invoke-virtual {p1}, Lr9/d;->d()Ljava/lang/String;
 
     move-result-object p1
 
@@ -561,9 +625,9 @@
 
     move-result-object p1
 
-    invoke-static {v4, p1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v4, p1}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/ai/core/XMDChannel;->k:Lw9/a;
+    iget-object p1, p0, Lcom/xiaomi/ai/core/XMDChannel;->k:Lx9/a;
 
     invoke-virtual {v3}, Ljava/lang/String;->getBytes()[B
 
@@ -571,13 +635,13 @@
 
     const/4 v3, 0x1
 
-    invoke-virtual {p1, v3, v0}, Lw9/a;->f(I[B)[B
+    invoke-virtual {p1, v3, v0}, Lx9/a;->f(I[B)[B
 
     move-result-object p1
 
     const/16 v0, 0xa
 
-    invoke-static {v0, p1}, Lr9/a;->b(I[B)Ljava/lang/String;
+    invoke-static {v0, p1}, Ls9/a;->b(I[B)Ljava/lang/String;
 
     move-result-object p1
 
@@ -588,7 +652,7 @@
     move-result p1
     :try_end_2
     .catch Ljava/security/GeneralSecurityException; {:try_start_2 .. :try_end_2} :catch_2
-    .catch LJ6/j; {:try_start_2 .. :try_end_2} :catch_1
+    .catch LL6/j; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -615,12 +679,12 @@
     :try_start_3
     const-string v0, "XMDChannel"
 
-    invoke-static {p1}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {p1}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object p1
 
     :goto_3
-    invoke-static {v0, p1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_6
 
@@ -629,34 +693,34 @@
 
     const-string v1, "postEvent: post event failed, required field not set"
 
-    invoke-static {v0, v1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v0, "XMDChannel"
 
-    invoke-static {p1}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {p1}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {v0, p1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Ls9/a;->c:LFg/l;
+    iget-object p1, p0, Lt9/b;->c:LIg/k;
 
-    new-instance v0, Lt9/a;
+    new-instance v0, Lu9/a;
 
     const-string v1, "required field not set"
 
     const v3, 0x2628112
 
-    invoke-direct {v0, v3, v1}, Lt9/a;-><init>(ILjava/lang/String;)V
+    invoke-direct {v0, v3, v1}, Lu9/a;-><init>(ILjava/lang/String;)V
 
-    invoke-virtual {p1, v0}, LFg/l;->c(Lt9/a;)V
+    invoke-virtual {p1, v0}, LIg/k;->d(Lu9/a;)V
 
     goto :goto_6
 
     :goto_5
     const-string v0, "XMDChannel"
 
-    invoke-static {p1}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {p1}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object p1
     :try_end_3
@@ -679,111 +743,111 @@
 .end method
 
 .method public final l(Z)Z
-    .locals 18
+    .locals 20
 
-    move-object/from16 v7, p0
+    move-object/from16 v1, p0
 
     const-string v0, "XMDChannel"
 
-    const-string v1, "startConnect"
+    const-string v2, "startConnect"
 
-    invoke-static {v0, v1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-wide v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->j:J
+    iget-wide v2, v1, Lcom/xiaomi/ai/core/XMDChannel;->j:J
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v0, v0, v2
+    cmp-long v0, v2, v4
 
-    const/4 v1, 0x1
+    const/4 v2, 0x1
 
     if-eqz v0, :cond_0
 
     const-string v0, "XMDChannel"
 
-    const-string v2, "start: already start"
+    const-string v1, "start: already start"
 
-    invoke-static {v0, v2}, Lu9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lv9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
 
-    return v1
+    return v2
 
     :cond_0
-    iget-object v0, v7, Ls9/a;->a:LJj/o;
+    iget-object v0, v1, Lt9/b;->a:Lt9/a;
 
-    const-string v4, "track.enable"
+    const-string v3, "track.enable"
 
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
-    invoke-virtual {v0, v4, v8}, LJj/o;->c(Ljava/lang/String;Z)Z
+    invoke-virtual {v0, v3, v7}, Lt9/a;->a(Ljava/lang/String;Z)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    new-instance v0, Lv9/a;
+    new-instance v0, Lw9/a;
 
-    iget-object v4, v7, Ls9/a;->h:Lm9/a;
+    iget-object v3, v1, Lt9/b;->h:Ln9/a;
 
-    invoke-direct {v0, v4}, Lv9/a;-><init>(LA5/a;)V
+    invoke-direct {v0, v3}, Lw9/a;-><init>(LC5/a;)V
 
-    iput-object v0, v7, Ls9/a;->g:Lv9/a;
+    iput-object v0, v1, Lt9/b;->g:Lw9/a;
 
-    iget-object v4, v7, Ls9/a;->c:LFg/l;
+    iget-object v3, v1, Lt9/b;->c:LIg/k;
 
-    invoke-virtual {v4, v0}, LFg/l;->d(Lv9/a;)V
+    invoke-virtual {v3, v0}, LIg/k;->e(Lw9/a;)V
 
     const-string v0, "sdk.connect.start"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v4
+    move-result-wide v8
 
-    invoke-virtual {v7, v4, v5, v0}, Ls9/a;->p(JLjava/lang/String;)V
+    invoke-virtual {v1, v8, v9, v0}, Lt9/b;->p(JLjava/lang/String;)V
 
     :cond_1
     const-string v0, "UNKNOWN"
 
-    iget-object v4, v7, Ls9/a;->e:Lp9/E4;
+    iget-object v3, v1, Lt9/b;->e:Lq9/E4;
 
-    iget-object v4, v4, Lp9/E4;->e:Lsc/a;
+    iget-object v3, v3, Lq9/E4;->e:Luc/a;
 
-    invoke-virtual {v4}, Lsc/a;->b()Z
+    invoke-virtual {v3}, Luc/a;->b()Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_2
+    if-eqz v3, :cond_2
 
-    iget-object v0, v7, Ls9/a;->e:Lp9/E4;
+    iget-object v0, v1, Lt9/b;->e:Lq9/E4;
 
-    iget-object v0, v0, Lp9/E4;->e:Lsc/a;
+    iget-object v0, v0, Lq9/E4;->e:Luc/a;
 
-    invoke-virtual {v0}, Lsc/a;->a()Ljava/lang/Object;
+    invoke-virtual {v0}, Luc/a;->a()Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lp9/E3;
+    check-cast v0, Lq9/E3;
 
     invoke-virtual {v0}, Ljava/lang/Enum;->name()Ljava/lang/String;
 
     move-result-object v0
 
     :cond_2
-    move-object v9, v0
+    move-object v8, v0
 
-    iget-object v0, v7, Ls9/a;->f:Lw9/d;
+    iget-object v0, v1, Lt9/b;->f:Lx9/d;
 
-    invoke-virtual {v0, v9}, Lw9/d;->b(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v8}, Lx9/d;->b(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v9
 
     :try_start_0
     new-instance v0, Ljava/net/URI;
 
-    invoke-direct {v0, v10}, Ljava/net/URI;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v9}, Ljava/net/URI;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v0}, Ljava/net/URI;->getHost()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
     invoke-virtual {v0}, Ljava/net/URI;->getPort()I
 
@@ -791,90 +855,98 @@
     :try_end_0
     .catch Ljava/net/URISyntaxException; {:try_start_0 .. :try_end_0} :catch_6
 
-    const/4 v11, -0x1
+    const/4 v10, -0x1
 
-    if-ne v0, v11, :cond_3
+    if-ne v0, v10, :cond_3
 
     const/16 v0, 0x23f0
 
     :cond_3
-    move v5, v0
+    move v6, v0
 
     const-string v0, "^((0|1\\d?\\d?|2[0-4]?\\d?|25[0-5]?|[3-9]\\d?)\\.){3}(0|1\\d?\\d?|2[0-4]?\\d?|25[0-5]?|[3-9]\\d?)$"
 
-    invoke-virtual {v4, v0}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
+    invoke-virtual {v3, v0}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
 
     move-result v0
 
-    const/4 v13, 0x5
+    const/4 v11, 0x0
 
-    if-nez v0, :cond_6
+    const/4 v12, 0x5
+
+    if-nez v0, :cond_7
 
     const-string v0, "XMDChannel"
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v13, Ljava/lang/StringBuilder;
 
     const-string v14, "resolve dns by url. "
 
-    invoke-direct {v6, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v13, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v14, ":"
 
-    invoke-virtual {v6, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v13
 
-    invoke-static {v0, v6}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v13}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v14
+    move-result-wide v13
 
-    move v6, v8
+    move v15, v7
 
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v16
 
-    sub-long v16, v16, v14
+    sub-long v16, v16, v13
 
-    iget v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->s:I
+    iget v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->s:I
 
-    int-to-long v2, v0
+    move-wide/from16 v18, v4
 
-    cmp-long v0, v16, v2
+    int-to-long v4, v0
+
+    cmp-long v0, v16, v4
 
     if-gtz v0, :cond_5
 
-    iget v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->r:I
+    iget v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->r:I
 
-    if-ge v6, v0, :cond_5
+    if-ge v15, v0, :cond_5
 
-    const-string v2, "NetworkUtils"
+    const-string v4, "NetworkUtils"
 
-    sget-object v0, Lr9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
+    sget-object v0, Ls9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
 
-    new-instance v3, Lr9/c;
+    new-instance v5, Ls9/c;
 
-    invoke-direct {v3, v4}, Lr9/c;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v3}, Ls9/c;-><init>(Ljava/lang/String;)V
 
-    invoke-interface {v0, v3}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Future;
+    invoke-interface {v0, v5}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Future;
 
     move-result-object v3
 
-    int-to-long v11, v13
+    move/from16 v16, v7
+
+    move-object/from16 v17, v8
+
+    int-to-long v7, v12
 
     :try_start_1
     sget-object v0, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
-    invoke-interface {v3, v11, v12, v0}, Ljava/util/concurrent/Future;->get(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+    invoke-interface {v3, v7, v8, v0}, Ljava/util/concurrent/Future;->get(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -884,7 +956,7 @@
     .catch Ljava/util/concurrent/ExecutionException; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/util/concurrent/TimeoutException; {:try_start_1 .. :try_end_1} :catch_0
 
-    move-object v4, v0
+    move-object v3, v0
 
     goto :goto_7
 
@@ -904,15 +976,15 @@
     goto :goto_5
 
     :goto_1
-    invoke-interface {v3, v1}, Ljava/util/concurrent/Future;->cancel(Z)Z
+    invoke-interface {v3, v2}, Ljava/util/concurrent/Future;->cancel(Z)Z
 
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v4, "timeout:"
+    const-string v5, "timeout:"
 
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -923,19 +995,19 @@
     move-result-object v0
 
     :goto_2
-    invoke-static {v2, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v4, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_6
 
     :goto_3
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v4, "execution:"
+    const-string v5, "execution:"
 
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     :goto_4
-    invoke-static {v0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -950,138 +1022,157 @@
     :goto_5
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v4, "interrupted:"
+    const-string v5, "interrupted:"
 
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     goto :goto_4
 
     :goto_6
-    const/4 v4, 0x0
+    move-object v3, v11
 
     :goto_7
-    if-eqz v4, :cond_4
+    if-eqz v3, :cond_4
 
     goto :goto_8
 
     :cond_4
-    add-int/lit8 v6, v6, 0x1
+    add-int/lit8 v15, v15, 0x1
 
-    const-wide/16 v2, 0x0
+    move/from16 v7, v16
 
-    const/4 v11, -0x1
+    move-object/from16 v8, v17
+
+    move-wide/from16 v4, v18
 
     goto :goto_0
 
     :cond_5
+    move/from16 v16, v7
+
+    move-object/from16 v17, v8
+
     :goto_8
-    if-nez v4, :cond_6
+    if-nez v3, :cond_6
 
     const-string v0, "XMDChannel"
 
-    const-string v1, "resolve dns failed"
+    const-string v2, "resolve dns failed"
 
-    invoke-static {v0, v1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v0, "sdk.connect.error.msg"
 
-    const-string v1, "resolve dns failed"
+    const-string v2, "resolve dns failed"
 
-    invoke-virtual {v7, v0, v1}, Ls9/a;->o(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_9
     const-string v0, "sdk.connect.error.step"
 
-    const-string v1, "exception"
+    const-string v2, "exception"
 
-    :goto_a
-    invoke-virtual {v7, v0, v1}, Ls9/a;->o(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v0, "sdk.connect.result"
 
-    const-string v1, "failed"
+    const-string v2, "failed"
 
-    invoke-virtual {v7, v0, v1}, Ls9/a;->o(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
-    return v8
+    return v16
 
     :cond_6
-    iget-object v2, v7, Lcom/xiaomi/ai/core/XMDChannel;->k:Lw9/a;
+    :goto_9
+    move-object v4, v3
 
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v3, Ljava/util/HashMap;
-
-    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
-
-    iget-object v0, v2, Lw9/a;->a:Ls9/a;
-
-    iget-object v0, v0, Ls9/a;->b:Le9/a;
-
-    move/from16 v6, p1
-
-    invoke-virtual {v0, v6, v1, v3}, Le9/a;->b(ZZLjava/util/HashMap;)Ljava/lang/String;
-
-    move-result-object v6
-
-    if-nez v6, :cond_7
-
-    const/4 v3, 0x0
-
-    goto :goto_f
+    goto :goto_a
 
     :cond_7
+    move-wide/from16 v18, v4
+
+    move/from16 v16, v7
+
+    move-object/from16 v17, v8
+
+    goto :goto_9
+
+    :goto_a
+    iget-object v3, v1, Lcom/xiaomi/ai/core/XMDChannel;->k:Lx9/a;
+
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v5, Ljava/util/HashMap;
+
+    invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
+
+    iget-object v0, v3, Lx9/a;->a:Lt9/b;
+
+    iget-object v0, v0, Lt9/b;->b:Lg9/a;
+
+    move/from16 v7, p1
+
+    invoke-virtual {v0, v7, v2, v5}, Lg9/a;->b(ZZLjava/util/HashMap;)Ljava/lang/String;
+
+    move-result-object v7
+
+    if-nez v7, :cond_8
+
+    move-object v5, v11
+
+    goto/16 :goto_f
+
+    :cond_8
     :try_start_2
-    invoke-virtual {v2}, Lw9/a;->e()Lw9/a$b;
+    invoke-virtual {v3}, Lx9/a;->e()Lx9/a$b;
 
     move-result-object v0
 
-    iput-object v0, v2, Lw9/a;->b:Lw9/a$b;
+    iput-object v0, v3, Lx9/a;->b:Lx9/a$b;
 
     new-instance v0, Ljava/text/SimpleDateFormat;
 
-    const-string v11, "EEE, d MMM yyyy HH:mm:ss \'GMT\'"
+    const-string v8, "EEE, d MMM yyyy HH:mm:ss \'GMT\'"
 
-    sget-object v12, Ljava/util/Locale;->US:Ljava/util/Locale;
+    sget-object v13, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    invoke-direct {v0, v11, v12}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+    invoke-direct {v0, v8, v13}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
-    const-string v11, "GMT"
+    const-string v8, "GMT"
 
-    invoke-static {v11}, Ljava/util/TimeZone;->getTimeZone(Ljava/lang/String;)Ljava/util/TimeZone;
+    invoke-static {v8}, Ljava/util/TimeZone;->getTimeZone(Ljava/lang/String;)Ljava/util/TimeZone;
 
-    move-result-object v11
+    move-result-object v8
 
-    invoke-virtual {v0, v11}, Ljava/text/DateFormat;->setTimeZone(Ljava/util/TimeZone;)V
+    invoke-virtual {v0, v8}, Ljava/text/DateFormat;->setTimeZone(Ljava/util/TimeZone;)V
 
-    new-instance v11, Ljava/util/Date;
+    new-instance v8, Ljava/util/Date;
 
-    invoke-direct {v11}, Ljava/util/Date;-><init>()V
+    invoke-direct {v8}, Ljava/util/Date;-><init>()V
 
-    invoke-virtual {v0, v11}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+    invoke-virtual {v0, v8}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v11, "Date"
+    const-string v8, "Date"
 
-    invoke-virtual {v3, v11, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v8, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string v11, "UTF-8"
+    const-string v8, "UTF-8"
 
-    invoke-virtual {v0, v11}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
+    invoke-virtual {v0, v8}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
 
     move-result-object v0
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_4
 
     :try_start_3
-    const-string v11, "MD5"
+    const-string v8, "MD5"
 
-    invoke-static {v11}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+    invoke-static {v8}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
 
-    move-result-object v11
+    move-result-object v8
 
-    invoke-virtual {v11, v0}, Ljava/security/MessageDigest;->digest([B)[B
+    invoke-virtual {v8, v0}, Ljava/security/MessageDigest;->digest([B)[B
 
     move-result-object v0
     :try_end_3
@@ -1094,43 +1185,43 @@
     move-exception v0
 
     :try_start_4
-    invoke-static {v0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v11, "LiteCryptInterceptor"
+    const-string v8, "LiteCryptInterceptor"
 
-    invoke-static {v11, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v8, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    const/4 v0, 0x0
+    move-object v0, v11
 
     :goto_b
-    iput-object v0, v2, Lw9/a;->c:[B
+    iput-object v0, v3, Lx9/a;->c:[B
 
-    iget-object v0, v2, Lw9/a;->b:Lw9/a$b;
+    iget-object v0, v3, Lx9/a;->b:Lx9/a$b;
 
-    iget-object v11, v0, Lw9/a$b;->a:[B
+    iget-object v8, v0, Lx9/a$b;->a:[B
 
-    iget-object v0, v0, Lw9/a$b;->b:Ljava/lang/String;
+    iget-object v0, v0, Lx9/a$b;->b:Ljava/lang/String;
 
-    if-nez v0, :cond_8
+    if-nez v0, :cond_9
 
-    invoke-static {v11}, Lw9/a;->a([B)Ljava/lang/String;
+    invoke-static {v8}, Lx9/a;->a([B)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v11, "AIVS-Encryption-Key"
+    const-string v8, "AIVS-Encryption-Key"
 
-    invoke-virtual {v2}, Lw9/a;->j()Ljava/lang/String;
+    invoke-virtual {v3}, Lx9/a;->j()Ljava/lang/String;
 
-    move-result-object v12
+    move-result-object v13
 
-    invoke-virtual {v3, v11, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v8, v13}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string v11, "AIVS-Encryption-CRC"
+    const-string v8, "AIVS-Encryption-CRC"
 
     :goto_c
-    invoke-virtual {v3, v11, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v8, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_d
 
@@ -1139,19 +1230,19 @@
 
     goto :goto_e
 
-    :cond_8
-    const-string v11, "AIVS-Encryption-Token"
+    :cond_9
+    const-string v8, "AIVS-Encryption-Token"
 
     goto :goto_c
 
     :goto_d
     const-string v0, "Authorization"
 
-    invoke-virtual {v2, v6}, Lw9/a;->g(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v7}, Lx9/a;->g(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v3, v0, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v0, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_4
 
@@ -1161,340 +1252,353 @@
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_f
-    if-nez v3, :cond_9
+    if-nez v5, :cond_a
 
     const-string v0, "XMDChannel"
 
-    const-string v1, "startConnect: headers is null"
+    const-string v2, "startConnect: headers is null"
 
-    invoke-static {v0, v1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v0, v7, Ls9/a;->b:Le9/a;
+    iget-object v0, v1, Lt9/b;->b:Lg9/a;
 
-    iget-object v1, v0, Le9/a;->c:Lt9/a;
+    iget-object v2, v0, Lg9/a;->c:Lu9/a;
 
-    const/4 v2, 0x0
+    iput-object v11, v0, Lg9/a;->c:Lu9/a;
 
-    iput-object v2, v0, Le9/a;->c:Lt9/a;
-
-    iput-object v1, v7, Ls9/a;->d:Lt9/a;
+    iput-object v2, v1, Lt9/b;->d:Lu9/a;
 
     const-string v0, "sdk.connect.error.step"
 
-    const-string v1, "gettoken"
+    const-string v2, "gettoken"
 
-    goto/16 :goto_a
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_9
-    iget-object v0, v7, Ls9/a;->a:LJj/o;
+    const-string v0, "sdk.connect.result"
 
-    const-string v2, "track.enable"
+    const-string v2, "failed"
 
-    invoke-virtual {v0, v2, v8}, LJj/o;->c(Ljava/lang/String;Z)Z
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
+
+    return v16
+
+    :cond_a
+    iget-object v0, v1, Lt9/b;->a:Lt9/a;
+
+    const-string v3, "track.enable"
+
+    move/from16 v7, v16
+
+    invoke-virtual {v0, v3, v7}, Lt9/a;->a(Ljava/lang/String;Z)Z
 
     move-result v0
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_b
 
-    sget-object v0, Lq9/a;->a:LT6/t;
+    sget-object v0, Lr9/a;->a:LV6/t;
 
-    invoke-virtual {v0}, LT6/t;->k()Lg7/s;
+    invoke-virtual {v0}, LV6/t;->j()Li7/s;
 
     move-result-object v0
 
-    iput-object v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
+    iput-object v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    const-string v2, "type"
+    const-string v3, "type"
 
-    const-string v6, "connect"
+    const-string v7, "connect"
 
-    invoke-virtual {v0, v2, v6}, Lg7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v3, v7}, Li7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
+    iget-object v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    const-string v2, "url"
+    const-string v3, "url"
 
-    invoke-virtual {v0, v2, v10}, Lg7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v3, v9}, Li7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_a
-    invoke-direct/range {p0 .. p0}, Lcom/xiaomi/ai/core/XMDChannel;->create_xmd_instance()J
+    :cond_b
+    invoke-direct {v1}, Lcom/xiaomi/ai/core/XMDChannel;->create_xmd_instance()J
 
-    move-result-wide v11
+    move-result-wide v7
 
-    iput-wide v11, v7, Lcom/xiaomi/ai/core/XMDChannel;->j:J
+    iput-wide v7, v1, Lcom/xiaomi/ai/core/XMDChannel;->j:J
 
     const/16 v0, 0x10
 
-    new-array v6, v0, [Ljava/lang/String;
+    new-array v0, v0, [Ljava/lang/String;
 
-    const-string v0, "Authorization"
+    const-string v3, "Authorization"
 
-    invoke-interface {v3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v3
 
-    check-cast v0, Ljava/lang/String;
+    check-cast v3, Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    aput-object v3, v0, v2
 
-    const-string v0, "AIVS-Encryption-CRC"
+    const-string v2, "AIVS-Encryption-CRC"
 
-    invoke-interface {v3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    check-cast v0, Ljava/lang/String;
+    check-cast v2, Ljava/lang/String;
 
-    const/4 v1, 0x2
+    const/4 v3, 0x2
 
-    aput-object v0, v6, v1
+    aput-object v2, v0, v3
 
-    const-string v0, "AIVS-Encryption-Key"
+    const-string v2, "AIVS-Encryption-Key"
 
-    invoke-interface {v3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    check-cast v0, Ljava/lang/String;
+    check-cast v2, Ljava/lang/String;
 
-    const/4 v1, 0x3
+    const/4 v3, 0x3
 
-    aput-object v0, v6, v1
+    aput-object v2, v0, v3
 
-    const-string v0, "AIVS-Encryption-Token"
+    const-string v2, "AIVS-Encryption-Token"
 
-    invoke-interface {v3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    check-cast v0, Ljava/lang/String;
+    check-cast v2, Ljava/lang/String;
 
-    const/4 v1, 0x4
+    const/4 v3, 0x4
 
-    aput-object v0, v6, v1
+    aput-object v2, v0, v3
 
-    const-string v0, "Date"
+    const-string v2, "Date"
 
-    invoke-interface {v3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    check-cast v0, Ljava/lang/String;
+    check-cast v2, Ljava/lang/String;
 
-    aput-object v0, v6, v13
+    aput-object v2, v0, v12
 
-    const-string v0, "connection.user_agent"
+    iget-object v2, v1, Lt9/b;->a:Lt9/a;
 
-    const-string v1, ""
+    const-string v3, "connection.user_agent"
 
-    iget-object v2, v7, Ls9/a;->a:LJj/o;
+    invoke-virtual {v2, v3}, Lt9/a;->c(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-virtual {v2, v0, v1}, LJj/o;->f(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v3
 
-    move-result-object v0
+    if-nez v3, :cond_c
 
-    const/4 v1, 0x6
+    const-string v3, ""
 
-    aput-object v0, v6, v1
+    :cond_c
+    const/4 v5, 0x6
 
-    const-string v0, "connection.xmd_ping_interval"
+    aput-object v3, v0, v5
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    const-string v3, "connection.xmd_ping_interval"
 
-    move-result v0
+    const/4 v7, 0x0
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v3
 
-    const/4 v1, 0x7
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_event_resend_count"
+    const/4 v5, 0x7
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_event_resend_count"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v3
 
-    const/16 v1, 0x8
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_binary_resend_count"
+    const/16 v5, 0x8
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_binary_resend_count"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v3
 
-    const/16 v1, 0x9
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_resend_delay"
+    const/16 v5, 0x9
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_resend_delay"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v3
 
-    const/16 v1, 0xa
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_stream_wait_time"
+    const/16 v5, 0xa
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_stream_wait_time"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v3
 
-    const/16 v1, 0xb
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_conn_resend_count"
+    const/16 v5, 0xb
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_conn_resend_count"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v3
 
-    const/16 v1, 0xc
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_conn_resend_delay"
+    const/16 v5, 0xc
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_conn_resend_delay"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v3
 
-    const/16 v1, 0xd
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_enable_mtu_detect"
+    const/16 v5, 0xd
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->c(Ljava/lang/String;Z)Z
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_enable_mtu_detect"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->a(Ljava/lang/String;Z)Z
 
-    move-result-object v0
+    move-result v3
 
-    const/16 v1, 0xe
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v3
 
-    const-string v0, "connection.xmd_slice_size"
+    const/16 v5, 0xe
 
-    invoke-virtual {v2, v0, v8}, LJj/o;->d(Ljava/lang/String;I)I
+    aput-object v3, v0, v5
 
-    move-result v0
+    const-string v3, "connection.xmd_slice_size"
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-virtual {v2, v3, v7}, Lt9/a;->b(Ljava/lang/String;I)I
 
-    move-result-object v0
+    move-result v2
 
-    const/16 v1, 0xf
+    invoke-static {v2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    aput-object v0, v6, v1
+    move-result-object v2
 
-    iget-wide v2, v7, Lcom/xiaomi/ai/core/XMDChannel;->j:J
+    const/16 v3, 0xf
 
-    const-wide/16 v11, 0x0
+    aput-object v2, v0, v3
 
-    cmp-long v0, v2, v11
+    iget-wide v2, v1, Lcom/xiaomi/ai/core/XMDChannel;->j:J
 
-    if-nez v0, :cond_b
+    cmp-long v5, v2, v18
+
+    if-nez v5, :cond_d
 
     const-string v0, "XMDChannel"
 
-    const-string v1, "connectXMD: not available"
+    const-string v2, "connectXMD: not available"
 
-    invoke-static {v0, v1}, Lu9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lv9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-wide/16 v0, -0x1
+    const-wide/16 v2, -0x1
 
     goto :goto_10
 
-    :cond_b
-    move-object/from16 v1, p0
+    :cond_d
+    move v5, v6
+
+    move-object v6, v0
 
     invoke-direct/range {v1 .. v6}, Lcom/xiaomi/ai/core/XMDChannel;->connect_xmd(JLjava/lang/String;I[Ljava/lang/String;)J
 
-    move-result-wide v0
+    move-result-wide v2
 
     :goto_10
-    iput-wide v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->q:J
+    iput-wide v2, v1, Lcom/xiaomi/ai/core/XMDChannel;->q:J
 
     const-string v0, "XMDChannel"
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v2, "connId="
+    const-string v3, "connId="
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v2, v7, Lcom/xiaomi/ai/core/XMDChannel;->q:J
+    iget-wide v3, v1, Lcom/xiaomi/ai/core/XMDChannel;->q:J
 
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-static {v0, v1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v0, "sdk.connect.ws.start"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    invoke-virtual {v7, v1, v2, v0}, Ls9/a;->p(JLjava/lang/String;)V
+    invoke-virtual {v1, v2, v3, v0}, Lt9/b;->p(JLjava/lang/String;)V
 
-    iget-object v0, v7, Ls9/a;->a:LJj/o;
+    iget-object v0, v1, Lt9/b;->a:Lt9/a;
 
-    const-string v1, "connection.connect_timeout"
+    const-string v2, "connection.connect_timeout"
 
-    invoke-virtual {v0, v1, v13}, LJj/o;->d(Ljava/lang/String;I)I
+    invoke-virtual {v0, v2, v12}, Lt9/a;->b(Ljava/lang/String;I)I
 
     move-result v0
 
     monitor-enter p0
 
-    int-to-long v0, v0
+    int-to-long v2, v0
 
-    const-wide/16 v2, 0x3e8
+    const-wide/16 v4, 0x3e8
 
-    mul-long/2addr v0, v2
+    mul-long/2addr v2, v4
 
     :try_start_5
-    invoke-virtual {v7, v0, v1}, Ljava/lang/Object;->wait(J)V
+    invoke-virtual {v1, v2, v3}, Ljava/lang/Object;->wait(J)V
     :try_end_5
     .catch Ljava/lang/InterruptedException; {:try_start_5 .. :try_end_5} :catch_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
@@ -1509,16 +1613,14 @@
     :catch_5
     move-exception v0
 
-    move-object v1, v0
-
     :try_start_6
-    const-string v0, "XMDChannel"
+    const-string v2, "XMDChannel"
 
-    invoke-static {v1}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-static {v0, v1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     :goto_11
     monitor-exit p0
@@ -1527,59 +1629,94 @@
 
     const-string v0, "XMDChannel"
 
-    const-string v1, "start failed"
+    const-string v2, "start failed"
 
-    invoke-static {v0, v1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/ai/core/XMDChannel;->m()V
+    invoke-virtual {v1}, Lcom/xiaomi/ai/core/XMDChannel;->m()V
 
-    iget-object v0, v7, Ls9/a;->f:Lw9/d;
+    iget-object v0, v1, Lt9/b;->f:Lx9/d;
 
-    invoke-virtual {v0, v9}, Lw9/d;->d(Ljava/lang/String;)V
+    move-object/from16 v2, v17
 
-    iget-object v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
+    invoke-virtual {v0, v2}, Lx9/d;->d(Ljava/lang/String;)V
 
-    if-eqz v0, :cond_e
+    iget-object v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    const-string v1, "result"
+    if-eqz v0, :cond_10
 
-    const/4 v2, -0x1
+    const-string v2, "result"
 
-    invoke-virtual {v0, v2, v1}, Lg7/s;->D(ILjava/lang/String;)V
+    invoke-virtual {v0, v10, v2}, Li7/s;->D(ILjava/lang/String;)V
 
-    iget-object v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
+    iget-object v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    const-string v1, "timestamp"
+    const-string v2, "timestamp"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v2
+    move-result-wide v3
 
-    invoke-virtual {v0, v2, v3, v1}, Lg7/s;->E(JLjava/lang/String;)V
+    invoke-virtual {v0, v3, v4, v2}, Li7/s;->E(JLjava/lang/String;)V
 
-    iget-object v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
+    iget-object v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    const-string v1, "msg"
+    const-string v2, "msg"
 
-    invoke-virtual {v0, v1}, LT6/l;->w(Ljava/lang/String;)Z
+    invoke-virtual {v0, v2}, LV6/l;->w(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-nez v0, :cond_c
+    if-nez v0, :cond_e
 
-    iget-object v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
+    iget-object v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    const-string v1, "msg"
+    const-string v2, "msg"
+
+    const-string v3, "connection time out at "
+
+    const-string v4, ", connId="
+
+    invoke-static {v3, v9, v4}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    iget-wide v4, v1, Lcom/xiaomi/ai/core/XMDChannel;->q:J
+
+    invoke-virtual {v3, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v2, v3}, Li7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_e
+    iget-object v0, v1, Lt9/b;->g:Lw9/a;
+
+    if-eqz v0, :cond_f
+
+    iget-object v0, v0, Lw9/a;->a:Li7/s;
+
+    const-string v2, "sdk.connect.error.msg"
+
+    invoke-virtual {v0, v2}, LV6/l;->w(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_f
+
+    const-string v0, "sdk.connect.error.msg"
 
     const-string v2, "connection time out at "
 
     const-string v3, ", connId="
 
-    invoke-static {v2, v10, v3}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v9, v3}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    iget-wide v3, v7, Lcom/xiaomi/ai/core/XMDChannel;->q:J
+    iget-wide v3, v1, Lcom/xiaomi/ai/core/XMDChannel;->q:J
 
     invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
@@ -1587,74 +1724,39 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v1, v2}, Lg7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_c
-    iget-object v0, v7, Ls9/a;->g:Lv9/a;
+    :cond_f
+    iget-object v0, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    if-eqz v0, :cond_d
-
-    iget-object v0, v0, Lv9/a;->a:Lg7/s;
-
-    const-string v1, "sdk.connect.error.msg"
-
-    invoke-virtual {v0, v1}, LT6/l;->w(Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_d
-
-    const-string v0, "sdk.connect.error.msg"
-
-    const-string v1, "connection time out at "
-
-    const-string v2, ", connId="
-
-    invoke-static {v1, v10, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    iget-wide v2, v7, Lcom/xiaomi/ai/core/XMDChannel;->q:J
-
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v7, v0, v1}, Ls9/a;->o(Ljava/lang/String;Ljava/lang/String;)V
-
-    :cond_d
-    iget-object v0, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
-
-    invoke-virtual {v7, v0}, Ls9/a;->a(Lg7/s;)V
+    invoke-virtual {v1, v0}, Lt9/b;->a(Li7/s;)V
 
     const-string v0, "sdk.connect.error.step"
 
-    const-string v1, "connect"
+    const-string v2, "connect"
 
-    invoke-virtual {v7, v0, v1}, Ls9/a;->o(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v0, "sdk.disconnect"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    invoke-virtual {v7, v1, v2, v0}, Ls9/a;->p(JLjava/lang/String;)V
+    invoke-virtual {v1, v2, v3, v0}, Lt9/b;->p(JLjava/lang/String;)V
 
-    const/4 v1, 0x0
+    iput-object v11, v1, Lcom/xiaomi/ai/core/XMDChannel;->l:Li7/s;
 
-    iput-object v1, v7, Lcom/xiaomi/ai/core/XMDChannel;->l:Lg7/s;
-
-    :cond_e
+    :cond_10
     const-string v0, "sdk.connect.result"
 
-    const-string v1, "failed"
+    const-string v2, "failed"
 
-    invoke-virtual {v7, v0, v1}, Ls9/a;->o(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
-    return v8
+    const/16 v16, 0x0
+
+    return v16
 
     :goto_12
     :try_start_7
@@ -1667,29 +1769,45 @@
     :catch_6
     move-exception v0
 
-    const-string v1, "XMDChannel"
+    move-object v2, v8
 
-    invoke-static {v0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    const-string v3, "XMDChannel"
 
-    move-result-object v2
+    invoke-static {v0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
-    invoke-static {v1, v2}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    move-result-object v4
 
-    iget-object v1, v7, Ls9/a;->f:Lw9/d;
+    invoke-static {v3, v4}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string v2, "xmd_dns_cache"
+    iget-object v3, v1, Lt9/b;->f:Lx9/d;
 
-    invoke-virtual {v1, v9, v2}, Lw9/d;->e(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v4, "xmd_dns_cache"
 
-    const-string v1, "sdk.connect.error.msg"
+    invoke-virtual {v3, v2, v4}, Lx9/d;->e(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v2, "sdk.connect.error.msg"
 
     invoke-virtual {v0}, Ljava/net/URISyntaxException;->getMessage()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v7, v1, v0}, Ls9/a;->o(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v2, v0}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_9
+    const-string v0, "sdk.connect.error.step"
+
+    const-string v2, "exception"
+
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "sdk.connect.result"
+
+    const-string v2, "failed"
+
+    invoke-virtual {v1, v0, v2}, Lt9/b;->o(Ljava/lang/String;Ljava/lang/String;)V
+
+    const/16 v16, 0x0
+
+    return v16
 .end method
 
 .method public final declared-synchronized m()V
@@ -1702,7 +1820,7 @@
 
     const-string v1, "stop"
 
-    invoke-static {v0, v1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     iget-wide v0, p0, Lcom/xiaomi/ai/core/XMDChannel;->j:J
 
@@ -1716,7 +1834,7 @@
 
     const-string v1, "stop\uff1anot available"
 
-    invoke-static {v0, v1}, Lu9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lv9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1731,7 +1849,7 @@
 
     :cond_0
     :try_start_1
-    sget-object v4, Lr9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
+    sget-object v4, Ls9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
 
     new-instance v5, Lcom/xiaomi/ai/core/XMDChannel$a;
 
@@ -1816,21 +1934,19 @@
 
     invoke-direct {p0, v0}, Lcom/xiaomi/ai/core/XMDChannel;->set_log_level(I)V
 
-    new-instance v1, Lw9/a;
+    new-instance v1, Lx9/a;
 
-    invoke-direct {v1, p0}, Lw9/a;-><init>(Ls9/a;)V
+    invoke-direct {v1, p0}, Lx9/a;-><init>(Lt9/b;)V
 
-    iput-object v1, p0, Lcom/xiaomi/ai/core/XMDChannel;->k:Lw9/a;
+    iput-object v1, p0, Lcom/xiaomi/ai/core/XMDChannel;->k:Lx9/a;
 
-    new-instance v1, Lw9/d;
+    new-instance v1, Lx9/d;
 
-    iget-object v3, p0, Ls9/a;->a:LJj/o;
+    iget-object v3, p0, Lt9/b;->a:Lt9/a;
 
     const-string v4, "connection.external_connect_url"
 
-    iget-object v5, v3, LJj/o;->a:Ljava/lang/Object;
-
-    check-cast v5, Ljava/util/HashMap;
+    iget-object v5, v3, Lt9/a;->a:Ljava/util/HashMap;
 
     invoke-virtual {v5, v4}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
@@ -1838,7 +1954,7 @@
 
     if-eqz v5, :cond_1
 
-    invoke-virtual {v3, v4}, LJj/o;->e(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v4}, Lt9/a;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1849,7 +1965,7 @@
 
     const/4 v5, 0x0
 
-    invoke-virtual {v3, v4, v5}, LJj/o;->d(Ljava/lang/String;I)I
+    invoke-virtual {v3, v4, v5}, Lt9/a;->b(Ljava/lang/String;I)I
 
     move-result v4
 
@@ -1878,7 +1994,7 @@
     :cond_4
     const-string v0, "connection.enable_abroad_url"
 
-    invoke-virtual {v3, v0, v5}, LJj/o;->c(Ljava/lang/String;Z)Z
+    invoke-virtual {v3, v0, v5}, Lt9/a;->a(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -1892,9 +2008,9 @@
     const-string v0, "xmd://accessxmd.speech.ai.xiaomi.com/speech/v1.0/longaccess"
 
     :goto_1
-    invoke-direct {v1, p0, v0}, Lw9/d;-><init>(Ls9/a;Ljava/lang/String;)V
+    invoke-direct {v1, p0, v0}, Lx9/d;-><init>(Lt9/b;Ljava/lang/String;)V
 
-    iput-object v1, p0, Ls9/a;->f:Lw9/d;
+    iput-object v1, p0, Lt9/b;->f:Lx9/d;
 
     new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -1902,25 +2018,25 @@
 
     iput-object v0, p0, Lcom/xiaomi/ai/core/XMDChannel;->t:Ljava/util/concurrent/ConcurrentHashMap;
 
-    iget-object v0, p0, Ls9/a;->a:LJj/o;
+    iget-object v0, p0, Lt9/b;->a:Lt9/a;
 
     const-string v1, "connection.dns_fail_count"
 
     const/4 v2, 0x4
 
-    invoke-virtual {v0, v1, v2}, LJj/o;->d(Ljava/lang/String;I)I
+    invoke-virtual {v0, v1, v2}, Lt9/a;->b(Ljava/lang/String;I)I
 
     move-result v0
 
     iput v0, p0, Lcom/xiaomi/ai/core/XMDChannel;->r:I
 
-    iget-object v0, p0, Ls9/a;->a:LJj/o;
+    iget-object v0, p0, Lt9/b;->a:Lt9/a;
 
     const-string v1, "connection.dns_fail_time"
 
     const/16 v2, 0x7d0
 
-    invoke-virtual {v0, v1, v2}, LJj/o;->d(Ljava/lang/String;I)I
+    invoke-virtual {v0, v1, v2}, Lt9/a;->b(Ljava/lang/String;I)I
 
     move-result v0
 

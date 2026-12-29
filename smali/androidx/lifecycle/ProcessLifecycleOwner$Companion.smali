@@ -27,7 +27,7 @@
         "()Landroidx/lifecycle/LifecycleOwner;",
         "Landroid/content/Context;",
         "context",
-        "Lkf/A;",
+        "Lnf/x;",
         "init$lifecycle_process_release",
         "(Landroid/content/Context;)V",
         "init",

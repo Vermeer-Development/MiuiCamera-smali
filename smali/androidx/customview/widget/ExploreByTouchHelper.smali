@@ -229,12 +229,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -916,7 +915,7 @@
 
     invoke-virtual {p2, v2, v3, v0, v3}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-object p2
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -930,17 +929,16 @@
     :cond_1
     invoke-virtual {p2, v3, v2, v3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-object p2
 
     :cond_2
     invoke-virtual {p2, v2, p0, v0, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-object p2
 
     :cond_3
     invoke-virtual {p2, v0, v2, v0, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_0
     return-object p2
 .end method
 
@@ -1016,7 +1014,9 @@
     :cond_4
     if-eqz p0, :cond_5
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_5
     :goto_2
@@ -1059,7 +1059,7 @@
 .end method
 
 .method private moveFocus(ILandroid/graphics/Rect;)Z
-    .locals 9
+    .locals 8
     .param p2    # Landroid/graphics/Rect;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -1067,54 +1067,54 @@
 
     invoke-direct {p0}, Landroidx/customview/widget/ExploreByTouchHelper;->getAllNodes()Landroidx/collection/SparseArrayCompat;
 
-    move-result-object v7
+    move-result-object v0
 
-    iget v0, p0, Landroidx/customview/widget/ExploreByTouchHelper;->mKeyboardFocusedVirtualViewId:I
+    iget v1, p0, Landroidx/customview/widget/ExploreByTouchHelper;->mKeyboardFocusedVirtualViewId:I
 
-    const/high16 v8, -0x80000000
+    const/high16 v7, -0x80000000
 
-    if-ne v0, v8, :cond_0
+    if-ne v1, v7, :cond_0
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     :goto_0
-    move-object v3, v0
+    move-object v3, v1
 
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v7, v0}, Landroidx/collection/SparseArrayCompat;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroidx/collection/SparseArrayCompat;->get(I)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;
+    check-cast v1, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;
 
     goto :goto_0
 
     :goto_1
-    const/4 v0, 0x1
-
-    if-eq p1, v0, :cond_5
-
-    const/4 v1, 0x2
+    const/4 v1, 0x1
 
     if-eq p1, v1, :cond_5
 
-    const/16 v0, 0x11
+    const/4 v2, 0x2
 
-    if-eq p1, v0, :cond_2
+    if-eq p1, v2, :cond_5
 
-    const/16 v0, 0x21
+    const/16 v1, 0x11
 
-    if-eq p1, v0, :cond_2
+    if-eq p1, v1, :cond_2
 
-    const/16 v0, 0x42
+    const/16 v1, 0x21
 
-    if-eq p1, v0, :cond_2
+    if-eq p1, v1, :cond_2
 
-    const/16 v0, 0x82
+    const/16 v1, 0x42
 
-    if-ne p1, v0, :cond_1
+    if-eq p1, v1, :cond_2
+
+    const/16 v1, 0x82
+
+    if-ne p1, v1, :cond_1
 
     goto :goto_2
 
@@ -1133,11 +1133,11 @@
 
     invoke-direct {v4}, Landroid/graphics/Rect;-><init>()V
 
-    iget v0, p0, Landroidx/customview/widget/ExploreByTouchHelper;->mKeyboardFocusedVirtualViewId:I
+    iget v1, p0, Landroidx/customview/widget/ExploreByTouchHelper;->mKeyboardFocusedVirtualViewId:I
 
-    if-eq v0, v8, :cond_3
+    if-eq v1, v7, :cond_3
 
-    invoke-direct {p0, v0, v4}, Landroidx/customview/widget/ExploreByTouchHelper;->getBoundsInParent(ILandroid/graphics/Rect;)V
+    invoke-direct {p0, v1, v4}, Landroidx/customview/widget/ExploreByTouchHelper;->getBoundsInParent(ILandroid/graphics/Rect;)V
 
     goto :goto_3
 
@@ -1158,8 +1158,6 @@
 
     sget-object v2, Landroidx/customview/widget/ExploreByTouchHelper;->NODE_ADAPTER:Landroidx/customview/widget/FocusStrategy$BoundsAdapter;
 
-    move-object v0, v7
-
     move v5, p1
 
     invoke-static/range {v0 .. v5}, Landroidx/customview/widget/FocusStrategy;->findNextFocusInAbsoluteDirection(Ljava/lang/Object;Landroidx/customview/widget/FocusStrategy$CollectionAdapter;Landroidx/customview/widget/FocusStrategy$BoundsAdapter;Ljava/lang/Object;Landroid/graphics/Rect;I)Ljava/lang/Object;
@@ -1168,36 +1166,35 @@
 
     check-cast p1, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_5
-    iget-object p2, p0, Landroidx/customview/widget/ExploreByTouchHelper;->mHost:Landroid/view/View;
+    move v4, p1
 
-    invoke-static {p2}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
+    iget-object p1, p0, Landroidx/customview/widget/ExploreByTouchHelper;->mHost:Landroid/view/View;
 
-    move-result p2
+    invoke-static {p1}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
 
-    if-ne p2, v0, :cond_6
+    move-result p1
 
-    move v5, v0
+    if-ne p1, v1, :cond_6
+
+    :goto_4
+    move v5, v1
+
+    goto :goto_5
+
+    :cond_6
+    const/4 v1, 0x0
 
     goto :goto_4
 
-    :cond_6
-    const/4 p2, 0x0
-
-    move v5, p2
-
-    :goto_4
+    :goto_5
     sget-object v1, Landroidx/customview/widget/ExploreByTouchHelper;->SPARSE_VALUES_ADAPTER:Landroidx/customview/widget/FocusStrategy$CollectionAdapter;
 
     sget-object v2, Landroidx/customview/widget/ExploreByTouchHelper;->NODE_ADAPTER:Landroidx/customview/widget/FocusStrategy$BoundsAdapter;
 
     const/4 v6, 0x0
-
-    move-object v0, v7
-
-    move v4, p1
 
     invoke-static/range {v0 .. v6}, Landroidx/customview/widget/FocusStrategy;->findNextFocusInRelativeDirection(Ljava/lang/Object;Landroidx/customview/widget/FocusStrategy$CollectionAdapter;Landroidx/customview/widget/FocusStrategy$BoundsAdapter;Ljava/lang/Object;IZZ)Ljava/lang/Object;
 
@@ -1205,22 +1202,22 @@
 
     check-cast p1, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;
 
-    :goto_5
+    :goto_6
     if-nez p1, :cond_7
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_7
-    invoke-virtual {v7, p1}, Landroidx/collection/SparseArrayCompat;->indexOfValue(Ljava/lang/Object;)I
+    invoke-virtual {v0, p1}, Landroidx/collection/SparseArrayCompat;->indexOfValue(Ljava/lang/Object;)I
 
     move-result p1
 
-    invoke-virtual {v7, p1}, Landroidx/collection/SparseArrayCompat;->keyAt(I)I
+    invoke-virtual {v0, p1}, Landroidx/collection/SparseArrayCompat;->keyAt(I)I
 
-    move-result v8
+    move-result v7
 
-    :goto_6
-    invoke-virtual {p0, v8}, Landroidx/customview/widget/ExploreByTouchHelper;->requestKeyboardFocusForVirtualView(I)Z
+    :goto_7
+    invoke-virtual {p0, v7}, Landroidx/customview/widget/ExploreByTouchHelper;->requestKeyboardFocusForVirtualView(I)Z
 
     move-result p0
 
@@ -1478,7 +1475,7 @@
 
     if-eq p1, v4, :cond_4
 
-    move v1, v3
+    return v3
 
     :cond_4
     :goto_0
@@ -1555,9 +1552,7 @@
     goto :goto_0
 
     :cond_0
-    move v1, v3
-
-    goto :goto_1
+    return v3
 
     :cond_1
     :pswitch_1
@@ -1575,9 +1570,7 @@
 
     invoke-direct {p0}, Landroidx/customview/widget/ExploreByTouchHelper;->clickKeyboardFocusedVirtualView()Z
 
-    move v1, v2
-
-    goto :goto_1
+    return v2
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/KeyEvent;->hasNoModifiers()Z
@@ -1590,9 +1583,9 @@
 
     invoke-direct {p0, p1, v4}, Landroidx/customview/widget/ExploreByTouchHelper;->moveFocus(ILandroid/graphics/Rect;)Z
 
-    move-result v1
+    move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_3
     invoke-virtual {p1, v2}, Landroid/view/KeyEvent;->hasModifiers(I)Z
@@ -1603,13 +1596,13 @@
 
     invoke-direct {p0, v2, v4}, Landroidx/customview/widget/ExploreByTouchHelper;->moveFocus(ILandroid/graphics/Rect;)Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_4
     :goto_1
     return v1
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x13

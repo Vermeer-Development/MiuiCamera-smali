@@ -630,7 +630,7 @@
 
     invoke-virtual {p0, p1, p2, p3, p4}, Landroidx/datastore/preferences/protobuf/ByteString;->copyToInternal([BIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-lt p2, v1, :cond_1
@@ -641,7 +641,7 @@
 
     invoke-virtual {p0, p1, p2, p3, p4}, Landroidx/datastore/preferences/protobuf/ByteString;->copyToInternal([BIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sub-int/2addr v1, p2
@@ -660,7 +660,6 @@
 
     invoke-virtual {p0, p1, p2, p3, p4}, Landroidx/datastore/preferences/protobuf/ByteString;->copyToInternal([BIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -777,12 +776,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -811,7 +809,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v2
@@ -1141,7 +1141,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/ByteString;->writeToInternal(Ljava/io/OutputStream;II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-lt p2, v1, :cond_1
@@ -1152,7 +1152,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/ByteString;->writeToInternal(Ljava/io/OutputStream;II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sub-int/2addr v1, p2
@@ -1169,7 +1169,6 @@
 
     invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/protobuf/ByteString;->writeToInternal(Ljava/io/OutputStream;II)V
 
-    :goto_0
     return-void
 .end method
 

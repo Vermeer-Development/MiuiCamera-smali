@@ -157,15 +157,13 @@
 
     move-result-object v3
 
-    new-instance p0, Lcom/google/android/exoplayer2/upstream/DataSpec;
+    new-instance v2, Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     iget-wide v4, v0, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeOffset:J
 
     iget-wide v6, v0, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeLength:J
 
-    move-object v2, p0
-
     invoke-direct/range {v2 .. v7}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JJ)V
 
-    return-object p0
+    return-object v2
 .end method

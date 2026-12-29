@@ -220,11 +220,6 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_1
     iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_common/zzsk;->zza:Lcom/google/android/gms/internal/mlkit_common/zzmw;
 
@@ -252,7 +247,9 @@
 
     return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/UnsupportedOperationException;
 
     const-string p2, "Failed to covert logging to UTF-8 byte array"

@@ -347,7 +347,7 @@
 
     invoke-virtual {p4, p0, p3}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return-object p5
 
     :cond_0
     invoke-virtual {p2}, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;->getLiteType()Lcom/google/protobuf/WireFormat$FieldType;
@@ -611,7 +611,7 @@
 
     invoke-virtual {p4, p1, p0}, Lcom/google/protobuf/FieldSet;->addRepeatedField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto :goto_3
+    return-object p5
 
     :cond_3
     sget-object p1, Lcom/google/protobuf/ExtensionSchemaLite$1;->$SwitchMap$com$google$protobuf$WireFormat$FieldType:[I
@@ -655,8 +655,9 @@
 
     invoke-virtual {p4, p1, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    :goto_3
     return-object p5
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -906,7 +907,7 @@
 
     invoke-static {p0, p2, p1, v0}, Lcom/google/protobuf/SchemaUtil;->writeMessageList(ILjava/util/List;Lcom/google/protobuf/Writer;Lcom/google/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
     invoke-interface {p2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
@@ -951,7 +952,7 @@
 
     invoke-static {p0, p2, p1, v0}, Lcom/google/protobuf/SchemaUtil;->writeGroupList(ILjava/util/List;Lcom/google/protobuf/Writer;Lcom/google/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -966,7 +967,7 @@
 
     invoke-static {p0, p2, p1}, Lcom/google/protobuf/SchemaUtil;->writeStringList(ILjava/util/List;Lcom/google/protobuf/Writer;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_3
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -981,7 +982,7 @@
 
     invoke-static {p0, p2, p1}, Lcom/google/protobuf/SchemaUtil;->writeBytesList(ILjava/util/List;Lcom/google/protobuf/Writer;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_4
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1000,7 +1001,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeInt32List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_5
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1019,7 +1020,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeSInt64List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_6
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1038,7 +1039,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeSInt32List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_7
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1057,7 +1058,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeSFixed64List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_8
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1076,7 +1077,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeSFixed32List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_9
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1095,7 +1096,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeUInt32List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_a
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1114,7 +1115,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeBoolList(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_b
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1133,7 +1134,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeFixed32List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_c
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1152,7 +1153,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeFixed64List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_d
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1171,7 +1172,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeInt32List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_e
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1190,7 +1191,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeUInt64List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_f
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1209,7 +1210,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeInt64List(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_10
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1228,7 +1229,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeFloatList(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_11
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1247,7 +1248,7 @@
 
     invoke-static {v0, p2, p1, p0}, Lcom/google/protobuf/SchemaUtil;->writeDoubleList(ILjava/util/List;Lcom/google/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lcom/google/protobuf/ExtensionSchemaLite$1;->$SwitchMap$com$google$protobuf$WireFormat$FieldType:[I
@@ -1264,7 +1265,9 @@
 
     packed-switch v0, :pswitch_data_1
 
-    goto/16 :goto_0
+    :cond_1
+    :goto_0
+    return-void
 
     :pswitch_12
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1293,7 +1296,7 @@
 
     invoke-interface {p1, p0, v0, p2}, Lcom/google/protobuf/Writer;->writeMessage(ILjava/lang/Object;Lcom/google/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_13
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1322,7 +1325,7 @@
 
     invoke-interface {p1, p0, v0, p2}, Lcom/google/protobuf/Writer;->writeGroup(ILjava/lang/Object;Lcom/google/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_14
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1337,7 +1340,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeString(ILjava/lang/String;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_15
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1352,7 +1355,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeBytes(ILcom/google/protobuf/ByteString;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_16
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1371,7 +1374,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeInt32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_17
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1390,7 +1393,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Lcom/google/protobuf/Writer;->writeSInt64(IJ)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_18
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1409,7 +1412,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeSInt32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_19
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1428,7 +1431,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Lcom/google/protobuf/Writer;->writeSFixed64(IJ)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1a
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1447,7 +1450,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeSFixed32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1b
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1466,7 +1469,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeUInt32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1c
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1485,7 +1488,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeBool(IZ)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1d
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1504,7 +1507,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeFixed32(II)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1e
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1523,7 +1526,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Lcom/google/protobuf/Writer;->writeFixed64(IJ)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1f
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1542,7 +1545,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeInt32(II)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_20
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1561,7 +1564,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Lcom/google/protobuf/Writer;->writeUInt64(IJ)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_21
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1580,7 +1583,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Lcom/google/protobuf/Writer;->writeInt64(IJ)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_22
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1599,7 +1602,7 @@
 
     invoke-interface {p1, p0, p2}, Lcom/google/protobuf/Writer;->writeFloat(IF)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_23
     invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1618,8 +1621,6 @@
 
     invoke-interface {p1, p0, v0, v1}, Lcom/google/protobuf/Writer;->writeDouble(ID)V
 
-    :cond_1
-    :goto_0
     return-void
 
     :pswitch_data_0

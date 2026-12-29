@@ -75,12 +75,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -240,7 +239,7 @@
 
     iput-object p1, p0, Landroidx/preference/EditTextPreferenceDialogFragmentCompat;->mText:Ljava/lang/CharSequence;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string v0, "EditTextPreferenceDialogFragment.text"
@@ -251,7 +250,6 @@
 
     iput-object p1, p0, Landroidx/preference/EditTextPreferenceDialogFragmentCompat;->mText:Ljava/lang/CharSequence;
 
-    :goto_0
     return-void
 .end method
 
@@ -374,7 +372,7 @@
 
     invoke-direct {p0, v1}, Landroidx/preference/EditTextPreferenceDialogFragmentCompat;->setPendingShowSoftInputRequest(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object v0, p0, Landroidx/preference/EditTextPreferenceDialogFragmentCompat;->mEditText:Landroid/widget/EditText;
@@ -391,13 +389,12 @@
 
     invoke-virtual {v0, p0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     :goto_0
     invoke-direct {p0, v1}, Landroidx/preference/EditTextPreferenceDialogFragmentCompat;->setPendingShowSoftInputRequest(Z)V
 
     :cond_3
-    :goto_1
     return-void
 .end method

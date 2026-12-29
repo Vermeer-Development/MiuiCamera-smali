@@ -38,7 +38,7 @@
     .end annotation
 .end field
 
-.field public j:Lf0/P;
+.field public j:Lh0/U;
 
 
 # direct methods
@@ -50,7 +50,7 @@
     return-void
 .end method
 
-.method public static Df(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;I)V
+.method public static Ef(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;I)V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->i:Ljava/util/List;
@@ -65,7 +65,7 @@
 
     const-string v2, "select kaleidoscope "
 
-    invoke-static {p1, v2, v1}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v2, v1}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     iget v1, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->d:I
 
@@ -165,21 +165,21 @@
     invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPosition(I)V
 
     :cond_4
-    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->j:Lf0/P;
+    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->j:Lh0/U;
 
     iget-object p1, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-virtual {p0, p1}, Lf0/P;->i(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lh0/U;->i(Ljava/lang/String;)V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "M_miLive_"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -187,31 +187,31 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_mi_live_kaleidoscope_name"
 
     iget-object v1, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-virtual {p0, v1, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v1, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p0
 
@@ -219,13 +219,13 @@
 
     iget-object p1, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-interface {p0, p1}, LV3/B;->P1(Ljava/lang/String;)V
+    invoke-interface {p0, p1}, LX3/B;->P1(Ljava/lang/String;)V
 
     :cond_5
     return-void
 .end method
 
-.method public static synthetic Ff(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
+.method public static synthetic Gf(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -233,7 +233,7 @@
     return-object p0
 .end method
 
-.method public static synthetic Kf(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
+.method public static synthetic Lf(Lcom/xiaomi/milive/ui/FragmentKaleidoscope;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -243,10 +243,10 @@
 
 
 # virtual methods
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -254,19 +254,19 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
@@ -360,29 +360,29 @@
 
     iput p1, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->d:I
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/P;
+    const-class v1, Lh0/U;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/P;
+    check-cast v0, Lh0/U;
 
-    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->j:Lf0/P;
+    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->j:Lh0/U;
 
-    invoke-virtual {v0}, Lf0/P;->getItems()Ljava/util/List;
+    invoke-virtual {v0}, Lh0/U;->getItems()Ljava/util/List;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->i:Ljava/util/List;
 
-    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->j:Lf0/P;
+    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->j:Lh0/U;
 
-    invoke-virtual {v0}, Lf0/P;->h()Ljava/lang/String;
+    invoke-virtual {v0}, Lh0/U;->h()Ljava/lang/String;
 
     move-result-object v0
 
@@ -444,11 +444,9 @@
 
     iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->c:Lcom/xiaomi/milive/ui/FragmentKaleidoscope$KaleidoscopeAdapterCV;
 
-    new-instance v1, LA/P1;
+    new-instance v1, LC/O1;
 
-    const/16 v2, 0x8
-
-    invoke-direct {v1, p0, v2}, LA/P1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0}, LC/O1;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setOnItemSelectListener(Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;)V
 
@@ -504,7 +502,7 @@
 
     invoke-direct {v0, v1, v2}, Lcom/android/camera/fragment/EffectItemAdapter$EffectItemPadding;-><init>(Landroid/content/Context;I)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v1
 
@@ -625,15 +623,15 @@
 
     if-ne p3, p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA3/v0;
+    new-instance p1, LC/k;
 
-    const/16 p2, 0x14
+    const/16 p2, 0x13
 
-    invoke-direct {p1, p2}, LA3/v0;-><init>(I)V
+    invoke-direct {p1, p2}, LC/k;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -653,15 +651,15 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LV3/l1;
+    new-instance p1, Lcom/xiaomi/milive/mode/a;
 
-    const/16 p2, 0x1c
+    const/4 p2, 0x5
 
-    invoke-direct {p1, p2}, LV3/l1;-><init>(I)V
+    invoke-direct {p1, p2}, Lcom/xiaomi/milive/mode/a;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -672,7 +670,7 @@
 .method public final setItemInCenter(I)V
     .locals 2
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -735,7 +733,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentKaleidoscope;->b:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
@@ -768,19 +766,19 @@
         }
     .end annotation
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result p2
 
     if-eqz p2, :cond_0
 
-    sget-boolean p2, LG7/b;->i:Z
+    sget-boolean p2, LI7/c;->i:Z
 
-    sget-object p2, LG7/b$b;->a:LG7/b;
+    sget-object p2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean p2, LG7/c;->c:Z
+    sget-boolean p2, LI7/d;->c:Z
 
     if-eqz p2, :cond_0
 
@@ -829,7 +827,7 @@
 
     move-result p2
 
-    sget-boolean v1, Ls0/e;->n:Z
+    sget-boolean v1, Lu0/d;->n:Z
 
     if-eqz v1, :cond_1
 
@@ -875,7 +873,7 @@
 
     iget-object v2, v2, Lcom/xiaomi/milive/ui/FragmentKaleidoscope$KaleidoscopeAdapterCV;->a:Ljava/util/List;
 
-    invoke-static {p2, v1, v2}, LVa/a;->d(IILjava/util/List;)I
+    invoke-static {p2, v1, v2}, LC/T1;->d(IILjava/util/List;)I
 
     move-result v1
 
@@ -916,7 +914,7 @@
     check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
 
     :cond_2
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -954,7 +952,7 @@
 
     sub-int/2addr v3, v4
 
-    sget-boolean v4, Ls0/e;->n:Z
+    sget-boolean v4, Lu0/d;->n:Z
 
     const v5, 0x7f07057f
 
@@ -982,7 +980,7 @@
     move-result v4
 
     :goto_1
-    sget-boolean v7, Ls0/e;->n:Z
+    sget-boolean v7, Lu0/d;->n:Z
 
     const/4 v8, 0x3
 
@@ -994,7 +992,7 @@
 
     if-eqz v7, :cond_5
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v0
 
@@ -1074,7 +1072,7 @@
     goto :goto_2
 
     :cond_5
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v6
 
@@ -1092,7 +1090,7 @@
 
     sub-int/2addr v3, v4
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 

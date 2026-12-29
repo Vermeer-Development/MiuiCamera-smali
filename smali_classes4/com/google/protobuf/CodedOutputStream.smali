@@ -964,11 +964,11 @@
 
     cmp-long v0, v0, v2
 
+    const/4 v1, 0x1
+
     if-nez v0, :cond_0
 
-    const/4 p0, 0x1
-
-    return p0
+    return v1
 
     :cond_0
     cmp-long v0, p0, v2
@@ -980,11 +980,11 @@
     return p0
 
     :cond_1
-    const-wide v0, -0x800000000L
+    const-wide v4, -0x800000000L
 
-    and-long/2addr v0, p0
+    and-long/2addr v4, p0
 
-    cmp-long v0, v0, v2
+    cmp-long v0, v4, v2
 
     if-eqz v0, :cond_2
 
@@ -1004,15 +1004,15 @@
 
     and-long/2addr v4, p0
 
-    cmp-long v1, v4, v2
+    cmp-long v4, v4, v2
 
-    if-eqz v1, :cond_3
+    if-eqz v4, :cond_3
 
     add-int/lit8 v0, v0, 0x2
 
-    const/16 v1, 0xe
+    const/16 v4, 0xe
 
-    ushr-long/2addr p0, v1
+    ushr-long/2addr p0, v4
 
     :cond_3
     const-wide/16 v4, -0x4000
@@ -1023,7 +1023,7 @@
 
     if-eqz p0, :cond_4
 
-    add-int/lit8 v0, v0, 0x1
+    add-int/2addr v0, v1
 
     :cond_4
     return v0
@@ -1147,7 +1147,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 10
     :cond_1
@@ -1155,7 +1155,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     .line 11

@@ -61,7 +61,7 @@
 .end method
 
 .method public init(Landroid/content/Context;)V
-    .locals 21
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -81,11 +81,11 @@
 
     const-wide/high16 v7, 0x4000000000000000L    # 2.0
 
-    const-wide v15, 0x400921fb54442d18L    # Math.PI
+    const-wide v11, 0x400921fb54442d18L    # Math.PI
 
-    const-wide v17, 0x4056800000000000L    # 90.0
+    const-wide v15, 0x4056800000000000L    # 90.0
 
-    const-wide v19, 0x4066800000000000L    # 180.0
+    const-wide v13, 0x4066800000000000L    # 180.0
 
     if-nez v2, :cond_1
 
@@ -145,7 +145,7 @@
 
     iput v6, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mOutterRectTop:I
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v2
 
@@ -157,7 +157,7 @@
 
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mOutterRectLeft:I
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v2
 
@@ -191,11 +191,7 @@
 
     iput-wide v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mOutterTan:D
 
-    move-wide v11, v15
-
-    move-wide/from16 v13, v19
-
-    invoke-static/range {v9 .. v14}, LA/A2;->a(DDD)D
+    invoke-static/range {v9 .. v14}, LC/T1;->a(DDD)D
 
     move-result-wide v4
 
@@ -211,9 +207,9 @@
 
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mOutterSweepAngle:F
 
-    sub-double v4, v17, v4
+    sub-double v4, v15, v4
 
-    add-double v4, v4, v19
+    add-double/2addr v4, v13
 
     double-to-float v2, v4
 
@@ -255,7 +251,7 @@
 
     iput-wide v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mMiddleDisplayRadius:D
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v2
 
@@ -269,7 +265,7 @@
 
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mMiddleRectLeft:F
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v2
 
@@ -311,7 +307,7 @@
 
     iput-wide v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mMiddleTan:D
 
-    invoke-static/range {v9 .. v14}, LA/A2;->a(DDD)D
+    invoke-static/range {v9 .. v14}, LC/T1;->a(DDD)D
 
     move-result-wide v2
 
@@ -327,9 +323,9 @@
 
     iput v4, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mMiddleSweepAngle:F
 
-    sub-double v17, v17, v2
+    sub-double/2addr v15, v2
 
-    add-double v2, v17, v19
+    add-double v2, v15, v13
 
     double-to-float v2, v2
 
@@ -390,11 +386,7 @@
 
     iput-wide v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mOutterTan:D
 
-    move-wide v11, v15
-
-    move-wide/from16 v13, v19
-
-    invoke-static/range {v9 .. v14}, LA/A2;->a(DDD)D
+    invoke-static/range {v9 .. v14}, LC/T1;->a(DDD)D
 
     move-result-wide v4
 
@@ -410,9 +402,9 @@
 
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mOutterSweepAngle:F
 
-    sub-double v4, v17, v4
+    sub-double v4, v15, v4
 
-    add-double v4, v4, v17
+    add-double/2addr v4, v15
 
     double-to-float v2, v4
 
@@ -494,7 +486,7 @@
 
     iput-wide v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mMiddleTan:D
 
-    invoke-static/range {v9 .. v14}, LA/A2;->a(DDD)D
+    invoke-static/range {v9 .. v14}, LC/T1;->a(DDD)D
 
     move-result-wide v2
 
@@ -510,9 +502,9 @@
 
     iput v4, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mMiddleSweepAngle:F
 
-    sub-double v2, v17, v2
+    sub-double v2, v15, v2
 
-    add-double v2, v2, v17
+    add-double/2addr v2, v15
 
     double-to-float v2, v2
 
@@ -615,13 +607,13 @@
 
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mFocusLengthValueSize:F
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060a00
 
     const/4 v4, 0x1
 
-    invoke-virtual {v2, v3, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v4}, La0/d;->a(IZ)I
 
     move-result v2
 
@@ -635,11 +627,11 @@
 
     iget-object v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mFocusLengthValuePaint:Landroid/text/TextPaint;
 
-    sget-object v3, LY/d;->c:LY/d;
+    sget-object v3, La0/d;->c:La0/d;
 
     const v5, 0x7f0609fc
 
-    invoke-virtual {v3, v5, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v3, v5, v4}, La0/d;->a(IZ)I
 
     move-result v3
 
@@ -649,7 +641,7 @@
 
     if-nez v2, :cond_2
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v2
 
@@ -761,7 +753,7 @@
 
     iput-object v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mMiddleRectF:Landroid/graphics/RectF;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v1
 
@@ -915,7 +907,7 @@
     iput v1, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mDrawArcStartAngle:F
 
     :goto_2
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalCineMasterSliderApertureDrawAdapter;->initAngle()V
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalCineMasterSliderApertureDrawAdapter;->initAngle()V
 
     new-instance v1, Ljava/lang/StringBuilder;
 

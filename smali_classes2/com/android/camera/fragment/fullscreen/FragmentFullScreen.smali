@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/V;
-.implements LV3/Y;
+.implements LX3/V;
+.implements LX3/Y;
 
 
 # instance fields
@@ -26,7 +26,32 @@
 
 
 # virtual methods
-.method public final Mh()Z
+.method public final Cd(I)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->a:Landroid/view/View;
+
+    if-nez v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 p1, 0x0
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string v0, "setScreenLightColor: get NP"
+
+    invoke-static {p0, v0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_0
+    invoke-virtual {v0, p1}, Landroid/view/View;->setBackgroundColor(I)V
+
+    return-void
+.end method
+
+.method public final Nh()Z
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->b:Landroid/view/View;
@@ -50,7 +75,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v0, "showScreenLight, fragment is not resumed"
+    const-string v0, "showScreenLight, fragment is not resumed"
 
     new-array v2, v1, [Ljava/lang/Object;
 
@@ -61,23 +86,25 @@
     :cond_1
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v2, "showScreenLight"
+    const-string v2, "showScreenLight"
 
     new-array v3, v1, [Ljava/lang/Object;
 
     invoke-static {v0, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->F()V
+    invoke-virtual {v0}, LI7/c;->F()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->a:Landroid/view/View;
 
-    new-instance v2, LO1/u;
+    new-instance v2, LJ1/f;
 
-    invoke-direct {v2, v1}, LO1/u;-><init>(I)V
+    const/4 v3, 0x2
+
+    invoke-direct {v2, v3}, LJ1/f;-><init>(I)V
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -85,15 +112,15 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object p0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->a:Landroid/view/View;
 
-    invoke-direct {v0, p0}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p0}, LQ/a;-><init>(Landroid/view/View;)V
 
     const/16 p0, 0x64
 
-    iput p0, v0, LO/c;->c:I
+    iput p0, v0, LQ/c;->c:I
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -106,7 +133,7 @@
     return p0
 .end method
 
-.method public final be()V
+.method public final ee()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->b:Landroid/view/View;
@@ -144,23 +171,25 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance v0, LO/b;
+    new-instance v0, LQ/b;
 
     iget-object v1, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->a:Landroid/view/View;
 
-    invoke-direct {v0, v1}, LO/b;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v1}, LQ/b;-><init>(Landroid/view/View;)V
 
     const/16 v1, 0xc8
 
-    iput v1, v0, LO/c;->c:I
+    iput v1, v0, LQ/c;->c:I
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
     move-result-object v0
 
-    new-instance v1, Le2/a;
+    new-instance v1, LC/W;
 
-    invoke-direct {v1, p0}, Le2/a;-><init>(Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;)V
+    const/4 v2, 0x1
+
+    invoke-direct {v1, p0, v2}, LC/W;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lio/reactivex/Completable;->subscribe(Lio/reactivex/functions/Action;)Lio/reactivex/disposables/Disposable;
 
@@ -252,20 +281,19 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->be()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->ee()V
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->c:Z
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->c:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -282,68 +310,43 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->F()V
-
-    return-void
-.end method
-
-.method public final register(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    const-class v0, LV3/V;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0}, LI7/c;->F()V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/V;
+    const-class v0, LX3/V;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public final zd(I)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/fullscreen/FragmentFullScreen;->a:Landroid/view/View;
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    if-nez v0, :cond_0
+    const-class v0, LX3/V;
 
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    check-cast p1, LU3/g;
 
-    const/4 p1, 0x0
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    new-array p1, p1, [Ljava/lang/Object;
-
-    const-string v0, "setScreenLightColor: get NP"
-
-    invoke-static {p0, v0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-
-    :cond_0
-    invoke-virtual {v0, p1}, Landroid/view/View;->setBackgroundColor(I)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method

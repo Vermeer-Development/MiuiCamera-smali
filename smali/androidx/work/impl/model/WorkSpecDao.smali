@@ -22,7 +22,7 @@
         "",
         "Landroidx/work/impl/model/WorkSpec;",
         "workSpec",
-        "Lkf/A;",
+        "Lnf/x;",
         "insertWorkSpec",
         "(Landroidx/work/impl/model/WorkSpec;)V",
         "",
@@ -74,13 +74,13 @@
         "(Ljava/util/List;)Ljava/util/List;",
         "getWorkStatusPojoLiveDataForIds",
         "(Ljava/util/List;)Landroidx/lifecycle/LiveData;",
-        "LVg/e;",
+        "LYg/f;",
         "getWorkStatusPojoFlowDataForIds",
-        "(Ljava/util/List;)LVg/e;",
+        "(Ljava/util/List;)LYg/f;",
         "tag",
         "getWorkStatusPojoForTag",
         "getWorkStatusPojoFlowForTag",
-        "(Ljava/lang/String;)LVg/e;",
+        "(Ljava/lang/String;)LYg/f;",
         "getWorkStatusPojoLiveDataForTag",
         "(Ljava/lang/String;)Landroidx/lifecycle/LiveData;",
         "getWorkStatusPojoForName",
@@ -92,7 +92,7 @@
         "getAllUnfinishedWork",
         "",
         "hasUnfinishedWorkFlow",
-        "()LVg/e;",
+        "()LYg/f;",
         "startTime",
         "markWorkSpecScheduled",
         "(Ljava/lang/String;J)I",
@@ -378,7 +378,7 @@
     .end annotation
 .end method
 
-.method public abstract getWorkStatusPojoFlowDataForIds(Ljava/util/List;)LVg/e;
+.method public abstract getWorkStatusPojoFlowDataForIds(Ljava/util/List;)LYg/f;
     .annotation build Landroidx/room/Query;
         value = "SELECT id, state, output, run_attempt_count, generation, required_network_type, required_network_request, requires_charging, requires_device_idle, requires_battery_not_low, requires_storage_not_low, trigger_content_update_delay, trigger_max_content_delay, content_uri_triggers, initial_delay, interval_duration, flex_duration, backoff_policy, backoff_delay_duration, last_enqueue_time, period_count, next_schedule_time_override, stop_reason FROM workspec WHERE id IN (:ids)"
     .end annotation
@@ -392,7 +392,7 @@
             "Ljava/util/List<",
             "Ljava/lang/String;",
             ">;)",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;",
             ">;>;"
@@ -400,7 +400,7 @@
     .end annotation
 .end method
 
-.method public abstract getWorkStatusPojoFlowForName(Ljava/lang/String;)LVg/e;
+.method public abstract getWorkStatusPojoFlowForName(Ljava/lang/String;)LYg/f;
     .annotation build Landroidx/room/Query;
         value = "SELECT id, state, output, run_attempt_count, generation, required_network_type, required_network_request, requires_charging, requires_device_idle, requires_battery_not_low, requires_storage_not_low, trigger_content_update_delay, trigger_max_content_delay, content_uri_triggers, initial_delay, interval_duration, flex_duration, backoff_policy, backoff_delay_duration, last_enqueue_time, period_count, next_schedule_time_override, stop_reason FROM workspec WHERE id IN (SELECT work_spec_id FROM workname WHERE name=:name)"
     .end annotation
@@ -413,7 +413,7 @@
             "(",
             "Ljava/lang/String;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;",
             ">;>;"
@@ -421,7 +421,7 @@
     .end annotation
 .end method
 
-.method public abstract getWorkStatusPojoFlowForTag(Ljava/lang/String;)LVg/e;
+.method public abstract getWorkStatusPojoFlowForTag(Ljava/lang/String;)LYg/f;
     .annotation build Landroidx/room/Query;
         value = "SELECT id, state, output, run_attempt_count, generation, required_network_type, required_network_request, requires_charging, requires_device_idle, requires_battery_not_low, requires_storage_not_low, trigger_content_update_delay, trigger_max_content_delay, content_uri_triggers, initial_delay, interval_duration, flex_duration, backoff_policy, backoff_delay_duration, last_enqueue_time, period_count, next_schedule_time_override, stop_reason FROM workspec WHERE id IN\n            (SELECT work_spec_id FROM worktag WHERE tag=:tag)"
     .end annotation
@@ -434,7 +434,7 @@
             "(",
             "Ljava/lang/String;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;",
             ">;>;"
@@ -576,7 +576,7 @@
     .end annotation
 .end method
 
-.method public abstract hasUnfinishedWorkFlow()LVg/e;
+.method public abstract hasUnfinishedWorkFlow()LYg/f;
     .annotation build Landroidx/room/Query;
         value = "SELECT COUNT(*) > 0 FROM workspec WHERE state NOT IN (2, 3, 5) LIMIT 1"
     .end annotation
@@ -584,7 +584,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/lang/Boolean;",
             ">;"
         }

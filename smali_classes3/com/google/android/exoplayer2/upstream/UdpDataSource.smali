@@ -255,16 +255,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_2
-
     :cond_0
     new-instance v1, Ljava/net/DatagramSocket;
 
@@ -292,7 +282,9 @@
 
     return-wide p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/upstream/UdpDataSource$UdpDataSourceException;
 
     const/16 v0, 0x7d1
@@ -301,7 +293,9 @@
 
     throw p1
 
-    :goto_2
+    :catch_1
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/upstream/UdpDataSource$UdpDataSourceException;
 
     const/16 v0, 0x7d6
@@ -356,19 +350,11 @@
 
     invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/upstream/BaseDataSource;->bytesTransferred(I)V
 
-    goto :goto_2
+    goto :goto_0
 
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance p1, Lcom/google/android/exoplayer2/upstream/UdpDataSource$UdpDataSourceException;
 
     const/16 p2, 0x7d1
@@ -377,7 +363,9 @@
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/upstream/UdpDataSource$UdpDataSourceException;
 
     const/16 p2, 0x7d2
@@ -387,7 +375,7 @@
     throw p1
 
     :cond_1
-    :goto_2
+    :goto_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/upstream/UdpDataSource;->packet:Ljava/net/DatagramPacket;
 
     invoke-virtual {v0}, Ljava/net/DatagramPacket;->getLength()I

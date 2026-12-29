@@ -24,7 +24,7 @@
         "auth",
         "Lcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;",
         "callback",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerFURender",
         "([BLcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;)V",
         "encryptInfo",

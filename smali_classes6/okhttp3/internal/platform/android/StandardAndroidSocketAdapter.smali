@@ -101,11 +101,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sslSocketClass"
+    const-string v0, "sslSocketClass"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sslSocketFactoryClass"
+    const-string v0, "sslSocketFactoryClass"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -127,7 +127,7 @@
 .method public matchesSocketFactory(Ljavax/net/ssl/SSLSocketFactory;)Z
     .locals 1
 
-    const-string/jumbo v0, "sslSocketFactory"
+    const-string v0, "sslSocketFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -143,13 +143,13 @@
 .method public trustManager(Ljavax/net/ssl/SSLSocketFactory;)Ljavax/net/ssl/X509TrustManager;
     .locals 1
 
-    const-string/jumbo v0, "sslSocketFactory"
+    const-string v0, "sslSocketFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     iget-object p0, p0, Lokhttp3/internal/platform/android/StandardAndroidSocketAdapter;->paramClass:Ljava/lang/Class;
 
-    const-string/jumbo v0, "sslParameters"
+    const-string v0, "sslParameters"
 
     invoke-static {p1, p0, v0}, Lokhttp3/internal/Util;->readFieldOrNull(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -157,7 +157,7 @@
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const-string/jumbo p1, "x509TrustManager"
+    const-string p1, "x509TrustManager"
 
     const-class v0, Ljavax/net/ssl/X509TrustManager;
 
@@ -169,15 +169,15 @@
 
     if-nez p1, :cond_0
 
-    const-string/jumbo p1, "trustManager"
+    const-string p1, "trustManager"
 
     invoke-static {p0, v0, p1}, Lokhttp3/internal/Util;->readFieldOrNull(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p0
 
-    move-object p1, p0
+    check-cast p0, Ljavax/net/ssl/X509TrustManager;
 
-    check-cast p1, Ljavax/net/ssl/X509TrustManager;
+    return-object p0
 
     :cond_0
     return-object p1

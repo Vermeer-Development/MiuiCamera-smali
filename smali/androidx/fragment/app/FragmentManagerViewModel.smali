@@ -220,22 +220,21 @@
 
     const/4 v2, 0x2
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     invoke-static {v2}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
 
     move-result p0
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_2
 
     const-string p0, "Ignoring addRetainedFragment as the state is already saved"
 
     invoke-static {v1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     iget-object v0, p0, Landroidx/fragment/app/FragmentManagerViewModel;->mRetainedFragments:Ljava/util/HashMap;
 
     iget-object v3, p1, Landroidx/fragment/app/Fragment;->mWho:Ljava/lang/String;
@@ -244,11 +243,11 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
-    :cond_2
+    :cond_1
     iget-object p0, p0, Landroidx/fragment/app/FragmentManagerViewModel;->mRetainedFragments:Ljava/util/HashMap;
 
     iget-object v0, p1, Landroidx/fragment/app/Fragment;->mWho:Ljava/lang/String;
@@ -259,7 +258,7 @@
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -275,7 +274,8 @@
 
     invoke-static {v1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_3
+    :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -373,7 +373,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -383,7 +383,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Landroidx/fragment/app/FragmentManagerViewModel;
@@ -418,16 +418,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -739,7 +733,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "onCleared called for "
+    const-string/jumbo v1, "onCleared called for "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -774,22 +768,21 @@
 
     const/4 v2, 0x2
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     invoke-static {v2}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
 
     move-result p0
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     const-string p0, "Ignoring removeRetainedFragment as the state is already saved"
 
     invoke-static {v1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     iget-object p0, p0, Landroidx/fragment/app/FragmentManagerViewModel;->mRetainedFragments:Ljava/util/HashMap;
 
     iget-object v0, p1, Landroidx/fragment/app/Fragment;->mWho:Ljava/lang/String;
@@ -798,13 +791,13 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
     invoke-static {v2}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -820,7 +813,7 @@
 
     invoke-static {v1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_2
+    :cond_1
     return-void
 .end method
 

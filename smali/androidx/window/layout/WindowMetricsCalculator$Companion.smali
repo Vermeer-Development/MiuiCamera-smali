@@ -27,13 +27,13 @@
         "()Landroidx/window/layout/WindowMetricsCalculator;",
         "Landroidx/window/layout/WindowMetricsCalculatorDecorator;",
         "overridingDecorator",
-        "Lkf/A;",
+        "Lnf/x;",
         "overrideDecorator",
         "(Landroidx/window/layout/WindowMetricsCalculatorDecorator;)V",
         "reset",
         "Lkotlin/Function1;",
         "decorator",
-        "Lzf/l;",
+        "LCf/l;",
         "window_release"
     }
     k = 0x1
@@ -49,10 +49,10 @@
 # static fields
 .field static final synthetic $$INSTANCE:Landroidx/window/layout/WindowMetricsCalculator$Companion;
 
-.field private static decorator:Lzf/l;
+.field private static decorator:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/window/layout/WindowMetricsCalculator;",
             "+",
@@ -75,7 +75,7 @@
 
     sget-object v0, Landroidx/window/layout/WindowMetricsCalculator$Companion$decorator$1;->INSTANCE:Landroidx/window/layout/WindowMetricsCalculator$Companion$decorator$1;
 
-    sput-object v0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:Lzf/l;
+    sput-object v0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:LCf/l;
 
     return-void
 .end method
@@ -93,11 +93,11 @@
 .method public final getOrCreate()Landroidx/window/layout/WindowMetricsCalculator;
     .locals 1
 
-    sget-object p0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:Lzf/l;
+    sget-object p0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:LCf/l;
 
     sget-object v0, Landroidx/window/layout/WindowMetricsCalculatorCompat;->INSTANCE:Landroidx/window/layout/WindowMetricsCalculatorCompat;
 
-    invoke-interface {p0, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -117,7 +117,7 @@
     .annotation build Landroidx/window/core/ExperimentalWindowApi;
     .end annotation
 
-    const-string p0, "overridingDecorator"
+    const-string/jumbo p0, "overridingDecorator"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -125,7 +125,7 @@
 
     invoke-direct {p0, p1}, Landroidx/window/layout/WindowMetricsCalculator$Companion$overrideDecorator$1;-><init>(Ljava/lang/Object;)V
 
-    sput-object p0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:Lzf/l;
+    sput-object p0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:LCf/l;
 
     return-void
 .end method
@@ -143,7 +143,7 @@
 
     sget-object p0, Landroidx/window/layout/WindowMetricsCalculator$Companion$reset$1;->INSTANCE:Landroidx/window/layout/WindowMetricsCalculator$Companion$reset$1;
 
-    sput-object p0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:Lzf/l;
+    sput-object p0, Landroidx/window/layout/WindowMetricsCalculator$Companion;->decorator:LCf/l;
 
     return-void
 .end method

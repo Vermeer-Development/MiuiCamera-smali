@@ -27,7 +27,7 @@
         "(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;",
         "deadlineNanoTime",
         "(J)Lokio/Timeout;",
-        "Lkf/A;",
+        "Lnf/x;",
         "throwIfReached",
         "()V",
         "okio"
@@ -68,7 +68,7 @@
 .method public timeout(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
     .locals 0
 
-    const-string/jumbo p1, "unit"
+    const-string p1, "unit"
 
     invoke-static {p3, p1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

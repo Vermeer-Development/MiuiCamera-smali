@@ -57,7 +57,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->mComposeFile:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {}, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->BeginComposeFileJni()V
 
@@ -77,7 +77,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->mComposeFile:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {}, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->CancelComposeFileJni()V
 
@@ -126,7 +126,7 @@
 
     iget-wide p3, p0, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->mComposeFile:J
 
-    invoke-static {p3, p4, p1, p2}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {p3, p4, p1, p2}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     const/4 p0, 0x1
 
@@ -146,7 +146,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->mComposeFile:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {}, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->DestructMediaComposeFileJni()V
 
@@ -190,7 +190,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->mComposeFile:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {p1}, Lcom/xiaomi/Video2GifEditer/MediaComposeFile;->SetComposeNotifyJni(Lcom/xiaomi/Video2GifEditer/EffectNotifier;)V
 

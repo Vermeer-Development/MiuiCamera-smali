@@ -70,7 +70,7 @@
 
     const-string/jumbo v0, "v_"
 
-    invoke-static {p1, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -86,7 +86,7 @@
 
     invoke-direct {p1, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1}, Ljc/y;->l(Ljava/io/File;)V
+    invoke-static {p1}, Llc/x;->l(Ljava/io/File;)V
 
     return-void
 .end method

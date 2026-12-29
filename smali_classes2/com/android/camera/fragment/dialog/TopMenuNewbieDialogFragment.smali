@@ -92,11 +92,11 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/dialog/TopMenuNewbieDialogFragment;->c:Landroid/view/View;
 
-    new-instance p2, LF1/h;
+    new-instance p2, LS2/c;
 
     const/4 p3, 0x1
 
-    invoke-direct {p2, p0, p3}, LF1/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, p3}, LS2/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -170,7 +170,7 @@
 
     const-string v0, " down/up: "
 
-    invoke-static {p2, p3, v0}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, v0}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p3
 
@@ -265,7 +265,7 @@
     :cond_1
     const p1, 0x4191745d
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 

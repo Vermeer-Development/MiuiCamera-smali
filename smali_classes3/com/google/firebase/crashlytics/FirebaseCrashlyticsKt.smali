@@ -12,14 +12,14 @@
         "Lcom/google/firebase/crashlytics/FirebaseCrashlytics;",
         "Lkotlin/Function1;",
         "Lcom/google/firebase/crashlytics/KeyValueBuilder;",
-        "Lkf/A;",
+        "Lnf/x;",
         "init",
         "setCustomKeys",
-        "(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;Lzf/l;)V",
+        "(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;LCf/l;)V",
         "",
         "throwable",
         "recordException",
-        "(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;Ljava/lang/Throwable;Lzf/l;)V",
+        "(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;Ljava/lang/Throwable;LCf/l;)V",
         "Lcom/google/firebase/Firebase;",
         "getCrashlytics",
         "(Lcom/google/firebase/Firebase;)Lcom/google/firebase/crashlytics/FirebaseCrashlytics;",
@@ -55,17 +55,17 @@
     return-object p0
 .end method
 
-.method public static final recordException(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;Ljava/lang/Throwable;Lzf/l;)V
+.method public static final recordException(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;Ljava/lang/Throwable;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/crashlytics/FirebaseCrashlytics;",
             "Ljava/lang/Throwable;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lcom/google/firebase/crashlytics/KeyValueBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -86,7 +86,7 @@
 
     invoke-direct {v0}, Lcom/google/firebase/crashlytics/KeyValueBuilder;-><init>()V
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {v0}, Lcom/google/firebase/crashlytics/KeyValueBuilder;->build$com_google_firebase_firebase_crashlytics()Lcom/google/firebase/crashlytics/CustomKeysAndValues;
 
@@ -97,16 +97,16 @@
     return-void
 .end method
 
-.method public static final setCustomKeys(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;Lzf/l;)V
+.method public static final setCustomKeys(Lcom/google/firebase/crashlytics/FirebaseCrashlytics;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/crashlytics/FirebaseCrashlytics;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lcom/google/firebase/crashlytics/KeyValueBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -123,7 +123,7 @@
 
     invoke-direct {v0}, Lcom/google/firebase/crashlytics/KeyValueBuilder;-><init>()V
 
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {v0}, Lcom/google/firebase/crashlytics/KeyValueBuilder;->build$com_google_firebase_firebase_crashlytics()Lcom/google/firebase/crashlytics/CustomKeysAndValues;
 

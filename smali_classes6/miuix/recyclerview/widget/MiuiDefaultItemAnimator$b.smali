@@ -68,8 +68,6 @@
 
     check-cast v2, Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator$f;
 
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     iget-object v4, v2, Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator$f;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
     const/4 v5, 0x0

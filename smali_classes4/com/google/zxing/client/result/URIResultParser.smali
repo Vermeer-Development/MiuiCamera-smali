@@ -117,7 +117,7 @@
 
     if-nez p0, :cond_2
 
-    move v1, v3
+    return v3
 
     :cond_2
     return v1
@@ -155,13 +155,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

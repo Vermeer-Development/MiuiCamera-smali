@@ -3,299 +3,279 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final f:Ljava/nio/FloatBuffer;
-
-
 # instance fields
-.field public final a:[F
+.field public a:Ljava/util/ArrayList;
 
-.field public final b:Ljava/nio/FloatBuffer;
+.field public b:Ljava/util/ArrayList;
 
-.field public final c:I
+.field public c:Landroid/graphics/Paint;
 
-.field public final d:I
+.field public d:F
 
-.field public e:LTa/h;
+.field public e:LSa/a;
 
+.field public f:LSa/a;
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.field public g:LTa/a;
 
-    const/16 v0, 0x8
+.field public h:Landroid/content/Context;
 
-    new-array v0, v0, [F
+.field public i:D
 
-    fill-array-data v0, :array_0
+.field public j:I
 
-    const/16 v1, 0x20
-
-    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
-
-    move-result-object v1
-
-    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
-
-    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->asFloatBuffer()Ljava/nio/FloatBuffer;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
-
-    sput-object v1, LTa/b;->f:Ljava/nio/FloatBuffer;
-
-    return-void
-
-    :array_0
-    .array-data 4
-        -0x40800000    # -1.0f
-        -0x40800000    # -1.0f
-        0x3f800000    # 1.0f
-        -0x40800000    # -1.0f
-        -0x40800000    # -1.0f
-        0x3f800000    # 1.0f
-        0x3f800000    # 1.0f
-        0x3f800000    # 1.0f
-    .end array-data
-.end method
-
-.method public constructor <init>(LTa/h;II)V
-    .locals 3
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/16 v0, 0x8
-
-    new-array v0, v0, [F
-
-    iput-object v0, p0, LTa/b;->a:[F
-
-    const/16 v1, 0x20
-
-    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
-
-    move-result-object v1
-
-    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
-
-    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->asFloatBuffer()Ljava/nio/FloatBuffer;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
-
-    iput-object v1, p0, LTa/b;->b:Ljava/nio/FloatBuffer;
-
-    iput-object p1, p0, LTa/b;->e:LTa/h;
-
-    iput p2, p0, LTa/b;->c:I
-
-    iput p3, p0, LTa/b;->d:I
-
-    return-void
-.end method
+.field public k:Landroid/graphics/RectF;
 
 
 # virtual methods
-.method public final a(I[FLandroid/graphics/Rect;)V
-    .locals 12
+.method public final a(Landroid/graphics/Canvas;)V
+    .locals 30
 
-    iget v0, p3, Landroid/graphics/Rect;->left:I
+    move-object/from16 v0, p0
 
-    int-to-float v0, v0
+    iget-object v1, v0, LTa/b;->b:Ljava/util/ArrayList;
 
-    iget v1, p0, LTa/b;->c:I
+    if-eqz v1, :cond_7
 
-    int-to-float v1, v1
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
-    div-float/2addr v0, v1
+    move-result v2
 
-    iget-object v2, p0, LTa/b;->a:[F
+    const/4 v3, 0x1
 
-    const/4 v3, 0x0
+    if-ge v2, v3, :cond_0
 
-    aput v0, v2, v3
+    goto/16 :goto_7
 
-    iget v4, p3, Landroid/graphics/Rect;->bottom:I
+    :cond_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
-    int-to-float v4, v4
+    move-result v2
 
-    iget v5, p0, LTa/b;->d:I
+    if-eqz v2, :cond_1
 
-    int-to-float v5, v5
+    goto/16 :goto_7
 
-    div-float/2addr v4, v5
+    :cond_1
+    const/4 v4, 0x0
 
-    const/high16 v6, 0x3f800000    # 1.0f
+    :goto_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
-    sub-float v4, v6, v4
+    move-result v5
 
-    const/4 v7, 0x1
+    if-ge v4, v5, :cond_6
 
-    aput v4, v2, v7
+    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    iget v8, p3, Landroid/graphics/Rect;->right:I
+    move-result-object v5
 
-    int-to-float v8, v8
+    check-cast v5, LSa/a;
 
-    div-float/2addr v8, v1
+    iget-object v6, v0, LTa/b;->c:Landroid/graphics/Paint;
 
-    const/4 v1, 0x2
+    iget-object v7, v0, LTa/b;->e:LSa/a;
 
-    aput v8, v2, v1
+    iget v8, v7, LSa/a;->a:F
 
-    const/4 v1, 0x3
+    iget v9, v5, LSa/a;->a:F
 
-    aput v4, v2, v1
+    cmpl-float v10, v8, v9
 
-    const/4 v1, 0x4
+    if-nez v10, :cond_2
 
-    aput v0, v2, v1
+    iget v10, v7, LSa/a;->b:F
 
-    iget p3, p3, Landroid/graphics/Rect;->top:I
+    iget v11, v5, LSa/a;->b:F
 
-    int-to-float p3, p3
+    cmpl-float v10, v10, v11
 
-    div-float/2addr p3, v5
+    if-nez v10, :cond_2
 
-    sub-float/2addr v6, p3
+    move-object/from16 v17, v1
 
-    const/4 p3, 0x5
+    move/from16 v16, v3
 
-    aput v6, v2, p3
+    move/from16 v29, v4
 
-    const/4 v0, 0x6
+    :goto_1
+    move-object/from16 v1, p1
 
-    aput v8, v2, v0
+    goto/16 :goto_6
 
-    const/4 v0, 0x7
+    :cond_2
+    float-to-double v10, v8
 
-    aput v6, v2, v0
+    iget v8, v7, LSa/a;->b:F
 
-    iget-object v0, p0, LTa/b;->b:Ljava/nio/FloatBuffer;
+    float-to-double v12, v8
 
-    invoke-virtual {v0, v2}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
+    iget v7, v7, LSa/a;->c:F
 
-    invoke-virtual {v0, v3}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
+    float-to-double v7, v7
 
-    iget-object v0, p0, LTa/b;->e:LTa/h;
+    float-to-double v14, v9
 
-    sget-object v2, LTa/h;->g:[F
+    iget v9, v5, LSa/a;->b:F
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move/from16 v16, v3
 
-    const-string v4, "draw start"
+    float-to-double v2, v9
 
-    invoke-static {v4}, LTa/h;->a(Ljava/lang/String;)V
+    iget v9, v5, LSa/a;->c:F
 
-    iget v4, v0, LTa/h;->a:I
+    move-object/from16 v17, v1
 
-    invoke-static {v4}, Landroid/opengl/GLES20;->glUseProgram(I)V
+    move-wide/from16 v18, v2
 
-    const-string v4, "glUseProgram"
+    float-to-double v1, v9
 
-    invoke-static {v4}, LTa/h;->a(Ljava/lang/String;)V
+    move-wide/from16 v20, v1
 
-    const v4, 0x84c0
+    sub-double v1, v10, v14
 
-    invoke-static {v4}, Landroid/opengl/GLES20;->glActiveTexture(I)V
+    move v9, v4
 
-    iget v4, v0, LTa/h;->f:I
+    sub-double v3, v12, v18
 
-    invoke-static {v4, p1}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->hypot(DD)D
 
-    iget p1, v0, LTa/h;->b:I
+    move-result-wide v1
 
-    invoke-static {p1, v7, v3, v2, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
+    invoke-virtual {v6}, Landroid/graphics/Paint;->getStrokeWidth()F
 
-    const-string p1, "glUniformMatrix4fv"
+    move-result v3
 
-    invoke-static {p1}, LTa/h;->a(Ljava/lang/String;)V
+    const/high16 v4, 0x40c00000    # 6.0f
 
-    iget v2, v0, LTa/h;->c:I
+    cmpg-float v3, v3, v4
 
-    invoke-static {v2, v7, v3, p2, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
+    const-wide/high16 v22, 0x4000000000000000L    # 2.0
 
-    invoke-static {p1}, LTa/h;->a(Ljava/lang/String;)V
+    if-gez v3, :cond_3
 
-    iget p1, v0, LTa/h;->d:I
+    div-double v1, v1, v22
 
-    invoke-static {p1}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    :goto_2
+    double-to-int v1, v1
 
-    const-string p2, "glEnableVertexAttribArray"
+    add-int/lit8 v1, v1, 0x1
 
-    invoke-static {p2}, LTa/h;->a(Ljava/lang/String;)V
+    goto :goto_4
 
-    iget v5, v0, LTa/h;->d:I
+    :cond_3
+    invoke-virtual {v6}, Landroid/graphics/Paint;->getStrokeWidth()F
 
-    const/16 v9, 0x8
+    move-result v3
 
-    sget-object v10, LTa/b;->f:Ljava/nio/FloatBuffer;
+    const/high16 v4, 0x42700000    # 60.0f
 
-    const/4 v6, 0x2
+    cmpl-float v3, v3, v4
 
-    const/16 v7, 0x1406
+    if-lez v3, :cond_4
 
-    const/4 v8, 0x0
+    const-wide/high16 v3, 0x4010000000000000L    # 4.0
 
-    invoke-static/range {v5 .. v10}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
+    :goto_3
+    div-double/2addr v1, v3
 
-    const-string v2, "glVertexAttribPointer"
+    goto :goto_2
 
-    invoke-static {v2}, LTa/h;->a(Ljava/lang/String;)V
+    :cond_4
+    const-wide/high16 v3, 0x4008000000000000L    # 3.0
 
-    iget v5, v0, LTa/h;->e:I
+    goto :goto_3
 
-    invoke-static {v5}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    :goto_4
+    sub-double/2addr v14, v10
 
-    invoke-static {p2}, LTa/h;->a(Ljava/lang/String;)V
+    int-to-double v2, v1
 
-    iget v6, v0, LTa/h;->e:I
+    div-double/2addr v14, v2
 
-    const/16 v10, 0x8
+    sub-double v18, v18, v12
 
-    iget-object v11, p0, LTa/b;->b:Ljava/nio/FloatBuffer;
+    div-double v18, v18, v2
 
-    const/4 v7, 0x2
+    sub-double v20, v20, v7
 
-    const/16 v8, 0x1406
+    div-double v20, v20, v2
 
-    const/4 v9, 0x0
+    const/4 v2, 0x0
 
-    invoke-static/range {v6 .. v11}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
+    :goto_5
+    if-ge v2, v1, :cond_5
 
-    invoke-static {v2}, LTa/h;->a(Ljava/lang/String;)V
+    iget-object v3, v0, LTa/b;->k:Landroid/graphics/RectF;
 
-    invoke-static {p3, v3, v1}, Landroid/opengl/GLES20;->glDrawArrays(III)V
+    div-double v24, v7, v22
 
-    const-string p0, "glDrawArrays"
+    move v4, v1
 
-    invoke-static {p0}, LTa/h;->a(Ljava/lang/String;)V
+    move/from16 v26, v2
 
-    invoke-static {p1}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
+    sub-double v1, v10, v24
 
-    invoke-static {v5}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
+    double-to-float v1, v1
 
-    invoke-static {v4, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    move-wide/from16 v27, v7
 
-    invoke-static {v3}, Landroid/opengl/GLES20;->glUseProgram(I)V
+    sub-double v7, v12, v24
 
+    double-to-float v2, v7
+
+    add-double v7, v10, v24
+
+    double-to-float v7, v7
+
+    move/from16 v29, v9
+
+    add-double v8, v12, v24
+
+    double-to-float v8, v8
+
+    invoke-virtual {v3, v1, v2, v7, v8}, Landroid/graphics/RectF;->set(FFFF)V
+
+    move-object/from16 v1, p1
+
+    invoke-virtual {v1, v3, v6}, Landroid/graphics/Canvas;->drawOval(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    add-double/2addr v10, v14
+
+    add-double v12, v12, v18
+
+    add-double v7, v27, v20
+
+    add-int/lit8 v2, v26, 0x1
+
+    move v1, v4
+
+    move/from16 v9, v29
+
+    goto :goto_5
+
+    :cond_5
+    move/from16 v29, v9
+
+    goto/16 :goto_1
+
+    :goto_6
+    iput-object v5, v0, LTa/b;->e:LSa/a;
+
+    add-int/lit8 v4, v29, 0x1
+
+    move/from16 v3, v16
+
+    move-object/from16 v1, v17
+
+    goto/16 :goto_0
+
+    :cond_6
+    move-object/from16 v17, v1
+
+    invoke-virtual/range {v17 .. v17}, Ljava/util/ArrayList;->clear()V
+
+    :cond_7
+    :goto_7
     return-void
 .end method

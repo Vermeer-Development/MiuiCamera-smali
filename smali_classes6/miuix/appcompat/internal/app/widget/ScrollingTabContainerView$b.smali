@@ -55,7 +55,7 @@
     :goto_0
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/ScrollingTabContainerView;->f:Landroid/widget/LinearLayout;
@@ -68,6 +68,7 @@
 
     if-nez p0, :cond_2
 
+    :goto_1
     return-void
 
     :cond_2

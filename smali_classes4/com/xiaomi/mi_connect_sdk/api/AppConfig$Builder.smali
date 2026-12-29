@@ -50,9 +50,9 @@
 .end method
 
 .method public build()Lcom/xiaomi/mi_connect_sdk/api/AppConfig;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;
+    new-instance v0, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;
 
     iget v1, p0, Lcom/xiaomi/mi_connect_sdk/api/AppConfig$Builder;->appRoleType:I
 
@@ -68,11 +68,9 @@
 
     iget-object v7, p0, Lcom/xiaomi/mi_connect_sdk/api/AppConfig$Builder;->discAppIds:[I
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;-><init>(III[B[BI[I)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public commData([B)Lcom/xiaomi/mi_connect_sdk/api/AppConfig$Builder;

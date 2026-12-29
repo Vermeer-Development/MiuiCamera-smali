@@ -140,7 +140,7 @@
 
     new-instance v0, Landroidx/transition/ChangeBounds$5;
 
-    const-string v2, "position"
+    const-string/jumbo v2, "position"
 
     invoke-direct {v0, v1, v2}, Landroidx/transition/ChangeBounds$5;-><init>(Ljava/lang/Class;Ljava/lang/String;)V
 
@@ -370,9 +370,10 @@
     if-nez v2, :cond_1
 
     :cond_0
-    const/4 v0, 0x0
+    :goto_0
+    const/16 p1, 0x0
 
-    goto/16 :goto_10
+    goto/16 :goto_d
 
     :cond_1
     iget-object v7, v1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
@@ -393,67 +394,70 @@
 
     check-cast v8, Landroid/view/ViewGroup;
 
-    if-eqz v7, :cond_2
+    if-eqz v7, :cond_0
 
-    if-nez v8, :cond_3
+    if-nez v8, :cond_2
+
+    goto :goto_0
 
     :cond_2
-    const/4 v0, 0x0
+    iget-object v10, v2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    goto/16 :goto_10
+    iget-object v7, v1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    :cond_3
-    iget-object v7, v2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    const-string v8, "android:changeBounds:bounds"
 
-    iget-object v8, v1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    invoke-interface {v7, v8}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string v9, "android:changeBounds:bounds"
+    move-result-object v7
 
-    invoke-interface {v8, v9}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    check-cast v7, Landroid/graphics/Rect;
+
+    iget-object v9, v2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    invoke-interface {v9, v8}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v8
 
     check-cast v8, Landroid/graphics/Rect;
 
-    iget-object v10, v2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    iget v15, v7, Landroid/graphics/Rect;->left:I
 
-    invoke-interface {v10, v9}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    iget v9, v8, Landroid/graphics/Rect;->left:I
 
-    move-result-object v9
+    iget v11, v7, Landroid/graphics/Rect;->top:I
 
-    check-cast v9, Landroid/graphics/Rect;
+    iget v12, v8, Landroid/graphics/Rect;->top:I
 
-    iget v15, v8, Landroid/graphics/Rect;->left:I
+    iget v13, v7, Landroid/graphics/Rect;->right:I
 
-    iget v14, v9, Landroid/graphics/Rect;->left:I
+    iget v14, v8, Landroid/graphics/Rect;->right:I
 
-    iget v13, v8, Landroid/graphics/Rect;->top:I
-
-    iget v12, v9, Landroid/graphics/Rect;->top:I
-
-    iget v11, v8, Landroid/graphics/Rect;->right:I
-
-    iget v10, v9, Landroid/graphics/Rect;->right:I
+    iget v7, v7, Landroid/graphics/Rect;->bottom:I
 
     iget v8, v8, Landroid/graphics/Rect;->bottom:I
 
-    iget v9, v9, Landroid/graphics/Rect;->bottom:I
+    const/16 p1, 0x0
 
-    sub-int v6, v11, v15
+    sub-int v6, v13, v15
 
-    sub-int v4, v8, v13
+    const/16 v23, 0x1
 
-    sub-int v3, v10, v14
+    sub-int v5, v7, v11
 
-    sub-int v5, v9, v12
+    const/16 v16, 0x0
+
+    sub-int v4, v14, v9
+
+    sub-int v3, v8, v12
 
     iget-object v1, v1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    move-object/from16 v23, v7
+    move/from16 v18, v3
 
-    const-string v7, "android:changeBounds:clip"
+    const-string v3, "android:changeBounds:clip"
 
-    invoke-interface {v1, v7}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -461,467 +465,429 @@
 
     iget-object v2, v2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    invoke-interface {v2, v7}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Landroid/graphics/Rect;
 
-    if-eqz v6, :cond_4
+    if-eqz v6, :cond_3
 
-    if-nez v4, :cond_5
+    if-nez v5, :cond_4
+
+    :cond_3
+    if-eqz v4, :cond_8
+
+    if-eqz v18, :cond_8
 
     :cond_4
-    if-eqz v3, :cond_9
+    if-ne v15, v9, :cond_6
 
-    if-eqz v5, :cond_9
-
-    :cond_5
-    if-ne v15, v14, :cond_7
-
-    if-eq v13, v12, :cond_6
-
-    goto :goto_0
-
-    :cond_6
-    const/4 v7, 0x0
+    if-eq v11, v12, :cond_5
 
     goto :goto_1
 
-    :cond_7
-    :goto_0
-    const/4 v7, 0x1
-
-    :goto_1
-    if-ne v11, v10, :cond_8
-
-    if-eq v8, v9, :cond_a
-
-    :cond_8
-    const/16 v18, 0x1
-
-    add-int/lit8 v7, v7, 0x1
+    :cond_5
+    move/from16 v3, v16
 
     goto :goto_2
 
-    :cond_9
-    const/4 v7, 0x0
+    :cond_6
+    :goto_1
+    move/from16 v3, v23
 
-    :cond_a
     :goto_2
-    if-eqz v1, :cond_c
+    if-ne v13, v14, :cond_7
 
-    invoke-virtual {v1, v2}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+    if-eq v7, v8, :cond_9
 
-    move-result v18
-
-    if-eqz v18, :cond_b
-
-    goto :goto_4
-
-    :cond_b
-    :goto_3
-    const/16 v18, 0x1
-
-    goto :goto_5
-
-    :cond_c
-    :goto_4
-    if-nez v1, :cond_d
-
-    if-eqz v2, :cond_d
+    :cond_7
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_3
 
-    :goto_5
-    add-int/lit8 v7, v7, 0x1
+    :cond_8
+    move/from16 v3, v16
 
-    :cond_d
-    if-lez v7, :cond_1b
+    :cond_9
+    :goto_3
+    if-eqz v1, :cond_a
 
-    move-object/from16 p2, v2
+    invoke-virtual {v1, v2}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
 
-    iget-boolean v2, v0, Landroidx/transition/ChangeBounds;->mResizeClip:Z
+    move-result v19
 
-    if-nez v2, :cond_12
+    if-eqz v19, :cond_b
 
-    move-object/from16 v2, v23
+    :cond_a
+    if-nez v1, :cond_c
 
-    invoke-static {v2, v15, v13, v11, v8}, Landroidx/transition/ViewUtils;->setLeftTopRightBottom(Landroid/view/View;IIII)V
+    if-eqz v2, :cond_c
+
+    :cond_b
+    add-int/lit8 v3, v3, 0x1
+
+    :cond_c
+    if-lez v3, :cond_1a
+
+    move-object/from16 p2, v1
+
+    iget-boolean v1, v0, Landroidx/transition/ChangeBounds;->mResizeClip:Z
+
+    if-nez v1, :cond_11
+
+    invoke-static {v10, v15, v11, v13, v7}, Landroidx/transition/ViewUtils;->setLeftTopRightBottom(Landroid/view/View;IIII)V
 
     const/4 v1, 0x2
 
-    if-ne v7, v1, :cond_f
+    if-ne v3, v1, :cond_e
 
-    if-ne v6, v3, :cond_e
+    if-ne v6, v4, :cond_d
 
-    if-ne v4, v5, :cond_e
+    move/from16 v1, v18
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+    if-ne v5, v1, :cond_d
+
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
 
     move-result-object v1
+
+    int-to-float v2, v15
+
+    int-to-float v3, v11
+
+    int-to-float v4, v9
+
+    int-to-float v5, v12
+
+    invoke-virtual {v1, v2, v3, v4, v5}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
+
+    move-result-object v1
+
+    sget-object v2, Landroidx/transition/ChangeBounds;->POSITION_PROPERTY:Landroid/util/Property;
+
+    invoke-static {v10, v2, v1}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
+
+    move-result-object v1
+
+    goto/16 :goto_c
+
+    :cond_d
+    new-instance v1, Landroidx/transition/ChangeBounds$ViewBounds;
+
+    invoke-direct {v1, v10}, Landroidx/transition/ChangeBounds$ViewBounds;-><init>(Landroid/view/View;)V
+
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+
+    move-result-object v2
 
     int-to-float v3, v15
 
-    int-to-float v4, v13
+    int-to-float v4, v11
 
-    int-to-float v5, v14
+    int-to-float v5, v9
 
     int-to-float v6, v12
 
-    invoke-virtual {v1, v3, v4, v5, v6}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
+    invoke-virtual {v2, v3, v4, v5, v6}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
 
-    move-result-object v1
+    move-result-object v2
 
-    sget-object v3, Landroidx/transition/ChangeBounds;->POSITION_PROPERTY:Landroid/util/Property;
+    sget-object v3, Landroidx/transition/ChangeBounds;->TOP_LEFT_PROPERTY:Landroid/util/Property;
 
-    invoke-static {v2, v3, v1}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
+    invoke-static {v1, v3, v2}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
 
-    move-result-object v1
+    move-result-object v2
 
-    goto/16 :goto_f
-
-    :cond_e
-    new-instance v1, Landroidx/transition/ChangeBounds$ViewBounds;
-
-    invoke-direct {v1, v2}, Landroidx/transition/ChangeBounds$ViewBounds;-><init>(Landroid/view/View;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
 
     move-result-object v3
 
-    int-to-float v4, v15
+    int-to-float v4, v13
 
-    int-to-float v5, v13
+    int-to-float v5, v7
 
     int-to-float v6, v14
 
-    int-to-float v7, v12
+    int-to-float v7, v8
 
     invoke-virtual {v3, v4, v5, v6, v7}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
 
     move-result-object v3
 
-    sget-object v4, Landroidx/transition/ChangeBounds;->TOP_LEFT_PROPERTY:Landroid/util/Property;
+    sget-object v4, Landroidx/transition/ChangeBounds;->BOTTOM_RIGHT_PROPERTY:Landroid/util/Property;
 
     invoke-static {v1, v4, v3}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
 
     move-result-object v3
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+    new-instance v4, Landroid/animation/AnimatorSet;
 
-    move-result-object v4
+    invoke-direct {v4}, Landroid/animation/AnimatorSet;-><init>()V
 
-    int-to-float v5, v11
+    const/4 v5, 0x2
 
-    int-to-float v6, v8
+    new-array v5, v5, [Landroid/animation/Animator;
 
-    int-to-float v7, v10
+    aput-object v2, v5, v16
 
-    int-to-float v8, v9
+    aput-object v3, v5, v23
 
-    invoke-virtual {v4, v5, v6, v7, v8}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
+    invoke-virtual {v4, v5}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
 
-    move-result-object v4
+    new-instance v2, Landroidx/transition/ChangeBounds$6;
 
-    sget-object v5, Landroidx/transition/ChangeBounds;->BOTTOM_RIGHT_PROPERTY:Landroid/util/Property;
+    invoke-direct {v2, v0, v1}, Landroidx/transition/ChangeBounds$6;-><init>(Landroidx/transition/ChangeBounds;Landroidx/transition/ChangeBounds$ViewBounds;)V
 
-    invoke-static {v1, v5, v4}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
+    invoke-virtual {v4, v2}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    move-result-object v4
+    move-object v1, v4
 
-    new-instance v5, Landroid/animation/AnimatorSet;
+    goto/16 :goto_c
 
-    invoke-direct {v5}, Landroid/animation/AnimatorSet;-><init>()V
+    :cond_e
+    if-ne v15, v9, :cond_10
 
-    const/4 v6, 0x2
+    if-eq v11, v12, :cond_f
 
-    new-array v6, v6, [Landroid/animation/Animator;
-
-    const/4 v7, 0x0
-
-    aput-object v3, v6, v7
-
-    const/4 v3, 0x1
-
-    aput-object v4, v6, v3
-
-    invoke-virtual {v5, v6}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
-
-    new-instance v3, Landroidx/transition/ChangeBounds$6;
-
-    invoke-direct {v3, v0, v1}, Landroidx/transition/ChangeBounds$6;-><init>(Landroidx/transition/ChangeBounds;Landroidx/transition/ChangeBounds$ViewBounds;)V
-
-    invoke-virtual {v5, v3}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    move-object v1, v5
-
-    goto/16 :goto_f
+    goto :goto_4
 
     :cond_f
-    if-ne v15, v14, :cond_11
-
-    if-eq v13, v12, :cond_10
-
-    goto :goto_6
-
-    :cond_10
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
 
     move-result-object v1
+
+    int-to-float v2, v13
+
+    int-to-float v3, v7
+
+    int-to-float v4, v14
+
+    int-to-float v5, v8
+
+    invoke-virtual {v1, v2, v3, v4, v5}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
+
+    move-result-object v1
+
+    sget-object v2, Landroidx/transition/ChangeBounds;->BOTTOM_RIGHT_ONLY_PROPERTY:Landroid/util/Property;
+
+    invoke-static {v10, v2, v1}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
+
+    move-result-object v1
+
+    goto/16 :goto_c
+
+    :cond_10
+    :goto_4
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+
+    move-result-object v1
+
+    int-to-float v2, v15
 
     int-to-float v3, v11
 
-    int-to-float v4, v8
+    int-to-float v4, v9
 
-    int-to-float v5, v10
+    int-to-float v5, v12
 
-    int-to-float v6, v9
-
-    invoke-virtual {v1, v3, v4, v5, v6}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
+    invoke-virtual {v1, v2, v3, v4, v5}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
 
     move-result-object v1
 
-    sget-object v3, Landroidx/transition/ChangeBounds;->BOTTOM_RIGHT_ONLY_PROPERTY:Landroid/util/Property;
+    sget-object v2, Landroidx/transition/ChangeBounds;->TOP_LEFT_ONLY_PROPERTY:Landroid/util/Property;
 
-    invoke-static {v2, v3, v1}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
+    invoke-static {v10, v2, v1}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
 
     move-result-object v1
 
-    goto/16 :goto_f
+    goto/16 :goto_c
 
     :cond_11
-    :goto_6
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+    move/from16 v1, v18
 
-    move-result-object v1
-
-    int-to-float v3, v15
-
-    int-to-float v4, v13
-
-    int-to-float v5, v14
-
-    int-to-float v6, v12
-
-    invoke-virtual {v1, v3, v4, v5, v6}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
-
-    move-result-object v1
-
-    sget-object v3, Landroidx/transition/ChangeBounds;->TOP_LEFT_ONLY_PROPERTY:Landroid/util/Property;
-
-    invoke-static {v2, v3, v1}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
-
-    move-result-object v1
-
-    goto/16 :goto_f
-
-    :cond_12
-    move-object/from16 v2, v23
-
-    invoke-static {v6, v3}, Ljava/lang/Math;->max(II)I
-
-    move-result v7
-
-    invoke-static {v4, v5}, Ljava/lang/Math;->max(II)I
-
-    move-result v17
-
-    add-int/2addr v7, v15
-
-    move/from16 v18, v9
-
-    add-int v9, v13, v17
-
-    invoke-static {v2, v15, v13, v7, v9}, Landroidx/transition/ViewUtils;->setLeftTopRightBottom(Landroid/view/View;IIII)V
-
-    if-ne v15, v14, :cond_14
-
-    if-eq v13, v12, :cond_13
-
-    goto :goto_7
-
-    :cond_13
-    move/from16 v17, v10
-
-    move/from16 v19, v11
-
-    move/from16 v20, v13
-
-    const/4 v7, 0x0
-
-    goto :goto_8
-
-    :cond_14
-    :goto_7
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
-
-    move-result-object v7
-
-    int-to-float v9, v15
-
-    move/from16 v17, v10
-
-    int-to-float v10, v13
-
-    move/from16 v19, v11
-
-    int-to-float v11, v14
-
-    move/from16 v20, v13
-
-    int-to-float v13, v12
-
-    invoke-virtual {v7, v9, v10, v11, v13}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
-
-    move-result-object v7
-
-    sget-object v9, Landroidx/transition/ChangeBounds;->POSITION_PROPERTY:Landroid/util/Property;
-
-    invoke-static {v2, v9, v7}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
-
-    move-result-object v7
-
-    :goto_8
-    if-nez v1, :cond_15
-
-    const/4 v13, 0x1
-
-    goto :goto_9
-
-    :cond_15
-    const/4 v13, 0x0
-
-    :goto_9
-    if-eqz v13, :cond_16
-
-    new-instance v1, Landroid/graphics/Rect;
-
-    const/4 v9, 0x0
-
-    invoke-direct {v1, v9, v9, v6, v4}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    :goto_a
-    move-object v11, v1
-
-    goto :goto_b
-
-    :cond_16
-    const/4 v9, 0x0
-
-    goto :goto_a
-
-    :goto_b
-    if-nez p2, :cond_17
-
-    const/4 v1, 0x1
-
-    goto :goto_c
-
-    :cond_17
-    move v1, v9
-
-    :goto_c
-    if-eqz v1, :cond_18
-
-    new-instance v4, Landroid/graphics/Rect;
-
-    invoke-direct {v4, v9, v9, v3, v5}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    goto :goto_d
-
-    :cond_18
-    move-object/from16 v4, p2
-
-    :goto_d
-    invoke-virtual {v11, v4}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+    invoke-static {v6, v4}, Ljava/lang/Math;->max(II)I
 
     move-result v3
 
-    if-nez v3, :cond_19
+    invoke-static {v5, v1}, Ljava/lang/Math;->max(II)I
 
-    invoke-virtual {v2, v11}, Landroid/view/View;->setClipBounds(Landroid/graphics/Rect;)V
+    move-result v17
 
-    sget-object v3, Landroidx/transition/ChangeBounds;->sRectEvaluator:Landroidx/transition/RectEvaluator;
+    add-int/2addr v3, v15
 
-    filled-new-array {v11, v4}, [Ljava/lang/Object;
+    move-object/from16 p3, v2
 
-    move-result-object v5
+    add-int v2, v11, v17
+
+    invoke-static {v10, v15, v11, v3, v2}, Landroidx/transition/ViewUtils;->setLeftTopRightBottom(Landroid/view/View;IIII)V
+
+    if-ne v15, v9, :cond_13
+
+    if-eq v11, v12, :cond_12
+
+    goto :goto_5
+
+    :cond_12
+    move-object/from16 v2, p1
+
+    move/from16 v18, v7
+
+    move/from16 v22, v8
+
+    move/from16 v19, v9
+
+    goto :goto_6
+
+    :cond_13
+    :goto_5
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getPathMotion()Landroidx/transition/PathMotion;
+
+    move-result-object v2
+
+    int-to-float v3, v15
+
+    move/from16 v18, v7
+
+    int-to-float v7, v11
+
+    move/from16 v22, v8
+
+    int-to-float v8, v9
+
+    move/from16 v19, v9
+
+    int-to-float v9, v12
+
+    invoke-virtual {v2, v3, v7, v8, v9}, Landroidx/transition/PathMotion;->getPath(FFFF)Landroid/graphics/Path;
+
+    move-result-object v2
+
+    sget-object v3, Landroidx/transition/ChangeBounds;->POSITION_PROPERTY:Landroid/util/Property;
+
+    invoke-static {v10, v3, v2}, Landroidx/transition/ObjectAnimatorUtils;->ofPointF(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
+
+    move-result-object v2
+
+    :goto_6
+    move/from16 v20, v12
+
+    if-nez p2, :cond_14
+
+    move/from16 v12, v23
+
+    goto :goto_7
+
+    :cond_14
+    move/from16 v12, v16
+
+    :goto_7
+    if-eqz v12, :cond_15
+
+    new-instance v3, Landroid/graphics/Rect;
+
+    move/from16 v7, v16
+
+    invoke-direct {v3, v7, v7, v6, v5}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    goto :goto_8
+
+    :cond_15
+    move/from16 v7, v16
+
+    move-object/from16 v3, p2
+
+    :goto_8
+    move/from16 v21, v14
+
+    if-nez p3, :cond_16
+
+    move/from16 v14, v23
+
+    goto :goto_9
+
+    :cond_16
+    move v14, v7
+
+    :goto_9
+    if-eqz v14, :cond_17
+
+    new-instance v5, Landroid/graphics/Rect;
+
+    invoke-direct {v5, v7, v7, v4, v1}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    goto :goto_a
+
+    :cond_17
+    move-object/from16 v5, p3
+
+    :goto_a
+    invoke-virtual {v3, v5}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_18
+
+    invoke-virtual {v10, v3}, Landroid/view/View;->setClipBounds(Landroid/graphics/Rect;)V
+
+    sget-object v1, Landroidx/transition/ChangeBounds;->sRectEvaluator:Landroidx/transition/RectEvaluator;
+
+    filled-new-array {v3, v5}, [Ljava/lang/Object;
+
+    move-result-object v4
 
     const-string v6, "clipBounds"
 
-    invoke-static {v2, v6, v3, v5}, Landroid/animation/ObjectAnimator;->ofObject(Ljava/lang/Object;Ljava/lang/String;Landroid/animation/TypeEvaluator;[Ljava/lang/Object;)Landroid/animation/ObjectAnimator;
+    invoke-static {v10, v6, v1, v4}, Landroid/animation/ObjectAnimator;->ofObject(Ljava/lang/Object;Ljava/lang/String;Landroid/animation/TypeEvaluator;[Ljava/lang/Object;)Landroid/animation/ObjectAnimator;
 
     move-result-object v6
 
-    new-instance v3, Landroidx/transition/ChangeBounds$ClipListener;
+    new-instance v9, Landroidx/transition/ChangeBounds$ClipListener;
 
-    move/from16 v5, v18
+    move/from16 v16, v11
 
-    move-object v9, v3
+    move/from16 v17, v13
 
-    move/from16 v21, v17
+    move-object v11, v3
 
-    move-object v10, v2
-
-    move/from16 v17, v19
-
-    move/from16 v22, v12
-
-    move v12, v13
-
-    move/from16 v16, v20
-
-    move-object v13, v4
-
-    move v4, v14
-
-    move v14, v1
-
-    move/from16 v18, v8
-
-    move/from16 v19, v4
-
-    move/from16 v20, v22
-
-    move/from16 v22, v5
+    move-object v13, v5
 
     invoke-direct/range {v9 .. v22}, Landroidx/transition/ChangeBounds$ClipListener;-><init>(Landroid/view/View;Landroid/graphics/Rect;ZLandroid/graphics/Rect;ZIIIIIIII)V
 
-    invoke-virtual {v6, v3}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v6, v9}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    invoke-virtual {v0, v3}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
+    invoke-virtual {v0, v9}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
 
-    goto :goto_e
+    goto :goto_b
 
-    :cond_19
-    const/4 v6, 0x0
+    :cond_18
+    move-object/from16 v6, p1
 
-    :goto_e
-    invoke-static {v7, v6}, Landroidx/transition/TransitionUtils;->mergeAnimators(Landroid/animation/Animator;Landroid/animation/Animator;)Landroid/animation/Animator;
+    :goto_b
+    invoke-static {v2, v6}, Landroidx/transition/TransitionUtils;->mergeAnimators(Landroid/animation/Animator;Landroid/animation/Animator;)Landroid/animation/Animator;
 
     move-result-object v1
 
-    :goto_f
-    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    :goto_c
+    invoke-virtual {v10}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v3
+    move-result-object v2
 
-    instance-of v3, v3, Landroid/view/ViewGroup;
+    instance-of v2, v2, Landroid/view/ViewGroup;
 
-    if-eqz v3, :cond_1a
+    if-eqz v2, :cond_19
 
-    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v10}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v2
 
     check-cast v2, Landroid/view/ViewGroup;
 
-    const/4 v3, 0x1
+    move/from16 v3, v23
 
     invoke-static {v2, v3}, Landroidx/transition/ViewGroupUtils;->suppressLayout(Landroid/view/ViewGroup;Z)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
 
     move-result-object v0
 
@@ -931,14 +897,12 @@
 
     invoke-virtual {v0, v3}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
 
-    :cond_1a
+    :cond_19
     return-object v1
 
-    :cond_1b
-    const/4 v0, 0x0
-
-    :goto_10
-    return-object v0
+    :cond_1a
+    :goto_d
+    return-object p1
 .end method
 
 .method public getResizeClip()Z

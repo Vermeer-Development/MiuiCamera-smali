@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/features/mode/capture/CaptureModule$c;
-.super Lv3/C;
+.super Lx3/I;
 .source "SourceFile"
 
 
@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/capture/CaptureModule$c;->d:Lcom/android/camera/features/mode/capture/CaptureModule;
 
-    invoke-direct {p0, p2}, Lv3/C;-><init>(Lcom/android/camera/module/Camera2Module;)V
+    invoke-direct {p0, p2}, Lx3/I;-><init>(Lcom/android/camera/module/Camera2Module;)V
 
     return-void
 .end method
@@ -32,7 +32,7 @@
 
 # virtual methods
 .method public final c()Z
-    .locals 2
+    .locals 1
 
     iget-object v0, p0, Lcom/android/camera/features/mode/capture/CaptureModule$c;->d:Lcom/android/camera/features/mode/capture/CaptureModule;
 
@@ -44,37 +44,38 @@
 
     move-result v0
 
-    const/4 v1, 0x0
-
     if-eqz v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->u0()Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    invoke-static {}, LG7/b;->v0()Z
+    invoke-virtual {v0}, LI7/c;->t0()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->O()Z
+    invoke-static {}, LI7/c;->u0()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->O()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    return v1
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
-    invoke-virtual {p0}, Lv3/C;->e()Z
+    invoke-virtual {p0}, Lx3/I;->e()Z
 
     move-result p0
 

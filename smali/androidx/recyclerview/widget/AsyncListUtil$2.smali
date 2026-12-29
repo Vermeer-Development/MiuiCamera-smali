@@ -467,7 +467,7 @@
 
     invoke-direct {p0, p2, p1, p5, p4}, Landroidx/recyclerview/widget/AsyncListUtil$2;->requestTiles(IIIZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1, p3, p5, p4}, Landroidx/recyclerview/widget/AsyncListUtil$2;->requestTiles(IIIZ)V
@@ -482,6 +482,5 @@
 
     invoke-direct {p0, p2, p1, p5, v0}, Landroidx/recyclerview/widget/AsyncListUtil$2;->requestTiles(IIIZ)V
 
-    :goto_0
     return-void
 .end method

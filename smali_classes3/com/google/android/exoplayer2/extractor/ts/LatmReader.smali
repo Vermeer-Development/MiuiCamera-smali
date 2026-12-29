@@ -139,12 +139,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
-        }
-    .end annotation
-
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->readBit()Z
 
     move-result v0
@@ -164,7 +158,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     :goto_0
@@ -195,6 +189,7 @@
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->skipBits(I)V
 
     :cond_2
+    :goto_1
     return-void
 
     :cond_3
@@ -299,26 +294,25 @@
     :goto_0
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->skipBits(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p1, v2}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->skipBits(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     const/16 p0, 0x9
 
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->skipBits(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     const/16 p0, 0x8
 
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->skipBits(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -363,11 +357,6 @@
 
 .method private parsePayloadMux(Lcom/google/android/exoplayer2/util/ParsableBitArray;I)V
     .locals 8
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
-        }
-    .end annotation
 
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->getPosition()I
 
@@ -446,12 +435,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ParserException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
         }
     .end annotation
 

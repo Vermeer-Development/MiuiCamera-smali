@@ -139,7 +139,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     .line 2
     :cond_0
@@ -161,7 +161,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     .line 5
     :cond_1
@@ -235,9 +235,10 @@
     .line 16
     monitor-exit v0
 
+    :goto_1
     return-void
 
-    :goto_1
+    :goto_2
     monitor-exit v0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
@@ -283,13 +284,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public static b()Landroid/content/Context;
@@ -318,7 +318,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0

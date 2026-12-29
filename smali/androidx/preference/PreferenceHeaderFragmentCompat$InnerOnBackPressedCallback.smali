@@ -28,7 +28,7 @@
         "caller",
         "<init>",
         "(Landroidx/preference/PreferenceHeaderFragmentCompat;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "handleOnBackPressed",
         "()V",
         "Landroid/view/View;",
@@ -99,7 +99,7 @@
 .method public onPanelClosed(Landroid/view/View;)V
     .locals 1
 
-    const-string v0, "panel"
+    const-string/jumbo v0, "panel"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -113,7 +113,7 @@
 .method public onPanelOpened(Landroid/view/View;)V
     .locals 1
 
-    const-string v0, "panel"
+    const-string/jumbo v0, "panel"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -127,7 +127,7 @@
 .method public onPanelSlide(Landroid/view/View;F)V
     .locals 0
 
-    const-string p0, "panel"
+    const-string/jumbo p0, "panel"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

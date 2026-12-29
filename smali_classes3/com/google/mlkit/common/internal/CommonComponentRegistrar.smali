@@ -27,7 +27,7 @@
 
 # virtual methods
 .method public final getComponents()Ljava/util/List;
-    .locals 11
+    .locals 10
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
@@ -131,11 +131,11 @@
 
     invoke-virtual {v2}, Lcom/google/firebase/components/Component$Builder;->build()Lcom/google/firebase/components/Component;
 
-    move-result-object v6
+    move-result-object v2
 
-    const-class v2, Lcom/google/mlkit/common/sdkinternal/Cleaner;
+    const-class v6, Lcom/google/mlkit/common/sdkinternal/Cleaner;
 
-    invoke-static {v2}, Lcom/google/firebase/components/Component;->builder(Ljava/lang/Class;)Lcom/google/firebase/components/Component$Builder;
+    invoke-static {v6}, Lcom/google/firebase/components/Component;->builder(Ljava/lang/Class;)Lcom/google/firebase/components/Component$Builder;
 
     move-result-object v7
 
@@ -157,29 +157,29 @@
 
     move-result-object v8
 
-    invoke-static {v2}, Lcom/google/firebase/components/Dependency;->required(Ljava/lang/Class;)Lcom/google/firebase/components/Dependency;
+    invoke-static {v6}, Lcom/google/firebase/components/Dependency;->required(Ljava/lang/Class;)Lcom/google/firebase/components/Dependency;
 
-    move-result-object v2
+    move-result-object v6
 
-    invoke-virtual {v8, v2}, Lcom/google/firebase/components/Component$Builder;->add(Lcom/google/firebase/components/Dependency;)Lcom/google/firebase/components/Component$Builder;
+    invoke-virtual {v8, v6}, Lcom/google/firebase/components/Component$Builder;->add(Lcom/google/firebase/components/Dependency;)Lcom/google/firebase/components/Component$Builder;
 
-    move-result-object v2
+    move-result-object v6
 
     new-instance v8, Lcom/google/mlkit/common/internal/zzf;
 
     invoke-direct {v8}, Lcom/google/mlkit/common/internal/zzf;-><init>()V
 
-    invoke-virtual {v2, v8}, Lcom/google/firebase/components/Component$Builder;->factory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component$Builder;
+    invoke-virtual {v6, v8}, Lcom/google/firebase/components/Component$Builder;->factory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component$Builder;
 
-    move-result-object v2
+    move-result-object v6
 
-    invoke-virtual {v2}, Lcom/google/firebase/components/Component$Builder;->build()Lcom/google/firebase/components/Component;
+    invoke-virtual {v6}, Lcom/google/firebase/components/Component$Builder;->build()Lcom/google/firebase/components/Component;
 
-    move-result-object v8
+    move-result-object v6
 
-    const-class v2, Lcom/google/mlkit/common/internal/model/zzg;
+    const-class v8, Lcom/google/mlkit/common/internal/model/zzg;
 
-    invoke-static {v2}, Lcom/google/firebase/components/Component;->builder(Ljava/lang/Class;)Lcom/google/firebase/components/Component$Builder;
+    invoke-static {v8}, Lcom/google/firebase/components/Component;->builder(Ljava/lang/Class;)Lcom/google/firebase/components/Component$Builder;
 
     move-result-object v9
 
@@ -201,47 +201,45 @@
 
     invoke-virtual {v1}, Lcom/google/firebase/components/Component$Builder;->build()Lcom/google/firebase/components/Component;
 
-    move-result-object v9
+    move-result-object v1
 
     invoke-static {v5}, Lcom/google/firebase/components/Component;->intoSetBuilder(Ljava/lang/Class;)Lcom/google/firebase/components/Component$Builder;
 
-    move-result-object v1
+    move-result-object v5
 
-    invoke-static {v2}, Lcom/google/firebase/components/Dependency;->requiredProvider(Ljava/lang/Class;)Lcom/google/firebase/components/Dependency;
+    invoke-static {v8}, Lcom/google/firebase/components/Dependency;->requiredProvider(Ljava/lang/Class;)Lcom/google/firebase/components/Dependency;
 
-    move-result-object v2
+    move-result-object v8
 
-    invoke-virtual {v1, v2}, Lcom/google/firebase/components/Component$Builder;->add(Lcom/google/firebase/components/Dependency;)Lcom/google/firebase/components/Component$Builder;
+    invoke-virtual {v5, v8}, Lcom/google/firebase/components/Component$Builder;->add(Lcom/google/firebase/components/Dependency;)Lcom/google/firebase/components/Component$Builder;
 
-    move-result-object v1
+    move-result-object v5
 
-    new-instance v2, Lcom/google/mlkit/common/internal/zzh;
+    new-instance v8, Lcom/google/mlkit/common/internal/zzh;
 
-    invoke-direct {v2}, Lcom/google/mlkit/common/internal/zzh;-><init>()V
+    invoke-direct {v8}, Lcom/google/mlkit/common/internal/zzh;-><init>()V
 
-    invoke-virtual {v1, v2}, Lcom/google/firebase/components/Component$Builder;->factory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component$Builder;
+    invoke-virtual {v5, v8}, Lcom/google/firebase/components/Component$Builder;->factory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component$Builder;
 
-    move-result-object v1
+    move-result-object v5
 
-    invoke-virtual {v1}, Lcom/google/firebase/components/Component$Builder;->build()Lcom/google/firebase/components/Component;
+    invoke-virtual {v5}, Lcom/google/firebase/components/Component$Builder;->build()Lcom/google/firebase/components/Component;
 
-    move-result-object v10
+    move-result-object v8
 
-    move-object v1, p0
+    move-object v5, v4
+
+    move-object v4, v2
 
     move-object v2, v3
 
-    move-object v3, v4
-
-    move-object v4, v6
+    move-object v3, v5
 
     move-object v5, v7
 
-    move-object v6, v8
+    move-object v7, v1
 
-    move-object v7, v9
-
-    move-object v8, v10
+    move-object v1, p0
 
     invoke-static/range {v0 .. v8}, Lcom/google/android/gms/internal/mlkit_common/zzaf;->zzi(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/android/gms/internal/mlkit_common/zzaf;
 

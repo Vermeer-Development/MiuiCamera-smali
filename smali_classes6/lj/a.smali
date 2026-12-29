@@ -1,874 +1,602 @@
-.class public Llj/a;
-.super Landroid/view/ViewGroup;
+.class public final Llj/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation build Landroidx/annotation/RestrictTo;
-    value = {
-        .enum Landroidx/annotation/RestrictTo$Scope;->LIBRARY_GROUP:Landroidx/annotation/RestrictTo$Scope;
-    }
-.end annotation
+# static fields
+.field public static final b:Z
+
+.field public static final c:Z
+
+.field public static final d:Z
+
+.field public static final e:Z
+
+.field public static final f:Z
+
+.field public static final g:Ljava/util/concurrent/ExecutorService;
 
 
 # instance fields
-.field public a:I
-
-.field public b:I
-
-.field public final c:I
-
-.field public final d:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Landroid/view/View;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final a:Lmiui/util/HapticFeedbackUtil;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 2
-    .param p1    # Landroid/content/Context;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Landroid/util/AttributeSet;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
+.method static constructor <clinit>()V
+    .locals 14
 
-    const/4 v0, 0x0
+    const-string v0, "HapticFeedbackCompat"
 
-    invoke-direct {p0, p1, p2, v0}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const-class v1, Landroid/os/VibrationAttributes;
 
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v1, p0, Llj/a;->d:Ljava/util/ArrayList;
-
-    invoke-virtual {p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
-
-    move-result-object p1
-
-    sget-object v1, Lmj/c;->FlowLayout:[I
-
-    invoke-virtual {p1, p2, v1, v0, v0}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
-
-    move-result-object p1
-
-    sget p2, Lmj/c;->FlowLayout_lineSpacing:I
-
-    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
-
-    move-result p2
-
-    iput p2, p0, Llj/a;->a:I
-
-    sget p2, Lmj/c;->FlowLayout_itemSpacing:I
-
-    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
-
-    move-result p2
-
-    iput p2, p0, Llj/a;->b:I
-
-    sget p2, Lmj/c;->FlowLayout_lineGravity:I
-
-    const/4 v0, 0x4
-
-    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getInt(II)I
-
-    move-result p2
-
-    iput p2, p0, Llj/a;->c:I
-
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
-
-    return-void
-.end method
-
-.method private getVisibleChildrenCount()I
-    .locals 4
-
-    iget-object v0, p0, Llj/a;->d:Ljava/util/ArrayList;
-
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
-
-    const/4 v1, 0x0
-
-    :goto_0
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v2
-
-    if-ge v1, v2, :cond_1
-
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-static {}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor()Ljava/util/concurrent/ExecutorService;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
+    sput-object v2, Llj/a;->g:Ljava/util/concurrent/ExecutorService;
 
-    move-result v3
+    sget v2, Lmiuix/view/PlatformConstants;->VERSION:I
 
-    if-nez v3, :cond_0
+    sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    const-class v4, Ljava/lang/String;
 
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
+    sget-object v5, Ljava/lang/Double;->TYPE:Ljava/lang/Class;
+
+    const-string v6, "performHapticFeedback"
+
+    const-string v7, "performExtHapticFeedback"
+
+    sget-object v8, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    const/4 v9, 0x1
+
+    if-lt v2, v9, :cond_0
+
+    const/4 v2, 0x0
+
+    :try_start_0
+    invoke-static {}, Lmiui/util/HapticFeedbackUtil;->isSupportLinearMotorVibrate()Z
+
+    move-result v10
+
+    sput-boolean v10, Llj/a;->b:Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_0
 
+    :catchall_0
+    move-exception v10
+
+    const-string v11, "MIUI Haptic Implementation is not available"
+
+    invoke-static {v0, v11, v10}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    sput-boolean v2, Llj/a;->b:Z
+
+    :goto_0
+    sget-boolean v10, Llj/a;->b:Z
+
+    if-eqz v10, :cond_0
+
+    :try_start_1
+    const-class v10, Lmiui/util/HapticFeedbackUtil;
+
+    filled-new-array {v8, v5, v4}, [Ljava/lang/Class;
+
+    move-result-object v11
+
+    invoke-virtual {v10, v6, v11}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    sput-boolean v9, Llj/a;->c:Z
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_1
+
+    :catchall_1
+    move-exception v10
+
+    const-string v11, "Not support haptic with reason"
+
+    invoke-static {v0, v11, v10}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    sput-boolean v2, Llj/a;->c:Z
+
+    :goto_1
+    :try_start_2
+    const-class v10, Lmiui/util/HapticFeedbackUtil;
+
+    const-string v11, "isSupportExtHapticFeedback"
+
+    filled-new-array {v8}, [Ljava/lang/Class;
+
+    move-result-object v12
+
+    invoke-virtual {v10, v11, v12}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+
+    :catchall_2
+    :try_start_3
+    const-class v10, Lmiui/util/HapticFeedbackUtil;
+
+    filled-new-array {v8, v3}, [Ljava/lang/Class;
+
+    move-result-object v11
+
+    invoke-virtual {v10, v7, v11}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
+
+    :catchall_3
+    :try_start_4
+    const-class v10, Lmiui/util/HapticFeedbackUtil;
+
+    const-string v11, "stop"
+
+    new-array v2, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v10, v11, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_4
+
+    :catchall_4
+    :try_start_5
+    const-class v2, Lmiui/util/HapticFeedbackUtil;
+
+    filled-new-array {v8, v5, v4}, [Ljava/lang/Class;
+
+    move-result-object v10
+
+    invoke-virtual {v2, v7, v10}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_5
+
+    goto :goto_2
+
+    :catchall_5
+    move-exception v2
+
+    const-string v10, "Not support ext haptic with reason"
+
+    invoke-static {v0, v10, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_0
+    :goto_2
+    sget-wide v10, Lmiuix/view/PlatformConstants;->romHapticVersion:D
+
+    const-wide v12, 0x3ff3333333333333L    # 1.2
+
+    cmpl-double v0, v10, v12
+
+    if-ltz v0, :cond_1
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x1e
+
+    if-lt v0, v2, :cond_1
+
+    :try_start_6
+    const-class v0, Lmiui/util/HapticFeedbackUtil;
+
+    filled-new-array {v1, v8}, [Ljava/lang/Class;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v7, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    :try_end_6
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_0
+
+    :catch_0
+    :try_start_7
+    const-class v0, Lmiui/util/HapticFeedbackUtil;
+
+    filled-new-array {v1, v8, v3}, [Ljava/lang/Class;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v7, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    sput-boolean v9, Llj/a;->d:Z
+    :try_end_7
+    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_1
+
+    :catch_1
+    :try_start_8
+    const-class v0, Lmiui/util/HapticFeedbackUtil;
+
+    filled-new-array {v1, v8, v3, v8}, [Ljava/lang/Class;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v6, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    sput-boolean v9, Llj/a;->e:Z
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_2
+
+    :catch_2
+    :try_start_9
+    const-class v0, Lmiui/util/HapticFeedbackUtil;
+
+    filled-new-array {v1, v8, v5, v4}, [Ljava/lang/Class;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v6, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    sput-boolean v9, Llj/a;->f:Z
+    :try_end_9
+    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_3
+
+    :catch_3
     :cond_1
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    return-void
+.end method
 
-    move-result p0
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 3
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
 
-    return p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sget v0, Lmiuix/view/PlatformConstants;->VERSION:I
+
+    const/4 v1, 0x1
+
+    const-string v2, "HapticFeedbackCompat"
+
+    if-ge v0, v1, :cond_0
+
+    const-string p0, "MiuiHapticFeedbackConstants not found or not compatible for LinearVibrator."
+
+    invoke-static {v2, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    :cond_0
+    sget-boolean v0, Llj/a;->b:Z
+
+    if-nez v0, :cond_1
+
+    const-string p0, "linear motor is not supported in this platform."
+
+    invoke-static {v2, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    :cond_1
+    new-instance v0, Lmiui/util/HapticFeedbackUtil;
+
+    invoke-direct {v0, p1, v1}, Lmiui/util/HapticFeedbackUtil;-><init>(Landroid/content/Context;Z)V
+
+    iput-object v0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/view/View;ZIIII)V
-    .locals 3
+.method public final a(I)V
+    .locals 2
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.VIBRATE"
+    .end annotation
 
-    iget v0, p0, Llj/a;->c:I
+    iget-object v0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
 
-    const/4 v1, 0x4
+    if-eqz v0, :cond_0
 
-    const/4 v2, 0x2
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    if-ne v0, v1, :cond_0
+    const-string v1, "performExtHapticFeedback: "
 
-    iget p0, p0, Llj/a;->b:I
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sub-int/2addr p6, p0
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    sub-int/2addr p4, p3
-
-    sub-int/2addr p4, p6
-
-    div-int/2addr p4, v2
-
-    goto :goto_0
-
-    :cond_0
-    if-ne v0, v2, :cond_2
-
-    iget p0, p0, Llj/a;->b:I
-
-    add-int p4, p5, p0
-
-    :goto_0
-    if-eqz p2, :cond_1
-
-    neg-int p4, p4
-
-    :cond_1
-    invoke-virtual {p1, p4}, Landroid/view/View;->offsetLeftAndRight(I)V
-
-    return-void
-
-    :cond_2
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    const-string p3, "Unexpected line gravity: "
-
-    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget p0, p0, Llj/a;->c:I
-
-    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-.end method
-
-.method public getItemSpacing()I
-    .locals 0
-
-    iget p0, p0, Llj/a;->b:I
-
-    return p0
-.end method
-
-.method public getLineSpacing()I
-    .locals 0
-
-    iget p0, p0, Llj/a;->a:I
-
-    return p0
-.end method
-
-.method public final onLayout(ZIIII)V
-    .locals 24
-
-    move-object/from16 v7, p0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-static/range {p0 .. p0}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
-
-    move-result v0
-
-    const/4 v8, 0x1
-
-    if-ne v0, v8, :cond_1
-
-    move v10, v8
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v10, 0x0
-
-    :goto_0
-    if-eqz v10, :cond_2
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v0
-
-    :goto_1
-    move v11, v0
-
-    goto :goto_2
-
-    :cond_2
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v0
-
-    goto :goto_1
-
-    :goto_2
-    if-eqz v10, :cond_3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v0
-
-    :goto_3
-    move v12, v0
-
-    goto :goto_4
-
-    :cond_3
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v0
-
-    goto :goto_3
-
-    :goto_4
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v13
-
-    sub-int v14, v13, v12
-
-    invoke-direct/range {p0 .. p0}, Llj/a;->getVisibleChildrenCount()I
-
-    move-result v15
-
-    move v6, v0
-
-    move v1, v11
-
-    move/from16 v16, v14
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v5, 0x0
-
-    const/16 v17, 0x0
-
-    :goto_5
-    if-ge v5, v15, :cond_a
-
-    iget-object v4, v7, Llj/a;->d:Ljava/util/ArrayList;
-
-    invoke-virtual {v4, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v18
-
-    move-object/from16 v9, v18
-
-    check-cast v9, Landroid/view/View;
-
-    invoke-virtual {v9}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v8
-
-    move/from16 p3, v0
-
-    instance-of v0, v8, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    if-eqz v0, :cond_4
-
-    check-cast v8, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    invoke-static {v8}, Landroidx/core/view/MarginLayoutParamsCompat;->getMarginStart(Landroid/view/ViewGroup$MarginLayoutParams;)I
-
-    move-result v0
-
-    invoke-static {v8}, Landroidx/core/view/MarginLayoutParamsCompat;->getMarginEnd(Landroid/view/ViewGroup$MarginLayoutParams;)I
-
-    move-result v8
-
-    move/from16 v18, v8
-
-    move v8, v0
-
-    goto :goto_6
-
-    :cond_4
-    const/4 v8, 0x0
-
-    const/16 v18, 0x0
-
-    :goto_6
-    add-int v0, v1, v8
-
-    invoke-virtual {v9}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v19
-
-    add-int v0, v19, v0
-
-    if-le v0, v14, :cond_5
-
-    iget v0, v7, Llj/a;->a:I
-
-    add-int/2addr v0, v6
-
-    move v2, v0
-
-    move v1, v5
-
-    move/from16 v19, v11
-
-    goto :goto_7
-
-    :cond_5
-    move/from16 v19, v1
-
-    move v1, v2
-
-    move/from16 v2, p3
-
-    :goto_7
-    add-int v0, v19, v8
-
-    invoke-virtual {v9}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v20
-
-    move/from16 p3, v3
-
-    add-int v3, v20, v0
-
-    invoke-virtual {v9}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v20
-
-    move/from16 p4, v11
-
-    add-int v11, v20, v2
-
-    if-eqz v10, :cond_6
-
-    sub-int v0, v13, v3
-
-    sub-int v3, v13, v19
-
-    sub-int/2addr v3, v8
-
-    invoke-virtual {v9, v0, v2, v3, v11}, Landroid/view/View;->layout(IIII)V
-
-    goto :goto_8
-
-    :cond_6
-    invoke-virtual {v9, v0, v2, v3, v11}, Landroid/view/View;->layout(IIII)V
-
-    :goto_8
-    iget v0, v7, Llj/a;->c:I
-
-    const/4 v3, 0x1
-
-    if-eq v0, v3, :cond_7
-
-    if-ne v1, v5, :cond_7
-
-    if-eqz v1, :cond_7
-
-    move/from16 v3, p3
-
-    :goto_9
-    if-ge v3, v1, :cond_7
-
-    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    move-object/from16 v20, v0
+    invoke-static {v0}, LAh/a;->a(Ljava/lang/String;)V
 
-    check-cast v20, Landroid/view/View;
+    iget-object p0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
 
-    move-object/from16 v0, p0
+    invoke-virtual {p0, p1}, Lmiui/util/HapticFeedbackUtil;->performExtHapticFeedback(I)Z
 
-    move/from16 v21, v1
-
-    move-object/from16 v1, v20
-
-    move/from16 v20, v2
-
-    move v2, v10
-
-    move/from16 v22, v3
-
-    move v3, v12
-
-    move/from16 p3, v11
-
-    move-object v11, v4
-
-    move v4, v13
-
-    move/from16 p5, v13
-
-    move v13, v5
-
-    move/from16 v5, v16
-
-    move/from16 v23, v6
-
-    move/from16 v6, v17
-
-    invoke-virtual/range {v0 .. v6}, Llj/a;->a(Landroid/view/View;ZIIII)V
-
-    add-int/lit8 v3, v22, 0x1
-
-    move-object v4, v11
-
-    move v5, v13
-
-    move/from16 v2, v20
-
-    move/from16 v1, v21
-
-    move/from16 v6, v23
-
-    move/from16 v11, p3
-
-    move/from16 v13, p5
-
-    goto :goto_9
-
-    :cond_7
-    move/from16 v21, v1
-
-    move/from16 v20, v2
-
-    move/from16 v23, v6
-
-    move/from16 p3, v11
-
-    move/from16 p5, v13
-
-    move-object v11, v4
-
-    move v13, v5
-
-    add-int v8, v8, v18
-
-    invoke-virtual {v9}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    add-int/2addr v0, v8
-
-    iget v1, v7, Llj/a;->b:I
-
-    add-int/2addr v0, v1
-
-    add-int v17, v0, v19
-
-    sub-int v16, v14, v17
-
-    iget v0, v7, Llj/a;->c:I
-
-    const/4 v8, 0x1
-
-    if-eq v0, v8, :cond_8
-
-    add-int/lit8 v0, v15, -0x1
-
-    if-ne v13, v0, :cond_8
-
-    move/from16 v9, v21
-
-    :goto_a
-    if-gt v9, v13, :cond_8
-
-    invoke-virtual {v11, v9}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    move-object v1, v0
-
-    check-cast v1, Landroid/view/View;
-
-    move-object/from16 v0, p0
-
-    move v2, v10
-
-    move v3, v12
-
-    move/from16 v4, p5
-
-    move/from16 v5, v16
-
-    move/from16 v6, v17
-
-    invoke-virtual/range {v0 .. v6}, Llj/a;->a(Landroid/view/View;ZIIII)V
-
-    add-int/lit8 v9, v9, 0x1
-
-    goto :goto_a
-
-    :cond_8
-    move/from16 v1, p3
-
-    move/from16 v0, v23
-
-    if-ge v0, v1, :cond_9
-
-    move v6, v1
-
-    goto :goto_b
-
-    :cond_9
-    move v6, v0
-
-    :goto_b
-    add-int/lit8 v5, v13, 0x1
-
-    move/from16 v11, p4
-
-    move/from16 v13, p5
-
-    move/from16 v1, v17
-
-    move/from16 v0, v20
-
-    move/from16 v2, v21
-
-    move v3, v2
-
-    goto/16 :goto_5
-
-    :cond_a
+    :cond_0
     return-void
 .end method
 
-.method public final onMeasure(II)V
-    .locals 19
+.method public final b(DI)Z
+    .locals 9
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.VIBRATE"
+    .end annotation
 
-    move-object/from16 v0, p0
+    const-string v0, ", reason: USAGE_PHYSICAL_EMULATION"
 
-    invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
+    const-string v1, "performHapticFeedback: attributes: null, effectId: "
 
-    move-result v1
+    iget-object v2, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
 
-    invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
+    if-eqz v2, :cond_1
 
-    move-result v2
+    sget-boolean v2, Llj/a;->c:Z
 
-    invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
+    if-eqz v2, :cond_1
 
-    move-result v3
-
-    invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
-
-    move-result v4
-
-    const/high16 v5, 0x40000000    # 2.0f
-
-    const/high16 v6, -0x80000000
-
-    if-eq v2, v6, :cond_1
-
-    if-ne v2, v5, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const v7, 0x7fffffff
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    move v7, v1
-
-    :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v8
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v9
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v10
-
-    sub-int/2addr v7, v10
-
-    move v11, v9
-
-    const/4 v12, 0x0
-
-    const/4 v13, 0x0
-
-    :goto_2
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v14
-
-    if-ge v12, v14, :cond_8
-
-    invoke-virtual {v0, v12}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v14
-
-    invoke-virtual {v14}, Landroid/view/View;->getVisibility()I
-
-    move-result v15
-
-    const/16 v10, 0x8
-
-    if-ne v15, v10, :cond_2
-
-    move/from16 v15, p2
-
-    move/from16 v18, v7
-
-    goto :goto_5
-
-    :cond_2
-    move/from16 v10, p1
-
-    move/from16 v15, p2
-
-    invoke-virtual {v0, v14, v10, v15}, Landroid/view/ViewGroup;->measureChild(Landroid/view/View;II)V
-
-    invoke-virtual {v14}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v5
-
-    instance-of v6, v5, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    if-eqz v6, :cond_3
-
-    check-cast v5, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    iget v6, v5, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    iget v5, v5, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    goto :goto_3
-
-    :cond_3
-    const/4 v5, 0x0
-
-    const/4 v6, 0x0
-
-    :goto_3
-    add-int v16, v8, v6
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v17
-
-    move/from16 v18, v8
-
-    add-int v8, v17, v16
-
-    if-le v8, v7, :cond_4
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v8
-
-    iget v11, v0, Llj/a;->a:I
-
-    add-int/2addr v11, v9
-
-    goto :goto_4
-
-    :cond_4
-    move/from16 v8, v18
-
-    :goto_4
-    add-int v16, v8, v6
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v17
-
-    move/from16 v18, v7
-
-    add-int v7, v17, v16
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v16
-
-    add-int v10, v16, v11
-
-    if-le v7, v13, :cond_5
-
-    move v13, v7
-
-    :cond_5
-    add-int/2addr v6, v5
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v7
-
-    add-int/2addr v7, v6
-
-    iget v6, v0, Llj/a;->b:I
-
-    add-int/2addr v7, v6
-
-    add-int/2addr v7, v8
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v6
-
-    add-int/lit8 v6, v6, -0x1
-
-    if-ne v12, v6, :cond_6
-
-    add-int/2addr v13, v5
-
-    :cond_6
-    move v8, v7
-
-    if-ge v9, v10, :cond_7
-
-    move v9, v10
-
-    :cond_7
-    :goto_5
-    add-int/lit8 v12, v12, 0x1
-
-    move/from16 v7, v18
-
-    const/high16 v5, 0x40000000    # 2.0f
-
-    const/high16 v6, -0x80000000
-
-    goto :goto_2
-
-    :cond_8
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-static {p3}, Lmiuix/view/HapticCompat;->c(I)I
 
     move-result v5
 
-    add-int/2addr v5, v13
+    const/4 v2, -0x1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    if-eq v5, v2, :cond_1
 
-    move-result v6
+    :try_start_0
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    add-int/2addr v6, v9
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const/high16 v7, -0x80000000
+    invoke-virtual {v2, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    if-eq v2, v7, :cond_9
+    const-string p3, ", suitIntensity: "
 
-    const/high16 v8, 0x40000000    # 2.0f
+    invoke-virtual {v2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    if-eq v2, v8, :cond_a
+    invoke-virtual {v2, p1, p2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
-    move v1, v5
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_6
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    :cond_9
-    const/high16 v8, 0x40000000    # 2.0f
+    move-result-object p3
 
-    invoke-static {v5, v1}, Ljava/lang/Math;->min(II)I
+    invoke-static {p3}, LAh/a;->a(Ljava/lang/String;)V
 
-    move-result v1
+    sget-wide v0, Lmiuix/view/PlatformConstants;->romHapticVersion:D
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    :cond_a
-    :goto_6
-    if-eq v4, v7, :cond_b
+    const-wide v2, 0x3ff3333333333333L    # 1.2
 
-    if-eq v4, v8, :cond_c
+    cmpl-double p3, v0, v2
 
-    move v3, v6
+    const-string v8, "USAGE_PHYSICAL_EMULATION"
 
-    goto :goto_7
+    if-ltz p3, :cond_0
 
-    :cond_b
-    invoke-static {v6, v3}, Ljava/lang/Math;->min(II)I
+    :try_start_1
+    sget-boolean p3, Llj/a;->f:Z
 
-    move-result v3
+    if-eqz p3, :cond_0
 
-    :cond_c
-    :goto_7
-    invoke-virtual {v0, v1, v3}, Landroid/view/View;->setMeasuredDimension(II)V
+    iget-object v3, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
 
-    return-void
+    const/4 v4, 0x0
+
+    move-wide v6, p1
+
+    invoke-virtual/range {v3 .. v8}, Lmiui/util/HapticFeedbackUtil;->performHapticFeedback(Landroid/os/VibrationAttributes;IDLjava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    move-wide v6, p1
+
+    iget-object p0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    invoke-virtual {p0, v5, v6, v7, v8}, Lmiui/util/HapticFeedbackUtil;->performHapticFeedback(IDLjava/lang/String;)Z
+
+    move-result p0
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+
+    return p0
+
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
+    const-string p1, "HapticFeedbackCompat"
+
+    const-string p2, "Failed to perform haptic!"
+
+    invoke-static {p1, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
-.method public setItemSpacing(I)V
-    .locals 0
+.method public final c(I)Z
+    .locals 6
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.VIBRATE"
+    .end annotation
 
-    iput p1, p0, Llj/a;->b:I
+    const-string v0, ", always: false"
 
-    return-void
+    const-string v1, "performHapticFeedback: attributes: null, effectId: "
+
+    iget-object v2, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_1
+
+    invoke-static {p1}, Lmiuix/view/HapticCompat;->c(I)I
+
+    move-result v2
+
+    const/4 v4, -0x1
+
+    if-eq v2, v4, :cond_1
+
+    :try_start_0
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, LAh/a;->a(Ljava/lang/String;)V
+
+    sget-wide v0, Lmiuix/view/PlatformConstants;->romHapticVersion:D
+
+    const-wide v4, 0x3ff3333333333333L    # 1.2
+
+    cmpl-double p1, v0, v4
+
+    if-ltz p1, :cond_0
+
+    sget-boolean p1, Llj/a;->d:Z
+
+    if-eqz p1, :cond_0
+
+    iget-object p0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1, v2, v3}, Lmiui/util/HapticFeedbackUtil;->performHapticFeedback(Landroid/os/VibrationAttributes;IZ)Z
+
+    move-result p0
+
+    return p0
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    invoke-virtual {p0, v2, v3}, Lmiui/util/HapticFeedbackUtil;->performHapticFeedback(IZ)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :goto_0
+    const-string p1, "HapticFeedbackCompat"
+
+    const-string v0, "Failed to perform haptic!"
+
+    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_1
+    return v3
 .end method
 
-.method public setLineSpacing(I)V
-    .locals 0
+.method public final d(II)Z
+    .locals 6
+    .annotation build Landroidx/annotation/RequiresPermission;
+        value = "android.permission.VIBRATE"
+    .end annotation
 
-    iput p1, p0, Llj/a;->a:I
+    const-string v0, ", always: false"
 
-    return-void
+    const-string v1, "performHapticFeedback: attributes: null, effectId: "
+
+    iget-object v2, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_1
+
+    invoke-static {p1}, Lmiuix/view/HapticCompat;->c(I)I
+
+    move-result v2
+
+    const/4 v4, -0x1
+
+    if-eq v2, v4, :cond_1
+
+    :try_start_0
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", effectStrength: "
+
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LAh/a;->a(Ljava/lang/String;)V
+
+    sget-wide v0, Lmiuix/view/PlatformConstants;->romHapticVersion:D
+
+    const-wide v4, 0x3ff3333333333333L    # 1.2
+
+    cmpl-double v0, v0, v4
+
+    if-ltz v0, :cond_0
+
+    sget-boolean v0, Llj/a;->e:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0, p1, v3, p2}, Lmiui/util/HapticFeedbackUtil;->performHapticFeedback(Landroid/os/VibrationAttributes;IZI)Z
+
+    move-result p0
+
+    return p0
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
+
+    invoke-virtual {p0, v2, v3, p2}, Lmiui/util/HapticFeedbackUtil;->performHapticFeedback(IZI)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :goto_0
+    const-string p1, "HapticFeedbackCompat"
+
+    const-string p2, "Failed to perform haptic!"
+
+    invoke-static {p1, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_1
+    return v3
 .end method

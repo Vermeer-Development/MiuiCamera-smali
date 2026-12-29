@@ -149,12 +149,11 @@
 
     iput-object v0, p0, Landroidx/preference/PreferenceFragment;->mSelectPreferenceRunnable:Ljava/lang/Runnable;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {v0}, Ljava/lang/Runnable;->run()V
 
-    :goto_0
     return-void
 .end method
 
@@ -770,7 +769,7 @@
     :cond_1
     if-eqz v0, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     invoke-virtual {p0}, Landroid/app/Fragment;->getFragmentManager()Landroid/app/FragmentManager;
@@ -785,6 +784,7 @@
 
     if-eqz v0, :cond_3
 
+    :goto_1
     return-void
 
     :cond_3
@@ -800,7 +800,7 @@
 
     move-result-object p1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     instance-of v0, p1, Landroidx/preference/ListPreference;
@@ -815,7 +815,7 @@
 
     move-result-object p1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_5
     instance-of v0, p1, Landroidx/preference/MultiSelectListPreference;
@@ -830,7 +830,7 @@
 
     move-result-object p1
 
-    :goto_1
+    :goto_2
     invoke-virtual {p1, p0, v1}, Landroid/app/Fragment;->setTargetFragment(Landroid/app/Fragment;I)V
 
     invoke-virtual {p0}, Landroid/app/Fragment;->getFragmentManager()Landroid/app/FragmentManager;
@@ -960,7 +960,9 @@
 
     invoke-interface {v0, p0, p1}, Landroidx/preference/PreferenceFragment$OnPreferenceStartFragmentCallback;->onPreferenceStartFragment(Landroidx/preference/PreferenceFragment;Landroidx/preference/Preference;)Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1
@@ -1233,7 +1235,7 @@
 
     const-string v0, " is not a PreferenceScreen"
 
-    invoke-static {p1, p2, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

@@ -36,7 +36,7 @@
         "()Lcom/faceunity/core/entity/FUEmotionBundleData;",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "addAnimation",
         "(Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V",
         "",
@@ -86,7 +86,7 @@
         "clone",
         "unit",
         "reentrantLock$lib_core_release",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "reentrantLock",
         "Ljava/util/HashMap;",
         "Lkotlin/collections/HashMap;",
@@ -259,7 +259,7 @@
 .end method
 
 .method private final doReplaceAvatarAnimation(Ljava/util/HashMap;Ljava/util/HashMap;Z)V
-    .locals 9
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -274,52 +274,46 @@
         }
     .end annotation
 
-    new-instance v6, Ljava/util/ArrayList;
+    new-instance v3, Ljava/util/ArrayList;
 
-    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v7, Ljava/util/ArrayList;
+    new-instance v4, Ljava/util/ArrayList;
 
-    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v8, Lcom/faceunity/core/avatar/avatar/Animation$doReplaceAvatarAnimation$1;
-
-    move-object v0, v8
+    new-instance v0, Lcom/faceunity/core/avatar/avatar/Animation$doReplaceAvatarAnimation$1;
 
     move-object v1, p0
 
     move-object v2, p1
 
-    move-object v3, v6
+    move-object v5, v4
 
     move-object v4, p2
 
-    move-object v5, v7
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/avatar/avatar/Animation$doReplaceAvatarAnimation$1;-><init>(Lcom/faceunity/core/avatar/avatar/Animation;Ljava/util/HashMap;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/ArrayList;)V
 
-    invoke-virtual {p0, v8}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    move-object v4, v5
 
-    invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
+    invoke-virtual {v1, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
-    move-result p1
+    invoke-virtual {v1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
 
-    if-nez p1, :cond_0
+    move-result p0
+
+    if-nez p0, :cond_0
 
     return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
+    invoke-virtual {v1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
 
     move-result-object v0
 
-    invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
+    invoke-virtual {v1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
 
     move-result-wide v1
-
-    move-object v3, v6
-
-    move-object v4, v7
 
     move v5, p3
 
@@ -617,7 +611,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/faceunity/core/avatar/avatar/Animation$clone$1;-><init>(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/avatar/avatar/Animation;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
     iget-object v0, p1, Lcom/faceunity/core/avatar/avatar/Animation;->mCurrentAnimation:Lcom/faceunity/core/entity/FUAnimationBundleData;
 
@@ -995,8 +989,8 @@
             ">;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation
@@ -1017,7 +1011,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/faceunity/core/avatar/avatar/Animation$loadParams$1;-><init>(Lcom/faceunity/core/avatar/avatar/Animation;Ljava/util/ArrayList;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
     iget-object p1, p0, Lcom/faceunity/core/avatar/avatar/Animation;->mAnimationGraph:Lcom/faceunity/core/avatar/avatar/AnimationGraph;
 
@@ -1201,9 +1195,9 @@
 
     invoke-direct {v0, p0, p2, p1}, Lcom/faceunity/core/avatar/avatar/Animation$playAnimation$1;-><init>(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;Lcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
-    goto :goto_0
+    return-void
 
     .line 9
     :cond_1
@@ -1248,7 +1242,7 @@
     .line 15
     invoke-direct {p0, p1, p2}, Lcom/faceunity/core/avatar/avatar/Animation;->doPlayAvatarAnimation(Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V
 
-    goto :goto_0
+    return-void
 
     .line 16
     :cond_3
@@ -1257,7 +1251,6 @@
     .line 17
     invoke-direct {p0, v0, p2}, Lcom/faceunity/core/avatar/avatar/Animation;->doPlayAvatarAnimation(Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1300,9 +1293,9 @@
 
     invoke-direct {v0, p0, p2, p1}, Lcom/faceunity/core/avatar/avatar/Animation$playAnimation$2;-><init>(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUEmotionBundleData;Lcom/faceunity/core/entity/FUEmotionBundleData;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
-    goto :goto_0
+    return-void
 
     .line 21
     :cond_0
@@ -1337,7 +1330,7 @@
     .line 26
     invoke-direct {p0, p1, p2}, Lcom/faceunity/core/avatar/avatar/Animation;->doPlayAvatarAnimation(Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V
 
-    goto :goto_0
+    return-void
 
     .line 27
     :cond_1
@@ -1346,17 +1339,16 @@
     .line 28
     invoke-direct {p0, v0, p2}, Lcom/faceunity/core/avatar/avatar/Animation;->doPlayAvatarAnimation(Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final reentrantLock$lib_core_release(Lzf/a;)V
+.method public final reentrantLock$lib_core_release(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1370,7 +1362,7 @@
     invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

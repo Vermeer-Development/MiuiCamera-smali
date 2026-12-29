@@ -30,7 +30,7 @@
         "<init>",
         "(Lokhttp3/internal/http2/Http2Stream;JZ)V",
         "read",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateConnectionFlowControl",
         "(J)V",
         "Lokio/Buffer;",
@@ -106,7 +106,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -231,7 +231,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Object;->notifyAll()V
 
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -314,7 +314,7 @@
 
     move-wide/from16 v2, p2
 
-    const-string/jumbo v4, "sink"
+    const-string v4, "sink"
 
     invoke-static {v1, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -345,7 +345,7 @@
 
     if-eqz v7, :cond_0
 
-    invoke-virtual/range {p0 .. p0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getFinished$okhttp()Z
+    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getFinished$okhttp()Z
 
     move-result v7
 
@@ -379,13 +379,13 @@
 
     :cond_1
     :goto_1
-    invoke-virtual/range {p0 .. p0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getClosed$okhttp()Z
+    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getClosed$okhttp()Z
 
     move-result v8
 
     if-nez v8, :cond_8
 
-    invoke-virtual/range {p0 .. p0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getReadBuffer()Lokio/Buffer;
+    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getReadBuffer()Lokio/Buffer;
 
     move-result-object v8
 
@@ -401,11 +401,11 @@
 
     if-lez v8, :cond_2
 
-    invoke-virtual/range {p0 .. p0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getReadBuffer()Lokio/Buffer;
+    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getReadBuffer()Lokio/Buffer;
 
     move-result-object v8
 
-    invoke-virtual/range {p0 .. p0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getReadBuffer()Lokio/Buffer;
+    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getReadBuffer()Lokio/Buffer;
 
     move-result-object v12
 
@@ -480,7 +480,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-virtual/range {p0 .. p0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getFinished$okhttp()Z
+    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream$FramingSource;->getFinished$okhttp()Z
 
     move-result v4
 
@@ -506,7 +506,7 @@
 
     invoke-virtual {v4}, Lokhttp3/internal/http2/Http2Stream$StreamTimeout;->exitAndThrowIfTimedOut()V
 
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -544,7 +544,7 @@
     :try_start_3
     new-instance v0, Ljava/io/IOException;
 
-    const-string/jumbo v1, "stream closed"
+    const-string v1, "stream closed"
 
     invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -572,7 +572,7 @@
     :cond_9
     const-string v0, "byteCount < 0: "
 
-    invoke-static/range {p2 .. p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v1
 
@@ -599,7 +599,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -695,7 +695,7 @@
     move v4, v5
 
     :goto_1
-    sget-object v7, Lkf/A;->a:Lkf/A;
+    sget-object v7, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 

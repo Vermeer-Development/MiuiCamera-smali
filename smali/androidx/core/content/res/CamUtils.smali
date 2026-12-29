@@ -344,7 +344,7 @@
 .method public static lerp(FFF)F
     .locals 0
 
-    invoke-static {p1, p0, p2, p0}, LA/y3;->a(FFFF)F
+    invoke-static {p1, p0, p2, p0}, LA2/l;->c(FFFF)F
 
     move-result p0
 

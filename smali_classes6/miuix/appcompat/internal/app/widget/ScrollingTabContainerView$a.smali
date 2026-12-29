@@ -51,7 +51,7 @@
     :goto_0
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_3
 
     :cond_1
     move-object v0, p1
@@ -98,5 +98,6 @@
     goto :goto_1
 
     :cond_3
+    :goto_3
     return-void
 .end method

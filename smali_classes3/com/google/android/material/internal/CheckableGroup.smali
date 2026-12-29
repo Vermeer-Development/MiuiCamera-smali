@@ -358,7 +358,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/android/material/internal/CheckableGroup;->checkInternal(Lcom/google/android/material/internal/MaterialCheckable;)Z
@@ -370,6 +370,7 @@
     invoke-direct {p0}, Lcom/google/android/material/internal/CheckableGroup;->onCheckedStateChanged()V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -554,12 +555,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -674,7 +674,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean v0, p0, Lcom/google/android/material/internal/CheckableGroup;->selectionRequired:Z
@@ -688,5 +688,6 @@
     invoke-direct {p0}, Lcom/google/android/material/internal/CheckableGroup;->onCheckedStateChanged()V
 
     :cond_1
+    :goto_0
     return-void
 .end method

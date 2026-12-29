@@ -154,9 +154,6 @@
 
 .method public static builderWithExpectedSize(I)Lcom/google/common/collect/ImmutableList$Builder;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -232,7 +229,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 4
     :cond_0
@@ -244,7 +241,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -396,7 +392,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 17
     :cond_0
@@ -410,7 +406,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -751,71 +746,74 @@
     .line 16
     aput-object p1, v1, v3
 
-    const/4 v3, 0x2
+    const/4 p0, 0x2
 
     .line 17
-    aput-object p2, v1, v3
+    aput-object p2, v1, p0
 
-    const/4 v3, 0x3
+    const/4 p0, 0x3
 
     .line 18
-    aput-object p3, v1, v3
+    aput-object p3, v1, p0
 
-    const/4 v3, 0x4
+    const/4 p0, 0x4
 
     .line 19
-    aput-object p4, v1, v3
+    aput-object p4, v1, p0
 
-    const/4 v3, 0x5
+    const/4 p0, 0x5
 
     .line 20
-    aput-object p5, v1, v3
+    aput-object p5, v1, p0
 
-    const/4 v3, 0x6
+    const/4 p0, 0x6
 
     .line 21
-    aput-object p6, v1, v3
+    aput-object p6, v1, p0
 
-    const/4 v3, 0x7
+    const/4 p0, 0x7
 
     .line 22
-    aput-object p7, v1, v3
+    aput-object p7, v1, p0
 
-    const/16 v3, 0x8
+    const/16 p0, 0x8
 
     .line 23
-    aput-object p8, v1, v3
+    aput-object p8, v1, p0
 
-    const/16 v3, 0x9
+    const/16 p0, 0x9
 
     .line 24
-    aput-object p9, v1, v3
+    aput-object p9, v1, p0
 
-    const/16 v3, 0xa
+    const/16 p0, 0xa
 
     .line 25
-    aput-object p10, v1, v3
+    aput-object p10, v1, p0
 
-    const/16 v3, 0xb
+    const/16 p0, 0xb
 
     .line 26
-    aput-object p11, v1, v3
+    aput-object p11, v1, p0
 
     .line 27
-    array-length v3, v0
+    array-length p0, v0
 
-    invoke-static {v0, v4, v1, v2, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v0, v4, v1, v2, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     .line 28
     invoke-static {v1}, Lcom/google/common/collect/ImmutableList;->construct([Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method private readObject(Ljava/io/ObjectInputStream;)V
     .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/InvalidObjectException;
@@ -981,10 +979,6 @@
 
 .method public contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/ImmutableList;->indexOf(Ljava/lang/Object;)I
 
@@ -994,12 +988,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1035,10 +1028,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-static {p0, p1}, Lcom/google/common/collect/Lists;->equalsImpl(Ljava/util/List;Ljava/lang/Object;)Z
 
@@ -1087,23 +1076,18 @@
 
 .method public indexOf(Ljava/lang/Object;)I
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-nez p1, :cond_0
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p0, p1}, Lcom/google/common/collect/Lists;->indexOfImpl(Ljava/util/List;Ljava/lang/Object;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -1138,23 +1122,18 @@
 
 .method public lastIndexOf(Ljava/lang/Object;)I
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-nez p1, :cond_0
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p0, p1}, Lcom/google/common/collect/Lists;->lastIndexOfImpl(Ljava/util/List;Ljava/lang/Object;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -1281,17 +1260,14 @@
 
     if-gt v0, v1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/ImmutableList$ReverseImmutableList;
 
     invoke-direct {v0, p0}, Lcom/google/common/collect/ImmutableList$ReverseImmutableList;-><init>(Lcom/google/common/collect/ImmutableList;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public final set(ILjava/lang/Object;)Ljava/lang/Object;
@@ -1398,6 +1374,8 @@
 
 .method public writeReplace()Ljava/lang/Object;
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 
     new-instance v0, Lcom/google/common/collect/ImmutableList$SerializedForm;
 

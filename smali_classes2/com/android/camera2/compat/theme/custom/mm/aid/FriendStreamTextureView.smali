@@ -178,11 +178,11 @@
 
     const/4 v1, 0x4
 
-    if-ne v0, v1, :cond_0
+    if-ne v0, v1, :cond_1
 
     iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/mm/aid/FriendStreamTextureView;->isSupportedRealSquare:Z
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     const/4 v0, 0x0
 
@@ -208,9 +208,10 @@
 
     invoke-direct {p0, v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/aid/FriendStreamTextureView;->updateTextureViewSize(II)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     move-result v0
@@ -243,8 +244,6 @@
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setScaleY(F)V
 
-    :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -253,7 +252,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/aid/FriendStreamTextureView;->currentUiStyle:I
 
-    invoke-static {p1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -422,11 +421,11 @@
 
     invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, LA/f2;
+    new-instance v0, LC3/L0;
 
-    const/16 v1, 0x14
+    const/16 v1, 0x19
 
-    invoke-direct {v0, p0, v1}, LA/f2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/L0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -441,11 +440,11 @@
 
     invoke-static {v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v2, LJ1/c;
+    new-instance v2, LC/d0;
 
-    const/16 v3, 0x9
+    const/16 v3, 0x15
 
-    invoke-direct {v2, v1, v3}, LJ1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v3}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -510,17 +509,17 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mSurface:Landroid/view/Surface;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {v1, v0}, LJ9/i;->f(Landroid/view/Surface;)V
+    invoke-virtual {v1, v0}, LK9/i;->f(Landroid/view/Surface;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {v0}, LJ9/i;->d()V
+    invoke-virtual {v0}, LK9/i;->d()V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {p0}, LJ9/i;->g()V
+    invoke-virtual {p0}, LK9/i;->g()V
 
     :cond_0
     return-void

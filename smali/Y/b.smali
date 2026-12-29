@@ -2,237 +2,607 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static c:Ljava/util/ArrayList;
-
-
-# instance fields
-.field public final a:I
-
-.field public final b:Ljava/lang/String;
+# interfaces
+.implements LV3/a;
 
 
-# direct methods
-.method public constructor <init>(ILjava/lang/String;)V
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LY/b$a;
+    }
+.end annotation
+
+
+# virtual methods
+.method public final Dc()J
+    .locals 4
+
+    invoke-static {}, Lcom/android/camera/module/J;->k()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    invoke-static {}, Lcom/android/camera/module/J;->k()Z
+
+    move-result p0
+
+    const-string v0, "0"
+
+    if-eqz p0, :cond_0
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object p0
+
+    const-class v1, Ld0/B0;
+
+    invoke-virtual {p0, v1}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v1, LC/f;
+
+    const/16 v2, 0xf
+
+    invoke-direct {v1, v2}, LC/f;-><init>(I)V
+
+    invoke-virtual {p0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    move-object v0, p0
+
+    check-cast v0, Ljava/lang/String;
+
+    :cond_0
+    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    const-wide/32 v2, 0xf4240
+
+    div-long/2addr v0, v2
+
+    return-wide v0
+
+    :cond_1
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public final K3()I
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
 
-    iput p1, p0, LY/b;->a:I
+    move-result-object p0
 
-    iput-object p2, p0, LY/b;->b:Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/effect/EffectController;->k()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final L3()Z
+    .locals 1
+
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object p0
+
+    const-class v0, Lid/s;
+
+    invoke-virtual {p0, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object p0
+
+    check-cast p0, Lid/s;
+
+    invoke-virtual {p0}, Lid/s;->f()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final Nc(I)V
+    .locals 1
+
+    const-string/jumbo p0, "volume"
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, p0, v0}, LR4/c;->a(ILjava/lang/String;Z)V
 
     return-void
 .end method
 
-.method public static a()I
-    .locals 3
+.method public final O3()Z
+    .locals 0
 
-    invoke-static {}, LY/b;->c()I
+    sget-object p0, La0/a;->f:La0/a;
 
-    move-result v0
+    iget-boolean p0, p0, La0/a;->b:Z
 
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v1
-
-    const-string v2, "key_shutter_sound"
-
-    invoke-virtual {v1, v2, v0}, Lea/a;->i(Ljava/lang/String;I)I
-
-    move-result v0
-
-    return v0
+    return p0
 .end method
 
-.method public static b()Ljava/util/List;
-    .locals 4
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "!isSupportThemeCV"
-        type = 0x0
-    .end annotation
+.method public final Q8(I)Z
+    .locals 1
 
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/List<",
-            "LY/b;",
-            ">;"
-        }
-    .end annotation
+    const/4 p0, 0x0
 
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
+    invoke-static {p1, p0, p0}, Lc2/w;->a(IZZ)Lcom/android/camera/ui/zoom/ZoomRatioToggleView$d;
 
-    if-nez v0, :cond_1
+    move-result-object p1
 
-    new-instance v0, Ljava/util/ArrayList;
+    iget p1, p1, Lcom/android/camera/ui/zoom/ZoomRatioToggleView$d;->a:I
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    const/4 v0, -0x1
 
-    sput-object v0, LY/b;->c:Ljava/util/ArrayList;
+    if-ne p1, v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    const/4 p0, 0x1
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    :cond_0
+    return p0
+.end method
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+.method public final Qg()Z
+    .locals 0
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P3()Z
+    sget-boolean p0, LI7/c;->i:Z
+
+    sget-object p0, LI7/c$b;->a:LI7/c;
+
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->I5()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-static {}, Lb4/a;->i()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final W0(I)Ljava/util/ArrayList;
+    .locals 0
+
+    invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/effect/EffectController;->n(I)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final c4()Ljava/util/ArrayList;
+    .locals 1
+
+    sget-object p0, Lc1/a;->a:[Ljava/lang/Class;
+
+    const-class p0, Lc1/a;
+
+    monitor-enter p0
+
+    :try_start_0
+    sget-object v0, Lc1/a;->c:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_leica_default_v2:I
-
-    const-string v3, "leica_default"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_leica_mechanical_v2:I
-
-    const-string v3, "leica_mechanical"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_leica_classical_v2:I
-
-    const-string v3, "leica_classical"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_leica_advanced_v2:I
-
-    const-string v3, "leica_advanced"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :cond_0
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_old_v2:I
-
-    const-string v3, "old"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_art_v2:I
-
-    const-string v3, "art"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_default_v2:I
-
-    const-string v3, "default"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    new-instance v1, LY/b;
-
-    sget v2, LE9/c;->custom_sound_modern_v2:I
-
-    const-string v3, "modern"
-
-    invoke-direct {v1, v2, v3}, LY/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :cond_1
-    sget-object v0, LY/b;->c:Ljava/util/ArrayList;
-
-    return-object v0
-.end method
-
-.method public static c()I
-    .locals 3
-
-    const/4 v0, 0x4
-
-    sget-boolean v1, LG7/b;->i:Z
-
-    sget-object v1, LG7/b$b;->a:LG7/b;
-
-    iget-object v2, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
-
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->M()I
-
-    move-result v2
-
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
-
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P3()Z
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    if-le v2, v0, :cond_0
-
-    sub-int/2addr v2, v0
-
-    :cond_0
-    if-ltz v2, :cond_1
-
-    invoke-static {}, LY/b;->b()Ljava/util/List;
+    invoke-static {}, Lc1/a;->b()Landroid/util/SparseArray;
 
     move-result-object v0
 
-    check-cast v0, Ljava/util/ArrayList;
+    invoke-static {v0}, Lc1/a;->a(Landroid/util/SparseArray;)Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    move-result-object v0
 
-    move-result v0
+    sput-object v0, Lc1/a;->c:Ljava/util/ArrayList;
 
-    if-lt v2, v0, :cond_2
+    goto :goto_0
 
-    :cond_1
+    :catchall_0
+    move-exception v0
+
+    goto :goto_1
+
+    :cond_0
+    :goto_0
+    sget-object v0, Lc1/a;->c:Ljava/util/ArrayList;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit p0
+
+    return-object v0
+
+    :goto_1
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw v0
+.end method
+
+.method public final d4()Z
+    .locals 2
+
+    invoke-static {}, LX3/A;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LC/Y0;
+
+    const/4 v1, 0x6
+
+    invoke-direct {v0, v1}, LC/Y0;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final hf()Z
+    .locals 0
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final j6()Z
+    .locals 0
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->M()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final ke()Z
+    .locals 1
+
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object p0
+
+    const-class v0, Lid/s;
+
+    invoke-virtual {p0, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object p0
+
+    check-cast p0, Lid/s;
+
+    invoke-virtual {p0}, Lid/s;->c()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final n3()Z
+    .locals 2
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->g()Lh0/C;
+
+    move-result-object p0
+
+    iget-boolean p0, p0, Lh0/C;->a:Z
+
+    if-eqz p0, :cond_0
+
+    sget-object p0, LU3/g$a;->a:LU3/g;
+
+    const-class v0, LX3/X0;
+
+    invoke-virtual {p0, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LC/B;
+
+    const/4 v1, 0x6
+
+    invoke-direct {v0, v1}, LC/B;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LC/a0;
+
+    const/16 v1, 0xb
+
+    invoke-direct {v0, v1}, LC/a0;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final registerProtocol()V
+    .locals 2
+
+    sget-object v0, LU3/g$a;->a:LU3/g;
+
+    iget-object v0, v0, LU3/g;->c:Ljava/util/concurrent/ConcurrentHashMap;
+
+    const-class v1, LV3/a;
+
+    invoke-virtual {v0, v1, p0}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final sb(ZZ)V
+    .locals 4
+
+    invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
+
+    const-string/jumbo v1, "setInTimerBurstShotting inTimerBurstShotting: "
+
+    const-string v2, ", fromComplete: "
+
+    const-string v3, ", mIsInTimerBurstShotting: "
+
+    invoke-static {v1, v2, v3, p1, p2}, LIg/v0;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZ)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    iget-boolean v2, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->q:Z
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v2, ", mTimerBurstItems.size(): "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->d:Ljava/util/LinkedList;
+
+    invoke-virtual {v2}, Ljava/util/LinkedList;->size()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ", CameraSettings.getTimerBurstTotalCount(): "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
     const/4 v2, 0x0
 
+    new-array v3, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-boolean v1, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->q:Z
+
+    if-ne v1, p1, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    iput-boolean p1, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->q:Z
+
+    iget-boolean p1, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->q:Z
+
+    if-nez p1, :cond_2
+
+    iget-object p1, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->d:Ljava/util/LinkedList;
+
+    invoke-virtual {p1}, Ljava/util/LinkedList;->size()I
+
+    move-result v1
+
+    if-lez v1, :cond_2
+
+    if-eqz p2, :cond_1
+
+    invoke-virtual {p1}, Ljava/util/LinkedList;->size()I
+
+    move-result p2
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
+
+    move-result v1
+
+    if-eq p2, v1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p1}, Ljava/util/LinkedList;->getLast()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lo3/n;
+
+    new-array p2, v2, [Ljava/lang/Object;
+
+    const-string/jumbo v1, "onNewGalleryOuterItemArrived"
+
+    invoke-static {v0, v1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p2, LUc/d;
+
+    const/16 v0, 0xa
+
+    invoke-direct {p2, v0, p0, p1}, LUc/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {p0, p2}, Lcom/android/camera/litegallery/GalleryContainerManager;->m(Ljava/lang/Runnable;)V
+
+    :goto_0
+    new-instance p1, Ldd/h;
+
+    const/4 p2, 0x5
+
+    invoke-direct {p1, p0, p2}, Ldd/h;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/litegallery/GalleryContainerManager;->m(Ljava/lang/Runnable;)V
+
     :cond_2
-    return v2
+    :goto_1
+    return-void
+.end method
+
+.method public final t6()I
+    .locals 2
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object p0
+
+    const-class v0, Lu4/c;
+
+    invoke-virtual {p0, v0}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LA2/j;
+
+    const/16 v1, 0x9
+
+    invoke-direct {v0, v1}, LA2/j;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    const/4 v0, -0x1
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Integer;
+
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final tf()Ljava/util/Map;
+    .locals 0
+
+    invoke-static {}, LU0/i;->b()Ljava/util/Map;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final u0(I)V
+    .locals 1
+
+    sget-object p0, La0/a;->f:La0/a;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p0, 0x0
+
+    const/4 v0, 0x1
+
+    invoke-static {p1, p0, p0, v0, p0}, La0/a;->n(IZZZZ)V
+
+    return-void
+.end method
+
+.method public final unRegisterProtocol()V
+    .locals 0
+
+    return-void
 .end method

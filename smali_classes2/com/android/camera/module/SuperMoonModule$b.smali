@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Laa/w;
+.implements Lca/t;
 
 
 # annotations
@@ -28,7 +28,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "LZ5/a;",
+            "Lb6/a;",
             ">;"
         }
     .end annotation
@@ -46,7 +46,7 @@
 
 
 # direct methods
-.method public constructor <init>(LZ5/a;Lcom/android/camera/module/SuperMoonModule;)V
+.method public constructor <init>(Lb6/a;Lcom/android/camera/module/SuperMoonModule;)V
     .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -68,72 +68,7 @@
 
 
 # virtual methods
-.method public final a(Laa/o;I)V
-    .locals 3
-
-    iget-object p2, p0, Lcom/android/camera/module/SuperMoonModule$b;->b:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p2}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Lcom/android/camera/module/SuperMoonModule;
-
-    if-eqz p2, :cond_2
-
-    iget v0, p1, Laa/o;->A:I
-
-    const/4 v1, 0x4
-
-    if-eq v1, v0, :cond_2
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Le0/o;->Q()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    sget-boolean v0, LG7/b;->i:Z
-
-    sget-object v0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {v0}, LG7/b;->F1()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    :cond_0
-    iget-wide v0, p1, Laa/o;->e:J
-
-    const/4 p1, 0x0
-
-    const/4 v2, 0x1
-
-    invoke-virtual {p2, v2, v0, v1, p1}, Lcom/android/camera/module/SuperMoonModule;->onPictureTakenFinished(ZJI)V
-
-    :cond_1
-    iget-object p0, p0, Lcom/android/camera/module/SuperMoonModule$b;->a:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, LZ5/a;
-
-    if-eqz p0, :cond_2
-
-    invoke-virtual {p0}, LZ5/a;->f0()V
-
-    :cond_2
-    return-void
-.end method
-
-.method public final b(Laa/o;)V
+.method public final a(Lca/n;)V
     .locals 3
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -150,33 +85,33 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Laa/o;->f()Z
+    invoke-virtual {p1}, Lca/n;->f()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->Q()Z
+    invoke-virtual {v0}, Lg0/s;->Q()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->F1()Z
+    invoke-virtual {v0}, LI7/c;->E1()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    iget-wide v0, p1, Laa/o;->e:J
+    iget-wide v0, p1, Lca/n;->e:J
 
     const/4 p1, 0x0
 
@@ -185,5 +120,70 @@
     invoke-virtual {p0, v2, v0, v1, p1}, Lcom/android/camera/module/SuperMoonModule;->onPictureTakenFinished(ZJI)V
 
     :cond_0
+    return-void
+.end method
+
+.method public final b(Lca/n;I)V
+    .locals 3
+
+    iget-object p2, p0, Lcom/android/camera/module/SuperMoonModule$b;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p2}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Lcom/android/camera/module/SuperMoonModule;
+
+    if-eqz p2, :cond_2
+
+    iget v0, p1, Lca/n;->A:I
+
+    const/4 v1, 0x4
+
+    if-eq v1, v0, :cond_2
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lg0/s;->Q()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v0}, LI7/c;->E1()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
+    iget-wide v0, p1, Lca/n;->e:J
+
+    const/4 p1, 0x0
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p2, v2, v0, v1, p1}, Lcom/android/camera/module/SuperMoonModule;->onPictureTakenFinished(ZJI)V
+
+    :cond_1
+    iget-object p0, p0, Lcom/android/camera/module/SuperMoonModule$b;->a:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lb6/a;
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {p0}, Lb6/a;->f0()V
+
+    :cond_2
     return-void
 .end method

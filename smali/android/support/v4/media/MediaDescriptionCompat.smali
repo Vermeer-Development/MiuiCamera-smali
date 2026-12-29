@@ -90,7 +90,7 @@
     return-void
 .end method
 
-.method public static b(Ljava/lang/Object;)Landroid/support/v4/media/MediaDescriptionCompat;
+.method public static a(Ljava/lang/Object;)Landroid/support/v4/media/MediaDescriptionCompat;
     .locals 13
 
     const/4 v0, 0x0
@@ -188,18 +188,16 @@
     :cond_4
     invoke-static {p0}, Landroid/support/v4/media/MediaDescriptionCompat$c;->a(Landroid/media/MediaDescription;)Landroid/net/Uri;
 
-    move-result-object v0
-
-    move-object v9, v0
+    move-result-object v9
 
     :goto_2
-    new-instance v0, Landroid/support/v4/media/MediaDescriptionCompat;
-
-    move-object v1, v0
+    new-instance v1, Landroid/support/v4/media/MediaDescriptionCompat;
 
     invoke-direct/range {v1 .. v9}, Landroid/support/v4/media/MediaDescriptionCompat;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Landroid/graphics/Bitmap;Landroid/net/Uri;Landroid/os/Bundle;Landroid/net/Uri;)V
 
-    iput-object p0, v0, Landroid/support/v4/media/MediaDescriptionCompat;->i:Landroid/media/MediaDescription;
+    iput-object p0, v1, Landroid/support/v4/media/MediaDescriptionCompat;->i:Landroid/media/MediaDescription;
+
+    return-object v1
 
     :cond_5
     return-object v0

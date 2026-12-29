@@ -187,19 +187,19 @@
 
     double-to-float p3, v6
 
-    invoke-static {v3, p2, p1, p2}, LA/y3;->a(FFFF)F
+    invoke-static {v3, p2, p1, p2}, LA2/l;->c(FFFF)F
 
     move-result p2
 
-    invoke-static {v4, v1, p1, v1}, LA/y3;->a(FFFF)F
+    invoke-static {v4, v1, p1, v1}, LA2/l;->c(FFFF)F
 
     move-result v1
 
-    invoke-static {v5, v2, p1, v2}, LA/y3;->a(FFFF)F
+    invoke-static {v5, v2, p1, v2}, LA2/l;->c(FFFF)F
 
     move-result v2
 
-    invoke-static {p3, p0, p1, p0}, LA/y3;->a(FFFF)F
+    invoke-static {p3, p0, p1, p0}, LA2/l;->c(FFFF)F
 
     move-result p0
 

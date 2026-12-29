@@ -10,13 +10,13 @@
     }
     d2 = {
         "",
-        "Lkf/j;",
+        "Lnf/h;",
         "",
         "",
         "pairs",
         "Landroid/os/PersistableBundle;",
         "persistableBundleOf",
-        "([Lkf/j;)Landroid/os/PersistableBundle;",
+        "([Lnf/h;)Landroid/os/PersistableBundle;",
         "()Landroid/os/PersistableBundle;",
         "",
         "toPersistableBundle",
@@ -50,7 +50,7 @@
     return-object v0
 .end method
 
-.method public static final varargs persistableBundleOf([Lkf/j;)Landroid/os/PersistableBundle;
+.method public static final varargs persistableBundleOf([Lnf/h;)Landroid/os/PersistableBundle;
     .locals 5
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x15
@@ -59,7 +59,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([",
-            "Lkf/j<",
+            "Lnf/h<",
             "Ljava/lang/String;",
             "+",
             "Ljava/lang/Object;",
@@ -86,13 +86,13 @@
     aget-object v3, p0, v2
 
     .line 3
-    iget-object v4, v3, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v4, v3, Lnf/h;->a:Ljava/lang/Object;
 
     .line 4
     check-cast v4, Ljava/lang/String;
 
     .line 5
-    iget-object v3, v3, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v3, v3, Lnf/h;->b:Ljava/lang/Object;
 
     invoke-static {v0, v4, v3}, Landroidx/core/os/PersistableBundleApi21ImplKt;->putValue(Landroid/os/PersistableBundle;Ljava/lang/String;Ljava/lang/Object;)V
 

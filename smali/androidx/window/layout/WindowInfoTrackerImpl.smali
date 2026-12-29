@@ -28,10 +28,10 @@
         "(Landroidx/window/layout/WindowMetricsCalculator;Landroidx/window/layout/WindowBackend;)V",
         "Landroid/app/Activity;",
         "activity",
-        "LVg/e;",
+        "LYg/f;",
         "Landroidx/window/layout/WindowLayoutInfo;",
         "windowLayoutInfo",
-        "(Landroid/app/Activity;)LVg/e;",
+        "(Landroid/app/Activity;)LYg/f;",
         "Landroidx/window/layout/WindowMetricsCalculator;",
         "Landroidx/window/layout/WindowBackend;",
         "Companion",
@@ -104,14 +104,14 @@
 
 
 # virtual methods
-.method public windowLayoutInfo(Landroid/app/Activity;)LVg/e;
+.method public windowLayoutInfo(Landroid/app/Activity;)LYg/f;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/app/Activity;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/window/layout/WindowLayoutInfo;",
             ">;"
         }
@@ -125,11 +125,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Landroidx/window/layout/WindowInfoTrackerImpl$windowLayoutInfo$1;-><init>(Landroidx/window/layout/WindowInfoTrackerImpl;Landroid/app/Activity;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, Landroidx/window/layout/WindowInfoTrackerImpl$windowLayoutInfo$1;-><init>(Landroidx/window/layout/WindowInfoTrackerImpl;Landroid/app/Activity;Lrf/e;)V
 
-    new-instance p0, LVg/A;
+    new-instance p0, LYg/D;
 
-    invoke-direct {p0, v0}, LVg/A;-><init>(Lzf/p;)V
+    invoke-direct {p0, v0}, LYg/D;-><init>(LCf/p;)V
 
     return-object p0
 .end method

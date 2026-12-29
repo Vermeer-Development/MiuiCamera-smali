@@ -104,12 +104,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -128,12 +127,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -234,7 +232,9 @@
 
     if-ne v0, p0, :cond_0
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -297,6 +297,8 @@
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 1
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     check-cast p1, Lcom/google/common/cache/ReferenceEntry;
 
@@ -318,12 +320,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

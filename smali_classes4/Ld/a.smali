@@ -3,199 +3,306 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static a:Ljava/lang/String; = ""
-
-.field public static b:Ljava/lang/String; = ""
-
-.field public static c:Ljava/lang/String; = ""
-
-.field public static d:Ljava/lang/String; = ""
-
-.field public static e:Ljava/lang/String; = ""
-
-.field public static f:Ljava/lang/String; = ""
-
-.field public static final g:LLd/a$a;
-
-.field public static final h:LLd/a$b;
-
-.field public static final i:Ljava/lang/String;
-
-.field public static final j:LLd/a$c;
+# instance fields
+.field public final a:LWd/c;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 7
+.method public constructor <init>()V
+    .locals 1
 
-    new-instance v0, LLd/a$a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    sget-object v0, LWd/c;->h:LWd/c;
 
-    const-string v1, "cloth_recommend"
-
-    invoke-virtual {v0, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v2, "cloth_suit"
-
-    invoke-virtual {v0, v2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v3, "cloth_upper"
-
-    invoke-virtual {v0, v3}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v4, "cloth_trousers"
-
-    invoke-virtual {v0, v4}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v5, "cloth_shoes"
-
-    invoke-virtual {v0, v5}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "hair"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "face"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "eye"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "mouth"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "nose"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "freckle"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "age"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "eyelash"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "nevus"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "eyelid"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "earring"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "brow"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "makeup_lip"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "makeup"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "ear"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "glasses"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "beard"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    const-string v6, "headwear"
-
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    sput-object v0, LLd/a;->g:LLd/a$a;
-
-    new-instance v0, LLd/a$b;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    invoke-virtual {v0, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v0, v2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v0, v3}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v0, v4}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v0, v5}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    sput-object v0, LLd/a;->h:LLd/a$b;
-
-    sput-object v1, LLd/a;->i:Ljava/lang/String;
-
-    new-instance v0, LLd/a$c;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    invoke-virtual {v0, v2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v0, v3}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v0, v4}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v0, v5}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    sput-object v0, LLd/a;->j:LLd/a$c;
+    iput-object v0, p0, LLd/a;->a:LWd/c;
 
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 1
 
-    const-string v0, "editorConfigJson"
+# virtual methods
+.method public final a()Lcom/faceunity/core/avatar/model/Scene;
+    .locals 4
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object p0, p0, LLd/a;->a:LWd/c;
 
-    const-string v0, "colorJson"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "itemJson"
-
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-static {p0}, Laa/D;->k(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p0}, LWd/c;->f()Ljava/lang/String;
 
     move-result-object p0
 
-    const-string v0, "mappingToAbsolutePaths(...)"
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result v0
 
-    sput-object p0, LLd/a;->a:Ljava/lang/String;
+    const/4 v1, 0x4
 
-    sput-object p1, LLd/a;->b:Ljava/lang/String;
+    const/4 v2, 0x0
 
-    invoke-static {p2}, Laa/D;->k(Ljava/lang/String;)Ljava/lang/String;
+    const-string v3, "SceneAvatarData"
+
+    if-eqz v0, :cond_0
+
+    const-string p0, "createScene configPath isEmpty"
+
+    invoke-static {v1, v3, p0}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+
+    return-object v2
+
+    :cond_0
+    invoke-static {p0}, Llc/x;->j(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    const-string p0, "createScene configFile not exists"
+
+    invoke-static {v1, v3, p0}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+
+    return-object v2
+
+    :cond_1
+    new-instance v0, Lcom/faceunity/core/entity/FUBundleData;
+
+    invoke-direct {v0, p0}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;)V
+
+    new-instance p0, Lcom/faceunity/core/avatar/model/Scene;
+
+    invoke-direct {p0, v0}, Lcom/faceunity/core/avatar/model/Scene;-><init>(Lcom/faceunity/core/entity/FUBundleData;)V
+
+    iget-object v0, p0, Lcom/faceunity/core/avatar/model/Scene;->camera:Lcom/faceunity/core/avatar/scene/Camera;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v2}, Lcom/faceunity/core/avatar/scene/Camera;->setEnableRenderCamera(Z)V
+
+    invoke-static {}, Lcom/faceunity/core/faceunity/FURenderKit;->getInstance()Lcom/faceunity/core/faceunity/FURenderKit;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Lcom/faceunity/core/faceunity/FURenderKit;->setMultiSamples(I)V
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Scene;->setEnableShadow(Z)V
+
+    return-object p0
+.end method
+
+.method public final b(I)LXd/c;
+    .locals 8
+
+    new-instance v0, LXd/c;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    iget-object p0, p0, LLd/a;->a:LWd/c;
+
+    invoke-virtual {p0}, LWd/c;->g()Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    invoke-static {p1, v1}, LIg/y;->l(ILjava/util/ArrayList;)Z
+
+    move-result v2
+
+    const/4 v3, 0x4
+
+    const/4 v4, 0x0
+
+    const-string v5, "SceneAvatarData"
+
+    const-string v6, " isIllegalIndex"
+
+    if-eqz v2, :cond_0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "getAvatarItemByIndex index:"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v3, v5, v1}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+
+    move-object v1, v4
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/xiaomi/mimoji/common/bean/AvatarItem;
+
+    :goto_0
+    iput-object v1, v0, LXd/c;->a:Ljava/lang/Comparable;
+
+    invoke-virtual {p0}, LWd/c;->g()Ljava/util/ArrayList;
+
+    move-result-object v1
+
+    invoke-static {p1, v1}, LIg/y;->l(ILjava/util/ArrayList;)Z
+
+    move-result v1
+
+    const-string v2, "getAvatarByIndex index:"
+
+    if-eqz v1, :cond_1
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v5, p0}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
 
-    sput-object p0, LLd/a;->c:Ljava/lang/String;
+    goto/16 :goto_3
 
-    return-void
+    :cond_1
+    iget-object v1, p0, LWd/c;->e:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+
+    :try_start_0
+    iget-object v6, p0, LWd/c;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v6
+
+    if-nez v6, :cond_2
+
+    const-string v6, "FUDataCenter"
+
+    const-string v7, "getAvatar Uninitialized"
+
+    invoke-static {v3, v6, v7}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    move-object v6, v4
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_4
+
+    :cond_2
+    :try_start_1
+    iget-object v6, p0, LWd/c;->c:Lde/a;
+
+    invoke-virtual {v6, p1}, Lde/a;->f(I)Lcom/faceunity/core/avatar/model/Avatar;
+
+    move-result-object v6
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    :goto_1
+    if-nez v6, :cond_3
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, " avatar isEmpty"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v3, v5, p0}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_3
+
+    :cond_3
+    const-string v1, "animLogic_xiaoai.json"
+
+    invoke-virtual {p0, v1}, LWd/c;->i(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "animGraph_xiaoai.json"
+
+    invoke-virtual {p0, v2}, LWd/c;->i(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4
+
+    iget-object p1, v6, Lcom/faceunity/core/avatar/model/Avatar;->animationGraph:Lcom/faceunity/core/avatar/avatar/AnimationGraph;
+
+    invoke-virtual {p1, p0, v1}, Lcom/faceunity/core/avatar/avatar/AnimationGraph;->setAnimationGraphAndLogic(Ljava/lang/String;Ljava/lang/String;)V
+
+    :goto_2
+    move-object v4, v6
+
+    goto :goto_3
+
+    :cond_4
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v1, "getAvatarByIndex index :"
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, " mAnimLogic or mAnimGraph isEmpty"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v3, v5, p0}, LA6/a;->i(ILjava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_2
+
+    :goto_3
+    iput-object v4, v0, LXd/c;->b:Ljava/lang/Object;
+
+    return-object v0
+
+    :goto_4
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    throw p0
 .end method

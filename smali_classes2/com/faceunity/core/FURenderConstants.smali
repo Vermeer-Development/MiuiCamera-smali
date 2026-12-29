@@ -73,7 +73,7 @@
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     sget-object v0, Lcom/faceunity/core/FURenderConstants;->INSTANCE:Lcom/faceunity/core/FURenderConstants;
@@ -88,7 +88,6 @@
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -99,7 +98,7 @@
 .end method
 
 .method private final reflectionGetApplication()Landroid/app/Application;
-    .locals 2
+    .locals 3
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "PrivateApi"
@@ -112,15 +111,21 @@
 
     move-result-object p0
 
-    const-string v0, "currentApplication"
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    new-array v1, v0, [Ljava/lang/Class;
 
-    invoke-virtual {p0, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const-string v2, "currentApplication"
+
+    invoke-virtual {p0, v2, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
 
-    invoke-virtual {p0, v1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v1, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    invoke-virtual {p0, v1, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

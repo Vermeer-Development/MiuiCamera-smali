@@ -227,7 +227,7 @@
 
     if-eqz p2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     new-instance p2, Lcom/iqiyi/android/qigsaw/core/common/SplitAABInfoProvider;
@@ -311,6 +311,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -441,13 +442,12 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v1
+    return-object p0
 .end method
 
 .method public onApplicationCreate()V

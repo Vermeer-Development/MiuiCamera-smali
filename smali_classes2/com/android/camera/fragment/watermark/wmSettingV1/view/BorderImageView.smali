@@ -53,7 +53,7 @@
 
     move-result-object v1
 
-    sget-object v2, LA/H3;->BorderImageView:[I
+    sget-object v2, LC/g3;->BorderImageView:[I
 
     invoke-virtual {v1, p2, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -87,7 +87,7 @@
 
     iput p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/view/BorderImageView;->e:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/high16 p2, 0x41a00000    # 20.0f
@@ -100,7 +100,6 @@
 
     iput p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/view/BorderImageView;->e:I
 
-    :goto_0
     return-void
 .end method
 

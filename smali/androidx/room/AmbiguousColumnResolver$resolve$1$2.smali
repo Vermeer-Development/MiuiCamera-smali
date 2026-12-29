@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,12 +19,12 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/util/List<",
         "+",
         "Ljava/lang/Integer;",
         ">;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -37,7 +37,7 @@
         "",
         "",
         "indices",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(Ljava/util/List;)V",
         "<anonymous>"
@@ -101,7 +101,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/room/AmbiguousColumnResolver$resolve$1$2;->invoke(Ljava/util/List;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -232,15 +232,15 @@
     new-instance v0, Landroidx/room/AmbiguousColumnResolver$Match;
 
     .line 6
-    new-instance v3, LFf/d;
+    new-instance v3, LIf/d;
 
     const/4 v4, 0x1
 
     .line 7
-    invoke-direct {v3, v2, v1, v4}, LFf/b;-><init>(III)V
+    invoke-direct {v3, v2, v1, v4}, LIf/b;-><init>(III)V
 
     .line 8
-    invoke-direct {v0, v3, p1}, Landroidx/room/AmbiguousColumnResolver$Match;-><init>(LFf/d;Ljava/util/List;)V
+    invoke-direct {v0, v3, p1}, Landroidx/room/AmbiguousColumnResolver$Match;-><init>(LIf/d;Ljava/util/List;)V
 
     .line 9
     invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z

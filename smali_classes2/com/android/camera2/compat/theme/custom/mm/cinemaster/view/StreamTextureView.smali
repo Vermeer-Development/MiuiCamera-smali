@@ -4,12 +4,12 @@
 
 # interfaces
 .implements Landroid/view/TextureView$SurfaceTextureListener;
-.implements LJ9/i$d;
-.implements LJ9/i$b;
-.implements LJ9/i$a;
+.implements LK9/i$d;
+.implements LK9/i$b;
+.implements LK9/i$a;
 .implements Landroid/view/View$OnCapturedPointerListener;
-.implements LJ9/b$a;
-.implements LJ9/i$c;
+.implements LK9/b$a;
+.implements LK9/i$c;
 
 
 # annotations
@@ -76,7 +76,7 @@
 
 .field private mTextureView:Landroid/view/TextureView;
 
-.field private player:LJ9/b;
+.field private player:LK9/b;
 
 .field private remoteStateListener:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView$OnRemoteStateListener;
 
@@ -95,7 +95,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -139,11 +139,11 @@
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mHandler:Landroid/os/Handler;
 
     .line 20
-    new-instance p2, LA/o1;
+    new-instance p2, LC3/u2;
 
-    const/16 v0, 0x1b
+    const/16 v0, 0xf
 
-    invoke-direct {p2, p0, v0}, LA/o1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mPlaybackRecoveryTask:Ljava/lang/Runnable;
 
@@ -192,11 +192,11 @@
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mHandler:Landroid/os/Handler;
 
     .line 27
-    new-instance p2, LA/o1;
+    new-instance p2, LC3/u2;
 
-    const/16 p3, 0x1b
+    const/16 p3, 0xf
 
-    invoke-direct {p2, p0, p3}, LA/o1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, p3}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mPlaybackRecoveryTask:Ljava/lang/Runnable;
 
@@ -243,11 +243,11 @@
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mHandler:Landroid/os/Handler;
 
     .line 6
-    new-instance v1, LA/o1;
+    new-instance v1, LC3/u2;
 
-    const/16 v2, 0x1b
+    const/16 v2, 0xf
 
-    invoke-direct {v1, p0, v2}, LA/o1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mPlaybackRecoveryTask:Ljava/lang/Runnable;
 
@@ -270,7 +270,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mIp:Ljava/lang/String;
 
-    invoke-static {v0}, LFb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -378,7 +378,7 @@
 
     const-string v4, ",sy = "
 
-    invoke-static {v3, v0, v4, v1}, LA/S;->g(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
+    invoke-static {v3, v0, v4, v1}, LC/H;->i(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
 
     move-result-object v3
 
@@ -574,7 +574,7 @@
 
     const-string/jumbo v2, "updateTextureViewSize: scale = "
 
-    invoke-static {v2, v0}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v2
 
@@ -590,7 +590,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setScaleY(F)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mTextureView:Landroid/view/TextureView;
@@ -624,10 +624,10 @@
     return p0
 .end method
 
-.method public static bridge synthetic f(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;)LJ9/b;
+.method public static bridge synthetic f(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;)LK9/b;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
     return-object p0
 .end method
@@ -758,31 +758,31 @@
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->refreshErrorTextView()V
 
-    new-instance p1, LJ9/b;
+    new-instance p1, LK9/b;
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mIp:Ljava/lang/String;
 
-    invoke-direct {p1, v0}, LJ9/b;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, LK9/b;-><init>(Ljava/lang/String;)V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    iput-object p0, p1, LJ9/i;->m:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->m:Landroid/widget/RelativeLayout;
 
-    iput-object p0, p1, LJ9/i;->j:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->j:Landroid/widget/RelativeLayout;
 
-    iput-object p0, p1, LJ9/i;->k:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->k:Landroid/widget/RelativeLayout;
 
-    iput-object p0, p1, LJ9/b;->o:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;
+    iput-object p0, p1, LK9/b;->o:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;
 
-    iput-object p0, p1, LJ9/i;->l:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->l:Landroid/widget/RelativeLayout;
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mTextureView:Landroid/view/TextureView;
 
     invoke-virtual {p1, p0}, Landroid/view/TextureView;->setSurfaceTextureListener(Landroid/view/TextureView$SurfaceTextureListener;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {p0}, LJ9/i;->d()V
+    invoke-virtual {p0}, LK9/i;->d()V
 
     return-void
 .end method
@@ -790,7 +790,7 @@
 .method private synthetic lambda$new$1()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
     if-eqz v0, :cond_0
 
@@ -828,17 +828,17 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mSurface:Landroid/view/Surface;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {v1, v0}, LJ9/i;->f(Landroid/view/Surface;)V
+    invoke-virtual {v1, v0}, LK9/i;->f(Landroid/view/Surface;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {v0}, LJ9/i;->d()V
+    invoke-virtual {v0}, LK9/i;->d()V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {p0}, LJ9/i;->g()V
+    invoke-virtual {p0}, LK9/i;->g()V
 
     :cond_0
     return-void
@@ -918,7 +918,7 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->tvPlayError:Landroid/widget/TextView;
@@ -937,7 +937,6 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    :goto_1
     return-void
 .end method
 
@@ -973,12 +972,11 @@
 
     invoke-direct {p0, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->refreshParamViewLand(Landroid/content/Context;Landroid/widget/RelativeLayout$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->refreshParamViewPor(Landroid/content/Context;Landroid/widget/RelativeLayout$LayoutParams;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -994,7 +992,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1036,7 +1034,7 @@
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v2
 
@@ -1048,7 +1046,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1115,7 +1113,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1180,7 +1178,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1216,7 +1214,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1264,7 +1262,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v0
 
@@ -1296,7 +1294,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1396,12 +1394,11 @@
 
     invoke-direct {p0, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->refreshSignViewLand(Landroid/content/Context;Landroid/widget/RelativeLayout$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->refreshSignViewPor(Landroid/content/Context;Landroid/widget/RelativeLayout$LayoutParams;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1443,7 +1440,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1483,7 +1480,7 @@
 
     iput p1, p2, Landroid/widget/RelativeLayout$LayoutParams;->leftMargin:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v0
 
@@ -1514,7 +1511,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1565,7 +1562,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -1645,7 +1642,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1681,7 +1678,7 @@
 
     iget p1, p2, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v0
 
@@ -1724,7 +1721,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1763,7 +1760,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -1897,10 +1894,10 @@
     return-object p0
 .end method
 
-.method public getPlayer()LJ9/b;
+.method public getPlayer()LK9/b;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
     return-object p0
 .end method
@@ -1908,11 +1905,11 @@
 .method public isPlaying()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, LJ9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
+    iget-object p0, p0, LK9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
 
     if-eqz p0, :cond_0
 
@@ -1924,12 +1921,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1944,11 +1940,11 @@
 .method public notifyEventControlRemote(I)V
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v0, LJ9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
+    iget-object v0, v0, LK9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
 
     if-eqz v0, :cond_0
 
@@ -1958,15 +1954,15 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {p0}, LJ9/b;->i()V
+    invoke-virtual {p0}, LK9/b;->i()V
 
-    invoke-virtual {p0}, LJ9/b;->i()V
+    invoke-virtual {p0}, LK9/b;->i()V
 
-    iget-object v0, p0, LJ9/b;->q:Landroid/os/Handler;
+    iget-object v0, p0, LK9/b;->q:Landroid/os/Handler;
 
-    iget-object v1, p0, LJ9/b;->u:LA/K1;
+    iget-object v1, p0, LK9/b;->u:LC/t1;
 
     const-wide/16 v2, 0x3e8
 
@@ -1988,7 +1984,7 @@
 
     new-array v1, v1, [Ljava/lang/Object;
 
-    iget-object v2, p0, LJ9/b;->n:Ljava/lang/String;
+    iget-object v2, p0, LK9/b;->n:Ljava/lang/String;
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -1999,7 +1995,7 @@
 
     const-string v1, "method"
 
-    const-string/jumbo v3, "set_recording_state"
+    const-string v3, "set_recording_state"
 
     invoke-virtual {v0, v1, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
@@ -2028,11 +2024,11 @@
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    iget v1, p0, LJ9/b;->p:I
+    iget v1, p0, LK9/b;->p:I
 
     add-int/lit8 v1, v1, 0x1
 
-    iput v1, p0, LJ9/b;->p:I
+    iput v1, p0, LK9/b;->p:I
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -2045,11 +2041,11 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, LJ9/b;->h(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, LK9/b;->h(Ljava/lang/String;)V
     :try_end_2
     .catch Lorg/json/JSONException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p0
@@ -2074,8 +2070,9 @@
 
     invoke-static {v2, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    nop
+
     :cond_0
-    :goto_1
     return-void
 .end method
 
@@ -2118,13 +2115,13 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mSurface:Landroid/view/Surface;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {v1, v0}, LJ9/i;->f(Landroid/view/Surface;)V
+    invoke-virtual {v1, v0}, LK9/i;->f(Landroid/view/Surface;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {p0}, LJ9/i;->g()V
+    invoke-virtual {p0}, LK9/i;->g()V
 
     :cond_0
     return-void
@@ -2151,7 +2148,7 @@
 .method public onError(II)Z
     .locals 4
 
-    invoke-static {p2}, LJ9/j;->a(I)Ljava/lang/String;
+    invoke-static {p2}, LK9/j;->a(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2159,7 +2156,7 @@
 
     const-string v2, "onError: "
 
-    invoke-static {v2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2230,11 +2227,11 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mHandler:Landroid/os/Handler;
 
-    new-instance p2, LA/h0;
+    new-instance p2, LC/s1;
 
-    const/16 v0, 0x16
+    const/16 v0, 0x12
 
-    invoke-direct {p2, p0, v0}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -2254,7 +2251,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f14040d
+    const v0, 0x7f140454
 
     invoke-virtual {p1, v0, p2}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -2262,11 +2259,11 @@
 
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mHandler:Landroid/os/Handler;
 
-    new-instance v0, LA/u2;
+    new-instance v0, LA2/v;
 
-    const/16 v2, 0x8
+    const/4 v2, 0x7
 
-    invoke-direct {v0, v2, p1, p0}, LA/u2;-><init>(ILjava/lang/String;Ljava/lang/Object;)V
+    invoke-direct {v0, v2, p0, p1}, LA2/v;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p2, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -2527,13 +2524,13 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mSurface:Landroid/view/Surface;
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {p2, p1}, LJ9/i;->f(Landroid/view/Surface;)V
+    invoke-virtual {p2, p1}, LK9/i;->f(Landroid/view/Surface;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {p0}, LJ9/i;->g()V
+    invoke-virtual {p0}, LK9/i;->g()V
 
     :cond_0
     return-void
@@ -2556,9 +2553,9 @@
 
     invoke-static {p1, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LJ9/b;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->player:LK9/b;
 
-    invoke-virtual {p1}, LJ9/b;->e()V
+    invoke-virtual {p1}, LK9/b;->e()V
 
     iput-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->mIsRecovering:Z
 
@@ -2586,7 +2583,7 @@
 
     const-string v1, ",height = "
 
-    invoke-static {p2, p3, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -2596,7 +2593,7 @@
 
     invoke-static {p1, p2, p3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ljc/L;->a()V
+    invoke-static {}, Llc/L;->a()V
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->configureTransform()V
 
@@ -2661,7 +2658,7 @@
 
     const-string v2, ",height = "
 
-    invoke-static {p1, p2, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2691,7 +2688,7 @@
 
     const-string v1, "setLandscape: "
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2738,7 +2735,7 @@
 
     const-string v1, "setIsRecoding: "
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2758,7 +2755,7 @@
 
     invoke-virtual {p0, v2}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p1, 0x8
@@ -2766,7 +2763,6 @@
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -2819,7 +2815,7 @@
 
     const-string v1, "setParamTextSizeLarge: "
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 

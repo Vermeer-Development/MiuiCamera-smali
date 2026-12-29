@@ -41,15 +41,14 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object v1
 
     :cond_0
     invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_0
-    return-object v1
+    return-object p0
 .end method
 
 

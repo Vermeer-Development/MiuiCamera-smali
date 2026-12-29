@@ -20,7 +20,7 @@
         "(Z)V",
         "Lokio/Buffer;",
         "buffer",
-        "Lkf/A;",
+        "Lnf/x;",
         "inflate",
         "(Lokio/Buffer;)V",
         "close",

@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lc1/l;
+.implements Le1/j;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/features/mode/street/a;->c()Lc1/l;
+    value = Lcom/android/camera/features/mode/street/a;->d()Le1/j;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,25 +18,25 @@
 
 
 # instance fields
-.field public b:LGg/s;
+.field public b:LG2/v;
 
 
 # virtual methods
-.method public final g(Landroid/app/Activity;)LQ3/a;
+.method public final g(Landroid/app/Activity;)LS3/a;
     .locals 0
 
-    iget-object p1, p0, Lcom/android/camera/features/mode/street/a$a;->b:LGg/s;
+    iget-object p1, p0, Lcom/android/camera/features/mode/street/a$a;->b:LG2/v;
 
     if-nez p1, :cond_0
 
-    new-instance p1, LGg/s;
+    new-instance p1, LG2/v;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/features/mode/street/a$a;->b:LGg/s;
+    iput-object p1, p0, Lcom/android/camera/features/mode/street/a$a;->b:LG2/v;
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/features/mode/street/a$a;->b:LGg/s;
+    iget-object p0, p0, Lcom/android/camera/features/mode/street/a$a;->b:LG2/v;
 
     return-object p0
 .end method

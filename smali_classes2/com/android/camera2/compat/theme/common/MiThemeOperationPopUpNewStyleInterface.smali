@@ -91,7 +91,7 @@
         value = {
             "()",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;"
         }
     .end annotation
@@ -141,7 +141,7 @@
 .method public abstract getMakeupTextColorForSelection(Landroid/content/Context;Z)I
 .end method
 
-.method public abstract getPanelItemStyle()Lcom/android/camera/fragment/beauty/x;
+.method public abstract getPanelItemStyle()Lcom/android/camera/fragment/beauty/v;
 .end method
 
 .method public abstract getShineBottomMenu(Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;)Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;
@@ -152,21 +152,21 @@
         value = {
             "()",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;"
         }
     .end annotation
 .end method
 
-.method public abstract initEffectNameItemView(Landroid/view/View;)Lcom/android/camera/fragment/O;
+.method public abstract initEffectNameItemView(Landroid/view/View;)Lcom/android/camera/fragment/J;
 .end method
 
-.method public abstract setDataView(Landroid/content/Context;Lcom/android/camera/data/data/B;ILcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;ZZ)V
+.method public abstract setDataView(Landroid/content/Context;Lcom/android/camera/data/data/A;ILcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;ZZ)V
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/content/Context;",
-            "Lcom/android/camera/data/data/B<",
+            "Lcom/android/camera/data/data/A<",
             "*>;I",
             "Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;",
             "ZZ)V"

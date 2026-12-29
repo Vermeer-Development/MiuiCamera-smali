@@ -12,7 +12,7 @@
         "Landroid/content/res/TypedArray;",
         "",
         "index",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkAttribute",
         "(Landroid/content/res/TypedArray;I)V",
         "",
@@ -51,7 +51,7 @@
         "Lkotlin/Function1;",
         "block",
         "use",
-        "(Landroid/content/res/TypedArray;Lzf/l;)Ljava/lang/Object;",
+        "(Landroid/content/res/TypedArray;LCf/l;)Ljava/lang/Object;",
         "core-ktx_release"
     }
     k = 0x2
@@ -394,7 +394,7 @@
     throw p0
 .end method
 
-.method public static final use(Landroid/content/res/TypedArray;Lzf/l;)Ljava/lang/Object;
+.method public static final use(Landroid/content/res/TypedArray;LCf/l;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -402,14 +402,14 @@
             "Ljava/lang/Object;",
             ">(",
             "Landroid/content/res/TypedArray;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/res/TypedArray;",
             "+TR;>;)TR;"
         }
     .end annotation
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 

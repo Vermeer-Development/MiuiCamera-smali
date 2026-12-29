@@ -1,459 +1,300 @@
-.class public abstract Lm9/b;
-.super Ljava/lang/Object;
+.class public final Lm9/b;
+.super Lk9/g;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lm9/b$b;,
-        Lm9/b$a;
-    }
-.end annotation
-
-
 # instance fields
-.field public final a:I
+.field public final a:Landroid/content/Context;
 
-.field public final b:I
+.field public final b:Ljava/lang/String;
 
-.field public final c:LVa/b;
-
-.field public d:Ljava/util/concurrent/ScheduledFuture;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/ScheduledFuture<",
-            "*>;"
-        }
-    .end annotation
-.end field
-
-.field public e:Ljava/util/concurrent/ScheduledFuture;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/ScheduledFuture<",
-            "*>;"
-        }
-    .end annotation
-.end field
-
-.field public final f:Ljava/lang/Class;
-
-.field public volatile g:Z
+.field public final c:Ll9/c;
 
 
 # direct methods
-.method public constructor <init>(IILVa/b;)V
-    .locals 0
+.method public constructor <init>(Ll9/c;I)V
+    .locals 3
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lk9/g;-><init>()V
 
-    iput-object p3, p0, Lm9/b;->c:LVa/b;
+    iget-object v0, p1, Ll9/c;->l:Landroid/content/Context;
 
-    iput p1, p0, Lm9/b;->a:I
+    iput-object v0, p0, Lm9/b;->a:Landroid/content/Context;
 
-    iput p2, p0, Lm9/b;->b:I
+    iput-object p1, p0, Lm9/b;->c:Ll9/c;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v0, 0x2
+
+    if-ne p2, v0, :cond_0
+
+    const-string p2, "staging"
+
+    :goto_0
+    iput-object p2, p0, Lm9/b;->b:Ljava/lang/String;
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-ne p2, v0, :cond_1
+
+    const-string p2, "preview"
+
+    goto :goto_0
+
+    :cond_1
+    const-string p2, "production"
+
+    goto :goto_0
+
+    :goto_1
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v0, p0, Lm9/b;->b:Ljava/lang/String;
+
+    const-string v1, "_DAA-TOKEN-V1"
+
+    invoke-static {p2, v0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lm9/b;->b:Ljava/lang/String;
+
+    iget-object p2, p1, Ll9/c;->b:Lt9/a;
+
+    const-string v0, "auth.support_multiply_client_id"
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p2, v0, v1}, Lt9/a;->a(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    const-string v1, "_"
+
+    if-eqz v0, :cond_2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v2, p0, Lm9/b;->b:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p1, p1, Ll9/c;->n:Lq9/E4;
+
+    iget-object p1, p1, Lq9/E4;->a:Luc/a;
+
+    invoke-virtual {p1}, Luc/a;->a()Ljava/lang/Object;
 
     move-result-object p1
 
-    iput-object p1, p0, Lm9/b;->f:Ljava/lang/Class;
+    check-cast p1, Ljava/lang/String;
 
-    const/4 p1, 0x1
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iput-boolean p1, p0, Lm9/b;->g:Z
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lm9/b;->b:Ljava/lang/String;
+
+    invoke-static {p1, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    const-string v0, "auth.client_id"
+
+    invoke-virtual {p2, v0}, Lt9/a;->c(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lm9/b;->b:Ljava/lang/String;
+
+    :cond_2
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object p2, p0, Lm9/b;->b:Ljava/lang/String;
+
+    invoke-static {p1, p2, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lm9/b;->b:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Z)Z
-    .locals 4
+.method public final a(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
 
-    const-string v0, "postTrackData error :"
+    const-string v0, "access_token"
 
-    iget-object v1, p0, Lm9/b;->f:Ljava/lang/Class;
-
-    monitor-enter v1
-
-    const/4 v2, 0x0
-
-    :try_start_0
-    iget-boolean v3, p0, Lm9/b;->g:Z
-
-    if-eqz v3, :cond_0
-
-    invoke-virtual {p0}, Lm9/b;->d()V
-
-    iput-boolean v2, p0, Lm9/b;->g:Z
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_2
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    invoke-virtual {p0, p1}, Lm9/b;->c(Z)Z
-
-    move-result p0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    :try_start_1
-    monitor-exit v1
-
-    return p0
-
-    :goto_1
-    const-string p1, "BaseTrackStrategy"
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-static {p0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p1, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    monitor-exit v1
-
-    return v2
-
-    :goto_2
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw p0
-.end method
-
-.method public abstract b()Z
-.end method
-
-.method public final c(Z)Z
-    .locals 7
-
-    move-object v0, p0
-
-    check-cast v0, Lm9/c;
-
-    iget-object v1, v0, Lm9/c;->h:Lm9/a;
-
-    invoke-virtual {v1}, LA5/a;->d()I
-
-    move-result v1
-
-    iget-object v2, v0, Lm9/c;->i:Lg7/a;
-
-    iget-object v2, v2, Lg7/a;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    move-result v2
-
-    const/4 v3, 0x1
-
-    const/4 v4, 0x0
-
-    if-nez v1, :cond_0
-
-    if-nez v2, :cond_0
-
-    move v1, v3
-
-    goto :goto_0
-
-    :cond_0
-    move v1, v4
-
-    :goto_0
-    if-eqz v1, :cond_1
-
-    return v4
-
-    :cond_1
-    const-string v1, "BaseTrackStrategy"
-
-    if-eqz p1, :cond_4
-
-    invoke-virtual {p0}, Lm9/b;->b()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_4
-
-    iget-object p1, p0, Lm9/b;->d:Ljava/util/concurrent/ScheduledFuture;
-
-    if-eqz p1, :cond_2
-
-    invoke-interface {p1}, Ljava/util/concurrent/Future;->isCancelled()Z
-
-    move-result p1
-
-    if-nez p1, :cond_2
-
-    iget-object p1, p0, Lm9/b;->d:Ljava/util/concurrent/ScheduledFuture;
-
-    invoke-interface {p1}, Ljava/util/concurrent/Future;->isDone()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_3
-
-    :cond_2
-    const-string p1, "start CacheCheck task"
-
-    invoke-static {v1, p1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance p1, Lm9/b$a;
-
-    invoke-direct {p1, p0}, Lm9/b$a;-><init>(Lm9/b;)V
-
-    iget v0, p0, Lm9/b;->a:I
-
-    int-to-long v0, v0
-
-    const-wide/16 v4, 0x3e8
-
-    mul-long/2addr v0, v4
-
-    invoke-static {p1, v0, v1}, Lr9/b;->a(Ljava/lang/Runnable;J)Ljava/util/concurrent/ScheduledFuture;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lm9/b;->d:Ljava/util/concurrent/ScheduledFuture;
-
-    :cond_3
-    return v3
-
-    :cond_4
-    iget-object p1, p0, Lm9/b;->d:Ljava/util/concurrent/ScheduledFuture;
-
-    if-eqz p1, :cond_5
-
-    invoke-interface {p1}, Ljava/util/concurrent/Future;->isCancelled()Z
-
-    move-result p1
-
-    if-nez p1, :cond_5
-
-    const-string p1, "cancel Cache task"
-
-    invoke-static {v1, p1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-object p1, p0, Lm9/b;->d:Ljava/util/concurrent/ScheduledFuture;
-
-    invoke-interface {p1, v4}, Ljava/util/concurrent/Future;->cancel(Z)Z
-
-    :cond_5
-    iget-object p1, p0, Lm9/b;->e:Ljava/util/concurrent/ScheduledFuture;
-
-    if-eqz p1, :cond_6
-
-    invoke-interface {p1}, Ljava/util/concurrent/Future;->isCancelled()Z
-
-    move-result p1
-
-    if-nez p1, :cond_6
-
-    iget-object p1, p0, Lm9/b;->e:Ljava/util/concurrent/ScheduledFuture;
-
-    invoke-interface {p1, v4}, Ljava/util/concurrent/Future;->cancel(Z)Z
-
-    :cond_6
-    const-string p1, "postTrackInfo:start to post"
-
-    invoke-static {v1, p1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v0}, Lm9/c;->f()Lg7/a;
-
-    move-result-object p1
-
-    iget-object p1, p1, Lg7/a;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
-
-    move-result v1
-
-    if-nez v1, :cond_7
-
-    goto :goto_5
-
-    :cond_7
-    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object p1
-
-    :goto_1
-    move v1, v3
-
-    :goto_2
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_c
-
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, LT6/l;
-
-    if-eqz v1, :cond_b
-
-    if-eqz v2, :cond_a
-
-    invoke-virtual {v2}, LT6/l;->B()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_8
-
-    goto :goto_3
-
-    :cond_8
-    const-string v1, "sendTrackInfo: "
-
-    const-string v5, "InternalTrackStrategy"
-
-    invoke-static {v5, v1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-object v1, v0, Lm9/c;->j:Lj9/d;
-
-    const-class v6, Li9/h;
-
-    invoke-virtual {v1, v6}, Lj9/d;->a(Ljava/lang/Class;)Li9/b;
-
-    move-result-object v1
-
-    check-cast v1, Li9/h;
-
-    if-eqz v1, :cond_9
-
-    invoke-virtual {v2}, LT6/l;->B()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Li9/h;->e(Ljava/lang/String;)Z
-
-    move-result v1
-
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v1
-
-    goto :goto_4
-
-    :cond_9
-    const-string v1, "TrackCapability was not registered"
-
-    invoke-static {v5, v1}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    goto :goto_4
-
-    :cond_a
-    :goto_3
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    :goto_4
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_b
-
-    goto :goto_1
-
-    :cond_b
-    move v1, v4
-
-    goto :goto_2
-
-    :cond_c
-    move v3, v4
-
-    :goto_5
-    invoke-virtual {p0}, Lm9/b;->e()V
-
-    return v3
-.end method
-
-.method public abstract d()V
-.end method
-
-.method public final e()V
-    .locals 4
-
-    iget-object p0, p0, Lm9/b;->c:LVa/b;
-
-    iget-object p0, p0, LVa/b;->a:Ljava/lang/Object;
-
-    check-cast p0, Lj9/i;
-
-    iget-object v0, p0, Lj9/i;->g:Ljava/util/concurrent/CopyOnWriteArraySet;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, Ljava/util/concurrent/CopyOnWriteArraySet;->size()I
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    if-lez v0, :cond_1
+    if-nez v0, :cond_0
 
-    iget-object v0, p0, Lj9/i;->g:Ljava/util/concurrent/CopyOnWriteArraySet;
+    const-string v0, "refresh_token"
 
-    invoke-virtual {v0}, Ljava/util/concurrent/CopyOnWriteArraySet;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result-object v1
+    move-result v0
 
-    :goto_0
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    if-nez v0, :cond_0
 
-    move-result v2
+    const-string v0, "expire_at"
 
-    if-eqz v2, :cond_0
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    move-result v0
 
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/String;
-
-    iget-object v3, p0, Lj9/i;->f:Ljava/util/concurrent/ConcurrentHashMap;
-
-    invoke-virtual {v3, v2}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_0
+    if-eqz v0, :cond_1
 
     :cond_0
-    invoke-virtual {v0}, Ljava/util/concurrent/CopyOnWriteArraySet;->clear()V
+    iget-object v0, p0, Lm9/b;->c:Ll9/c;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     :cond_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, p0, Lm9/b;->b:Ljava/lang/String;
+
+    invoke-static {v0, v1, p1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object p0, p0, Lm9/b;->a:Landroid/content/Context;
+
+    const-string v0, "aivs_user_data.xml"
+
+    invoke-static {p0, v0, p1}, Lo9/b;->a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final b(Ljava/lang/String;)V
+    .locals 2
+
+    const-string v0, "access_token"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-string v0, "refresh_token"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-string v0, "expire_at"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
+    iget-object v0, p0, Lm9/b;->c:Ll9/c;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    :cond_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, p0, Lm9/b;->b:Ljava/lang/String;
+
+    invoke-static {v0, v1, p1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object p0, p0, Lm9/b;->a:Landroid/content/Context;
+
+    const-string v0, "aivs_user_data.xml"
+
+    invoke-static {p0, v0, p1}, Lo9/b;->c(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final c(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    const-string v0, "access_token"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-string v0, "refresh_token"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-string v0, "expire_at"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
+    iget-object v0, p0, Lm9/b;->c:Ll9/c;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    :cond_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, p0, Lm9/b;->b:Ljava/lang/String;
+
+    invoke-static {v0, v1, p1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object p0, p0, Lm9/b;->a:Landroid/content/Context;
+
+    const-string v0, "aivs_user_data.xml"
+
+    invoke-static {p0, v0, p1, p2}, Lo9/b;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
     return-void
 .end method

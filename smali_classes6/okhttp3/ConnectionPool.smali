@@ -26,7 +26,7 @@
         "idleConnectionCount",
         "()I",
         "connectionCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "evictAll",
         "Lokhttp3/internal/connection/RealConnectionPool;",
         "getDelegate$okhttp",
@@ -66,17 +66,15 @@
 .method public constructor <init>(IJLjava/util/concurrent/TimeUnit;)V
     .locals 7
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 3
-    new-instance v0, Lokhttp3/internal/connection/RealConnectionPool;
+    new-instance v1, Lokhttp3/internal/connection/RealConnectionPool;
 
     .line 4
     sget-object v2, Lokhttp3/internal/concurrent/TaskRunner;->INSTANCE:Lokhttp3/internal/concurrent/TaskRunner;
-
-    move-object v1, v0
 
     move v3, p1
 
@@ -87,7 +85,7 @@
     .line 5
     invoke-direct/range {v1 .. v6}, Lokhttp3/internal/connection/RealConnectionPool;-><init>(Lokhttp3/internal/concurrent/TaskRunner;IJLjava/util/concurrent/TimeUnit;)V
 
-    invoke-direct {p0, v0}, Lokhttp3/ConnectionPool;-><init>(Lokhttp3/internal/connection/RealConnectionPool;)V
+    invoke-direct {p0, v1}, Lokhttp3/ConnectionPool;-><init>(Lokhttp3/internal/connection/RealConnectionPool;)V
 
     return-void
 .end method

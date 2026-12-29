@@ -53,122 +53,114 @@
 .end method
 
 .method public static b(Lcom/xiaomi/cam/watermark/a;Landroid/graphics/Bitmap;ILcom/xiaomi/cam/watermark/a$b;)Ljava/util/List;
-    .locals 16
+    .locals 12
 
-    move-object/from16 v1, p0
+    const-string v0, "bitmap"
 
-    move-object/from16 v0, p1
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move/from16 v2, p2
+    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getWidth()I
 
-    const-string v3, "bitmap"
+    move-result v0
 
-    invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    int-to-double v0, v0
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getHeight()I
 
-    move-result v3
+    move-result v2
 
-    int-to-double v3, v3
+    int-to-double v2, v2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getHeight()I
+    div-double/2addr v0, v2
 
-    move-result v5
+    const/16 v2, 0x1324
 
-    int-to-double v5, v5
+    int-to-double v2, v2
 
-    div-double/2addr v3, v5
+    div-double/2addr v2, v0
 
-    const/16 v5, 0x1324
+    invoke-static {v2, v3}, Ljava/lang/Math;->sqrt(D)D
 
-    int-to-double v5, v5
+    move-result-wide v2
 
-    div-double/2addr v5, v3
+    double-to-int v11, v2
 
-    invoke-static {v5, v6}, Ljava/lang/Math;->sqrt(D)D
+    int-to-double v2, v11
 
-    move-result-wide v5
+    mul-double/2addr v2, v0
 
-    double-to-int v14, v5
+    double-to-int v7, v2
 
-    int-to-double v5, v14
+    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getWidth()I
 
-    mul-double/2addr v5, v3
+    move-result v0
 
-    double-to-int v13, v5
+    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getHeight()I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getWidth()I
+    move-result v1
 
-    move-result v3
+    const-string v2, "calculateScaleSize: "
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Bitmap;->getHeight()I
+    const-string/jumbo v3, "x"
 
-    move-result v4
+    const-string v4, " -> "
 
-    const-string v5, "calculateScaleSize: "
-
-    const-string/jumbo v6, "x"
-
-    const-string v7, " -> "
-
-    invoke-static {v3, v4, v5, v6, v7}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v4, " x "
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v4, "ColorExtractor"
-
-    invoke-static {v4, v3}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    const/4 v3, 0x0
-
-    invoke-static {v0, v13, v14, v3}, Landroid/graphics/Bitmap;->createScaledBitmap(Landroid/graphics/Bitmap;IIZ)Landroid/graphics/Bitmap;
+    invoke-static {v0, v1, v2, v3, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    const-string v5, "createScaledBitmap(bitma\u2026dth, scaledHeight, false)"
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-static {v0, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v1, " x "
 
-    const/4 v5, 0x0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "ColorExtractor"
+
+    invoke-static {v1, v0}, LG2/v;->k(Ljava/lang/String;Ljava/lang/String;)V
+
+    const/4 v2, 0x0
+
+    invoke-static {p1, v7, v11, v2}, Landroid/graphics/Bitmap;->createScaledBitmap(Landroid/graphics/Bitmap;IIZ)Landroid/graphics/Bitmap;
+
+    move-result-object p1
+
+    const-string v0, "createScaledBitmap(bitma\u2026dth, scaledHeight, false)"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     :try_start_0
-    new-instance v6, Ljava/io/ByteArrayOutputStream;
+    new-instance v3, Ljava/io/ByteArrayOutputStream;
 
-    invoke-direct {v6}, Ljava/io/ByteArrayOutputStream;-><init>()V
+    invoke-direct {v3}, Ljava/io/ByteArrayOutputStream;-><init>()V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    sget-object v7, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
+    sget-object v0, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
 
-    const/16 v8, 0x64
+    const/16 v4, 0x64
 
-    invoke-virtual {v0, v7, v8, v6}, Landroid/graphics/Bitmap;->compress(Landroid/graphics/Bitmap$CompressFormat;ILjava/io/OutputStream;)Z
+    invoke-virtual {p1, v0, v4, v3}, Landroid/graphics/Bitmap;->compress(Landroid/graphics/Bitmap$CompressFormat;ILjava/io/OutputStream;)Z
 
-    invoke-virtual {v6}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+    invoke-virtual {v3}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
-    move-result-object v0
+    move-result-object p1
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-static {v6, v5}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-virtual {v3}, Ljava/io/ByteArrayOutputStream;->close()V
 
-    const-string/jumbo v6, "{\n        ByteArrayOutpu\u2026teArray()\n        }\n    }"
+    const-string/jumbo v0, "{\n        ByteArrayOutpu\u2026teArray()\n        }\n    }"
 
-    invoke-static {v0, v6}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
@@ -177,502 +169,502 @@
     :catch_0
     move-exception v0
 
+    move-object p1, v0
+
     goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    move-object v7, v0
+    move-object p1, v0
 
     :try_start_3
-    throw v7
+    throw p1
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     :catchall_1
     move-exception v0
 
-    move-object v8, v0
-
     :try_start_4
-    invoke-static {v6, v7}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v3, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    throw v8
+    throw v0
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
     :goto_0
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v7, "getBytes: "
+    const-string v3, "getBytes: "
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p1
 
-    new-array v6, v3, [Ljava/lang/Object;
+    new-array v0, v2, [Ljava/lang/Object;
 
-    invoke-static {v4, v0, v6}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-array v0, v3, [B
+    new-array p1, v2, [B
 
     :goto_1
-    array-length v4, v0
+    array-length v0, p1
 
-    invoke-static {v0, v3, v4}, Landroid/graphics/BitmapFactory;->decodeByteArray([BII)Landroid/graphics/Bitmap;
+    invoke-static {p1, v2, v0}, Landroid/graphics/BitmapFactory;->decodeByteArray([BII)Landroid/graphics/Bitmap;
 
-    move-result-object v0
+    move-result-object v4
 
-    const-string v4, "decodeByteArray(jpeg, 0, jpeg.size)"
+    const-string p1, "decodeByteArray(jpeg, 0, jpeg.size)"
 
-    invoke-static {v0, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    mul-int v4, v13, v14
+    mul-int p1, v7, v11
 
-    new-array v4, v4, [I
+    new-array v5, p1, [I
 
-    const/4 v11, 0x0
-
-    const/4 v12, 0x0
+    const/4 v8, 0x0
 
     const/4 v9, 0x0
 
-    move-object v7, v0
+    const/4 v6, 0x0
 
-    move-object v8, v4
+    move v10, v7
 
-    move v10, v13
+    invoke-virtual/range {v4 .. v11}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    invoke-virtual/range {v7 .. v14}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
+    invoke-virtual {v4}, Landroid/graphics/Bitmap;->recycle()V
 
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
+    invoke-static {v5}, Lof/l;->Z([I)Ljava/util/List;
 
-    invoke-static {v4}, Llf/k;->R([I)Ljava/util/List;
+    move-result-object p1
 
-    move-result-object v0
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
 
-    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+    move-result v0
 
-    move-result v4
+    if-eqz v0, :cond_0
 
-    if-eqz v4, :cond_0
-
-    sget-object v0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     goto/16 :goto_a
 
     :cond_0
-    new-instance v4, Lcom/xiaomi/cam/watermark/a$a;
+    new-instance v0, Lcom/xiaomi/cam/watermark/a$a;
 
-    invoke-direct {v4, v0}, Lcom/xiaomi/cam/watermark/a$a;-><init>(Ljava/util/List;)V
+    invoke-direct {v0, p1}, Lcom/xiaomi/cam/watermark/a$a;-><init>(Ljava/util/List;)V
 
-    filled-new-array {v4}, [Lcom/xiaomi/cam/watermark/a$a;
+    filled-new-array {v0}, [Lcom/xiaomi/cam/watermark/a$a;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-static {v0}, Llf/n;->x([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/o;->z([Ljava/lang/Object;)Ljava/util/ArrayList;
 
-    move-result-object v0
+    move-result-object p1
 
     :goto_2
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result v4
+    move-result v0
 
-    const/4 v6, 0x2
+    const/4 v1, 0x2
 
-    const/4 v7, 0x1
+    const/4 v3, 0x1
 
-    if-ge v4, v2, :cond_8
+    if-ge v0, p2, :cond_8
 
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result v4
+    move-result v0
 
-    if-le v4, v7, :cond_1
+    if-le v0, v3, :cond_1
 
-    new-instance v4, Lx9/e;
+    new-instance v0, Ly9/d;
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {v0, v4}, Llf/r;->H(Ljava/util/List;Ljava/util/Comparator;)V
+    invoke-static {p1, v0}, Lof/s;->J(Ljava/util/List;Ljava/util/Comparator;)V
 
     :cond_1
-    invoke-interface {v0, v3}, Ljava/util/List;->remove(I)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v0
 
-    check-cast v4, Lcom/xiaomi/cam/watermark/a$a;
+    check-cast v0, Lcom/xiaomi/cam/watermark/a$a;
 
-    iget-object v8, v4, Lcom/xiaomi/cam/watermark/a$a;->a:Ljava/util/List;
+    iget-object v4, v0, Lcom/xiaomi/cam/watermark/a$a;->a:Ljava/util/List;
 
-    invoke-interface {v8}, Ljava/util/List;->size()I
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    move-result v9
+    move-result v5
 
-    if-ge v9, v6, :cond_2
+    if-ge v5, v1, :cond_2
 
-    move-object v9, v5
+    const/4 v0, 0x0
 
     goto/16 :goto_5
 
     :cond_2
-    iget-object v9, v4, Lcom/xiaomi/cam/watermark/a$a;->b:LFf/d;
+    iget-object v5, v0, Lcom/xiaomi/cam/watermark/a$a;->b:LIf/d;
 
-    iget v10, v9, LFf/b;->b:I
+    iget v6, v5, LIf/b;->b:I
 
-    iget v11, v9, LFf/b;->a:I
+    iget v7, v5, LIf/b;->a:I
 
-    sub-int/2addr v10, v11
+    sub-int/2addr v6, v7
 
-    iget-object v12, v4, Lcom/xiaomi/cam/watermark/a$a;->c:LFf/d;
+    iget-object v8, v0, Lcom/xiaomi/cam/watermark/a$a;->c:LIf/d;
 
-    iget v13, v12, LFf/b;->b:I
+    iget v9, v8, LIf/b;->b:I
 
-    iget v14, v12, LFf/b;->a:I
+    iget v10, v8, LIf/b;->a:I
 
-    sub-int/2addr v13, v14
+    sub-int/2addr v9, v10
 
-    iget-object v4, v4, Lcom/xiaomi/cam/watermark/a$a;->d:LFf/d;
+    iget-object v0, v0, Lcom/xiaomi/cam/watermark/a$a;->d:LIf/d;
 
-    iget v15, v4, LFf/b;->b:I
+    iget v11, v0, LIf/b;->b:I
 
-    iget v4, v4, LFf/b;->a:I
+    iget v0, v0, LIf/b;->a:I
 
-    sub-int/2addr v15, v4
+    sub-int/2addr v11, v0
 
-    invoke-static {v13, v15}, Ljava/lang/Math;->max(II)I
+    invoke-static {v9, v11}, Ljava/lang/Math;->max(II)I
 
-    move-result v4
+    move-result v0
 
-    invoke-static {v10, v4}, Ljava/lang/Math;->max(II)I
+    invoke-static {v6, v0}, Ljava/lang/Math;->max(II)I
 
-    move-result v4
+    move-result v0
 
-    iget v9, v9, LFf/b;->b:I
+    iget v5, v5, LIf/b;->b:I
 
-    sub-int/2addr v9, v11
+    sub-int/2addr v5, v7
 
-    if-ne v4, v9, :cond_3
+    if-ne v0, v5, :cond_3
 
-    sget-object v4, Lcom/xiaomi/cam/watermark/a$a$a;->a:Lcom/xiaomi/cam/watermark/a$a$a;
+    sget-object v0, Lcom/xiaomi/cam/watermark/a$a$a;->a:Lcom/xiaomi/cam/watermark/a$a$a;
 
     goto :goto_3
 
     :cond_3
-    iget v9, v12, LFf/b;->b:I
+    iget v5, v8, LIf/b;->b:I
 
-    sub-int/2addr v9, v14
+    sub-int/2addr v5, v10
 
-    if-ne v4, v9, :cond_4
+    if-ne v0, v5, :cond_4
 
-    sget-object v4, Lcom/xiaomi/cam/watermark/a$a$a;->b:Lcom/xiaomi/cam/watermark/a$a$a;
+    sget-object v0, Lcom/xiaomi/cam/watermark/a$a$a;->b:Lcom/xiaomi/cam/watermark/a$a$a;
 
     goto :goto_3
 
     :cond_4
-    sget-object v4, Lcom/xiaomi/cam/watermark/a$a$a;->c:Lcom/xiaomi/cam/watermark/a$a$a;
+    sget-object v0, Lcom/xiaomi/cam/watermark/a$a$a;->c:Lcom/xiaomi/cam/watermark/a$a$a;
 
     :goto_3
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
 
-    move-result v4
+    move-result v0
 
-    if-eqz v4, :cond_7
+    if-eqz v0, :cond_7
 
-    if-eq v4, v7, :cond_6
+    if-eq v0, v3, :cond_6
 
-    if-ne v4, v6, :cond_5
+    if-ne v0, v1, :cond_5
 
-    check-cast v8, Ljava/lang/Iterable;
+    check-cast v4, Ljava/lang/Iterable;
 
-    new-instance v4, Lx9/d;
+    new-instance v0, LN2/g;
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    const/4 v5, 0x1
 
-    invoke-static {v8, v4}, Llf/t;->i0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+    invoke-direct {v0, v5}, LN2/g;-><init>(I)V
 
-    move-result-object v4
+    invoke-static {v4, v0}, Lof/u;->k0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+
+    move-result-object v0
 
     goto :goto_4
 
     :cond_5
-    new-instance v0, Lkf/h;
+    new-instance p0, LCb/B;
 
-    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
-    throw v0
+    throw p0
 
     :cond_6
-    check-cast v8, Ljava/lang/Iterable;
+    check-cast v4, Ljava/lang/Iterable;
 
-    new-instance v4, Lx9/c;
+    new-instance v0, Ly9/c;
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {v8, v4}, Llf/t;->i0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+    invoke-static {v4, v0}, Lof/u;->k0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
 
-    move-result-object v4
+    move-result-object v0
 
     goto :goto_4
 
     :cond_7
-    check-cast v8, Ljava/lang/Iterable;
+    check-cast v4, Ljava/lang/Iterable;
 
-    new-instance v4, Lx9/b;
+    new-instance v0, Ly9/b;
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {v8, v4}, Llf/t;->i0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+    invoke-static {v4, v0}, Lof/u;->k0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
 
-    move-result-object v4
+    move-result-object v0
 
     :goto_4
-    invoke-interface {v4}, Ljava/util/List;->size()I
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v4
+
+    div-int/2addr v4, v1
+
+    new-instance v5, Lnf/h;
+
+    new-instance v6, Lcom/xiaomi/cam/watermark/a$a;
+
+    invoke-interface {v0, v2, v4}, Ljava/util/List;->subList(II)Ljava/util/List;
+
+    move-result-object v7
+
+    invoke-direct {v6, v7}, Lcom/xiaomi/cam/watermark/a$a;-><init>(Ljava/util/List;)V
+
+    new-instance v7, Lcom/xiaomi/cam/watermark/a$a;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
 
     move-result v8
 
-    div-int/2addr v8, v6
+    invoke-interface {v0, v4, v8}, Ljava/util/List;->subList(II)Ljava/util/List;
 
-    new-instance v9, Lkf/j;
+    move-result-object v0
 
-    new-instance v10, Lcom/xiaomi/cam/watermark/a$a;
+    invoke-direct {v7, v0}, Lcom/xiaomi/cam/watermark/a$a;-><init>(Ljava/util/List;)V
 
-    invoke-interface {v4, v3, v8}, Ljava/util/List;->subList(II)Ljava/util/List;
+    invoke-direct {v5, v6, v7}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    move-result-object v11
-
-    invoke-direct {v10, v11}, Lcom/xiaomi/cam/watermark/a$a;-><init>(Ljava/util/List;)V
-
-    new-instance v11, Lcom/xiaomi/cam/watermark/a$a;
-
-    invoke-interface {v4}, Ljava/util/List;->size()I
-
-    move-result v12
-
-    invoke-interface {v4, v8, v12}, Ljava/util/List;->subList(II)Ljava/util/List;
-
-    move-result-object v4
-
-    invoke-direct {v11, v4}, Lcom/xiaomi/cam/watermark/a$a;-><init>(Ljava/util/List;)V
-
-    invoke-direct {v9, v10, v11}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    move-object v0, v5
 
     :goto_5
-    if-eqz v9, :cond_8
+    if-eqz v0, :cond_8
 
-    iget-object v4, v9, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v1, v0, Lnf/h;->a:Ljava/lang/Object;
 
-    invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v4, v9, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lnf/h;->b:Ljava/lang/Object;
 
-    invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto/16 :goto_2
 
     :cond_8
-    new-instance v3, Ljava/util/ArrayList;
-
-    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
-
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    :cond_9
-    :goto_6
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_a
-
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Lcom/xiaomi/cam/watermark/a$a;
-
-    iget-object v4, v4, Lcom/xiaomi/cam/watermark/a$a;->f:Lkf/j;
-
-    if-eqz v4, :cond_9
-
-    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    goto :goto_6
-
-    :cond_a
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-virtual {v3}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v3
+    move-result-object p1
 
-    :cond_b
-    :goto_7
-    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_c
-
-    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v4
-
-    move-object v5, v4
-
-    check-cast v5, Lkf/j;
-
-    iget-object v5, v5, Lkf/j;->a:Ljava/lang/Object;
-
-    check-cast v5, Ljava/lang/Number;
-
-    invoke-virtual {v5}, Ljava/lang/Number;->intValue()I
-
-    move-result v5
-
-    if-lez v5, :cond_b
-
-    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    goto :goto_7
-
-    :cond_c
-    invoke-virtual/range {p3 .. p3}, Ljava/lang/Enum;->ordinal()I
-
-    move-result v3
-
-    if-eqz v3, :cond_10
-
-    if-eq v3, v7, :cond_f
-
-    if-eq v3, v6, :cond_e
-
-    const/4 v4, 0x3
-
-    if-ne v3, v4, :cond_d
-
-    new-instance v3, Lx9/i;
-
-    invoke-direct {v3, v1}, Lx9/i;-><init>(Lcom/xiaomi/cam/watermark/a;)V
-
-    invoke-static {v0, v3}, Llf/t;->i0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lcom/xiaomi/cam/watermark/a;->c(Ljava/util/List;)Ljava/util/ArrayList;
-
-    move-result-object v0
-
-    goto :goto_8
-
-    :cond_d
-    new-instance v0, Lkf/h;
-
-    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
-
-    throw v0
-
-    :cond_e
-    new-instance v3, Lx9/g;
-
-    invoke-direct {v3, v1}, Lx9/g;-><init>(Lcom/xiaomi/cam/watermark/a;)V
-
-    invoke-static {v0, v3}, Llf/t;->i0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lcom/xiaomi/cam/watermark/a;->c(Ljava/util/List;)Ljava/util/ArrayList;
-
-    move-result-object v0
-
-    goto :goto_8
-
-    :cond_f
-    new-instance v3, Lx9/h;
-
-    invoke-direct {v3, v1}, Lx9/h;-><init>(Lcom/xiaomi/cam/watermark/a;)V
-
-    invoke-static {v0, v3}, Llf/t;->i0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
-
-    move-result-object v0
-
-    goto :goto_8
-
-    :cond_10
-    new-instance v3, Lx9/f;
-
-    invoke-direct {v3, v1}, Lx9/f;-><init>(Lcom/xiaomi/cam/watermark/a;)V
-
-    invoke-static {v0, v3}, Llf/t;->i0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
-
-    move-result-object v0
-
-    :goto_8
-    check-cast v0, Ljava/lang/Iterable;
-
-    invoke-static {v0, v2}, Llf/t;->j0(Ljava/lang/Iterable;I)Ljava/util/List;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Iterable;
-
-    new-instance v1, Ljava/util/ArrayList;
-
-    const/16 v2, 0xa
-
-    invoke-static {v0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    :cond_9
+    :goto_6
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
 
-    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+    if-eqz v2, :cond_a
 
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/xiaomi/cam/watermark/a$a;
+
+    iget-object v2, v2, Lcom/xiaomi/cam/watermark/a$a;->f:Lnf/h;
+
+    if-eqz v2, :cond_9
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_6
+
+    :cond_a
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    :goto_9
+    :cond_b
+    :goto_7
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
 
-    if-eqz v2, :cond_11
+    if-eqz v2, :cond_c
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, Lkf/j;
+    move-object v4, v2
 
-    iget-object v2, v2, Lkf/j;->b:Ljava/lang/Object;
+    check-cast v4, Lnf/h;
 
-    check-cast v2, Ljava/lang/Number;
+    iget-object v4, v4, Lnf/h;->a:Ljava/lang/Object;
 
-    invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
+    check-cast v4, Ljava/lang/Number;
 
-    move-result v2
+    invoke-virtual {v4}, Ljava/lang/Number;->intValue()I
 
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result v4
 
-    move-result-object v2
+    if-lez v4, :cond_b
 
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_7
+
+    :cond_c
+    invoke-virtual {p3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p3
+
+    if-eqz p3, :cond_10
+
+    if-eq p3, v3, :cond_f
+
+    if-eq p3, v1, :cond_e
+
+    const/4 v0, 0x3
+
+    if-ne p3, v0, :cond_d
+
+    new-instance p3, Ly9/h;
+
+    invoke-direct {p3, p0}, Ly9/h;-><init>(Lcom/xiaomi/cam/watermark/a;)V
+
+    invoke-static {p1, p3}, Lof/u;->k0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/cam/watermark/a;->c(Ljava/util/List;)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    goto :goto_8
+
+    :cond_d
+    new-instance p0, LCb/B;
+
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p0
+
+    :cond_e
+    new-instance p3, Ly9/f;
+
+    invoke-direct {p3, p0}, Ly9/f;-><init>(Lcom/xiaomi/cam/watermark/a;)V
+
+    invoke-static {p1, p3}, Lof/u;->k0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/cam/watermark/a;->c(Ljava/util/List;)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    goto :goto_8
+
+    :cond_f
+    new-instance p3, Ly9/g;
+
+    invoke-direct {p3, p0}, Ly9/g;-><init>(Lcom/xiaomi/cam/watermark/a;)V
+
+    invoke-static {p1, p3}, Lof/u;->k0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+
+    move-result-object p0
+
+    goto :goto_8
+
+    :cond_10
+    new-instance p3, Ly9/e;
+
+    invoke-direct {p3, p0}, Ly9/e;-><init>(Lcom/xiaomi/cam/watermark/a;)V
+
+    invoke-static {p1, p3}, Lof/u;->k0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+
+    move-result-object p0
+
+    :goto_8
+    check-cast p0, Ljava/lang/Iterable;
+
+    invoke-static {p0, p2}, Lof/u;->l0(Ljava/lang/Iterable;I)Ljava/util/List;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Iterable;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    const/16 p2, 0xa
+
+    invoke-static {p0, p2}, Lof/o;->v(Ljava/lang/Iterable;I)I
+
+    move-result p2
+
+    invoke-direct {p1, p2}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_9
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_11
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Lnf/h;
+
+    iget-object p2, p2, Lnf/h;->b:Ljava/lang/Object;
+
+    check-cast p2, Ljava/lang/Number;
+
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
+    move-result p2
+
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_9
 
     :cond_11
-    move-object v0, v1
+    move-object p0, p1
 
     :goto_a
-    return-object v0
+    return-object p0
 .end method
 
 .method public static c(Ljava/util/List;)Ljava/util/ArrayList;

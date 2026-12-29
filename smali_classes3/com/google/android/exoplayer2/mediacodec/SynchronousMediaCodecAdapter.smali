@@ -81,17 +81,19 @@
 .end method
 
 .method private synthetic lambda$setOnFrameRenderedListener$0(Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$OnFrameRenderedListener;Landroid/media/MediaCodec;JJ)V
-    .locals 6
+    .locals 0
 
-    move-object v0, p1
+    move-object p2, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move-wide v2, p3
+    move-object p0, p2
 
-    move-wide v4, p5
+    move-wide p2, p3
 
-    invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$OnFrameRenderedListener;->onFrameRendered(Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter;JJ)V
+    move-wide p4, p5
+
+    invoke-interface/range {p0 .. p5}, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$OnFrameRenderedListener;->onFrameRendered(Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter;JJ)V
 
     return-void
 .end method
@@ -260,43 +262,25 @@
 .end method
 
 .method public queueInputBuffer(IIIJI)V
-    .locals 7
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/mediacodec/SynchronousMediaCodecAdapter;->codec:Landroid/media/MediaCodec;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/mediacodec/SynchronousMediaCodecAdapter;->codec:Landroid/media/MediaCodec;
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move-wide v4, p4
-
-    move v6, p6
-
-    invoke-virtual/range {v0 .. v6}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
+    invoke-virtual/range {p0 .. p6}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
     return-void
 .end method
 
 .method public queueSecureInputBuffer(IILcom/google/android/exoplayer2/decoder/CryptoInfo;JI)V
-    .locals 7
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/mediacodec/SynchronousMediaCodecAdapter;->codec:Landroid/media/MediaCodec;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/mediacodec/SynchronousMediaCodecAdapter;->codec:Landroid/media/MediaCodec;
 
     invoke-virtual {p3}, Lcom/google/android/exoplayer2/decoder/CryptoInfo;->getFrameworkCryptoInfo()Landroid/media/MediaCodec$CryptoInfo;
 
-    move-result-object v3
+    move-result-object p3
 
-    move v1, p1
-
-    move v2, p2
-
-    move-wide v4, p4
-
-    move v6, p6
-
-    invoke-virtual/range {v0 .. v6}, Landroid/media/MediaCodec;->queueSecureInputBuffer(IILandroid/media/MediaCodec$CryptoInfo;JI)V
+    invoke-virtual/range {p0 .. p6}, Landroid/media/MediaCodec;->queueSecureInputBuffer(IILandroid/media/MediaCodec$CryptoInfo;JI)V
 
     return-void
 .end method

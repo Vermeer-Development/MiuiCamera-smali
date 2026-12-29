@@ -1072,33 +1072,33 @@
 
     sput-object v12, Landroidx/exifinterface/media/ExifInterface;->ORF_MAKER_NOTE_HEADER_2:[B
 
-    const-string v27, "SINGLE"
+    const-string v28, "SINGLE"
 
-    const-string v28, "DOUBLE"
+    const-string v29, "DOUBLE"
 
-    const-string v16, ""
+    const-string v17, ""
 
-    const-string v17, "BYTE"
+    const-string v18, "BYTE"
 
-    const-string v18, "STRING"
+    const-string v19, "STRING"
 
-    const-string v19, "USHORT"
+    const-string v20, "USHORT"
 
-    const-string v20, "ULONG"
+    const-string v21, "ULONG"
 
-    const-string v21, "URATIONAL"
+    const-string v22, "URATIONAL"
 
-    const-string v22, "SBYTE"
+    const-string v23, "SBYTE"
 
-    const-string v23, "UNDEFINED"
+    const-string v24, "UNDEFINED"
 
-    const-string v24, "SSHORT"
+    const-string v25, "SSHORT"
 
-    const-string v25, "SLONG"
+    const-string v26, "SLONG"
 
-    const-string v26, "SRATIONAL"
+    const-string v27, "SRATIONAL"
 
-    filled-new-array/range {v16 .. v28}, [Ljava/lang/String;
+    filled-new-array/range {v17 .. v29}, [Ljava/lang/String;
 
     move-result-object v12
 
@@ -1120,1095 +1120,1127 @@
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v17, v0
-
     const-string v12, "NewSubfileType"
 
     const/16 v6, 0xfe
 
     invoke-direct {v0, v12, v6, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "SubfileType"
+
+    const/16 v9, 0xff
+
+    invoke-direct {v6, v15, v9, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v9, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "ImageWidth"
+
+    const/16 v2, 0x100
+
+    invoke-direct {v9, v15, v2, v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    new-instance v15, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v2, "ImageLength"
+
+    const/16 v13, 0x101
+
+    invoke-direct {v15, v2, v13, v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v13, "BitsPerSample"
+
+    const/16 v11, 0x102
+
+    invoke-direct {v2, v13, v11, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v13, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "Compression"
+
+    const/16 v3, 0x103
+
+    invoke-direct {v13, v11, v3, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "PhotometricInterpretation"
 
     move-object/from16 v18, v0
 
-    const-string v6, "SubfileType"
+    const/16 v0, 0x106
 
-    const/16 v15, 0xff
-
-    invoke-direct {v0, v6, v15, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v11, v0, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v19, v0
+    const-string v11, "ImageDescription"
 
-    const-string v6, "ImageWidth"
+    const/16 v4, 0x10e
 
-    const/16 v15, 0x100
+    move-object/from16 v22, v2
 
-    invoke-direct {v0, v6, v15, v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    const/4 v2, 0x2
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v0, v11, v4, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v20, v0
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v6, "ImageLength"
-
-    const/16 v15, 0x101
-
-    invoke-direct {v0, v6, v15, v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v21, v0
-
-    const-string v6, "BitsPerSample"
-
-    const/16 v15, 0x102
-
-    invoke-direct {v0, v6, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v22, v0
-
-    const-string v6, "Compression"
-
-    const/16 v15, 0x103
-
-    invoke-direct {v0, v6, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v23, v0
-
-    const-string v6, "PhotometricInterpretation"
-
-    const/16 v15, 0x106
-
-    invoke-direct {v0, v6, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v24, v0
-
-    const-string v6, "ImageDescription"
-
-    const/16 v15, 0x10e
-
-    invoke-direct {v0, v6, v15, v3}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v11, "Make"
 
     move-object/from16 v25, v0
 
-    const-string v6, "Make"
+    const/16 v0, 0x10f
 
-    const/16 v15, 0x10f
-
-    invoke-direct {v0, v6, v15, v3}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v11, v0, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v26, v0
+    const-string v11, "Model"
 
-    const-string v6, "Model"
+    move-object/from16 v24, v3
 
-    const/16 v15, 0x110
+    const/16 v3, 0x110
 
-    invoke-direct {v0, v6, v15, v3}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v11, v3, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v3, "StripOffsets"
+
+    const/16 v11, 0x111
 
     move-object/from16 v27, v0
 
-    const-string v6, "StripOffsets"
+    move-object/from16 v26, v4
 
-    const/16 v15, 0x111
+    const/4 v0, 0x3
 
-    invoke-direct {v0, v6, v15, v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    const/4 v4, 0x4
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v2, v3, v11, v0, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
 
-    move-object/from16 v28, v0
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v15, "Orientation"
+    const-string v11, "Orientation"
 
-    const/16 v9, 0x112
+    move-object/from16 v28, v2
 
-    invoke-direct {v0, v15, v9, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v2, 0x112
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v4, v11, v2, v0}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v29, v0
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v9, "SamplesPerPixel"
+    const-string v11, "SamplesPerPixel"
 
-    const/16 v15, 0x115
+    move-object/from16 v29, v4
 
-    invoke-direct {v0, v9, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v4, 0x115
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v2, v11, v4, v0}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v30, v0
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v9, "RowsPerStrip"
+    const-string v11, "RowsPerStrip"
 
-    const/16 v15, 0x116
+    move-object/from16 v30, v2
 
-    invoke-direct {v0, v9, v15, v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    const/16 v2, 0x116
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v19, v6
 
-    move-object/from16 v31, v0
+    const/4 v6, 0x4
 
-    const-string v9, "StripByteCounts"
+    invoke-direct {v4, v11, v2, v0, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
 
-    const/16 v15, 0x117
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-direct {v0, v9, v15, v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    const-string v11, "StripByteCounts"
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v31, v4
 
-    move-object/from16 v32, v0
+    const/16 v4, 0x117
 
-    const-string v9, "XResolution"
-
-    const/16 v15, 0x11a
-
-    invoke-direct {v0, v9, v15, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v11, v4, v0, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v4, "XResolution"
+
+    const/16 v6, 0x11a
+
+    const/4 v11, 0x5
+
+    invoke-direct {v0, v4, v6, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v6, "YResolution"
 
     move-object/from16 v33, v0
 
-    const-string v9, "YResolution"
+    const/16 v0, 0x11b
 
-    const/16 v15, 0x11b
-
-    invoke-direct {v0, v9, v15, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v6, v0, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v34, v0
+    const-string v6, "PlanarConfiguration"
 
-    const-string v9, "PlanarConfiguration"
+    const/16 v11, 0x11c
 
-    const/16 v15, 0x11c
+    move-object/from16 v32, v2
 
-    invoke-direct {v0, v9, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v2, 0x3
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v0, v6, v11, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "ResolutionUnit"
 
     move-object/from16 v35, v0
 
-    const-string v9, "ResolutionUnit"
+    const/16 v0, 0x128
 
-    const/16 v15, 0x128
-
-    invoke-direct {v0, v9, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v11, v0, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v36, v0
+    const-string v11, "TransferFunction"
 
-    const-string v9, "TransferFunction"
+    move-object/from16 v34, v4
 
-    const/16 v15, 0x12d
+    const/16 v4, 0x12d
 
-    invoke-direct {v0, v9, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v11, v4, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v4, "Software"
+
+    const/16 v11, 0x131
 
     move-object/from16 v37, v0
 
-    const-string v9, "Software"
+    const/4 v0, 0x2
 
-    const/16 v15, 0x131
+    invoke-direct {v2, v4, v11, v0}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v9, v15, v3}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v11, "DateTime"
 
-    move-object/from16 v38, v0
+    move-object/from16 v38, v2
 
-    const-string v9, "DateTime"
+    const/16 v2, 0x132
 
-    const/16 v15, 0x132
+    invoke-direct {v4, v11, v2, v0}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v9, v15, v3}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v11, "Artist"
 
-    move-object/from16 v39, v0
+    move-object/from16 v39, v4
 
-    const-string v9, "Artist"
+    const/16 v4, 0x13b
 
-    const/16 v15, 0x13b
-
-    invoke-direct {v0, v9, v15, v3}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v11, v4, v0}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v40, v0
+    const-string v4, "WhitePoint"
 
-    const-string v9, "WhitePoint"
+    const/16 v11, 0x13e
 
-    const/16 v15, 0x13e
+    move-object/from16 v40, v2
 
-    invoke-direct {v0, v9, v15, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v2, 0x5
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v0, v4, v11, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "PrimaryChromaticities"
 
     move-object/from16 v41, v0
 
-    const-string v9, "PrimaryChromaticities"
+    const/16 v0, 0x13f
 
-    const/16 v15, 0x13f
-
-    invoke-direct {v0, v9, v15, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v11, v0, v2}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v42, v0
+    const-string v2, "SubIFDPointer"
 
-    const-string v9, "SubIFDPointer"
+    const/16 v11, 0x14a
 
-    const/16 v15, 0x14a
+    move-object/from16 v42, v4
 
-    invoke-direct {v0, v9, v15, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v4, 0x4
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v0, v2, v11, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     move-object/from16 v43, v0
 
-    const-string v15, "JPEGInterchangeFormat"
+    const-string v0, "JPEGInterchangeFormat"
 
-    const/16 v2, 0x201
+    move-object/from16 v36, v6
 
-    invoke-direct {v0, v15, v2, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v6, 0x201
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v11, v0, v6, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v44, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v2, "JPEGInterchangeFormatLength"
+    move-object/from16 v20, v9
 
-    const/16 v3, 0x202
+    const-string v9, "JPEGInterchangeFormatLength"
 
-    invoke-direct {v0, v2, v3, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v44, v11
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v11, 0x202
 
-    move-object/from16 v45, v0
+    invoke-direct {v6, v9, v11, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "YCbCrCoefficients"
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v11, 0x211
+    const-string v11, "YCbCrCoefficients"
 
-    invoke-direct {v0, v3, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v45, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v6, 0x211
 
-    move-object/from16 v46, v0
+    move-object/from16 v23, v13
 
-    const-string v3, "YCbCrSubSampling"
+    const/4 v13, 0x5
 
-    const/16 v11, 0x212
+    invoke-direct {v4, v11, v6, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v3, v11, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v11, "YCbCrSubSampling"
 
-    move-object/from16 v47, v0
+    const/16 v13, 0x212
 
-    const-string v3, "YCbCrPositioning"
+    move-object/from16 v46, v4
 
-    const/16 v11, 0x213
+    const/4 v4, 0x3
 
-    invoke-direct {v0, v3, v11, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v11, v13, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v48, v0
+    const-string v13, "YCbCrPositioning"
 
-    const-string v3, "ReferenceBlackWhite"
+    move-object/from16 v47, v6
 
-    const/16 v11, 0x214
+    const/16 v6, 0x213
 
-    invoke-direct {v0, v3, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v13, v6, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v49, v0
+    const-string v6, "ReferenceBlackWhite"
 
-    const-string v3, "Copyright"
+    const/16 v13, 0x214
 
-    const v11, 0x8298
+    move-object/from16 v48, v11
+
+    const/4 v11, 0x5
+
+    invoke-direct {v4, v6, v13, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "Copyright"
+
+    const v13, 0x8298
+
+    move-object/from16 v49, v4
 
     const/4 v4, 0x2
 
-    invoke-direct {v0, v3, v11, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v11, v13, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v50, v0
+    const v11, 0x8769
 
-    const v3, 0x8769
+    const-string v13, "ExifIFDPointer"
 
-    const-string v4, "ExifIFDPointer"
+    move-object/from16 v50, v6
 
-    const/4 v11, 0x4
+    const/4 v6, 0x4
 
-    invoke-direct {v0, v4, v3, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v13, v11, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v51, v0
+    move-object/from16 v51, v4
 
-    const-string v3, "GPSInfoIFDPointer"
+    const-string v4, "GPSInfoIFDPointer"
 
-    const v13, 0x8825
+    move-object/from16 v21, v15
 
-    invoke-direct {v0, v3, v13, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const v15, 0x8825
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v11, v4, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v52, v0
+    new-instance v15, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v13, "SensorTopBorder"
+    move-object/from16 v52, v11
 
-    invoke-direct {v0, v13, v11, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const-string v11, "SensorTopBorder"
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v15, v11, v6, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v53, v0
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v13, "SensorLeftBorder"
+    move-object/from16 v53, v15
 
-    move-object/from16 v58, v7
+    const-string v15, "SensorLeftBorder"
+
+    move-object/from16 v63, v7
 
     const/4 v7, 0x5
 
-    invoke-direct {v0, v13, v7, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v54, v0
+    const-string v15, "SensorBottomBorder"
 
-    const-string v7, "SensorBottomBorder"
+    move-object/from16 v54, v11
 
-    const/4 v13, 0x6
+    const/4 v11, 0x6
 
-    invoke-direct {v0, v7, v13, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v15, v11, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v55, v0
+    const-string v15, "SensorRightBorder"
 
-    const-string v7, "SensorRightBorder"
+    move-object/from16 v55, v7
 
-    const/4 v13, 0x7
+    const/4 v7, 0x7
 
-    invoke-direct {v0, v7, v13, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v56, v0
+    const-string v15, "ISO"
 
-    const-string v7, "ISO"
+    const/16 v7, 0x17
 
-    const/16 v11, 0x17
+    move-object/from16 v56, v11
 
-    const/4 v13, 0x3
+    const/4 v11, 0x3
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v15, v7, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v57, v0
+    const-string v11, "JpgFromRaw"
 
-    const-string v7, "JpgFromRaw"
+    const/16 v15, 0x2e
 
-    const/16 v11, 0x2e
+    move-object/from16 v57, v6
 
-    const/4 v13, 0x7
+    const/4 v6, 0x7
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v11, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    filled-new-array/range {v17 .. v57}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v58, v7
+
+    filled-new-array/range {v18 .. v58}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     move-result-object v64
 
     sput-object v64, Landroidx/exifinterface/media/ExifInterface;->IFD_TIFF_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v65, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "ExposureTime"
 
     const v11, 0x829a
 
-    const/4 v13, 0x5
+    const/4 v15, 0x5
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v7, v11, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v66, v0
+    const-string v11, "FNumber"
 
-    const-string v7, "FNumber"
+    move-object/from16 v65, v6
 
-    const v11, 0x829d
+    const v6, 0x829d
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v11, v6, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v67, v0
+    const-string v11, "ExposureProgram"
 
-    const-string v7, "ExposureProgram"
+    const v15, 0x8822
 
-    const v11, 0x8822
+    move-object/from16 v66, v7
 
-    const/4 v13, 0x3
+    const/4 v7, 0x3
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v68, v0
+    const-string v15, "SpectralSensitivity"
 
-    const-string v7, "SpectralSensitivity"
+    const v7, 0x8824
 
-    const v11, 0x8824
+    move-object/from16 v67, v6
 
-    const/4 v13, 0x2
+    const/4 v6, 0x2
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v69, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "PhotographicSensitivity"
 
-    const v11, 0x8827
+    const v15, 0x8827
 
-    const/4 v13, 0x3
+    move-object/from16 v68, v11
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v11, 0x3
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v7, v15, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v70, v0
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "OECF"
+    const-string v11, "OECF"
 
-    const v11, 0x8828
+    const v15, 0x8828
 
-    const/4 v13, 0x7
+    move-object/from16 v69, v6
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v6, 0x7
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v7, v11, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v71, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "ExifVersion"
+    const-string v11, "ExifVersion"
 
-    const v11, 0x9000
+    const v15, 0x9000
 
-    const/4 v13, 0x2
+    move-object/from16 v70, v7
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v7, 0x2
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v72, v0
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "DateTimeOriginal"
+    const-string v15, "DateTimeOriginal"
 
-    const v11, 0x9003
+    move-object/from16 v71, v6
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const v6, 0x9003
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v11, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v73, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "DateTimeDigitized"
+    const-string v15, "DateTimeDigitized"
+
+    move-object/from16 v72, v11
 
     const v11, 0x9004
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v15, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v74, v0
+    const-string v11, "ComponentsConfiguration"
 
-    const-string v7, "ComponentsConfiguration"
+    const v15, 0x9101
 
-    const v11, 0x9101
+    move-object/from16 v73, v6
 
-    const/4 v13, 0x7
+    const/4 v6, 0x7
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v11, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v75, v0
+    const-string v11, "CompressedBitsPerPixel"
 
-    const-string v7, "CompressedBitsPerPixel"
+    const v15, 0x9102
 
-    const v11, 0x9102
+    move-object/from16 v74, v7
 
-    const/4 v13, 0x5
+    const/4 v7, 0x5
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v76, v0
+    const-string v15, "ShutterSpeedValue"
 
-    const-string v7, "ShutterSpeedValue"
+    const v7, 0x9201
 
-    const v11, 0x9201
+    move-object/from16 v75, v6
 
-    const/16 v13, 0xa
+    const/16 v6, 0xa
 
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v77, v0
+    const-string v15, "ApertureValue"
 
-    const-string v7, "ApertureValue"
+    const v6, 0x9202
 
-    const v11, 0x9202
-
-    const/4 v13, 0x5
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v78, v0
-
-    const-string v7, "BrightnessValue"
-
-    const v11, 0x9203
-
-    const/16 v13, 0xa
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v79, v0
-
-    const-string v7, "ExposureBiasValue"
-
-    const v11, 0x9204
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v80, v0
-
-    const-string v7, "MaxApertureValue"
-
-    const v11, 0x9205
-
-    const/4 v13, 0x5
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v81, v0
-
-    const-string v7, "SubjectDistance"
-
-    const v11, 0x9206
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v82, v0
-
-    const-string v7, "MeteringMode"
-
-    const v11, 0x9207
-
-    const/4 v13, 0x3
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v83, v0
-
-    const-string v7, "LightSource"
-
-    const v11, 0x9208
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v84, v0
-
-    const-string v7, "Flash"
-
-    const v11, 0x9209
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v85, v0
-
-    const-string v7, "FocalLength"
-
-    const v11, 0x920a
-
-    const/4 v13, 0x5
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v86, v0
-
-    const-string v7, "SubjectArea"
-
-    const v11, 0x9214
-
-    const/4 v13, 0x3
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v87, v0
-
-    const-string v7, "MakerNote"
-
-    const v11, 0x927c
-
-    const/4 v13, 0x7
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v88, v0
-
-    const-string v7, "UserComment"
-
-    const v11, 0x9286
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v89, v0
-
-    const-string v7, "SubSecTime"
-
-    const v11, 0x9290
-
-    const/4 v13, 0x2
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v90, v0
-
-    const-string v7, "SubSecTimeOriginal"
-
-    const v11, 0x9291
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v91, v0
-
-    const-string v7, "SubSecTimeDigitized"
-
-    const v11, 0x9292
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v92, v0
-
-    const-string v7, "FlashpixVersion"
-
-    const v11, 0xa000
-
-    const/4 v13, 0x7
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v93, v0
-
-    const-string v7, "ColorSpace"
-
-    const v11, 0xa001
-
-    const/4 v13, 0x3
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v94, v0
-
-    const-string v7, "PixelXDimension"
-
-    const v11, 0xa002
-
-    move-object/from16 v17, v10
-
-    const/4 v10, 0x4
-
-    invoke-direct {v0, v7, v11, v13, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v95, v0
-
-    const-string v7, "PixelYDimension"
-
-    const v11, 0xa003
-
-    invoke-direct {v0, v7, v11, v13, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v96, v0
-
-    const-string v7, "RelatedSoundFile"
-
-    const v11, 0xa004
-
-    const/4 v13, 0x2
-
-    invoke-direct {v0, v7, v11, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v97, v0
-
-    const-string v7, "InteroperabilityIFDPointer"
-
-    const v11, 0xa005
-
-    invoke-direct {v0, v7, v11, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v98, v0
-
-    const-string v7, "FlashEnergy"
-
-    const v10, 0xa20b
+    move-object/from16 v76, v11
 
     const/4 v11, 0x5
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v15, v6, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v99, v0
+    const-string v11, "BrightnessValue"
 
-    const-string v7, "SpatialFrequencyResponse"
+    const v15, 0x9203
 
-    const v10, 0xa20c
+    move-object/from16 v77, v7
 
-    const/4 v13, 0x7
+    const/16 v7, 0xa
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v100, v0
+    const-string v15, "ExposureBiasValue"
 
-    const-string v7, "FocalPlaneXResolution"
+    move-object/from16 v78, v6
 
-    const v10, 0xa20e
+    const v6, 0x9204
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v101, v0
+    const-string v7, "MaxApertureValue"
 
-    const-string v7, "FocalPlaneYResolution"
+    const v15, 0x9205
 
-    const v10, 0xa20f
+    move-object/from16 v79, v11
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v11, 0x5
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v7, v15, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v102, v0
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "FocalPlaneResolutionUnit"
+    const-string v15, "SubjectDistance"
 
-    const v10, 0xa210
+    move-object/from16 v80, v6
 
-    const/4 v11, 0x3
+    const v6, 0x9206
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v15, v6, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v103, v0
+    const-string v11, "MeteringMode"
 
-    const-string v7, "SubjectLocation"
+    const v15, 0x9207
 
-    const v10, 0xa214
+    move-object/from16 v81, v7
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v7, 0x3
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v104, v0
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "ExposureIndex"
+    const-string v15, "LightSource"
 
-    const v10, 0xa215
+    move-object/from16 v82, v6
 
-    const/4 v13, 0x5
+    const v6, 0x9208
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v105, v0
+    const-string v15, "Flash"
 
-    const-string v7, "SensingMethod"
+    move-object/from16 v83, v11
 
-    const v10, 0xa217
+    const v11, 0x9209
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v15, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v106, v0
+    const-string v15, "FocalLength"
 
-    const-string v7, "FileSource"
+    const v7, 0x920a
 
-    const v10, 0xa300
+    move-object/from16 v84, v6
 
-    const/4 v11, 0x7
+    const/4 v6, 0x5
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v107, v0
+    const-string v7, "SubjectArea"
 
-    const-string v7, "SceneType"
+    const v15, 0x9214
 
-    const v10, 0xa301
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v108, v0
-
-    const-string v7, "CFAPattern"
-
-    const v10, 0xa302
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v109, v0
-
-    const-string v7, "CustomRendered"
-
-    const v10, 0xa401
+    move-object/from16 v85, v11
 
     const/4 v11, 0x3
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v7, v15, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v110, v0
+    const-string v11, "MakerNote"
 
-    const-string v7, "ExposureMode"
+    const v15, 0x927c
 
-    const v10, 0xa402
+    move-object/from16 v86, v6
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v6, 0x7
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v7, v11, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v111, v0
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "WhiteBalance"
+    const-string v15, "UserComment"
 
-    const v10, 0xa403
+    move-object/from16 v87, v7
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const v7, 0x9286
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v11, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v112, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "DigitalZoomRatio"
+    const-string v7, "SubSecTime"
 
-    const v10, 0xa404
+    const v15, 0x9290
 
-    const/4 v13, 0x5
-
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v113, v0
-
-    const-string v7, "FocalLengthIn35mmFilm"
-
-    const v10, 0xa405
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v114, v0
-
-    const-string v7, "SceneCaptureType"
-
-    const v10, 0xa406
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v115, v0
-
-    const-string v7, "GainControl"
-
-    const v10, 0xa407
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v116, v0
-
-    const-string v7, "Contrast"
-
-    const v10, 0xa408
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v117, v0
-
-    const-string v7, "Saturation"
-
-    const v10, 0xa409
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v118, v0
-
-    const-string v7, "Sharpness"
-
-    const v10, 0xa40a
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v119, v0
-
-    const-string v7, "DeviceSettingDescription"
-
-    const v10, 0xa40b
-
-    const/4 v13, 0x7
-
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v120, v0
-
-    const-string v7, "SubjectDistanceRange"
-
-    const v10, 0xa40c
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v121, v0
-
-    const-string v7, "ImageUniqueID"
-
-    const v10, 0xa420
+    move-object/from16 v88, v11
 
     const/4 v11, 0x2
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v7, v15, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v122, v0
+    const-string v15, "SubSecTimeOriginal"
 
-    const-string v7, "DNGVersion"
+    move-object/from16 v89, v6
 
-    const v10, 0xc612
+    const v6, 0x9291
 
-    const/4 v11, 0x1
+    invoke-direct {v7, v15, v6, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v15, "SubSecTimeDigitized"
 
-    move-object/from16 v123, v0
+    move-object/from16 v90, v7
 
-    const-string v7, "DefaultCropSize"
+    const v7, 0x9292
 
-    const v10, 0xc620
+    invoke-direct {v6, v15, v7, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "FlashpixVersion"
+
+    const v15, 0xa000
+
+    move-object/from16 v91, v6
+
+    const/4 v6, 0x7
+
+    invoke-direct {v7, v11, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "ColorSpace"
+
+    const v15, 0xa001
+
+    move-object/from16 v92, v7
+
+    const/4 v7, 0x3
+
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "PixelXDimension"
+
+    move-object/from16 v93, v6
+
+    const v6, 0xa002
+
+    move-object/from16 v18, v10
+
+    const/4 v10, 0x4
+
+    invoke-direct {v11, v15, v6, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "PixelYDimension"
+
+    move-object/from16 v94, v11
+
+    const v11, 0xa003
+
+    invoke-direct {v6, v15, v11, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "RelatedSoundFile"
+
+    const v15, 0xa004
+
+    const/4 v10, 0x2
+
+    invoke-direct {v7, v11, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "InteroperabilityIFDPointer"
+
+    const v15, 0xa005
+
+    move-object/from16 v95, v6
+
+    const/4 v6, 0x4
+
+    invoke-direct {v10, v11, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "FlashEnergy"
+
+    const v15, 0xa20b
+
+    move-object/from16 v96, v7
+
+    const/4 v7, 0x5
+
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "SpatialFrequencyResponse"
+
+    const v7, 0xa20c
+
+    move-object/from16 v98, v6
+
+    const/4 v6, 0x7
+
+    invoke-direct {v11, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v7, "FocalPlaneXResolution"
+
+    const v15, 0xa20e
+
+    move-object/from16 v97, v10
+
+    const/4 v10, 0x5
+
+    invoke-direct {v6, v7, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "FocalPlaneYResolution"
+
+    move-object/from16 v100, v6
+
+    const v6, 0xa20f
+
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "FocalPlaneResolutionUnit"
+
+    const v15, 0xa210
+
+    move-object/from16 v101, v7
+
+    const/4 v7, 0x3
+
+    invoke-direct {v6, v10, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "SubjectLocation"
+
+    move-object/from16 v102, v6
+
+    const v6, 0xa214
+
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "ExposureIndex"
+
+    const v7, 0xa215
+
+    move-object/from16 v103, v10
+
+    const/4 v10, 0x5
+
+    invoke-direct {v6, v15, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "SensingMethod"
+
+    const v15, 0xa217
+
+    move-object/from16 v104, v6
+
+    const/4 v6, 0x3
+
+    invoke-direct {v7, v10, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "FileSource"
+
+    const v15, 0xa300
+
+    move-object/from16 v105, v7
+
+    const/4 v7, 0x7
+
+    invoke-direct {v6, v10, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "SceneType"
+
+    move-object/from16 v106, v6
+
+    const v6, 0xa301
+
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "CFAPattern"
+
+    move-object/from16 v107, v10
+
+    const v10, 0xa302
+
+    invoke-direct {v6, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "CustomRendered"
+
+    const v15, 0xa401
+
+    move-object/from16 v108, v6
+
+    const/4 v6, 0x3
+
+    invoke-direct {v7, v10, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "ExposureMode"
+
+    move-object/from16 v109, v7
+
+    const v7, 0xa402
+
+    invoke-direct {v10, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "WhiteBalance"
+
+    move-object/from16 v110, v10
+
+    const v10, 0xa403
+
+    invoke-direct {v7, v15, v10, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "DigitalZoomRatio"
+
+    const v6, 0xa404
+
+    move-object/from16 v111, v7
+
+    const/4 v7, 0x5
+
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v7, "FocalLengthIn35mmFilm"
+
+    const v15, 0xa405
+
+    move-object/from16 v112, v10
+
+    const/4 v10, 0x3
+
+    invoke-direct {v6, v7, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "SceneCaptureType"
+
+    move-object/from16 v113, v6
+
+    const v6, 0xa406
+
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "GainControl"
+
+    move-object/from16 v114, v7
+
+    const v7, 0xa407
+
+    invoke-direct {v6, v15, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "Contrast"
+
+    move-object/from16 v115, v6
+
+    const v6, 0xa408
+
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "Saturation"
+
+    move-object/from16 v116, v7
+
+    const v7, 0xa409
+
+    invoke-direct {v6, v15, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "Sharpness"
+
+    move-object/from16 v117, v6
+
+    const v6, 0xa40a
+
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "DeviceSettingDescription"
+
+    const v10, 0xa40b
+
+    move-object/from16 v118, v7
+
+    const/4 v7, 0x7
+
+    invoke-direct {v6, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "SubjectDistanceRange"
+
+    const v15, 0xa40c
+
+    move-object/from16 v119, v6
+
+    const/4 v6, 0x3
+
+    invoke-direct {v7, v10, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "ImageUniqueID"
+
+    const v15, 0xa420
+
+    move-object/from16 v120, v7
+
+    const/4 v7, 0x2
+
+    invoke-direct {v6, v10, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "DNGVersion"
+
+    const v15, 0xc612
+
+    move-object/from16 v121, v6
+
+    const/4 v6, 0x1
+
+    invoke-direct {v7, v10, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "DefaultCropSize"
+
+    const v6, 0xc620
+
+    move-object/from16 v122, v7
+
+    move-object/from16 v99, v11
+
+    const/4 v7, 0x3
 
     const/4 v11, 0x4
 
-    const/4 v13, 0x3
+    invoke-direct {v10, v15, v6, v7, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
 
-    invoke-direct {v0, v7, v10, v13, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    move-object/from16 v123, v10
 
     filled-new-array/range {v65 .. v123}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-result-object v60
+    move-result-object v65
 
-    sput-object v60, Landroidx/exifinterface/media/ExifInterface;->IFD_EXIF_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v65, Landroidx/exifinterface/media/ExifInterface;->IFD_EXIF_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v18, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "GPSVersionID"
 
@@ -2216,747 +2248,781 @@
 
     const/4 v11, 0x0
 
-    invoke-direct {v0, v7, v11, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v7, v11, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v19, v0
+    const-string v11, "GPSLatitudeRef"
 
-    const-string v7, "GPSLatitudeRef"
+    const/4 v15, 0x2
 
-    const/4 v11, 0x2
+    invoke-direct {v7, v11, v10, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v11, "GPSLatitude"
 
-    move-object/from16 v20, v0
+    move-object/from16 v19, v6
 
-    const-string v7, "GPSLatitude"
+    const/4 v6, 0x5
 
-    const/4 v10, 0x5
+    invoke-direct {v10, v11, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v7, v11, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v6, "GPSLongitudeRef"
 
-    move-object/from16 v21, v0
+    move-object/from16 v20, v7
 
-    const-string v7, "GPSLongitudeRef"
+    const/4 v7, 0x3
 
-    const/4 v13, 0x3
+    invoke-direct {v11, v6, v7, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v7, v13, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v22, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "GPSLongitude"
 
-    const/4 v11, 0x4
+    move-object/from16 v21, v10
 
-    invoke-direct {v0, v7, v11, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v10, 0x5
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v15, 0x4
 
-    move-object/from16 v23, v0
+    invoke-direct {v6, v7, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSAltitudeRef"
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/4 v11, 0x1
+    const-string v15, "GPSAltitudeRef"
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v23, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v6, 0x1
 
-    move-object/from16 v24, v0
+    invoke-direct {v7, v15, v10, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSAltitude"
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/4 v11, 0x6
+    const-string v15, "GPSAltitude"
 
-    invoke-direct {v0, v7, v11, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v24, v7
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v7, 0x6
 
-    move-object/from16 v25, v0
+    invoke-direct {v6, v15, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSTimeStamp"
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/4 v11, 0x7
+    const-string v15, "GPSTimeStamp"
 
-    invoke-direct {v0, v7, v11, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v25, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v6, 0x7
 
-    move-object/from16 v26, v0
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSSatellites"
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x8
+    const-string v10, "GPSSatellites"
 
-    const/4 v11, 0x2
+    move-object/from16 v26, v7
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v7, 0x2
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v15, 0x8
 
-    move-object/from16 v27, v0
+    invoke-direct {v6, v10, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSStatus"
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x9
+    const-string v15, "GPSStatus"
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v27, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v6, 0x9
 
-    move-object/from16 v28, v0
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSMeasureMode"
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "GPSMeasureMode"
+
+    move-object/from16 v28, v10
 
     const/16 v10, 0xa
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v29, v0
+    const-string v15, "GPSDOP"
 
-    const-string v7, "GPSDOP"
+    const/16 v7, 0xb
 
-    const/16 v10, 0xb
+    move-object/from16 v29, v6
 
-    const/4 v13, 0x5
+    const/4 v6, 0x5
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v10, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v30, v0
+    const-string v15, "GPSSpeedRef"
 
-    const-string v7, "GPSSpeedRef"
+    const/16 v6, 0xc
 
-    const/16 v10, 0xc
+    move-object/from16 v30, v10
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v10, 0x2
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v31, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "GPSSpeed"
+    const-string v15, "GPSSpeed"
 
     const/16 v10, 0xd
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v31, v7
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v7, 0x5
 
-    move-object/from16 v32, v0
+    invoke-direct {v6, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSTrackRef"
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0xe
+    const-string v15, "GPSTrackRef"
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v32, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v6, 0xe
 
-    move-object/from16 v33, v0
+    const/4 v7, 0x2
 
-    const-string v7, "GPSTrack"
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const/16 v10, 0xf
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const-string v15, "GPSTrack"
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v7, 0xf
 
-    move-object/from16 v34, v0
+    move-object/from16 v33, v10
 
-    const-string v7, "GPSImgDirectionRef"
+    const/4 v10, 0x5
+
+    invoke-direct {v6, v15, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "GPSImgDirectionRef"
 
     const/16 v10, 0x10
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v34, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v6, 0x2
 
-    move-object/from16 v35, v0
+    invoke-direct {v7, v15, v10, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSImgDirection"
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x11
+    const-string v15, "GPSImgDirection"
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v6, 0x11
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v35, v7
 
-    move-object/from16 v36, v0
+    const/4 v7, 0x5
+
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "GPSMapDatum"
 
-    const/16 v10, 0x12
+    const/16 v15, 0x12
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v36, v10
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v10, 0x2
 
-    move-object/from16 v37, v0
+    invoke-direct {v6, v7, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSDestLatitudeRef"
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x13
+    const-string v15, "GPSDestLatitudeRef"
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v37, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v6, 0x13
 
-    move-object/from16 v38, v0
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSDestLatitude"
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "GPSDestLatitude"
 
     const/16 v10, 0x14
 
-    const/4 v13, 0x5
+    move-object/from16 v38, v7
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v7, 0x5
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v39, v0
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "GPSDestLongitudeRef"
+    const-string v15, "GPSDestLongitudeRef"
 
-    const/16 v10, 0x15
+    const/16 v7, 0x15
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v39, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v6, 0x2
 
-    move-object/from16 v40, v0
+    invoke-direct {v10, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSDestLongitude"
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x16
+    const-string v15, "GPSDestLongitude"
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v6, 0x16
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v40, v10
 
-    move-object/from16 v41, v0
+    const/4 v10, 0x5
 
-    const-string v7, "GPSDestBearingRef"
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "GPSDestBearingRef"
 
     const/16 v10, 0x17
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v41, v7
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v7, 0x2
 
-    move-object/from16 v42, v0
+    invoke-direct {v6, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "GPSDestBearing"
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x18
+    const-string v15, "GPSDestBearing"
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v7, 0x18
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v42, v6
 
-    move-object/from16 v43, v0
+    const/4 v6, 0x5
 
-    const-string v7, "GPSDestDistanceRef"
+    invoke-direct {v10, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const/16 v10, 0x19
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const-string v15, "GPSDestDistanceRef"
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v6, 0x19
 
-    move-object/from16 v44, v0
+    move-object/from16 v43, v10
 
-    const-string v7, "GPSDestDistance"
+    const/4 v10, 0x2
 
-    const/16 v10, 0x1a
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v10, "GPSDestDistance"
 
-    move-object/from16 v45, v0
+    const/16 v15, 0x1a
 
-    const-string v7, "GPSProcessingMethod"
+    move-object/from16 v44, v7
 
-    const/16 v10, 0x1b
+    const/4 v7, 0x5
 
-    const/4 v11, 0x7
+    invoke-direct {v6, v10, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v10, "GPSProcessingMethod"
 
-    move-object/from16 v46, v0
+    const/16 v15, 0x1b
 
-    const-string v7, "GPSAreaInformation"
+    move-object/from16 v45, v6
 
-    const/16 v10, 0x1c
+    const/4 v6, 0x7
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v10, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v47, v0
+    const-string v15, "GPSAreaInformation"
+
+    move-object/from16 v46, v7
+
+    const/16 v7, 0x1c
+
+    invoke-direct {v10, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "GPSDateStamp"
 
-    const/16 v10, 0x1d
+    const/16 v15, 0x1d
 
-    const/4 v11, 0x2
+    move-object/from16 v47, v10
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v10, 0x2
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v7, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v48, v0
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "GPSDifferential"
+    const-string v15, "GPSDifferential"
 
     const/16 v10, 0x1e
 
-    const/4 v13, 0x3
+    move-object/from16 v48, v6
 
-    invoke-direct {v0, v7, v10, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v6, 0x3
 
-    filled-new-array/range {v18 .. v48}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v7, v15, v10, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-result-object v61
+    move-object/from16 v49, v7
 
-    sput-object v61, Landroidx/exifinterface/media/ExifInterface;->IFD_GPS_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v22, v11
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    filled-new-array/range {v19 .. v49}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    move-result-object v66
+
+    sput-object v66, Landroidx/exifinterface/media/ExifInterface;->IFD_GPS_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "InteroperabilityIndex"
 
     const/4 v10, 0x1
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    filled-new-array {v0}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-result-object v62
-
-    sput-object v62, Landroidx/exifinterface/media/ExifInterface;->IFD_INTEROPERABILITY_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v18, v0
-
-    const/4 v7, 0x4
-
-    const/16 v10, 0xfe
-
-    invoke-direct {v0, v12, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v19, v0
-
-    const-string v10, "SubfileType"
-
-    const/16 v11, 0xff
-
-    invoke-direct {v0, v10, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v20, v0
-
-    const-string v10, "ThumbnailImageWidth"
-
-    const/4 v11, 0x3
-
-    const/16 v12, 0x100
-
-    invoke-direct {v0, v10, v12, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v21, v0
-
-    const-string v10, "ThumbnailImageLength"
-
-    const/16 v12, 0x101
-
-    invoke-direct {v0, v10, v12, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v22, v0
-
-    const-string v7, "BitsPerSample"
-
-    const/16 v10, 0x102
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v23, v0
-
-    const-string v7, "Compression"
-
-    const/16 v10, 0x103
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v24, v0
-
-    const-string v7, "PhotometricInterpretation"
-
-    const/16 v10, 0x106
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v25, v0
-
-    const-string v7, "ImageDescription"
-
-    const/16 v10, 0x10e
-
     const/4 v11, 0x2
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    filled-new-array {v6}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v26, v0
+    move-result-object v67
 
-    const-string v7, "Make"
+    sput-object v67, Landroidx/exifinterface/media/ExifInterface;->IFD_INTEROPERABILITY_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x10f
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v27, v0
-
-    const-string v7, "Model"
-
-    const/16 v10, 0x110
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v28, v0
-
-    const/4 v7, 0x3
+    const/16 v7, 0xfe
 
     const/4 v10, 0x4
 
-    const/16 v11, 0x111
+    invoke-direct {v6, v12, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v6, v11, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v11, "SubfileType"
 
-    move-object/from16 v29, v0
+    const/16 v12, 0xff
 
-    const-string v10, "Orientation"
+    invoke-direct {v7, v11, v12, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const/16 v11, 0x112
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-direct {v0, v10, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const-string v12, "ThumbnailImageWidth"
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v19, v6
 
-    move-object/from16 v30, v0
+    const/16 v6, 0x100
 
-    const-string v10, "SamplesPerPixel"
+    const/4 v15, 0x3
 
-    const/16 v11, 0x115
+    invoke-direct {v11, v12, v6, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
 
-    invoke-direct {v0, v10, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const-string v12, "ThumbnailImageLength"
 
-    move-object/from16 v31, v0
+    move-object/from16 v20, v7
 
-    const-string v10, "RowsPerStrip"
+    const/16 v7, 0x101
 
-    const/16 v11, 0x116
+    invoke-direct {v6, v12, v7, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
 
-    const/4 v12, 0x4
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-direct {v0, v10, v11, v7, v12}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    const-string v10, "BitsPerSample"
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v12, 0x102
 
-    move-object/from16 v32, v0
+    invoke-direct {v7, v10, v12, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v10, "StripByteCounts"
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v11, 0x117
+    const-string v12, "Compression"
 
-    invoke-direct {v0, v10, v11, v7, v12}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+    move-object/from16 v22, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/16 v6, 0x103
 
-    move-object/from16 v33, v0
+    invoke-direct {v10, v12, v6, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "XResolution"
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x11a
+    const-string v12, "PhotometricInterpretation"
 
-    const/4 v11, 0x5
+    move-object/from16 v23, v7
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v7, 0x106
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v12, v7, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v34, v0
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "YResolution"
+    const-string v12, "ImageDescription"
 
-    const/16 v10, 0x11b
+    const/16 v15, 0x10e
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    move-object/from16 v25, v6
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v6, 0x2
 
-    move-object/from16 v35, v0
+    invoke-direct {v7, v12, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    const-string v7, "PlanarConfiguration"
+    new-instance v12, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v10, 0x11c
+    const-string v15, "Make"
 
-    const/4 v11, 0x3
+    move-object/from16 v26, v7
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v7, 0x10f
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v12, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v36, v0
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "ResolutionUnit"
+    const-string v15, "Model"
 
-    const/16 v10, 0x128
+    move-object/from16 v24, v10
 
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v10, 0x110
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v7, v15, v10, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v37, v0
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v7, "TransferFunction"
-
-    const/16 v10, 0x12d
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v38, v0
-
-    const-string v7, "Software"
-
-    const/16 v10, 0x131
-
-    const/4 v11, 0x2
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v39, v0
-
-    const-string v7, "DateTime"
-
-    const/16 v10, 0x132
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v40, v0
-
-    const-string v7, "Artist"
-
-    const/16 v10, 0x13b
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v41, v0
-
-    const-string v7, "WhitePoint"
-
-    const/16 v10, 0x13e
-
-    const/4 v11, 0x5
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v42, v0
-
-    const-string v7, "PrimaryChromaticities"
-
-    const/16 v10, 0x13f
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v43, v0
-
-    const/4 v7, 0x4
-
-    const/16 v10, 0x14a
-
-    invoke-direct {v0, v9, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v44, v0
-
-    const/16 v10, 0x201
-
-    invoke-direct {v0, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v45, v0
-
-    const/16 v10, 0x202
-
-    invoke-direct {v0, v2, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v46, v0
-
-    const-string v7, "YCbCrCoefficients"
-
-    const/16 v10, 0x211
-
-    const/4 v11, 0x5
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v47, v0
-
-    const-string v7, "YCbCrSubSampling"
-
-    const/16 v10, 0x212
-
-    const/4 v11, 0x3
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v48, v0
-
-    const-string v7, "YCbCrPositioning"
-
-    const/16 v10, 0x213
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v49, v0
-
-    const-string v7, "ReferenceBlackWhite"
-
-    const/16 v10, 0x214
-
-    const/4 v11, 0x5
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v50, v0
-
-    const-string v7, "Copyright"
-
-    const v10, 0x8298
-
-    const/4 v11, 0x2
-
-    invoke-direct {v0, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v51, v0
-
-    const/4 v7, 0x4
-
-    const v10, 0x8769
-
-    invoke-direct {v0, v4, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v52, v0
-
-    const v10, 0x8825
-
-    invoke-direct {v0, v3, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v53, v0
-
-    const-string v10, "DNGVersion"
-
-    const v11, 0xc612
-
-    const/4 v12, 0x1
-
-    invoke-direct {v0, v10, v11, v12}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-object/from16 v54, v0
-
-    const-string v10, "DefaultCropSize"
-
-    const v11, 0xc620
-
-    const/4 v12, 0x3
-
-    invoke-direct {v0, v10, v11, v12, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
-
-    filled-new-array/range {v18 .. v54}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    move-result-object v63
-
-    sput-object v63, Landroidx/exifinterface/media/ExifInterface;->IFD_THUMBNAIL_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v28, v7
 
     const/16 v7, 0x111
 
-    invoke-direct {v0, v6, v7, v12}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v10, 0x3
 
-    sput-object v0, Landroidx/exifinterface/media/ExifInterface;->TAG_RAF_IMAGE_SIZE:Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    const/4 v15, 0x4
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v6, v3, v7, v10, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "Orientation"
+
+    move-object/from16 v29, v6
+
+    const/16 v6, 0x112
+
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "SamplesPerPixel"
+
+    move-object/from16 v30, v7
+
+    const/16 v7, 0x115
+
+    invoke-direct {v6, v15, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "RowsPerStrip"
+
+    move-object/from16 v31, v6
+
+    const/16 v6, 0x116
+
+    move-object/from16 v21, v11
+
+    const/4 v11, 0x4
+
+    invoke-direct {v7, v15, v6, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "StripByteCounts"
+
+    move-object/from16 v32, v7
+
+    const/16 v7, 0x117
+
+    invoke-direct {v6, v15, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "XResolution"
+
+    const/16 v11, 0x11a
+
+    const/4 v15, 0x5
+
+    invoke-direct {v7, v10, v11, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "YResolution"
+
+    move-object/from16 v33, v6
+
+    const/16 v6, 0x11b
+
+    invoke-direct {v10, v11, v6, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v11, "PlanarConfiguration"
+
+    const/16 v15, 0x11c
+
+    move-object/from16 v34, v7
+
+    const/4 v7, 0x3
+
+    invoke-direct {v6, v11, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "ResolutionUnit"
+
+    move-object/from16 v36, v6
+
+    const/16 v6, 0x128
+
+    invoke-direct {v11, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "TransferFunction"
+
+    move-object/from16 v35, v10
+
+    const/16 v10, 0x12d
+
+    invoke-direct {v6, v15, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "Software"
+
+    const/16 v15, 0x131
+
+    move-object/from16 v38, v6
+
+    const/4 v6, 0x2
+
+    invoke-direct {v7, v10, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "DateTime"
+
+    move-object/from16 v39, v7
+
+    const/16 v7, 0x132
+
+    invoke-direct {v10, v15, v7, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "Artist"
+
+    move-object/from16 v40, v10
+
+    const/16 v10, 0x13b
+
+    invoke-direct {v7, v15, v10, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "WhitePoint"
+
+    const/16 v15, 0x13e
+
+    move-object/from16 v41, v7
+
+    const/4 v7, 0x5
+
+    invoke-direct {v6, v10, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "PrimaryChromaticities"
+
+    move-object/from16 v42, v6
+
+    const/16 v6, 0x13f
+
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const/16 v7, 0x14a
+
+    const/4 v15, 0x4
+
+    invoke-direct {v6, v2, v7, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    move-object/from16 v44, v6
+
+    const/16 v6, 0x201
+
+    invoke-direct {v7, v0, v6, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    move-object/from16 v45, v7
+
+    const/16 v7, 0x202
+
+    invoke-direct {v6, v9, v7, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "YCbCrCoefficients"
+
+    move-object/from16 v46, v6
+
+    const/16 v6, 0x211
+
+    move-object/from16 v43, v10
+
+    const/4 v10, 0x5
+
+    invoke-direct {v7, v15, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "YCbCrSubSampling"
+
+    const/16 v15, 0x212
+
+    move-object/from16 v47, v7
+
+    const/4 v7, 0x3
+
+    invoke-direct {v6, v10, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "YCbCrPositioning"
+
+    move-object/from16 v48, v6
+
+    const/16 v6, 0x213
+
+    invoke-direct {v10, v15, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v7, "ReferenceBlackWhite"
+
+    const/16 v15, 0x214
+
+    move-object/from16 v49, v10
+
+    const/4 v10, 0x5
+
+    invoke-direct {v6, v7, v15, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "Copyright"
+
+    const v15, 0x8298
+
+    move-object/from16 v50, v6
+
+    const/4 v6, 0x2
+
+    invoke-direct {v7, v10, v15, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const v10, 0x8769
+
+    const/4 v15, 0x4
+
+    invoke-direct {v6, v13, v10, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    move-object/from16 v52, v6
+
+    const v6, 0x8825
+
+    invoke-direct {v10, v4, v6, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v15, "DNGVersion"
+
+    move-object/from16 v51, v7
+
+    const v7, 0xc612
+
+    move-object/from16 v53, v10
+
+    const/4 v10, 0x1
+
+    invoke-direct {v6, v15, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const-string v10, "DefaultCropSize"
+
+    const v15, 0xc620
+
+    move-object/from16 v54, v6
+
+    move-object/from16 v37, v11
+
+    const/4 v6, 0x3
+
+    const/4 v11, 0x4
+
+    invoke-direct {v7, v10, v15, v6, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;III)V
+
+    move-object/from16 v55, v7
+
+    move-object/from16 v27, v12
+
+    filled-new-array/range {v19 .. v55}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    move-result-object v68
+
+    sput-object v68, Landroidx/exifinterface/media/ExifInterface;->IFD_THUMBNAIL_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    const/16 v10, 0x111
+
+    invoke-direct {v7, v3, v10, v6}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    sput-object v7, Landroidx/exifinterface/media/ExifInterface;->TAG_RAF_IMAGE_SIZE:Landroidx/exifinterface/media/ExifInterface$ExifTag;
+
+    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v6, "ThumbnailImage"
 
@@ -2964,7 +3030,7 @@
 
     const/16 v10, 0x100
 
-    invoke-direct {v0, v6, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v6, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
@@ -2972,173 +3038,173 @@
 
     const/16 v10, 0x2020
 
-    const/4 v11, 0x4
+    const/4 v15, 0x4
 
-    invoke-direct {v6, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v7, v10, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v10, "ImageProcessingIFDPointer"
 
-    const/16 v12, 0x2040
+    const/16 v11, 0x2040
 
-    invoke-direct {v7, v10, v12, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v10, v11, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    filled-new-array {v0, v6, v7}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    filled-new-array {v3, v6, v7}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-result-object v65
+    move-result-object v70
 
-    sput-object v65, Landroidx/exifinterface/media/ExifInterface;->ORF_MAKER_NOTE_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v70, Landroidx/exifinterface/media/ExifInterface;->ORF_MAKER_NOTE_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v6, "PreviewImageStart"
 
     const/16 v7, 0x101
 
-    invoke-direct {v0, v6, v7, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v6, v7, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v7, "PreviewImageLength"
 
-    const/16 v10, 0x102
+    const/16 v12, 0x102
 
-    invoke-direct {v6, v7, v10, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v7, v12, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    filled-new-array {v0, v6}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    filled-new-array {v3, v6}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-result-object v66
+    move-result-object v71
 
-    sput-object v66, Landroidx/exifinterface/media/ExifInterface;->ORF_CAMERA_SETTINGS_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v71, Landroidx/exifinterface/media/ExifInterface;->ORF_CAMERA_SETTINGS_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v6, "AspectFrame"
 
     const/16 v7, 0x1113
 
-    const/4 v10, 0x3
+    const/4 v11, 0x3
 
-    invoke-direct {v0, v6, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v6, v7, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    filled-new-array {v0}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    filled-new-array {v3}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-result-object v67
+    move-result-object v72
 
-    sput-object v67, Landroidx/exifinterface/media/ExifInterface;->ORF_IMAGE_PROCESSING_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v72, Landroidx/exifinterface/media/ExifInterface;->ORF_IMAGE_PROCESSING_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v6, "ColorSpace"
 
     const/16 v7, 0x37
 
-    invoke-direct {v0, v6, v7, v10}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v6, v7, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    filled-new-array {v0}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    filled-new-array {v3}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-result-object v68
+    move-result-object v73
 
-    sput-object v68, Landroidx/exifinterface/media/ExifInterface;->PEF_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v73, Landroidx/exifinterface/media/ExifInterface;->PEF_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v59, v64
+    move-object/from16 v69, v64
 
-    filled-new-array/range {v59 .. v68}, [[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    filled-new-array/range {v64 .. v73}, [[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-result-object v0
+    move-result-object v3
 
-    sput-object v0, Landroidx/exifinterface/media/ExifInterface;->EXIF_TAGS:[[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v3, Landroidx/exifinterface/media/ExifInterface;->EXIF_TAGS:[[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/4 v7, 0x4
+    const/16 v7, 0x14a
 
-    const/16 v10, 0x14a
+    const/4 v15, 0x4
 
-    invoke-direct {v6, v9, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v2, v7, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v9, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const v10, 0x8769
 
-    invoke-direct {v9, v4, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v13, v10, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const v10, 0x8825
 
-    invoke-direct {v4, v3, v10, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v4, v10, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    new-instance v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const-string v10, "InteroperabilityIFDPointer"
 
     const v11, 0xa005
 
-    invoke-direct {v3, v10, v11, v7}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
-
-    new-instance v7, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    const-string v10, "CameraSettingsIFDPointer"
-
-    const/16 v11, 0x2020
-
-    const/4 v12, 0x1
-
-    invoke-direct {v7, v10, v11, v12}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v10, v11, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
     new-instance v10, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const-string v11, "ImageProcessingIFDPointer"
+    const-string v11, "CameraSettingsIFDPointer"
 
-    const/16 v13, 0x2040
+    const/16 v12, 0x2020
 
-    invoke-direct {v10, v11, v13, v12}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v13, 0x1
 
-    move-object/from16 v18, v6
+    invoke-direct {v10, v11, v12, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    move-object/from16 v19, v9
+    new-instance v11, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    move-object/from16 v20, v4
+    const-string v12, "ImageProcessingIFDPointer"
 
-    move-object/from16 v21, v3
+    const/16 v15, 0x2040
 
-    move-object/from16 v22, v7
+    invoke-direct {v11, v12, v15, v13}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+
+    move-object/from16 v20, v2
+
+    move-object/from16 v22, v4
+
+    move-object/from16 v19, v6
+
+    move-object/from16 v21, v7
 
     move-object/from16 v23, v10
 
-    filled-new-array/range {v18 .. v23}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-object/from16 v24, v11
 
-    move-result-object v3
+    filled-new-array/range {v19 .. v24}, [Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    sput-object v3, Landroidx/exifinterface/media/ExifInterface;->EXIF_POINTER_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    move-result-object v2
 
-    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v2, Landroidx/exifinterface/media/ExifInterface;->EXIF_POINTER_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/4 v4, 0x4
+    new-instance v2, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     const/16 v6, 0x201
 
-    invoke-direct {v3, v15, v6, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/4 v15, 0x4
 
-    sput-object v3, Landroidx/exifinterface/media/ExifInterface;->JPEG_INTERCHANGE_FORMAT_TAG:Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v2, v0, v6, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    new-instance v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    sput-object v2, Landroidx/exifinterface/media/ExifInterface;->JPEG_INTERCHANGE_FORMAT_TAG:Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/16 v6, 0x202
+    new-instance v0, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-direct {v3, v2, v6, v4}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
+    const/16 v7, 0x202
 
-    sput-object v3, Landroidx/exifinterface/media/ExifInterface;->JPEG_INTERCHANGE_FORMAT_LENGTH_TAG:Landroidx/exifinterface/media/ExifInterface$ExifTag;
+    invoke-direct {v0, v9, v7, v15}, Landroidx/exifinterface/media/ExifInterface$ExifTag;-><init>(Ljava/lang/String;II)V
 
-    array-length v2, v0
+    sput-object v0, Landroidx/exifinterface/media/ExifInterface;->JPEG_INTERCHANGE_FORMAT_LENGTH_TAG:Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    new-array v2, v2, [Ljava/util/HashMap;
+    array-length v0, v3
 
-    sput-object v2, Landroidx/exifinterface/media/ExifInterface;->sExifTagMapsForReading:[Ljava/util/HashMap;
+    new-array v0, v0, [Ljava/util/HashMap;
 
-    array-length v0, v0
+    sput-object v0, Landroidx/exifinterface/media/ExifInterface;->sExifTagMapsForReading:[Ljava/util/HashMap;
+
+    array-length v0, v3
 
     new-array v0, v0, [Ljava/util/HashMap;
 
@@ -3262,29 +3328,29 @@
 
     invoke-virtual {v6, v7, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v4, 0x1
+    const/16 v17, 0x1
 
-    add-int/2addr v3, v4
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_1
 
     :cond_0
-    const/4 v4, 0x1
+    const/16 v17, 0x1
 
-    add-int/2addr v11, v4
+    add-int/lit8 v11, v11, 0x1
 
     goto :goto_0
 
     :cond_1
-    const/4 v4, 0x1
+    const/16 v17, 0x1
 
     sget-object v0, Landroidx/exifinterface/media/ExifInterface;->sExifPointerTagMap:Ljava/util/HashMap;
 
     sget-object v2, Landroidx/exifinterface/media/ExifInterface;->EXIF_POINTER_TAGS:[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/4 v3, 0x0
+    const/16 v16, 0x0
 
-    aget-object v3, v2, v3
+    aget-object v3, v2, v16
 
     iget v3, v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
 
@@ -3294,7 +3360,7 @@
 
     invoke-virtual {v0, v3, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    aget-object v3, v2, v4
+    aget-object v3, v2, v17
 
     iget v3, v3, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
 
@@ -3304,9 +3370,9 @@
 
     invoke-virtual {v0, v3, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v1, 0x2
+    const/16 v61, 0x2
 
-    aget-object v1, v2, v1
+    aget-object v1, v2, v61
 
     iget v1, v1, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
 
@@ -3316,9 +3382,9 @@
 
     invoke-virtual {v0, v1, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v1, 0x3
+    const/16 v62, 0x3
 
-    aget-object v1, v2, v1
+    aget-object v1, v2, v62
 
     iget v1, v1, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
 
@@ -3328,9 +3394,9 @@
 
     invoke-virtual {v0, v1, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v1, 0x4
+    const/16 v60, 0x4
 
-    aget-object v1, v2, v1
+    aget-object v1, v2, v60
 
     iget v1, v1, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
 
@@ -3338,13 +3404,13 @@
 
     move-result-object v1
 
-    move-object/from16 v3, v17
+    move-object/from16 v3, v18
 
     invoke-virtual {v0, v1, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v1, 0x5
+    const/16 v59, 0x5
 
-    aget-object v1, v2, v1
+    aget-object v1, v2, v59
 
     iget v1, v1, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
 
@@ -3352,7 +3418,7 @@
 
     move-result-object v1
 
-    move-object/from16 v2, v58
+    move-object/from16 v2, v63
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -3373,8 +3439,6 @@
     sput-object v0, Landroidx/exifinterface/media/ExifInterface;->sGpsTimestampPattern:Ljava/util/regex/Pattern;
 
     return-void
-
-    nop
 
     :array_0
     .array-data 1
@@ -3749,7 +3813,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -3758,7 +3822,6 @@
 
     :catch_1
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -4467,7 +4530,7 @@
 
     and-int/lit16 p2, v0, 0xff
 
-    invoke-static {p2, p1}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -4484,7 +4547,7 @@
 
     and-int/lit16 p2, v0, 0xff
 
-    invoke-static {p2, p1}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -4501,7 +4564,7 @@
 
     and-int/lit16 p2, v0, 0xff
 
-    invoke-static {p2, p1}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -4838,7 +4901,7 @@
 
     invoke-virtual {p0, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_2
+    return-void
 
     :cond_5
     :goto_1
@@ -4863,7 +4926,6 @@
     invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_6
-    :goto_2
     return-void
 .end method
 
@@ -5916,13 +5978,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -6004,12 +6065,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -6199,7 +6259,7 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_4
+    goto :goto_2
 
     :cond_0
     new-instance v1, Ljava/io/BufferedInputStream;
@@ -6257,10 +6317,9 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_2
     invoke-direct {p0}, Landroidx/exifinterface/media/ExifInterface;->addDefaultValuesForCompatibility()V
 
-    goto :goto_3
+    return-void
 
     :catch_0
     :try_start_1
@@ -6268,12 +6327,11 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_2
+    invoke-direct {p0}, Landroidx/exifinterface/media/ExifInterface;->addDefaultValuesForCompatibility()V
 
-    :goto_3
     return-void
 
-    :goto_4
+    :goto_2
     invoke-direct {p0}, Landroidx/exifinterface/media/ExifInterface;->addDefaultValuesForCompatibility()V
 
     throw p1
@@ -6340,7 +6398,7 @@
 
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, p1}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -6377,7 +6435,7 @@
 
     const-string p2, "Couldn\'t jump to first Ifd: "
 
-    invoke-static {p0, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -6394,7 +6452,7 @@
 
     const-string p2, "Invalid first Ifd offset: "
 
-    invoke-static {p0, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -6419,7 +6477,7 @@
 
     const-string v2, "]: "
 
-    invoke-static {v0, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -6562,7 +6620,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -6598,7 +6656,7 @@
 .end method
 
 .method private readImageFileDirectory(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;I)V
-    .locals 22
+    .locals 26
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -6629,10 +6687,10 @@
 
     if-le v3, v4, :cond_0
 
-    return-void
+    goto/16 :goto_e
 
     :cond_0
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readShort()S
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readShort()S
 
     move-result v3
 
@@ -6648,7 +6706,7 @@
 
     if-gtz v3, :cond_1
 
-    goto/16 :goto_d
+    goto/16 :goto_e
 
     :cond_1
     const/4 v5, 0x0
@@ -6658,19 +6716,19 @@
 
     if-ge v5, v3, :cond_1d
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedShort()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedShort()I
 
     move-result v10
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedShort()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedShort()I
 
     move-result v11
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
 
     move-result v12
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->peek()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->peek()I
 
     move-result v13
 
@@ -6684,93 +6742,107 @@
 
     aget-object v4, v17, v2
 
+    const-wide/16 v18, 0x0
+
     invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v8
+    move-result-object v6
 
-    invoke-virtual {v4, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
     check-cast v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    const/4 v8, 0x7
+    const/4 v6, 0x7
 
     if-nez v4, :cond_2
 
-    const-string v15, "Skip the tag entry since tag number is not defined: "
+    const-string v7, "Skip the tag entry since tag number is not defined: "
 
-    invoke-static {v10, v15, v9}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v10, v7, v9}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_4
+    move-wide/from16 v20, v15
+
+    :goto_1
+    const/16 v16, 0x4
+
+    goto :goto_6
 
     :cond_2
     if-lez v11, :cond_8
 
-    sget-object v15, Landroidx/exifinterface/media/ExifInterface;->IFD_FORMAT_BYTES_PER_FORMAT:[I
+    sget-object v7, Landroidx/exifinterface/media/ExifInterface;->IFD_FORMAT_BYTES_PER_FORMAT:[I
 
-    array-length v6, v15
+    move-wide/from16 v20, v15
 
-    if-lt v11, v6, :cond_3
+    array-length v15, v7
 
-    goto :goto_3
+    if-lt v11, v15, :cond_3
+
+    :goto_2
+    const/16 v16, 0x4
+
+    goto :goto_5
 
     :cond_3
     invoke-virtual {v4, v11}, Landroidx/exifinterface/media/ExifInterface$ExifTag;->isFormatCompatible(I)Z
 
-    move-result v6
+    move-result v15
 
-    if-nez v6, :cond_4
+    if-nez v15, :cond_4
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v7, Ljava/lang/StringBuilder;
 
-    const-string v7, "Skip the tag entry since data format ("
+    const-string v15, "Skip the tag entry since data format ("
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v7, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v7, Landroidx/exifinterface/media/ExifInterface;->IFD_FORMAT_NAMES:[Ljava/lang/String;
+    sget-object v15, Landroidx/exifinterface/media/ExifInterface;->IFD_FORMAT_NAMES:[Ljava/lang/String;
 
-    aget-object v7, v7, v11
+    aget-object v15, v15, v11
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, ") is unexpected for tag: "
+    const-string v15, ") is unexpected for tag: "
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v7, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
+    iget-object v15, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v7
 
-    invoke-static {v9, v6}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v9, v7}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_4
+    goto :goto_1
 
     :cond_4
-    if-ne v11, v8, :cond_5
+    if-ne v11, v6, :cond_5
 
     iget v11, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->primaryFormat:I
 
     :cond_5
+    move-object/from16 v16, v7
+
     int-to-long v6, v12
 
-    aget v15, v15, v11
+    aget v15, v16, v11
 
-    move-object/from16 v16, v9
+    move-object/from16 v22, v9
+
+    const/16 v16, 0x4
 
     int-to-long v8, v15
 
     mul-long/2addr v6, v8
 
-    const-wide/16 v8, 0x0
+    cmp-long v8, v6, v18
 
-    cmp-long v15, v6, v8
-
-    if-ltz v15, :cond_7
+    if-ltz v8, :cond_7
 
     const-wide/32 v8, 0x7fffffff
 
@@ -6778,68 +6850,70 @@
 
     if-lez v8, :cond_6
 
-    goto :goto_1
+    goto :goto_3
 
     :cond_6
     const/4 v8, 0x1
 
-    move-object/from16 v9, v16
+    move-object/from16 v9, v22
 
-    goto :goto_5
+    goto :goto_7
 
     :cond_7
-    :goto_1
+    :goto_3
     const-string v8, "Skip the tag entry since the number of components is invalid: "
 
-    move-object/from16 v9, v16
+    move-object/from16 v9, v22
 
-    invoke-static {v12, v8, v9}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
-
-    :goto_2
-    const/4 v8, 0x0
-
-    goto :goto_5
-
-    :cond_8
-    :goto_3
-    const-string v6, "Skip the tag entry since data format is invalid: "
-
-    invoke-static {v11, v6, v9}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v12, v8, v9}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     :goto_4
-    const-wide/16 v6, 0x0
+    const/4 v8, 0x0
+
+    goto :goto_7
+
+    :cond_8
+    move-wide/from16 v20, v15
 
     goto :goto_2
 
     :goto_5
+    const-string v6, "Skip the tag entry since data format is invalid: "
+
+    invoke-static {v11, v6, v9}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
+
+    :goto_6
+    move-wide/from16 v6, v18
+
+    goto :goto_4
+
+    :goto_7
     if-nez v8, :cond_9
 
     invoke-virtual {v1, v13, v14}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->seek(J)V
 
-    move/from16 v16, v3
+    move/from16 v20, v3
 
-    move/from16 v18, v5
+    move/from16 v21, v5
 
-    goto/16 :goto_c
+    goto/16 :goto_d
 
     :cond_9
-    const-wide/16 v15, 0x4
-
-    cmp-long v8, v6, v15
+    cmp-long v8, v6, v20
 
     const-string v15, "Compression"
 
     if-lez v8, :cond_f
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
 
     move-result v8
 
-    move/from16 v16, v3
+    move/from16 v20, v3
 
     iget v3, v0, Landroidx/exifinterface/media/ExifInterface;->mMimeType:I
 
-    move/from16 v18, v5
+    move/from16 v21, v5
 
     const/4 v5, 0x7
 
@@ -6858,11 +6932,9 @@
     iput v8, v0, Landroidx/exifinterface/media/ExifInterface;->mOrfMakerNoteOffset:I
 
     :cond_a
-    move/from16 v20, v11
+    move-wide/from16 v22, v6
 
-    move/from16 v19, v12
-
-    goto :goto_6
+    goto :goto_8
 
     :cond_b
     const/4 v3, 0x6
@@ -6893,58 +6965,52 @@
 
     iget v5, v0, Landroidx/exifinterface/media/ExifInterface;->mOrfThumbnailOffset:I
 
-    move/from16 v20, v11
+    move-wide/from16 v22, v6
 
-    move/from16 v19, v12
+    int-to-long v5, v5
 
-    int-to-long v11, v5
+    iget-object v7, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    iget-object v5, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
-
-    invoke-static {v11, v12, v5}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    invoke-static {v5, v6, v7}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
     move-result-object v5
 
-    iget v11, v0, Landroidx/exifinterface/media/ExifInterface;->mOrfThumbnailLength:I
+    iget v6, v0, Landroidx/exifinterface/media/ExifInterface;->mOrfThumbnailLength:I
 
-    int-to-long v11, v11
+    int-to-long v6, v6
 
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    invoke-static {v11, v12, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    invoke-static {v6, v7, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
     move-result-object v2
 
-    iget-object v11, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
+    iget-object v6, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
-    const/4 v12, 0x4
+    aget-object v6, v6, v16
 
-    aget-object v11, v11, v12
-
-    invoke-virtual {v11, v15, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v6, v15, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
-    aget-object v3, v3, v12
+    aget-object v3, v3, v16
 
-    const-string v11, "JPEGInterchangeFormat"
+    const-string v6, "JPEGInterchangeFormat"
 
-    invoke-virtual {v3, v11, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v6, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
-    aget-object v3, v3, v12
+    aget-object v3, v3, v16
 
     const-string v5, "JPEGInterchangeFormatLength"
 
     invoke-virtual {v3, v5, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_6
+    goto :goto_8
 
     :cond_c
-    move/from16 v20, v11
-
-    move/from16 v19, v12
+    move-wide/from16 v22, v6
 
     const/16 v2, 0xa
 
@@ -6963,46 +7029,42 @@
     iput v8, v0, Landroidx/exifinterface/media/ExifInterface;->mRw2JpgFromRawOffset:I
 
     :cond_d
-    :goto_6
+    :goto_8
     int-to-long v2, v8
 
-    add-long v11, v2, v6
+    add-long v6, v2, v22
 
     iget v5, v1, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->mLength:I
 
-    move-object/from16 v21, v4
+    move-wide/from16 v24, v6
 
-    int-to-long v4, v5
+    int-to-long v5, v5
 
-    cmp-long v4, v11, v4
+    cmp-long v5, v24, v5
 
-    if-gtz v4, :cond_e
+    if-gtz v5, :cond_e
 
     invoke-virtual {v1, v2, v3}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->seek(J)V
 
-    goto :goto_7
+    goto :goto_9
 
     :cond_e
     const-string v2, "Skip the tag entry since data offset is invalid: "
 
-    invoke-static {v8, v2, v9}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v8, v2, v9}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v1, v13, v14}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->seek(J)V
 
-    goto/16 :goto_c
+    goto/16 :goto_d
 
     :cond_f
-    move/from16 v16, v3
+    move/from16 v20, v3
 
-    move-object/from16 v21, v4
+    move/from16 v21, v5
 
-    move/from16 v18, v5
+    move-wide/from16 v22, v6
 
-    move/from16 v20, v11
-
-    move/from16 v19, v12
-
-    :goto_7
+    :goto_9
     sget-object v2, Landroidx/exifinterface/media/ExifInterface;->sExifPointerTagMap:Ljava/util/HashMap;
 
     invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -7017,15 +7079,13 @@
 
     const/16 v3, 0x8
 
-    const/4 v4, 0x3
+    const/4 v5, 0x3
 
     if-eqz v2, :cond_16
 
-    move/from16 v11, v20
+    if-eq v11, v5, :cond_13
 
-    if-eq v11, v4, :cond_13
-
-    const/4 v4, 0x4
+    move/from16 v4, v16
 
     if-eq v11, v4, :cond_12
 
@@ -7041,44 +7101,41 @@
 
     const-wide/16 v3, -0x1
 
-    :goto_8
-    const-wide/16 v5, 0x0
+    goto :goto_b
+
+    :cond_10
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
+
+    move-result v3
+
+    :goto_a
+    int-to-long v3, v3
+
+    goto :goto_b
+
+    :cond_11
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readShort()S
+
+    move-result v3
 
     goto :goto_a
 
-    :cond_10
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
-
-    move-result v3
-
-    :goto_9
-    int-to-long v3, v3
-
-    goto :goto_8
-
-    :cond_11
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readShort()S
-
-    move-result v3
-
-    goto :goto_9
-
     :cond_12
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedInt()J
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedInt()J
 
     move-result-wide v3
 
-    goto :goto_8
+    goto :goto_b
 
     :cond_13
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedShort()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readUnsignedShort()I
 
     move-result v3
 
-    goto :goto_9
+    goto :goto_a
 
-    :goto_a
-    cmp-long v5, v3, v5
+    :goto_b
+    cmp-long v5, v3, v18
 
     if-lez v5, :cond_15
 
@@ -7112,7 +7169,7 @@
 
     invoke-direct {v0, v1, v2}, Landroidx/exifinterface/media/ExifInterface;->readImageFileDirectory(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;I)V
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_14
     new-instance v5, Ljava/lang/StringBuilder;
@@ -7139,7 +7196,7 @@
 
     invoke-static {v9, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_15
     new-instance v2, Ljava/lang/StringBuilder;
@@ -7156,13 +7213,13 @@
 
     invoke-static {v9, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_b
+    :goto_c
     invoke-virtual {v1, v13, v14}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->seek(J)V
 
-    goto :goto_c
+    goto :goto_d
 
     :cond_16
-    move/from16 v11, v20
+    move-wide/from16 v6, v22
 
     long-to-int v2, v6
 
@@ -7170,25 +7227,21 @@
 
     invoke-virtual {v1, v2}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readFully([B)V
 
-    new-instance v5, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    new-instance v6, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
-    move/from16 v6, v19
-
-    invoke-direct {v5, v11, v6, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;-><init>(II[B)V
+    invoke-direct {v6, v11, v12, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;-><init>(II[B)V
 
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
     aget-object v2, v2, p2
 
-    move-object/from16 v6, v21
+    iget-object v7, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
-    iget-object v7, v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
-
-    invoke-virtual {v2, v7, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v7, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     const-string v2, "DNGVersion"
 
-    iget-object v7, v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
+    iget-object v7, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
     invoke-virtual {v2, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -7196,14 +7249,14 @@
 
     if-eqz v2, :cond_17
 
-    iput v4, v0, Landroidx/exifinterface/media/ExifInterface;->mMimeType:I
+    iput v5, v0, Landroidx/exifinterface/media/ExifInterface;->mMimeType:I
 
     :cond_17
     const-string v2, "Make"
 
-    iget-object v4, v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
+    iget-object v5, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
-    invoke-virtual {v2, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
 
@@ -7211,9 +7264,9 @@
 
     const-string v2, "Model"
 
-    iget-object v4, v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
+    iget-object v5, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
-    invoke-virtual {v2, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
 
@@ -7222,20 +7275,20 @@
     :cond_18
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    invoke-virtual {v5, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->getStringValue(Ljava/nio/ByteOrder;)Ljava/lang/String;
+    invoke-virtual {v6, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->getStringValue(Ljava/nio/ByteOrder;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string v4, "PENTAX"
+    const-string v5, "PENTAX"
 
-    invoke-virtual {v2, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v2, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
 
     if-nez v2, :cond_1a
 
     :cond_19
-    iget-object v2, v6, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
+    iget-object v2, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
     invoke-virtual {v15, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -7245,7 +7298,7 @@
 
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    invoke-virtual {v5, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->getIntValue(Ljava/nio/ByteOrder;)I
+    invoke-virtual {v6, v2}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->getIntValue(Ljava/nio/ByteOrder;)I
 
     move-result v2
 
@@ -7257,7 +7310,7 @@
     iput v3, v0, Landroidx/exifinterface/media/ExifInterface;->mMimeType:I
 
     :cond_1b
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->peek()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->peek()I
 
     move-result v2
 
@@ -7270,39 +7323,39 @@
     invoke-virtual {v1, v13, v14}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->seek(J)V
 
     :cond_1c
-    :goto_c
-    add-int/lit8 v5, v18, 0x1
+    :goto_d
+    add-int/lit8 v5, v21, 0x1
 
     int-to-short v5, v5
 
     move/from16 v2, p2
 
-    move/from16 v3, v16
+    move/from16 v3, v20
 
     goto/16 :goto_0
 
     :cond_1d
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->peek()I
+    const-wide/16 v18, 0x0
+
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->peek()I
 
     move-result v2
 
-    const/4 v3, 0x4
+    const/16 v16, 0x4
 
-    add-int/2addr v2, v3
+    add-int/lit8 v2, v2, 0x4
 
     iget v3, v1, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->mLength:I
 
     if-gt v2, v3, :cond_21
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
+    invoke-virtual {v1}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->readInt()I
 
     move-result v2
 
     int-to-long v3, v2
 
-    const-wide/16 v5, 0x0
-
-    cmp-long v5, v3, v5
+    cmp-long v5, v3, v18
 
     if-lez v5, :cond_20
 
@@ -7326,9 +7379,9 @@
 
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
-    const/4 v3, 0x4
+    const/4 v4, 0x4
 
-    aget-object v2, v2, v3
+    aget-object v2, v2, v4
 
     invoke-virtual {v2}, Ljava/util/HashMap;->isEmpty()Z
 
@@ -7336,9 +7389,9 @@
 
     if-eqz v2, :cond_1e
 
-    invoke-direct {v0, v1, v3}, Landroidx/exifinterface/media/ExifInterface;->readImageFileDirectory(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;I)V
+    invoke-direct {v0, v1, v4}, Landroidx/exifinterface/media/ExifInterface;->readImageFileDirectory(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;I)V
 
-    goto :goto_d
+    return-void
 
     :cond_1e
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
@@ -7355,22 +7408,22 @@
 
     invoke-direct {v0, v1, v3}, Landroidx/exifinterface/media/ExifInterface;->readImageFileDirectory(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;I)V
 
-    goto :goto_d
+    return-void
 
     :cond_1f
     const-string v0, "Stop reading file since re-reading an IFD may cause an infinite loop: "
 
-    invoke-static {v2, v0, v9}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0, v9}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_d
+    return-void
 
     :cond_20
     const-string v0, "Stop reading file since a wrong offset may cause an infinite loop: "
 
-    invoke-static {v2, v0, v9}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0, v9}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     :cond_21
-    :goto_d
+    :goto_e
     return-void
 .end method
 
@@ -7731,7 +7784,7 @@
 
     const/4 v2, 0x6
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_3
 
     iget-object v3, p0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
@@ -7756,26 +7809,26 @@
     :cond_0
     invoke-direct {p0, p1, v0}, Landroidx/exifinterface/media/ExifInterface;->handleThumbnailFromJfif(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;Ljava/util/HashMap;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, v0}, Landroidx/exifinterface/media/ExifInterface;->isSupportedDataType(Ljava/util/HashMap;)Z
 
     move-result v1
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_2
 
     invoke-direct {p0, p1, v0}, Landroidx/exifinterface/media/ExifInterface;->handleThumbnailFromStrips(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;Ljava/util/HashMap;)V
 
-    goto :goto_0
-
     :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
     iput v2, p0, Landroidx/exifinterface/media/ExifInterface;->mThumbnailCompression:I
 
     invoke-direct {p0, p1, v0}, Landroidx/exifinterface/media/ExifInterface;->handleThumbnailFromJfif(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;Ljava/util/HashMap;)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -8144,7 +8197,7 @@
 
     invoke-virtual {p0, v5, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_3
+    return-void
 
     :cond_4
     :goto_2
@@ -8167,13 +8220,13 @@
     return-void
 
     :cond_5
-    if-eqz v1, :cond_6
+    if-eqz v1, :cond_7
 
-    if-eqz v2, :cond_6
+    if-eqz v2, :cond_7
 
-    if-eqz v3, :cond_6
+    if-eqz v3, :cond_7
 
-    if-eqz v4, :cond_6
+    if-eqz v4, :cond_7
 
     iget-object p1, p0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
@@ -8199,9 +8252,9 @@
 
     move-result v2
 
-    if-le v0, p1, :cond_7
+    if-le v0, p1, :cond_6
 
-    if-le v1, v2, :cond_7
+    if-le v1, v2, :cond_6
 
     sub-int/2addr v0, p1
 
@@ -8231,13 +8284,12 @@
 
     invoke-virtual {p0, v6, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_3
-
     :cond_6
-    invoke-direct {p0, p1, p2}, Landroidx/exifinterface/media/ExifInterface;->retrieveJpegImageSize(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;I)V
+    return-void
 
     :cond_7
-    :goto_3
+    invoke-direct {p0, p1, p2}, Landroidx/exifinterface/media/ExifInterface;->retrieveJpegImageSize(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;I)V
+
     return-void
 .end method
 
@@ -8362,7 +8414,7 @@
 .end method
 
 .method private writeExifSegment(Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;I)I
-    .locals 16
+    .locals 17
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -8679,11 +8731,9 @@
     goto :goto_3
 
     :cond_a
-    const/16 v4, 0x8
-
-    move v13, v4
-
     move v12, v6
+
+    const/16 v13, 0x8
 
     :goto_5
     sget-object v14, Landroidx/exifinterface/media/ExifInterface;->EXIF_TAGS:[[Landroidx/exifinterface/media/ExifInterface$ExifTag;
@@ -8742,13 +8792,15 @@
 
     int-to-long v14, v13
 
-    iget-object v7, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
+    const/16 v16, 0x8
 
-    invoke-static {v14, v15, v7}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    iget-object v4, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    move-result-object v7
+    invoke-static {v14, v15, v4}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
-    invoke-virtual {v2, v12, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v4
+
+    invoke-virtual {v2, v12, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int v2, p2, v13
 
@@ -8758,8 +8810,13 @@
 
     add-int/2addr v13, v2
 
+    goto :goto_6
+
     :cond_d
-    add-int/2addr v13, v4
+    const/16 v16, 0x8
+
+    :goto_6
+    add-int/lit8 v13, v13, 0x8
 
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
@@ -8781,17 +8838,17 @@
 
     iget-object v4, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
-    aget v7, v3, v5
+    aget v12, v3, v5
 
-    int-to-long v7, v7
+    int-to-long v14, v12
 
     iget-object v12, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    invoke-static {v7, v8, v12}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    invoke-static {v14, v15, v12}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
-    move-result-object v7
+    move-result-object v12
 
-    invoke-virtual {v2, v4, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v4, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_e
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
@@ -8814,17 +8871,17 @@
 
     iget-object v4, v4, Landroidx/exifinterface/media/ExifInterface$ExifTag;->name:Ljava/lang/String;
 
-    aget v7, v3, v9
+    aget v12, v3, v9
 
-    int-to-long v7, v7
+    int-to-long v14, v12
 
     iget-object v12, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    invoke-static {v7, v8, v12}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    invoke-static {v14, v15, v12}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
-    move-result-object v7
+    move-result-object v12
 
-    invoke-virtual {v2, v4, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v4, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_f
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
@@ -8849,11 +8906,11 @@
 
     aget v5, v3, v10
 
-    int-to-long v7, v5
+    int-to-long v14, v5
 
     iget-object v5, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
 
-    invoke-static {v7, v8, v5}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    invoke-static {v14, v15, v5}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->createULong(JLjava/nio/ByteOrder;)Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
     move-result-object v5
 
@@ -8874,12 +8931,12 @@
 
     const/16 v2, 0x4d4d
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_11
     const/16 v2, 0x4949
 
-    :goto_6
+    :goto_7
     invoke-virtual {v1, v2}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeShort(S)V
 
     iget-object v2, v0, Landroidx/exifinterface/media/ExifInterface;->mExifByteOrder:Ljava/nio/ByteOrder;
@@ -8896,12 +8953,12 @@
 
     move v2, v6
 
-    :goto_7
+    :goto_8
     sget-object v4, Landroidx/exifinterface/media/ExifInterface;->EXIF_TAGS:[[Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
     array-length v4, v4
 
-    if-ge v2, v4, :cond_19
+    if-ge v2, v4, :cond_18
 
     iget-object v4, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
@@ -8953,79 +9010,84 @@
 
     move-result-object v4
 
-    :cond_12
-    :goto_8
+    :goto_9
     invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v7
-
-    if-eqz v7, :cond_14
-
-    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Ljava/util/Map$Entry;
-
-    sget-object v8, Landroidx/exifinterface/media/ExifInterface;->sExifTagMapsForWriting:[Ljava/util/HashMap;
-
-    aget-object v8, v8, v2
-
-    invoke-interface {v7}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v10
-
-    invoke-virtual {v8, v10}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v8
-
-    check-cast v8, Landroidx/exifinterface/media/ExifInterface$ExifTag;
-
-    iget v8, v8, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
-
-    invoke-interface {v7}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
-
-    invoke-virtual {v7}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->size()I
 
     move-result v10
 
-    invoke-virtual {v1, v8}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedShort(I)V
+    if-eqz v10, :cond_14
 
-    iget v8, v7, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->format:I
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    invoke-virtual {v1, v8}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedShort(I)V
+    move-result-object v10
 
-    iget v8, v7, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
+    check-cast v10, Ljava/util/Map$Entry;
 
-    invoke-virtual {v1, v8}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeInt(I)V
+    sget-object v12, Landroidx/exifinterface/media/ExifInterface;->sExifTagMapsForWriting:[Ljava/util/HashMap;
 
-    if-le v10, v11, :cond_13
+    aget-object v12, v12, v2
 
-    int-to-long v7, v5
+    invoke-interface {v10}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
-    invoke-virtual {v1, v7, v8}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedInt(J)V
+    move-result-object v14
 
-    add-int/2addr v5, v10
+    invoke-virtual {v12, v14}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_8
+    move-result-object v12
 
-    :cond_13
-    iget-object v7, v7, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->bytes:[B
+    check-cast v12, Landroidx/exifinterface/media/ExifInterface$ExifTag;
 
-    invoke-virtual {v1, v7}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->write([B)V
+    iget v12, v12, Landroidx/exifinterface/media/ExifInterface$ExifTag;->number:I
 
-    if-ge v10, v11, :cond_12
+    invoke-interface {v10}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    :goto_9
-    if-ge v10, v11, :cond_12
+    move-result-object v10
+
+    check-cast v10, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+
+    invoke-virtual {v10}, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->size()I
+
+    move-result v14
+
+    invoke-virtual {v1, v12}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedShort(I)V
+
+    iget v12, v10, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->format:I
+
+    invoke-virtual {v1, v12}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedShort(I)V
+
+    iget v12, v10, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
+
+    invoke-virtual {v1, v12}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeInt(I)V
+
+    if-le v14, v11, :cond_12
+
+    int-to-long v9, v5
+
+    invoke-virtual {v1, v9, v10}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedInt(J)V
+
+    add-int/2addr v5, v14
+
+    goto :goto_b
+
+    :cond_12
+    iget-object v9, v10, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->bytes:[B
+
+    invoke-virtual {v1, v9}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->write([B)V
+
+    if-ge v14, v11, :cond_13
+
+    :goto_a
+    if-ge v14, v11, :cond_13
 
     invoke-virtual {v1, v6}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeByte(I)V
 
-    add-int/lit8 v10, v10, 0x1
+    add-int/lit8 v14, v14, 0x1
+
+    goto :goto_a
+
+    :cond_13
+    :goto_b
+    const/4 v9, 0x2
 
     goto :goto_9
 
@@ -9048,80 +9110,75 @@
 
     invoke-virtual {v1, v4, v5}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedInt(J)V
 
-    const-wide/16 v4, 0x0
-
-    goto :goto_a
+    goto :goto_c
 
     :cond_15
-    const-wide/16 v4, 0x0
+    invoke-virtual {v1, v7, v8}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedInt(J)V
 
-    invoke-virtual {v1, v4, v5}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->writeUnsignedInt(J)V
+    :goto_c
+    iget-object v4, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
-    :goto_a
-    iget-object v7, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
+    aget-object v4, v4, v2
 
-    aget-object v7, v7, v2
+    invoke-virtual {v4}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
 
-    invoke-virtual {v7}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
+    move-result-object v4
 
-    move-result-object v7
+    invoke-interface {v4}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
-    invoke-interface {v7}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v7
+    move-result-object v4
 
     :cond_16
-    :goto_b
-    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
+    :goto_d
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v8
+    move-result v5
 
-    if-eqz v8, :cond_18
+    if-eqz v5, :cond_17
 
-    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v5
 
-    check-cast v8, Ljava/util/Map$Entry;
+    check-cast v5, Ljava/util/Map$Entry;
 
-    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v5}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v5
 
-    check-cast v8, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
+    check-cast v5, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;
 
-    iget-object v8, v8, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->bytes:[B
+    iget-object v5, v5, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->bytes:[B
 
-    array-length v10, v8
+    array-length v9, v5
 
-    if-le v10, v11, :cond_16
+    if-le v9, v11, :cond_16
 
-    array-length v10, v8
+    array-length v9, v5
 
-    invoke-virtual {v1, v8, v6, v10}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->write([BII)V
+    invoke-virtual {v1, v5, v6, v9}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->write([BII)V
 
-    goto :goto_b
+    goto :goto_d
 
     :cond_17
-    const-wide/16 v4, 0x0
-
-    :cond_18
     add-int/lit8 v2, v2, 0x1
 
-    goto/16 :goto_7
+    const/4 v9, 0x2
 
-    :cond_19
+    goto/16 :goto_8
+
+    :cond_18
     iget-boolean v2, v0, Landroidx/exifinterface/media/ExifInterface;->mHasThumbnail:Z
 
-    if-eqz v2, :cond_1a
+    if-eqz v2, :cond_19
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/exifinterface/media/ExifInterface;->getThumbnailBytes()[B
+    invoke-virtual {v0}, Landroidx/exifinterface/media/ExifInterface;->getThumbnailBytes()[B
 
     move-result-object v0
 
     invoke-virtual {v1, v0}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->write([B)V
 
-    :cond_1a
+    :cond_19
     sget-object v0, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
 
     invoke-virtual {v1, v0}, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataOutputStream;->setByteOrder(Ljava/nio/ByteOrder;)V
@@ -9544,7 +9601,7 @@
 
     if-nez p1, :cond_0
 
-    return-wide p2
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -9559,6 +9616,7 @@
     return-wide p0
 
     :catch_0
+    :goto_0
     return-wide p2
 .end method
 
@@ -9575,7 +9633,7 @@
 
     if-nez p1, :cond_0
 
-    return p2
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -9590,6 +9648,7 @@
     return p0
 
     :catch_0
+    :goto_0
     return p2
 .end method
 
@@ -9906,7 +9965,7 @@
     const-string v5, ", lngValue="
 
     .line 13
-    invoke-static {v3, v0, v4, v1, v5}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v0, v4, v1, v5}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -10454,13 +10513,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -10646,7 +10704,7 @@
 
     const-string v3, ".tmp"
 
-    invoke-static {v1, v2, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -10735,7 +10793,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v1}, LA3/E2;->e(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/X2;->c(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -10948,7 +11006,7 @@
 
     :cond_2
     :try_start_0
-    invoke-static/range {p2 .. p2}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
+    invoke-static {v1}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
 
     move-result-wide v9
 
@@ -11010,7 +11068,9 @@
 
     move v15, v5
 
-    goto/16 :goto_10
+    move/from16 p2, v6
+
+    goto/16 :goto_f
 
     :cond_5
     sget-object v8, Landroidx/exifinterface/media/ExifInterface;->sExifTagMapsForWriting:[Ljava/util/HashMap;
@@ -11118,7 +11178,7 @@
 
     const-string v11, ") value didn\'t match with one of expected formats: "
 
-    invoke-static {v10, v2, v11}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v10, v2, v11}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v10
 
@@ -11244,7 +11304,7 @@
     :pswitch_0
     const-string v9, "Data format isn\'t one of expected formats: "
 
-    invoke-static {v8, v9, v4}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v8, v9, v4}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     goto/16 :goto_3
 
@@ -11327,6 +11387,10 @@
 
     aget-object v13, v13, v5
 
+    move v15, v5
+
+    move/from16 p2, v6
+
     invoke-static {v13}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
 
     move-result-wide v5
@@ -11341,16 +11405,20 @@
 
     move-object/from16 v4, p1
 
+    move/from16 v6, p2
+
+    move v5, v15
+
     const/4 v3, 0x2
-
-    const/4 v5, 0x1
-
-    const/4 v6, 0x0
 
     goto :goto_a
 
     :cond_10
     move-object/from16 p1, v4
+
+    move v15, v5
+
+    move/from16 p2, v6
 
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
@@ -11364,13 +11432,14 @@
 
     invoke-virtual {v3, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_b
-    const/4 v15, 0x1
-
-    goto/16 :goto_10
+    goto/16 :goto_f
 
     :pswitch_3
     move-object/from16 p1, v4
+
+    move v15, v5
+
+    move/from16 p2, v6
 
     invoke-virtual {v1, v10, v12}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
@@ -11380,9 +11449,9 @@
 
     new-array v4, v4, [I
 
-    const/4 v5, 0x0
+    move/from16 v5, p2
 
-    :goto_c
+    :goto_b
     array-length v6, v3
 
     if-ge v5, v6, :cond_11
@@ -11397,7 +11466,7 @@
 
     add-int/lit8 v5, v5, 0x1
 
-    goto :goto_c
+    goto :goto_b
 
     :cond_11
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
@@ -11412,10 +11481,14 @@
 
     invoke-virtual {v3, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_b
+    goto/16 :goto_f
 
     :pswitch_4
     move-object/from16 p1, v4
+
+    move v15, v5
+
+    move/from16 p2, v6
 
     invoke-virtual {v1, v10, v12}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
@@ -11425,9 +11498,9 @@
 
     new-array v4, v4, [Landroidx/exifinterface/media/ExifInterface$Rational;
 
-    const/4 v5, 0x0
+    move/from16 v5, p2
 
-    :goto_d
+    :goto_c
     array-length v6, v3
 
     if-ge v5, v6, :cond_12
@@ -11440,39 +11513,31 @@
 
     new-instance v8, Landroidx/exifinterface/media/ExifInterface$Rational;
 
-    const/4 v11, 0x0
-
-    aget-object v10, v6, v11
+    aget-object v10, v6, p2
 
     invoke-static {v10}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
 
-    move-result-wide v13
+    move-result-wide v10
 
-    double-to-long v13, v13
-
-    const/4 v15, 0x1
+    double-to-long v10, v10
 
     aget-object v6, v6, v15
 
     invoke-static {v6}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
 
-    move-result-wide v11
+    move-result-wide v13
 
-    double-to-long v10, v11
+    double-to-long v13, v13
 
-    invoke-direct {v8, v13, v14, v10, v11}, Landroidx/exifinterface/media/ExifInterface$Rational;-><init>(JJ)V
+    invoke-direct {v8, v10, v11, v13, v14}, Landroidx/exifinterface/media/ExifInterface$Rational;-><init>(JJ)V
 
     aput-object v8, v4, v5
 
     add-int/lit8 v5, v5, 0x1
 
-    const/4 v12, -0x1
-
-    goto :goto_d
+    goto :goto_c
 
     :cond_12
-    const/4 v15, 0x1
-
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
     aget-object v3, v3, v7
@@ -11485,16 +11550,16 @@
 
     invoke-virtual {v3, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_10
+    goto/16 :goto_f
 
     :pswitch_5
     move-object/from16 p1, v4
 
     move v15, v5
 
-    move v3, v12
+    move/from16 p2, v6
 
-    invoke-virtual {v1, v10, v3}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+    invoke-virtual {v1, v10, v12}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
     move-result-object v3
 
@@ -11502,9 +11567,9 @@
 
     new-array v4, v4, [J
 
-    const/4 v5, 0x0
+    move/from16 v5, p2
 
-    :goto_e
+    :goto_d
     array-length v6, v3
 
     if-ge v5, v6, :cond_13
@@ -11519,7 +11584,7 @@
 
     add-int/lit8 v5, v5, 0x1
 
-    goto :goto_e
+    goto :goto_d
 
     :cond_13
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
@@ -11534,16 +11599,16 @@
 
     invoke-virtual {v3, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_10
+    goto :goto_f
 
     :pswitch_6
     move-object/from16 p1, v4
 
     move v15, v5
 
-    move v3, v12
+    move/from16 p2, v6
 
-    invoke-virtual {v1, v10, v3}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+    invoke-virtual {v1, v10, v12}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
     move-result-object v3
 
@@ -11551,9 +11616,9 @@
 
     new-array v4, v4, [I
 
-    const/4 v5, 0x0
+    move/from16 v5, p2
 
-    :goto_f
+    :goto_e
     array-length v6, v3
 
     if-ge v5, v6, :cond_14
@@ -11568,7 +11633,7 @@
 
     add-int/lit8 v5, v5, 0x1
 
-    goto :goto_f
+    goto :goto_e
 
     :cond_14
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
@@ -11583,12 +11648,14 @@
 
     invoke-virtual {v3, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_10
+    goto :goto_f
 
     :pswitch_7
     move-object/from16 p1, v4
 
     move v15, v5
+
+    move/from16 p2, v6
 
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
@@ -11600,12 +11667,14 @@
 
     invoke-virtual {v3, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_10
+    goto :goto_f
 
     :pswitch_8
     move-object/from16 p1, v4
 
     move v15, v5
+
+    move/from16 p2, v6
 
     iget-object v3, v0, Landroidx/exifinterface/media/ExifInterface;->mAttributes:[Ljava/util/HashMap;
 
@@ -11617,16 +11686,16 @@
 
     invoke-virtual {v3, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_10
+    :goto_f
     add-int/lit8 v7, v7, 0x1
 
     move-object/from16 v4, p1
 
+    move/from16 v6, p2
+
     move v5, v15
 
     const/4 v3, 0x2
-
-    const/4 v6, 0x0
 
     goto/16 :goto_2
 

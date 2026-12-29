@@ -1,11 +1,7 @@
-.class public abstract Lb7/a;
-.super Ljava/lang/Object;
+.class public final Lb7/a;
+.super Lb7/g;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lb7/a$a;
-    }
-.end annotation
+# static fields
+.field public static final synthetic g:I

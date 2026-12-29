@@ -76,7 +76,7 @@
     .line 6
     aget v2, p3, v0
 
-    invoke-static {v2, v1, p1, v1}, LA/y3;->a(FFFF)F
+    invoke-static {v2, v1, p1, v1}, LA2/l;->c(FFFF)F
 
     move-result v1
 

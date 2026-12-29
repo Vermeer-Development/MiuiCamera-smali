@@ -280,21 +280,21 @@
 
     move-result v11
 
-    add-int/lit8 p2, p2, 0x1
+    add-int/lit8 v12, p2, 0x1
 
     const/4 v7, 0x4
 
     const/4 v8, 0x0
 
-    move v12, p2
-
     invoke-static/range {v7 .. v12}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->access$500(IIJII)I
 
-    move-result v3
+    move-result p2
 
-    invoke-static {v6, v3}, Ljava/lang/Math;->max(II)I
+    invoke-static {v6, p2}, Ljava/lang/Math;->max(II)I
 
     move-result v6
+
+    move p2, v12
 
     goto :goto_0
 
@@ -349,11 +349,11 @@
     goto :goto_1
 
     :cond_1
-    new-instance p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v3, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
-    const/4 p1, 0x4
+    const/4 p0, 0x4
 
-    invoke-static {p1, v2}, Landroidx/emoji2/text/flatbuffer/FlexBuffers;->toTypedVector(II)I
+    invoke-static {p0, v2}, Landroidx/emoji2/text/flatbuffer/FlexBuffers;->toTypedVector(II)I
 
     move-result v5
 
@@ -361,181 +361,100 @@
 
     const/4 v4, -0x1
 
-    move-object v3, p0
-
     invoke-direct/range {v3 .. v8}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object p0
+    return-object v3
 .end method
 
 .method private createVector(IIIZZLandroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 15
+    .locals 14
 
-    move-object v0, p0
+    move-object/from16 v0, p6
 
-    move-object/from16 v1, p6
+    move/from16 v1, p3
 
-    move/from16 v2, p3
+    int-to-long v2, v1
 
-    int-to-long v3, v2
+    invoke-static {v2, v3}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->widthUInBits(J)I
 
-    invoke-static {v3, v4}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->widthUInBits(J)I
+    move-result v4
 
-    move-result v5
+    const/4 v5, 0x0
 
-    const/4 v6, 0x0
+    invoke-static {v5, v4}, Ljava/lang/Math;->max(II)I
 
-    invoke-static {v6, v5}, Ljava/lang/Math;->max(II)I
+    move-result v4
 
-    move-result v5
+    if-eqz v0, :cond_0
 
-    if-eqz v1, :cond_0
+    iget-object v6, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
 
-    iget-object v7, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
+    invoke-interface {v6}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->writePosition()I
 
-    invoke-interface {v7}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->writePosition()I
+    move-result v6
 
-    move-result v7
+    invoke-static {v0, v6, v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->access$200(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;II)I
 
-    invoke-static {v1, v7, v6}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->access$200(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;II)I
+    move-result v6
 
-    move-result v7
+    invoke-static {v4, v6}, Ljava/lang/Math;->max(II)I
 
-    invoke-static {v5, v7}, Ljava/lang/Math;->max(II)I
+    move-result v4
 
-    move-result v5
-
-    const/4 v7, 0x3
+    const/4 v6, 0x3
 
     goto :goto_0
 
     :cond_0
-    const/4 v7, 0x1
+    const/4 v6, 0x1
 
     :goto_0
-    const/4 v8, 0x4
+    const/4 v7, 0x4
 
-    move v12, v5
+    move v11, v4
 
-    move/from16 v5, p2
+    move/from16 v4, p2
 
     :goto_1
-    iget-object v9, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object v8, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {v9}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v8}, Ljava/util/ArrayList;->size()I
 
-    move-result v9
+    move-result v8
 
-    if-ge v5, v9, :cond_3
+    if-ge v4, v8, :cond_3
 
-    iget-object v9, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object v8, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {v9, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v9
-
-    check-cast v9, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-
-    iget-object v10, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
-
-    invoke-interface {v10}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->writePosition()I
-
-    move-result v10
-
-    add-int v11, v5, v7
-
-    invoke-static {v9, v10, v11}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->access$200(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;II)I
-
-    move-result v9
-
-    invoke-static {v12, v9}, Ljava/lang/Math;->max(II)I
-
-    move-result v12
-
-    move/from16 v9, p2
-
-    if-eqz p4, :cond_2
-
-    if-ne v5, v9, :cond_2
-
-    iget-object v8, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
-
-    invoke-virtual {v8, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v8, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v8
 
     check-cast v8, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
-    iget v8, v8, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->type:I
+    iget-object v9, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
 
-    invoke-static {v8}, Landroidx/emoji2/text/flatbuffer/FlexBuffers;->isTypedVectorElementType(I)Z
+    invoke-interface {v9}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->writePosition()I
 
-    move-result v10
+    move-result v9
 
-    if-eqz v10, :cond_1
+    add-int v10, v4, v6
 
-    goto :goto_2
+    invoke-static {v8, v9, v10}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->access$200(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;II)I
 
-    :cond_1
-    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffers$FlexBufferException;
+    move-result v8
 
-    const-string v1, "TypedVector does not support this element type"
+    invoke-static {v11, v8}, Ljava/lang/Math;->max(II)I
 
-    invoke-direct {v0, v1}, Landroidx/emoji2/text/flatbuffer/FlexBuffers$FlexBufferException;-><init>(Ljava/lang/String;)V
+    move-result v11
 
-    throw v0
+    move/from16 v8, p2
 
-    :cond_2
-    :goto_2
-    add-int/lit8 v5, v5, 0x1
+    if-eqz p4, :cond_2
 
-    goto :goto_1
+    if-ne v4, v8, :cond_2
 
-    :cond_3
-    move/from16 v9, p2
-
-    invoke-direct {p0, v12}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->align(I)I
-
-    move-result v5
-
-    if-eqz v1, :cond_4
-
-    iget-wide v10, v1, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->iValue:J
-
-    invoke-direct {p0, v10, v11, v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeOffset(JI)V
-
-    const-wide/16 v10, 0x1
-
-    iget v7, v1, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->minBitWidth:I
-
-    shl-long/2addr v10, v7
-
-    invoke-direct {p0, v10, v11, v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeInt(JI)V
-
-    :cond_4
-    if-nez p5, :cond_5
-
-    invoke-direct {p0, v3, v4, v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeInt(JI)V
-
-    :cond_5
-    iget-object v3, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
-
-    invoke-interface {v3}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->writePosition()I
-
-    move-result v3
-
-    move v4, v9
-
-    :goto_3
-    iget-object v7, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
-
-    invoke-virtual {v7}, Ljava/util/ArrayList;->size()I
-
-    move-result v7
-
-    if-ge v4, v7, :cond_6
-
-    iget-object v7, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object v7, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
     invoke-virtual {v7, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
@@ -543,9 +462,86 @@
 
     check-cast v7, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
-    invoke-direct {p0, v7, v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeAny(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;I)V
+    iget v7, v7, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->type:I
 
+    invoke-static {v7}, Landroidx/emoji2/text/flatbuffer/FlexBuffers;->isTypedVectorElementType(I)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_1
+
+    goto :goto_2
+
+    :cond_1
+    new-instance p0, Landroidx/emoji2/text/flatbuffer/FlexBuffers$FlexBufferException;
+
+    const-string v0, "TypedVector does not support this element type"
+
+    invoke-direct {p0, v0}, Landroidx/emoji2/text/flatbuffer/FlexBuffers$FlexBufferException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_2
+    :goto_2
     add-int/lit8 v4, v4, 0x1
+
+    goto :goto_1
+
+    :cond_3
+    move/from16 v8, p2
+
+    invoke-direct {p0, v11}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->align(I)I
+
+    move-result v4
+
+    if-eqz v0, :cond_4
+
+    iget-wide v9, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->iValue:J
+
+    invoke-direct {p0, v9, v10, v4}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeOffset(JI)V
+
+    const-wide/16 v9, 0x1
+
+    iget v6, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->minBitWidth:I
+
+    shl-long/2addr v9, v6
+
+    invoke-direct {p0, v9, v10, v4}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeInt(JI)V
+
+    :cond_4
+    if-nez p5, :cond_5
+
+    invoke-direct {p0, v2, v3, v4}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeInt(JI)V
+
+    :cond_5
+    iget-object v2, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
+
+    invoke-interface {v2}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->writePosition()I
+
+    move-result v2
+
+    move v3, v8
+
+    :goto_3
+    iget-object v6, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+
+    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
+
+    move-result v6
+
+    if-ge v3, v6, :cond_6
+
+    iget-object v6, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+
+    invoke-virtual {v6, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+
+    invoke-direct {p0, v6, v4}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeAny(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;I)V
+
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_3
 
@@ -553,43 +549,43 @@
     if-nez p4, :cond_7
 
     :goto_4
-    iget-object v4, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object v3, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    if-ge v8, v3, :cond_7
+
+    iget-object v3, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
+
+    iget-object v4, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+
+    invoke-virtual {v4, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+
+    invoke-static {v4, v11}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->access$400(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;I)B
 
     move-result v4
 
-    if-ge v9, v4, :cond_7
+    invoke-interface {v3, v4}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->put(B)V
 
-    iget-object v4, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
-
-    iget-object v5, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
-
-    invoke-virtual {v5, v9}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-
-    invoke-static {v5, v12}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->access$400(Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;I)B
-
-    move-result v5
-
-    invoke-interface {v4, v5}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->put(B)V
-
-    add-int/lit8 v9, v9, 0x1
+    add-int/lit8 v8, v8, 0x1
 
     goto :goto_4
 
     :cond_7
-    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v8, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
-    if-eqz v1, :cond_8
+    if-eqz v0, :cond_8
 
-    const/16 v1, 0x9
+    const/16 p0, 0x9
 
     :goto_5
-    move v11, v1
+    move v10, p0
 
     goto :goto_7
 
@@ -601,30 +597,28 @@
     goto :goto_6
 
     :cond_9
-    move v2, v6
+    move v1, v5
 
     :goto_6
-    invoke-static {v8, v2}, Landroidx/emoji2/text/flatbuffer/FlexBuffers;->toTypedVector(II)I
+    invoke-static {v7, v1}, Landroidx/emoji2/text/flatbuffer/FlexBuffers;->toTypedVector(II)I
 
-    move-result v1
+    move-result p0
 
     goto :goto_5
 
     :cond_a
-    const/16 v1, 0xa
+    const/16 p0, 0xa
 
     goto :goto_5
 
     :goto_7
-    int-to-long v13, v3
+    int-to-long v12, v2
 
-    move-object v9, v0
+    move v9, p1
 
-    move/from16 v10, p1
+    invoke-direct/range {v8 .. v13}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    invoke-direct/range {v9 .. v14}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
-
-    return-object v0
+    return-object v8
 .end method
 
 .method private putKey(Ljava/lang/String;)I
@@ -685,14 +679,14 @@
 
     invoke-virtual {p0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return v0
 
     :cond_1
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_2
     sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
@@ -719,7 +713,6 @@
 
     invoke-virtual {p0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_0
     return v0
 .end method
 
@@ -889,21 +882,20 @@
 
     invoke-direct {p0, v0, v1, p2}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeOffset(JI)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-wide v0, p1, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->dValue:D
 
     invoke-direct {p0, v0, v1, p2}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeDouble(DI)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-wide v0, p1, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->iValue:J
 
     invoke-direct {p0, v0, v1, p2}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->writeInt(JI)V
 
-    :goto_0
     return-void
 .end method
 
@@ -969,7 +961,7 @@
 
     invoke-interface {p0, p1}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->putFloat(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 v0, 0x8
@@ -981,7 +973,6 @@
     invoke-interface {p0, p1, p2}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->putDouble(D)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1004,14 +995,14 @@
 
     if-eq p3, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
 
     invoke-interface {p0, p1, p2}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->putLong(J)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
@@ -1020,7 +1011,7 @@
 
     invoke-interface {p0, p1}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->putInt(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
@@ -1031,7 +1022,7 @@
 
     invoke-interface {p0, p1}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->putShort(S)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->bb:Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;
@@ -1042,7 +1033,6 @@
 
     invoke-interface {p0, p1}, Landroidx/emoji2/text/flatbuffer/ReadWriteBuf;->put(B)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1141,35 +1131,35 @@
 
     invoke-direct/range {v0 .. v6}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->createVector(IIIZZLandroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
-    move-result-object p1
+    move-result-object p0
 
     :goto_0
-    iget-object v0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object p1, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result v0
+    move-result p1
 
-    if-le v0, p2, :cond_0
+    if-le p1, v2, :cond_0
 
-    iget-object v0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object p1, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result v1
+    move-result p2
 
-    add-int/lit8 v1, v1, -0x1
+    add-int/lit8 p2, p2, -0x1
 
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object p1, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-wide p0, p1, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->iValue:J
+    iget-wide p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->iValue:J
 
     long-to-int p0, p0
 
@@ -1203,35 +1193,35 @@
 
     invoke-direct/range {v0 .. v6}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->createVector(IIIZZLandroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
-    move-result-object p1
+    move-result-object p0
 
     :goto_0
-    iget-object p3, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object p1, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {p3}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result p3
+    move-result p1
 
-    if-le p3, p2, :cond_0
+    if-le p1, v2, :cond_0
 
-    iget-object p3, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object p1, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {p3}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result p4
+    move-result p2
 
-    add-int/lit8 p4, p4, -0x1
+    add-int/lit8 p2, p2, -0x1
 
-    invoke-virtual {p3, p4}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
+    iget-object p1, v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder;->stack:Ljava/util/ArrayList;
 
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-wide p0, p1, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->iValue:J
+    iget-wide p0, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;->iValue:J
 
     long-to-int p0, p0
 
@@ -1525,7 +1515,7 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-wide/16 v0, -0x8000
@@ -1551,7 +1541,7 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-wide/32 v0, -0x80000000
@@ -1577,7 +1567,7 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     .line 7
     :cond_2
@@ -1589,7 +1579,6 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 .end method
 

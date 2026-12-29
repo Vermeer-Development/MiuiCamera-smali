@@ -336,7 +336,7 @@
     const/4 v11, 0x1
 
     :cond_6
-    invoke-static/range {p3 .. p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v9
 
@@ -439,6 +439,8 @@
     goto :goto_4
 
     :cond_c
+    move-object/from16 v17, v5
+
     const/4 v6, 0x1
 
     goto/16 :goto_c
@@ -481,21 +483,21 @@
 
     iget-object v7, v6, Landroidx/work/impl/model/WorkSpec$IdAndState;->state:Landroidx/work/WorkInfo$State;
 
-    move-object/from16 v17, v8
+    move-object/from16 v17, v5
 
-    sget-object v8, Landroidx/work/WorkInfo$State;->SUCCEEDED:Landroidx/work/WorkInfo$State;
+    sget-object v5, Landroidx/work/WorkInfo$State;->SUCCEEDED:Landroidx/work/WorkInfo$State;
 
-    if-ne v7, v8, :cond_d
+    if-ne v7, v5, :cond_d
 
-    const/4 v8, 0x1
+    const/4 v5, 0x1
 
     goto :goto_7
 
     :cond_d
-    const/4 v8, 0x0
+    const/4 v5, 0x0
 
     :goto_7
-    and-int/2addr v8, v11
+    and-int/2addr v5, v11
 
     sget-object v11, Landroidx/work/WorkInfo$State;->FAILED:Landroidx/work/WorkInfo$State;
 
@@ -518,65 +520,65 @@
 
     invoke-virtual {v15, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move v11, v8
+    move v11, v5
 
     goto :goto_9
 
     :cond_10
-    move-object/from16 v17, v8
+    move-object/from16 v17, v5
 
     :goto_9
-    move-object/from16 v8, v17
+    move-object/from16 v5, v17
 
     const/4 v7, 0x0
 
     goto :goto_6
 
     :cond_11
-    sget-object v6, Landroidx/work/ExistingWorkPolicy;->APPEND_OR_REPLACE:Landroidx/work/ExistingWorkPolicy;
+    move-object/from16 v17, v5
 
-    if-ne v2, v6, :cond_14
+    sget-object v5, Landroidx/work/ExistingWorkPolicy;->APPEND_OR_REPLACE:Landroidx/work/ExistingWorkPolicy;
+
+    if-ne v2, v5, :cond_14
 
     if-nez v12, :cond_12
 
     if-eqz v13, :cond_14
 
     :cond_12
-    invoke-virtual {v5}, Landroidx/work/impl/WorkDatabase;->workSpecDao()Landroidx/work/impl/model/WorkSpecDao;
+    invoke-virtual/range {v17 .. v17}, Landroidx/work/impl/WorkDatabase;->workSpecDao()Landroidx/work/impl/model/WorkSpecDao;
 
     move-result-object v2
 
     invoke-interface {v2, v1}, Landroidx/work/impl/model/WorkSpecDao;->getWorkSpecIdAndStatesForName(Ljava/lang/String;)Ljava/util/List;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-interface {v6}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result-object v6
+    move-result-object v5
 
     :goto_a
-    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v7
+    move-result v6
 
-    if-eqz v7, :cond_13
+    if-eqz v6, :cond_13
 
-    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v6
 
-    check-cast v7, Landroidx/work/impl/model/WorkSpec$IdAndState;
+    check-cast v6, Landroidx/work/impl/model/WorkSpec$IdAndState;
 
-    iget-object v7, v7, Landroidx/work/impl/model/WorkSpec$IdAndState;->id:Ljava/lang/String;
+    iget-object v6, v6, Landroidx/work/impl/model/WorkSpec$IdAndState;->id:Ljava/lang/String;
 
-    invoke-interface {v2, v7}, Landroidx/work/impl/model/WorkSpecDao;->delete(Ljava/lang/String;)V
+    invoke-interface {v2, v6}, Landroidx/work/impl/model/WorkSpecDao;->delete(Ljava/lang/String;)V
 
     goto :goto_a
 
     :cond_13
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v15
+    sget-object v15, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     const/4 v12, 0x0
 
@@ -608,6 +610,8 @@
     :cond_16
     move-object/from16 v14, p0
 
+    move-object/from16 v17, v5
+
     goto :goto_b
 
     :goto_c
@@ -618,19 +622,19 @@
     :goto_d
     invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v7
+    move-result v5
 
-    if-eqz v7, :cond_1d
+    if-eqz v5, :cond_1d
 
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    move-result-object v5
+
+    check-cast v5, Landroidx/work/WorkRequest;
+
+    invoke-virtual {v5}, Landroidx/work/WorkRequest;->getWorkSpec()Landroidx/work/impl/model/WorkSpec;
+
     move-result-object v7
-
-    check-cast v7, Landroidx/work/WorkRequest;
-
-    invoke-virtual {v7}, Landroidx/work/WorkRequest;->getWorkSpec()Landroidx/work/impl/model/WorkSpec;
-
-    move-result-object v10
 
     if-eqz v8, :cond_19
 
@@ -638,81 +642,79 @@
 
     if-eqz v13, :cond_17
 
-    sget-object v15, Landroidx/work/WorkInfo$State;->FAILED:Landroidx/work/WorkInfo$State;
+    sget-object v10, Landroidx/work/WorkInfo$State;->FAILED:Landroidx/work/WorkInfo$State;
 
-    iput-object v15, v10, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
+    iput-object v10, v7, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
 
     goto :goto_e
 
     :cond_17
     if-eqz v12, :cond_18
 
-    sget-object v15, Landroidx/work/WorkInfo$State;->CANCELLED:Landroidx/work/WorkInfo$State;
+    sget-object v10, Landroidx/work/WorkInfo$State;->CANCELLED:Landroidx/work/WorkInfo$State;
 
-    iput-object v15, v10, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
+    iput-object v10, v7, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
 
     goto :goto_e
 
     :cond_18
-    sget-object v15, Landroidx/work/WorkInfo$State;->BLOCKED:Landroidx/work/WorkInfo$State;
+    sget-object v10, Landroidx/work/WorkInfo$State;->BLOCKED:Landroidx/work/WorkInfo$State;
 
-    iput-object v15, v10, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
+    iput-object v10, v7, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
 
     goto :goto_e
 
     :cond_19
-    iput-wide v3, v10, Landroidx/work/impl/model/WorkSpec;->lastEnqueueTime:J
+    iput-wide v3, v7, Landroidx/work/impl/model/WorkSpec;->lastEnqueueTime:J
 
     :goto_e
-    iget-object v15, v10, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
+    iget-object v10, v7, Landroidx/work/impl/model/WorkSpec;->state:Landroidx/work/WorkInfo$State;
 
-    move-object/from16 p1, v2
+    sget-object v15, Landroidx/work/WorkInfo$State;->ENQUEUED:Landroidx/work/WorkInfo$State;
 
-    sget-object v2, Landroidx/work/WorkInfo$State;->ENQUEUED:Landroidx/work/WorkInfo$State;
-
-    if-ne v15, v2, :cond_1a
+    if-ne v10, v15, :cond_1a
 
     const/4 v6, 0x1
 
     :cond_1a
-    invoke-virtual {v5}, Landroidx/work/impl/WorkDatabase;->workSpecDao()Landroidx/work/impl/model/WorkSpecDao;
-
-    move-result-object v2
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/work/impl/WorkManagerImpl;->getSchedulers()Ljava/util/List;
-
-    move-result-object v15
-
-    invoke-static {v15, v10}, Landroidx/work/impl/utils/EnqueueUtilsKt;->wrapWorkSpecIfNeeded(Ljava/util/List;Landroidx/work/impl/model/WorkSpec;)Landroidx/work/impl/model/WorkSpec;
+    invoke-virtual/range {v17 .. v17}, Landroidx/work/impl/WorkDatabase;->workSpecDao()Landroidx/work/impl/model/WorkSpecDao;
 
     move-result-object v10
 
-    invoke-interface {v2, v10}, Landroidx/work/impl/model/WorkSpecDao;->insertWorkSpec(Landroidx/work/impl/model/WorkSpec;)V
+    invoke-virtual {v14}, Landroidx/work/impl/WorkManagerImpl;->getSchedulers()Ljava/util/List;
+
+    move-result-object v15
+
+    invoke-static {v15, v7}, Landroidx/work/impl/utils/EnqueueUtilsKt;->wrapWorkSpecIfNeeded(Ljava/util/List;Landroidx/work/impl/model/WorkSpec;)Landroidx/work/impl/model/WorkSpec;
+
+    move-result-object v7
+
+    invoke-interface {v10, v7}, Landroidx/work/impl/model/WorkSpecDao;->insertWorkSpec(Landroidx/work/impl/model/WorkSpec;)V
 
     if-eqz v8, :cond_1b
 
-    array-length v2, v0
+    array-length v7, v0
 
     const/4 v10, 0x0
 
     :goto_f
-    if-ge v10, v2, :cond_1b
+    if-ge v10, v7, :cond_1b
 
     aget-object v15, v0, v10
 
-    move-object/from16 v17, v0
+    move-object/from16 p2, v0
 
     new-instance v0, Landroidx/work/impl/model/Dependency;
 
-    move/from16 p2, v2
+    move-object/from16 p1, v2
 
-    invoke-virtual {v7}, Landroidx/work/WorkRequest;->getStringId()Ljava/lang/String;
+    invoke-virtual {v5}, Landroidx/work/WorkRequest;->getStringId()Ljava/lang/String;
 
     move-result-object v2
 
     invoke-direct {v0, v2, v15}, Landroidx/work/impl/model/Dependency;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v5}, Landroidx/work/impl/WorkDatabase;->dependencyDao()Landroidx/work/impl/model/DependencyDao;
+    invoke-virtual/range {v17 .. v17}, Landroidx/work/impl/WorkDatabase;->dependencyDao()Landroidx/work/impl/model/DependencyDao;
 
     move-result-object v2
 
@@ -720,49 +722,51 @@
 
     add-int/lit8 v10, v10, 0x1
 
-    move/from16 v2, p2
+    move-object/from16 v2, p1
 
-    move-object/from16 v0, v17
+    move-object/from16 v0, p2
 
     goto :goto_f
 
     :cond_1b
-    move-object/from16 v17, v0
+    move-object/from16 p2, v0
 
-    invoke-virtual {v5}, Landroidx/work/impl/WorkDatabase;->workTagDao()Landroidx/work/impl/model/WorkTagDao;
+    move-object/from16 p1, v2
+
+    invoke-virtual/range {v17 .. v17}, Landroidx/work/impl/WorkDatabase;->workTagDao()Landroidx/work/impl/model/WorkTagDao;
 
     move-result-object v0
 
-    invoke-virtual {v7}, Landroidx/work/WorkRequest;->getStringId()Ljava/lang/String;
+    invoke-virtual {v5}, Landroidx/work/WorkRequest;->getStringId()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v7}, Landroidx/work/WorkRequest;->getTags()Ljava/util/Set;
+    invoke-virtual {v5}, Landroidx/work/WorkRequest;->getTags()Ljava/util/Set;
 
-    move-result-object v10
+    move-result-object v7
 
-    invoke-interface {v0, v2, v10}, Landroidx/work/impl/model/WorkTagDao;->insertTags(Ljava/lang/String;Ljava/util/Set;)V
+    invoke-interface {v0, v2, v7}, Landroidx/work/impl/model/WorkTagDao;->insertTags(Ljava/lang/String;Ljava/util/Set;)V
 
     if-nez v9, :cond_1c
 
-    invoke-virtual {v5}, Landroidx/work/impl/WorkDatabase;->workNameDao()Landroidx/work/impl/model/WorkNameDao;
+    invoke-virtual/range {v17 .. v17}, Landroidx/work/impl/WorkDatabase;->workNameDao()Landroidx/work/impl/model/WorkNameDao;
 
     move-result-object v0
 
     new-instance v2, Landroidx/work/impl/model/WorkName;
 
-    invoke-virtual {v7}, Landroidx/work/WorkRequest;->getStringId()Ljava/lang/String;
+    invoke-virtual {v5}, Landroidx/work/WorkRequest;->getStringId()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v5
 
-    invoke-direct {v2, v1, v7}, Landroidx/work/impl/model/WorkName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v1, v5}, Landroidx/work/impl/model/WorkName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-interface {v0, v2}, Landroidx/work/impl/model/WorkNameDao;->insert(Landroidx/work/impl/model/WorkName;)V
 
     :cond_1c
     move-object/from16 v2, p1
 
-    move-object/from16 v0, v17
+    move-object/from16 v0, p2
 
     goto/16 :goto_d
 

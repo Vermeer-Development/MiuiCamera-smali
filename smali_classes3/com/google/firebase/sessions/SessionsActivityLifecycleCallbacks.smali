@@ -18,7 +18,7 @@
         "sharedSessionRepository",
         "<init>",
         "(Lcom/google/firebase/sessions/SharedSessionRepository;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "onAppDelete",
         "()V",
         "Landroid/app/Activity;",

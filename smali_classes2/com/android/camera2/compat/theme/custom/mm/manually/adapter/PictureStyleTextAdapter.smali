@@ -86,7 +86,7 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mList:Ljava/util/List;
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -104,7 +104,7 @@
 
     iput-boolean p6, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mShowDisplayString:Z
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p2
 
@@ -185,7 +185,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mMargin:I
 
-    goto :goto_2
+    return-void
 
     :cond_1
     const/4 p2, 0x4
@@ -220,10 +220,10 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mMargin:I
 
-    goto :goto_2
+    return-void
 
     :cond_2
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -257,7 +257,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mMargin:I
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mContext:Landroid/content/Context;
@@ -288,7 +288,6 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mMargin:I
 
-    :goto_2
     return-void
 .end method
 
@@ -376,7 +375,7 @@
     const v2, 0x3f7ae148    # 0.98f
 
     .line 7
-    invoke-static {v2, v1}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v2, v1}, LO/h;->j(F[Landroid/view/View;)V
 
     const v1, 0x7f0b069c
 
@@ -409,7 +408,7 @@
 
     move-result-object v3
 
-    invoke-static {v2, v3}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v2, v3}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 11
     iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;->mSelectIndex:I
@@ -552,7 +551,7 @@
     const/4 p2, 0x0
 
     .line 1
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
@@ -583,7 +582,7 @@
 .method public updateViewPadding(ILandroid/view/View;I)V
     .locals 3
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 

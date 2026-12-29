@@ -1,5 +1,5 @@
 .class public Lcom/xiaomi/milive/data/LiveMasterProcessing;
-.super Lh0/c;
+.super Lj0/c;
 .source "SourceFile"
 
 
@@ -69,7 +69,7 @@
 .method public constructor <init>()V
     .locals 2
 
-    invoke-direct {p0}, Lh0/c;-><init>()V
+    invoke-direct {p0}, Lj0/c;-><init>()V
 
     new-instance v0, Lcom/android/camera/data/observeable/RxData;
 
@@ -124,13 +124,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -170,7 +169,7 @@
 
     if-nez v0, :cond_0
 
-    sget-object v0, Lbd/a;->d:Ljava/lang/String;
+    sget-object v0, Ldd/a;->d:Ljava/lang/String;
 
     invoke-static {v0}, Lcom/xiaomi/milive/data/LiveWorkspaceItem;->createNew(Ljava/lang/String;)Lcom/xiaomi/milive/data/LiveWorkspaceItem;
 
@@ -326,7 +325,7 @@
 
     invoke-virtual {v0, p1}, Lcom/android/camera/data/observeable/RxData;->b(Ljava/io/Serializable;)V
 
-    invoke-virtual {p0}, Lh0/c;->judge()V
+    invoke-virtual {p0}, Lj0/c;->judge()V
 
     return-void
 .end method

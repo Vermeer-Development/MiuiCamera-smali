@@ -53,7 +53,7 @@
 .end method
 
 .method public static create(Lcom/google/common/collect/ImmutableTable;[I[I)Lcom/google/common/collect/ImmutableTable$SerializedForm;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -63,21 +63,21 @@
         }
     .end annotation
 
-    new-instance v6, Lcom/google/common/collect/ImmutableTable$SerializedForm;
+    new-instance v0, Lcom/google/common/collect/ImmutableTable$SerializedForm;
 
     invoke-virtual {p0}, Lcom/google/common/collect/ImmutableTable;->rowKeySet()Lcom/google/common/collect/ImmutableSet;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableCollection;->toArray()[Ljava/lang/Object;
+    invoke-virtual {v1}, Lcom/google/common/collect/ImmutableCollection;->toArray()[Ljava/lang/Object;
 
     move-result-object v1
 
     invoke-virtual {p0}, Lcom/google/common/collect/ImmutableTable;->columnKeySet()Lcom/google/common/collect/ImmutableSet;
 
-    move-result-object v0
+    move-result-object v2
 
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableCollection;->toArray()[Ljava/lang/Object;
+    invoke-virtual {v2}, Lcom/google/common/collect/ImmutableCollection;->toArray()[Ljava/lang/Object;
 
     move-result-object v2
 
@@ -89,15 +89,13 @@
 
     move-result-object v3
 
-    move-object v0, v6
-
     move-object v4, p1
 
     move-object v5, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/common/collect/ImmutableTable$SerializedForm;-><init>([Ljava/lang/Object;[Ljava/lang/Object;[Ljava/lang/Object;[I[I)V
 
-    return-object v6
+    return-object v0
 .end method
 
 

@@ -84,7 +84,7 @@
 
 .field public l:Landroid/os/Handler;
 
-.field public m:LJ0/b;
+.field public m:LA2/v;
 
 
 # direct methods
@@ -98,12 +98,60 @@
 
 
 # virtual methods
-.method public final J9(Landroid/graphics/Bitmap;)V
-    .locals 8
+.method public final Ga()V
+    .locals 2
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->i:Lio/reactivex/disposables/Disposable;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->i:Lio/reactivex/disposables/Disposable;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->dispose()V
+
+    :cond_0
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->m:LA2/v;
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->l:Landroid/os/Handler;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    :cond_1
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->m:LA2/v;
+
+    :cond_2
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_3
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    :cond_3
+    return-void
+.end method
+
+.method public final V9(Landroid/graphics/Bitmap;)V
+    .locals 7
+
+    sget-object v0, Ly9/I;->m:Ly9/I;
+
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -160,7 +208,7 @@
     :cond_2
     sget-object v2, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
 
-    invoke-static {}, LK2/n;->b()Landroid/graphics/Bitmap$CompressFormat;
+    invoke-static {}, LM2/l;->e()Landroid/graphics/Bitmap$CompressFormat;
 
     move-result-object v2
 
@@ -182,7 +230,7 @@
 
     const-string v5, ".webp"
 
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -210,7 +258,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-static {v0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-virtual {v0}, Ljava/io/FileOutputStream;->close()V
 
     invoke-static {v5}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
 
@@ -243,7 +291,7 @@
     move-exception v2
 
     :try_start_4
-    invoke-static {v0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v2
     :try_end_4
@@ -295,7 +343,7 @@
     :goto_4
     const-string v0, "saveCropImage->uri:"
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -319,19 +367,19 @@
 
     const/4 v5, 0x6
 
-    invoke-static {v0, v4, v2, v5}, LQg/p;->T(Ljava/lang/String;CII)I
+    invoke-static {v0, v4, v2, v5}, LTg/p;->I(Ljava/lang/String;CII)I
 
-    move-result v4
+    move-result v2
 
-    add-int/2addr v4, v3
+    add-int/2addr v2, v3
 
-    invoke-virtual {v0, v4}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string/jumbo v4, "substring(...)"
+    const-string v2, "substring(...)"
 
-    invoke-static {v0, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     goto :goto_5
 
@@ -339,30 +387,30 @@
     move-object v0, v1
 
     :goto_5
-    sget-object v4, Lx9/H;->a:Lx9/H;
+    sget-object v2, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
-    move-result-object v5
+    move-result-object v4
 
-    if-eqz v5, :cond_4
+    if-eqz v4, :cond_4
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v7, "userData/current/icon/"
+    const-string/jumbo v6, "userData/current/icon/"
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v5, v0, v2}, Lcom/xiaomi/cam/watermark/b;->R(Ljava/lang/String;Z)V
+    invoke-virtual {v4, v0}, Lcom/xiaomi/cam/watermark/b;->c0(Ljava/lang/String;)V
 
     :cond_4
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -371,205 +419,139 @@
     invoke-virtual {v0, v3}, Lcom/xiaomi/cam/watermark/b;->e(Z)V
 
     :cond_5
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_6
 
-    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->P()V
+    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->Y()V
 
     :cond_6
-    sget-object v0, LK2/m$b;->a:LK2/m;
+    sget-object v0, LM2/k$b;->a:LM2/k;
 
-    iget-object v2, v0, LK2/m;->a:LK2/m$a;
+    iget-object v2, v0, LM2/k;->a:LM2/k$a;
 
     if-eqz v2, :cond_7
 
-    invoke-interface {v2, p1}, LK2/m$a;->a(Landroid/net/Uri;)V
+    invoke-interface {v2, p1}, LM2/k$a;->a(Landroid/net/Uri;)V
 
-    iput-object v1, v0, LK2/m;->a:LK2/m$a;
+    iput-object v1, v0, LM2/k;->a:LM2/k$a;
 
     :cond_7
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->X9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->Ga()V
 
     :cond_8
     return-void
 .end method
 
-.method public final X9()V
-    .locals 2
+.method public final j8(Landroid/view/View;)V
+    .locals 12
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->i:Lio/reactivex/disposables/Disposable;
+    const/4 v1, 0x0
 
-    if-eqz v0, :cond_0
+    const-string/jumbo v0, "view"
 
-    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result v0
+    iget-object v0, p0, Lmiuix/appcompat/app/Fragment;->a:Lmiuix/appcompat/app/q;
+
+    invoke-virtual {v0}, Lmiuix/appcompat/app/d;->getActionBar()Lmiuix/appcompat/app/ActionBar;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->e:Lmiuix/appcompat/app/ActionBar;
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->i:Lio/reactivex/disposables/Disposable;
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->dispose()V
-
-    :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->m:LJ0/b;
-
-    if-eqz v0, :cond_2
-
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->l:Landroid/os/Handler;
-
-    if-eqz v1, :cond_1
-
-    invoke-virtual {v1, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
-
-    :cond_1
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->m:LJ0/b;
-
-    :cond_2
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_3
-
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
-
-    :cond_3
-    return-void
-.end method
-
-.method public final n7(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
-    .locals 0
-
-    const-string p0, "inflater"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const p0, 0x7f0e0183
-
-    const/4 p3, 0x0
-
-    invoke-virtual {p1, p0, p2, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final o8(Landroid/view/View;)V
-    .locals 12
-
-    const/4 v0, 0x0
-
-    const-string/jumbo v1, "view"
-
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object v1, p0, Lmiuix/appcompat/app/Fragment;->a:Lmiuix/appcompat/app/q;
-
-    invoke-virtual {v1}, Lmiuix/appcompat/app/d;->getActionBar()Lmiuix/appcompat/app/ActionBar;
-
-    move-result-object v1
-
-    iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->e:Lmiuix/appcompat/app/ActionBar;
-
-    if-nez v1, :cond_0
-
-    new-array v1, v0, [Ljava/lang/Object;
+    new-array v0, v1, [Ljava/lang/Object;
 
     const-string v2, "WmFragmentIconCrop"
 
     const-string v3, "actionBar is null"
 
-    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v3, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v1}, Lmiuix/appcompat/app/ActionBar;->m()V
+    invoke-virtual {v0}, Lmiuix/appcompat/app/ActionBar;->m()V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->e:Lmiuix/appcompat/app/ActionBar;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->e:Lmiuix/appcompat/app/ActionBar;
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
-    invoke-virtual {v1, v0}, Lmiuix/appcompat/app/ActionBar;->o(Z)V
+    invoke-virtual {v0, v1}, Lmiuix/appcompat/app/ActionBar;->o(Z)V
 
     :cond_1
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->e:Lmiuix/appcompat/app/ActionBar;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->e:Lmiuix/appcompat/app/ActionBar;
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    const v2, 0x7f14111f
+    const v2, 0x7f1412ae
 
-    invoke-virtual {v1, v2}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
+    invoke-virtual {v0, v2}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
     :cond_2
-    new-instance v1, Landroid/widget/ImageView;
+    new-instance v0, Landroid/widget/ImageView;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v2}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
-    const v2, 0x7f0809d8
+    const v2, 0x7f0809dc
 
-    invoke-virtual {v1, v2}, Landroid/widget/ImageView;->setImageResource(I)V
+    invoke-virtual {v0, v2}, Landroid/widget/ImageView;->setImageResource(I)V
 
     iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->e:Lmiuix/appcompat/app/ActionBar;
 
     if-eqz v2, :cond_3
 
-    invoke-virtual {v2, v1}, Lmiuix/appcompat/app/ActionBar;->l(Landroid/widget/ImageView;)V
+    invoke-virtual {v2, v0}, Lmiuix/appcompat/app/ActionBar;->l(Landroid/widget/ImageView;)V
 
     :cond_3
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
 
-    const v3, 0x7f141192
+    const v3, 0x7f141322
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    invoke-virtual {v0, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    new-instance v2, LK2/a;
+    new-instance v2, LM2/a;
 
-    invoke-direct {v2, p0, v0}, LK2/a;-><init>(Landroidx/fragment/app/Fragment;I)V
+    invoke-direct {v2, p0, v1}, LM2/a;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :goto_0
-    const v1, 0x7f0b0404
+    const v0, 0x7f0b0404
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;
+    check-cast v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;
 
-    iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->f:Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->f:Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;
 
-    const v1, 0x7f0b0542
+    const v0, 0x7f0b0542
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->k:Landroid/view/View;
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->k:Landroid/view/View;
 
-    const v1, 0x7f0b04df
+    const v0, 0x7f0b04df
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p1
 
@@ -587,66 +569,66 @@
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+    invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
-    move-result-object v1
+    move-result-object v0
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-static {v2, p1}, LK2/m;->a(Landroid/content/Context;Landroid/net/Uri;)I
+    invoke-static {v2, p1}, LM2/k;->a(Landroid/content/Context;Landroid/net/Uri;)I
 
     move-result v2
 
     const/4 v3, 0x0
 
     :try_start_0
-    invoke-virtual {v1, p1}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
+    invoke-virtual {v0, p1}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
 
-    move-result-object v1
+    move-result-object v4
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
 
     :try_start_1
-    new-instance v4, Landroid/graphics/BitmapFactory$Options;
+    new-instance v0, Landroid/graphics/BitmapFactory$Options;
 
-    invoke-direct {v4}, Landroid/graphics/BitmapFactory$Options;-><init>()V
+    invoke-direct {v0}, Landroid/graphics/BitmapFactory$Options;-><init>()V
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->a(Landroid/net/Uri;)I
 
     move-result p1
 
-    iput p1, v4, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
+    iput p1, v0, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
 
-    iput-boolean v0, v4, Landroid/graphics/BitmapFactory$Options;->inJustDecodeBounds:Z
+    iput-boolean v1, v0, Landroid/graphics/BitmapFactory$Options;->inJustDecodeBounds:Z
 
-    invoke-static {v1, v3, v4}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;Landroid/graphics/Rect;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
+    invoke-static {v4, v3, v0}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;Landroid/graphics/Rect;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
 
-    move-result-object p1
+    move-result-object v5
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     if-eqz v2, :cond_4
 
-    if-eqz p1, :cond_4
+    if-eqz v5, :cond_4
 
     :try_start_2
     new-instance v10, Landroid/graphics/Matrix;
 
     invoke-direct {v10}, Landroid/graphics/Matrix;-><init>()V
 
-    int-to-float v2, v2
+    int-to-float p1, v2
 
-    invoke-virtual {v10, v2}, Landroid/graphics/Matrix;->postRotate(F)Z
+    invoke-virtual {v10, p1}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v5}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v8
 
-    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v5}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v9
 
@@ -656,92 +638,116 @@
 
     const/4 v11, 0x1
 
-    move-object v5, p1
-
     invoke-static/range {v5 .. v11}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;IIIILandroid/graphics/Matrix;Z)Landroid/graphics/Bitmap;
 
-    move-result-object p1
+    move-result-object v5
 
     goto :goto_2
 
     :goto_1
-    move-object v3, p1
+    move-object v3, v5
 
     goto :goto_3
 
     :cond_4
     :goto_2
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     :try_start_3
-    invoke-static {v1, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v4, v3}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_3
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_0
 
     goto :goto_5
 
     :catch_0
-    move-exception v1
+    move-exception v0
 
-    move-object v3, p1
+    move-object p1, v0
+
+    move-object v3, v5
 
     goto :goto_4
 
     :catchall_0
-    move-exception v2
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_1
 
     :catchall_1
-    move-exception v2
+    move-exception v0
+
+    move-object p1, v0
 
     :goto_3
     :try_start_4
-    throw v2
+    throw p1
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
     :catchall_2
-    move-exception p1
+    move-exception v0
 
     :try_start_5
-    invoke-static {v1, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v4, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    throw p1
+    throw v0
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_1
 
     :catch_1
-    move-exception v1
+    move-exception v0
+
+    move-object p1, v0
 
     :goto_4
-    invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "get null bitmap due to "
+    const-string v0, "get null bitmap due to "
 
-    invoke-static {v1, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    new-array v0, v0, [Ljava/lang/Object;
+    new-array v0, v1, [Ljava/lang/Object;
 
     const-string v1, "WmIconCropView"
 
     invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move-object p1, v3
+    move-object v5, v3
 
     :goto_5
-    if-eqz p1, :cond_5
+    if-eqz v5, :cond_5
 
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/AppCompatImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+    invoke-virtual {p0, v5}, Landroidx/appcompat/widget/AppCompatImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
     :cond_5
     return-void
+.end method
+
+.method public final o7(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .locals 0
+
+    const-string p0, "inflater"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const p0, 0x7f0e0183
+
+    const/4 p3, 0x0
+
+    invoke-virtual {p1, p0, p2, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
@@ -840,7 +846,7 @@
 
     if-ne v0, v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->X9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->Ga()V
 
     :cond_0
     invoke-super {p0, p1}, Lmiuix/appcompat/app/Fragment;->onOptionsItemSelected(Landroid/view/MenuItem;)Z

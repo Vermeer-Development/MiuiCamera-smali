@@ -131,13 +131,15 @@
 .end method
 
 .method private init()V
-    .locals 2
+    .locals 3
 
     iget-object v0, p0, Lcom/google/firebase/crashlytics/AnalyticsDeferredProxy;->analyticsConnectorDeferred:Lcom/google/firebase/inject/Deferred;
 
-    new-instance v1, LSc/b;
+    new-instance v1, LJ1/e;
 
-    invoke-direct {v1, p0}, LSc/b;-><init>(Ljava/lang/Object;)V
+    const/4 v2, 0x6
+
+    invoke-direct {v1, p0, v2}, LJ1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Lcom/google/firebase/inject/Deferred;->whenAvailable(Lcom/google/firebase/inject/Deferred$DeferredHandler;)V
 
@@ -288,7 +290,7 @@
 
     monitor-exit p0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit p0
@@ -306,7 +308,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->w(Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -329,7 +330,7 @@
 
     move-result-object v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
@@ -343,19 +344,22 @@
 
     invoke-interface {p0, v0, p1}, Lcom/google/firebase/analytics/connector/AnalyticsConnector;->registerAnalyticsConnectorListener(Ljava/lang/String;Lcom/google/firebase/analytics/connector/AnalyticsConnector$AnalyticsConnectorListener;)Lcom/google/firebase/analytics/connector/AnalyticsConnector$AnalyticsConnectorHandle;
 
-    move-result-object v0
+    move-result-object p0
 
-    if-eqz v0, :cond_0
+    if-eqz p0, :cond_0
 
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
-    move-result-object p0
+    move-result-object p1
 
-    const-string p1, "A new version of the Google Analytics for Firebase SDK is now available. For improved performance and compatibility with Crashlytics, please update to the latest version."
+    const-string v0, "A new version of the Google Analytics for Firebase SDK is now available. For improved performance and compatibility with Crashlytics, please update to the latest version."
 
-    invoke-virtual {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->w(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/google/firebase/crashlytics/internal/Logger;->w(Ljava/lang/String;)V
 
     :cond_0
+    return-object p0
+
+    :cond_1
     return-object v0
 .end method
 
@@ -364,21 +368,19 @@
 .method public getAnalyticsEventLogger()Lcom/google/firebase/crashlytics/internal/analytics/AnalyticsEventLogger;
     .locals 1
 
-    new-instance v0, LI2/o;
+    new-instance v0, LW1/g;
 
-    invoke-direct {v0, p0}, LI2/o;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, LW1/g;-><init>(Ljava/lang/Object;)V
 
     return-object v0
 .end method
 
 .method public getDeferredBreadcrumbSource()Lcom/google/firebase/crashlytics/internal/breadcrumbs/BreadcrumbSource;
-    .locals 2
+    .locals 1
 
-    new-instance v0, LA/j0;
+    new-instance v0, LAc/x;
 
-    const/4 v1, 0x6
-
-    invoke-direct {v0, p0, v1}, LA/j0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0}, LAc/x;-><init>(Ljava/lang/Object;)V
 
     return-object v0
 .end method

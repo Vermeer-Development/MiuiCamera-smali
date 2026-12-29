@@ -54,7 +54,7 @@
 .method public constructor <init>(Ljava/lang/String;)V
     .locals 1
 
-    const-string/jumbo v0, "sessionId"
+    const-string v0, "sessionId"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -95,7 +95,7 @@
 .method public final copy(Ljava/lang/String;)Lcom/google/firebase/sessions/api/SessionSubscriber$SessionDetails;
     .locals 0
 
-    const-string/jumbo p0, "sessionId"
+    const-string p0, "sessionId"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -176,7 +176,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

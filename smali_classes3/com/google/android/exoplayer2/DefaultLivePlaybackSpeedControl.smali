@@ -225,7 +225,7 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;->currentTargetLiveOffsetUs:J
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;->adjustedPlaybackSpeed:F
@@ -269,7 +269,6 @@
     iput-wide v0, p0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;->currentTargetLiveOffsetUs:J
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -388,7 +387,7 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;->smoothedMinPossibleLiveOffsetDeviationUs:J
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;->minPossibleLiveOffsetSmoothingFactor:F
@@ -419,7 +418,6 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;->smoothedMinPossibleLiveOffsetDeviationUs:J
 
-    :goto_0
     return-void
 .end method
 

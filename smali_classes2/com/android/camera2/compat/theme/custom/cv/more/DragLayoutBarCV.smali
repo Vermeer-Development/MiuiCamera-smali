@@ -60,11 +60,11 @@
 
     if-eqz p1, :cond_0
 
-    new-instance p1, LN/a;
+    new-instance p1, LP/a;
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/cv/more/DragLayoutBarCV;->mAlpha:F
 
-    invoke-direct {p1, p0, v0}, LN/a;-><init>(Lcom/android/camera/ui/a;F)V
+    invoke-direct {p1, p0, v0}, LP/a;-><init>(Lcom/android/camera/ui/a;F)V
 
     invoke-static {p1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -72,14 +72,13 @@
 
     invoke-virtual {p0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -94,17 +93,17 @@
 .method public updateBgColor()V
     .locals 4
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v2, 0x7f06093f
 
-    invoke-virtual {v1, v2, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v2, v0}, La0/d;->a(IZ)I
 
     move-result v0
 

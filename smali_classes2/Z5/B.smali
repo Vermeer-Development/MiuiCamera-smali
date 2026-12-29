@@ -1,69 +1,163 @@
-.class public final synthetic LZ5/B;
-.super Ljava/lang/Object;
+.class public final LZ5/B;
+.super LY5/f;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/Consumer;
 
+# virtual methods
+.method public final F(I)V
+    .locals 1
 
-# instance fields
-.field public final synthetic a:LZ5/H;
+    invoke-static {p1}, LG2/v;->A(I)Ljava/lang/String;
 
-.field public final synthetic b:F
+    move-result-object p0
 
+    const-string p1, "onZoomingActionEnd(): "
 
-# direct methods
-.method public synthetic constructor <init>(LZ5/H;F)V
-    .locals 0
+    invoke-virtual {p1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-object p0
 
-    iput-object p1, p0, LZ5/B;->a:LZ5/H;
+    const/4 p1, 0x0
 
-    iput p2, p0, LZ5/B;->b:F
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string v0, "SuperMoonZoomManager"
+
+    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
 
+.method public final d0()V
+    .locals 1
 
-# virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 3
+    iget-object p0, p0, LY5/f;->b:Ljava/lang/ref/WeakReference;
 
-    check-cast p1, LZ5/a;
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
-    iget-object v0, p0, LZ5/B;->a:LZ5/H;
+    move-result-object v0
 
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    check-cast v0, Lcom/android/camera/module/H;
 
-    move-result-object v1
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
 
-    if-nez v1, :cond_0
+    move-result-object v0
 
-    goto :goto_0
+    invoke-interface {v0}, Lu3/k;->K()Z
 
-    :cond_0
-    iget-object v1, v0, LZ5/H;->a:LZ5/I;
+    move-result v0
 
-    iget v2, v1, LZ5/I;->Z1:F
+    if-eqz v0, :cond_0
 
-    iget p0, p0, LZ5/B;->b:F
-
-    cmpl-float v2, p0, v2
-
-    if-eqz v2, :cond_1
-
-    iput p0, v1, LZ5/I;->Z1:F
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     move-result-object p0
 
-    iget-object p1, v0, LZ5/H;->a:LZ5/I;
+    check-cast p0, Lcom/android/camera/module/H;
 
-    invoke-static {p0, p1}, LZ5/L;->G(Landroid/hardware/camera2/CaptureRequest$Builder;LZ5/I;)V
+    invoke-interface {p0}, Lcom/android/camera/module/H;->getUserEventMgr()Lu3/j;
 
-    :cond_1
-    :goto_0
+    move-result-object p0
+
+    const/16 v0, 0x4f
+
+    filled-new-array {v0}, [I
+
+    move-result-object v0
+
+    invoke-interface {p0, v0}, Lu3/j;->updatePreferenceInWorkThread([I)V
+
+    :cond_0
     return-void
+.end method
+
+.method public final d5()Landroid/util/Range;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, LY5/f;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/android/camera/module/H;
+
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lu3/k;->getCapabilities()Lb6/c;
+
+    move-result-object v0
+
+    iget p0, p0, LY5/f;->c:I
+
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->A(I)F
+
+    move-result v1
+
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->z(I)F
+
+    move-result p0
+
+    invoke-static {v0}, Lb6/d;->x(Lb6/c;)F
+
+    move-result v0
+
+    invoke-static {p0, v0}, Ljava/lang/Math;->min(FF)F
+
+    move-result p0
+
+    new-instance v0, Landroid/util/Range;
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p0
+
+    invoke-direct {v0, v1, p0}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
+
+    return-object v0
+.end method
+
+.method public final l0(FI)Z
+    .locals 2
+
+    iget-object v0, p0, LY5/f;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/android/camera/module/SuperMoonModule;
+
+    invoke-virtual {v0}, Lcom/android/camera/module/SuperMoonModule;->getZoomMapController()La6/j;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Lcom/android/camera/module/SuperMoonModule;->getZoomMapController()La6/j;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, La6/j;->e(F)V
+
+    :cond_0
+    invoke-super {p0, p1, p2}, LY5/f;->l0(FI)Z
+
+    move-result p0
+
+    return p0
 .end method

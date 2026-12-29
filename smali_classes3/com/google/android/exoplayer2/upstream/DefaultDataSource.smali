@@ -354,7 +354,7 @@
 .end method
 
 .method private getRtmpDataSource()Lcom/google/android/exoplayer2/upstream/DataSource;
-    .locals 2
+    .locals 3
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultDataSource;->rtmpDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
@@ -369,9 +369,13 @@
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v2, v1, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v0
+
+    new-array v1, v1, [Ljava/lang/Object;
 
     invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -524,7 +528,7 @@
 
     iput-object v1, p0, Lcom/google/android/exoplayer2/upstream/DefaultDataSource;->dataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -534,7 +538,6 @@
     throw v0
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -555,18 +558,15 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
-    move-result-object p0
-
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/upstream/DataSource;->getResponseHeaders()Ljava/util/Map;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -581,14 +581,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/upstream/DataSource;->getUri()Landroid/net/Uri;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -696,7 +695,7 @@
     goto :goto_2
 
     :cond_4
-    const-string/jumbo v1, "rtmp"
+    const-string v1, "rtmp"
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

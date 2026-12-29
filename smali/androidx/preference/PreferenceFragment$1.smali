@@ -44,13 +44,12 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/preference/PreferenceFragment$1;->this$0:Landroidx/preference/PreferenceFragment;
 
     invoke-virtual {p0}, Landroidx/preference/PreferenceFragment;->bindPreferences()V
 
-    :goto_0
     return-void
 .end method

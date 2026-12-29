@@ -121,7 +121,7 @@
 
     iput p0, p1, Lcom/google/zxing/datamatrix/encoder/EncoderContext;->pos:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Lcom/google/zxing/datamatrix/encoder/EncoderContext;->getCurrentChar()C
@@ -177,7 +177,7 @@
 
     const-string p1, "Illegal mode: "
 
-    invoke-static {v3, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -192,7 +192,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/zxing/datamatrix/encoder/EncoderContext;->signalEncoderChange(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const/16 v0, 0xee
@@ -201,7 +201,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/zxing/datamatrix/encoder/EncoderContext;->signalEncoderChange(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const/16 p0, 0xef
@@ -210,7 +210,7 @@
 
     invoke-virtual {p1, v2}, Lcom/google/zxing/datamatrix/encoder/EncoderContext;->signalEncoderChange(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     const/16 p0, 0xe6
@@ -244,7 +244,7 @@
 
     iput p0, p1, Lcom/google/zxing/datamatrix/encoder/EncoderContext;->pos:I
 
-    goto :goto_0
+    return-void
 
     :cond_7
     add-int/2addr v0, v1
@@ -259,7 +259,6 @@
 
     iput p0, p1, Lcom/google/zxing/datamatrix/encoder/EncoderContext;->pos:I
 
-    :goto_0
     return-void
 .end method
 

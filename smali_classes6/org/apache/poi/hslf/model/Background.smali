@@ -55,7 +55,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_2
 
     const/4 v3, 0x3
 
@@ -67,7 +67,7 @@
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "unsuported fill type: "
+    const-string v1, "unsuported fill type: "
 
     invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -83,7 +83,7 @@
 
     invoke-virtual {p0, v4, p1}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v0}, Lorg/apache/poi/hslf/model/Fill;->getPictureData()Lorg/apache/poi/hslf/usermodel/PictureData;
@@ -92,7 +92,7 @@
 
     instance-of v1, v0, Lorg/apache/poi/hslf/blip/Bitmap;
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     :try_start_0
     new-instance v1, Ljava/io/ByteArrayInputStream;
@@ -127,7 +127,7 @@
 
     invoke-virtual {p1, p0, v0, v1, v2}, Ljava/awt/Graphics2D;->drawImage(Ljava/awt/Image;IILjava/awt/image/ImageObserver;)Z
 
-    goto :goto_0
+    return-void
 
     :catch_0
     iget-object p0, p0, Lorg/apache/poi/hslf/model/Shape;->logger:Lorg/apache/poi/util/POILogger;
@@ -150,9 +150,10 @@
 
     invoke-virtual {p0, v4, p1}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
 
+    :cond_1
     return-void
 
-    :cond_1
+    :cond_2
     invoke-virtual {v0}, Lorg/apache/poi/hslf/model/Fill;->getForegroundColor()Ljava/awt/Color;
 
     move-result-object p0
@@ -161,7 +162,5 @@
 
     invoke-virtual {p1, v2}, Ljava/awt/Graphics2D;->fill(Ljava/awt/Shape;)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method

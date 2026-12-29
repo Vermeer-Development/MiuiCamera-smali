@@ -37,7 +37,7 @@
 .method public final run()V
     .locals 1
 
-    invoke-static {}, LAe/b;->l()Z
+    invoke-static {}, LC3/Y1;->x()Z
 
     move-result v0
 

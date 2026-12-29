@@ -1,141 +1,139 @@
-.class public final Lsa/a;
-.super Ljava/lang/Object;
+.class public final enum Lsa/a;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Ljava/util/concurrent/atomic/AtomicReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/atomic/AtomicReference<",
-            "Lve/a;",
-            ">;"
-        }
-    .end annotation
-.end field
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lsa/a;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final enum a:Lsa/a;
+
+.field public static final enum b:Lsa/a;
+
+.field public static final enum c:Lsa/a;
+
+.field public static final enum d:Lsa/a;
+
+.field public static final enum e:Lsa/a;
+
+.field public static final enum f:Lsa/a;
+
+.field public static final synthetic g:[Lsa/a;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 8
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lsa/a;
 
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+    const-string v1, "DEVICE_PHONE_TYPE"
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-object v0, p0, Lsa/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+    sput-object v0, Lsa/a;->a:Lsa/a;
+
+    new-instance v1, Lsa/a;
+
+    const-string v2, "DEVICE_REAR_PHONE_TYPE"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, Lsa/a;->b:Lsa/a;
+
+    new-instance v2, Lsa/a;
+
+    const-string v3, "DEVICE_FOLD_INSIDE_TYPE"
+
+    const/4 v4, 0x2
+
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v2, Lsa/a;->c:Lsa/a;
+
+    new-instance v3, Lsa/a;
+
+    const-string v4, "DEVICE_FLIP_TYPE"
+
+    const/4 v5, 0x3
+
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v3, Lsa/a;->d:Lsa/a;
+
+    new-instance v4, Lsa/a;
+
+    const-string v5, "DEVICE_FOLD_OUTSIDE_TYPE"
+
+    const/4 v6, 0x4
+
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v4, Lsa/a;->e:Lsa/a;
+
+    new-instance v5, Lsa/a;
+
+    const-string v6, "DEVICE_INDEPENDENT_REAR_PHONE_TYPE"
+
+    const/4 v7, 0x5
+
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v5, Lsa/a;->f:Lsa/a;
+
+    filled-new-array/range {v0 .. v5}, [Lsa/a;
+
+    move-result-object v0
+
+    sput-object v0, Lsa/a;->g:[Lsa/a;
 
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;)Lve/a$a;
-    .locals 2
-
-    :try_start_0
-    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    invoke-virtual {p0, v0}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p0}, Lve/a$a;->valueOf(Ljava/lang/String;)Lve/a$a;
-
-    move-result-object p0
-    :try_end_0
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object p0
-
-    :catch_0
-    move-exception p0
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "getEnhanceType: "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "DocumentProcessWrapper"
-
-    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    sget-object p0, Lve/a$a;->a:Lve/a$a;
-
-    return-object p0
-.end method
-
-.method public static b(I)Lve/a$c;
-    .locals 1
-
-    if-eqz p0, :cond_2
-
-    const/16 v0, 0xb4
-
-    if-eq p0, v0, :cond_1
-
-    const/16 v0, 0x10e
-
-    if-eq p0, v0, :cond_0
-
-    sget-object p0, Lve/a$c;->b:Lve/a$c;
-
-    goto :goto_0
-
-    :cond_0
-    sget-object p0, Lve/a$c;->d:Lve/a$c;
-
-    goto :goto_0
-
-    :cond_1
-    sget-object p0, Lve/a$c;->c:Lve/a$c;
-
-    goto :goto_0
-
-    :cond_2
-    sget-object p0, Lve/a$c;->a:Lve/a$c;
-
-    :goto_0
-    return-object p0
-.end method
-
-
-# virtual methods
-.method public final c()Z
+.method public constructor <init>()V
     .locals 0
 
-    iget-object p0, p0, Lsa/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+    const/4 p0, 0x0
 
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+    throw p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lsa/a;
+    .locals 1
+
+    const-class v0, Lsa/a;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     move-result-object p0
 
-    if-eqz p0, :cond_0
+    check-cast p0, Lsa/a;
 
-    const/4 p0, 0x1
+    return-object p0
+.end method
 
-    goto :goto_0
+.method public static values()[Lsa/a;
+    .locals 1
 
-    :cond_0
-    const/4 p0, 0x0
+    sget-object v0, Lsa/a;->g:[Lsa/a;
 
-    :goto_0
-    return p0
+    invoke-virtual {v0}, [Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lsa/a;
+
+    return-object v0
 .end method

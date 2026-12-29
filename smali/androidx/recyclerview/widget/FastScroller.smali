@@ -456,7 +456,7 @@
 
     invoke-virtual {p1, p0, v0}, Landroid/graphics/Canvas;->translate(FF)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-float v1, v0
@@ -487,7 +487,6 @@
 
     invoke-virtual {p1, p0, v0}, Landroid/graphics/Canvas;->translate(FF)V
 
-    :goto_0
     return-void
 .end method
 
@@ -560,38 +559,38 @@
 
     invoke-static {v0, p1}, Ljava/lang/Math;->max(FF)F
 
+    move-result v2
+
+    iget p1, p0, Landroidx/recyclerview/widget/FastScroller;->mHorizontalThumbCenterX:I
+
+    int-to-float p1, p1
+
+    sub-float/2addr p1, v2
+
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
     move-result p1
 
-    iget v0, p0, Landroidx/recyclerview/widget/FastScroller;->mHorizontalThumbCenterX:I
+    const/high16 v0, 0x40000000    # 2.0f
 
-    int-to-float v0, v0
+    cmpg-float p1, p1, v0
 
-    sub-float/2addr v0, p1
-
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
-
-    move-result v0
-
-    const/high16 v1, 0x40000000    # 2.0f
-
-    cmpg-float v0, v0, v1
-
-    if-gez v0, :cond_0
+    if-gez p1, :cond_0
 
     return-void
 
     :cond_0
     iget v1, p0, Landroidx/recyclerview/widget/FastScroller;->mHorizontalDragX:F
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollRange()I
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollRange()I
 
     move-result v4
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollOffset()I
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollOffset()I
 
     move-result v5
 
@@ -599,20 +598,18 @@
 
     move-object v0, p0
 
-    move v2, p1
-
     invoke-direct/range {v0 .. v6}, Landroidx/recyclerview/widget/FastScroller;->scrollTo(FF[IIII)I
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_1
+    if-eqz p0, :cond_1
 
-    iget-object v1, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, v0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1, v0, v7}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
+    invoke-virtual {p1, p0, v7}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
 
     :cond_1
-    iput p1, p0, Landroidx/recyclerview/widget/FastScroller;->mHorizontalDragX:F
+    iput v2, v0, Landroidx/recyclerview/widget/FastScroller;->mHorizontalDragX:F
 
     return-void
 .end method
@@ -630,13 +627,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private resetHideDelay(I)V
@@ -744,38 +740,38 @@
 
     invoke-static {v0, p1}, Ljava/lang/Math;->max(FF)F
 
+    move-result v2
+
+    iget p1, p0, Landroidx/recyclerview/widget/FastScroller;->mVerticalThumbCenterY:I
+
+    int-to-float p1, p1
+
+    sub-float/2addr p1, v2
+
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
     move-result p1
 
-    iget v0, p0, Landroidx/recyclerview/widget/FastScroller;->mVerticalThumbCenterY:I
+    const/high16 v0, 0x40000000    # 2.0f
 
-    int-to-float v0, v0
+    cmpg-float p1, p1, v0
 
-    sub-float/2addr v0, p1
-
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
-
-    move-result v0
-
-    const/high16 v1, 0x40000000    # 2.0f
-
-    cmpg-float v0, v0, v1
-
-    if-gez v0, :cond_0
+    if-gez p1, :cond_0
 
     return-void
 
     :cond_0
     iget v1, p0, Landroidx/recyclerview/widget/FastScroller;->mVerticalDragY:F
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollRange()I
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollRange()I
 
     move-result v4
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollOffset()I
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollOffset()I
 
     move-result v5
 
@@ -783,20 +779,18 @@
 
     move-object v0, p0
 
-    move v2, p1
-
     invoke-direct/range {v0 .. v6}, Landroidx/recyclerview/widget/FastScroller;->scrollTo(FF[IIII)I
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_1
+    if-eqz p0, :cond_1
 
-    iget-object v1, p0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, v0, Landroidx/recyclerview/widget/FastScroller;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1, v7, v0}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
+    invoke-virtual {p1, v7, p0}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
 
     :cond_1
-    iput p1, p0, Landroidx/recyclerview/widget/FastScroller;->mVerticalDragY:F
+    iput v2, v0, Landroidx/recyclerview/widget/FastScroller;->mVerticalDragY:F
 
     return-void
 .end method
@@ -814,7 +808,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz v0, :cond_1
@@ -829,6 +823,7 @@
     invoke-direct {p0}, Landroidx/recyclerview/widget/FastScroller;->setupCallbacks()V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -887,7 +882,7 @@
 
     if-eq v2, v0, :cond_1
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v2, p0, Landroidx/recyclerview/widget/FastScroller;->mShowHideAnimator:Landroid/animation/ValueAnimator;
@@ -933,7 +928,6 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    :goto_0
     return-void
 .end method
 
@@ -948,12 +942,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1000,12 +993,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1070,12 +1062,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -1090,13 +1081,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public onDrawOver(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V
@@ -1189,7 +1179,7 @@
 
     const/4 v2, 0x1
 
-    if-ne p1, v2, :cond_3
+    if-ne p1, v2, :cond_4
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
 
@@ -1219,11 +1209,11 @@
 
     move-result v4
 
-    if-nez v4, :cond_4
+    if-nez v4, :cond_3
 
     if-nez p1, :cond_0
 
-    if-eqz v3, :cond_4
+    if-eqz v3, :cond_3
 
     :cond_0
     if-eqz v3, :cond_1
@@ -1261,15 +1251,17 @@
     :goto_0
     invoke-virtual {p0, v1}, Landroidx/recyclerview/widget/FastScroller;->setState(I)V
 
-    goto :goto_1
+    return v2
 
     :cond_3
-    if-ne p1, v1, :cond_4
-
-    :goto_1
-    move v0, v2
+    return v0
 
     :cond_4
+    if-ne p1, v1, :cond_5
+
+    return v2
+
+    :cond_5
     return v0
 .end method
 
@@ -1294,7 +1286,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
@@ -1371,7 +1363,7 @@
     :goto_0
     invoke-virtual {p0, v1}, Landroidx/recyclerview/widget/FastScroller;->setState(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
@@ -1396,7 +1388,7 @@
 
     iput p1, p0, Landroidx/recyclerview/widget/FastScroller;->mDragState:I
 
-    goto :goto_1
+    return-void
 
     :cond_5
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
@@ -1524,7 +1516,7 @@
 
     if-eq v1, v2, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v1, p0, Landroidx/recyclerview/widget/FastScroller;->mShowHideAnimator:Landroid/animation/ValueAnimator;
@@ -1576,7 +1568,6 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1641,23 +1632,22 @@
 
     iget-boolean v7, p0, Landroidx/recyclerview/widget/FastScroller;->mNeedVerticalScrollbar:Z
 
-    if-nez v7, :cond_3
+    if-nez v7, :cond_2
 
-    if-nez v6, :cond_3
+    if-nez v6, :cond_2
 
     iget p1, p0, Landroidx/recyclerview/widget/FastScroller;->mState:I
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_5
 
     invoke-virtual {p0, v3}, Landroidx/recyclerview/widget/FastScroller;->setState(I)V
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_2
     const/high16 v3, 0x40000000    # 2.0f
 
-    if-eqz v7, :cond_4
+    if-eqz v7, :cond_3
 
     int-to-float p2, p2
 
@@ -1687,10 +1677,10 @@
 
     iput p2, p0, Landroidx/recyclerview/widget/FastScroller;->mVerticalThumbHeight:I
 
-    :cond_4
+    :cond_3
     iget-boolean p2, p0, Landroidx/recyclerview/widget/FastScroller;->mNeedHorizontalScrollbar:Z
 
-    if-eqz p2, :cond_5
+    if-eqz p2, :cond_4
 
     int-to-float p1, p1
 
@@ -1720,16 +1710,21 @@
 
     iput p1, p0, Landroidx/recyclerview/widget/FastScroller;->mHorizontalThumbWidth:I
 
-    :cond_5
+    :cond_4
     iget p1, p0, Landroidx/recyclerview/widget/FastScroller;->mState:I
 
     if-eqz p1, :cond_6
 
-    if-ne p1, v4, :cond_7
+    if-ne p1, v4, :cond_5
+
+    goto :goto_2
+
+    :cond_5
+    return-void
 
     :cond_6
+    :goto_2
     invoke-virtual {p0, v4}, Landroidx/recyclerview/widget/FastScroller;->setState(I)V
 
-    :cond_7
     return-void
 .end method

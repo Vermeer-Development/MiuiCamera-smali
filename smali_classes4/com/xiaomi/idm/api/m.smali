@@ -30,11 +30,11 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Lcom/xiaomi/idm/api/m;->b:Lcom/xiaomi/idm/compat/proto/IPCParam$RpcChannelStatus;
+    iget-object v0, p0, Lcom/xiaomi/idm/api/m;->a:Lcom/xiaomi/idm/api/IDMClient$2;
 
-    iget-object p0, p0, Lcom/xiaomi/idm/api/m;->a:Lcom/xiaomi/idm/api/IDMClient$2;
+    iget-object p0, p0, Lcom/xiaomi/idm/api/m;->b:Lcom/xiaomi/idm/compat/proto/IPCParam$RpcChannelStatus;
 
-    invoke-static {p0, v0}, Lcom/xiaomi/idm/api/IDMClient$2;->B0(Lcom/xiaomi/idm/api/IDMClient$2;Lcom/xiaomi/idm/compat/proto/IPCParam$RpcChannelStatus;)V
+    invoke-static {v0, p0}, Lcom/xiaomi/idm/api/IDMClient$2;->B0(Lcom/xiaomi/idm/api/IDMClient$2;Lcom/xiaomi/idm/compat/proto/IPCParam$RpcChannelStatus;)V
 
     return-void
 .end method

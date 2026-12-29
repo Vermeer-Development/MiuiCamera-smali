@@ -73,9 +73,9 @@
 
     if-ne p2, p1, :cond_2
 
-    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LV1/M;
+    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LX1/J;
 
-    iget-object p1, p1, LV1/M;->a:Landroid/view/ViewGroup;
+    iget-object p1, p1, LX1/J;->a:Landroid/view/ViewGroup;
 
     const p2, 0x7f0b069e
 
@@ -97,9 +97,9 @@
 
     if-ne p2, p1, :cond_2
 
-    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LV1/M;
+    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LX1/J;
 
-    iget-object p1, p1, LV1/M;->a:Landroid/view/ViewGroup;
+    iget-object p1, p1, LX1/J;->a:Landroid/view/ViewGroup;
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->onClick(Landroid/view/View;)V
 

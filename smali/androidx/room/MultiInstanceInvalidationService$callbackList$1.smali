@@ -32,7 +32,7 @@
         "callback",
         "",
         "cookie",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCallbackDied",
         "(Landroidx/room/IMultiInstanceInvalidationCallback;Ljava/lang/Object;)V",
         "room-runtime_release"

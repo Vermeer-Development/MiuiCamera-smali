@@ -158,7 +158,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/datepicker/SingleDateSelector;->error:Ljava/lang/CharSequence;
@@ -167,7 +167,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -350,12 +349,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -405,11 +403,11 @@
 
     move-result-object p2
 
-    move-object v8, p2
+    move-object v5, p2
 
-    check-cast v8, Lcom/google/android/material/textfield/TextInputLayout;
+    check-cast v5, Lcom/google/android/material/textfield/TextInputLayout;
 
-    invoke-virtual {v8}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
+    invoke-virtual {v5}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
 
     move-result-object p2
 
@@ -469,7 +467,7 @@
     goto :goto_2
 
     :goto_3
-    invoke-virtual {v8, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v5, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
 
     iget-object p3, p0, Lcom/google/android/material/datepicker/SingleDateSelector;->selectedItem:Ljava/lang/Long;
 
@@ -482,13 +480,11 @@
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_4
-    new-instance p3, Lcom/google/android/material/datepicker/SingleDateSelector$1;
+    new-instance v1, Lcom/google/android/material/datepicker/SingleDateSelector$1;
 
-    move-object v1, p3
+    move-object v8, v5
 
     move-object v2, p0
-
-    move-object v5, v8
 
     move-object v6, p4
 
@@ -496,7 +492,7 @@
 
     invoke-direct/range {v1 .. v8}, Lcom/google/android/material/datepicker/SingleDateSelector$1;-><init>(Lcom/google/android/material/datepicker/SingleDateSelector;Ljava/lang/String;Ljava/text/DateFormat;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/CalendarConstraints;Lcom/google/android/material/datepicker/OnSelectionChangedListener;Lcom/google/android/material/textfield/TextInputLayout;)V
 
-    invoke-virtual {p2, p3}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
+    invoke-virtual {p2, v1}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
     filled-new-array {p2}, [Landroid/widget/EditText;
 

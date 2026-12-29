@@ -94,15 +94,7 @@
     return-void
 .end method
 
-.method public static synthetic access$300(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
-    .locals 0
-
-    invoke-direct {p0, p1, p2}, Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;->recordInputCompletion(Lcom/google/common/collect/ImmutableList;I)V
-
-    return-void
-.end method
-
-.method public static synthetic access$400(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Z)V
+.method public static synthetic access$300(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Z)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;->recordOutputCancellation(Z)V
@@ -110,7 +102,7 @@
     return-void
 .end method
 
-.method public static synthetic access$500(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;)[Lcom/google/common/util/concurrent/ListenableFuture;
+.method public static synthetic access$400(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;)[Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
 
     iget-object p0, p0, Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;->inputFutures:[Lcom/google/common/util/concurrent/ListenableFuture;
@@ -118,12 +110,20 @@
     return-object p0
 .end method
 
-.method public static synthetic access$600(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;)Ljava/util/concurrent/atomic/AtomicInteger;
+.method public static synthetic access$500(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;)Ljava/util/concurrent/atomic/AtomicInteger;
     .locals 0
 
     iget-object p0, p0, Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;->incompleteOutputCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
     return-object p0
+.end method
+
+.method public static synthetic access$600(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;->recordInputCompletion(Lcom/google/common/collect/ImmutableList;I)V
+
+    return-void
 .end method
 
 .method private recordCompletion()V

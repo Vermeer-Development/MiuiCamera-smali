@@ -70,9 +70,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -93,19 +91,18 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     if-lez p0, :cond_1
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -165,8 +162,6 @@
 
 .method public static constrainToRange(JJJ)J
     .locals 7
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     cmp-long v0, p2, p4
 
@@ -193,11 +188,11 @@
 
     invoke-static/range {v1 .. v6}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;JJ)V
 
-    invoke-static {p0, p1, p2, p3}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {p0, p1, v3, v4}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide p0
 
-    invoke-static {p0, p1, p4, p5}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {p0, p1, v5, v6}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide p0
 
@@ -806,6 +801,72 @@
     return-void
 .end method
 
+.method public static rotate([JI)V
+    .locals 2
+
+    .line 1
+    array-length v0, p0
+
+    const/4 v1, 0x0
+
+    invoke-static {p0, p1, v1, v0}, Lcom/google/common/primitives/Longs;->rotate([JIII)V
+
+    return-void
+.end method
+
+.method public static rotate([JIII)V
+    .locals 2
+
+    .line 2
+    invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 3
+    array-length v0, p0
+
+    invoke-static {p2, p3, v0}, Lcom/google/common/base/Preconditions;->checkPositionIndexes(III)V
+
+    .line 4
+    array-length v0, p0
+
+    const/4 v1, 0x1
+
+    if-gt v0, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    sub-int v0, p3, p2
+
+    neg-int p1, p1
+
+    .line 5
+    rem-int/2addr p1, v0
+
+    if-gez p1, :cond_1
+
+    add-int/2addr p1, v0
+
+    :cond_1
+    add-int/2addr p1, p2
+
+    if-ne p1, p2, :cond_2
+
+    :goto_0
+    return-void
+
+    .line 6
+    :cond_2
+    invoke-static {p0, p2, p1}, Lcom/google/common/primitives/Longs;->reverse([JII)V
+
+    .line 7
+    invoke-static {p0, p1, p3}, Lcom/google/common/primitives/Longs;->reverse([JII)V
+
+    .line 8
+    invoke-static {p0, p2, p3}, Lcom/google/common/primitives/Longs;->reverse([JII)V
+
+    return-void
+.end method
+
 .method public static sortDescending([J)V
     .locals 2
 
@@ -844,9 +905,6 @@
 
 .method public static stringConverter()Lcom/google/common/base/Converter;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -956,11 +1014,6 @@
 
 .method public static tryParse(Ljava/lang/String;)Ljava/lang/Long;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     const/16 v0, 0xa
 
@@ -974,18 +1027,13 @@
 
 .method public static tryParse(Ljava/lang/String;I)Ljava/lang/Long;
     .locals 18
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     move-object/from16 v0, p0
 
     move/from16 v1, p1
 
     .line 2
-    invoke-static/range {p0 .. p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -1025,7 +1073,7 @@
 
     .line 4
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Ljava/lang/String;->length()I
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v4
 
@@ -1065,7 +1113,7 @@
 
     .line 7
     :goto_0
-    invoke-virtual/range {p0 .. p0}, Ljava/lang/String;->length()I
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v13
 
@@ -1151,12 +1199,10 @@
     :cond_b
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    const/16 v2, 0x41
-
-    const-string v3, "radix must be between MIN_RADIX and MAX_RADIX but was "
+    const-string v2, "radix must be between MIN_RADIX and MAX_RADIX but was "
 
     .line 12
-    invoke-static {v2, v1, v3}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 

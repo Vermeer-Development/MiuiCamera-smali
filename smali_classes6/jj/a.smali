@@ -4,22 +4,22 @@
 
 
 # static fields
-.field public static final b:Ljj/a$a;
-
-
-# instance fields
-.field public a:Landroid/view/inputmethod/InputMethodManager;
+.field public static final a:[I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
-    new-instance v0, Ljj/a$a;
+    const v0, 0x75737373
 
-    invoke-direct {v0}, LWh/m;-><init>()V
+    const v1, -0x75d9d9da    # -7.999784E-33f
 
-    sput-object v0, Ljj/a;->b:Ljj/a$a;
+    filled-new-array {v0, v1}, [I
+
+    move-result-object v0
+
+    sput-object v0, Ljj/a;->a:[I
 
     return-void
 .end method

@@ -64,7 +64,7 @@
 
     const-string p2, "Invalid fit mode: "
 
-    invoke-static {p0, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -86,12 +86,11 @@
 
     sget-object p0, Lcom/google/android/material/transition/platform/FitModeEvaluators;->WIDTH:Lcom/google/android/material/transition/platform/FitModeEvaluator;
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     sget-object p0, Lcom/google/android/material/transition/platform/FitModeEvaluators;->HEIGHT:Lcom/google/android/material/transition/platform/FitModeEvaluator;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -126,25 +125,24 @@
 
     const/4 v3, 0x1
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     cmpl-float p0, v2, p1
 
-    if-ltz p0, :cond_1
+    if-ltz p0, :cond_0
 
-    :goto_0
-    move v0, v3
-
-    goto :goto_1
+    return v3
 
     :cond_0
-    cmpl-float p0, v1, p2
-
-    if-ltz p0, :cond_1
-
-    goto :goto_0
+    return v0
 
     :cond_1
-    :goto_1
+    cmpl-float p0, v1, p2
+
+    if-ltz p0, :cond_2
+
+    return v3
+
+    :cond_2
     return v0
 .end method

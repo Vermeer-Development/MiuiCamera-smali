@@ -66,7 +66,7 @@
 .end method
 
 .method public onInputBufferAvailable(Landroid/media/MediaCodec;I)V
-    .locals 13
+    .locals 10
     .param p1    # Landroid/media/MediaCodec;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -84,7 +84,7 @@
 
     const-string v2, " inQueue "
 
-    invoke-static {p2, v0, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v0, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -160,15 +160,15 @@
     :cond_1
     iget-object p0, v2, Lcom/xiaomi/fenshen/VideoRecorder$MediaFrame;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget v10, p0, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v6, p0, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    iget-wide v11, p0, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    iget-wide v7, p0, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
 
-    iget p0, p0, Landroid/media/MediaCodec$BufferInfo;->flags:I
+    iget v9, p0, Landroid/media/MediaCodec$BufferInfo;->flags:I
 
-    iget-object v2, v2, Lcom/xiaomi/fenshen/VideoRecorder$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
+    iget-object p0, v2, Lcom/xiaomi/fenshen/VideoRecorder$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
 
-    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+    invoke-virtual {v0, p0}, Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
 
     const/4 v5, 0x0
 
@@ -176,41 +176,35 @@
 
     move v4, p2
 
-    move v6, v10
-
-    move-wide v7, v11
-
-    move v9, p0
-
     invoke-virtual/range {v3 .. v9}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
     invoke-static {}, Lcom/xiaomi/fenshen/VideoRecorder;->access$000()Z
 
-    move-result p1
+    move-result p0
 
-    if-eqz p1, :cond_2
+    if-eqz p0, :cond_2
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string p2, "Audio queueInputBuffer size "
+    const-string p1, "Audio queueInputBuffer size "
 
-    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string p2, " ts "
+    const-string p1, " ts "
 
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string p2, " flag "
+    const-string p1, " flag "
 
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -247,7 +241,7 @@
 
     const-string v0, "Audio onOutputBufferAvailable "
 
-    invoke-static {p2, v0, v3}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v0, v3}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -283,7 +277,7 @@
 
     iget v5, v5, Lcom/xiaomi/fenshen/VideoRecorder;->audioBufferCount:I
 
-    invoke-static {v0, v4, v5}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v4, v5}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     :cond_0
     iget v0, p3, Landroid/media/MediaCodec$BufferInfo;->flags:I
@@ -395,7 +389,7 @@
 
     iget v3, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    invoke-static {v0, v4, v3}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v4, v3}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     goto :goto_0
 
@@ -488,7 +482,7 @@
 
     iget p3, p3, Landroid/media/MediaCodec$BufferInfo;->flags:I
 
-    invoke-static {p0, v4, p3}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {p0, v4, p3}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     :cond_6
     invoke-virtual {p1, p2, v6}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V

@@ -83,9 +83,9 @@
 
     invoke-virtual {v0, p0, v1, v1, v2}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
-    invoke-static {p1, v0}, LF0/i;->d(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+    invoke-static {p1, v0}, Lcom/google/android/material/drawable/a;->a(Landroid/graphics/Outline;Landroid/graphics/Path;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v1}, Lmiuix/smooth/SmoothContainerDrawable2$ContainerState;->getBounds()Landroid/graphics/Rect;
@@ -96,6 +96,5 @@
 
     invoke-virtual {p1, p0, v0}, Landroid/graphics/Outline;->setRoundRect(Landroid/graphics/Rect;F)V
 
-    :goto_0
     return-void
 .end method

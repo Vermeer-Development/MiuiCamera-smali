@@ -7,16 +7,20 @@
 
 
 # instance fields
-.field public final synthetic a:Landroidx/activity/ComponentActivity;
+.field public final synthetic a:I
+
+.field public final synthetic b:Landroidx/activity/ComponentActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/activity/ComponentActivity;)V
+.method public synthetic constructor <init>(Landroidx/activity/ComponentActivity;I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Landroidx/activity/d;->a:I
 
-    iput-object p1, p0, Landroidx/activity/d;->a:Landroidx/activity/ComponentActivity;
+    iput-object p1, p0, Landroidx/activity/d;->b:Landroidx/activity/ComponentActivity;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
@@ -24,11 +28,29 @@
 
 # virtual methods
 .method public final onContextAvailable(Landroid/content/Context;)V
-    .locals 0
+    .locals 1
 
-    iget-object p0, p0, Landroidx/activity/d;->a:Landroidx/activity/ComponentActivity;
+    iget v0, p0, Landroidx/activity/d;->a:I
 
-    invoke-static {p0, p1}, Landroidx/activity/ComponentActivity;->Oi(Landroidx/activity/ComponentActivity;Landroid/content/Context;)V
+    iget-object p0, p0, Landroidx/activity/d;->b:Landroidx/activity/ComponentActivity;
+
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p0, Landroidx/fragment/app/FragmentActivity;
+
+    invoke-static {p1, p0}, Landroidx/fragment/app/FragmentActivity;->Ui(Landroid/content/Context;Landroidx/fragment/app/FragmentActivity;)V
 
     return-void
+
+    :pswitch_0
+    invoke-static {p0, p1}, Landroidx/activity/ComponentActivity;->Pi(Landroidx/activity/ComponentActivity;Landroid/content/Context;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -77,11 +77,11 @@
 
     if-eqz p1, :cond_0
 
-    new-instance p1, LA2/b;
+    new-instance p1, LC/B2;
 
     const/16 v0, 0x8
 
-    invoke-direct {p1, p0, v0}, LA2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/ControlFocusInsetsAnimationCallback;->a:Landroid/view/View;
 

@@ -36,21 +36,21 @@
 
     iget-object p0, p0, Lcom/android/camera/module/pano/PanoramaModuleBase$a;->a:Lcom/android/camera/module/pano/PanoramaModuleBase;
 
-    invoke-static {p0}, Lcom/android/camera/module/pano/PanoramaModuleBase;->access$000(Lcom/android/camera/module/pano/PanoramaModuleBase;)Ls3/f;
+    invoke-static {p0}, Lcom/android/camera/module/pano/PanoramaModuleBase;->access$000(Lcom/android/camera/module/pano/PanoramaModuleBase;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/module/pano/PanoramaModuleBase;->access$100(Lcom/android/camera/module/pano/PanoramaModuleBase;)Ls3/j;
+    invoke-static {p0}, Lcom/android/camera/module/pano/PanoramaModuleBase;->access$100(Lcom/android/camera/module/pano/PanoramaModuleBase;)Lu3/k;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/j;->q()I
+    invoke-interface {p0}, Lu3/k;->p()I
 
     move-result p0
 
@@ -58,25 +58,24 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final onSensorChanged(Landroid/hardware/SensorEvent;)V
     .locals 1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->s4()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->u4()Z
 
     move-result v0
 

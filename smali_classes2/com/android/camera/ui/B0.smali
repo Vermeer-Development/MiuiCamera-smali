@@ -1,52 +1,51 @@
-.class public final synthetic Lcom/android/camera/ui/B0;
-.super Ljava/lang/Object;
+.class public final Lcom/android/camera/ui/B0;
+.super Landroid/animation/AnimatorListenerAdapter;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Function;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/ui/z0$b;
-
-.field public final synthetic b:Landroid/view/MotionEvent;
+.field public final synthetic a:Lcom/android/camera/ui/C0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/ui/z0$b;Landroid/view/MotionEvent;)V
+.method public constructor <init>(Lcom/android/camera/ui/C0;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lcom/android/camera/ui/B0;->a:Lcom/android/camera/ui/C0;
 
-    iput-object p1, p0, Lcom/android/camera/ui/B0;->a:Lcom/android/camera/ui/z0$b;
-
-    iput-object p2, p0, Lcom/android/camera/ui/B0;->b:Landroid/view/MotionEvent;
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
-    check-cast p1, LV3/B;
+    iget-object p0, p0, Lcom/android/camera/ui/B0;->a:Lcom/android/camera/ui/C0;
 
-    iget-object v0, p0, Lcom/android/camera/ui/B0;->a:Lcom/android/camera/ui/z0$b;
+    const/4 p1, 0x0
 
-    iget-object v0, v0, Lcom/android/camera/ui/z0$b;->b:Lcom/android/camera/ui/z0;
+    iput-boolean p1, p0, Lcom/android/camera/ui/C0;->l:Z
 
-    iget v0, v0, Lcom/android/camera/ui/z0;->m:F
+    invoke-virtual {p0}, Lcom/android/camera/ui/C0;->b()V
 
-    iget-object p0, p0, Lcom/android/camera/ui/B0;->b:Landroid/view/MotionEvent;
+    return-void
+.end method
 
-    invoke-interface {p1, p0, v0}, LV3/B;->Hf(Landroid/view/MotionEvent;F)Z
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 0
 
-    move-result p0
+    iget-object p0, p0, Lcom/android/camera/ui/B0;->a:Lcom/android/camera/ui/C0;
 
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    const/4 p1, 0x0
 
-    move-result-object p0
+    iput-boolean p1, p0, Lcom/android/camera/ui/C0;->l:Z
 
-    return-object p0
+    invoke-virtual {p0}, Lcom/android/camera/ui/C0;->b()V
+
+    return-void
 .end method

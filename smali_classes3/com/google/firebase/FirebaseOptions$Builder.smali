@@ -105,11 +105,11 @@
 
 # virtual methods
 .method public build()Lcom/google/firebase/FirebaseOptions;
-    .locals 10
+    .locals 9
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/firebase/FirebaseOptions;
+    new-instance v0, Lcom/google/firebase/FirebaseOptions;
 
     iget-object v1, p0, Lcom/google/firebase/FirebaseOptions$Builder;->applicationId:Ljava/lang/String;
 
@@ -127,11 +127,9 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/firebase/FirebaseOptions;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/FirebaseOptions$1;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public setApiKey(Ljava/lang/String;)Lcom/google/firebase/FirebaseOptions$Builder;

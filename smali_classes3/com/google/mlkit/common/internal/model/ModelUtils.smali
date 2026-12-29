@@ -296,12 +296,12 @@
     :catchall_2
     move-exception p0
 
-    goto :goto_a
+    goto :goto_9
 
     :catch_1
     move-exception p0
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_a
     if-eqz v1, :cond_b
@@ -347,12 +347,12 @@
     :catchall_3
     move-exception p1
 
-    goto :goto_9
+    goto :goto_8
 
     :catch_2
     move-exception p1
 
-    goto :goto_c
+    goto :goto_b
 
     :cond_c
     move-object v0, v5
@@ -381,7 +381,7 @@
     :try_end_a
     .catch Ljava/io/IOException; {:try_start_a .. :try_end_a} :catch_3
 
-    goto :goto_8
+    return-object p1
 
     :catch_3
     move-exception p0
@@ -391,25 +391,24 @@
     invoke-virtual {v0, v4, v10, p0}, Lcom/google/android/gms/common/internal/GmsLogger;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_e
-    :goto_8
     return-object p1
 
-    :goto_9
+    :goto_8
     move-object v5, p0
 
-    goto :goto_e
+    goto :goto_d
+
+    :goto_9
+    move-object p1, p0
+
+    goto :goto_d
 
     :goto_a
     move-object p1, p0
 
-    goto :goto_e
-
-    :goto_b
-    move-object p1, p0
-
     move-object p0, v5
 
-    :goto_c
+    :goto_b
     :try_start_b
     sget-object v0, Lcom/google/mlkit/common/internal/model/ModelUtils;->zza:Lcom/google/android/gms/common/internal/GmsLogger;
 
@@ -424,7 +423,7 @@
     :try_end_c
     .catch Ljava/io/IOException; {:try_start_c .. :try_end_c} :catch_4
 
-    goto :goto_d
+    goto :goto_c
 
     :catch_4
     move-exception p0
@@ -434,10 +433,10 @@
     invoke-virtual {p1, v4, v10, p0}, Lcom/google/android/gms/common/internal/GmsLogger;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_f
-    :goto_d
+    :goto_c
     return-object v5
 
-    :goto_e
+    :goto_d
     if-eqz v5, :cond_10
 
     :try_start_d
@@ -445,7 +444,7 @@
     :try_end_d
     .catch Ljava/io/IOException; {:try_start_d .. :try_end_d} :catch_5
 
-    goto :goto_f
+    goto :goto_e
 
     :catch_5
     move-exception p0
@@ -455,13 +454,13 @@
     invoke-virtual {v0, v4, v10, p0}, Lcom/google/android/gms/common/internal/GmsLogger;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_10
-    :goto_f
+    :goto_e
     throw p1
 
     :catch_6
     move-exception p0
 
-    goto :goto_11
+    goto :goto_10
 
     :catchall_4
     move-exception p0
@@ -473,7 +472,7 @@
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_5
 
-    goto :goto_10
+    goto :goto_f
 
     :catchall_5
     move-exception p1
@@ -482,12 +481,12 @@
     invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_11
-    :goto_10
+    :goto_f
     throw p0
     :try_end_f
     .catch Ljava/io/IOException; {:try_start_f .. :try_end_f} :catch_6
 
-    :goto_11
+    :goto_10
     sget-object p1, Lcom/google/mlkit/common/internal/model/ModelUtils;->zza:Lcom/google/android/gms/common/internal/GmsLogger;
 
     invoke-virtual {p1, v4, v3, p0}, Lcom/google/android/gms/common/internal/GmsLogger;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
@@ -537,11 +536,6 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :catchall_0
     move-exception p0
 
@@ -563,7 +557,9 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     sget-object v0, Lcom/google/mlkit/common/internal/model/ModelUtils;->zza:Lcom/google/android/gms/common/internal/GmsLogger;
 
     invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -641,7 +637,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, LFa/b;->i(Ljava/lang/String;)Z
+    invoke-static {p0}, LC/F;->k(Ljava/lang/String;)Z
 
     move-result v4
 

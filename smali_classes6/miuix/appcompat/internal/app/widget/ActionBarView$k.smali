@@ -39,9 +39,9 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$k;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->x1:Landroid/view/Window$Callback;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->w1:Landroid/view/Window$Callback;
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->r1:LOh/a;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->q1:LSh/a;
 
     const/4 v0, 0x0
 

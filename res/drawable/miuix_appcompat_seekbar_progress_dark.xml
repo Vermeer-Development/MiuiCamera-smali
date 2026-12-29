@@ -5,14 +5,14 @@
     <item android:gravity="center" android:id="@android:id/icon">
         <shape android:shape="oval">
             <solid android:color="@color/miuix_appcompat_transparent" />
-            <size android:height="@dimen/ctm" android:width="@dimen/ctm" />
+            <size android:height="@dimen/ctq" android:width="@dimen/ctq" />
         </shape>
     </item>
     <item android:gravity="fill_horizontal|center" android:id="@android:id/progress">
         <clip>
             <shape android:shape="rectangle">
                 <solid android:color="@color/miuix_appcompat_progress_primary_colors_dark" />
-                <corners android:radius="@dimen/ctn" />
+                <corners android:radius="@dimen/ctr" />
             </shape>
         </clip>
     </item>

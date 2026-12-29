@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "scopes can\'t be null."
+    const-string v0, "scopes can\'t be null."
 
     invoke-static {p0, v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

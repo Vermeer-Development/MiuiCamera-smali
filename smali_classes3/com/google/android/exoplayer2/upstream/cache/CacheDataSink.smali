@@ -440,7 +440,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v1, 0x0
@@ -461,15 +461,7 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSink;->openNextOutputStream(Lcom/google/android/exoplayer2/upstream/DataSpec;)V
 
-    goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
     :cond_1
-    :goto_1
     sub-int v2, p3, v1
 
     int-to-long v2, v2
@@ -518,7 +510,9 @@
 
     goto :goto_0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSink$CacheDataSinkException;
 
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheDataSink$CacheDataSinkException;-><init>(Ljava/io/IOException;)V
@@ -526,5 +520,6 @@
     throw p1
 
     :cond_2
+    :goto_1
     return-void
 .end method

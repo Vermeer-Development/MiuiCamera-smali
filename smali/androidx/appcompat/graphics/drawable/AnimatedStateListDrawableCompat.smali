@@ -119,7 +119,7 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    const-string v0, "parser error"
+    const-string/jumbo v0, "parser error"
 
     :try_start_0
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -242,11 +242,9 @@
 
     if-eqz v1, :cond_0
 
-    new-instance v0, Landroidx/appcompat/graphics/drawable/AnimatedStateListDrawableCompat;
+    new-instance v2, Landroidx/appcompat/graphics/drawable/AnimatedStateListDrawableCompat;
 
-    invoke-direct {v0}, Landroidx/appcompat/graphics/drawable/AnimatedStateListDrawableCompat;-><init>()V
-
-    move-object v2, v0
+    invoke-direct {v2}, Landroidx/appcompat/graphics/drawable/AnimatedStateListDrawableCompat;-><init>()V
 
     move-object v3, p0
 
@@ -260,16 +258,18 @@
 
     invoke-virtual/range {v2 .. v7}, Landroidx/appcompat/graphics/drawable/AnimatedStateListDrawableCompat;->inflate(Landroid/content/Context;Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
 
-    return-object v0
+    return-object v2
 
     :cond_0
+    move-object v5, p2
+
     new-instance p0, Lorg/xmlpull/v1/XmlPullParserException;
 
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getPositionDescription()Ljava/lang/String;
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->getPositionDescription()Ljava/lang/String;
 
     move-result-object p2
 
@@ -1293,7 +1293,9 @@
 
     move-result p0
 
-    or-int/2addr v0, p0
+    or-int/2addr p0, v0
+
+    return p0
 
     :cond_2
     return v0
@@ -1340,12 +1342,11 @@
 
     invoke-virtual {v1}, Landroidx/appcompat/graphics/drawable/AnimatedStateListDrawableCompat$Transition;->start()V
 
-    goto :goto_0
+    return v0
 
     :cond_1
     invoke-virtual {p0}, Landroidx/appcompat/graphics/drawable/AnimatedStateListDrawableCompat;->jumpToCurrentState()V
 
     :cond_2
-    :goto_0
     return v0
 .end method

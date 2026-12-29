@@ -257,14 +257,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -476,7 +475,7 @@
 
     invoke-static {p0, v0, p1}, Lorg/apache/poi/hslf/model/Shape;->setEscherProperty(Lorg/apache/poi/ddf/EscherOptRecord;SI)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v1, Ljava/awt/Color;
@@ -503,7 +502,6 @@
 
     invoke-static {p0, v0, p1}, Lorg/apache/poi/hslf/model/Shape;->setEscherProperty(Lorg/apache/poi/ddf/EscherOptRecord;SI)V
 
-    :goto_0
     return-void
 .end method
 
@@ -556,7 +554,7 @@
 
     invoke-static {p0, v0, p1}, Lorg/apache/poi/hslf/model/Shape;->setEscherProperty(Lorg/apache/poi/ddf/EscherOptRecord;SI)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v1, Ljava/awt/Color;
@@ -589,7 +587,6 @@
 
     invoke-static {p0, v0, p1}, Lorg/apache/poi/hslf/model/Shape;->setEscherProperty(Lorg/apache/poi/ddf/EscherOptRecord;SI)V
 
-    :goto_0
     return-void
 .end method
 

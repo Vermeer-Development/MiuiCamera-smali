@@ -278,11 +278,13 @@
 .end method
 
 .method private calcRotationMatrix([DDDD)V
-    .locals 12
+    .locals 11
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    move-object v0, p0
+    invoke-direct {p0}, Lcom/android/camera/panorama/SensorFusion;->createMatrix()[D
+
+    move-result-object v0
 
     invoke-direct {p0}, Lcom/android/camera/panorama/SensorFusion;->createMatrix()[D
 
@@ -296,111 +298,105 @@
 
     move-result-object v3
 
-    invoke-direct {p0}, Lcom/android/camera/panorama/SensorFusion;->createMatrix()[D
-
-    move-result-object v4
-
     invoke-static/range {p4 .. p5}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v5
+    move-result-wide v4
 
-    const/4 v7, 0x4
+    const/4 v6, 0x4
 
-    aput-wide v5, v1, v7
+    aput-wide v4, v0, v6
 
     invoke-static/range {p4 .. p5}, Ljava/lang/Math;->sin(D)D
 
-    move-result-wide v5
+    move-result-wide v4
 
-    neg-double v5, v5
+    neg-double v4, v4
 
-    const/4 v8, 0x5
+    const/4 v7, 0x5
 
-    aput-wide v5, v1, v8
+    aput-wide v4, v0, v7
 
-    const/4 v5, 0x7
+    const/4 v4, 0x7
 
     invoke-static/range {p4 .. p5}, Ljava/lang/Math;->sin(D)D
 
-    move-result-wide v8
+    move-result-wide v7
 
-    aput-wide v8, v1, v5
+    aput-wide v7, v0, v4
 
     invoke-static/range {p4 .. p5}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v5
+    move-result-wide v4
 
-    const/16 v8, 0x8
+    const/16 v7, 0x8
 
-    aput-wide v5, v1, v8
-
-    invoke-static {p2, p3}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v5
-
-    const/4 v9, 0x0
-
-    aput-wide v5, v2, v9
-
-    const/4 v5, 0x2
-
-    invoke-static {p2, p3}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v10
-
-    aput-wide v10, v2, v5
-
-    invoke-static {p2, p3}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v5
-
-    neg-double v5, v5
-
-    const/4 v10, 0x6
-
-    aput-wide v5, v2, v10
+    aput-wide v4, v0, v7
 
     invoke-static {p2, p3}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v5
+    move-result-wide v4
 
-    aput-wide v5, v2, v8
+    const/4 v8, 0x0
+
+    aput-wide v4, v1, v8
+
+    const/4 v4, 0x2
+
+    invoke-static {p2, p3}, Ljava/lang/Math;->sin(D)D
+
+    move-result-wide v9
+
+    aput-wide v9, v1, v4
+
+    invoke-static {p2, p3}, Ljava/lang/Math;->sin(D)D
+
+    move-result-wide v4
+
+    neg-double v4, v4
+
+    const/4 v9, 0x6
+
+    aput-wide v4, v1, v9
+
+    invoke-static {p2, p3}, Ljava/lang/Math;->cos(D)D
+
+    move-result-wide p2
+
+    aput-wide p2, v1, v7
 
     invoke-static/range {p6 .. p7}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v5
+    move-result-wide p2
 
-    aput-wide v5, v3, v9
-
-    invoke-static/range {p6 .. p7}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v5
-
-    neg-double v5, v5
-
-    const/4 v8, 0x1
-
-    aput-wide v5, v3, v8
-
-    const/4 v5, 0x3
+    aput-wide p2, v2, v8
 
     invoke-static/range {p6 .. p7}, Ljava/lang/Math;->sin(D)D
 
-    move-result-wide v8
+    move-result-wide p2
 
-    aput-wide v8, v3, v5
+    neg-double p2, p2
+
+    const/4 v4, 0x1
+
+    aput-wide p2, v2, v4
+
+    const/4 p2, 0x3
+
+    invoke-static/range {p6 .. p7}, Ljava/lang/Math;->sin(D)D
+
+    move-result-wide v4
+
+    aput-wide v4, v2, p2
 
     invoke-static/range {p6 .. p7}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v5
+    move-result-wide p2
 
-    aput-wide v5, v3, v7
+    aput-wide p2, v2, v6
 
-    invoke-direct {p0, v4, v1, v2}, Lcom/android/camera/panorama/SensorFusion;->multMatrix([D[D[D)V
+    invoke-direct {p0, v3, v0, v1}, Lcom/android/camera/panorama/SensorFusion;->multMatrix([D[D[D)V
 
-    move-object v1, p1
-
-    invoke-direct {p0, p1, v4, v3}, Lcom/android/camera/panorama/SensorFusion;->multMatrix([D[D[D)V
+    invoke-direct {p0, p1, v3, v2}, Lcom/android/camera/panorama/SensorFusion;->multMatrix([D[D[D)V
 
     return-void
 .end method
@@ -1412,7 +1408,7 @@
 
     monitor-exit p0
 
-    goto :goto_0
+    return-object v0
 
     :catchall_0
     move-exception v0
@@ -1424,12 +1420,11 @@
     throw v0
 
     :cond_0
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance p0, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public onAccuracyChanged(Landroid/hardware/Sensor;I)V
@@ -1827,13 +1822,13 @@
 
     invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
 
-    move-result-wide v0
+    move-result-wide v8
 
     iget-object p1, p0, Lcom/android/camera/panorama/SensorFusion;->mSensorMatrix:[[D
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    aget-object v3, p1, v2
+    aget-object v3, p1, v0
 
     const-wide/16 v4, 0x0
 
@@ -1841,27 +1836,21 @@
 
     move-object v2, p0
 
-    move-wide v8, v0
+    invoke-direct/range {v2 .. v9}, Lcom/android/camera/panorama/SensorFusion;->calcRotationMatrix([DDDD)V
+
+    iget-object p0, v2, Lcom/android/camera/panorama/SensorFusion;->mSensorMatrix:[[D
+
+    const/4 p1, 0x3
+
+    aget-object v3, p0, p1
 
     invoke-direct/range {v2 .. v9}, Lcom/android/camera/panorama/SensorFusion;->calcRotationMatrix([DDDD)V
 
-    iget-object p1, p0, Lcom/android/camera/panorama/SensorFusion;->mSensorMatrix:[[D
+    iget-object p0, v2, Lcom/android/camera/panorama/SensorFusion;->mSensorMatrix:[[D
 
-    const/4 v2, 0x3
+    const/4 p1, 0x1
 
-    aget-object v3, p1, v2
-
-    move-object v2, p0
-
-    invoke-direct/range {v2 .. v9}, Lcom/android/camera/panorama/SensorFusion;->calcRotationMatrix([DDDD)V
-
-    iget-object p1, p0, Lcom/android/camera/panorama/SensorFusion;->mSensorMatrix:[[D
-
-    const/4 v2, 0x1
-
-    aget-object v3, p1, v2
-
-    move-object v2, p0
+    aget-object v3, p0, p1
 
     invoke-direct/range {v2 .. v9}, Lcom/android/camera/panorama/SensorFusion;->calcRotationMatrix([DDDD)V
 
@@ -2005,11 +1994,11 @@
     :try_start_0
     iput v0, p0, Lcom/android/camera/panorama/SensorFusion;->mGyroCalibratedMode:I
 
+    const/4 v0, 0x0
+
     monitor-exit p0
 
-    const/4 p0, 0x0
-
-    return p0
+    return v0
 
     :catchall_0
     move-exception v0

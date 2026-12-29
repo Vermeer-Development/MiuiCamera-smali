@@ -3,40 +3,44 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/concurrent/Callable;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/work/impl/WorkerWrapper$Resolution;
+.field public final synthetic a:Landroidx/work/impl/WorkLauncherImpl;
 
-.field public final synthetic b:Landroidx/work/impl/WorkerWrapper;
+.field public final synthetic b:Landroidx/work/impl/StartStopToken;
+
+.field public final synthetic c:Landroidx/work/WorkerParameters$RuntimeExtras;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/work/impl/WorkerWrapper$Resolution;Landroidx/work/impl/WorkerWrapper;)V
+.method public synthetic constructor <init>(Landroidx/work/impl/WorkLauncherImpl;Landroidx/work/impl/StartStopToken;Landroidx/work/WorkerParameters$RuntimeExtras;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/work/impl/f;->a:Landroidx/work/impl/WorkerWrapper$Resolution;
+    iput-object p1, p0, Landroidx/work/impl/f;->a:Landroidx/work/impl/WorkLauncherImpl;
 
-    iput-object p2, p0, Landroidx/work/impl/f;->b:Landroidx/work/impl/WorkerWrapper;
+    iput-object p2, p0, Landroidx/work/impl/f;->b:Landroidx/work/impl/StartStopToken;
+
+    iput-object p3, p0, Landroidx/work/impl/f;->c:Landroidx/work/WorkerParameters$RuntimeExtras;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 1
+.method public final run()V
+    .locals 2
 
-    iget-object v0, p0, Landroidx/work/impl/f;->a:Landroidx/work/impl/WorkerWrapper$Resolution;
+    iget-object v0, p0, Landroidx/work/impl/f;->b:Landroidx/work/impl/StartStopToken;
 
-    iget-object p0, p0, Landroidx/work/impl/f;->b:Landroidx/work/impl/WorkerWrapper;
+    iget-object v1, p0, Landroidx/work/impl/f;->a:Landroidx/work/impl/WorkLauncherImpl;
 
-    invoke-static {v0, p0}, Landroidx/work/impl/WorkerWrapper$launch$1;->a(Landroidx/work/impl/WorkerWrapper$Resolution;Landroidx/work/impl/WorkerWrapper;)Ljava/lang/Boolean;
+    iget-object p0, p0, Landroidx/work/impl/f;->c:Landroidx/work/WorkerParameters$RuntimeExtras;
 
-    move-result-object p0
+    invoke-static {v1, v0, p0}, Landroidx/work/impl/WorkLauncherImpl;->a(Landroidx/work/impl/WorkLauncherImpl;Landroidx/work/impl/StartStopToken;Landroidx/work/WorkerParameters$RuntimeExtras;)V
 
-    return-object p0
+    return-void
 .end method

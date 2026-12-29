@@ -300,13 +300,12 @@
 
     invoke-virtual {p0, v2, p1}, Landroidx/fragment/app/FragmentTransaction;->setMaxLifecycle(Landroidx/fragment/app/Fragment;Landroidx/lifecycle/Lifecycle$State;)Landroidx/fragment/app/FragmentTransaction;
 
-    goto :goto_1
+    return-object v2
 
     :cond_2
     invoke-virtual {v2, p1}, Landroidx/fragment/app/Fragment;->setUserVisibleHint(Z)V
 
     :cond_3
-    :goto_1
     return-object v2
 .end method
 
@@ -331,12 +330,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

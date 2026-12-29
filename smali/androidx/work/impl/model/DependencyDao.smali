@@ -16,7 +16,7 @@
         "",
         "Landroidx/work/impl/model/Dependency;",
         "dependency",
-        "Lkf/A;",
+        "Lnf/x;",
         "insertDependency",
         "(Landroidx/work/impl/model/Dependency;)V",
         "",

@@ -330,35 +330,35 @@
 
     mul-double/2addr v1, p0
 
-    aget-wide v4, v0, v5
+    aget-wide p0, v0, v5
 
-    mul-double/2addr v4, p2
+    mul-double/2addr p0, p2
 
-    add-double/2addr v4, v1
+    add-double/2addr p0, v1
 
-    aget-wide v0, v0, v3
+    aget-wide p2, v0, v3
 
-    mul-double v0, v0, p4
+    mul-double p2, p2, p4
 
-    add-double/2addr v0, v4
+    add-double/2addr p2, p0
 
     invoke-static {v8, v9}, Lcom/google/android/material/color/utilities/ColorUtils;->delinearized(D)I
 
-    move-result v2
+    move-result p0
 
     invoke-static {v6, v7}, Lcom/google/android/material/color/utilities/ColorUtils;->delinearized(D)I
 
-    move-result v3
+    move-result p1
 
-    invoke-static {v0, v1}, Lcom/google/android/material/color/utilities/ColorUtils;->delinearized(D)I
+    invoke-static {p2, p3}, Lcom/google/android/material/color/utilities/ColorUtils;->delinearized(D)I
 
-    move-result v0
+    move-result p2
 
-    invoke-static {v2, v3, v0}, Lcom/google/android/material/color/utilities/ColorUtils;->argbFromRgb(III)I
+    invoke-static {p0, p1, p2}, Lcom/google/android/material/color/utilities/ColorUtils;->argbFromRgb(III)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 .end method
 
 .method public static blueFromArgb(I)I
@@ -448,12 +448,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

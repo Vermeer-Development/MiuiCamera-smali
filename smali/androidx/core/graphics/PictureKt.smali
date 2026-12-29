@@ -15,10 +15,10 @@
         "height",
         "Lkotlin/Function1;",
         "Landroid/graphics/Canvas;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "record",
-        "(Landroid/graphics/Picture;IILzf/l;)Landroid/graphics/Picture;",
+        "(Landroid/graphics/Picture;IILCf/l;)Landroid/graphics/Picture;",
         "core-ktx_release"
     }
     k = 0x2
@@ -32,17 +32,17 @@
 
 
 # direct methods
-.method public static final record(Landroid/graphics/Picture;IILzf/l;)Landroid/graphics/Picture;
+.method public static final record(Landroid/graphics/Picture;IILCf/l;)Landroid/graphics/Picture;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Picture;",
             "II",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/graphics/Picture;"
         }
@@ -53,7 +53,7 @@
     move-result-object p1
 
     :try_start_0
-    invoke-interface {p3, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

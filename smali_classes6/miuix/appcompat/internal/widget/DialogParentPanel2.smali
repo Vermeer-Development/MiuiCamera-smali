@@ -70,7 +70,7 @@
 
     move-result-object v0
 
-    sget v1, LCh/a$f;->miuix_appcompat_dialog_bg_corner_radius:I
+    sget v1, LGh/a$f;->miuix_appcompat_dialog_bg_corner_radius:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -92,11 +92,11 @@
 
     iput-object v0, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->a:Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;
 
-    new-instance p0, LHh/f;
+    new-instance p0, LLh/e;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p0, v0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LHh/f;
+    iput-object p0, v0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LLh/e;
 
     return-void
 .end method
@@ -120,7 +120,7 @@
 
     iget-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->b:Landroid/graphics/Point;
 
-    invoke-static {v0, v1}, LWh/o;->b(Landroid/content/Context;Landroid/graphics/Point;)V
+    invoke-static {v0, v1}, Lai/o;->b(Landroid/content/Context;Landroid/graphics/Point;)V
 
     invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -146,69 +146,69 @@
 
     if-eq v1, v0, :cond_0
 
-    sget v1, LCh/a$c;->windowFixedWidthMinor:I
+    sget v1, LGh/a$c;->windowFixedWidthMinor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
     iput-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->g:Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowFixedHeightMajor:I
+    sget v1, LGh/a$c;->windowFixedHeightMajor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
     iput-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->h:Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowFixedWidthMajor:I
+    sget v1, LGh/a$c;->windowFixedWidthMajor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
     iput-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->i:Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowFixedHeightMinor:I
+    sget v1, LGh/a$c;->windowFixedHeightMinor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
     iput-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->j:Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowMaxWidthMinor:I
+    sget v1, LGh/a$c;->windowMaxWidthMinor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
     iput-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->k:Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowMaxWidthMajor:I
+    sget v1, LGh/a$c;->windowMaxWidthMajor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
     iput-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->l:Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowMaxHeightMinor:I
+    sget v1, LGh/a$c;->windowMaxHeightMinor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
     iput-object v1, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->m:Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowFullHeightMajor:I
+    sget v1, LGh/a$c;->windowFullHeightMajor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
-    sget v1, LCh/a$c;->windowMaxHeightMajor:I
+    sget v1, LGh/a$c;->windowMaxHeightMajor:I
 
-    invoke-static {v2, v1}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v2, v1}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
     move-result-object v1
 
@@ -217,7 +217,7 @@
     iput v0, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->c:I
 
     :cond_0
-    invoke-static {v2}, LWh/a;->f(Landroid/content/Context;)Z
+    invoke-static {v2}, Lai/a;->f(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -289,7 +289,7 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$f;->miuix_appcompat_dialog_bg_corner_radius:I
+    sget v0, LGh/a$f;->miuix_appcompat_dialog_bg_corner_radius:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -304,11 +304,11 @@
 .end method
 
 .method public final onMeasure(II)V
-    .locals 19
+    .locals 18
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->a()V
+    invoke-virtual {v0}, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->a()V
 
     iget v1, v0, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->g:I
 
@@ -326,211 +326,198 @@
 
     const/4 v8, 0x0
 
-    iget-object v15, v0, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->a:Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;
+    iget-object v9, v0, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->a:Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;
 
-    const/high16 v14, 0x40000000    # 2.0f
+    const/high16 v15, 0x40000000    # 2.0f
 
     if-lez v1, :cond_0
 
-    invoke-static {v1, v14}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v1, v15}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     move-result v1
 
     goto :goto_1
 
     :cond_0
-    iget-object v10, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->g:Landroid/util/TypedValue;
+    iget-object v10, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->g:Landroid/util/TypedValue;
 
-    iget-object v11, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->i:Landroid/util/TypedValue;
+    iget-object v11, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->i:Landroid/util/TypedValue;
 
-    iget-object v12, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->k:Landroid/util/TypedValue;
+    iget-object v12, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->k:Landroid/util/TypedValue;
 
-    iget-object v13, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->l:Landroid/util/TypedValue;
+    iget-object v13, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->l:Landroid/util/TypedValue;
 
-    const/4 v1, 0x1
-
-    move-object v9, v15
-
-    move v14, v1
+    const/4 v14, 0x1
 
     invoke-virtual/range {v9 .. v14}, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->a(Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Z)[I
 
     move-result-object v1
 
-    iget-object v9, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LHh/f;
+    iget-object v10, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LLh/e;
 
-    aget v10, v1, v8
+    aget v11, v1, v8
 
-    aget v11, v1, v7
+    aget v12, v1, v7
 
-    invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v9
+    move-result v10
 
-    if-ne v9, v6, :cond_2
+    if-ne v10, v6, :cond_2
 
-    if-lez v10, :cond_1
+    if-lez v11, :cond_1
 
-    const/high16 v14, 0x40000000    # 2.0f
+    invoke-static {v11, v15}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    invoke-static {v10, v14}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v9
+    move-result v10
 
     goto :goto_0
 
     :cond_1
-    const/high16 v14, 0x40000000    # 2.0f
-
-    if-lez v11, :cond_3
-
-    invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
-
-    move-result v9
-
-    invoke-static {v11, v9}, Ljava/lang/Math;->min(II)I
-
-    move-result v9
-
-    invoke-static {v9, v6}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v9
-
-    goto :goto_0
-
-    :cond_2
-    const/high16 v14, 0x40000000    # 2.0f
-
-    :cond_3
-    move/from16 v9, p1
-
-    :goto_0
-    iget-boolean v10, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->p:Z
-
-    if-eqz v10, :cond_4
+    if-lez v12, :cond_2
 
     invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     move-result v10
 
-    const-string v11, "getWidthMeasureSpecForDialog: measuredValue = "
+    invoke-static {v12, v10}, Ljava/lang/Math;->min(II)I
 
-    invoke-static {v9, v10, v11, v5, v4}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result v10
 
-    move-result-object v10
+    invoke-static {v10, v6}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    aget v11, v1, v8
+    move-result v10
 
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    goto :goto_0
 
-    invoke-virtual {v10, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_2
+    move/from16 v10, p1
+
+    :goto_0
+    iget-boolean v11, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->p:Z
+
+    if-eqz v11, :cond_3
+
+    invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    move-result v11
+
+    const-string v12, "getWidthMeasureSpecForDialog: measuredValue = "
+
+    invoke-static {v10, v11, v12, v5, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v11
+
+    aget v12, v1, v8
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     aget v1, v1, v7
 
-    invoke-static {v10, v2, v1}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v11, v2, v1}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
-    :cond_4
-    move v1, v9
+    :cond_3
+    move v1, v10
 
     :goto_1
-    iget v9, v0, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->f:I
+    iget v10, v0, Lmiuix/appcompat/internal/widget/DialogParentPanel2;->f:I
 
-    if-lez v9, :cond_5
+    if-lez v10, :cond_4
 
-    invoke-static {v9, v14}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v10, v15}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     move-result v2
 
     goto/16 :goto_5
 
-    :cond_5
-    iget-boolean v9, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->o:Z
+    :cond_4
+    iget-boolean v10, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->o:Z
 
-    if-nez v9, :cond_7
+    if-nez v10, :cond_6
 
-    iget-boolean v9, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->d:Z
+    iget-boolean v10, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->d:Z
 
-    if-eqz v9, :cond_6
+    if-eqz v10, :cond_5
 
     goto :goto_2
 
-    :cond_6
-    move v13, v8
+    :cond_5
+    move v10, v8
 
     goto :goto_3
 
-    :cond_7
+    :cond_6
     :goto_2
-    move v13, v7
+    move v10, v7
 
     :goto_3
-    iget-object v10, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->j:Landroid/util/TypedValue;
+    iget-object v11, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->j:Landroid/util/TypedValue;
 
-    iget-object v11, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->h:Landroid/util/TypedValue;
+    move v12, v10
 
-    iget-object v12, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->m:Landroid/util/TypedValue;
+    move-object v10, v11
 
-    iget-object v9, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->n:Landroid/util/TypedValue;
+    iget-object v11, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->h:Landroid/util/TypedValue;
 
-    const/16 v16, 0x0
+    move v13, v12
 
-    move-object/from16 v17, v9
+    iget-object v12, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->m:Landroid/util/TypedValue;
 
-    move-object v9, v15
+    move v14, v13
 
-    move/from16 v18, v13
+    iget-object v13, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->n:Landroid/util/TypedValue;
 
-    move-object/from16 v13, v17
+    move/from16 v16, v14
 
-    move/from16 v14, v16
+    const/4 v14, 0x0
+
+    move/from16 v17, v7
+
+    move/from16 v7, v16
 
     invoke-virtual/range {v9 .. v14}, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->a(Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Z)[I
 
-    move-result-object v9
+    move-result-object v10
 
-    iget-object v10, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LHh/f;
+    iget-object v11, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LLh/e;
 
-    aget v11, v9, v8
+    aget v12, v10, v8
 
-    aget v12, v9, v7
+    aget v13, v10, v17
 
-    iget v13, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->e:I
+    iget v14, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->e:I
 
-    invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v11}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v10
+    move-result v11
 
-    if-ne v10, v6, :cond_a
+    if-ne v11, v6, :cond_9
 
-    if-lez v11, :cond_8
+    if-lez v12, :cond_7
 
-    const/high16 v10, 0x40000000    # 2.0f
-
-    invoke-static {v11, v10}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v12, v15}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     move-result v6
 
-    move/from16 v10, v18
-
     goto :goto_4
 
+    :cond_7
+    if-eqz v7, :cond_8
+
+    move v13, v14
+
     :cond_8
-    move/from16 v10, v18
-
-    if-eqz v10, :cond_9
-
-    move v12, v13
-
-    :cond_9
-    invoke-static {v12, v13}, Ljava/lang/Math;->min(II)I
+    invoke-static {v13, v14}, Ljava/lang/Math;->min(II)I
 
     move-result v11
 
-    if-lez v11, :cond_b
+    if-lez v11, :cond_9
 
     invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
@@ -546,16 +533,13 @@
 
     goto :goto_4
 
-    :cond_a
-    move/from16 v10, v18
-
-    :cond_b
+    :cond_9
     move/from16 v6, p2
 
     :goto_4
-    iget-boolean v11, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->p:Z
+    iget-boolean v11, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->p:Z
 
-    if-eqz v11, :cond_c
+    if-eqz v11, :cond_a
 
     invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
@@ -563,17 +547,17 @@
 
     const-string v12, "getHeightMeasureSpecForDialog: measuredValue = "
 
-    invoke-static {v6, v11, v12, v5, v4}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v6, v11, v12, v5, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
-    aget v5, v9, v8
+    aget v5, v10, v8
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget v3, v9, v7
+    aget v3, v10, v17
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -581,13 +565,13 @@
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     const-string v3, ", mPanelMaxLimitHeight = "
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v3, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->e:I
+    iget v3, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->e:I
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -595,7 +579,7 @@
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean v3, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->o:Z
+    iget-boolean v3, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->o:Z
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -603,7 +587,7 @@
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean v3, v15, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->d:Z
+    iget-boolean v3, v9, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->d:Z
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -613,7 +597,7 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_c
+    :cond_a
     move v2, v6
 
     :goto_5

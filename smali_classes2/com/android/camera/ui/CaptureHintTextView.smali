@@ -117,7 +117,7 @@
 
     add-int/lit8 p1, p1, 0x58
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -143,23 +143,23 @@
 
     move-result v1
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     if-eqz v2, :cond_0
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     div-int/lit8 v0, v0, 0x2
 
@@ -172,7 +172,7 @@
     goto :goto_0
 
     :cond_0
-    sget p2, Ls0/e;->g:I
+    sget p2, Lu0/d;->g:I
 
     div-int/lit8 v2, v1, 0x2
 
@@ -221,7 +221,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 

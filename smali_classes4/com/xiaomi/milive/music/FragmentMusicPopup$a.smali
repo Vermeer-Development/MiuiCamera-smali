@@ -38,7 +38,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup$a;->a:Lcom/xiaomi/milive/music/FragmentMusicPopup;
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Wc(I)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->id(I)V
 
     return-void
 .end method

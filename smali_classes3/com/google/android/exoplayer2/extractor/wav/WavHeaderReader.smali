@@ -183,16 +183,17 @@
 
     invoke-interface {p0, v1, v4, v0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->peekFully([BII)V
 
+    :goto_1
     move-object v12, v1
+
+    goto :goto_2
+
+    :cond_1
+    sget-object v1, Lcom/google/android/exoplayer2/util/Util;->EMPTY_BYTE_ARRAY:[B
 
     goto :goto_1
 
-    :cond_1
-    sget-object v0, Lcom/google/android/exoplayer2/util/Util;->EMPTY_BYTE_ARRAY:[B
-
-    move-object v12, v0
-
-    :goto_1
+    :goto_2
     invoke-interface {p0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPeekPosition()J
 
     move-result-wide v0
@@ -207,13 +208,11 @@
 
     invoke-interface {p0, v0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->skipFully(I)V
 
-    new-instance p0, Lcom/google/android/exoplayer2/extractor/wav/WavFormat;
-
-    move-object v5, p0
+    new-instance v5, Lcom/google/android/exoplayer2/extractor/wav/WavFormat;
 
     invoke-direct/range {v5 .. v12}, Lcom/google/android/exoplayer2/extractor/wav/WavFormat;-><init>(IIIIII[B)V
 
-    return-object p0
+    return-object v5
 .end method
 
 .method public static readRf64SampleDataSize(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)J

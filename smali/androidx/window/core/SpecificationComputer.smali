@@ -36,7 +36,7 @@
         "",
         "condition",
         "require",
-        "(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;",
+        "(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;",
         "compute",
         "()Ljava/lang/Object;",
         "value",
@@ -123,12 +123,12 @@
     return-object p0
 .end method
 
-.method public abstract require(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;
+.method public abstract require(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;",
             "Ljava/lang/Boolean;",
             ">;)",

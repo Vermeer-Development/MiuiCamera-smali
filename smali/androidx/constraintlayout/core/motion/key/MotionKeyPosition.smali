@@ -455,21 +455,21 @@
 
     invoke-virtual/range {v0 .. v6}, Landroidx/constraintlayout/core/motion/key/MotionKeyPosition;->calcPosition(IIFFFF)V
 
-    iget p1, p0, Landroidx/constraintlayout/core/motion/key/MotionKeyPosition;->mCalculatedPositionX:F
+    iget p0, v0, Landroidx/constraintlayout/core/motion/key/MotionKeyPosition;->mCalculatedPositionX:F
 
-    sub-float/2addr p5, p1
+    sub-float/2addr p5, p0
 
     invoke-static {p5}, Ljava/lang/Math;->abs(F)F
 
-    move-result p1
+    move-result p0
 
-    const/high16 p2, 0x41a00000    # 20.0f
+    const/high16 p1, 0x41a00000    # 20.0f
 
-    cmpg-float p1, p1, p2
+    cmpg-float p0, p0, p1
 
-    if-gez p1, :cond_0
+    if-gez p0, :cond_0
 
-    iget p0, p0, Landroidx/constraintlayout/core/motion/key/MotionKeyPosition;->mCalculatedPositionY:F
+    iget p0, v0, Landroidx/constraintlayout/core/motion/key/MotionKeyPosition;->mCalculatedPositionY:F
 
     sub-float/2addr p6, p0
 
@@ -477,7 +477,7 @@
 
     move-result p0
 
-    cmpg-float p0, p0, p2
+    cmpg-float p0, p0, p1
 
     if-gez p0, :cond_0
 
@@ -494,15 +494,15 @@
 .method public positionAttributes(Landroidx/constraintlayout/core/motion/MotionWidget;Landroidx/constraintlayout/core/motion/utils/FloatRect;Landroidx/constraintlayout/core/motion/utils/FloatRect;FF[Ljava/lang/String;[F)V
     .locals 7
 
-    iget v0, p0, Landroidx/constraintlayout/core/motion/key/MotionKeyPosition;->mPositionType:I
+    iget v1, p0, Landroidx/constraintlayout/core/motion/key/MotionKeyPosition;->mPositionType:I
 
-    const/4 v1, 0x1
+    const/4 v2, 0x1
 
-    if-eq v0, v1, :cond_1
+    if-eq v1, v2, :cond_1
 
-    const/4 v1, 0x2
+    const/4 v2, 0x2
 
-    if-eq v0, v1, :cond_0
+    if-eq v1, v2, :cond_0
 
     move-object v0, p0
 
@@ -574,7 +574,7 @@
 
     aget-object v2, p5, v1
 
-    const-string v3, "percentX"
+    const-string/jumbo v3, "percentX"
 
     const/4 v4, 0x1
 
@@ -598,7 +598,7 @@
 
     aput p4, p6, v4
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sub-float/2addr p3, p0
@@ -613,7 +613,7 @@
 
     aput p4, p6, v1
 
-    goto :goto_0
+    return-void
 
     :cond_1
     aput-object v3, p5, v1
@@ -624,7 +624,7 @@
 
     aput p3, p6, v1
 
-    const-string p0, "percentY"
+    const-string/jumbo p0, "percentY"
 
     aput-object p0, p5, v4
 
@@ -634,7 +634,6 @@
 
     aput p4, p6, v4
 
-    :goto_0
     return-void
 .end method
 
@@ -724,26 +723,27 @@
 
     aget-object p0, p5, v4
 
-    const-string p3, "percentX"
+    const-string/jumbo p3, "percentX"
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_2
 
     invoke-virtual {p3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
     aput p2, p6, v4
 
     aput p1, p6, v3
 
-    goto :goto_0
-
     :cond_1
+    return-void
+
+    :cond_2
     aput-object p3, p5, v4
 
-    const-string p0, "percentY"
+    const-string/jumbo p0, "percentY"
 
     aput-object p0, p5, v3
 
@@ -751,8 +751,6 @@
 
     aput p1, p6, v3
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -783,7 +781,7 @@
 
     aget-object p3, p6, p2
 
-    const-string v0, "percentX"
+    const-string/jumbo v0, "percentX"
 
     const/4 v1, 0x1
 
@@ -807,7 +805,7 @@
 
     aput p5, p7, v1
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-float p1, p1
@@ -822,7 +820,7 @@
 
     aput p5, p7, p2
 
-    goto :goto_0
+    return-void
 
     :cond_1
     aput-object v0, p6, p2
@@ -833,7 +831,7 @@
 
     aput p4, p7, p2
 
-    const-string p1, "percentY"
+    const-string/jumbo p1, "percentY"
 
     aput-object p1, p6, v1
 
@@ -843,7 +841,6 @@
 
     aput p5, p7, v1
 
-    :goto_0
     return-void
 .end method
 

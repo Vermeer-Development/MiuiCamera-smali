@@ -289,9 +289,9 @@
 .end method
 
 .method public drawArc(IIIIII)V
-    .locals 9
+    .locals 8
 
-    new-instance v8, Ljava/awt/geom/Arc2D$Float;
+    new-instance v0, Ljava/awt/geom/Arc2D$Float;
 
     int-to-float v1, p1
 
@@ -307,11 +307,9 @@
 
     const/4 v7, 0x0
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Ljava/awt/geom/Arc2D$Float;-><init>(FFFFFFI)V
 
-    invoke-virtual {p0, v8}, Lorg/apache/poi/hslf/model/PPGraphics2D;->draw(Ljava/awt/Shape;)V
+    invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/PPGraphics2D;->draw(Ljava/awt/Shape;)V
 
     return-void
 .end method
@@ -603,9 +601,9 @@
 .end method
 
 .method public drawRoundRect(IIIIII)V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Ljava/awt/geom/RoundRectangle2D$Float;
+    new-instance v0, Ljava/awt/geom/RoundRectangle2D$Float;
 
     int-to-float v1, p1
 
@@ -619,11 +617,9 @@
 
     int-to-float v6, p6
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Ljava/awt/geom/RoundRectangle2D$Float;-><init>(FFFFFF)V
 
-    invoke-virtual {p0, v7}, Lorg/apache/poi/hslf/model/PPGraphics2D;->draw(Ljava/awt/Shape;)V
+    invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/PPGraphics2D;->draw(Ljava/awt/Shape;)V
 
     return-void
 .end method
@@ -899,9 +895,9 @@
 .end method
 
 .method public fillArc(IIIIII)V
-    .locals 9
+    .locals 8
 
-    new-instance v8, Ljava/awt/geom/Arc2D$Float;
+    new-instance v0, Ljava/awt/geom/Arc2D$Float;
 
     int-to-float v1, p1
 
@@ -917,11 +913,9 @@
 
     const/4 v7, 0x2
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Ljava/awt/geom/Arc2D$Float;-><init>(FFFFFFI)V
 
-    invoke-virtual {p0, v8}, Lorg/apache/poi/hslf/model/PPGraphics2D;->fill(Ljava/awt/Shape;)V
+    invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/PPGraphics2D;->fill(Ljava/awt/Shape;)V
 
     return-void
 .end method
@@ -971,9 +965,9 @@
 .end method
 
 .method public fillRoundRect(IIIIII)V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Ljava/awt/geom/RoundRectangle2D$Float;
+    new-instance v0, Ljava/awt/geom/RoundRectangle2D$Float;
 
     int-to-float v1, p1
 
@@ -987,11 +981,9 @@
 
     int-to-float v6, p6
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Ljava/awt/geom/RoundRectangle2D$Float;-><init>(FFFFFF)V
 
-    invoke-virtual {p0, v7}, Lorg/apache/poi/hslf/model/PPGraphics2D;->fill(Ljava/awt/Shape;)V
+    invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/PPGraphics2D;->fill(Ljava/awt/Shape;)V
 
     return-void
 .end method
@@ -1240,18 +1232,12 @@
 .end method
 
 .method public rotate(DDD)V
-    .locals 7
+    .locals 0
 
     .line 2
-    iget-object v0, p0, Lorg/apache/poi/hslf/model/PPGraphics2D;->_transform:Ljava/awt/geom/AffineTransform;
+    iget-object p0, p0, Lorg/apache/poi/hslf/model/PPGraphics2D;->_transform:Ljava/awt/geom/AffineTransform;
 
-    move-wide v1, p1
-
-    move-wide v3, p3
-
-    move-wide v5, p5
-
-    invoke-virtual/range {v0 .. v6}, Ljava/awt/geom/AffineTransform;->rotate(DDD)V
+    invoke-virtual/range {p0 .. p6}, Ljava/awt/geom/AffineTransform;->rotate(DDD)V
 
     return-void
 .end method
@@ -1342,7 +1328,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput-object p1, p0, Lorg/apache/poi/hslf/model/PPGraphics2D;->_paint:Ljava/awt/Paint;
@@ -1356,6 +1342,7 @@
     iput-object p1, p0, Lorg/apache/poi/hslf/model/PPGraphics2D;->_foreground:Ljava/awt/Color;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

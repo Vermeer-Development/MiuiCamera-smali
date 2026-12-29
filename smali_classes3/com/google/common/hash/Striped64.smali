@@ -44,9 +44,6 @@
 .field volatile transient busy:I
 
 .field volatile transient cells:[Lcom/google/common/hash/Striped64$Cell;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -262,10 +259,6 @@
 
 .method public final retryUpdate(J[IZ)V
     .locals 16
-    .param p3    # [I
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     move-object/from16 v1, p0
 
@@ -340,7 +333,7 @@
 
     if-nez v10, :cond_4
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/common/hash/Striped64;->casBusy()Z
+    invoke-virtual {v1}, Lcom/google/common/hash/Striped64;->casBusy()Z
 
     move-result v10
 
@@ -442,7 +435,7 @@
 
     if-nez v11, :cond_c
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/common/hash/Striped64;->casBusy()Z
+    invoke-virtual {v1}, Lcom/google/common/hash/Striped64;->casBusy()Z
 
     move-result v11
 
@@ -519,7 +512,7 @@
 
     if-ne v10, v9, :cond_f
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/common/hash/Striped64;->casBusy()Z
+    invoke-virtual {v1}, Lcom/google/common/hash/Striped64;->casBusy()Z
 
     move-result v10
 

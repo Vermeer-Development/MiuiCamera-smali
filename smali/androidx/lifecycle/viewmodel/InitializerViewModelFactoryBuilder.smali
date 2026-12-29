@@ -18,14 +18,14 @@
         "()V",
         "Landroidx/lifecycle/ViewModel;",
         "T",
-        "LGf/d;",
+        "LJf/d;",
         "clazz",
         "Lkotlin/Function1;",
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         "initializer",
-        "Lkf/A;",
+        "Lnf/x;",
         "addInitializer",
-        "(LGf/d;Lzf/l;)V",
+        "(LJf/d;LCf/l;)V",
         "Landroidx/lifecycle/ViewModelProvider$Factory;",
         "build",
         "()Landroidx/lifecycle/ViewModelProvider$Factory;",
@@ -74,16 +74,16 @@
 
 
 # virtual methods
-.method public final addInitializer(LGf/d;Lzf/l;)V
+.method public final addInitializer(LJf/d;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Landroidx/lifecycle/ViewModel;",
             ">(",
-            "LGf/d<",
+            "LJf/d<",
             "TT;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             "+TT;>;)V"
@@ -102,11 +102,11 @@
 
     new-instance v0, Landroidx/lifecycle/viewmodel/ViewModelInitializer;
 
-    invoke-static {p1}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p1}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p1
 
-    invoke-direct {v0, p1, p2}, Landroidx/lifecycle/viewmodel/ViewModelInitializer;-><init>(Ljava/lang/Class;Lzf/l;)V
+    invoke-direct {v0, p1, p2}, Landroidx/lifecycle/viewmodel/ViewModelInitializer;-><init>(Ljava/lang/Class;LCf/l;)V
 
     invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 

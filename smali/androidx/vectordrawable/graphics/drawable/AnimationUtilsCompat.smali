@@ -163,7 +163,7 @@
     goto :goto_1
 
     :cond_7
-    const-string v1, "overshootInterpolator"
+    const-string/jumbo v1, "overshootInterpolator"
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -208,7 +208,7 @@
     goto/16 :goto_0
 
     :cond_a
-    const-string v1, "pathInterpolator"
+    const-string/jumbo v1, "pathInterpolator"
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

@@ -12,11 +12,11 @@
         "T",
         "Landroidx/datastore/core/StorageConnection;",
         "readData",
-        "(Landroidx/datastore/core/StorageConnection;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/datastore/core/StorageConnection;Lrf/e;)Ljava/lang/Object;",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeData",
-        "(Landroidx/datastore/core/StorageConnection;Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/datastore/core/StorageConnection;Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x2
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public static final readData(Landroidx/datastore/core/StorageConnection;Lof/e;)Ljava/lang/Object;
+.method public static final readData(Landroidx/datastore/core/StorageConnection;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -39,7 +39,7 @@
             ">(",
             "Landroidx/datastore/core/StorageConnection<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -49,16 +49,16 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Landroidx/datastore/core/StorageConnectionKt$readData$2;-><init>(Lof/e;)V
+    invoke-direct {v0, v1}, Landroidx/datastore/core/StorageConnectionKt$readData$2;-><init>(Lrf/e;)V
 
-    invoke-interface {p0, v0, p1}, Landroidx/datastore/core/StorageConnection;->readScope(Lzf/q;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, v0, p1}, Landroidx/datastore/core/StorageConnection;->readScope(LCf/q;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final writeData(Landroidx/datastore/core/StorageConnection;Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public static final writeData(Landroidx/datastore/core/StorageConnection;Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -67,9 +67,9 @@
             ">(",
             "Landroidx/datastore/core/StorageConnection<",
             "TT;>;TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -79,20 +79,20 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, v1}, Landroidx/datastore/core/StorageConnectionKt$writeData$2;-><init>(Ljava/lang/Object;Lof/e;)V
+    invoke-direct {v0, p1, v1}, Landroidx/datastore/core/StorageConnectionKt$writeData$2;-><init>(Ljava/lang/Object;Lrf/e;)V
 
-    invoke-interface {p0, v0, p2}, Landroidx/datastore/core/StorageConnection;->writeScope(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, v0, p2}, Landroidx/datastore/core/StorageConnection;->writeScope(LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

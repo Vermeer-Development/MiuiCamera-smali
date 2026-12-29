@@ -4,606 +4,1212 @@
 
 
 # static fields
-.field public static final h:[B
-
-.field public static final i:[B
-
-
-# instance fields
-.field public a:[B
-
-.field public b:I
-
-.field public c:I
-
-.field public d:Z
-
-.field public e:I
-
-.field public final f:I
-
-.field public g:I
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    const/4 v0, 0x2
-
-    new-array v0, v0, [B
-
-    fill-array-data v0, :array_0
-
-    sput-object v0, Lqj/a;->h:[B
-
-    const/16 v0, 0x7b
-
-    new-array v0, v0, [B
-
-    fill-array-data v0, :array_1
-
-    sput-object v0, Lqj/a;->i:[B
-
-    return-void
-
-    :array_0
-    .array-data 1
-        0xdt
-        0xat
-    .end array-data
-
-    nop
-
-    :array_1
-    .array-data 1
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        0x3et
-        -0x1t
-        0x3et
-        -0x1t
-        0x3ft
-        0x34t
-        0x35t
-        0x36t
-        0x37t
-        0x38t
-        0x39t
-        0x3at
-        0x3bt
-        0x3ct
-        0x3dt
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        0x0t
-        0x1t
-        0x2t
-        0x3t
-        0x4t
-        0x5t
-        0x6t
-        0x7t
-        0x8t
-        0x9t
-        0xat
-        0xbt
-        0xct
-        0xdt
-        0xet
-        0xft
-        0x10t
-        0x11t
-        0x12t
-        0x13t
-        0x14t
-        0x15t
-        0x16t
-        0x17t
-        0x18t
-        0x19t
-        -0x1t
-        -0x1t
-        -0x1t
-        -0x1t
-        0x3ft
-        -0x1t
-        0x1at
-        0x1bt
-        0x1ct
-        0x1dt
-        0x1et
-        0x1ft
-        0x20t
-        0x21t
-        0x22t
-        0x23t
-        0x24t
-        0x25t
-        0x26t
-        0x27t
-        0x28t
-        0x29t
-        0x2at
-        0x2bt
-        0x2ct
-        0x2dt
-        0x2et
-        0x2ft
-        0x30t
-        0x31t
-        0x32t
-        0x33t
-    .end array-data
-.end method
+.field public static final abc_background_cache_hint_selector_material_dark:I = 0x7f060005
 
-.method public constructor <init>()V
-    .locals 5
+.field public static final abc_background_cache_hint_selector_material_light:I = 0x7f060006
 
-    sget-object v0, Lqj/a;->h:[B
+.field public static final abc_btn_colored_borderless_text_material:I = 0x7f060007
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public static final abc_btn_colored_text_material:I = 0x7f060008
 
-    const/4 v1, 0x0
+.field public static final abc_color_highlight_material:I = 0x7f060009
 
-    :goto_0
-    const/4 v2, 0x2
+.field public static final abc_decor_view_status_guard:I = 0x7f06000a
 
-    if-ge v1, v2, :cond_2
+.field public static final abc_decor_view_status_guard_light:I = 0x7f06000b
 
-    aget-byte v2, v0, v1
+.field public static final abc_hint_foreground_material_dark:I = 0x7f06000c
 
-    const/16 v3, 0x3d
+.field public static final abc_hint_foreground_material_light:I = 0x7f06000d
 
-    if-eq v3, v2, :cond_1
+.field public static final abc_primary_text_disable_only_material_dark:I = 0x7f06000e
 
-    if-ltz v2, :cond_0
+.field public static final abc_primary_text_disable_only_material_light:I = 0x7f06000f
 
-    sget-object v3, Lqj/a;->i:[B
+.field public static final abc_primary_text_material_dark:I = 0x7f060010
 
-    const/16 v4, 0x7b
+.field public static final abc_primary_text_material_light:I = 0x7f060011
 
-    if-ge v2, v4, :cond_0
+.field public static final abc_search_url_text:I = 0x7f060012
 
-    aget-byte v2, v3, v2
+.field public static final abc_search_url_text_normal:I = 0x7f060013
 
-    const/4 v3, -0x1
+.field public static final abc_search_url_text_pressed:I = 0x7f060014
 
-    if-ne v2, v3, :cond_1
+.field public static final abc_search_url_text_selected:I = 0x7f060015
 
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
+.field public static final abc_secondary_text_material_dark:I = 0x7f060016
 
-    goto :goto_0
+.field public static final abc_secondary_text_material_light:I = 0x7f060017
 
-    :cond_1
-    const-string p0, "UTF-8"
+.field public static final abc_tint_btn_checkable:I = 0x7f060018
 
-    :try_start_0
-    new-instance v1, Ljava/lang/String;
+.field public static final abc_tint_default:I = 0x7f060019
 
-    invoke-direct {v1, v0, p0}, Ljava/lang/String;-><init>([BLjava/lang/String;)V
-    :try_end_0
-    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
+.field public static final abc_tint_edittext:I = 0x7f06001a
 
-    new-instance p0, Ljava/lang/IllegalArgumentException;
+.field public static final abc_tint_seek_thumb:I = 0x7f06001b
 
-    const-string v0, "lineSeparator must not contain base64 characters: ["
+.field public static final abc_tint_spinner:I = 0x7f06001c
 
-    const-string v2, "]"
+.field public static final abc_tint_switch_track:I = 0x7f06001d
 
-    invoke-static {v0, v1, v2}, LB3/d;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+.field public static final accent_material_dark:I = 0x7f06001e
 
-    move-result-object v0
+.field public static final accent_material_light:I = 0x7f06001f
 
-    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+.field public static final androidx_core_ripple_material_light:I = 0x7f06003c
 
-    throw p0
+.field public static final androidx_core_secondary_text_default_material_light:I = 0x7f06003d
 
-    :catch_0
-    move-exception p0
+.field public static final background_floating_material_dark:I = 0x7f06004c
 
-    new-instance v0, Ljava/lang/IllegalStateException;
+.field public static final background_floating_material_light:I = 0x7f06004d
 
-    new-instance v1, Ljava/lang/StringBuffer;
+.field public static final background_material_dark:I = 0x7f06004e
 
-    const-string v2, "UTF-8: "
+.field public static final background_material_light:I = 0x7f06004f
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuffer;-><init>(Ljava/lang/String;)V
+.field public static final bright_foreground_disabled_material_dark:I = 0x7f06009a
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuffer;->append(Ljava/lang/Object;)Ljava/lang/StringBuffer;
+.field public static final bright_foreground_disabled_material_light:I = 0x7f06009b
 
-    invoke-virtual {v1}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
+.field public static final bright_foreground_inverse_material_dark:I = 0x7f06009c
 
-    move-result-object p0
+.field public static final bright_foreground_inverse_material_light:I = 0x7f06009d
 
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+.field public static final bright_foreground_material_dark:I = 0x7f06009e
 
-    throw v0
+.field public static final bright_foreground_material_light:I = 0x7f06009f
 
-    :cond_2
-    const/4 v0, 0x3
+.field public static final button_material_dark:I = 0x7f0600a5
 
-    iput v0, p0, Lqj/a;->f:I
+.field public static final button_material_light:I = 0x7f0600a6
 
-    return-void
-.end method
+.field public static final dim_foreground_disabled_material_dark:I = 0x7f06010c
 
-.method public static b([B)[B
-    .locals 6
+.field public static final dim_foreground_disabled_material_light:I = 0x7f06010d
 
-    new-instance v0, Lqj/a;
+.field public static final dim_foreground_material_dark:I = 0x7f06010e
 
-    invoke-direct {v0}, Lqj/a;-><init>()V
+.field public static final dim_foreground_material_light:I = 0x7f06010f
 
-    const/4 v1, 0x0
+.field public static final error_color_material_dark:I = 0x7f060124
 
-    iput-object v1, v0, Lqj/a;->a:[B
+.field public static final error_color_material_light:I = 0x7f060125
 
-    const/4 v2, 0x0
+.field public static final foreground_material_dark:I = 0x7f060132
 
-    iput v2, v0, Lqj/a;->b:I
+.field public static final foreground_material_light:I = 0x7f060133
 
-    iput v2, v0, Lqj/a;->c:I
+.field public static final highlighted_text_material_dark:I = 0x7f06014e
 
-    iput v2, v0, Lqj/a;->e:I
+.field public static final highlighted_text_material_light:I = 0x7f06014f
 
-    iput-boolean v2, v0, Lqj/a;->d:Z
+.field public static final material_blue_grey_800:I = 0x7f06034a
 
-    if-eqz p0, :cond_2
+.field public static final material_blue_grey_900:I = 0x7f06034b
 
-    array-length v3, p0
+.field public static final material_blue_grey_950:I = 0x7f06034c
 
-    if-nez v3, :cond_0
+.field public static final material_deep_teal_200:I = 0x7f06034e
 
-    goto :goto_0
+.field public static final material_deep_teal_500:I = 0x7f06034f
 
-    :cond_0
-    array-length v3, p0
+.field public static final material_grey_100:I = 0x7f06039a
 
-    invoke-virtual {v0, v3, p0}, Lqj/a;->a(I[B)V
+.field public static final material_grey_300:I = 0x7f06039b
 
-    const/4 v3, -0x1
+.field public static final material_grey_50:I = 0x7f06039c
 
-    invoke-virtual {v0, v3, p0}, Lqj/a;->a(I[B)V
+.field public static final material_grey_600:I = 0x7f06039d
 
-    iget p0, v0, Lqj/a;->b:I
+.field public static final material_grey_800:I = 0x7f06039e
 
-    new-array v3, p0, [B
+.field public static final material_grey_850:I = 0x7f06039f
 
-    iget-object v4, v0, Lqj/a;->a:[B
+.field public static final material_grey_900:I = 0x7f0603a0
 
-    if-eqz v4, :cond_1
+.field public static final miuix_color_apricotorange_dark_level1:I = 0x7f0606ae
 
-    iget v4, v0, Lqj/a;->c:I
+.field public static final miuix_color_apricotorange_dark_level2:I = 0x7f0606af
 
-    sub-int v4, p0, v4
+.field public static final miuix_color_apricotorange_light_level1:I = 0x7f0606b0
 
-    invoke-static {v4, p0}, Ljava/lang/Math;->min(II)I
+.field public static final miuix_color_apricotorange_light_level2:I = 0x7f0606b1
 
-    move-result p0
+.field public static final miuix_color_black_level1:I = 0x7f0606b2
 
-    iget-object v4, v0, Lqj/a;->a:[B
+.field public static final miuix_color_black_level10:I = 0x7f0606b3
 
-    iget v5, v0, Lqj/a;->c:I
+.field public static final miuix_color_black_level1_1:I = 0x7f0606b4
 
-    invoke-static {v4, v5, v3, v2, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+.field public static final miuix_color_black_level2:I = 0x7f0606b5
 
-    iget v2, v0, Lqj/a;->c:I
+.field public static final miuix_color_black_level3:I = 0x7f0606b6
 
-    add-int/2addr v2, p0
+.field public static final miuix_color_black_level3_1:I = 0x7f0606b7
 
-    iput v2, v0, Lqj/a;->c:I
+.field public static final miuix_color_black_level4:I = 0x7f0606b8
 
-    iget p0, v0, Lqj/a;->b:I
+.field public static final miuix_color_black_level4_1:I = 0x7f0606b9
 
-    if-lt v2, p0, :cond_1
+.field public static final miuix_color_black_level5:I = 0x7f0606ba
 
-    iput-object v1, v0, Lqj/a;->a:[B
+.field public static final miuix_color_black_level6:I = 0x7f0606bb
 
-    :cond_1
-    move-object p0, v3
+.field public static final miuix_color_black_level6_1:I = 0x7f0606bc
 
-    :cond_2
-    :goto_0
-    return-object p0
-.end method
+.field public static final miuix_color_black_level6_2:I = 0x7f0606bd
 
+.field public static final miuix_color_black_level7:I = 0x7f0606be
 
-# virtual methods
-.method public final a(I[B)V
-    .locals 10
+.field public static final miuix_color_black_level8:I = 0x7f0606bf
 
-    iget-boolean v0, p0, Lqj/a;->d:Z
+.field public static final miuix_color_black_level9:I = 0x7f0606c0
 
-    if-eqz v0, :cond_0
+.field public static final miuix_color_black_solid_10:I = 0x7f0606c1
 
-    return-void
+.field public static final miuix_color_black_solid_100:I = 0x7f0606c2
 
-    :cond_0
-    const/4 v0, 0x1
+.field public static final miuix_color_black_solid_20:I = 0x7f0606c3
 
-    if-gez p1, :cond_1
+.field public static final miuix_color_black_solid_30:I = 0x7f0606c4
 
-    iput-boolean v0, p0, Lqj/a;->d:Z
+.field public static final miuix_color_black_solid_40:I = 0x7f0606c5
 
-    :cond_1
-    const/4 v1, 0x0
+.field public static final miuix_color_black_solid_45:I = 0x7f0606c6
 
-    move v2, v1
+.field public static final miuix_color_black_solid_50:I = 0x7f0606c7
 
-    :goto_0
-    const/4 v3, 0x3
+.field public static final miuix_color_black_solid_60:I = 0x7f0606c8
 
-    iget v4, p0, Lqj/a;->f:I
+.field public static final miuix_color_black_solid_65:I = 0x7f0606c9
 
-    if-ge v1, p1, :cond_4
+.field public static final miuix_color_black_solid_70:I = 0x7f0606ca
 
-    invoke-virtual {p0, v4}, Lqj/a;->c(I)V
+.field public static final miuix_color_black_solid_75:I = 0x7f0606cb
 
-    add-int/lit8 v5, v2, 0x1
+.field public static final miuix_color_black_solid_80:I = 0x7f0606cc
 
-    aget-byte v2, p2, v2
+.field public static final miuix_color_black_solid_90:I = 0x7f0606cd
 
-    const/16 v6, 0x3d
+.field public static final miuix_color_blue_dark_level1:I = 0x7f0606ce
 
-    if-ne v2, v6, :cond_2
+.field public static final miuix_color_blue_dark_level2:I = 0x7f0606cf
 
-    iput-boolean v0, p0, Lqj/a;->d:Z
+.field public static final miuix_color_blue_dark_level3:I = 0x7f0606d0
 
-    goto :goto_1
+.field public static final miuix_color_blue_dark_primary_default:I = 0x7f0606d1
 
-    :cond_2
-    if-ltz v2, :cond_3
+.field public static final miuix_color_blue_dark_primary_disable:I = 0x7f0606d2
 
-    const/16 v4, 0x7b
+.field public static final miuix_color_blue_dark_primary_hover:I = 0x7f0606d3
 
-    if-ge v2, v4, :cond_3
+.field public static final miuix_color_blue_dark_primary_pressed:I = 0x7f0606d4
 
-    sget-object v4, Lqj/a;->i:[B
+.field public static final miuix_color_blue_dark_secondary_default:I = 0x7f0606d5
 
-    aget-byte v2, v4, v2
+.field public static final miuix_color_blue_dark_secondary_disable:I = 0x7f0606d6
 
-    if-ltz v2, :cond_3
+.field public static final miuix_color_blue_dark_secondary_hover:I = 0x7f0606d7
 
-    iget v4, p0, Lqj/a;->e:I
+.field public static final miuix_color_blue_dark_secondary_pressed:I = 0x7f0606d8
 
-    add-int/2addr v4, v0
+.field public static final miuix_color_blue_dark_solid_level1:I = 0x7f0606d9
 
-    rem-int/lit8 v4, v4, 0x4
+.field public static final miuix_color_blue_dark_solid_level2:I = 0x7f0606da
 
-    iput v4, p0, Lqj/a;->e:I
+.field public static final miuix_color_blue_dark_solid_level3:I = 0x7f0606db
 
-    iget v6, p0, Lqj/a;->g:I
+.field public static final miuix_color_blue_light_level1:I = 0x7f0606dc
 
-    shl-int/lit8 v6, v6, 0x6
+.field public static final miuix_color_blue_light_level2:I = 0x7f0606dd
 
-    add-int/2addr v6, v2
+.field public static final miuix_color_blue_light_level3:I = 0x7f0606de
 
-    iput v6, p0, Lqj/a;->g:I
+.field public static final miuix_color_blue_light_primary_default:I = 0x7f0606df
 
-    if-nez v4, :cond_3
+.field public static final miuix_color_blue_light_primary_disable:I = 0x7f0606e0
 
-    iget-object v2, p0, Lqj/a;->a:[B
+.field public static final miuix_color_blue_light_primary_hover:I = 0x7f0606e1
 
-    iget v4, p0, Lqj/a;->b:I
+.field public static final miuix_color_blue_light_primary_pressed:I = 0x7f0606e2
 
-    add-int/lit8 v7, v4, 0x1
+.field public static final miuix_color_blue_light_secondary_default:I = 0x7f0606e3
 
-    iput v7, p0, Lqj/a;->b:I
+.field public static final miuix_color_blue_light_secondary_disable:I = 0x7f0606e4
 
-    shr-int/lit8 v8, v6, 0x10
+.field public static final miuix_color_blue_light_secondary_hover:I = 0x7f0606e5
 
-    and-int/lit16 v8, v8, 0xff
+.field public static final miuix_color_blue_light_secondary_pressed:I = 0x7f0606e6
 
-    int-to-byte v8, v8
+.field public static final miuix_color_blue_light_solid_level1:I = 0x7f0606e7
 
-    aput-byte v8, v2, v4
+.field public static final miuix_color_blue_light_solid_level2:I = 0x7f0606e8
 
-    add-int/lit8 v8, v4, 0x2
+.field public static final miuix_color_blue_light_solid_level3:I = 0x7f0606e9
 
-    iput v8, p0, Lqj/a;->b:I
+.field public static final miuix_color_blue_solid_10:I = 0x7f0606ea
 
-    shr-int/lit8 v9, v6, 0x8
+.field public static final miuix_color_blue_solid_100:I = 0x7f0606eb
 
-    and-int/lit16 v9, v9, 0xff
+.field public static final miuix_color_blue_solid_20:I = 0x7f0606ec
 
-    int-to-byte v9, v9
+.field public static final miuix_color_blue_solid_30:I = 0x7f0606ed
 
-    aput-byte v9, v2, v7
+.field public static final miuix_color_blue_solid_40:I = 0x7f0606ee
 
-    add-int/2addr v4, v3
+.field public static final miuix_color_blue_solid_50:I = 0x7f0606ef
 
-    iput v4, p0, Lqj/a;->b:I
+.field public static final miuix_color_blue_solid_60:I = 0x7f0606f0
 
-    and-int/lit16 v3, v6, 0xff
+.field public static final miuix_color_blue_solid_70:I = 0x7f0606f1
 
-    int-to-byte v3, v3
+.field public static final miuix_color_blue_solid_80:I = 0x7f0606f2
 
-    aput-byte v3, v2, v8
+.field public static final miuix_color_blue_solid_90:I = 0x7f0606f3
 
-    :cond_3
-    add-int/lit8 v1, v1, 0x1
+.field public static final miuix_color_chartreuse_dark_level1:I = 0x7f0606f4
 
-    move v2, v5
+.field public static final miuix_color_chartreuse_light_level1:I = 0x7f0606f5
 
-    goto :goto_0
+.field public static final miuix_color_cyan_dark_level1:I = 0x7f0606f6
 
-    :cond_4
-    :goto_1
-    iget-boolean p1, p0, Lqj/a;->d:Z
+.field public static final miuix_color_cyan_light_level1:I = 0x7f0606f7
 
-    if-eqz p1, :cond_7
+.field public static final miuix_color_dark_hovered_mask:I = 0x7f0606f8
 
-    iget p1, p0, Lqj/a;->e:I
+.field public static final miuix_color_dark_pressed_mask:I = 0x7f0606f9
 
-    if-eqz p1, :cond_7
+.field public static final miuix_color_deep_orange_dark_level1:I = 0x7f0606fa
 
-    invoke-virtual {p0, v4}, Lqj/a;->c(I)V
+.field public static final miuix_color_deep_orange_dark_level2:I = 0x7f0606fb
 
-    iget p1, p0, Lqj/a;->e:I
+.field public static final miuix_color_deep_orange_dark_level3:I = 0x7f0606fc
 
-    const/4 p2, 0x2
+.field public static final miuix_color_deep_orange_dark_primary_default:I = 0x7f0606fd
 
-    if-eq p1, p2, :cond_6
+.field public static final miuix_color_deep_orange_dark_primary_disable:I = 0x7f0606fe
 
-    if-eq p1, v3, :cond_5
+.field public static final miuix_color_deep_orange_dark_primary_hover:I = 0x7f0606ff
 
-    goto :goto_2
+.field public static final miuix_color_deep_orange_dark_primary_pressed:I = 0x7f060700
 
-    :cond_5
-    iget p1, p0, Lqj/a;->g:I
+.field public static final miuix_color_deep_orange_dark_secondary_default:I = 0x7f060701
 
-    shr-int/lit8 v0, p1, 0x2
+.field public static final miuix_color_deep_orange_dark_secondary_disable:I = 0x7f060702
 
-    iput v0, p0, Lqj/a;->g:I
+.field public static final miuix_color_deep_orange_dark_secondary_hover:I = 0x7f060703
 
-    iget-object v1, p0, Lqj/a;->a:[B
+.field public static final miuix_color_deep_orange_dark_secondary_pressed:I = 0x7f060704
 
-    iget v2, p0, Lqj/a;->b:I
+.field public static final miuix_color_deep_orange_dark_solid_level1:I = 0x7f060705
 
-    add-int/lit8 v3, v2, 0x1
+.field public static final miuix_color_deep_orange_dark_solid_level2:I = 0x7f060706
 
-    iput v3, p0, Lqj/a;->b:I
+.field public static final miuix_color_deep_orange_dark_solid_level3:I = 0x7f060707
 
-    shr-int/lit8 p1, p1, 0xa
+.field public static final miuix_color_deep_orange_light_level1:I = 0x7f060708
 
-    and-int/lit16 p1, p1, 0xff
+.field public static final miuix_color_deep_orange_light_level2:I = 0x7f060709
 
-    int-to-byte p1, p1
+.field public static final miuix_color_deep_orange_light_level3:I = 0x7f06070a
 
-    aput-byte p1, v1, v2
+.field public static final miuix_color_deep_orange_light_primary_default:I = 0x7f06070b
 
-    add-int/2addr v2, p2
+.field public static final miuix_color_deep_orange_light_primary_disable:I = 0x7f06070c
 
-    iput v2, p0, Lqj/a;->b:I
+.field public static final miuix_color_deep_orange_light_primary_hover:I = 0x7f06070d
 
-    and-int/lit16 p0, v0, 0xff
+.field public static final miuix_color_deep_orange_light_primary_pressed:I = 0x7f06070e
 
-    int-to-byte p0, p0
+.field public static final miuix_color_deep_orange_light_secondary_default:I = 0x7f06070f
 
-    aput-byte p0, v1, v3
+.field public static final miuix_color_deep_orange_light_secondary_disable:I = 0x7f060710
 
-    goto :goto_2
+.field public static final miuix_color_deep_orange_light_secondary_hover:I = 0x7f060711
 
-    :cond_6
-    iget p1, p0, Lqj/a;->g:I
+.field public static final miuix_color_deep_orange_light_secondary_pressed:I = 0x7f060712
 
-    shr-int/lit8 p1, p1, 0x4
+.field public static final miuix_color_deep_orange_light_solid_level1:I = 0x7f060713
 
-    iput p1, p0, Lqj/a;->g:I
+.field public static final miuix_color_deep_orange_light_solid_level2:I = 0x7f060714
 
-    iget-object p2, p0, Lqj/a;->a:[B
+.field public static final miuix_color_deep_orange_light_solid_level3:I = 0x7f060715
 
-    iget v0, p0, Lqj/a;->b:I
+.field public static final miuix_color_deep_red_dark_level1:I = 0x7f060716
 
-    add-int/lit8 v1, v0, 0x1
+.field public static final miuix_color_deep_red_dark_level2:I = 0x7f060717
 
-    iput v1, p0, Lqj/a;->b:I
+.field public static final miuix_color_deep_red_dark_level3:I = 0x7f060718
 
-    and-int/lit16 p0, p1, 0xff
+.field public static final miuix_color_deep_red_dark_primary_default:I = 0x7f060719
 
-    int-to-byte p0, p0
+.field public static final miuix_color_deep_red_dark_primary_disable:I = 0x7f06071a
 
-    aput-byte p0, p2, v0
+.field public static final miuix_color_deep_red_dark_primary_hover:I = 0x7f06071b
 
-    :cond_7
-    :goto_2
-    return-void
-.end method
+.field public static final miuix_color_deep_red_dark_primary_pressed:I = 0x7f06071c
 
-.method public final c(I)V
-    .locals 3
+.field public static final miuix_color_deep_red_dark_secondary_default:I = 0x7f06071d
 
-    iget-object v0, p0, Lqj/a;->a:[B
+.field public static final miuix_color_deep_red_dark_secondary_disable:I = 0x7f06071e
 
-    if-eqz v0, :cond_0
+.field public static final miuix_color_deep_red_dark_secondary_hover:I = 0x7f06071f
 
-    array-length v1, v0
+.field public static final miuix_color_deep_red_dark_secondary_pressed:I = 0x7f060720
 
-    iget v2, p0, Lqj/a;->b:I
+.field public static final miuix_color_deep_red_dark_solid_level1:I = 0x7f060721
 
-    add-int/2addr v2, p1
+.field public static final miuix_color_deep_red_dark_solid_level2:I = 0x7f060722
 
-    if-ge v1, v2, :cond_2
+.field public static final miuix_color_deep_red_dark_solid_level3:I = 0x7f060723
 
-    :cond_0
-    const/4 p1, 0x0
+.field public static final miuix_color_deep_red_light_level1:I = 0x7f060724
 
-    if-nez v0, :cond_1
+.field public static final miuix_color_deep_red_light_level2:I = 0x7f060725
 
-    const/16 v0, 0x2000
+.field public static final miuix_color_deep_red_light_level3:I = 0x7f060726
 
-    new-array v0, v0, [B
+.field public static final miuix_color_deep_red_light_primary_default:I = 0x7f060727
 
-    iput-object v0, p0, Lqj/a;->a:[B
+.field public static final miuix_color_deep_red_light_primary_disable:I = 0x7f060728
 
-    iput p1, p0, Lqj/a;->b:I
+.field public static final miuix_color_deep_red_light_primary_hover:I = 0x7f060729
 
-    iput p1, p0, Lqj/a;->c:I
+.field public static final miuix_color_deep_red_light_primary_pressed:I = 0x7f06072a
 
-    goto :goto_0
+.field public static final miuix_color_deep_red_light_secondary_default:I = 0x7f06072b
 
-    :cond_1
-    array-length v1, v0
+.field public static final miuix_color_deep_red_light_secondary_disable:I = 0x7f06072c
 
-    mul-int/lit8 v1, v1, 0x2
+.field public static final miuix_color_deep_red_light_secondary_hover:I = 0x7f06072d
 
-    new-array v1, v1, [B
+.field public static final miuix_color_deep_red_light_secondary_pressed:I = 0x7f06072e
 
-    array-length v2, v0
+.field public static final miuix_color_deep_red_light_solid_level1:I = 0x7f06072f
 
-    invoke-static {v0, p1, v1, p1, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+.field public static final miuix_color_deep_red_light_solid_level2:I = 0x7f060730
 
-    iput-object v1, p0, Lqj/a;->a:[B
+.field public static final miuix_color_deep_red_light_solid_level3:I = 0x7f060731
 
-    :cond_2
-    :goto_0
-    return-void
-.end method
+.field public static final miuix_color_deeporange_solid_10:I = 0x7f060732
+
+.field public static final miuix_color_deeporange_solid_100:I = 0x7f060733
+
+.field public static final miuix_color_deeporange_solid_20:I = 0x7f060734
+
+.field public static final miuix_color_deeporange_solid_30:I = 0x7f060735
+
+.field public static final miuix_color_deeporange_solid_40:I = 0x7f060736
+
+.field public static final miuix_color_deeporange_solid_50:I = 0x7f060737
+
+.field public static final miuix_color_deeporange_solid_60:I = 0x7f060738
+
+.field public static final miuix_color_deeporange_solid_70:I = 0x7f060739
+
+.field public static final miuix_color_deeporange_solid_80:I = 0x7f06073a
+
+.field public static final miuix_color_deeporange_solid_90:I = 0x7f06073b
+
+.field public static final miuix_color_fg_common_state_dark:I = 0x7f06073c
+
+.field public static final miuix_color_fg_common_state_light:I = 0x7f06073d
+
+.field public static final miuix_color_green_dark_level1:I = 0x7f06073e
+
+.field public static final miuix_color_green_dark_level2:I = 0x7f06073f
+
+.field public static final miuix_color_green_dark_level3:I = 0x7f060740
+
+.field public static final miuix_color_green_dark_primary_default:I = 0x7f060741
+
+.field public static final miuix_color_green_dark_primary_disable:I = 0x7f060742
+
+.field public static final miuix_color_green_dark_primary_hover:I = 0x7f060743
+
+.field public static final miuix_color_green_dark_primary_pressed:I = 0x7f060744
+
+.field public static final miuix_color_green_dark_secondary_default:I = 0x7f060745
+
+.field public static final miuix_color_green_dark_secondary_disable:I = 0x7f060746
+
+.field public static final miuix_color_green_dark_secondary_hover:I = 0x7f060747
+
+.field public static final miuix_color_green_dark_secondary_pressed:I = 0x7f060748
+
+.field public static final miuix_color_green_dark_solid_level1:I = 0x7f060749
+
+.field public static final miuix_color_green_dark_solid_level2:I = 0x7f06074a
+
+.field public static final miuix_color_green_dark_solid_level3:I = 0x7f06074b
+
+.field public static final miuix_color_green_light_level1:I = 0x7f06074c
+
+.field public static final miuix_color_green_light_level2:I = 0x7f06074d
+
+.field public static final miuix_color_green_light_level3:I = 0x7f06074e
+
+.field public static final miuix_color_green_light_primary_default:I = 0x7f06074f
+
+.field public static final miuix_color_green_light_primary_disable:I = 0x7f060750
+
+.field public static final miuix_color_green_light_primary_hover:I = 0x7f060751
+
+.field public static final miuix_color_green_light_primary_pressed:I = 0x7f060752
+
+.field public static final miuix_color_green_light_secondary_default:I = 0x7f060753
+
+.field public static final miuix_color_green_light_secondary_disable:I = 0x7f060754
+
+.field public static final miuix_color_green_light_secondary_hover:I = 0x7f060755
+
+.field public static final miuix_color_green_light_secondary_pressed:I = 0x7f060756
+
+.field public static final miuix_color_green_light_solid_level1:I = 0x7f060757
+
+.field public static final miuix_color_green_light_solid_level2:I = 0x7f060758
+
+.field public static final miuix_color_green_light_solid_level3:I = 0x7f060759
+
+.field public static final miuix_color_green_solid_10:I = 0x7f06075a
+
+.field public static final miuix_color_green_solid_100:I = 0x7f06075b
+
+.field public static final miuix_color_green_solid_20:I = 0x7f06075c
+
+.field public static final miuix_color_green_solid_30:I = 0x7f06075d
+
+.field public static final miuix_color_green_solid_40:I = 0x7f06075e
+
+.field public static final miuix_color_green_solid_50:I = 0x7f06075f
+
+.field public static final miuix_color_green_solid_60:I = 0x7f060760
+
+.field public static final miuix_color_green_solid_70:I = 0x7f060761
+
+.field public static final miuix_color_green_solid_80:I = 0x7f060762
+
+.field public static final miuix_color_green_solid_90:I = 0x7f060763
+
+.field public static final miuix_color_grey_dark_level1:I = 0x7f060764
+
+.field public static final miuix_color_grey_dark_level2:I = 0x7f060765
+
+.field public static final miuix_color_grey_dark_level3:I = 0x7f060766
+
+.field public static final miuix_color_grey_dark_primary_default:I = 0x7f060767
+
+.field public static final miuix_color_grey_dark_primary_disable:I = 0x7f060768
+
+.field public static final miuix_color_grey_dark_primary_hover:I = 0x7f060769
+
+.field public static final miuix_color_grey_dark_primary_pressed:I = 0x7f06076a
+
+.field public static final miuix_color_grey_dark_secondary_default:I = 0x7f06076b
+
+.field public static final miuix_color_grey_dark_secondary_disable:I = 0x7f06076c
+
+.field public static final miuix_color_grey_dark_secondary_hover:I = 0x7f06076d
+
+.field public static final miuix_color_grey_dark_secondary_pressed:I = 0x7f06076e
+
+.field public static final miuix_color_grey_dark_solid_level1:I = 0x7f06076f
+
+.field public static final miuix_color_grey_dark_solid_level2:I = 0x7f060770
+
+.field public static final miuix_color_grey_dark_solid_level3:I = 0x7f060771
+
+.field public static final miuix_color_grey_light_level1:I = 0x7f060772
+
+.field public static final miuix_color_grey_light_level2:I = 0x7f060773
+
+.field public static final miuix_color_grey_light_level3:I = 0x7f060774
+
+.field public static final miuix_color_grey_light_primary_default:I = 0x7f060775
+
+.field public static final miuix_color_grey_light_primary_disable:I = 0x7f060776
+
+.field public static final miuix_color_grey_light_primary_hover:I = 0x7f060777
+
+.field public static final miuix_color_grey_light_primary_pressed:I = 0x7f060778
+
+.field public static final miuix_color_grey_light_secondary_default:I = 0x7f060779
+
+.field public static final miuix_color_grey_light_secondary_disable:I = 0x7f06077a
+
+.field public static final miuix_color_grey_light_secondary_hover:I = 0x7f06077b
+
+.field public static final miuix_color_grey_light_secondary_pressed:I = 0x7f06077c
+
+.field public static final miuix_color_grey_light_solid_level1:I = 0x7f06077d
+
+.field public static final miuix_color_grey_light_solid_level2:I = 0x7f06077e
+
+.field public static final miuix_color_grey_light_solid_level3:I = 0x7f06077f
+
+.field public static final miuix_color_grey_solid_10:I = 0x7f060780
+
+.field public static final miuix_color_grey_solid_100:I = 0x7f060781
+
+.field public static final miuix_color_grey_solid_20:I = 0x7f060782
+
+.field public static final miuix_color_grey_solid_30:I = 0x7f060783
+
+.field public static final miuix_color_grey_solid_40:I = 0x7f060784
+
+.field public static final miuix_color_grey_solid_50:I = 0x7f060785
+
+.field public static final miuix_color_grey_solid_60:I = 0x7f060786
+
+.field public static final miuix_color_grey_solid_70:I = 0x7f060787
+
+.field public static final miuix_color_grey_solid_80:I = 0x7f060788
+
+.field public static final miuix_color_grey_solid_90:I = 0x7f060789
+
+.field public static final miuix_color_lemonyellow_dark_level1:I = 0x7f06078a
+
+.field public static final miuix_color_lemonyellow_light_level1:I = 0x7f06078b
+
+.field public static final miuix_color_light_hovered_mask:I = 0x7f06078c
+
+.field public static final miuix_color_light_pressed_mask:I = 0x7f06078d
+
+.field public static final miuix_color_magenta_dark_level1:I = 0x7f06078e
+
+.field public static final miuix_color_magenta_light_level1:I = 0x7f06078f
+
+.field public static final miuix_color_orange_dark_level1:I = 0x7f060790
+
+.field public static final miuix_color_orange_dark_level2:I = 0x7f060791
+
+.field public static final miuix_color_orange_dark_level3:I = 0x7f060792
+
+.field public static final miuix_color_orange_dark_primary_default:I = 0x7f060793
+
+.field public static final miuix_color_orange_dark_primary_disable:I = 0x7f060794
+
+.field public static final miuix_color_orange_dark_primary_hover:I = 0x7f060795
+
+.field public static final miuix_color_orange_dark_primary_pressed:I = 0x7f060796
+
+.field public static final miuix_color_orange_dark_secondary_default:I = 0x7f060797
+
+.field public static final miuix_color_orange_dark_secondary_disable:I = 0x7f060798
+
+.field public static final miuix_color_orange_dark_secondary_hover:I = 0x7f060799
+
+.field public static final miuix_color_orange_dark_secondary_pressed:I = 0x7f06079a
+
+.field public static final miuix_color_orange_dark_solid_level1:I = 0x7f06079b
+
+.field public static final miuix_color_orange_dark_solid_level2:I = 0x7f06079c
+
+.field public static final miuix_color_orange_dark_solid_level3:I = 0x7f06079d
+
+.field public static final miuix_color_orange_light_level1:I = 0x7f06079e
+
+.field public static final miuix_color_orange_light_level2:I = 0x7f06079f
+
+.field public static final miuix_color_orange_light_level3:I = 0x7f0607a0
+
+.field public static final miuix_color_orange_light_primary_default:I = 0x7f0607a1
+
+.field public static final miuix_color_orange_light_primary_disable:I = 0x7f0607a2
+
+.field public static final miuix_color_orange_light_primary_hover:I = 0x7f0607a3
+
+.field public static final miuix_color_orange_light_primary_pressed:I = 0x7f0607a4
+
+.field public static final miuix_color_orange_light_secondary_default:I = 0x7f0607a5
+
+.field public static final miuix_color_orange_light_secondary_disable:I = 0x7f0607a6
+
+.field public static final miuix_color_orange_light_secondary_hover:I = 0x7f0607a7
+
+.field public static final miuix_color_orange_light_secondary_pressed:I = 0x7f0607a8
+
+.field public static final miuix_color_orange_light_solid_level1:I = 0x7f0607a9
+
+.field public static final miuix_color_orange_light_solid_level2:I = 0x7f0607aa
+
+.field public static final miuix_color_orange_light_solid_level3:I = 0x7f0607ab
+
+.field public static final miuix_color_orange_solid_10:I = 0x7f0607ac
+
+.field public static final miuix_color_orange_solid_100:I = 0x7f0607ad
+
+.field public static final miuix_color_orange_solid_20:I = 0x7f0607ae
+
+.field public static final miuix_color_orange_solid_30:I = 0x7f0607af
+
+.field public static final miuix_color_orange_solid_40:I = 0x7f0607b0
+
+.field public static final miuix_color_orange_solid_50:I = 0x7f0607b1
+
+.field public static final miuix_color_orange_solid_60:I = 0x7f0607b2
+
+.field public static final miuix_color_orange_solid_70:I = 0x7f0607b3
+
+.field public static final miuix_color_orange_solid_80:I = 0x7f0607b4
+
+.field public static final miuix_color_orange_solid_90:I = 0x7f0607b5
+
+.field public static final miuix_color_pure_black:I = 0x7f0607b6
+
+.field public static final miuix_color_pure_white:I = 0x7f0607b7
+
+.field public static final miuix_color_purple_dark_level1:I = 0x7f0607b8
+
+.field public static final miuix_color_purple_dark_level2:I = 0x7f0607b9
+
+.field public static final miuix_color_purple_dark_level3:I = 0x7f0607ba
+
+.field public static final miuix_color_purple_dark_primary_default:I = 0x7f0607bb
+
+.field public static final miuix_color_purple_dark_primary_disable:I = 0x7f0607bc
+
+.field public static final miuix_color_purple_dark_primary_hover:I = 0x7f0607bd
+
+.field public static final miuix_color_purple_dark_primary_pressed:I = 0x7f0607be
+
+.field public static final miuix_color_purple_dark_secondary_default:I = 0x7f0607bf
+
+.field public static final miuix_color_purple_dark_secondary_disable:I = 0x7f0607c0
+
+.field public static final miuix_color_purple_dark_secondary_hover:I = 0x7f0607c1
+
+.field public static final miuix_color_purple_dark_secondary_pressed:I = 0x7f0607c2
+
+.field public static final miuix_color_purple_dark_solid_level1:I = 0x7f0607c3
+
+.field public static final miuix_color_purple_dark_solid_level2:I = 0x7f0607c4
+
+.field public static final miuix_color_purple_dark_solid_level3:I = 0x7f0607c5
+
+.field public static final miuix_color_purple_light_level1:I = 0x7f0607c6
+
+.field public static final miuix_color_purple_light_level2:I = 0x7f0607c7
+
+.field public static final miuix_color_purple_light_level3:I = 0x7f0607c8
+
+.field public static final miuix_color_purple_light_primary_default:I = 0x7f0607c9
+
+.field public static final miuix_color_purple_light_primary_disable:I = 0x7f0607ca
+
+.field public static final miuix_color_purple_light_primary_hover:I = 0x7f0607cb
+
+.field public static final miuix_color_purple_light_primary_pressed:I = 0x7f0607cc
+
+.field public static final miuix_color_purple_light_secondary_default:I = 0x7f0607cd
+
+.field public static final miuix_color_purple_light_secondary_disable:I = 0x7f0607ce
+
+.field public static final miuix_color_purple_light_secondary_hover:I = 0x7f0607cf
+
+.field public static final miuix_color_purple_light_secondary_pressed:I = 0x7f0607d0
+
+.field public static final miuix_color_purple_light_solid_level1:I = 0x7f0607d1
+
+.field public static final miuix_color_purple_light_solid_level2:I = 0x7f0607d2
+
+.field public static final miuix_color_purple_light_solid_level3:I = 0x7f0607d3
+
+.field public static final miuix_color_purple_solid_10:I = 0x7f0607d4
+
+.field public static final miuix_color_purple_solid_100:I = 0x7f0607d5
+
+.field public static final miuix_color_purple_solid_20:I = 0x7f0607d6
+
+.field public static final miuix_color_purple_solid_30:I = 0x7f0607d7
+
+.field public static final miuix_color_purple_solid_40:I = 0x7f0607d8
+
+.field public static final miuix_color_purple_solid_50:I = 0x7f0607d9
+
+.field public static final miuix_color_purple_solid_60:I = 0x7f0607da
+
+.field public static final miuix_color_purple_solid_70:I = 0x7f0607db
+
+.field public static final miuix_color_purple_solid_80:I = 0x7f0607dc
+
+.field public static final miuix_color_purple_solid_90:I = 0x7f0607dd
+
+.field public static final miuix_color_red_dark_level1:I = 0x7f0607de
+
+.field public static final miuix_color_red_dark_level2:I = 0x7f0607df
+
+.field public static final miuix_color_red_dark_level3:I = 0x7f0607e0
+
+.field public static final miuix_color_red_dark_primary_default:I = 0x7f0607e1
+
+.field public static final miuix_color_red_dark_primary_disable:I = 0x7f0607e2
+
+.field public static final miuix_color_red_dark_primary_hover:I = 0x7f0607e3
+
+.field public static final miuix_color_red_dark_primary_pressed:I = 0x7f0607e4
+
+.field public static final miuix_color_red_dark_secondary_default:I = 0x7f0607e5
+
+.field public static final miuix_color_red_dark_secondary_disable:I = 0x7f0607e6
+
+.field public static final miuix_color_red_dark_secondary_hover:I = 0x7f0607e7
+
+.field public static final miuix_color_red_dark_secondary_pressed:I = 0x7f0607e8
+
+.field public static final miuix_color_red_dark_solid_level1:I = 0x7f0607e9
+
+.field public static final miuix_color_red_dark_solid_level2:I = 0x7f0607ea
+
+.field public static final miuix_color_red_dark_solid_level3:I = 0x7f0607eb
+
+.field public static final miuix_color_red_light_level1:I = 0x7f0607ec
+
+.field public static final miuix_color_red_light_level2:I = 0x7f0607ed
+
+.field public static final miuix_color_red_light_level3:I = 0x7f0607ee
+
+.field public static final miuix_color_red_light_primary_default:I = 0x7f0607ef
+
+.field public static final miuix_color_red_light_primary_disable:I = 0x7f0607f0
+
+.field public static final miuix_color_red_light_primary_hover:I = 0x7f0607f1
+
+.field public static final miuix_color_red_light_primary_pressed:I = 0x7f0607f2
+
+.field public static final miuix_color_red_light_secondary_default:I = 0x7f0607f3
+
+.field public static final miuix_color_red_light_secondary_disable:I = 0x7f0607f4
+
+.field public static final miuix_color_red_light_secondary_hover:I = 0x7f0607f5
+
+.field public static final miuix_color_red_light_secondary_pressed:I = 0x7f0607f6
+
+.field public static final miuix_color_red_light_solid_level1:I = 0x7f0607f7
+
+.field public static final miuix_color_red_light_solid_level2:I = 0x7f0607f8
+
+.field public static final miuix_color_red_light_solid_level3:I = 0x7f0607f9
+
+.field public static final miuix_color_red_solid_10:I = 0x7f0607fa
+
+.field public static final miuix_color_red_solid_100:I = 0x7f0607fb
+
+.field public static final miuix_color_red_solid_20:I = 0x7f0607fc
+
+.field public static final miuix_color_red_solid_30:I = 0x7f0607fd
+
+.field public static final miuix_color_red_solid_40:I = 0x7f0607fe
+
+.field public static final miuix_color_red_solid_50:I = 0x7f0607ff
+
+.field public static final miuix_color_red_solid_60:I = 0x7f060800
+
+.field public static final miuix_color_red_solid_70:I = 0x7f060801
+
+.field public static final miuix_color_red_solid_80:I = 0x7f060802
+
+.field public static final miuix_color_red_solid_90:I = 0x7f060803
+
+.field public static final miuix_color_skyblue_dark_level1:I = 0x7f060804
+
+.field public static final miuix_color_skyblue_light_level1:I = 0x7f060805
+
+.field public static final miuix_color_teal_solid_10:I = 0x7f060806
+
+.field public static final miuix_color_teal_solid_100:I = 0x7f060807
+
+.field public static final miuix_color_teal_solid_20:I = 0x7f060808
+
+.field public static final miuix_color_teal_solid_30:I = 0x7f060809
+
+.field public static final miuix_color_teal_solid_40:I = 0x7f06080a
+
+.field public static final miuix_color_teal_solid_50:I = 0x7f06080b
+
+.field public static final miuix_color_teal_solid_60:I = 0x7f06080c
+
+.field public static final miuix_color_teal_solid_70:I = 0x7f06080d
+
+.field public static final miuix_color_teal_solid_80:I = 0x7f06080e
+
+.field public static final miuix_color_teal_solid_90:I = 0x7f06080f
+
+.field public static final miuix_color_transparent:I = 0x7f060810
+
+.field public static final miuix_color_turquoise_dark_level1:I = 0x7f060811
+
+.field public static final miuix_color_turquoise_light_level1:I = 0x7f060812
+
+.field public static final miuix_color_violet_dark_level1:I = 0x7f060813
+
+.field public static final miuix_color_violet_light_level1:I = 0x7f060814
+
+.field public static final miuix_color_white_level1:I = 0x7f060815
+
+.field public static final miuix_color_white_level10:I = 0x7f060816
+
+.field public static final miuix_color_white_level1_1:I = 0x7f060817
+
+.field public static final miuix_color_white_level2:I = 0x7f060818
+
+.field public static final miuix_color_white_level3:I = 0x7f060819
+
+.field public static final miuix_color_white_level3_1:I = 0x7f06081a
+
+.field public static final miuix_color_white_level3_2:I = 0x7f06081b
+
+.field public static final miuix_color_white_level3_3:I = 0x7f06081c
+
+.field public static final miuix_color_white_level4:I = 0x7f06081d
+
+.field public static final miuix_color_white_level5:I = 0x7f06081e
+
+.field public static final miuix_color_white_level6:I = 0x7f06081f
+
+.field public static final miuix_color_white_level7:I = 0x7f060820
+
+.field public static final miuix_color_white_level8:I = 0x7f060821
+
+.field public static final miuix_color_white_level9:I = 0x7f060822
+
+.field public static final miuix_color_white_level9_1:I = 0x7f060823
+
+.field public static final miuix_color_white_solid_10:I = 0x7f060824
+
+.field public static final miuix_color_white_solid_100:I = 0x7f060825
+
+.field public static final miuix_color_white_solid_20:I = 0x7f060826
+
+.field public static final miuix_color_white_solid_25:I = 0x7f060827
+
+.field public static final miuix_color_white_solid_30:I = 0x7f060828
+
+.field public static final miuix_color_white_solid_40:I = 0x7f060829
+
+.field public static final miuix_color_white_solid_50:I = 0x7f06082a
+
+.field public static final miuix_color_white_solid_60:I = 0x7f06082b
+
+.field public static final miuix_color_white_solid_70:I = 0x7f06082c
+
+.field public static final miuix_color_white_solid_80:I = 0x7f06082d
+
+.field public static final miuix_color_white_solid_90:I = 0x7f06082e
+
+.field public static final miuix_color_yellow_dark_level1:I = 0x7f06082f
+
+.field public static final miuix_color_yellow_dark_level2:I = 0x7f060830
+
+.field public static final miuix_color_yellow_dark_level3:I = 0x7f060831
+
+.field public static final miuix_color_yellow_dark_primary_default:I = 0x7f060832
+
+.field public static final miuix_color_yellow_dark_primary_disable:I = 0x7f060833
+
+.field public static final miuix_color_yellow_dark_primary_hover:I = 0x7f060834
+
+.field public static final miuix_color_yellow_dark_primary_pressed:I = 0x7f060835
+
+.field public static final miuix_color_yellow_dark_secondary_default:I = 0x7f060836
+
+.field public static final miuix_color_yellow_dark_secondary_disable:I = 0x7f060837
+
+.field public static final miuix_color_yellow_dark_secondary_hover:I = 0x7f060838
+
+.field public static final miuix_color_yellow_dark_secondary_pressed:I = 0x7f060839
+
+.field public static final miuix_color_yellow_dark_solid_level1:I = 0x7f06083a
+
+.field public static final miuix_color_yellow_dark_solid_level2:I = 0x7f06083b
+
+.field public static final miuix_color_yellow_dark_solid_level3:I = 0x7f06083c
+
+.field public static final miuix_color_yellow_light_level1:I = 0x7f06083d
+
+.field public static final miuix_color_yellow_light_level2:I = 0x7f06083e
+
+.field public static final miuix_color_yellow_light_level3:I = 0x7f06083f
+
+.field public static final miuix_color_yellow_light_primary_default:I = 0x7f060840
+
+.field public static final miuix_color_yellow_light_primary_disable:I = 0x7f060841
+
+.field public static final miuix_color_yellow_light_primary_hover:I = 0x7f060842
+
+.field public static final miuix_color_yellow_light_primary_pressed:I = 0x7f060843
+
+.field public static final miuix_color_yellow_light_secondary_default:I = 0x7f060844
+
+.field public static final miuix_color_yellow_light_secondary_disable:I = 0x7f060845
+
+.field public static final miuix_color_yellow_light_secondary_hover:I = 0x7f060846
+
+.field public static final miuix_color_yellow_light_secondary_pressed:I = 0x7f060847
+
+.field public static final miuix_color_yellow_light_solid_level1:I = 0x7f060848
+
+.field public static final miuix_color_yellow_light_solid_level2:I = 0x7f060849
+
+.field public static final miuix_color_yellow_light_solid_level3:I = 0x7f06084a
+
+.field public static final miuix_color_yellow_solid_10:I = 0x7f06084b
+
+.field public static final miuix_color_yellow_solid_100:I = 0x7f06084c
+
+.field public static final miuix_color_yellow_solid_20:I = 0x7f06084d
+
+.field public static final miuix_color_yellow_solid_30:I = 0x7f06084e
+
+.field public static final miuix_color_yellow_solid_40:I = 0x7f06084f
+
+.field public static final miuix_color_yellow_solid_50:I = 0x7f060850
+
+.field public static final miuix_color_yellow_solid_60:I = 0x7f060851
+
+.field public static final miuix_color_yellow_solid_70:I = 0x7f060852
+
+.field public static final miuix_color_yellow_solid_80:I = 0x7f060853
+
+.field public static final miuix_color_yellow_solid_90:I = 0x7f060854
+
+.field public static final miuix_default_color_action_icon_tint_dark:I = 0x7f060860
+
+.field public static final miuix_default_color_action_icon_tint_light:I = 0x7f060861
+
+.field public static final miuix_default_color_caution_container_dark:I = 0x7f060862
+
+.field public static final miuix_default_color_caution_container_light:I = 0x7f060863
+
+.field public static final miuix_default_color_caution_dark:I = 0x7f060864
+
+.field public static final miuix_default_color_caution_light:I = 0x7f060865
+
+.field public static final miuix_default_color_container_list_dark:I = 0x7f060866
+
+.field public static final miuix_default_color_container_list_light:I = 0x7f060867
+
+.field public static final miuix_default_color_container_list_solid_dark:I = 0x7f060868
+
+.field public static final miuix_default_color_container_list_solid_light:I = 0x7f060869
+
+.field public static final miuix_default_color_container_notice_bar_dark:I = 0x7f06086a
+
+.field public static final miuix_default_color_container_notice_bar_light:I = 0x7f06086b
+
+.field public static final miuix_default_color_error_container_dark:I = 0x7f06086c
+
+.field public static final miuix_default_color_error_container_light:I = 0x7f06086d
+
+.field public static final miuix_default_color_error_dark:I = 0x7f06086e
+
+.field public static final miuix_default_color_error_light:I = 0x7f06086f
+
+.field public static final miuix_default_color_mask_dark:I = 0x7f060870
+
+.field public static final miuix_default_color_mask_light:I = 0x7f060871
+
+.field public static final miuix_default_color_mask_menu_dark:I = 0x7f060872
+
+.field public static final miuix_default_color_mask_menu_light:I = 0x7f060873
+
+.field public static final miuix_default_color_on_caution_dark:I = 0x7f060874
+
+.field public static final miuix_default_color_on_caution_light:I = 0x7f060875
+
+.field public static final miuix_default_color_on_error_dark:I = 0x7f060876
+
+.field public static final miuix_default_color_on_error_light:I = 0x7f060877
+
+.field public static final miuix_default_color_on_primary_dark:I = 0x7f060878
+
+.field public static final miuix_default_color_on_primary_light:I = 0x7f060879
+
+.field public static final miuix_default_color_on_secondary_dark:I = 0x7f06087a
+
+.field public static final miuix_default_color_on_secondary_light:I = 0x7f06087b
+
+.field public static final miuix_default_color_on_surface_dark:I = 0x7f06087c
+
+.field public static final miuix_default_color_on_surface_empty_state_dark:I = 0x7f06087d
+
+.field public static final miuix_default_color_on_surface_empty_state_light:I = 0x7f06087e
+
+.field public static final miuix_default_color_on_surface_light:I = 0x7f06087f
+
+.field public static final miuix_default_color_on_surface_octonary_dark:I = 0x7f060880
+
+.field public static final miuix_default_color_on_surface_octonary_light:I = 0x7f060881
+
+.field public static final miuix_default_color_on_surface_quaternary_dark:I = 0x7f060882
+
+.field public static final miuix_default_color_on_surface_quaternary_light:I = 0x7f060883
+
+.field public static final miuix_default_color_on_surface_secondary_dark:I = 0x7f060884
+
+.field public static final miuix_default_color_on_surface_secondary_light:I = 0x7f060885
+
+.field public static final miuix_default_color_on_surface_tertiary_dark:I = 0x7f060886
+
+.field public static final miuix_default_color_on_surface_tertiary_light:I = 0x7f060887
+
+.field public static final miuix_default_color_on_tertiary_dark:I = 0x7f060888
+
+.field public static final miuix_default_color_on_tertiary_light:I = 0x7f060889
+
+.field public static final miuix_default_color_outline_dark:I = 0x7f06088a
+
+.field public static final miuix_default_color_outline_light:I = 0x7f06088b
+
+.field public static final miuix_default_color_primary_dark:I = 0x7f06088c
+
+.field public static final miuix_default_color_primary_light:I = 0x7f06088d
+
+.field public static final miuix_default_color_secondary_dark:I = 0x7f06088e
+
+.field public static final miuix_default_color_secondary_light:I = 0x7f06088f
+
+.field public static final miuix_default_color_surface_container_dark:I = 0x7f060890
+
+.field public static final miuix_default_color_surface_container_high_dark:I = 0x7f060891
+
+.field public static final miuix_default_color_surface_container_high_light:I = 0x7f060892
+
+.field public static final miuix_default_color_surface_container_light:I = 0x7f060893
+
+.field public static final miuix_default_color_surface_container_list_dark:I = 0x7f060894
+
+.field public static final miuix_default_color_surface_container_list_light:I = 0x7f060895
+
+.field public static final miuix_default_color_surface_container_list_solid_dark:I = 0x7f060896
+
+.field public static final miuix_default_color_surface_container_list_solid_light:I = 0x7f060897
+
+.field public static final miuix_default_color_surface_container_low_dark:I = 0x7f060898
+
+.field public static final miuix_default_color_surface_container_low_light:I = 0x7f060899
+
+.field public static final miuix_default_color_surface_container_medium_dark:I = 0x7f06089a
+
+.field public static final miuix_default_color_surface_container_medium_light:I = 0x7f06089b
+
+.field public static final miuix_default_color_surface_dark:I = 0x7f06089c
+
+.field public static final miuix_default_color_surface_high_dark:I = 0x7f06089d
+
+.field public static final miuix_default_color_surface_high_light:I = 0x7f06089e
+
+.field public static final miuix_default_color_surface_highest_dark:I = 0x7f06089f
+
+.field public static final miuix_default_color_surface_highest_light:I = 0x7f0608a0
+
+.field public static final miuix_default_color_surface_light:I = 0x7f0608a1
+
+.field public static final miuix_default_color_surface_low_dark:I = 0x7f0608a2
+
+.field public static final miuix_default_color_surface_low_light:I = 0x7f0608a3
+
+.field public static final miuix_default_color_surface_medium_dark:I = 0x7f0608a4
+
+.field public static final miuix_default_color_surface_medium_light:I = 0x7f0608a5
+
+.field public static final miuix_default_color_surface_notice_bar_dark:I = 0x7f0608a6
+
+.field public static final miuix_default_color_surface_notice_bar_light:I = 0x7f0608a7
+
+.field public static final miuix_default_color_surface_popwindow_dark:I = 0x7f0608a8
+
+.field public static final miuix_default_color_surface_popwindow_light:I = 0x7f0608a9
+
+.field public static final miuix_default_color_tertiary_dark:I = 0x7f0608aa
+
+.field public static final miuix_default_color_tertiary_light:I = 0x7f0608ab
+
+.field public static final miuix_folme_color_blink_tint:I = 0x7f0608ac
+
+.field public static final miuix_folme_color_hover_tint:I = 0x7f0608ad
+
+.field public static final miuix_folme_color_hover_tint_dark:I = 0x7f0608ae
+
+.field public static final miuix_folme_color_hover_tint_light:I = 0x7f0608af
+
+.field public static final miuix_folme_color_touch_tint:I = 0x7f0608b0
+
+.field public static final miuix_folme_color_touch_tint_dark:I = 0x7f0608b1
+
+.field public static final miuix_folme_color_touch_tint_dark_p1:I = 0x7f0608b2
+
+.field public static final miuix_folme_color_touch_tint_dark_p2:I = 0x7f0608b3
+
+.field public static final miuix_folme_color_touch_tint_dark_p3:I = 0x7f0608b4
+
+.field public static final miuix_folme_color_touch_tint_light:I = 0x7f0608b5
+
+.field public static final miuix_folme_color_touch_tint_light_p1:I = 0x7f0608b6
+
+.field public static final miuix_folme_color_touch_tint_light_p2:I = 0x7f0608b7
+
+.field public static final miuix_folme_color_touch_tint_light_p3:I = 0x7f0608b8
+
+.field public static final notification_action_color_filter:I = 0x7f06099e
+
+.field public static final notification_icon_bg_color:I = 0x7f06099f
+
+.field public static final primary_dark_material_dark:I = 0x7f0609e0
+
+.field public static final primary_dark_material_light:I = 0x7f0609e1
+
+.field public static final primary_material_dark:I = 0x7f0609e2
+
+.field public static final primary_material_light:I = 0x7f0609e3
+
+.field public static final primary_text_default_material_dark:I = 0x7f0609e5
+
+.field public static final primary_text_default_material_light:I = 0x7f0609e6
+
+.field public static final primary_text_disabled_material_dark:I = 0x7f0609e7
+
+.field public static final primary_text_disabled_material_light:I = 0x7f0609e8
+
+.field public static final ripple_material_dark:I = 0x7f0609f9
+
+.field public static final ripple_material_light:I = 0x7f0609fa
+
+.field public static final secondary_text_default_material_dark:I = 0x7f060a01
+
+.field public static final secondary_text_default_material_light:I = 0x7f060a02
+
+.field public static final secondary_text_disabled_material_dark:I = 0x7f060a03
+
+.field public static final secondary_text_disabled_material_light:I = 0x7f060a04
+
+.field public static final switch_thumb_disabled_material_dark:I = 0x7f060a44
+
+.field public static final switch_thumb_disabled_material_light:I = 0x7f060a45
+
+.field public static final switch_thumb_material_dark:I = 0x7f060a46
+
+.field public static final switch_thumb_material_light:I = 0x7f060a47
+
+.field public static final switch_thumb_normal_material_dark:I = 0x7f060a48
+
+.field public static final switch_thumb_normal_material_light:I = 0x7f060a49
+
+.field public static final tooltip_background_dark:I = 0x7f060aa2
+
+.field public static final tooltip_background_light:I = 0x7f060aa3
+
+.field public static final visual_check_borderlayout_bg_stroke_color:I = 0x7f060add
+
+.field public static final visual_check_text_color:I = 0x7f060ade
+
+.field public static final visual_check_text_color_red:I = 0x7f060adf
+
+.field public static final visual_check_textview_checked_text_color:I = 0x7f060ae0
+
+.field public static final visual_check_textview_checked_text_color_red:I = 0x7f060ae1
+
+.field public static final visual_check_textview_unchecked_text_color:I = 0x7f060ae2

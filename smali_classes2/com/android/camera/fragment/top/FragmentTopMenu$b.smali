@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->Kf(I)V
+    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->Lf(I)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -36,7 +36,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu$b;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {v0, p1}, Lcom/android/camera/fragment/top/ExtraAdapter;->getItemViewType(I)I
 
@@ -46,7 +46,7 @@
 
     if-ne p1, v0, :cond_0
 
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     return p0
 

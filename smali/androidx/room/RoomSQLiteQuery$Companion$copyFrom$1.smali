@@ -27,7 +27,7 @@
         "index",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindBlob",
         "(I[B)V",
         "",

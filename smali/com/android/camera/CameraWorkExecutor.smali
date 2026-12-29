@@ -63,13 +63,13 @@
 
     sget-object v6, Lcom/android/camera/CameraWorkExecutor;->mWorkQueue:Ljava/util/concurrent/BlockingQueue;
 
-    new-instance v7, LA/l3;
+    new-instance v7, LC/L2;
 
     const/4 v0, 0x5
 
     const-string v1, "Work"
 
-    invoke-direct {v7, v1, v0}, LA/l3;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v7, v1, v0}, LC/L2;-><init>(Ljava/lang/String;I)V
 
     sget-object v8, Lcom/android/camera/CameraWorkExecutor;->sDefaultHandler:Ljava/util/concurrent/RejectedExecutionHandler;
 
@@ -103,7 +103,7 @@
 
     const-string v1, "execute, work queue size: "
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 

@@ -34,7 +34,7 @@
 
 .field public h:Landroid/view/View;
 
-.field public i:LYh/b;
+.field public i:Lci/b;
 
 .field public j:Z
 
@@ -94,7 +94,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setTranslationY(F)V
 
-    iget-object v2, v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object v2, v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     invoke-virtual {v1}, Landroid/view/View;->getTranslationY()F
 
@@ -132,7 +132,7 @@
 
     if-eqz p2, :cond_2
 
-    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     if-eqz p2, :cond_1
 
@@ -156,9 +156,9 @@
 
     invoke-virtual {v1, p1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->setContentViewTranslation(F)V
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
-    invoke-interface {p0, v2, v3}, LYh/b;->a(II)V
+    invoke-interface {p0, v2, v3}, Lci/b;->a(II)V
 
     goto :goto_0
 
@@ -182,7 +182,7 @@
     goto :goto_0
 
     :cond_2
-    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     if-eqz p2, :cond_3
 
@@ -222,9 +222,9 @@
 
     invoke-virtual {v1, p1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->setContentViewTranslation(F)V
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
-    invoke-interface {p0, v2, v3}, LYh/b;->a(II)V
+    invoke-interface {p0, v2, v3}, Lci/b;->a(II)V
 
     goto :goto_0
 
@@ -247,7 +247,7 @@
 
     :cond_4
     :goto_0
-    iget-object p0, v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iget-object p0, v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     if-eqz p0, :cond_5
 
@@ -259,7 +259,7 @@
     return-void
 .end method
 
-.method public final d(Z)V
+.method public final e(Z)V
     .locals 7
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->n:Lmiuix/appcompat/internal/app/widget/SearchActionModeView;
@@ -339,16 +339,16 @@
     check-cast v2, Landroid/view/View;
 
     :cond_3
-    instance-of v1, v2, LYh/b;
+    instance-of v1, v2, Lci/b;
 
     if-eqz v1, :cond_4
 
-    check-cast v2, LYh/b;
+    check-cast v2, Lci/b;
 
-    iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     :cond_4
-    iget v1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->n0:I
+    iget v1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:I
 
     const v2, 0x7fffffff
 
@@ -370,7 +370,7 @@
 
     aget v1, v1, v3
 
-    iput v1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->n0:I
+    iput v1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:I
 
     :cond_5
     iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->h:Landroid/view/View;
@@ -411,11 +411,11 @@
 
     if-eqz v2, :cond_d
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     if-eqz v2, :cond_9
 
-    invoke-interface {v2}, LYh/b;->getNestedScrollableValue()I
+    invoke-interface {v2}, Lci/b;->getNestedScrollableValue()I
 
     move-result v2
 
@@ -477,7 +477,7 @@
 
     invoke-virtual {v2}, Landroid/view/View;->getTop()I
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     if-eqz v2, :cond_d
 
@@ -512,7 +512,7 @@
 
     aget v2, v2, v3
 
-    iget v4, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->n0:I
+    iget v4, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:I
 
     sub-int/2addr v2, v4
 
@@ -597,12 +597,12 @@
 
     iget p0, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s:I
 
-    invoke-virtual {v0, p0, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f(II)V
+    invoke-virtual {v0, p0, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g(II)V
 
-    goto :goto_6
+    return-void
 
     :cond_11
-    iget-object p1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iget-object p1, v0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     if-eqz p1, :cond_12
 
@@ -658,7 +658,7 @@
 
     if-nez p1, :cond_16
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     if-eqz p1, :cond_16
 
@@ -676,18 +676,17 @@
 
     invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->setContentViewTranslation(F)V
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
-    invoke-interface {p0, v1, v1}, LYh/b;->a(II)V
+    invoke-interface {p0, v1, v1}, Lci/b;->a(II)V
 
-    invoke-virtual {v0, v1, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f(II)V
+    invoke-virtual {v0, v1, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g(II)V
 
     :cond_16
-    :goto_6
     return-void
 .end method
 
-.method public final f(Z)V
+.method public final g(Z)V
     .locals 5
 
     const/4 v0, 0x0
@@ -698,7 +697,7 @@
 
     if-nez p1, :cond_3
 
-    iget-object p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iget-object p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     if-eqz p1, :cond_0
 
@@ -711,11 +710,11 @@
 
     if-nez p1, :cond_2
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     if-eqz p1, :cond_1
 
-    invoke-interface {p1, v1, v1}, LYh/b;->a(II)V
+    invoke-interface {p1, v1, v1}, Lci/b;->a(II)V
 
     :cond_1
     invoke-virtual {v2, v0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->setContentViewTranslation(F)V
@@ -724,7 +723,7 @@
 
     iget v0, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->A:I
 
-    invoke-virtual {v2, p1, v0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f(II)V
+    invoke-virtual {v2, p1, v0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g(II)V
 
     :cond_2
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->m:Landroid/view/View;
@@ -754,7 +753,7 @@
     goto :goto_1
 
     :cond_3
-    iget-object p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iget-object p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     if-eqz p1, :cond_4
 
@@ -764,7 +763,7 @@
 
     invoke-virtual {p1, v3}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$e$a;->a(I)V
 
-    iget-object p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iget-object p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     check-cast p1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$e$a;
 
@@ -795,13 +794,13 @@
 
     invoke-virtual {v2, v0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->setContentViewTranslation(F)V
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:LYh/b;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->i:Lci/b;
 
     if-eqz p1, :cond_5
 
     iget v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;->k:I
 
-    invoke-interface {p1, v0, v1}, LYh/b;->a(II)V
+    invoke-interface {p1, v0, v1}, Lci/b;->a(II)V
 
     iget p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s:I
 
@@ -811,14 +810,14 @@
 
     add-int/2addr v0, p1
 
-    invoke-virtual {v2, v0, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f(II)V
+    invoke-virtual {v2, v0, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g(II)V
 
     goto :goto_0
 
     :cond_5
     iget p1, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s:I
 
-    invoke-virtual {v2, p1, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f(II)V
+    invoke-virtual {v2, p1, v1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g(II)V
 
     :cond_6
     :goto_0
@@ -870,7 +869,7 @@
 
     invoke-virtual {v2, p0}, Landroid/view/View;->setTranslationY(F)V
 
-    iget-object p0, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object p0, v2, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     invoke-virtual {v2}, Landroid/view/View;->getTranslationY()F
 

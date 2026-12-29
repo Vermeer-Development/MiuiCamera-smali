@@ -106,11 +106,6 @@
 
     return-void
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :catchall_0
     move-exception p1
 
@@ -120,7 +115,9 @@
     :try_end_2
     .catch Landroid/database/SQLException; {:try_start_2 .. :try_end_2} :catch_0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/database/DatabaseIOException;
 
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/database/DatabaseIOException;-><init>(Landroid/database/SQLException;)V
@@ -187,7 +184,7 @@
 
     const-string v0, "ExoPlayerCacheFileMetadata"
 
-    invoke-static {v0, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -287,11 +284,6 @@
 
     return-object v0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
-
     :goto_1
     if-eqz p0, :cond_1
 
@@ -314,7 +306,9 @@
     :try_end_4
     .catch Landroid/database/SQLException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     new-instance v0, Lcom/google/android/exoplayer2/database/DatabaseIOException;
 
     invoke-direct {v0, p0}, Lcom/google/android/exoplayer2/database/DatabaseIOException;-><init>(Landroid/database/SQLException;)V
@@ -404,12 +398,7 @@
     :try_start_2
     invoke-virtual {p2}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -421,10 +410,11 @@
     .catch Landroid/database/SQLException; {:try_start_2 .. :try_end_2} :catch_0
 
     :cond_0
-    :goto_0
     return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/database/DatabaseIOException;
 
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/database/DatabaseIOException;-><init>(Landroid/database/SQLException;)V
@@ -558,11 +548,6 @@
 
     return-void
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
     :goto_1
     invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
 
@@ -570,7 +555,9 @@
     :try_end_2
     .catch Landroid/database/SQLException; {:try_start_2 .. :try_end_2} :catch_0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/database/DatabaseIOException;
 
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/database/DatabaseIOException;-><init>(Landroid/database/SQLException;)V

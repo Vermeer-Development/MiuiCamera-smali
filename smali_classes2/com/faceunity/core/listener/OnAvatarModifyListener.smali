@@ -13,7 +13,7 @@
         "",
         "Lcom/faceunity/core/entity/FUAvatarComponentModifyResult;",
         "result",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCompleted",
         "(Lcom/faceunity/core/entity/FUAvatarComponentModifyResult;)V",
         "lib_core_release"

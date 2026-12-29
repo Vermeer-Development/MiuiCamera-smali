@@ -45,9 +45,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field nextSibling:Lcom/google/common/collect/LinkedListMultimap$Node;
@@ -56,9 +53,6 @@
             "Lcom/google/common/collect/LinkedListMultimap$Node<",
             "TK;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -69,9 +63,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field previousSibling:Lcom/google/common/collect/LinkedListMultimap$Node;
@@ -80,9 +71,6 @@
             "Lcom/google/common/collect/LinkedListMultimap$Node<",
             "TK;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 

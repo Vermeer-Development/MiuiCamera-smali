@@ -111,7 +111,9 @@
     goto :goto_0
 
     :cond_0
-    move v4, v1
+    move v4, v3
+
+    move v3, v1
 
     goto :goto_1
 
@@ -129,24 +131,15 @@
     goto :goto_2
 
     :cond_2
-    move p0, v1
-
-    goto :goto_3
+    move v4, v1
 
     :cond_3
     :goto_2
-    move p0, v3
-
-    :goto_3
     const/4 v5, 0x0
 
     move v1, p1
 
     move v2, p2
-
-    move v3, v4
-
-    move v4, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/material/tabs/TabLayout;->setScrollPosition(IFZZZ)V
 

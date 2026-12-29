@@ -329,12 +329,11 @@
 
     sub-float/2addr p1, p2
 
-    goto :goto_0
+    return p1
 
     :cond_0
     add-float/2addr p1, p2
 
-    :goto_0
     return p1
 .end method
 
@@ -349,12 +348,11 @@
 
     add-float/2addr p1, p2
 
-    goto :goto_0
+    return p1
 
     :cond_0
     sub-float/2addr p1, p2
 
-    :goto_0
     return p1
 .end method
 
@@ -564,7 +562,7 @@
 
     move-result-object v2
 
-    if-eq v1, v2, :cond_0
+    if-eq v1, v2, :cond_1
 
     iget-object v1, p3, Lcom/google/android/material/carousel/CarouselLayoutManager$KeylineRange;->leftOrTop:Lcom/google/android/material/carousel/KeylineState$Keyline;
 
@@ -574,9 +572,15 @@
 
     move-result-object v2
 
-    if-ne v1, v2, :cond_1
+    if-ne v1, v2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return v0
+
+    :cond_1
+    :goto_0
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object p1
@@ -613,10 +617,9 @@
 
     mul-float/2addr p3, p2
 
-    add-float/2addr v0, p3
+    add-float/2addr p3, v0
 
-    :cond_1
-    return v0
+    return p3
 .end method
 
 .method private calculateChildStartForFill(I)F
@@ -758,14 +761,13 @@
 
     move-result p0
 
-    goto :goto_4
+    return p0
 
     :cond_4
     invoke-static {p1, p0}, Ljava/lang/Math;->max(II)I
 
     move-result p0
 
-    :goto_4
     return p0
 .end method
 
@@ -896,20 +898,17 @@
 
     const-string v0, "CarouselLayoutManager"
 
-    invoke-static {p1, p0, v0}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0, v0}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     return v4
 
     :cond_0
     if-ne v0, v2, :cond_1
 
-    goto :goto_0
+    return v2
 
     :cond_1
-    move v2, v4
-
-    :goto_0
-    return v2
+    return v4
 
     :cond_2
     if-nez v0, :cond_4
@@ -920,13 +919,10 @@
 
     if-eqz p0, :cond_3
 
-    goto :goto_1
+    return v1
 
     :cond_3
-    move v1, v2
-
-    :goto_1
-    return v1
+    return v2
 
     :cond_4
     return v4
@@ -934,13 +930,10 @@
     :cond_5
     if-ne v0, v2, :cond_6
 
-    goto :goto_2
+    return v1
 
     :cond_6
-    move v1, v4
-
-    :goto_2
-    return v1
+    return v4
 
     :cond_7
     if-nez v0, :cond_9
@@ -951,7 +944,7 @@
 
     if-eqz p0, :cond_8
 
-    move v1, v2
+    return v2
 
     :cond_8
     return v1
@@ -1767,20 +1760,20 @@
 
     const/4 v1, 0x1
 
-    if-eqz p2, :cond_0
+    if-eqz p2, :cond_1
 
     const/4 p0, 0x0
 
     cmpg-float p0, p1, p0
 
-    if-gez p0, :cond_1
+    if-gez p0, :cond_0
 
-    :goto_0
-    move v0, v1
-
-    goto :goto_1
+    return v1
 
     :cond_0
+    return v0
+
+    :cond_1
     invoke-direct {p0}, Lcom/google/android/material/carousel/CarouselLayoutManager;->getContainerSize()I
 
     move-result p0
@@ -1789,12 +1782,11 @@
 
     cmpl-float p0, p1, p0
 
-    if-lez p0, :cond_1
+    if-lez p0, :cond_2
 
-    goto :goto_0
+    return v1
 
-    :cond_1
-    :goto_1
+    :cond_2
     return v0
 .end method
 
@@ -1821,7 +1813,7 @@
 
     const/4 v1, 0x1
 
-    if-eqz p2, :cond_0
+    if-eqz p2, :cond_1
 
     invoke-direct {p0}, Lcom/google/android/material/carousel/CarouselLayoutManager;->getContainerSize()I
 
@@ -1831,48 +1823,52 @@
 
     cmpl-float p0, p1, p0
 
-    if-lez p0, :cond_1
+    if-lez p0, :cond_0
 
-    :goto_0
-    move v0, v1
-
-    goto :goto_1
+    return v1
 
     :cond_0
+    return v0
+
+    :cond_1
     const/4 p0, 0x0
 
     cmpg-float p0, p1, p0
 
-    if-gez p0, :cond_1
+    if-gez p0, :cond_2
 
-    goto :goto_0
+    return v1
 
-    :cond_1
-    :goto_1
+    :cond_2
     return v0
 .end method
 
 .method private synthetic lambda$new$0(Landroid/view/View;IIIIIIII)V
     .locals 0
 
-    if-ne p2, p6, :cond_0
+    if-ne p2, p6, :cond_1
 
-    if-ne p3, p7, :cond_0
+    if-ne p3, p7, :cond_1
 
-    if-ne p4, p8, :cond_0
+    if-ne p4, p8, :cond_1
 
-    if-eq p5, p9, :cond_1
+    if-eq p5, p9, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    new-instance p2, LA/h0;
+    return-void
+
+    :cond_1
+    :goto_0
+    new-instance p2, LC/m0;
 
     const/16 p3, 0x17
 
-    invoke-direct {p2, p0, p3}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, p3}, LC/m0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    :cond_1
     return-void
 .end method
 
@@ -1883,7 +1879,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x3
@@ -1957,6 +1953,7 @@
     invoke-static {v1, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -2395,13 +2392,12 @@
     .line 2
     invoke-virtual {p1, p2, v0}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
     invoke-virtual {p1, v0, p2}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2758,13 +2754,13 @@
 
     const-string v6, "] and child at index ["
 
-    invoke-static {v0, v2, v1, v5, v6}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v2, v1, v5, v6}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     const-string v1, "]."
 
-    invoke-static {v0, v3, v5, v4, v1}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3, v5, v4, v1}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3305,7 +3301,7 @@
 
     if-ge p1, p2, :cond_1
 
-    move v0, p0
+    return p0
 
     :cond_1
     return v0
@@ -3340,12 +3336,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3366,13 +3361,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public measureChildWithMargins(Landroid/view/View;II)V
@@ -3662,7 +3656,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
@@ -3702,7 +3696,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -4088,12 +4081,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -4159,12 +4151,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -4238,7 +4229,7 @@
 
     const-string v0, "invalid orientation:"
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -4254,13 +4245,19 @@
 
     iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->orientationHelper:Lcom/google/android/material/carousel/CarouselOrientationHelper;
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     iget v0, v0, Lcom/google/android/material/carousel/CarouselOrientationHelper;->orientation:I
 
-    if-eq p1, v0, :cond_3
+    if-eq p1, v0, :cond_2
+
+    goto :goto_1
 
     :cond_2
+    return-void
+
+    :cond_3
+    :goto_1
     invoke-static {p0, p1}, Lcom/google/android/material/carousel/CarouselOrientationHelper;->createOrientationHelper(Lcom/google/android/material/carousel/CarouselLayoutManager;I)Lcom/google/android/material/carousel/CarouselOrientationHelper;
 
     move-result-object p1
@@ -4269,7 +4266,6 @@
 
     invoke-direct {p0}, Lcom/google/android/material/carousel/CarouselLayoutManager;->refreshKeylineState()V
 
-    :cond_3
     return-void
 .end method
 

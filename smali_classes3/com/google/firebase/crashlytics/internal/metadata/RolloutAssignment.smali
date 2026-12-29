@@ -62,7 +62,7 @@
     invoke-direct {v0, p0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
     .line 4
-    const-string/jumbo p0, "rolloutId"
+    const-string p0, "rolloutId"
 
     invoke-virtual {v0, p0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -113,9 +113,7 @@
     move-result-object v3
 
     .line 2
-    new-instance p2, Lcom/google/firebase/crashlytics/internal/metadata/AutoValue_RolloutAssignment;
-
-    move-object v0, p2
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/metadata/AutoValue_RolloutAssignment;
 
     move-object v1, p0
 
@@ -127,7 +125,7 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/firebase/crashlytics/internal/metadata/AutoValue_RolloutAssignment;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
 
-    return-object p2
+    return-object v0
 .end method
 
 .method private static validate(Ljava/lang/String;)Ljava/lang/String;

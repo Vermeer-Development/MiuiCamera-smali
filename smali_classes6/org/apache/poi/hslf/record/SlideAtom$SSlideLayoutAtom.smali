@@ -109,7 +109,7 @@
 
     const-string v0, " bytes in size"
 
-    invoke-static {p1, v0, p2}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p1, v0, p2}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

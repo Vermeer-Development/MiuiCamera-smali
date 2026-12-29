@@ -31,6 +31,14 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/google/common/util/concurrent/Futures;->lambda$inCompletionOrder$1(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
+
+    return-void
+.end method
+
 .method public static addCallback(Lcom/google/common/util/concurrent/ListenableFuture;Lcom/google/common/util/concurrent/FutureCallback;Ljava/util/concurrent/Executor;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
@@ -60,9 +68,6 @@
 
 .method public static allAsList(Ljava/lang/Iterable;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -95,9 +100,6 @@
 
 .method public static varargs allAsList([Lcom/google/common/util/concurrent/ListenableFuture;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -129,9 +131,17 @@
     return-object v0
 .end method
 
+.method public static synthetic b(Ljava/util/concurrent/ScheduledFuture;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/Futures;->lambda$scheduleAsync$0(Ljava/util/concurrent/Future;)V
+
+    return-void
+.end method
+
 .method public static catching(Lcom/google/common/util/concurrent/ListenableFuture;Ljava/lang/Class;Lcom/google/common/base/Function;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation build Lcom/google/common/util/concurrent/Partially$GwtIncompatible;
@@ -167,7 +177,7 @@
 
 .method public static catchingAsync(Lcom/google/common/util/concurrent/ListenableFuture;Ljava/lang/Class;Lcom/google/common/util/concurrent/AsyncFunction;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation build Lcom/google/common/util/concurrent/Partially$GwtIncompatible;
@@ -203,10 +213,10 @@
 
 .method public static getChecked(Ljava/util/concurrent/Future;Ljava/lang/Class;)Ljava/lang/Object;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
@@ -245,10 +255,10 @@
 
 .method public static getChecked(Ljava/util/concurrent/Future;Ljava/lang/Class;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
@@ -426,6 +436,13 @@
         }
     .end annotation
 
+    sget-object v0, Lcom/google/common/util/concurrent/ImmediateFuture$ImmediateCancelledFuture;->INSTANCE:Lcom/google/common/util/concurrent/ImmediateFuture$ImmediateCancelledFuture;
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
     new-instance v0, Lcom/google/common/util/concurrent/ImmediateFuture$ImmediateCancelledFuture;
 
     invoke-direct {v0}, Lcom/google/common/util/concurrent/ImmediateFuture$ImmediateCancelledFuture;-><init>()V
@@ -504,9 +521,6 @@
 
 .method public static inCompletionOrder(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableList;
     .locals 6
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -569,9 +583,9 @@
 
     aget-object v2, p0, v3
 
-    new-instance v4, Lcom/google/common/util/concurrent/Futures$3;
+    new-instance v4, Lcom/google/common/util/concurrent/q;
 
-    invoke-direct {v4, v0, v1, v3}, Lcom/google/common/util/concurrent/Futures$3;-><init>(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
+    invoke-direct {v4, v0, v1, v3}, Lcom/google/common/util/concurrent/q;-><init>(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
 
     invoke-static {}, Lcom/google/common/util/concurrent/MoreExecutors;->directExecutor()Ljava/util/concurrent/Executor;
 
@@ -587,12 +601,30 @@
     return-object v1
 .end method
 
+.method private static synthetic lambda$inCompletionOrder$1(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;->access$600(Lcom/google/common/util/concurrent/Futures$InCompletionOrderState;Lcom/google/common/collect/ImmutableList;I)V
+
+    return-void
+.end method
+
+.method private static synthetic lambda$scheduleAsync$0(Ljava/util/concurrent/Future;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-interface {p0, v0}, Ljava/util/concurrent/Future;->cancel(Z)Z
+
+    return-void
+.end method
+
 .method public static lazyTransform(Ljava/util/concurrent/Future;Lcom/google/common/base/Function;)Ljava/util/concurrent/Future;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -615,18 +647,15 @@
 
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, Lcom/google/common/util/concurrent/Futures$2;
+    new-instance v0, Lcom/google/common/util/concurrent/Futures$1;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/common/util/concurrent/Futures$2;-><init>(Ljava/util/concurrent/Future;Lcom/google/common/base/Function;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/common/util/concurrent/Futures$1;-><init>(Ljava/util/concurrent/Future;Lcom/google/common/base/Function;)V
 
     return-object v0
 .end method
 
 .method public static nonCancellationPropagating(Lcom/google/common/util/concurrent/ListenableFuture;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -663,10 +692,10 @@
 
 .method public static scheduleAsync(Lcom/google/common/util/concurrent/AsyncCallable;JLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/ScheduledExecutorService;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -692,9 +721,11 @@
 
     move-result-object p1
 
-    new-instance p2, Lcom/google/common/util/concurrent/Futures$1;
+    new-instance p2, LC/a1;
 
-    invoke-direct {p2, p1}, Lcom/google/common/util/concurrent/Futures$1;-><init>(Ljava/util/concurrent/Future;)V
+    const/16 p3, 0x12
+
+    invoke-direct {p2, p1, p3}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {}, Lcom/google/common/util/concurrent/MoreExecutors;->directExecutor()Ljava/util/concurrent/Executor;
 
@@ -707,9 +738,6 @@
 
 .method public static submit(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -737,9 +765,6 @@
 
 .method public static submit(Ljava/util/concurrent/Callable;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<O:",
@@ -767,9 +792,6 @@
 
 .method public static submitAsync(Lcom/google/common/util/concurrent/AsyncCallable;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<O:",
@@ -795,9 +817,6 @@
 
 .method public static successfulAsList(Ljava/lang/Iterable;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -829,9 +848,6 @@
 
 .method public static varargs successfulAsList([Lcom/google/common/util/concurrent/ListenableFuture;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -864,9 +880,6 @@
 
 .method public static transform(Lcom/google/common/util/concurrent/ListenableFuture;Lcom/google/common/base/Function;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<I:",
@@ -894,9 +907,6 @@
 
 .method public static transformAsync(Lcom/google/common/util/concurrent/ListenableFuture;Lcom/google/common/util/concurrent/AsyncFunction;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<I:",
@@ -924,9 +934,6 @@
 
 .method public static whenAllComplete(Ljava/lang/Iterable;)Lcom/google/common/util/concurrent/Futures$FutureCombiner;
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -959,9 +966,6 @@
 
 .method public static varargs whenAllComplete([Lcom/google/common/util/concurrent/ListenableFuture;)Lcom/google/common/util/concurrent/Futures$FutureCombiner;
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -995,9 +999,6 @@
 
 .method public static whenAllSucceed(Ljava/lang/Iterable;)Lcom/google/common/util/concurrent/Futures$FutureCombiner;
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -1030,9 +1031,6 @@
 
 .method public static varargs whenAllSucceed([Lcom/google/common/util/concurrent/ListenableFuture;)Lcom/google/common/util/concurrent/Futures$FutureCombiner;
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -1066,10 +1064,10 @@
 
 .method public static withTimeout(Lcom/google/common/util/concurrent/ListenableFuture;JLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/ScheduledExecutorService;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;

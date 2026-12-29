@@ -3,13 +3,13 @@
 .source "SourceFile"
 
 # interfaces
-.implements LA/w0$a;
+.implements LC/j0$a;
 
 
 # instance fields
 .field public a:J
 
-.field public b:LA/w0;
+.field public b:LC/j0;
 
 
 # direct methods

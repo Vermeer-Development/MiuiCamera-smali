@@ -240,7 +240,7 @@
 
     invoke-static {v2, p0, v1}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-object v0
 
     .line 16
     :cond_2
@@ -258,7 +258,7 @@
 
     iput-object p0, v0, Lcom/xiaomi/idm/bean/ConnParam;->config:Lcom/xiaomi/idm/bean/ConnConfig;
 
-    goto :goto_1
+    return-object v0
 
     .line 17
     :cond_3
@@ -276,7 +276,6 @@
 
     iput-object p0, v0, Lcom/xiaomi/idm/bean/ConnParam;->config:Lcom/xiaomi/idm/bean/ConnConfig;
 
-    :goto_1
     return-object v0
 .end method
 
@@ -914,7 +913,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

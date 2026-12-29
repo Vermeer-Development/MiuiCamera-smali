@@ -12,11 +12,11 @@
 
 
 # static fields
-.field public static final d0:[Ljava/lang/String;
+.field public static final c0:[Ljava/lang/String;
 
 
 # instance fields
-.field public Z:LU5/a;
+.field public Z:LW5/a;
 
 
 # direct methods
@@ -33,12 +33,12 @@
 
     move-result-object v0
 
-    sput-object v0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->d0:[Ljava/lang/String;
+    sput-object v0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->c0:[Ljava/lang/String;
 
     return-void
 .end method
 
-.method public static synthetic hj(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)I
+.method public static synthetic ij(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)I
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -46,7 +46,7 @@
     return p0
 .end method
 
-.method public static synthetic ij(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)I
+.method public static synthetic jj(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)I
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -83,11 +83,11 @@
 
     move-result-object v1
 
-    new-instance v2, LA3/t0;
+    new-instance v2, LC3/V;
 
-    const/4 v3, 0x3
+    const/4 v3, 0x4
 
-    invoke-direct {v2, p2, v3}, LA3/t0;-><init>(ZI)V
+    invoke-direct {v2, p2, v3}, LC3/V;-><init>(ZI)V
 
     invoke-interface {v1, v2}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -97,11 +97,11 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/android/camera/data/data/B;
+    check-cast p1, Lcom/android/camera/data/data/A;
 
-    iget-object p1, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p1, p1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
-    sget-object p2, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->d0:[Ljava/lang/String;
+    sget-object p2, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->c0:[Ljava/lang/String;
 
     invoke-static {p2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
@@ -152,7 +152,7 @@
     return-void
 .end method
 
-.method public Ui()Ljava/lang/String;
+.method public Vi()Ljava/lang/String;
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -162,7 +162,7 @@
     return-object p0
 .end method
 
-.method public final Wi()V
+.method public final Xi()V
     .locals 2
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->o:Ljava/util/List;
@@ -183,9 +183,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/data/data/B;
+    check-cast v0, Lcom/android/camera/data/data/A;
 
-    iget-object v0, v0, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object v0, v0, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
     const-string v1, "pref_beautify_skin_smooth_ratio_key"
 
@@ -212,33 +212,20 @@
     return-void
 .end method
 
-.method public final a7()Z
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportMakeups2"
-        type = 0x2
-    .end annotation
-
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final bj()V
+.method public final cj()V
     .locals 9
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/S;
+    const-class v1, Ld0/Q;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/S;
+    check-cast v0, Ld0/Q;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -246,7 +233,7 @@
 
     move-result-object v0
 
-    sget-object v1, Lcom/android/camera/fragment/beauty/z;->p:[Ljava/lang/String;
+    sget-object v1, Lcom/android/camera/fragment/beauty/x;->p:[Ljava/lang/String;
 
     invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
@@ -262,7 +249,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->jj()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->kj()Z
 
     move-result v1
 
@@ -274,9 +261,9 @@
 
     const-string v3, "attr_portrait_star_close_show"
 
-    invoke-static {v1, v3, v2}, Lv4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v3, v2}, Lx4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
 
-    const v1, 0x7f140b4c
+    const v1, 0x7f140c23
 
     goto :goto_0
 
@@ -285,22 +272,22 @@
 
     const-string v3, "attr_makeup_close_show"
 
-    invoke-static {v1, v3, v2}, Lv4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v3, v2}, Lx4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
 
-    const v1, 0x7f1402b8
+    const v1, 0x7f1402be
 
     :goto_0
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iget-object v1, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
     if-eqz v1, :cond_1
 
     invoke-virtual {v1}, Landroid/widget/Toast;->show()V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
@@ -313,7 +300,7 @@
 
     move-result v1
 
-    invoke-static {}, Ls0/e;->v()Z
+    invoke-static {}, Lu0/d;->v()Z
 
     move-result v2
 
@@ -348,7 +335,7 @@
 
     check-cast v0, [Landroid/text/style/URLSpan;
 
-    new-instance v3, LU5/a;
+    new-instance v3, LW5/a;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -368,7 +355,7 @@
 
     move-result-object v6
 
-    invoke-static {v6}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {v6}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result v6
 
@@ -378,21 +365,21 @@
     move v6, v4
 
     :goto_1
-    invoke-direct {v3, v5, v6}, LU5/a;-><init>(Landroid/content/Context;Z)V
+    invoke-direct {v3, v5, v6}, LW5/a;-><init>(Landroid/content/Context;Z)V
 
-    iput-object v3, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iput-object v3, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
     const/4 v5, 0x1
 
     invoke-virtual {v3, v5}, Landroid/widget/Toast;->setDuration(I)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
-    invoke-virtual {v3, v2}, LU5/a;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v3, v2}, LW5/a;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
-    iget-object v3, v3, LU5/a;->b:Landroid/widget/TextView;
+    iget-object v3, v3, LW5/a;->b:Landroid/widget/TextView;
 
     new-instance v5, Landroid/text/SpannableStringBuilder;
 
@@ -410,15 +397,15 @@
 
     move-result-object v0
 
-    new-instance v8, Lcom/android/camera/fragment/beauty/M;
+    new-instance v8, Lcom/android/camera/fragment/beauty/K;
 
-    invoke-direct {v8, v5, v6, v2, v7}, Lcom/android/camera/fragment/beauty/M;-><init>(Landroid/text/SpannableStringBuilder;Ljava/util/concurrent/atomic/AtomicInteger;Landroid/text/Spanned;Ljava/util/concurrent/atomic/AtomicInteger;)V
+    invoke-direct {v8, v5, v6, v2, v7}, Lcom/android/camera/fragment/beauty/K;-><init>(Landroid/text/SpannableStringBuilder;Ljava/util/concurrent/atomic/AtomicInteger;Landroid/text/Spanned;Ljava/util/concurrent/atomic/AtomicInteger;)V
 
     invoke-interface {v0, v8}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
-    new-instance v0, Lcom/android/camera/fragment/beauty/N;
+    new-instance v0, Lcom/android/camera/fragment/beauty/L;
 
-    invoke-direct {v0, p0}, Lcom/android/camera/fragment/beauty/N;-><init>(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)V
+    invoke-direct {v0, p0}, Lcom/android/camera/fragment/beauty/L;-><init>(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)V
 
     invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
@@ -440,35 +427,64 @@
 
     invoke-virtual {v3, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
     const/16 v2, 0x50
 
     invoke-virtual {v0, v2, v4, v1}, Landroid/widget/Toast;->setGravity(III)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
     invoke-virtual {p0}, Landroid/widget/Toast;->show()V
 
     :cond_4
-    :goto_2
     return-void
 .end method
 
-.method public final jj()Z
+.method public final i0()[Ljava/lang/String;
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMakeups2"
+        type = 0x2
+    .end annotation
+
+    const-string p0, "FrontMakeupsCapture"
+
+    filled-new-array {p0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final j7()Z
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMakeups2"
+        type = 0x2
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final kj()Z
     .locals 2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/S;
+    const-class v1, Ld0/Q;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/S;
+    check-cast v0, Ld0/Q;
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -487,29 +503,12 @@
     return p0
 .end method
 
-.method public final n0()[Ljava/lang/String;
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportMakeups2"
-        type = 0x2
-    .end annotation
-
-    const-string p0, "FrontMakeupsCapture"
-
-    filled-new-array {p0}, [Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method public final onPause()V
     .locals 1
 
     invoke-super {p0}, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->onPause()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
     if-eqz v0, :cond_0
 
@@ -517,7 +516,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LU5/a;
+    iput-object v0, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
     :cond_0
     return-void

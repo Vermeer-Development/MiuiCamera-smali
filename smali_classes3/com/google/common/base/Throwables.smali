@@ -16,10 +16,16 @@
 .field private static final JAVA_LANG_ACCESS_CLASSNAME:Ljava/lang/String; = "sun.misc.JavaLangAccess"
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 .end field
 
 .field static final SHARED_SECRETS_CLASSNAME:Ljava/lang/String; = "sun.misc.SharedSecrets"
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
@@ -30,7 +36,7 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 .end field
 
@@ -38,7 +44,7 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 .end field
 
@@ -46,7 +52,7 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 .end field
 
@@ -136,9 +142,6 @@
 
 .method public static getCausalChain(Ljava/lang/Throwable;)Ljava/util/List;
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -207,10 +210,10 @@
 
 .method public static getCauseAs(Ljava/lang/Throwable;Ljava/lang/Class;)Ljava/lang/Throwable;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -222,9 +225,6 @@
             "Ljava/lang/Class<",
             "TX;>;)TX;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     :try_start_0
@@ -255,7 +255,7 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-class v0, Ljava/lang/Throwable;
@@ -276,11 +276,11 @@
 .end method
 
 .method private static getJLA()Ljava/lang/Object;
-    .locals 3
+    .locals 5
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0
@@ -294,36 +294,38 @@
 
     move-result-object v1
 
-    const-string v2, "getJavaLangAccess"
+    const-string v3, "getJavaLangAccess"
 
-    invoke-virtual {v1, v2, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v4, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v1
 
-    invoke-virtual {v1, v0, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v1, v0, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
     :try_end_0
     .catch Ljava/lang/ThreadDeath; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :catchall_0
     return-object v0
 
     :catch_0
     move-exception v0
 
-    goto :goto_0
-
-    :catchall_0
-    return-object v0
-
-    :goto_0
     throw v0
 .end method
 
 .method private static varargs getJlaMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -341,9 +343,6 @@
         value = {
             Ljava/lang/ThreadDeath;
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     const/4 v0, 0x0
@@ -366,15 +365,12 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :catchall_0
     return-object v0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     throw p0
 .end method
 
@@ -429,7 +425,7 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0
@@ -499,6 +495,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     :try_start_0
     invoke-virtual {p0, p1, p2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -537,6 +536,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -559,10 +561,10 @@
 
 .method public static lazyStackTrace(Ljava/lang/Throwable;)Ljava/util/List;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -576,6 +578,9 @@
         }
     .end annotation
 
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
     invoke-static {}, Lcom/google/common/base/Throwables;->lazyStackTraceIsLazy()Z
 
     move-result v0
@@ -586,7 +591,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/Throwable;->getStackTrace()[Ljava/lang/StackTraceElement;
@@ -601,16 +606,18 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public static lazyStackTraceIsLazy()Z
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
     sget-object v0, Lcom/google/common/base/Throwables;->getStackTraceElementMethod:Ljava/lang/reflect/Method;
@@ -623,18 +630,20 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 
 .method public static propagate(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
@@ -654,11 +663,10 @@
 
 .method public static propagateIfInstanceOf(Ljava/lang/Throwable;Ljava/lang/Class;)V
     .locals 0
-    .param p0    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -691,11 +699,10 @@
 
 .method public static propagateIfPossible(Ljava/lang/Throwable;)V
     .locals 0
-    .param p0    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation runtime Ljava/lang/Deprecated;
@@ -712,11 +719,10 @@
 
 .method public static propagateIfPossible(Ljava/lang/Throwable;Ljava/lang/Class;)V
     .locals 0
-    .param p0    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -747,11 +753,10 @@
 
 .method public static propagateIfPossible(Ljava/lang/Throwable;Ljava/lang/Class;Ljava/lang/Class;)V
     .locals 0
-    .param p0    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -791,6 +796,9 @@
 .method public static throwIfInstanceOf(Ljava/lang/Throwable;Ljava/lang/Class;)V
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;

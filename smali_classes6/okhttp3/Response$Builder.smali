@@ -62,7 +62,7 @@
         "receivedResponseAtMillis",
         "Lokhttp3/internal/connection/Exchange;",
         "deferredTrailers",
-        "Lkf/A;",
+        "Lnf/x;",
         "initExchange$okhttp",
         "(Lokhttp3/internal/connection/Exchange;)V",
         "initExchange",
@@ -306,7 +306,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Lokhttp3/Response;->body()Lokhttp3/ResponseBody;
@@ -315,7 +315,6 @@
 
     if-nez p0, :cond_1
 
-    :goto_0
     return-void
 
     :cond_1
@@ -333,7 +332,7 @@
 
     if-nez p2, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p2}, Lokhttp3/Response;->body()Lokhttp3/ResponseBody;
@@ -360,7 +359,6 @@
 
     if-nez p0, :cond_1
 
-    :goto_0
     return-void
 
     :cond_1
@@ -441,7 +439,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "value"
+    const-string v0, "value"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -463,7 +461,7 @@
 .end method
 
 .method public build()Lokhttp3/Response;
-    .locals 17
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -505,13 +503,11 @@
 
     iget-object v15, v0, Lokhttp3/Response$Builder;->exchange:Lokhttp3/internal/connection/Exchange;
 
-    new-instance v16, Lokhttp3/Response;
-
-    move-object/from16 v0, v16
+    new-instance v0, Lokhttp3/Response;
 
     invoke-direct/range {v0 .. v15}, Lokhttp3/Response;-><init>(Lokhttp3/Request;Lokhttp3/Protocol;Ljava/lang/String;ILokhttp3/Handshake;Lokhttp3/Headers;Lokhttp3/ResponseBody;Lokhttp3/Response;Lokhttp3/Response;Lokhttp3/Response;JJLokhttp3/internal/connection/Exchange;)V
 
-    return-object v16
+    return-object v0
 
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
@@ -541,7 +537,7 @@
     throw v0
 
     :cond_3
-    invoke-virtual/range {p0 .. p0}, Lokhttp3/Response$Builder;->getCode$okhttp()I
+    invoke-virtual {v0}, Lokhttp3/Response$Builder;->getCode$okhttp()I
 
     move-result v0
 
@@ -705,7 +701,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "value"
+    const-string v0, "value"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

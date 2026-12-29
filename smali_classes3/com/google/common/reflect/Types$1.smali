@@ -1,14 +1,11 @@
 .class Lcom/google/common/reflect/Types$1;
-.super Ljava/lang/Object;
+.super Lcom/google/common/reflect/TypeVisitor;
 .source "SourceFile"
-
-# interfaces
-.implements Lcom/google/common/base/Function;
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/google/common/reflect/Types;
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/google/common/reflect/Types;->getComponentType(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -16,50 +13,98 @@
     name = null
 .end annotation
 
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lcom/google/common/base/Function<",
-        "Ljava/lang/reflect/Type;",
-        "Ljava/lang/String;",
-        ">;"
-    }
-.end annotation
+
+# instance fields
+.field final synthetic val$result:Ljava/util/concurrent/atomic/AtomicReference;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public constructor <init>(Ljava/util/concurrent/atomic/AtomicReference;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lcom/google/common/reflect/Types$1;->val$result:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-direct {p0}, Lcom/google/common/reflect/TypeVisitor;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public bridge synthetic apply(Ljava/lang/Object;)Ljava/lang/Object;
+.method public visitClass(Ljava/lang/Class;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Class<",
+            "*>;)V"
+        }
+    .end annotation
 
-    .line 1
-    check-cast p1, Ljava/lang/reflect/Type;
+    iget-object p0, p0, Lcom/google/common/reflect/Types$1;->val$result:Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-virtual {p0, p1}, Lcom/google/common/reflect/Types$1;->apply(Ljava/lang/reflect/Type;)Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
 
-    move-result-object p0
+    move-result-object p1
 
-    return-object p0
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    return-void
 .end method
 
-.method public apply(Ljava/lang/reflect/Type;)Ljava/lang/String;
+.method public visitGenericArrayType(Ljava/lang/reflect/GenericArrayType;)V
     .locals 0
 
-    .line 2
-    sget-object p0, Lcom/google/common/reflect/Types$JavaVersion;->CURRENT:Lcom/google/common/reflect/Types$JavaVersion;
+    iget-object p0, p0, Lcom/google/common/reflect/Types$1;->val$result:Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-virtual {p0, p1}, Lcom/google/common/reflect/Types$JavaVersion;->typeName(Ljava/lang/reflect/Type;)Ljava/lang/String;
+    invoke-interface {p1}, Ljava/lang/reflect/GenericArrayType;->getGenericComponentType()Ljava/lang/reflect/Type;
 
-    move-result-object p0
+    move-result-object p1
 
-    return-object p0
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public visitTypeVariable(Ljava/lang/reflect/TypeVariable;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/reflect/TypeVariable<",
+            "*>;)V"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/google/common/reflect/Types$1;->val$result:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-interface {p1}, Ljava/lang/reflect/TypeVariable;->getBounds()[Ljava/lang/reflect/Type;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/google/common/reflect/Types;->access$100([Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public visitWildcardType(Ljava/lang/reflect/WildcardType;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/reflect/Types$1;->val$result:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-interface {p1}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/google/common/reflect/Types;->access$100([Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    return-void
 .end method

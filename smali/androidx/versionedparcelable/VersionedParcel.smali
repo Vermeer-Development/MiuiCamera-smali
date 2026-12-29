@@ -130,7 +130,7 @@
 
     const-string v1, " msg "
 
-    invoke-static {p1, v0, v1, p2}, LA/Q;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1, p2}, LC/L;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -235,7 +235,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -259,7 +259,7 @@
 
     const-string v3, "Parcelizer"
 
-    invoke-static {v0, v2, v1, v3}, Landroidx/appcompat/app/h;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v1, v3}, LL0/a;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -297,7 +297,7 @@
 
     iget-object v0, p0, Landroidx/versionedparcelable/VersionedParcel;->mReadCache:Landroidx/collection/ArrayMap;
 
-    invoke-virtual {v0, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -473,7 +473,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -996,7 +996,7 @@
     const-string v2, ")"
 
     .line 12
-    invoke-static {v1, v0, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0, v2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1571,7 +1571,7 @@
 
     if-nez p2, :cond_0
 
-    return-object p1
+    goto :goto_0
 
     .line 2
     :cond_0
@@ -1594,6 +1594,7 @@
     return-object p0
 
     :cond_1
+    :goto_0
     return-object p1
 .end method
 
@@ -1723,24 +1724,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_2
-
-    :catch_3
-    move-exception p0
-
-    goto :goto_3
-
-    :goto_0
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string p2, "VersionedParcel encountered ClassNotFoundException"
@@ -1749,7 +1732,9 @@
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string p2, "VersionedParcel encountered NoSuchMethodException"
@@ -1758,7 +1743,9 @@
 
     throw p1
 
-    :goto_2
+    :catch_2
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/reflect/InvocationTargetException;->getCause()Ljava/lang/Throwable;
 
     move-result-object p1
@@ -1784,7 +1771,9 @@
 
     throw p1
 
-    :goto_3
+    :catch_3
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string p2, "VersionedParcel encountered IllegalAccessException"
@@ -2038,7 +2027,7 @@
 
     if-nez p1, :cond_2
 
-    return-object p2
+    goto :goto_1
 
     :cond_2
     new-instance v0, Ljava/util/ArrayList;
@@ -2073,6 +2062,7 @@
     goto :goto_0
 
     :cond_3
+    :goto_1
     return-object p2
 .end method
 
@@ -2169,7 +2159,7 @@
 
     const-string v3, "VersionedParcelable encountered ClassNotFoundException reading a Serializable object (name = "
 
-    invoke-static {v3, v1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2182,7 +2172,7 @@
 
     const-string v3, "VersionedParcelable encountered IOException reading a Serializable object (name = "
 
-    invoke-static {v3, v1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2657,7 +2647,7 @@
 .method public writeBooleanArray([Z)V
     .locals 3
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     .line 3
     array-length v0, p1
@@ -2668,7 +2658,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_1
+    if-ge v1, v0, :cond_0
 
     .line 5
     aget-boolean v2, p1, v1
@@ -2680,12 +2670,14 @@
     goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
     const/4 p1, -0x1
 
     .line 6
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeInt(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -2761,7 +2753,7 @@
 
     invoke-virtual {p0, p2}, Landroidx/versionedparcelable/VersionedParcel;->setOutputField(I)V
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p2, p1
 
@@ -2770,7 +2762,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    if-ge v0, p2, :cond_1
+    if-ge v0, p2, :cond_0
 
     aget-char v1, p1, v0
 
@@ -2781,11 +2773,13 @@
     goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
     const/4 p1, -0x1
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeInt(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -2822,7 +2816,7 @@
 .method public writeDoubleArray([D)V
     .locals 4
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     .line 3
     array-length v0, p1
@@ -2833,7 +2827,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_1
+    if-ge v1, v0, :cond_0
 
     .line 5
     aget-wide v2, p1, v1
@@ -2845,12 +2839,14 @@
     goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
     const/4 p1, -0x1
 
     .line 6
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeInt(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -2999,14 +2995,13 @@
 
     if-eq p2, v0, :cond_b
 
-    goto :goto_1
+    return-void
 
     :cond_b
     check-cast p1, Landroid/os/Parcelable;
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeParcelable(Landroid/os/Parcelable;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -3028,7 +3023,7 @@
 .method public writeFloatArray([F)V
     .locals 3
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     .line 3
     array-length v0, p1
@@ -3039,7 +3034,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_1
+    if-ge v1, v0, :cond_0
 
     .line 5
     aget v2, p1, v1
@@ -3051,12 +3046,14 @@
     goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
     const/4 p1, -0x1
 
     .line 6
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeInt(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -3090,7 +3087,7 @@
 .method public writeIntArray([I)V
     .locals 3
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     .line 3
     array-length v0, p1
@@ -3101,7 +3098,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_1
+    if-ge v1, v0, :cond_0
 
     .line 5
     aget v2, p1, v1
@@ -3113,12 +3110,14 @@
     goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
     const/4 p1, -0x1
 
     .line 6
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeInt(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -3169,7 +3168,7 @@
 .method public writeLongArray([J)V
     .locals 4
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     .line 3
     array-length v0, p1
@@ -3180,7 +3179,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_1
+    if-ge v1, v0, :cond_0
 
     .line 5
     aget-wide v2, p1, v1
@@ -3192,12 +3191,14 @@
     goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
     const/4 p1, -0x1
 
     .line 6
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeInt(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -3559,24 +3560,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_2
-
-    :catch_3
-    move-exception p0
-
-    goto :goto_3
-
-    :goto_0
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string p2, "VersionedParcel encountered ClassNotFoundException"
@@ -3585,7 +3568,9 @@
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string p2, "VersionedParcel encountered NoSuchMethodException"
@@ -3594,7 +3579,9 @@
 
     throw p1
 
-    :goto_2
+    :catch_2
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/reflect/InvocationTargetException;->getCause()Ljava/lang/Throwable;
 
     move-result-object p1
@@ -3620,7 +3607,9 @@
 
     throw p1
 
-    :goto_3
+    :catch_3
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string p2, "VersionedParcel encountered IllegalAccessException"

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector android:height="@dimen/cmt" android:width="@dimen/cmy" android:viewportWidth="56.0" android:viewportHeight="65.0"
+<vector android:height="@dimen/cmx" android:width="@dimen/cn2" android:viewportWidth="56.0" android:viewportHeight="65.0"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <path android:fillColor="@color/miuix_appcompat_arrow_popup_triangle_color_light" android:pathData="M3.9443,24H13.5005V41.9999H38.9694L54.24,61.9999V17.5638C54.24,10.3639 54.24,6.7639 52.7269,4.6675C51.4068,2.8385 49.3759,1.6518 47.1345,1.3996C44.5652,1.1105 41.4289,2.8778 35.1563,6.4124L3.9443,24Z" android:fillType="evenOdd" />
     <group>

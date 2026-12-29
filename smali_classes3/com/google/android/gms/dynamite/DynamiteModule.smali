@@ -421,7 +421,7 @@
 .end method
 
 .method public static load(Landroid/content/Context;Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy;Ljava/lang/String;)Lcom/google/android/gms/dynamite/DynamiteModule;
-    .locals 22
+    .locals 24
     .param p0    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -465,7 +465,7 @@
 
     const-string v7, "Considering local module "
 
-    invoke-virtual/range {p0 .. p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    invoke-virtual {v1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     move-result-object v8
 
@@ -506,6 +506,8 @@
 
     move-result-wide v19
 
+    move-object/from16 v21, v9
+
     invoke-static/range {v19 .. v20}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v9
@@ -520,44 +522,44 @@
 
     const-string v13, "DynamiteModule"
 
-    move-object/from16 v19, v0
+    move-object/from16 v19, v10
 
-    iget v0, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->localVersion:I
-
-    move-object/from16 v20, v4
-
-    iget v4, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->remoteVersion:I
+    iget v10, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->localVersion:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_5
 
-    move-object/from16 v21, v11
+    move-wide/from16 v22, v15
 
     :try_start_1
-    new-instance v11, Ljava/lang/StringBuilder;
+    iget v15, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->remoteVersion:I
 
-    invoke-direct {v11, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-object/from16 v16, v0
 
-    invoke-virtual {v11, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v7, ":"
 
-    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v0, " and remote module "
+    const-string v7, " and remote module "
 
-    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v0, ":"
+    const-string v7, ":"
 
-    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -565,44 +567,37 @@
 
     iget v0, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->selection:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_14
 
-    const/4 v4, -0x1
+    const/4 v7, -0x1
 
-    if-ne v0, v4, :cond_1
+    if-ne v0, v7, :cond_0
 
     iget v0, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->localVersion:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_14
 
-    move v0, v4
+    move v0, v7
 
     goto :goto_0
-
-    :cond_0
-    move-object/from16 v11, v21
-
-    goto/16 :goto_c
 
     :catchall_0
     move-exception v0
 
-    move-object/from16 v11, v21
+    goto/16 :goto_c
 
-    goto/16 :goto_d
+    :cond_0
+    :goto_0
+    const/4 v10, 0x1
+
+    if-ne v0, v10, :cond_1
+
+    iget v13, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->remoteVersion:I
+
+    if-eqz v13, :cond_14
 
     :cond_1
-    :goto_0
-    const/4 v7, 0x1
-
     if-ne v0, v7, :cond_2
-
-    iget v11, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->remoteVersion:I
-
-    if-eqz v11, :cond_0
-
-    :cond_2
-    if-ne v0, v4, :cond_3
 
     invoke-static {v8, v3}, Lcom/google/android/gms/dynamite/DynamiteModule;->zzc(Landroid/content/Context;Ljava/lang/String;)Lcom/google/android/gms/dynamite/DynamiteModule;
 
@@ -612,10 +607,10 @@
 
     goto/16 :goto_a
 
-    :cond_3
-    if-ne v0, v7, :cond_14
+    :cond_2
+    if-ne v0, v10, :cond_13
 
-    const/4 v11, 0x0
+    const/4 v4, 0x0
 
     :try_start_2
     iget v0, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->remoteVersion:I
@@ -633,28 +628,28 @@
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     :try_start_4
-    invoke-static/range {p0 .. p0}, Lcom/google/android/gms/dynamite/DynamiteModule;->zzf(Landroid/content/Context;)Z
+    invoke-static {v1}, Lcom/google/android/gms/dynamite/DynamiteModule;->zzf(Landroid/content/Context;)Z
 
-    move-result v19
+    move-result v15
 
-    if-eqz v19, :cond_10
+    if-eqz v15, :cond_f
 
-    sget-object v19, Lcom/google/android/gms/dynamite/DynamiteModule;->zzb:Ljava/lang/Boolean;
+    sget-object v15, Lcom/google/android/gms/dynamite/DynamiteModule;->zzb:Ljava/lang/Boolean;
 
     monitor-exit v13
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_4
 
-    if-eqz v19, :cond_f
+    if-eqz v15, :cond_e
 
     :try_start_5
-    invoke-virtual/range {v19 .. v19}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {v15}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v13
 
-    const/4 v7, 0x2
+    const/4 v15, 0x2
 
-    if-eqz v13, :cond_9
+    if-eqz v13, :cond_8
 
     const-string v5, "DynamiteModule"
 
@@ -691,74 +686,72 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_3
 
-    if-eqz v6, :cond_8
+    if-eqz v6, :cond_7
 
     :try_start_7
-    invoke-virtual {v10}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+    invoke-virtual/range {v19 .. v19}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
     move-result-object v5
 
     check-cast v5, Lcom/google/android/gms/dynamite/zzn;
 
-    if-eqz v5, :cond_7
+    if-eqz v5, :cond_6
 
-    iget-object v10, v5, Lcom/google/android/gms/dynamite/zzn;->zza:Landroid/database/Cursor;
+    iget-object v13, v5, Lcom/google/android/gms/dynamite/zzn;->zza:Landroid/database/Cursor;
 
-    if-eqz v10, :cond_7
+    if-eqz v13, :cond_6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    invoke-virtual {v1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v10
+    move-result-object v13
 
     iget-object v5, v5, Lcom/google/android/gms/dynamite/zzn;->zza:Landroid/database/Cursor;
 
-    const/4 v13, 0x0
+    invoke-static/range {v21 .. v21}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    invoke-static {v13}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    const-class v16, Lcom/google/android/gms/dynamite/DynamiteModule;
 
-    const-class v13, Lcom/google/android/gms/dynamite/DynamiteModule;
-
-    monitor-enter v13
+    monitor-enter v16
     :try_end_7
     .catch Landroid/os/RemoteException; {:try_start_7 .. :try_end_7} :catch_1
     .catch Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException; {:try_start_7 .. :try_end_7} :catch_0
     .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
     :try_start_8
-    sget v4, Lcom/google/android/gms/dynamite/DynamiteModule;->zze:I
+    sget v10, Lcom/google/android/gms/dynamite/DynamiteModule;->zze:I
 
-    if-lt v4, v7, :cond_4
+    if-lt v10, v15, :cond_3
 
-    const/4 v7, 0x1
+    const/4 v10, 0x1
 
     goto :goto_1
 
-    :cond_4
-    move v7, v11
+    :cond_3
+    move v10, v4
 
     :goto_1
-    monitor-exit v13
+    monitor-exit v16
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_2
 
-    if-eqz v7, :cond_5
+    if-eqz v10, :cond_4
 
     :try_start_9
-    const-string v4, "DynamiteModule"
+    const-string v10, "DynamiteModule"
 
-    const-string v7, "Dynamite loader version >= 2, using loadModule2NoCrashUtils"
+    const-string v15, "Dynamite loader version >= 2, using loadModule2NoCrashUtils"
 
-    invoke-static {v4, v7}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v10, v15}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static {v10}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-static {v13}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    move-result-object v4
+    move-result-object v10
 
     invoke-static {v5}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v5
 
-    invoke-virtual {v6, v4, v3, v0, v5}, Lcom/google/android/gms/dynamite/zzr;->zzf(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;ILcom/google/android/gms/dynamic/IObjectWrapper;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-virtual {v6, v10, v3, v0, v5}, Lcom/google/android/gms/dynamite/zzr;->zzf(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;ILcom/google/android/gms/dynamic/IObjectWrapper;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v0
 
@@ -779,22 +772,22 @@
 
     goto/16 :goto_8
 
-    :cond_5
-    const-string v4, "DynamiteModule"
+    :cond_4
+    const-string v10, "DynamiteModule"
 
-    const-string v7, "Dynamite loader version < 2, falling back to loadModule2"
+    const-string v15, "Dynamite loader version < 2, falling back to loadModule2"
 
-    invoke-static {v4, v7}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v10, v15}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static {v10}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-static {v13}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    move-result-object v4
+    move-result-object v10
 
     invoke-static {v5}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v5
 
-    invoke-virtual {v6, v4, v3, v0, v5}, Lcom/google/android/gms/dynamite/zzr;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;ILcom/google/android/gms/dynamic/IObjectWrapper;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-virtual {v6, v10, v3, v0, v5}, Lcom/google/android/gms/dynamite/zzr;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;ILcom/google/android/gms/dynamic/IObjectWrapper;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v0
 
@@ -805,25 +798,25 @@
 
     check-cast v0, Landroid/content/Context;
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
 
-    new-instance v4, Lcom/google/android/gms/dynamite/DynamiteModule;
+    new-instance v5, Lcom/google/android/gms/dynamite/DynamiteModule;
 
-    invoke-direct {v4, v0}, Lcom/google/android/gms/dynamite/DynamiteModule;-><init>(Landroid/content/Context;)V
+    invoke-direct {v5, v0}, Lcom/google/android/gms/dynamite/DynamiteModule;-><init>(Landroid/content/Context;)V
 
     :goto_3
-    move-object v0, v4
+    move-object v0, v5
 
     goto/16 :goto_a
 
-    :cond_6
+    :cond_5
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v4, "Failed to get module context"
+    const-string v5, "Failed to get module context"
 
-    const/4 v5, 0x0
+    move-object/from16 v6, v21
 
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
     :try_end_9
@@ -835,32 +828,32 @@
     move-exception v0
 
     :try_start_a
-    monitor-exit v13
+    monitor-exit v16
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_2
 
     :try_start_b
     throw v0
 
-    :cond_7
+    :cond_6
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v4, "No result cursor"
+    const-string v5, "No result cursor"
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
 
-    :cond_8
+    :cond_7
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v4, "DynamiteLoaderV2 was not cached."
+    const-string v5, "DynamiteLoaderV2 was not cached."
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
     :try_end_b
@@ -879,107 +872,107 @@
     :try_start_d
     throw v0
 
-    :cond_9
-    const-string v4, "DynamiteModule"
+    :cond_8
+    const-string v6, "DynamiteModule"
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v10, Ljava/lang/StringBuilder;
 
-    invoke-direct {v6, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v10, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v5, ", version >= "
 
-    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-static {v4, v5}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    invoke-static/range {p0 .. p0}, Lcom/google/android/gms/dynamite/DynamiteModule;->zzg(Landroid/content/Context;)Lcom/google/android/gms/dynamite/zzq;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_e
-
-    invoke-virtual {v4}, Lcom/google/android/gms/dynamite/zzq;->zze()I
-
-    move-result v5
-
-    const/4 v6, 0x3
-
-    if-lt v5, v6, :cond_b
-
-    invoke-virtual {v10}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v5
 
-    check-cast v5, Lcom/google/android/gms/dynamite/zzn;
+    invoke-static {v6, v5}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    if-eqz v5, :cond_a
+    invoke-static {v1}, Lcom/google/android/gms/dynamite/DynamiteModule;->zzg(Landroid/content/Context;)Lcom/google/android/gms/dynamite/zzq;
 
-    invoke-static/range {p0 .. p0}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    move-result-object v5
+
+    if-eqz v5, :cond_d
+
+    invoke-virtual {v5}, Lcom/google/android/gms/dynamite/zzq;->zze()I
+
+    move-result v6
+
+    const/4 v10, 0x3
+
+    if-lt v6, v10, :cond_a
+
+    invoke-virtual/range {v19 .. v19}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
     move-result-object v6
 
-    iget-object v5, v5, Lcom/google/android/gms/dynamite/zzn;->zza:Landroid/database/Cursor;
+    check-cast v6, Lcom/google/android/gms/dynamite/zzn;
 
-    invoke-static {v5}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    if-eqz v6, :cond_9
 
-    move-result-object v5
+    invoke-static {v1}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    invoke-virtual {v4, v6, v3, v0, v5}, Lcom/google/android/gms/dynamite/zzq;->zzi(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;ILcom/google/android/gms/dynamic/IObjectWrapper;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    move-result-object v10
+
+    iget-object v6, v6, Lcom/google/android/gms/dynamite/zzn;->zza:Landroid/database/Cursor;
+
+    invoke-static {v6}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v10, v3, v0, v6}, Lcom/google/android/gms/dynamite/zzq;->zzi(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;ILcom/google/android/gms/dynamic/IObjectWrapper;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v0
 
     goto :goto_4
 
-    :cond_a
+    :cond_9
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v4, "No cached result cursor holder"
+    const-string v5, "No cached result cursor holder"
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
 
-    :cond_b
-    if-ne v5, v7, :cond_c
+    :cond_a
+    if-ne v6, v15, :cond_b
 
-    const-string v5, "DynamiteModule"
+    const-string v6, "DynamiteModule"
 
-    const-string v6, "IDynamite loader version = 2"
+    const-string v10, "IDynamite loader version = 2"
 
-    invoke-static {v5, v6}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v6, v10}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static/range {p0 .. p0}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-static {v1}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v4, v5, v3, v0}, Lcom/google/android/gms/dynamite/zzq;->zzj(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;I)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-virtual {v5, v6, v3, v0}, Lcom/google/android/gms/dynamite/zzq;->zzj(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;I)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v0
 
     goto :goto_4
 
-    :cond_c
-    const-string v5, "DynamiteModule"
+    :cond_b
+    const-string v6, "DynamiteModule"
 
-    const-string v6, "Dynamite loader version < 2, falling back to createModuleContext"
+    const-string v10, "Dynamite loader version < 2, falling back to createModuleContext"
 
-    invoke-static {v5, v6}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v6, v10}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static/range {p0 .. p0}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-static {v1}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v4, v5, v3, v0}, Lcom/google/android/gms/dynamite/zzq;->zzh(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;I)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-virtual {v5, v6, v3, v0}, Lcom/google/android/gms/dynamite/zzq;->zzh(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;I)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v0
 
@@ -988,46 +981,46 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_c
 
-    new-instance v4, Lcom/google/android/gms/dynamite/DynamiteModule;
+    new-instance v5, Lcom/google/android/gms/dynamite/DynamiteModule;
 
     check-cast v0, Landroid/content/Context;
 
-    invoke-direct {v4, v0}, Lcom/google/android/gms/dynamite/DynamiteModule;-><init>(Landroid/content/Context;)V
+    invoke-direct {v5, v0}, Lcom/google/android/gms/dynamite/DynamiteModule;-><init>(Landroid/content/Context;)V
 
     goto/16 :goto_3
+
+    :cond_c
+    new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
+
+    const-string v5, "Failed to load remote module."
+
+    const/4 v6, 0x0
+
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+
+    throw v0
 
     :cond_d
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v4, "Failed to load remote module."
+    const-string v5, "Failed to create IDynamiteLoader."
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
 
     :cond_e
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v4, "Failed to create IDynamiteLoader."
+    const-string v5, "Failed to determine which loading route to use."
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
-
-    throw v0
-
-    :cond_f
-    new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
-
-    const-string v4, "Failed to determine which loading route to use."
-
-    const/4 v5, 0x0
-
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
     :try_end_d
@@ -1040,15 +1033,15 @@
 
     goto :goto_5
 
-    :cond_10
+    :cond_f
     :try_start_e
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v4, "Remote loading disabled"
+    const-string v5, "Remote loading disabled"
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v4, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v5, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
 
@@ -1068,15 +1061,15 @@
     :try_start_10
     invoke-static {v1, v0}, Lcom/google/android/gms/common/util/CrashUtils;->addDynamiteErrorToDropBox(Landroid/content/Context;Ljava/lang/Throwable;)Z
 
-    new-instance v4, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
+    new-instance v5, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v5, "Failed to load remote module."
+    const-string v6, "Failed to load remote module."
 
-    const/4 v6, 0x0
+    const/4 v10, 0x0
 
-    invoke-direct {v4, v5, v0, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v5, v6, v0, v10}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
 
-    throw v4
+    throw v5
 
     :catch_2
     move-exception v0
@@ -1087,60 +1080,58 @@
     throw v0
 
     :goto_8
-    new-instance v4, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
+    new-instance v5, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
-    const-string v5, "Failed to load remote module."
+    const-string v6, "Failed to load remote module."
 
-    const/4 v6, 0x0
+    const/4 v10, 0x0
 
-    invoke-direct {v4, v5, v0, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v5, v6, v0, v10}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
 
-    throw v4
+    throw v5
     :try_end_10
     .catch Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException; {:try_start_10 .. :try_end_10} :catch_2
     .catchall {:try_start_10 .. :try_end_10} :catchall_0
 
     :goto_9
     :try_start_11
-    const-string v4, "DynamiteModule"
+    const-string v5, "DynamiteModule"
 
     invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v10, Ljava/lang/StringBuilder;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v7, "Failed to load remote module: "
+    const-string v13, "Failed to load remote module: "
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-static {v4, v5}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v5, v6}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    iget v4, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->localVersion:I
+    iget v5, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->localVersion:I
 
-    if-eqz v4, :cond_13
+    if-eqz v5, :cond_12
 
-    new-instance v5, Lcom/google/android/gms/dynamite/zzo;
+    new-instance v6, Lcom/google/android/gms/dynamite/zzo;
 
-    invoke-direct {v5, v4, v11}, Lcom/google/android/gms/dynamite/zzo;-><init>(II)V
+    invoke-direct {v6, v5, v4}, Lcom/google/android/gms/dynamite/zzo;-><init>(II)V
 
-    invoke-interface {v2, v1, v3, v5}, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy;->selectModule(Landroid/content/Context;Ljava/lang/String;Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$IVersions;)Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;
+    invoke-interface {v2, v1, v3, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy;->selectModule(Landroid/content/Context;Ljava/lang/String;Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$IVersions;)Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;
 
     move-result-object v1
 
     iget v1, v1, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->selection:I
 
-    const/4 v2, -0x1
-
-    if-ne v1, v2, :cond_13
+    if-ne v1, v7, :cond_12
 
     invoke-static {v8, v3}, Lcom/google/android/gms/dynamite/DynamiteModule;->zzc(Landroid/content/Context;Ljava/lang/String;)Lcom/google/android/gms/dynamite/DynamiteModule;
 
@@ -1149,9 +1140,9 @@
     .catchall {:try_start_11 .. :try_end_11} :catchall_0
 
     :goto_a
-    cmp-long v1, v15, v17
+    cmp-long v1, v22, v17
 
-    if-nez v1, :cond_11
+    if-nez v1, :cond_10
 
     sget-object v1, Lcom/google/android/gms/dynamite/DynamiteModule;->zzh:Ljava/lang/ThreadLocal;
 
@@ -1159,7 +1150,7 @@
 
     goto :goto_b
 
-    :cond_11
+    :cond_10
     sget-object v1, Lcom/google/android/gms/dynamite/DynamiteModule;->zzh:Ljava/lang/ThreadLocal;
 
     invoke-virtual {v1, v14}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
@@ -1167,48 +1158,35 @@
     :goto_b
     iget-object v1, v12, Lcom/google/android/gms/dynamite/zzn;->zza:Landroid/database/Cursor;
 
-    if-eqz v1, :cond_12
+    if-eqz v1, :cond_11
 
     invoke-interface {v1}, Landroid/database/Cursor;->close()V
 
-    :cond_12
+    :cond_11
     sget-object v1, Lcom/google/android/gms/dynamite/DynamiteModule;->zzg:Ljava/lang/ThreadLocal;
-
-    move-object/from16 v11, v21
 
     invoke-virtual {v1, v11}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
 
     return-object v0
 
-    :cond_13
-    move-object/from16 v11, v21
-
+    :cond_12
     :try_start_12
     new-instance v1, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
     const-string v2, "Remote load failed. No local fallback found."
 
-    const/4 v3, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v1, v2, v0, v3}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v1, v2, v0, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v1
 
-    :catchall_5
-    move-exception v0
-
-    goto :goto_d
-
-    :cond_14
-    move-object/from16 v11, v21
-
+    :cond_13
     new-instance v1, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    move-object/from16 v3, v20
-
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1216,13 +1194,13 @@
 
     move-result-object v0
 
-    const/4 v2, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v1, v0, v2}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v1, v0, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v1
 
-    :goto_c
+    :cond_14
     new-instance v0, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
 
     iget v1, v9, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->localVersion:I
@@ -1231,7 +1209,7 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    move-object/from16 v5, v19
+    move-object/from16 v5, v16
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1257,16 +1235,21 @@
 
     move-result-object v1
 
-    const/4 v2, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v1, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
     :try_end_12
-    .catchall {:try_start_12 .. :try_end_12} :catchall_5
+    .catchall {:try_start_12 .. :try_end_12} :catchall_0
 
-    :goto_d
-    cmp-long v1, v15, v17
+    :catchall_5
+    move-exception v0
+
+    move-wide/from16 v22, v15
+
+    :goto_c
+    cmp-long v1, v22, v17
 
     if-nez v1, :cond_15
 
@@ -1274,14 +1257,14 @@
 
     invoke-virtual {v1}, Ljava/lang/ThreadLocal;->remove()V
 
-    goto :goto_e
+    goto :goto_d
 
     :cond_15
     sget-object v1, Lcom/google/android/gms/dynamite/DynamiteModule;->zzh:Ljava/lang/ThreadLocal;
 
     invoke-virtual {v1, v14}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
 
-    :goto_e
+    :goto_d
     iget-object v1, v12, Lcom/google/android/gms/dynamite/zzn;->zza:Landroid/database/Cursor;
 
     if-eqz v1, :cond_16
@@ -1300,9 +1283,9 @@
 
     const-string v1, "null application Context"
 
-    const/4 v2, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {v0, v1, v6}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw v0
 .end method
@@ -1319,14 +1302,14 @@
     .end param
 
     :try_start_0
-    const-class v0, Lcom/google/android/gms/dynamite/DynamiteModule;
+    const-class v1, Lcom/google/android/gms/dynamite/DynamiteModule;
 
-    monitor-enter v0
+    monitor-enter v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     :try_start_1
-    sget-object v1, Lcom/google/android/gms/dynamite/DynamiteModule;->zzb:Ljava/lang/Boolean;
+    sget-object v0, Lcom/google/android/gms/dynamite/DynamiteModule;->zzb:Ljava/lang/Boolean;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1334,16 +1317,16 @@
 
     const/4 v3, 0x0
 
-    if-nez v1, :cond_8
+    if-nez v0, :cond_8
 
     :try_start_2
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v0}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
-    move-result-object v1
+    move-result-object v0
 
     const-class v4, Lcom/google/android/gms/dynamite/DynamiteModule$DynamiteLoaderClassLoader;
 
@@ -1351,17 +1334,17 @@
 
     move-result-object v4
 
-    invoke-virtual {v1, v4}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-virtual {v0, v4}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v1
+    move-result-object v0
 
-    const-string/jumbo v4, "sClassLoader"
+    const-string v4, "sClassLoader"
 
-    invoke-virtual {v1, v4}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-virtual {v0, v4}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Ljava/lang/reflect/Field;->getDeclaringClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Ljava/lang/reflect/Field;->getDeclaringClass()Ljava/lang/Class;
 
     move-result-object v4
 
@@ -1373,7 +1356,7 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     :try_start_3
-    invoke-virtual {v1, v2}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -1385,14 +1368,14 @@
 
     if-ne v5, v6, :cond_0
 
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     goto/16 :goto_3
 
     :catchall_0
-    move-exception v1
+    move-exception v0
 
     goto/16 :goto_4
 
@@ -1407,7 +1390,7 @@
 
     :catch_0
     :try_start_5
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     goto :goto_3
 
@@ -1423,14 +1406,16 @@
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
     :try_start_6
-    monitor-exit v0
+    monitor-exit v1
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
     return v3
 
     :catchall_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto/16 :goto_f
 
@@ -1497,7 +1482,7 @@
     :goto_0
     invoke-static {v7}, Lcom/google/android/gms/dynamite/DynamiteModule;->zzd(Ljava/lang/ClassLoader;)V
 
-    invoke-virtual {v1, v2, v7}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v7}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
     sput-object v5, Lcom/google/android/gms/dynamite/DynamiteModule;->zzb:Ljava/lang/Boolean;
     :try_end_8
@@ -1510,7 +1495,7 @@
     .catchall {:try_start_9 .. :try_end_9} :catchall_0
 
     :try_start_a
-    monitor-exit v0
+    monitor-exit v1
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_1
 
@@ -1524,7 +1509,7 @@
     .catchall {:try_start_b .. :try_end_b} :catchall_0
 
     :try_start_c
-    monitor-exit v0
+    monitor-exit v1
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_1
 
@@ -1536,9 +1521,9 @@
 
     move-result-object v5
 
-    invoke-virtual {v1, v2, v5}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v5}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
     goto :goto_3
 
@@ -1548,9 +1533,9 @@
 
     move-result-object v5
 
-    invoke-virtual {v1, v2, v5}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v5}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
     :goto_3
     monitor-exit v4
@@ -1563,7 +1548,7 @@
     .catchall {:try_start_d .. :try_end_d} :catchall_0
 
     :try_start_e
-    throw v1
+    throw v0
     :try_end_e
     .catch Ljava/lang/ClassNotFoundException; {:try_start_e .. :try_end_e} :catch_2
     .catch Ljava/lang/IllegalAccessException; {:try_start_e .. :try_end_e} :catch_2
@@ -1571,14 +1556,14 @@
     .catchall {:try_start_e .. :try_end_e} :catchall_1
 
     :catch_2
-    move-exception v1
+    move-exception v0
 
     :try_start_f
     const-string v4, "DynamiteModule"
 
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -1588,26 +1573,26 @@
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-static {v4, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v4, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
     :goto_5
-    sput-object v1, Lcom/google/android/gms/dynamite/DynamiteModule;->zzb:Ljava/lang/Boolean;
+    sput-object v0, Lcom/google/android/gms/dynamite/DynamiteModule;->zzb:Ljava/lang/Boolean;
 
     :cond_8
-    monitor-exit v0
+    monitor-exit v1
     :try_end_f
     .catchall {:try_start_f .. :try_end_f} :catchall_1
 
     :try_start_10
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v0
     :try_end_10
@@ -1626,12 +1611,16 @@
     return p0
 
     :catchall_2
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto/16 :goto_10
 
     :catch_3
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_12
     const-string p2, "DynamiteModule"
@@ -1700,7 +1689,9 @@
     goto/16 :goto_d
 
     :catch_4
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto/16 :goto_b
 
@@ -1768,12 +1759,16 @@
     goto :goto_6
 
     :catchall_3
-    move-exception p2
+    move-exception v0
+
+    move-object p2, v0
 
     goto :goto_8
 
     :catch_5
-    move-exception p2
+    move-exception v0
+
+    move-object p2, v0
 
     goto :goto_9
 
@@ -1825,39 +1820,43 @@
     goto :goto_c
 
     :cond_10
-    const/4 v1, 0x2
+    move-object v6, p1
 
-    if-ne v0, v1, :cond_11
+    move v7, p2
+
+    const/4 p1, 0x2
+
+    if-ne v0, p1, :cond_11
 
     :try_start_18
-    const-string v0, "DynamiteModule"
+    const-string p1, "DynamiteModule"
 
-    const-string v1, "IDynamite loader version = 2, no high precision latency measurement."
+    const-string p2, "IDynamite loader version = 2, no high precision latency measurement."
 
-    invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {p1, p2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     invoke-static {p0}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v4, v0, p1, p2}, Lcom/google/android/gms/dynamite/zzq;->zzg(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;Z)I
+    invoke-virtual {v4, p1, v6, v7}, Lcom/google/android/gms/dynamite/zzq;->zzg(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;Z)I
 
     move-result v3
 
     goto :goto_d
 
     :cond_11
-    const-string v0, "DynamiteModule"
+    const-string p1, "DynamiteModule"
 
-    const-string v1, "IDynamite loader version < 2, falling back to getModuleVersion2"
+    const-string p2, "IDynamite loader version < 2, falling back to getModuleVersion2"
 
-    invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {p1, p2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     invoke-static {p0}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v4, v0, p1, p2}, Lcom/google/android/gms/dynamite/zzq;->zzf(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;Z)I
+    invoke-virtual {v4, p1, v6, v7}, Lcom/google/android/gms/dynamite/zzq;->zzf(Lcom/google/android/gms/dynamic/IObjectWrapper;Ljava/lang/String;Z)I
 
     move-result v3
     :try_end_18
@@ -1910,7 +1909,9 @@
     return v3
 
     :catchall_4
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_a
 
@@ -1926,7 +1927,7 @@
 
     :goto_f
     :try_start_1b
-    monitor-exit v0
+    monitor-exit v1
     :try_end_1b
     .catchall {:try_start_1b .. :try_end_1b} :catchall_1
 
@@ -1942,19 +1943,19 @@
 .end method
 
 .method private static zzb(Landroid/content/Context;Ljava/lang/String;ZZ)I
-    .locals 8
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;
         }
     .end annotation
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     :try_start_0
     invoke-virtual {p0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
-    move-result-object v1
+    move-result-object v2
 
     sget-object p0, Lcom/google/android/gms/dynamite/DynamiteModule;->zzh:Ljava/lang/ThreadLocal;
 
@@ -1966,32 +1967,32 @@
 
     invoke-virtual {p0}, Ljava/lang/Long;->longValue()J
 
-    move-result-wide v2
+    move-result-wide v3
 
     const-string p0, "api_force_staging"
 
-    const-string v4, "api"
+    const-string v0, "api"
 
-    const/4 v7, 0x1
+    const/4 v8, 0x1
 
-    if-eq v7, p2, :cond_0
+    if-eq v8, p2, :cond_0
 
-    move-object p0, v4
+    move-object p0, v0
 
     :cond_0
     new-instance p2, Landroid/net/Uri$Builder;
 
     invoke-direct {p2}, Landroid/net/Uri$Builder;-><init>()V
 
-    const-string v4, "content"
+    const-string v0, "content"
 
-    invoke-virtual {p2, v4}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
+    invoke-virtual {p2, v0}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
 
     move-result-object p2
 
-    const-string v4, "com.google.android.gms.chimera"
+    const-string v0, "com.google.android.gms.chimera"
 
-    invoke-virtual {p2, v4}, Landroid/net/Uri$Builder;->authority(Ljava/lang/String;)Landroid/net/Uri$Builder;
+    invoke-virtual {p2, v0}, Landroid/net/Uri$Builder;->authority(Ljava/lang/String;)Landroid/net/Uri$Builder;
 
     move-result-object p2
 
@@ -2003,9 +2004,9 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "requestStartTime"
+    const-string p1, "requestStartTime"
 
-    invoke-static {v2, v3}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+    invoke-static {v3, v4}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
 
     move-result-object p2
 
@@ -2015,17 +2016,17 @@
 
     invoke-virtual {p0}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
 
-    move-result-object v2
-
-    const/4 v5, 0x0
+    move-result-object v3
 
     const/4 v6, 0x0
 
-    const/4 v3, 0x0
+    const/4 v7, 0x0
 
     const/4 v4, 0x0
 
-    invoke-virtual/range {v1 .. v6}, Landroid/content/ContentResolver;->query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    const/4 v5, 0x0
+
+    invoke-virtual/range {v2 .. v7}, Landroid/content/ContentResolver;->query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
     move-result-object p0
     :try_end_0
@@ -2049,91 +2050,93 @@
 
     if-lez p2, :cond_4
 
-    const-class v1, Lcom/google/android/gms/dynamite/DynamiteModule;
+    const-class v2, Lcom/google/android/gms/dynamite/DynamiteModule;
 
-    monitor-enter v1
+    monitor-enter v2
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    const/4 v2, 0x2
+    const/4 v0, 0x2
 
     :try_start_2
-    invoke-interface {p0, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    sput-object v2, Lcom/google/android/gms/dynamite/DynamiteModule;->zzc:Ljava/lang/String;
+    sput-object v0, Lcom/google/android/gms/dynamite/DynamiteModule;->zzc:Ljava/lang/String;
 
-    const-string v2, "loaderVersion"
+    const-string v0, "loaderVersion"
 
-    invoke-interface {p0, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
-    move-result v2
+    move-result v0
 
-    if-ltz v2, :cond_1
+    if-ltz v0, :cond_1
 
-    invoke-interface {p0, v2}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v2
+    move-result v0
 
-    sput v2, Lcom/google/android/gms/dynamite/DynamiteModule;->zze:I
+    sput v0, Lcom/google/android/gms/dynamite/DynamiteModule;->zze:I
 
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_2
 
     :cond_1
     :goto_0
-    const-string v2, "disableStandaloneDynamiteLoader2"
+    const-string v0, "disableStandaloneDynamiteLoader2"
 
-    invoke-interface {p0, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
-    move-result v2
+    move-result v0
 
-    if-ltz v2, :cond_3
+    if-ltz v0, :cond_3
 
-    invoke-interface {p0, v2}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_2
+    if-eqz v0, :cond_2
 
     goto :goto_1
 
     :cond_2
-    move v7, p1
+    move v8, p1
 
     :goto_1
-    sput-boolean v7, Lcom/google/android/gms/dynamite/DynamiteModule;->zzd:Z
+    sput-boolean v8, Lcom/google/android/gms/dynamite/DynamiteModule;->zzd:Z
 
-    move p1, v7
+    move p1, v8
 
     :cond_3
-    monitor-exit v1
+    monitor-exit v2
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     :try_start_3
     invoke-static {p0}, Lcom/google/android/gms/dynamite/DynamiteModule;->zze(Landroid/database/Cursor;)Z
 
-    move-result v1
+    move-result v0
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    if-eqz v1, :cond_4
+    if-eqz v0, :cond_4
 
-    move-object p0, v0
+    move-object p0, v1
 
     goto :goto_3
 
     :goto_2
     :try_start_4
-    monitor-exit v1
+    monitor-exit v2
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
@@ -2153,7 +2156,7 @@
 
     const-string p2, "forcing fallback to container DynamiteLoader impl"
 
-    invoke-direct {p1, p2, v0}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {p1, p2, v1}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw p1
     :try_end_5
@@ -2161,17 +2164,21 @@
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     :catchall_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_4
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_6
 
     :goto_4
-    move-object v0, p0
+    move-object v1, p0
 
     goto :goto_7
 
@@ -2196,7 +2203,7 @@
 
     const-string p2, "Failed to connect to dynamite module ContentResolver."
 
-    invoke-direct {p1, p2, v0}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {p1, p2, v1}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw p1
     :try_end_6
@@ -2204,18 +2211,22 @@
     .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
     :catchall_2
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     move-object p1, p0
 
     goto :goto_7
 
     :catch_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     move-object p1, p0
 
-    move-object p0, v0
+    move-object p0, v1
 
     :goto_6
     :try_start_7
@@ -2232,30 +2243,30 @@
 
     move-result-object p3
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string v2, "V2 version check failed: "
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-direct {p2, p3, p1, v0}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
+    invoke-direct {p2, p3, p1, v1}, Lcom/google/android/gms/dynamite/DynamiteModule$LoadingException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/dynamite/zzp;)V
 
     throw p2
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
     :goto_7
-    if-eqz v0, :cond_a
+    if-eqz v1, :cond_a
 
-    invoke-interface {v0}, Landroid/database/Cursor;->close()V
+    invoke-interface {v1}, Landroid/database/Cursor;->close()V
 
     :cond_a
     throw p1
@@ -2306,11 +2317,17 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, v0}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object p0
 
-    invoke-virtual {p0, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v1, v1, [Ljava/lang/Object;
+
+    invoke-virtual {p0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

@@ -140,12 +140,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -164,12 +163,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -250,13 +248,12 @@
 
     invoke-interface {v0}, Lcom/google/android/material/snackbar/SnackbarManager$Callback;->show()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object v1, p0, Lcom/google/android/material/snackbar/SnackbarManager;->currentSnackbar:Lcom/google/android/material/snackbar/SnackbarManager$SnackbarRecord;
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

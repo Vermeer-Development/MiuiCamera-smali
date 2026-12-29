@@ -23,9 +23,9 @@
 # instance fields
 .field public final m:Ljava/lang/String;
 
-.field public n:Ly5/a;
+.field public n:LA5/a;
 
-.field public o:Lz5/a;
+.field public o:LB5/a;
 
 .field public p:Lcom/android/camera/videoplayer/ui/a$g;
 
@@ -35,7 +35,7 @@
 
 .field public s:Ljava/lang/String;
 
-.field public final t:Ly5/b;
+.field public final t:LA5/b;
 
 .field public final u:Ljava/util/HashSet;
 
@@ -46,7 +46,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-boolean v0, Lu5/a;->a:Z
+    sget-boolean v0, Lw5/a;->a:Z
 
     sput-boolean v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->x:Z
 
@@ -58,11 +58,11 @@
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera/videoplayer/ui/b;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance p1, Ly5/b;
+    new-instance p1, LA5/b;
 
-    invoke-direct {p1}, Ly5/b;-><init>()V
+    invoke-direct {p1}, LA5/b;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iput-object p1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     new-instance p1, Ljava/util/HashSet;
 
@@ -110,7 +110,7 @@
 
     const-string p2, "initView"
 
-    invoke-static {p1, p2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     sget-object p1, Lcom/android/camera/videoplayer/ui/b$a;->a:Lcom/android/camera/videoplayer/ui/b$a;
@@ -161,7 +161,7 @@
 
     const-string v1, "notifyOnVideoPreparedMainThread"
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->u:Ljava/util/HashSet;
@@ -235,7 +235,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     const/4 v1, 0x1
@@ -255,7 +255,7 @@
 
     const-string v2, "onErrorMainThread, what MEDIA_ERROR_SERVER_DIED"
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     invoke-virtual {p0, p2}, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->j(I)V
@@ -269,7 +269,7 @@
 
     const-string v2, "onErrorMainThread, what MEDIA_ERROR_UNKNOWN"
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_4
     invoke-virtual {p0, p2}, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->j(I)V
@@ -281,7 +281,7 @@
 
     const-string v1, "notifyOnErrorMainThread"
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_5
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->u:Ljava/util/HashSet;
@@ -345,7 +345,7 @@
 
     const-string v1, "notifyOnVideoStopped"
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->u:Ljava/util/HashSet;
@@ -425,7 +425,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     if-eqz p1, :cond_3
@@ -442,7 +442,7 @@
 
     const-string v2, ">> onVideoSizeAvailable"
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     invoke-virtual {p0}, Lcom/android/camera/videoplayer/ui/b;->h()V
@@ -453,11 +453,11 @@
 
     if-eqz v1, :cond_2
 
-    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:Lz5/a;
+    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:LB5/a;
 
     iget-object v2, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->w:Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;
 
-    invoke-virtual {v1, v2}, Lz5/a;->a(Ljava/lang/Runnable;)V
+    invoke-virtual {v1, v2}, LB5/a;->a(Ljava/lang/Runnable;)V
 
     :cond_2
     if-eqz v0, :cond_5
@@ -466,7 +466,7 @@
 
     const-string v2, "<< onVideoSizeAvailable"
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -477,23 +477,23 @@
 
     const-string v2, "onVideoSizeChangedMainThread, size 0. Probably will be unable to start video"
 
-    invoke-static {v2}, LFg/C;->b(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2}, LB5/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
     invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_4
-    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v1
 
     :try_start_0
-    iget-object v2, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v2, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     const/4 v3, 0x1
 
-    iput-boolean v3, v2, Ly5/b;->c:Z
+    iput-boolean v3, v2, LA5/b;->c:Z
 
     invoke-virtual {v2}, Ljava/lang/Object;->notifyAll()V
 
@@ -525,7 +525,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_6
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->u:Ljava/util/HashSet;
@@ -589,7 +589,7 @@
 
     move-result-object p1
 
-    invoke-static {p0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_8
     return-void
@@ -626,7 +626,7 @@
 
     const-string v1, "notifyVideoCompletionMainThread"
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->u:Ljava/util/HashSet;
@@ -690,12 +690,12 @@
 .method public getCurrentState()Lcom/android/camera/videoplayer/ui/a$f;
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v0
 
     :try_start_0
-    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:Ly5/a;
+    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:LA5/a;
 
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
 
@@ -750,12 +750,12 @@
 .method public getDuration()I
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v0
 
     :try_start_0
-    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:Ly5/a;
+    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:LA5/a;
 
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
 
@@ -854,18 +854,17 @@
 .method public final isAttachedToWindow()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:Lz5/a;
+    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:LB5/a;
 
     if-eqz p0, :cond_0
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -899,9 +898,9 @@
 
     const-string p1, "error extra MEDIA_ERROR_TIMED_OUT"
 
-    invoke-static {p0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-eqz v1, :cond_4
@@ -910,9 +909,9 @@
 
     const-string p1, "error extra MEDIA_ERROR_IO"
 
-    invoke-static {p0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     if-eqz v1, :cond_4
@@ -921,9 +920,9 @@
 
     const-string p1, "error extra MEDIA_ERROR_MALFORMED"
 
-    invoke-static {p0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     if-eqz v1, :cond_4
@@ -932,7 +931,7 @@
 
     const-string p1, "error extra MEDIA_ERROR_UNSUPPORTED"
 
-    invoke-static {p0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_4
     :goto_0
@@ -966,20 +965,20 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     if-nez v0, :cond_2
 
-    new-instance v0, Lz5/a;
+    new-instance v0, LB5/a;
 
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->m:Ljava/lang/String;
 
-    invoke-direct {v0, v1}, Lz5/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, LB5/a;-><init>(Ljava/lang/String;)V
 
-    iput-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:Lz5/a;
+    iput-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:LB5/a;
 
-    sget-boolean v1, Lz5/a;->c:Z
+    sget-boolean v1, LB5/a;->c:Z
 
     if-eqz v1, :cond_1
 
@@ -990,7 +989,7 @@
     invoke-static {v1, v2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_1
-    iget-object v1, v0, Lz5/a;->b:Ljava/lang/Object;
+    iget-object v1, v0, LB5/a;->b:Ljava/lang/Object;
 
     monitor-enter v1
 
@@ -1000,7 +999,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :try_start_1
-    iget-object v0, v0, Lz5/a;->b:Ljava/lang/Object;
+    iget-object v0, v0, LB5/a;->b:Ljava/lang/Object;
 
     invoke-virtual {v0}, Ljava/lang/Object;->wait()V
     :try_end_1
@@ -1025,7 +1024,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    sget-boolean v0, Lz5/a;->c:Z
+    sget-boolean v0, LB5/a;->c:Z
 
     if-eqz v0, :cond_2
 
@@ -1055,7 +1054,7 @@
 
     const-string v0, "<< onAttachedToWindow"
 
-    invoke-static {p0, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     return-void
@@ -1088,7 +1087,7 @@
 
     move-result-object v3
 
-    invoke-static {v2, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     if-nez v0, :cond_2
@@ -1102,13 +1101,13 @@
     invoke-static {v0, v2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:Lz5/a;
+    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:LB5/a;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->quit()Z
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:Lz5/a;
+    iput-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:LB5/a;
 
     :cond_2
     if-eqz v1, :cond_3
@@ -1117,7 +1116,7 @@
 
     const-string v0, "<< onDetachedFromWindow"
 
-    invoke-static {p0, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     return-void
@@ -1138,7 +1137,7 @@
 
     const-string v4, ", this "
 
-    invoke-static {p2, p3, v2, v3, v4}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, v2, v3, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -1148,7 +1147,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->q:Landroid/view/TextureView$SurfaceTextureListener;
@@ -1164,16 +1163,18 @@
 
     const-string p2, ">> notifyTextureAvailable"
 
-    invoke-static {p1, p2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
-    iget-object p1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:Lz5/a;
+    iget-object p1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:LB5/a;
 
-    new-instance p2, Ly5/c;
+    new-instance p2, LA5/c;
 
-    invoke-direct {p2, p0}, Ly5/c;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;)V
+    const/4 p3, 0x0
 
-    invoke-virtual {p1, p2}, Lz5/a;->a(Ljava/lang/Runnable;)V
+    invoke-direct {p2, p0, p3}, LA5/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, p2}, LB5/a;->a(Ljava/lang/Runnable;)V
 
     if-eqz v0, :cond_3
 
@@ -1181,7 +1182,7 @@
 
     const-string p1, "<< notifyTextureAvailable"
 
-    invoke-static {p0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     return-void
@@ -1208,7 +1209,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->q:Landroid/view/TextureView$SurfaceTextureListener;
@@ -1224,13 +1225,13 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:Lz5/a;
+    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->o:LB5/a;
 
     new-instance v1, Lcom/android/camera/videoplayer/ui/VideoPlayerView$d;
 
     invoke-direct {v1, p0}, Lcom/android/camera/videoplayer/ui/VideoPlayerView$d;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;)V
 
-    invoke-virtual {v0, v1}, Lz5/a;->a(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, LB5/a;->a(Ljava/lang/Runnable;)V
 
     :cond_2
     invoke-virtual {p1}, Landroid/graphics/SurfaceTexture;->release()V
@@ -1331,7 +1332,7 @@
 
     move-result-object v4
 
-    invoke-static {v3, v4}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     if-nez p1, :cond_5
@@ -1343,12 +1344,12 @@
     goto :goto_1
 
     :cond_4
-    iget-object p1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object p1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter p1
 
     :try_start_0
-    iget-object p2, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object p2, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     invoke-virtual {p2}, Ljava/lang/Object;->notifyAll()V
 
@@ -1373,7 +1374,7 @@
 
     const-string p1, "<< onVisibilityChanged"
 
-    invoke-static {p0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_6
     return-void
@@ -1394,7 +1395,7 @@
     invoke-static {}, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->i()V
 
     .line 11
-    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v1
 
@@ -1423,7 +1424,7 @@
 
     move-result-object v0
 
-    invoke-static {v2, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1438,7 +1439,7 @@
     :cond_0
     :goto_0
     :try_start_1
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:Ly5/a;
+    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:LA5/a;
 
     invoke-virtual {v0, p1}, Lcom/android/camera/videoplayer/ui/a;->f(Landroid/content/res/AssetFileDescriptor;)V
     :try_end_1
@@ -1464,7 +1465,7 @@
 
     move-result-object v0
 
-    invoke-static {p0, v0}, LFg/C;->j(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 18
     new-instance p0, Ljava/lang/RuntimeException;
@@ -1491,7 +1492,7 @@
     invoke-static {}, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->i()V
 
     .line 2
-    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v1, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v1
 
@@ -1519,7 +1520,7 @@
 
     move-result-object v0
 
-    invoke-static {v2, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1534,7 +1535,7 @@
     :cond_0
     :goto_0
     :try_start_1
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:Ly5/a;
+    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:LA5/a;
 
     invoke-virtual {v0, p1}, Lcom/android/camera/videoplayer/ui/a;->g(Ljava/lang/String;)V
     :try_end_1
@@ -1560,7 +1561,7 @@
 
     move-result-object v0
 
-    invoke-static {p0, v0}, LFg/C;->j(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 8
     new-instance p0, Ljava/lang/RuntimeException;
@@ -1585,12 +1586,12 @@
 
     invoke-static {}, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->i()V
 
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v0
 
     :try_start_0
-    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:Ly5/a;
+    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->n:LA5/a;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 

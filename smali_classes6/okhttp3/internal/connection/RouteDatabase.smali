@@ -15,7 +15,7 @@
         "()V",
         "Lokhttp3/Route;",
         "failedRoute",
-        "Lkf/A;",
+        "Lnf/x;",
         "failed",
         "(Lokhttp3/Route;)V",
         "route",

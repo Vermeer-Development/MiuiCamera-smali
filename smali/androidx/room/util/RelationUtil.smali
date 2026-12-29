@@ -24,16 +24,16 @@
         "",
         "isRelationCollection",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "fetchBlock",
         "recursiveFetchHashMap",
-        "(Ljava/util/HashMap;ZLzf/l;)V",
+        "(Ljava/util/HashMap;ZLCf/l;)V",
         "Landroidx/collection/LongSparseArray;",
         "recursiveFetchLongSparseArray",
-        "(Landroidx/collection/LongSparseArray;ZLzf/l;)V",
+        "(Landroidx/collection/LongSparseArray;ZLCf/l;)V",
         "Landroidx/collection/ArrayMap;",
         "recursiveFetchArrayMap",
-        "(Landroidx/collection/ArrayMap;ZLzf/l;)V",
+        "(Landroidx/collection/ArrayMap;ZLCf/l;)V",
         "room-runtime_release"
     }
     k = 0x2
@@ -47,7 +47,7 @@
 
 
 # direct methods
-.method public static final recursiveFetchArrayMap(Landroidx/collection/ArrayMap;ZLzf/l;)V
+.method public static final recursiveFetchArrayMap(Landroidx/collection/ArrayMap;ZLCf/l;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -58,11 +58,11 @@
             ">(",
             "Landroidx/collection/ArrayMap<",
             "TK;TV;>;Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/collection/ArrayMap<",
             "TK;TV;>;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -125,7 +125,7 @@
 
     if-ne v5, v1, :cond_0
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-nez p1, :cond_2
 
@@ -141,7 +141,7 @@
     :cond_3
     if-lez v5, :cond_4
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-nez p1, :cond_4
 
@@ -151,7 +151,7 @@
     return-void
 .end method
 
-.method public static final recursiveFetchHashMap(Ljava/util/HashMap;ZLzf/l;)V
+.method public static final recursiveFetchHashMap(Ljava/util/HashMap;ZLCf/l;)V
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -162,11 +162,11 @@
             ">(",
             "Ljava/util/HashMap<",
             "TK;TV;>;Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/util/HashMap<",
             "TK;TV;>;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -235,7 +235,7 @@
 
     if-ne v4, v1, :cond_0
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-nez p1, :cond_2
 
@@ -249,7 +249,7 @@
     :cond_3
     if-lez v4, :cond_4
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-nez p1, :cond_4
 
@@ -259,7 +259,7 @@
     return-void
 .end method
 
-.method public static final recursiveFetchLongSparseArray(Landroidx/collection/LongSparseArray;ZLzf/l;)V
+.method public static final recursiveFetchLongSparseArray(Landroidx/collection/LongSparseArray;ZLCf/l;)V
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -268,11 +268,11 @@
             ">(",
             "Landroidx/collection/LongSparseArray<",
             "TV;>;Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/collection/LongSparseArray<",
             "TV;>;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -335,7 +335,7 @@
 
     if-ne v5, v1, :cond_0
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-nez p1, :cond_2
 
@@ -351,7 +351,7 @@
     :cond_3
     if-lez v5, :cond_4
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-nez p1, :cond_4
 

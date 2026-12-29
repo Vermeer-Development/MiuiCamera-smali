@@ -1,5 +1,5 @@
 .class final Landroidx/work/CoroutineWorker$DeprecatedDispatcher;
-.super LSg/B;
+.super LVg/B;
 .source "SourceFile"
 
 
@@ -19,24 +19,24 @@
     }
     d2 = {
         "Landroidx/work/CoroutineWorker$DeprecatedDispatcher;",
-        "LSg/B;",
+        "LVg/B;",
         "<init>",
         "()V",
-        "Lof/h;",
+        "Lrf/g;",
         "context",
         "Ljava/lang/Runnable;",
         "Lkotlinx/coroutines/Runnable;",
         "block",
-        "Lkf/A;",
+        "Lnf/x;",
         "dispatch",
-        "(Lof/h;Ljava/lang/Runnable;)V",
+        "(Lrf/g;Ljava/lang/Runnable;)V",
         "",
         "isDispatchNeeded",
-        "(Lof/h;)Z",
+        "(Lrf/g;)Z",
         "dispatcher",
-        "LSg/B;",
+        "LVg/B;",
         "getDispatcher",
-        "()LSg/B;",
+        "()LVg/B;",
         "work-runtime_release"
     }
     k = 0x1
@@ -52,7 +52,7 @@
 # static fields
 .field public static final INSTANCE:Landroidx/work/CoroutineWorker$DeprecatedDispatcher;
 
-.field private static final dispatcher:LSg/B;
+.field private static final dispatcher:LVg/B;
 
 
 # direct methods
@@ -65,9 +65,9 @@
 
     sput-object v0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->INSTANCE:Landroidx/work/CoroutineWorker$DeprecatedDispatcher;
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sput-object v0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LSg/B;
+    sput-object v0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LVg/B;
 
     return-void
 .end method
@@ -75,14 +75,14 @@
 .method private constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, LSg/B;-><init>()V
+    invoke-direct {p0}, LVg/B;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public dispatch(Lof/h;Ljava/lang/Runnable;)V
+.method public dispatch(Lrf/g;Ljava/lang/Runnable;)V
     .locals 0
 
     const-string p0, "context"
@@ -93,31 +93,31 @@
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object p0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LSg/B;
+    sget-object p0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LVg/B;
 
-    invoke-virtual {p0, p1, p2}, LSg/B;->dispatch(Lof/h;Ljava/lang/Runnable;)V
+    invoke-virtual {p0, p1, p2}, LVg/B;->dispatch(Lrf/g;Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public final getDispatcher()LSg/B;
+.method public final getDispatcher()LVg/B;
     .locals 0
 
-    sget-object p0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LSg/B;
+    sget-object p0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LVg/B;
 
     return-object p0
 .end method
 
-.method public isDispatchNeeded(Lof/h;)Z
+.method public isDispatchNeeded(Lrf/g;)Z
     .locals 0
 
     const-string p0, "context"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object p0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LSg/B;
+    sget-object p0, Landroidx/work/CoroutineWorker$DeprecatedDispatcher;->dispatcher:LVg/B;
 
-    invoke-virtual {p0, p1}, LSg/B;->isDispatchNeeded(Lof/h;)Z
+    invoke-virtual {p0, p1}, LVg/B;->isDispatchNeeded(Lrf/g;)Z
 
     move-result p0
 

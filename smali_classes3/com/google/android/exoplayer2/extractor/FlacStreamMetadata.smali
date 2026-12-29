@@ -112,7 +112,7 @@
 .end method
 
 .method public constructor <init>(IIIIIIIJLjava/util/ArrayList;Ljava/util/ArrayList;)V
-    .locals 12
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(IIIIIIIJ",
@@ -125,33 +125,17 @@
         }
     .end annotation
 
-    const/4 v10, 0x0
+    move-object v0, p10
+
+    const/4 p10, 0x0
 
     .line 16
-    invoke-static/range {p10 .. p11}, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->concatenateVorbisMetadata(Ljava/util/List;Ljava/util/List;)Lcom/google/android/exoplayer2/metadata/Metadata;
+    invoke-static {v0, p11}, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->concatenateVorbisMetadata(Ljava/util/List;Ljava/util/List;)Lcom/google/android/exoplayer2/metadata/Metadata;
 
-    move-result-object v11
-
-    move-object v0, p0
-
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move/from16 v4, p4
-
-    move/from16 v5, p5
-
-    move/from16 v6, p6
-
-    move/from16 v7, p7
-
-    move-wide/from16 v8, p8
+    move-result-object p11
 
     .line 17
-    invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;-><init>(IIIIIIIJLcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;Lcom/google/android/exoplayer2/metadata/Metadata;)V
+    invoke-direct/range {p0 .. p11}, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;-><init>(IIIIIIIJLcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;Lcom/google/android/exoplayer2/metadata/Metadata;)V
 
     return-void
 .end method
@@ -472,7 +456,7 @@
 
     move-result-object v12
 
-    new-instance p1, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
+    new-instance v1, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
 
     iget v2, p0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->minBlockSizeSamples:I
 
@@ -492,21 +476,19 @@
 
     iget-object v11, p0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->seekTable:Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;
 
-    move-object v1, p1
-
     invoke-direct/range {v1 .. v12}, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;-><init>(IIIIIIIJLcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;Lcom/google/android/exoplayer2/metadata/Metadata;)V
 
-    return-object p1
+    return-object v1
 .end method
 
 .method public copyWithSeekTable(Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;)Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
-    .locals 13
+    .locals 12
     .param p1    # Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
-    new-instance v12, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
 
     iget v1, p0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->minBlockSizeSamples:I
 
@@ -526,13 +508,11 @@
 
     iget-object v11, p0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->metadata:Lcom/google/android/exoplayer2/metadata/Metadata;
 
-    move-object v0, v12
-
     move-object v10, p1
 
     invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;-><init>(IIIIIIIJLcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;Lcom/google/android/exoplayer2/metadata/Metadata;)V
 
-    return-object v12
+    return-object v0
 .end method
 
 .method public copyWithVorbisComments(Ljava/util/List;)Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
@@ -555,7 +535,7 @@
 
     move-result-object v11
 
-    new-instance p1, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
 
     iget v1, p0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->minBlockSizeSamples:I
 
@@ -575,11 +555,9 @@
 
     iget-object v10, p0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->seekTable:Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;-><init>(IIIIIIIJLcom/google/android/exoplayer2/extractor/FlacStreamMetadata$SeekTable;Lcom/google/android/exoplayer2/metadata/Metadata;)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public getApproxBytesPerFrame()J
@@ -606,7 +584,7 @@
     :goto_0
     add-long/2addr v0, v2
 
-    goto :goto_2
+    return-wide v0
 
     :cond_0
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;->minBlockSizeSamples:I
@@ -644,9 +622,6 @@
     const-wide/16 v2, 0x40
 
     goto :goto_0
-
-    :goto_2
-    return-wide v0
 .end method
 
 .method public getDecodedBitrate()I
@@ -678,7 +653,7 @@
 
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide/32 v2, 0xf4240
@@ -691,7 +666,6 @@
 
     div-long/2addr v0, v2
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -798,15 +772,14 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/metadata/Metadata;->copyWithAppendedEntriesFrom(Lcom/google/android/exoplayer2/metadata/Metadata;)Lcom/google/android/exoplayer2/metadata/Metadata;
 
-    move-result-object p1
+    move-result-object p0
 
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method public getSampleNumber(J)J

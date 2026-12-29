@@ -1,4 +1,4 @@
-.class final Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;
+.class Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;
 .super Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;
 .source "SourceFile"
 
@@ -12,13 +12,14 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x19
+    accessFlags = 0x9
     name = "WeakKeyDummyValueEntry"
 .end annotation
 
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry$Helper;
+        Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry$Helper;,
+        Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry$LinkedWeakKeyDummyValueEntry;
     }
 .end annotation
 
@@ -42,57 +43,34 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;)V
+.method private constructor <init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;I)V
     .locals 0
-    .param p4    # Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/ref/ReferenceQueue<",
-            "TK;>;TK;I",
-            "Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry<",
-            "TK;>;)V"
+            "TK;>;TK;I)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;-><init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$InternalEntry;)V
+    .line 2
+    invoke-direct {p0, p1, p2, p3}, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;-><init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;I)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;-><init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public copy(Ljava/lang/ref/ReferenceQueue;Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;)Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/ref/ReferenceQueue<",
-            "TK;>;",
-            "Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry<",
-            "TK;>;)",
-            "Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry<",
-            "TK;>;"
-        }
-    .end annotation
-
-    new-instance v0, Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;
-
-    invoke-virtual {p0}, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;->getKey()Ljava/lang/Object;
-
-    move-result-object v1
-
-    iget p0, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;->hash:I
-
-    invoke-direct {v0, p1, v1, p0, p2}, Lcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;-><init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$WeakKeyDummyValueEntry;)V
-
-    return-object v0
-.end method
-
-.method public getValue()Lcom/google/common/collect/MapMaker$Dummy;
+.method public final getValue()Lcom/google/common/collect/MapMaker$Dummy;
     .locals 0
 
     .line 2
@@ -110,10 +88,4 @@
     move-result-object p0
 
     return-object p0
-.end method
-
-.method public setValue(Lcom/google/common/collect/MapMaker$Dummy;)V
-    .locals 0
-
-    return-void
 .end method

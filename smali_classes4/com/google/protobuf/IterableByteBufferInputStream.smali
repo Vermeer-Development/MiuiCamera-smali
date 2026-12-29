@@ -339,7 +339,7 @@
     .line 11
     invoke-direct {p0, p3}, Lcom/google/protobuf/IterableByteBufferInputStream;->updateCurrentByteBufferPos(I)V
 
-    goto :goto_0
+    return p3
 
     .line 12
     :cond_2
@@ -369,6 +369,5 @@
     .line 16
     invoke-direct {p0, p3}, Lcom/google/protobuf/IterableByteBufferInputStream;->updateCurrentByteBufferPos(I)V
 
-    :goto_0
     return p3
 .end method

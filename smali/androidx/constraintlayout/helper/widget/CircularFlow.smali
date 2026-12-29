@@ -79,14 +79,14 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/CircularFlow;->mAngles:[F
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget v1, p0, Landroidx/constraintlayout/helper/widget/CircularFlow;->mCountAngle:I
@@ -149,14 +149,14 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/CircularFlow;->mRadius:[I
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget v1, p0, Landroidx/constraintlayout/helper/widget/CircularFlow;->mCountRadius:I
@@ -969,7 +969,9 @@
 
     if-eq p0, p1, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1

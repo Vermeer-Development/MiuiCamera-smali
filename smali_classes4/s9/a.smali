@@ -1,774 +1,724 @@
-.class public abstract Ls9/a;
+.class public final Ls9/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:LJj/o;
-
-.field public final b:Le9/a;
-
-.field public final c:LFg/l;
-
-.field public d:Lt9/a;
-
-.field public final e:Lp9/E4;
-
-.field public f:Lw9/d;
-
-.field public g:Lv9/a;
-
-.field public h:Lm9/a;
-
-.field public i:Z
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Ls9/a$c;,
+        Ls9/a$b;,
+        Ls9/a$a;
+    }
+.end annotation
 
 
 # direct methods
-.method public constructor <init>(LJj/o;Lp9/E4;Lg9/a;LFg/l;)V
-    .locals 1
+.method public static a(I[B)[B
+    .locals 14
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    array-length v0, p1
 
-    const/4 v0, 0x0
+    mul-int/lit8 v1, v0, 0x3
 
-    iput-object v0, p0, Ls9/a;->d:Lt9/a;
+    const/4 v2, 0x4
 
-    const/4 v0, 0x0
+    div-int/2addr v1, v2
 
-    iput-boolean v0, p0, Ls9/a;->i:Z
+    new-array v3, v1, [B
 
-    iput-object p1, p0, Ls9/a;->a:LJj/o;
+    and-int/lit8 p0, p0, 0x8
 
-    iput-object p2, p0, Ls9/a;->e:Lp9/E4;
+    if-nez p0, :cond_0
 
-    iput-object p3, p0, Ls9/a;->b:Le9/a;
-
-    iput-object p4, p0, Ls9/a;->c:LFg/l;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Lg7/s;)V
-    .locals 3
-
-    iget-object v0, p0, Ls9/a;->a:LJj/o;
-
-    const-string v1, "track.enable"
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v1, v2}, LJj/o;->c(Ljava/lang/String;Z)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    iget-object p0, p0, Ls9/a;->g:Lv9/a;
-
-    if-eqz p0, :cond_1
-
-    monitor-enter p0
-
-    :try_start_0
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
-
-    const-string v1, "sdk.connect.process"
-
-    invoke-virtual {v0, v1}, Lg7/s;->A(Ljava/lang/String;)LT6/l;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    instance-of v0, v0, Lg7/a;
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
-
-    const-string v1, "sdk.connect.process"
-
-    invoke-virtual {v0, v1}, Lg7/s;->A(Ljava/lang/String;)LT6/l;
-
-    move-result-object v0
-
-    check-cast v0, Lg7/a;
+    sget-object p0, Ls9/a$b;->a:[I
 
     goto :goto_0
 
-    :catchall_0
-    move-exception p1
-
-    goto :goto_1
-
     :cond_0
-    sget-object v0, Lq9/a;->a:LT6/t;
-
-    invoke-virtual {v0}, LT6/t;->j()Lg7/a;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lv9/a;->a:Lg7/s;
-
-    const-string v2, "sdk.connect.process"
-
-    invoke-virtual {v1, v2, v0}, Lg7/s;->I(Ljava/lang/String;LT6/l;)V
+    sget-object p0, Ls9/a$b;->b:[I
 
     :goto_0
-    invoke-virtual {v0, p1}, Lg7/a;->D(LT6/l;)V
+    const/4 v4, 0x0
 
-    monitor-exit p0
+    move v5, v4
+
+    move v6, v5
+
+    move v7, v6
+
+    move v8, v7
+
+    :goto_1
+    const/4 v9, 0x3
+
+    const/4 v10, 0x2
+
+    const/4 v11, 0x1
+
+    if-ge v5, v0, :cond_10
+
+    if-nez v6, :cond_2
+
+    :goto_2
+    add-int/lit8 v12, v5, 0x4
+
+    if-gt v12, v0, :cond_1
+
+    aget-byte v7, p1, v5
+
+    and-int/lit16 v7, v7, 0xff
+
+    aget v7, p0, v7
+
+    shl-int/lit8 v7, v7, 0x12
+
+    add-int/lit8 v13, v5, 0x1
+
+    aget-byte v13, p1, v13
+
+    and-int/lit16 v13, v13, 0xff
+
+    aget v13, p0, v13
+
+    shl-int/lit8 v13, v13, 0xc
+
+    or-int/2addr v7, v13
+
+    add-int/lit8 v13, v5, 0x2
+
+    aget-byte v13, p1, v13
+
+    and-int/lit16 v13, v13, 0xff
+
+    aget v13, p0, v13
+
+    shl-int/lit8 v13, v13, 0x6
+
+    or-int/2addr v7, v13
+
+    add-int/lit8 v13, v5, 0x3
+
+    aget-byte v13, p1, v13
+
+    and-int/lit16 v13, v13, 0xff
+
+    aget v13, p0, v13
+
+    or-int/2addr v7, v13
+
+    if-ltz v7, :cond_1
+
+    add-int/lit8 v5, v8, 0x2
+
+    int-to-byte v13, v7
+
+    aput-byte v13, v3, v5
+
+    add-int/lit8 v5, v8, 0x1
+
+    shr-int/lit8 v13, v7, 0x8
+
+    int-to-byte v13, v13
+
+    aput-byte v13, v3, v5
+
+    shr-int/lit8 v5, v7, 0x10
+
+    int-to-byte v5, v5
+
+    aput-byte v5, v3, v8
+
+    add-int/lit8 v8, v8, 0x3
+
+    move v5, v12
 
     goto :goto_2
 
-    :goto_1
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p1
-
     :cond_1
-    :goto_2
-    return-void
-.end method
+    if-lt v5, v0, :cond_2
 
-.method public final b()V
-    .locals 2
-
-    const-string v0, "Channel"
-
-    const-string v1, "clearAuthToken"
-
-    invoke-static {v0, v1}, Lu9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-object p0, p0, Ls9/a;->c:LFg/l;
-
-    const-string v0, "access_token"
-
-    invoke-virtual {p0, v0}, LFg/l;->i(Ljava/lang/String;)V
-
-    const-string v0, "refresh_token"
-
-    invoke-virtual {p0, v0}, LFg/l;->i(Ljava/lang/String;)V
-
-    const-string v0, "expire_at"
-
-    invoke-virtual {p0, v0}, LFg/l;->i(Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public abstract c()Ljava/lang/String;
-.end method
-
-.method public abstract d()I
-.end method
-
-.method public abstract e()I
-.end method
-
-.method public abstract f()I
-.end method
-
-.method public abstract g()Z
-.end method
-
-.method public abstract h(I[B)Z
-.end method
-
-.method public abstract i([B)Z
-.end method
-
-.method public abstract j(Lq9/d;)Z
-.end method
-
-.method public final k()Z
-    .locals 13
-
-    const-string v0, "Channel"
-
-    const-string v1, "start"
-
-    invoke-static {v0, v1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-object v0, p0, Ls9/a;->h:Lm9/a;
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_0
-
-    iget-object v0, p0, Ls9/a;->a:LJj/o;
-
-    const-string v2, "track.enable"
-
-    invoke-virtual {v0, v2, v1}, LJj/o;->c(Ljava/lang/String;Z)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const-string p0, "Channel"
-
-    const-string v0, "start: trackInfo is empty, should disable track"
-
-    invoke-static {p0, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    return v1
-
-    :cond_0
-    iget-object v0, p0, Ls9/a;->a:LJj/o;
-
-    const-string v2, "connection.connect_timeout"
-
-    const/4 v3, 0x5
-
-    invoke-virtual {v0, v2, v3}, LJj/o;->d(Ljava/lang/String;I)I
-
-    move-result v0
-
-    int-to-long v2, v0
-
-    const-wide/16 v4, 0x3e8
-
-    mul-long/2addr v2, v4
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v4
-
-    iput-boolean v1, p0, Ls9/a;->i:Z
-
-    monitor-enter p0
-
-    const/4 v0, 0x0
-
-    :try_start_0
-    iput-object v0, p0, Ls9/a;->d:Lt9/a;
-
-    move v6, v1
-
-    :cond_1
-    invoke-virtual {p0}, Ls9/a;->d()I
-
-    move-result v7
-
-    const/4 v8, 0x1
-
-    const/16 v9, 0x191
-
-    if-ne v7, v9, :cond_2
-
-    invoke-virtual {p0}, Ls9/a;->e()I
-
-    move-result v7
-
-    const v10, 0x26407c2
-
-    if-eq v7, v10, :cond_2
-
-    invoke-virtual {p0}, Ls9/a;->e()I
-
-    move-result v7
-
-    const v10, 0x26407c4
-
-    if-eq v7, v10, :cond_2
-
-    invoke-virtual {p0}, Ls9/a;->e()I
-
-    move-result v7
-
-    const v10, 0x26407c5
-
-    if-eq v7, v10, :cond_2
-
-    move v7, v8
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception v0
-
-    goto/16 :goto_4
+    goto/16 :goto_7
 
     :cond_2
-    move v7, v1
+    add-int/lit8 v12, v5, 0x1
 
-    :goto_0
-    invoke-virtual {p0, v7}, Ls9/a;->l(Z)Z
+    aget-byte v5, p1, v5
 
-    move-result v10
+    and-int/lit16 v5, v5, 0xff
 
-    if-eqz v10, :cond_3
+    aget v5, p0, v5
 
-    const-string v0, "Channel"
+    const/4 v13, -0x1
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    if-eqz v6, :cond_e
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    if-eq v6, v11, :cond_c
 
-    const-string v2, "start: connect ok, time="
+    const/4 v11, -0x2
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eq v6, v10, :cond_9
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    const/4 v10, 0x5
 
-    move-result-wide v2
+    if-eq v6, v9, :cond_6
 
-    sub-long/2addr v2, v4
+    if-eq v6, v2, :cond_4
 
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    if-eq v6, v10, :cond_3
 
-    const-string v2, "ms"
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v0, v1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    monitor-exit p0
-
-    return v8
+    goto/16 :goto_6
 
     :cond_3
-    add-int/2addr v6, v8
+    if-ne v5, v13, :cond_14
 
-    const-string v10, "Channel"
-
-    new-instance v11, Ljava/lang/StringBuilder;
-
-    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v12, "start: count="
-
-    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v11, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v12, ",forceRefresh="
-
-    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v11
-
-    invoke-static {v10, v11}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    if-eqz v7, :cond_4
-
-    invoke-virtual {p0}, Ls9/a;->d()I
-
-    move-result v7
-
-    if-ne v7, v9, :cond_4
-
-    invoke-virtual {p0}, Ls9/a;->b()V
-
-    iget-object v7, p0, Ls9/a;->a:LJj/o;
-
-    const-string v10, "connection.quit_if_new_token_invalid"
-
-    invoke-virtual {v7, v10, v1}, LJj/o;->c(Ljava/lang/String;Z)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_4
-
-    const-string v6, "Channel"
-
-    const-string v7, "new token auth failed too, quit"
-
-    invoke-static {v6, v7}, Lu9/a;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_2
+    goto/16 :goto_6
 
     :cond_4
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    if-ne v5, v11, :cond_5
 
-    move-result-wide v10
+    add-int/lit8 v6, v6, 0x1
 
-    sub-long/2addr v10, v4
-
-    cmp-long v7, v10, v2
-
-    if-gez v7, :cond_5
-
-    const/4 v7, 0x2
-
-    if-gt v6, v7, :cond_5
-
-    invoke-virtual {p0}, Ls9/a;->d()I
-
-    move-result v7
-
-    if-ne v7, v9, :cond_5
-
-    move v7, v8
-
-    goto :goto_1
+    goto/16 :goto_6
 
     :cond_5
-    move v7, v1
+    if-ne v5, v13, :cond_14
 
-    :goto_1
-    if-eqz v7, :cond_6
-
-    invoke-virtual {p0}, Ls9/a;->f()I
-
-    move-result v9
-
-    if-ne v9, v8, :cond_6
-
-    move-object v9, p0
-
-    check-cast v9, Lcom/xiaomi/ai/core/XMDChannel;
-
-    iget-object v9, v9, Ls9/a;->g:Lv9/a;
-
-    if-eqz v9, :cond_6
-
-    invoke-virtual {v9}, Lv9/a;->a()V
+    goto :goto_6
 
     :cond_6
-    if-nez v7, :cond_1
+    if-ltz v5, :cond_7
 
-    :goto_2
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    shl-int/lit8 v6, v7, 0x6
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    or-int/2addr v5, v6
 
-    move-result-wide v6
+    add-int/lit8 v6, v8, 0x2
 
-    sub-long/2addr v6, v4
+    int-to-byte v7, v5
 
-    const-string v4, "Channel"
+    aput-byte v7, v3, v6
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    add-int/lit8 v6, v8, 0x1
 
-    const-string v9, "start: failed to connect, time="
+    shr-int/lit8 v7, v5, 0x8
 
-    invoke-direct {v5, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    int-to-byte v7, v7
 
-    invoke-virtual {v5, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    aput-byte v7, v3, v6
 
-    const-string v9, "ms"
+    shr-int/lit8 v6, v5, 0x10
 
-    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    int-to-byte v6, v6
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    aput-byte v6, v3, v8
 
-    move-result-object v5
+    add-int/lit8 v8, v8, 0x3
 
-    invoke-static {v4, v5}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    move v6, v4
 
-    invoke-virtual {p0}, Ls9/a;->f()I
+    :goto_3
+    move v7, v5
 
-    move-result v4
-
-    if-nez v4, :cond_7
-
-    cmp-long v2, v6, v2
-
-    if-lez v2, :cond_7
-
-    iget-object v2, p0, Ls9/a;->c:LFg/l;
-
-    invoke-virtual {v2, p0}, LFg/l;->w(Ls9/a;)V
+    goto :goto_6
 
     :cond_7
-    iget-object v2, p0, Ls9/a;->a:LJj/o;
+    if-ne v5, v11, :cond_8
 
-    const-string v3, "connection.try_again_threshold"
+    add-int/lit8 v5, v8, 0x1
 
-    invoke-virtual {v2, v3, v1}, LJj/o;->d(Ljava/lang/String;I)I
+    shr-int/lit8 v6, v7, 0x2
 
-    move-result v2
+    int-to-byte v6, v6
 
-    invoke-virtual {p0}, Ls9/a;->f()I
+    aput-byte v6, v3, v5
 
-    move-result v3
+    shr-int/lit8 v5, v7, 0xa
 
-    if-ne v3, v8, :cond_8
+    int-to-byte v5, v5
 
-    int-to-long v2, v2
+    aput-byte v5, v3, v8
 
-    cmp-long v2, v6, v2
+    add-int/lit8 v8, v8, 0x2
 
-    if-gtz v2, :cond_8
+    move v6, v10
 
-    iput-boolean v8, p0, Ls9/a;->i:Z
+    goto :goto_6
 
     :cond_8
-    iget-boolean v2, p0, Ls9/a;->i:Z
+    if-ne v5, v13, :cond_14
 
-    if-eqz v2, :cond_9
-
-    return v1
+    goto :goto_6
 
     :cond_9
-    invoke-virtual {p0}, Ls9/a;->f()I
+    if-ltz v5, :cond_a
 
-    move-result v2
+    :goto_4
+    shl-int/lit8 v7, v7, 0x6
 
-    if-ne v2, v8, :cond_a
+    or-int/2addr v5, v7
 
-    move-object v2, p0
-
-    check-cast v2, Lcom/xiaomi/ai/core/XMDChannel;
-
-    iget-object v2, v2, Ls9/a;->g:Lv9/a;
-
-    if-eqz v2, :cond_a
-
-    invoke-virtual {v2}, Lv9/a;->a()V
-
-    :cond_a
-    iget-object v2, p0, Ls9/a;->d:Lt9/a;
-
-    if-eqz v2, :cond_b
-
-    iget-object v3, p0, Ls9/a;->c:LFg/l;
-
-    invoke-virtual {v3, v2}, LFg/l;->c(Lt9/a;)V
-
-    iput-object v0, p0, Ls9/a;->d:Lt9/a;
+    :goto_5
+    add-int/lit8 v6, v6, 0x1
 
     goto :goto_3
 
+    :cond_a
+    if-ne v5, v11, :cond_b
+
+    add-int/lit8 v5, v8, 0x1
+
+    shr-int/lit8 v6, v7, 0x4
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v3, v8
+
+    move v6, v2
+
+    move v8, v5
+
+    goto :goto_6
+
     :cond_b
-    iget-object p0, p0, Ls9/a;->c:LFg/l;
+    if-ne v5, v13, :cond_14
 
-    new-instance v0, Lt9/a;
+    goto :goto_6
 
-    const-string v2, "Channel connection failed, time="
+    :cond_c
+    if-ltz v5, :cond_d
 
-    const-string v3, "ms"
+    goto :goto_4
 
-    invoke-static {v6, v7, v2, v3}, LE5/a;->f(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    :cond_d
+    if-ne v5, v13, :cond_14
 
-    move-result-object v2
+    goto :goto_6
 
-    const v3, 0x2628116
+    :cond_e
+    if-ltz v5, :cond_f
 
-    invoke-direct {v0, v3, v2}, Lt9/a;-><init>(ILjava/lang/String;)V
+    goto :goto_5
 
-    invoke-virtual {p0, v0}, LFg/l;->c(Lt9/a;)V
+    :cond_f
+    if-ne v5, v13, :cond_14
 
-    :goto_3
-    return v1
+    :goto_6
+    move v5, v12
 
-    :goto_4
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    goto/16 :goto_1
 
-    throw v0
+    :cond_10
+    :goto_7
+    if-eq v6, v11, :cond_14
+
+    if-eq v6, v10, :cond_12
+
+    if-eq v6, v9, :cond_11
+
+    if-eq v6, v2, :cond_14
+
+    goto :goto_8
+
+    :cond_11
+    add-int/lit8 p0, v8, 0x1
+
+    shr-int/lit8 p1, v7, 0xa
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v3, v8
+
+    add-int/lit8 v8, v8, 0x2
+
+    shr-int/lit8 p1, v7, 0x2
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v3, p0
+
+    goto :goto_8
+
+    :cond_12
+    add-int/lit8 p0, v8, 0x1
+
+    shr-int/lit8 p1, v7, 0x4
+
+    int-to-byte p1, p1
+
+    aput-byte p1, v3, v8
+
+    move v8, p0
+
+    :goto_8
+    if-ne v8, v1, :cond_13
+
+    return-object v3
+
+    :cond_13
+    new-array p0, v8, [B
+
+    invoke-static {v3, v4, p0, v4, v8}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    return-object p0
+
+    :cond_14
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    const-string p1, "bad base-64"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method
 
-.method public abstract l(Z)Z
+.method public static b(I[B)Ljava/lang/String;
+    .locals 1
+
+    :try_start_0
+    new-instance v0, Ljava/lang/String;
+
+    invoke-static {p0, p1}, Ls9/a;->c(I[B)[B
+
+    move-result-object p0
+
+    const-string p1, "US-ASCII"
+
+    invoke-direct {v0, p0, p1}, Ljava/lang/String;-><init>([BLjava/lang/String;)V
+    :try_end_0
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :catch_0
+    move-exception p0
+
+    new-instance p1, Ljava/lang/AssertionError;
+
+    invoke-direct {p1, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    throw p1
 .end method
 
-.method public abstract m()V
-.end method
+.method public static c(I[B)[B
+    .locals 13
 
-.method public final n(Lq9/d;)V
-    .locals 4
+    array-length v0, p1
 
-    iget-object v0, p1, Lq9/h;->a:Lq9/i;
+    and-int/lit8 v1, p0, 0x1
 
-    invoke-virtual {v0}, Lq9/i;->d()Ljava/lang/String;
+    const/4 v2, 0x1
 
-    move-result-object v0
+    const/4 v3, 0x0
 
-    const-string v1, "Settings.GlobalConfig"
+    if-nez v1, :cond_0
 
-    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move v1, v2
 
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    iget-object p1, p1, Lq9/h;->b:Ljava/lang/Object;
-
-    instance-of v0, p1, Lp9/H4;
-
-    const-string v1, "Channel"
-
-    if-nez v0, :cond_0
-
-    const-string p0, "updateGlobalConfig: Payload is not GlobalConfig"
-
-    invoke-static {v1, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
+    goto :goto_0
 
     :cond_0
-    check-cast p1, Lp9/H4;
+    move v1, v3
 
-    iget-object p1, p1, Lp9/H4;->a:Lsc/a;
+    :goto_0
+    and-int/lit8 v4, p0, 0x2
 
-    invoke-virtual {p1}, Lsc/a;->b()Z
+    if-nez v4, :cond_1
 
-    move-result v0
+    move v4, v2
 
-    if-eqz v0, :cond_3
-
-    invoke-virtual {p1}, Lsc/a;->a()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lp9/E4;
-
-    iget-object v0, v0, Lp9/E4;->c:Lsc/a;
-
-    invoke-virtual {p1}, Lsc/a;->a()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lp9/E4;
-
-    iget-object v2, v2, Lp9/E4;->b:Lsc/a;
-
-    invoke-virtual {v0}, Lsc/a;->b()Z
-
-    move-result v3
-
-    iget-object p0, p0, Ls9/a;->e:Lp9/E4;
-
-    if-eqz v3, :cond_1
-
-    invoke-virtual {v2}, Lsc/a;->b()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_1
-
-    invoke-virtual {v0}, Lsc/a;->a()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Double;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {v0}, Lsc/a;->c(Ljava/lang/Object;)Lsc/a;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lp9/E4;->c:Lsc/a;
-
-    invoke-virtual {v2}, Lsc/a;->a()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Double;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {v0}, Lsc/a;->c(Ljava/lang/Object;)Lsc/a;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lp9/E4;->b:Lsc/a;
+    goto :goto_1
 
     :cond_1
-    invoke-virtual {p1}, Lsc/a;->a()Ljava/lang/Object;
+    move v4, v3
 
-    move-result-object p1
+    :goto_1
+    and-int/lit8 p0, p0, 0x8
 
-    check-cast p1, Lp9/E4;
+    if-nez p0, :cond_2
 
-    iget-object p1, p1, Lp9/E4;->d:Lsc/a;
+    sget-object p0, Ls9/a$c;->a:[B
 
-    invoke-virtual {p1}, Lsc/a;->b()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    invoke-virtual {p1}, Lsc/a;->a()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/String;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {p1}, Lsc/a;->c(Ljava/lang/Object;)Lsc/a;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lp9/E4;->d:Lsc/a;
+    goto :goto_2
 
     :cond_2
-    const-string p0, "updateGlobalConfig update success"
+    sget-object p0, Ls9/a$c;->b:[B
 
-    invoke-static {v1, p0}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    :goto_2
+    const/16 v5, 0x13
+
+    if-eqz v4, :cond_3
+
+    move v6, v5
+
+    goto :goto_3
 
     :cond_3
-    return-void
-.end method
+    const/4 v6, -0x1
 
-.method public final o(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 3
+    :goto_3
+    div-int/lit8 v7, v0, 0x3
 
-    iget-object v0, p0, Ls9/a;->a:LJj/o;
+    mul-int/lit8 v7, v7, 0x4
 
-    const-string v1, "track.enable"
+    const/4 v8, 0x2
 
-    const/4 v2, 0x0
+    rem-int/lit8 v9, v0, 0x3
 
-    invoke-virtual {v0, v1, v2}, LJj/o;->c(Ljava/lang/String;Z)Z
+    if-eqz v1, :cond_4
 
-    move-result v0
+    if-lez v9, :cond_7
 
-    if-eqz v0, :cond_0
+    add-int/lit8 v7, v7, 0x4
 
-    iget-object p0, p0, Ls9/a;->g:Lv9/a;
+    goto :goto_4
 
-    if-eqz p0, :cond_0
+    :cond_4
+    if-eq v9, v2, :cond_6
 
-    invoke-virtual {p0, p1, p2}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    if-eq v9, v8, :cond_5
 
-    :cond_0
-    return-void
-.end method
+    goto :goto_4
 
-.method public final p(JLjava/lang/String;)V
-    .locals 3
+    :cond_5
+    add-int/lit8 v7, v7, 0x3
 
-    iget-object v0, p0, Ls9/a;->a:LJj/o;
+    goto :goto_4
 
-    const-string v1, "track.enable"
+    :cond_6
+    add-int/lit8 v7, v7, 0x2
 
-    const/4 v2, 0x0
+    :cond_7
+    :goto_4
+    if-eqz v4, :cond_8
 
-    invoke-virtual {v0, v1, v2}, LJj/o;->c(Ljava/lang/String;Z)Z
+    if-lez v0, :cond_8
 
-    move-result v0
+    add-int/lit8 v9, v0, -0x1
 
-    if-eqz v0, :cond_0
+    div-int/lit8 v9, v9, 0x39
 
-    iget-object p0, p0, Ls9/a;->g:Lv9/a;
+    add-int/2addr v9, v2
 
-    if-eqz p0, :cond_0
+    add-int/2addr v7, v9
 
-    invoke-virtual {p0, p1, p2, p3}, Lv9/a;->e(JLjava/lang/String;)V
+    :cond_8
+    new-array v2, v7, [B
 
-    :cond_0
-    return-void
+    move v7, v6
+
+    move v6, v3
+
+    :goto_5
+    add-int/lit8 v9, v3, 0x3
+
+    const/16 v10, 0xa
+
+    if-gt v9, v0, :cond_a
+
+    aget-byte v11, p1, v3
+
+    and-int/lit16 v11, v11, 0xff
+
+    shl-int/lit8 v11, v11, 0x10
+
+    add-int/lit8 v12, v3, 0x1
+
+    aget-byte v12, p1, v12
+
+    and-int/lit16 v12, v12, 0xff
+
+    shl-int/lit8 v12, v12, 0x8
+
+    or-int/2addr v11, v12
+
+    add-int/lit8 v3, v3, 0x2
+
+    aget-byte v3, p1, v3
+
+    and-int/lit16 v3, v3, 0xff
+
+    or-int/2addr v3, v11
+
+    shr-int/lit8 v11, v3, 0x12
+
+    and-int/lit8 v11, v11, 0x3f
+
+    aget-byte v11, p0, v11
+
+    aput-byte v11, v2, v6
+
+    add-int/lit8 v11, v6, 0x1
+
+    shr-int/lit8 v12, v3, 0xc
+
+    and-int/lit8 v12, v12, 0x3f
+
+    aget-byte v12, p0, v12
+
+    aput-byte v12, v2, v11
+
+    add-int/lit8 v11, v6, 0x2
+
+    shr-int/lit8 v12, v3, 0x6
+
+    and-int/lit8 v12, v12, 0x3f
+
+    aget-byte v12, p0, v12
+
+    aput-byte v12, v2, v11
+
+    add-int/lit8 v11, v6, 0x3
+
+    and-int/lit8 v3, v3, 0x3f
+
+    aget-byte v3, p0, v3
+
+    aput-byte v3, v2, v11
+
+    add-int/lit8 v3, v6, 0x4
+
+    add-int/lit8 v7, v7, -0x1
+
+    if-nez v7, :cond_9
+
+    add-int/lit8 v6, v6, 0x5
+
+    aput-byte v10, v2, v3
+
+    move v7, v5
+
+    :goto_6
+    move v3, v9
+
+    goto :goto_5
+
+    :cond_9
+    move v6, v3
+
+    goto :goto_6
+
+    :cond_a
+    add-int/lit8 v9, v0, -0x1
+
+    const/16 v11, 0x3d
+
+    if-ne v3, v9, :cond_c
+
+    aget-byte p1, p1, v3
+
+    and-int/lit16 p1, p1, 0xff
+
+    shl-int/lit8 p1, p1, 0x4
+
+    add-int/lit8 v0, v6, 0x1
+
+    shr-int/lit8 v3, p1, 0x6
+
+    and-int/lit8 v3, v3, 0x3f
+
+    aget-byte v3, p0, v3
+
+    aput-byte v3, v2, v6
+
+    add-int/lit8 v3, v6, 0x2
+
+    and-int/lit8 p1, p1, 0x3f
+
+    aget-byte p0, p0, p1
+
+    aput-byte p0, v2, v0
+
+    if-eqz v1, :cond_b
+
+    add-int/lit8 p0, v6, 0x3
+
+    aput-byte v11, v2, v3
+
+    add-int/lit8 v3, v6, 0x4
+
+    aput-byte v11, v2, p0
+
+    :cond_b
+    if-eqz v4, :cond_f
+
+    aput-byte v10, v2, v3
+
+    return-object v2
+
+    :cond_c
+    sub-int/2addr v0, v8
+
+    if-ne v3, v0, :cond_e
+
+    add-int/lit8 v0, v3, 0x1
+
+    aget-byte v3, p1, v3
+
+    and-int/lit16 v3, v3, 0xff
+
+    shl-int/2addr v3, v10
+
+    aget-byte p1, p1, v0
+
+    and-int/lit16 p1, p1, 0xff
+
+    shl-int/2addr p1, v8
+
+    or-int/2addr p1, v3
+
+    add-int/lit8 v0, v6, 0x1
+
+    shr-int/lit8 v3, p1, 0xc
+
+    and-int/lit8 v3, v3, 0x3f
+
+    aget-byte v3, p0, v3
+
+    aput-byte v3, v2, v6
+
+    add-int/lit8 v3, v6, 0x2
+
+    shr-int/lit8 v5, p1, 0x6
+
+    and-int/lit8 v5, v5, 0x3f
+
+    aget-byte v5, p0, v5
+
+    aput-byte v5, v2, v0
+
+    add-int/lit8 v0, v6, 0x3
+
+    and-int/lit8 p1, p1, 0x3f
+
+    aget-byte p0, p0, p1
+
+    aput-byte p0, v2, v3
+
+    if-eqz v1, :cond_d
+
+    add-int/lit8 v6, v6, 0x4
+
+    aput-byte v11, v2, v0
+
+    move v0, v6
+
+    :cond_d
+    if-eqz v4, :cond_f
+
+    aput-byte v10, v2, v0
+
+    return-object v2
+
+    :cond_e
+    if-eqz v4, :cond_f
+
+    if-lez v6, :cond_f
+
+    if-eq v7, v5, :cond_f
+
+    aput-byte v10, v2, v6
+
+    :cond_f
+    return-object v2
 .end method

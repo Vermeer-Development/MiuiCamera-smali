@@ -29,7 +29,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "LG1/o;",
+            "LI1/n;",
             ">;"
         }
     .end annotation
@@ -65,21 +65,21 @@
 
     move-result-object v0
 
-    check-cast v0, LG1/o;
+    check-cast v0, LI1/n;
 
-    iget-object v0, v0, LG1/o;->b:Ljava/lang/String;
+    iget-object v0, v0, LI1/n;->b:Ljava/lang/String;
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
-
-    move-result-object v1
-
-    const-class v2, LF1/w;
-
-    invoke-virtual {v1, v2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v1
 
-    check-cast v1, LF1/w;
+    const-class v2, LH1/A;
+
+    invoke-virtual {v1, v2}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object v1
+
+    check-cast v1, LH1/A;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -87,17 +87,17 @@
 
     invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v1, v1, LF1/w;->o:LF1/q;
+    iget-object v1, v1, LH1/A;->o:LH1/t;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-object v0, v1, LF1/q;->b:Ljava/lang/String;
+    iput-object v0, v1, LH1/t;->b:Ljava/lang/String;
 
     iget v0, p0, Lcom/android/camera/features/mode/polaroid/ui/PictureFrameEditAdapter;->b:I
 
     iput p1, p0, Lcom/android/camera/features/mode/polaroid/ui/PictureFrameEditAdapter;->b:I
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_2
 
     const/4 p2, -0x1
 
@@ -108,19 +108,18 @@
     invoke-virtual {p0, v0, v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
 
     :cond_0
-    if-le p1, p2, :cond_2
+    if-le p1, p2, :cond_1
 
     sget-object p2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
 
-    goto :goto_0
-
     :cond_1
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+    return-void
 
     :cond_2
-    :goto_0
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
     return-void
 .end method
 
@@ -147,11 +146,11 @@
 
     move-result-object v0
 
-    check-cast v0, LG1/o;
+    check-cast v0, LI1/n;
 
     iget-object v1, p1, Lcom/android/camera/features/mode/polaroid/ui/PictureFrameEditAdapter$ViewHolder;->a:Landroid/widget/ImageView;
 
-    iget v0, v0, LG1/o;->a:I
+    iget v0, v0, LI1/n;->a:I
 
     invoke-virtual {v1, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -234,9 +233,9 @@
 
     move-result-object v0
 
-    check-cast v0, LG1/o;
+    check-cast v0, LI1/n;
 
-    iget-object v0, v0, LG1/o;->b:Ljava/lang/String;
+    iget-object v0, v0, LI1/n;->b:Ljava/lang/String;
 
     iget-object v1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidFrame;->b:Lcom/android/camera/features/mode/polaroid/ui/PictureFrameEditAdapter;
 
@@ -244,7 +243,7 @@
 
     invoke-virtual {v1, p1, v2}, Lcom/android/camera/features/mode/polaroid/ui/PictureFrameEditAdapter;->e(IZ)V
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidFrame;->Kf(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidFrame;->Lf(Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -271,7 +270,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {p1}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->e(Landroid/view/View;)V
 
     new-instance p0, Lcom/android/camera/features/mode/polaroid/ui/PictureFrameEditAdapter$ViewHolder;
 

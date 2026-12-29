@@ -71,13 +71,12 @@
     :cond_0
     const/4 v0, 0x0
 
-    goto :goto_1
+    return v0
 
     :cond_1
     :goto_0
     const/4 v0, 0x1
 
-    :goto_1
     return v0
 .end method
 
@@ -120,7 +119,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "samsung"
+    const-string v1, "samsung"
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

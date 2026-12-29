@@ -19,7 +19,7 @@
 
 .field public d:I
 
-.field public e:LIi/c;
+.field public e:LMi/c;
 
 .field public final f:I
 
@@ -48,7 +48,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 5
 
-    sget v0, LEi/a;->guidePopupViewStyle:I
+    sget v0, LIi/a;->guidePopupViewStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -64,7 +64,7 @@
 
     new-instance v2, Lmiuix/popupwidget/internal/widget/GuidePopupView$a;
 
-    invoke-direct {v2, p0}, Lmiuix/popupwidget/internal/widget/GuidePopupView$a;-><init>(Lmiuix/popupwidget/internal/widget/GuidePopupView;)V
+    invoke-direct {v2}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     new-instance v2, Lmiuix/popupwidget/internal/widget/GuidePopupView$b;
 
@@ -74,15 +74,15 @@
 
     iput v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->p:I
 
-    sget-object v3, LEi/h;->GuidePopupView:[I
+    sget-object v3, LIi/h;->GuidePopupView:[I
 
-    sget v4, LEi/g;->Widget_GuidePopupView_DayNight:I
+    sget v4, LIi/g;->Widget_GuidePopupView_DayNight:I
 
     invoke-virtual {p1, p2, v3, v0, v4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LEi/h;->GuidePopupView_startPointRadius:I
+    sget p2, LIi/h;->GuidePopupView_startPointRadius:I
 
     const/4 v0, 0x0
 
@@ -92,7 +92,7 @@
 
     iput p2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->k:F
 
-    sget p2, LEi/h;->GuidePopupView_lineLength:I
+    sget p2, LIi/h;->GuidePopupView_lineLength:I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
@@ -100,7 +100,7 @@
 
     iput p2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->l:F
 
-    sget v3, LEi/h;->GuidePopupView_textCircleRadius:I
+    sget v3, LIi/h;->GuidePopupView_textCircleRadius:I
 
     invoke-virtual {p1, v3, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
@@ -108,7 +108,7 @@
 
     iput v0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->m:F
 
-    sget v0, LEi/h;->GuidePopupView_android_colorBackground:I
+    sget v0, LIi/h;->GuidePopupView_android_colorBackground:I
 
     const/4 v3, 0x0
 
@@ -118,7 +118,7 @@
 
     iput v0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->n:I
 
-    sget v0, LEi/h;->GuidePopupView_paintColor:I
+    sget v0, LIi/h;->GuidePopupView_paintColor:I
 
     invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -126,13 +126,13 @@
 
     invoke-virtual {v1, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    sget v0, LEi/h;->GuidePopupView_android_textSize:I
+    sget v0, LIi/h;->GuidePopupView_android_textSize:I
 
     const/16 v1, 0xf
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    sget v0, LEi/h;->GuidePopupView_android_textColor:I
+    sget v0, LIi/h;->GuidePopupView_android_textColor:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
@@ -182,202 +182,200 @@
 
 # virtual methods
 .method public final dispatchDraw(Landroid/graphics/Canvas;)V
-    .locals 13
+    .locals 11
 
-    invoke-super {p0, p1}, Landroid/view/View;->dispatchDraw(Landroid/graphics/Canvas;)V
+    invoke-super/range {p0 .. p1}, Landroid/view/View;->dispatchDraw(Landroid/graphics/Canvas;)V
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    iget v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->g:I
-
-    int-to-float v1, v1
-
-    iget v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->h:I
+    iget v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->g:I
 
     int-to-float v2, v2
 
-    invoke-virtual {p1, v1, v2}, Landroid/graphics/Canvas;->translate(FF)V
+    iget v3, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->h:I
 
-    iget-object v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
+    int-to-float v3, v3
 
-    const/4 v2, 0x1
+    invoke-virtual {p1, v2, v3}, Landroid/graphics/Canvas;->translate(FF)V
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setDrawingCacheEnabled(Z)V
+    iget-object v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
 
-    iget-object v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
+    const/4 v3, 0x1
 
-    invoke-virtual {v1}, Landroid/view/View;->buildDrawingCache()V
+    invoke-virtual {v2, v3}, Landroid/view/View;->setDrawingCacheEnabled(Z)V
 
-    iget-object v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
 
-    invoke-virtual {v1}, Landroid/view/View;->getDrawingCache()Landroid/graphics/Bitmap;
+    invoke-virtual {v2}, Landroid/view/View;->buildDrawingCache()V
 
-    move-result-object v1
+    iget-object v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
 
-    const/4 v3, 0x0
+    invoke-virtual {v2}, Landroid/view/View;->getDrawingCache()Landroid/graphics/Bitmap;
 
-    if-eqz v1, :cond_0
+    move-result-object v2
 
     const/4 v4, 0x0
 
-    invoke-virtual {p1, v1, v3, v3, v4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
+    if-eqz v2, :cond_0
+
+    const/4 v5, 0x0
+
+    invoke-virtual {p1, v2, v4, v4, v5}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
     :cond_0
-    iget-object v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->a:Landroid/view/View;
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    invoke-virtual {v1, v4}, Landroid/view/View;->setDrawingCacheEnabled(Z)V
+    invoke-virtual {v2, v5}, Landroid/view/View;->setDrawingCacheEnabled(Z)V
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    iget v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->p:I
+    iget v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->p:I
 
     iget-object v7, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->o:Landroid/graphics/Paint;
 
-    invoke-virtual {v7, v2}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+    invoke-virtual {v7, v3}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    sget-object v2, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+    sget-object v3, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
-    invoke-virtual {v7, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {v7, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    iget v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->g:I
+    iget v3, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->g:I
 
-    iget v4, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->i:I
+    iget v5, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->i:I
 
-    div-int/lit8 v4, v4, 0x2
+    div-int/lit8 v5, v5, 0x2
 
-    add-int/2addr v4, v2
+    add-int/2addr v5, v3
 
-    int-to-float v8, v4
+    int-to-float v8, v5
 
-    iget v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->h:I
+    iget v3, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->h:I
 
-    iget v4, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->j:I
+    iget v5, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->j:I
 
-    div-int/lit8 v4, v4, 0x2
+    div-int/lit8 v5, v5, 0x2
 
-    add-int/2addr v4, v2
+    add-int/2addr v5, v3
 
-    int-to-float v9, v4
+    int-to-float v3, v5
 
-    if-eqz v1, :cond_1
+    if-eqz v2, :cond_1
 
-    packed-switch v1, :pswitch_data_0
+    packed-switch v2, :pswitch_data_0
 
-    move v1, v3
+    move v2, v4
 
     goto :goto_0
 
     :pswitch_0
-    const/high16 v1, -0x3cf90000    # -135.0f
+    const/high16 v2, -0x3cf90000    # -135.0f
 
     goto :goto_0
 
     :pswitch_1
-    const/high16 v1, 0x42340000    # 45.0f
+    const/high16 v2, 0x42340000    # 45.0f
 
     goto :goto_0
 
     :pswitch_2
-    const/high16 v1, 0x43070000    # 135.0f
+    const/high16 v2, 0x43070000    # 135.0f
 
     goto :goto_0
 
     :pswitch_3
-    const/high16 v1, -0x3dcc0000    # -45.0f
+    const/high16 v2, -0x3dcc0000    # -45.0f
 
     goto :goto_0
 
     :pswitch_4
-    const/high16 v1, -0x3d4c0000    # -90.0f
+    const/high16 v2, -0x3d4c0000    # -90.0f
 
     goto :goto_0
 
     :pswitch_5
-    const/high16 v1, 0x42b40000    # 90.0f
+    const/high16 v2, 0x42b40000    # 90.0f
 
     goto :goto_0
 
     :cond_1
-    const/high16 v1, 0x43340000    # 180.0f
+    const/high16 v2, 0x43340000    # 180.0f
 
     :goto_0
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    invoke-virtual {p1, v1, v8, v9}, Landroid/graphics/Canvas;->rotate(FFF)V
+    invoke-virtual {p1, v2, v8, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    iget v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->d:I
+    iget v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->d:I
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    invoke-virtual {p1, v3, v1}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v4, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v10
+    move-result v9
 
-    const/high16 v1, 0x40000000    # 2.0f
+    const/high16 v2, 0x40000000    # 2.0f
 
-    sub-float v2, v8, v1
+    move v4, v2
 
-    add-float v4, v8, v1
+    sub-float v2, v8, v4
 
-    iget v11, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->k:F
+    add-float/2addr v4, v8
 
-    add-float v5, v9, v11
+    iget v10, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->k:F
+
+    add-float v5, v3, v10
 
     sget-object v6, Landroid/graphics/Region$Op;->DIFFERENCE:Landroid/graphics/Region$Op;
 
     move-object v1, p1
 
-    move v3, v9
-
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->clipRect(FFFFLandroid/graphics/Region$Op;)Z
 
-    invoke-virtual {p1, v8, v9, v11, v7}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v8, v3, v10, v7}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {p1, v10}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {p1, v9}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    sget-object v10, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+    sget-object v9, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
-    invoke-virtual {v7, v10}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {v7, v9}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    const/high16 v11, 0x40800000    # 4.0f
+    const/high16 v10, 0x40800000    # 4.0f
 
-    invoke-virtual {v7, v11}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    invoke-virtual {v7, v10}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    iget v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->l:F
+    iget v2, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->l:F
 
-    add-float v12, v9, v1
-
-    move-object v1, p1
-
-    move v2, v8
+    add-float v5, v3, v2
 
     move v4, v8
 
-    move v5, v12
-
     move-object v6, v7
+
+    move v2, v8
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget v1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->m:F
+    iget v3, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->m:F
 
-    add-float/2addr v12, v1
+    add-float/2addr v5, v3
 
-    invoke-virtual {v7, v10}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {v6, v9}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    invoke-virtual {v7, v11}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    invoke-virtual {v6, v10}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
     iget v0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->m:F
 
-    invoke-virtual {p1, v8, v12, v0, v7}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v2, v5, v0, v6}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
     return-void
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x2
@@ -411,7 +409,7 @@
 
     invoke-super {p0}, Landroid/view/View;->onFinishInflate()V
 
-    sget v0, LEi/e;->text_group:I
+    sget v0, LIi/e;->text_group:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -421,7 +419,7 @@
 
     iput-object v0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->b:Landroid/widget/LinearLayout;
 
-    sget v0, LEi/e;->mirrored_text_group:I
+    sget v0, LIi/e;->mirrored_text_group:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -515,11 +513,11 @@
 
     if-ne v1, v11, :cond_e
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v5
 
@@ -699,7 +697,7 @@
     :goto_7
     invoke-virtual {v0, v2}, Lmiuix/popupwidget/internal/widget/GuidePopupView;->setArrowMode(I)V
 
-    goto/16 :goto_f
+    return-void
 
     :cond_e
     iget-boolean v1, v0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->c:Z
@@ -978,10 +976,7 @@
 
     invoke-virtual {v2, v10, v0, v1, v3}, Landroid/view/View;->layout(IIII)V
 
-    :goto_f
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0
@@ -1058,9 +1053,9 @@
     return v2
 
     :cond_0
-    iget-object p0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->e:LIi/c;
+    iget-object p0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->e:LMi/c;
 
-    invoke-virtual {p0}, LIi/a;->a()V
+    invoke-virtual {p0}, LMi/a;->a()V
 
     return v2
 .end method
@@ -1115,10 +1110,10 @@
     return-void
 .end method
 
-.method public setGuidePopupWindow(LIi/c;)V
+.method public setGuidePopupWindow(LMi/c;)V
     .locals 0
 
-    iput-object p1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->e:LIi/c;
+    iput-object p1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->e:LMi/c;
 
     return-void
 .end method

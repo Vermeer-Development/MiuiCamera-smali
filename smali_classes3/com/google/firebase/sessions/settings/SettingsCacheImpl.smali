@@ -14,7 +14,7 @@
     d2 = {
         "Lcom/google/firebase/sessions/settings/SettingsCacheImpl;",
         "Lcom/google/firebase/sessions/settings/SettingsCache;",
-        "Lof/h;",
+        "Lrf/g;",
         "backgroundDispatcher",
         "Lcom/google/firebase/sessions/TimeProvider;",
         "timeProvider",
@@ -22,7 +22,7 @@
         "Lcom/google/firebase/sessions/settings/SessionConfigs;",
         "sessionConfigsDataStore",
         "<init>",
-        "(Lof/h;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)V",
+        "(Lrf/g;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)V",
         "",
         "hasCacheExpired",
         "()Z",
@@ -35,14 +35,14 @@
         "sessionRestartTimeout",
         "()Ljava/lang/Integer;",
         "sessionConfigs",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateConfigs",
-        "(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;",
+        "(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;",
         "",
         "removeConfigs$com_google_firebase_firebase_sessions",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "removeConfigs",
-        "Lof/h;",
+        "Lrf/g;",
         "Lcom/google/firebase/sessions/TimeProvider;",
         "Landroidx/datastore/core/DataStore;",
         "Ljava/util/concurrent/atomic/AtomicReference;",
@@ -63,7 +63,7 @@
 
 
 # instance fields
-.field private final backgroundDispatcher:Lof/h;
+.field private final backgroundDispatcher:Lrf/g;
 
 .field private final sessionConfigsAtomicReference:Ljava/util/concurrent/atomic/AtomicReference;
     .annotation system Ldalvik/annotation/Signature;
@@ -89,16 +89,16 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/h;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)V
+.method public constructor <init>(Lrf/g;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)V
     .locals 1
-    .param p1    # Lof/h;
+    .param p1    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Background;
         .end annotation
     .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/h;",
+            "Lrf/g;",
             "Lcom/google/firebase/sessions/TimeProvider;",
             "Landroidx/datastore/core/DataStore<",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
@@ -114,13 +114,13 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sessionConfigsDataStore"
+    const-string v0, "sessionConfigsDataStore"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->backgroundDispatcher:Lof/h;
+    iput-object p1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->backgroundDispatcher:Lrf/g;
 
     iput-object p2, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->timeProvider:Lcom/google/firebase/sessions/TimeProvider;
 
@@ -132,7 +132,7 @@
 
     iput-object p2, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->sessionConfigsAtomicReference:Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-static {p1}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p1}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object p1
 
@@ -140,11 +140,11 @@
 
     const/4 p3, 0x0
 
-    invoke-direct {p2, p0, p3}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lof/e;)V
+    invoke-direct {p2, p0, p3}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {p1, p3, p3, p2, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p1, p3, p3, p2, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method
@@ -182,11 +182,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$sessionConfigs$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$sessionConfigs$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lrf/e;)V
 
-    sget-object v3, Lof/i;->a:Lof/i;
+    sget-object v3, Lrf/h;->a:Lrf/h;
 
-    invoke-static {v3, v1}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {v3, v1}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -284,7 +284,7 @@
     return p0
 .end method
 
-.method public final removeConfigs$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+.method public final removeConfigs$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
@@ -292,7 +292,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "Ljava/lang/Object;",
             ">;)",
             "Ljava/lang/Object;"
@@ -324,12 +324,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;->label:I
 
@@ -340,16 +340,11 @@
     if-ne v2, v3, :cond_1
 
     :try_start_0
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-object p1
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -361,7 +356,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     :try_start_1
     iget-object p0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->sessionConfigsDataStore:Landroidx/datastore/core/DataStore;
@@ -370,21 +365,26 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {p1, v2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;-><init>(Lof/e;)V
+    invoke-direct {p1, v2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;-><init>(Lrf/e;)V
 
     iput v3, v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;->label:I
 
-    invoke-interface {p0, p1, v0}, Landroidx/datastore/core/DataStore;->updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1, v0}, Landroidx/datastore/core/DataStore;->updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
 
-    if-ne p1, v1, :cond_3
+    if-ne p0, v1, :cond_3
 
     return-object v1
 
-    :goto_1
+    :cond_3
+    return-object p0
+
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string v0, "Failed to remove config values: "
@@ -407,8 +407,6 @@
 
     invoke-direct {p1, p0}, Ljava/lang/Integer;-><init>(I)V
 
-    :cond_3
-    :goto_2
     return-object p1
 .end method
 
@@ -454,15 +452,15 @@
     return-object p0
 .end method
 
-.method public updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+.method public updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -493,12 +491,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$1;
 
-    invoke-direct {v0, p0, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$1;-><init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$1;->label:I
 
@@ -509,14 +507,9 @@
     if-ne v2, v3, :cond_1
 
     :try_start_0
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_2
-
-    :catch_0
-    move-exception p0
 
     goto :goto_1
 
@@ -530,7 +523,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     :try_start_1
     iget-object p0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->sessionConfigsDataStore:Landroidx/datastore/core/DataStore;
@@ -539,11 +532,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {p2, p1, v2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$2;-><init>(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)V
+    invoke-direct {p2, p1, v2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$2;-><init>(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)V
 
     iput v3, v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$updateConfigs$1;->label:I
 
-    invoke-interface {p0, p2, v0}, Landroidx/datastore/core/DataStore;->updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p2, v0}, Landroidx/datastore/core/DataStore;->updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_1
@@ -553,7 +546,9 @@
 
     return-object v1
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string p2, "Failed to update config values: "
@@ -571,8 +566,8 @@
     invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_3
-    :goto_2
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    :goto_1
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

@@ -61,7 +61,9 @@
 
     iget p1, p1, Ljava/awt/Rectangle;->x:I
 
-    sub-int p2, p0, p1
+    sub-int/2addr p0, p1
+
+    return p0
 
     :cond_0
     return p2

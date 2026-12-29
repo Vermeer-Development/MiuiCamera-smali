@@ -113,13 +113,11 @@
     :cond_5
     invoke-static {p1, p0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance p0, Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;
-
-    move-object v1, p0
+    new-instance v1, Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;
 
     invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;-><init>(IZZII)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public final synthetic newArray(I)[Ljava/lang/Object;

@@ -152,16 +152,16 @@
 
 
 # virtual methods
-.method public abstract createDepthExpandItem(Landroid/content/Context;II)Lp2/a;
+.method public abstract createDepthExpandItem(Landroid/content/Context;II)Lr2/a;
 .end method
 
-.method public abstract createNearRangeItem(Landroid/content/Context;II)Lp2/a;
+.method public abstract createNearRangeItem(Landroid/content/Context;II)Lr2/a;
 .end method
 
-.method public abstract createSdsrItem(Landroid/content/Context;II)Lp2/a;
+.method public abstract createSdsrItem(Landroid/content/Context;II)Lr2/a;
 .end method
 
-.method public abstract createSuperMoonItem(Landroid/content/Context;II)Lp2/a;
+.method public abstract createSuperMoonItem(Landroid/content/Context;II)Lr2/a;
 .end method
 
 .method public filterShineForBeauty(Ljava/util/List;Z)Ljava/util/List;
@@ -180,15 +180,15 @@
 
     const/4 v0, 0x0
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_3
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     check-cast p1, Ljava/lang/Iterable;
 
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance p2, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
 
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -198,15 +198,15 @@
     :goto_0
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result p2
+    move-result v0
 
-    if-eqz p2, :cond_3
+    if-eqz v0, :cond_1
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object p2
+    move-result-object v0
 
-    move-object v1, p2
+    move-object v1, v0
 
     check-cast v1, Lcom/android/camera/data/data/d;
 
@@ -216,42 +216,48 @@
 
     iget v1, v1, Lcom/android/camera/data/data/d;->k:I
 
-    invoke-static {v2, v1}, Llf/k;->B([II)Z
+    invoke-static {v2, v1}, Lof/l;->K([II)Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    invoke-interface {v0, p2}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+    invoke-interface {p2, v0}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_1
-    if-eqz p1, :cond_3
+    return-object p2
+
+    :cond_2
+    return-object v0
+
+    :cond_3
+    if-eqz p1, :cond_6
 
     check-cast p1, Ljava/lang/Iterable;
 
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance p2, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
 
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object p1
 
-    :cond_2
+    :cond_4
     :goto_1
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result p2
+    move-result v0
 
-    if-eqz p2, :cond_3
+    if-eqz v0, :cond_5
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object p2
+    move-result-object v0
 
-    move-object v1, p2
+    move-object v1, v0
 
     check-cast v1, Lcom/android/camera/data/data/d;
 
@@ -261,17 +267,20 @@
 
     iget v1, v1, Lcom/android/camera/data/data/d;->k:I
 
-    invoke-static {v2, v1}, Llf/k;->B([II)Z
+    invoke-static {v2, v1}, Lof/l;->K([II)Z
 
     move-result v1
 
-    if-nez v1, :cond_2
+    if-nez v1, :cond_4
 
-    invoke-interface {v0, p2}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+    invoke-interface {p2, v0}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
     goto :goto_1
 
-    :cond_3
+    :cond_5
+    return-object p2
+
+    :cond_6
     return-object v0
 .end method
 
@@ -311,10 +320,10 @@
 .method public abstract getMenuItemSize(Landroid/content/Context;)Landroid/util/Size;
 .end method
 
-.method public abstract getSdsrClickListener(Landroid/view/View;Lb0/a0;I)Landroid/view/View$OnClickListener;
+.method public abstract getSdsrClickListener(Landroid/view/View;Ld0/Y;I)Landroid/view/View$OnClickListener;
 .end method
 
-.method public abstract getSdsrUpdater(Landroid/content/Context;I)Lp2/c$b;
+.method public abstract getSdsrUpdater(Landroid/content/Context;I)Lr2/c$b;
 .end method
 
 .method public abstract getShineType()[I
@@ -348,16 +357,16 @@
     return p0
 .end method
 
-.method public abstract getUpdater(II)Lp2/c$b;
+.method public abstract getUpdater(II)Lr2/c$b;
 .end method
 
 .method public abstract isSettingEntranceInMenu()Z
 .end method
 
-.method public abstract setFlashIconMenuBuilderResource(Lr2/a$a;Lb0/F;I)Lr2/a$a;
+.method public abstract setFlashIconMenuBuilderResource(Lt2/a$a;Ld0/E;I)Lt2/a$a;
 .end method
 
-.method public abstract setFlashIconTopBarBuilderResource(Lr2/g$a;Lb0/F;I)Lr2/g$a;
+.method public abstract setFlashIconTopBarBuilderResource(Lt2/f$a;Ld0/E;I)Lt2/f$a;
 .end method
 
 .method public setTopSelectBg(Landroid/view/View;)V
@@ -377,7 +386,7 @@
 .method public abstract supportShine()Z
 .end method
 
-.method public abstract updateAnimation(Lcom/airbnb/lottie/LottieAnimationView;Lp2/b;IZ)V
+.method public abstract updateAnimation(Lcom/airbnb/lottie/LottieAnimationView;Lr2/b;IZ)V
 .end method
 
 .method public abstract updateBottomPopBackground(Landroid/view/View;Landroid/graphics/drawable/InsetDrawable;)V

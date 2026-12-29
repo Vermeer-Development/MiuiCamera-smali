@@ -75,7 +75,7 @@
     return-void
 
     :cond_0
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Vi(Lcom/android/camera/module/Camera2Module;)Z
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Wi(Lcom/android/camera/module/Camera2Module;)Z
 
     move-result v2
 
@@ -90,9 +90,9 @@
     iput-boolean v2, p0, Lcom/android/camera/module/Camera2Module;->mShutterReturned:Z
 
     :cond_1
-    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v2}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v2}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v2
 
@@ -112,9 +112,9 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, p0, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lv3/r;
+    iget-object v4, p0, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lx3/t;
 
-    iget-boolean v4, v4, Lv3/r;->d:Z
+    iget-boolean v4, v4, Lx3/t;->d:Z
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -134,11 +134,11 @@
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v2}, LZ5/a;->s()LZ5/I;
+    invoke-virtual {v2}, Lb6/a;->s()Lb6/G;
 
     move-result-object v4
 
-    iget-boolean v4, v4, LZ5/I;->r1:Z
+    iget-boolean v4, v4, Lb6/G;->r1:Z
 
     invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
@@ -156,7 +156,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Ui(Lcom/android/camera/module/Camera2Module;)I
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Vi(Lcom/android/camera/module/Camera2Module;)I
 
     move-result v4
 
@@ -166,9 +166,9 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, p0, Lcom/android/camera/module/BaseModule;->mMutexModePicker:LA/v3;
+    iget-object v4, p0, Lcom/android/camera/module/BaseModule;->mMutexModePicker:LC/U2;
 
-    invoke-virtual {v4}, LA/v3;->a()Z
+    invoke-virtual {v4}, LC/U2;->a()Z
 
     move-result v4
 
@@ -178,9 +178,9 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, p0, Lcom/android/camera/module/BaseModule;->mMutexModePicker:LA/v3;
+    iget-object v4, p0, Lcom/android/camera/module/BaseModule;->mMutexModePicker:LC/U2;
 
-    invoke-virtual {v4}, LA/v3;->b()Z
+    invoke-virtual {v4}, LC/U2;->b()Z
 
     move-result v4
 
@@ -206,7 +206,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Xi(Lcom/android/camera/module/Camera2Module;)Z
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Yi(Lcom/android/camera/module/Camera2Module;)Z
 
     move-result v4
 
@@ -216,7 +216,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Vi(Lcom/android/camera/module/Camera2Module;)Z
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Wi(Lcom/android/camera/module/Camera2Module;)Z
 
     move-result v4
 
@@ -226,7 +226,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Wi(Lcom/android/camera/module/Camera2Module;)Z
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Xi(Lcom/android/camera/module/Camera2Module;)Z
 
     move-result v4
 
@@ -246,9 +246,9 @@
 
     if-nez v0, :cond_5
 
-    iget-object v0, p0, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lv3/r;
+    iget-object v0, p0, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lx3/t;
 
-    iget-boolean v0, v0, Lv3/r;->d:Z
+    iget-boolean v0, v0, Lx3/t;->d:Z
 
     if-nez v0, :cond_5
 
@@ -260,27 +260,27 @@
 
     if-eqz v2, :cond_5
 
-    invoke-virtual {v2}, LZ5/a;->s()LZ5/I;
+    invoke-virtual {v2}, Lb6/a;->s()Lb6/G;
 
     move-result-object v0
 
-    iget-boolean v0, v0, LZ5/I;->r1:Z
+    iget-boolean v0, v0, Lb6/G;->r1:Z
 
     if-nez v0, :cond_5
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Ui(Lcom/android/camera/module/Camera2Module;)I
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Vi(Lcom/android/camera/module/Camera2Module;)I
 
     move-result v0
 
     if-nez v0, :cond_3
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Xi(Lcom/android/camera/module/Camera2Module;)Z
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Yi(Lcom/android/camera/module/Camera2Module;)Z
 
     move-result v0
 
     if-nez v0, :cond_4
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Wi(Lcom/android/camera/module/Camera2Module;)Z
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Xi(Lcom/android/camera/module/Camera2Module;)Z
 
     move-result v0
 
@@ -295,20 +295,20 @@
 
     if-eqz v0, :cond_5
 
-    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Vi(Lcom/android/camera/module/Camera2Module;)Z
+    invoke-static {p0}, Lcom/android/camera/module/Camera2Module;->Wi(Lcom/android/camera/module/Camera2Module;)Z
 
     move-result v0
 
     if-nez v0, :cond_5
 
     :cond_4
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->D4()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F4()Z
 
     move-result v0
 

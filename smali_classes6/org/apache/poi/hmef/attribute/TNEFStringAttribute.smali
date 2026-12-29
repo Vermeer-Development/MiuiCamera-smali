@@ -74,7 +74,7 @@
 
     const/4 p2, 0x1
 
-    invoke-static {p2, v0, p1}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0, p1}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

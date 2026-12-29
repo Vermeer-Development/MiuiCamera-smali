@@ -19,7 +19,7 @@
         "zoom",
         "centerX",
         "centerY",
-        "Lkf/A;",
+        "Lnf/x;",
         "setScale",
         "(FFF)V",
         "",
@@ -151,7 +151,7 @@
 
     iput-object p1, p0, Lcom/faceunity/core/model/bgSegGreen/BgSegGreen;->mModelController:Lcom/faceunity/core/controller/bgSegGreen/BgSegGreenController;
 
-    new-instance p1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v0, Lcom/faceunity/core/entity/FUColorRGBData;
 
     const/16 v9, 0x8
 
@@ -165,11 +165,9 @@
 
     const-wide/16 v7, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDDILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object p1, p0, Lcom/faceunity/core/model/bgSegGreen/BgSegGreen;->mColorRGB:Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v0, p0, Lcom/faceunity/core/model/bgSegGreen/BgSegGreen;->mColorRGB:Lcom/faceunity/core/entity/FUColorRGBData;
 
     const-wide v0, 0x3fe09374bc6a7efaL    # 0.518
 
@@ -258,7 +256,7 @@
 
 # virtual methods
 .method public buildFUFeaturesData$lib_core_release()Lcom/faceunity/core/entity/FUFeaturesData;
-    .locals 11
+    .locals 10
 
     new-instance v4, Ljava/util/LinkedHashMap;
 
@@ -355,7 +353,7 @@
 
     invoke-virtual {p0, v0}, Lcom/faceunity/core/model/BaseSingleModel;->setHasLoaded$lib_core_release(Z)V
 
-    new-instance v10, Lcom/faceunity/core/entity/FUFeaturesData;
+    new-instance v0, Lcom/faceunity/core/entity/FUFeaturesData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/model/BaseSingleModel;->getMModelId$lib_core_release()J
 
@@ -375,11 +373,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public final createBgSegment([BII)V

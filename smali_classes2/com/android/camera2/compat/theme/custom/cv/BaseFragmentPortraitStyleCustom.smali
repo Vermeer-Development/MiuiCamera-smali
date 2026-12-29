@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSelectViewMM$onBeautyChangeListener;
-.implements Li2/l;
+.implements Lk2/p;
 .implements Landroid/view/View$OnClickListener;
 
 
@@ -166,7 +166,7 @@
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -214,9 +214,9 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mSlideView:Lcom/android/camera/ui/ZoomViewMM;
 
-    sget-object v2, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
+    sget-object v2, Lcom/android/camera/ui/b$b;->a:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     goto :goto_0
 
@@ -263,9 +263,9 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mSlideView:Lcom/android/camera/ui/ZoomViewMM;
 
-    sget-object v2, Lcom/android/camera/ui/c$b;->b:Lcom/android/camera/ui/c$b;
+    sget-object v2, Lcom/android/camera/ui/b$b;->b:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     :goto_0
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mItemPadding:Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM$ItemPadding;
@@ -301,7 +301,7 @@
 
     iget v1, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mCurrentIndex:I
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v2
 
@@ -395,36 +395,36 @@
     move v3, v1
 
     :goto_1
-    new-instance v6, Ls5/d;
+    new-instance v6, Lu5/d;
 
     invoke-direct {v6}, Ljava/lang/Object;-><init>()V
 
     const/4 v7, 0x0
 
-    iput-object v7, v6, Ls5/d;->a:Ljava/lang/String;
+    iput-object v7, v6, Lu5/d;->a:Ljava/lang/String;
 
-    iput v1, v6, Ls5/d;->b:I
+    iput v1, v6, Lu5/d;->b:I
 
-    iput-object v7, v6, Ls5/d;->c:Ljava/lang/String;
+    iput-object v7, v6, Lu5/d;->c:Ljava/lang/String;
 
-    iput v3, v6, Ls5/d;->d:I
+    iput v3, v6, Lu5/d;->d:I
 
-    iput-object v7, v6, Ls5/d;->f:Lcom/android/camera/ui/c$a$b;
+    iput-object v7, v6, Lu5/d;->f:Lcom/android/camera/ui/b$a$b;
 
-    iput v1, v6, Ls5/d;->e:I
+    iput v1, v6, Lu5/d;->e:I
 
     const/4 v1, 0x2
 
     if-ne v3, v1, :cond_2
 
-    iput v1, v6, Ls5/d;->e:I
+    iput v1, v6, Lu5/d;->e:I
 
     goto :goto_2
 
     :cond_2
     if-ne v3, v4, :cond_3
 
-    iput v5, v6, Ls5/d;->e:I
+    iput v5, v6, Lu5/d;->e:I
 
     :cond_3
     :goto_2
@@ -436,7 +436,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v6, v2, v1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-virtual {v0, v6, v2, v1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mComponentData:Lcom/android/camera/data/data/c;
 
@@ -541,7 +541,7 @@
 
     const-string v3, ", value = "
 
-    invoke-static {v0, v2, v3}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v2, v3}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -606,7 +606,7 @@
 
     const-string v2, "reset_picturestyle_click"
 
-    invoke-static {v1, v2, v0}, LG4/a;->e(ILjava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v1, v0, v2}, LI4/a;->e(ILjava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -614,53 +614,53 @@
 
     const/4 v1, 0x0
 
-    const v2, 0x7f140f8d
+    const v2, 0x7f141100
 
-    invoke-static {v0, v2, v1}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {v0, v2, v1}, LC/E3;->c(Landroid/content/Context;IZ)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object v0
-
-    const-class v1, Lb0/N0;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    check-cast v0, Lb0/N0;
+    const-class v1, Ld0/L0;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ld0/L0;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {v0, v1}, Lcom/android/camera/data/data/c;->reset(I)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/y0;
+    const-class v1, Ld0/x0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/y0;
+    check-cast v0, Ld0/x0;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {v0, v1}, Lcom/android/camera/data/data/c;->reset(I)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/O0;
+    const-class v1, Ld0/M0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/O0;
+    check-cast v0, Ld0/M0;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -678,7 +678,7 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    invoke-static {}, LV3/v0;->a()LV3/v0;
+    invoke-static {}, LX3/v0;->a()LX3/v0;
 
     move-result-object p0
 
@@ -687,7 +687,7 @@
     return-void
 
     :cond_0
-    invoke-interface {p0}, LV3/v0;->nd()V
+    invoke-interface {p0}, LX3/v0;->pd()V
 
     return-void
 .end method
@@ -720,13 +720,13 @@
 
     new-instance v0, Landroidx/core/util/Pair;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    const-class v2, Lb0/N0;
+    const-class v2, Ld0/L0;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -742,13 +742,13 @@
 
     new-instance v0, Landroidx/core/util/Pair;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    const-class v3, Lb0/y0;
+    const-class v3, Ld0/x0;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -762,13 +762,13 @@
 
     new-instance v0, Landroidx/core/util/Pair;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    const-class v3, Lb0/O0;
+    const-class v3, Ld0/M0;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -786,13 +786,13 @@
 .method public getComponentRunningPictureStyle()Lcom/android/camera/data/data/c;
     .locals 1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v0, Lf0/X;
+    const-class v0, Lh0/b0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -863,7 +863,7 @@
 .method public getLayoutResourceId()I
     .locals 0
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
@@ -871,12 +871,11 @@
 
     const p0, 0x7f0e013d
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, 0x7f0e013b
 
-    :goto_0
     return p0
 .end method
 
@@ -1025,7 +1024,7 @@
 
     invoke-interface {v0, v1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1043,39 +1042,37 @@
 
     move-result-object v8
 
-    move-object v2, v0
-
     move-object v9, p0
 
     invoke-direct/range {v2 .. v9}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;-><init>(Landroid/content/Context;Ljava/util/List;Ljava/util/List;ILcom/android/camera/data/data/c;Ljava/util/Map;Landroid/view/View$OnClickListener;)V
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mStyleAdapter:Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;
+    iput-object v2, v9, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mStyleAdapter:Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+    invoke-virtual {v9}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
-    move-result v1
+    move-result p0
 
-    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->setRotation(I)V
+    invoke-virtual {v2, p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->setRotation(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+    invoke-virtual {v9}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
-    move-result v0
+    move-result p0
 
-    iput v0, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mInitDegree:I
+    iput p0, v9, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mInitDegree:I
 
-    new-instance v0, Lcom/android/camera/fragment/beauty/CenterLayoutManager;
+    new-instance p0, Lcom/android/camera/fragment/beauty/CenterLayoutManager;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-direct {v0, v1}, Lcom/android/camera/fragment/beauty/CenterLayoutManager;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, v0}, Lcom/android/camera/fragment/beauty/CenterLayoutManager;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mLayoutManager:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
+    iput-object p0, v9, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mLayoutManager:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
 
-    const/4 p0, 0x1
+    const/4 v0, 0x1
 
-    iput-boolean p0, v0, Lcom/android/camera/fragment/beauty/CenterLayoutManager;->a:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/beauty/CenterLayoutManager;->a:Z
 
     return-void
 .end method
@@ -1149,7 +1146,7 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2, v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Li2/l;)V
+    invoke-direct {v1, v2, v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Lk2/p;)V
 
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mSlidingAdapter:Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;
 
@@ -1159,7 +1156,7 @@
 
     move-result v2
 
-    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->i(Lcom/android/camera/ui/c$a;I)V
+    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->i(Lcom/android/camera/ui/b$a;I)V
 
     const v0, 0x7f0b0519
 
@@ -1229,7 +1226,7 @@
 .method public onClick(Landroid/view/View;)V
     .locals 1
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
@@ -1260,7 +1257,7 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mCurrentValue:Ljava/lang/String;
 
-    invoke-static {}, LV3/v0;->a()LV3/v0;
+    invoke-static {}, LX3/v0;->a()LX3/v0;
 
     move-result-object v0
 
@@ -1346,7 +1343,7 @@
     invoke-virtual {p1, p2, p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->notifyProcess(ILandroid/view/View;)V
 
     :cond_1
-    invoke-interface {v0}, LV3/v0;->nd()V
+    invoke-interface {v0}, LX3/v0;->pd()V
 
     return-void
 .end method
@@ -1450,7 +1447,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/cv/BaseFragmentPortraitStyleCustom;->mCurrentZoomIndex:I
 
-    invoke-static {}, LA/u3;->a()LA/u3;
+    invoke-static {}, LC/T2;->a()LC/T2;
 
     move-result-object p0
 
@@ -1458,13 +1455,13 @@
 
     const/high16 p2, 0x3f000000    # 0.5f
 
-    invoke-virtual {p0, p2, p1}, LA/u3;->i(FI)V
+    invoke-virtual {p0, p2, p1}, LC/T2;->i(FI)V
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->b()V
+    invoke-virtual {p0}, Lqc/c;->b()V
 
     :cond_0
     return-void
@@ -1489,7 +1486,7 @@
 
     if-ne p1, p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/16 p1, 0x100
@@ -1498,6 +1495,7 @@
 
     if-ne p2, p1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -1551,28 +1549,29 @@
 .method public reCheckManualParameterReset()V
     .locals 1
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    invoke-interface {p0}, LV3/B;->A3()V
+    invoke-interface {p0}, LX3/B;->A3()V
 
     const/4 v0, 0x1
 
-    invoke-interface {p0, v0}, LV3/B;->vi(Z)V
+    invoke-interface {p0, v0}, LX3/B;->wi(Z)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1649,13 +1648,13 @@
 
     if-eq p0, v2, :cond_1
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v0, Lb0/N0;
+    const-class v0, Ld0/L0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1664,13 +1663,13 @@
     return-object p0
 
     :cond_1
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v0, Lb0/O0;
+    const-class v0, Ld0/M0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1679,13 +1678,13 @@
     return-object p0
 
     :cond_2
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v0, Lb0/y0;
+    const-class v0, Ld0/x0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1795,7 +1794,7 @@
 
     move-result-object v2
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v3
 
@@ -1852,7 +1851,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v3
 
@@ -1913,7 +1912,7 @@
 
     iput v0, p2, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 

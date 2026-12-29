@@ -31,7 +31,7 @@
         "<init>",
         "(Landroidx/work/impl/Processor;Landroidx/work/impl/StartStopToken;ZI)V",
         "(Landroidx/work/impl/Processor;Landroidx/work/impl/StartStopToken;Z)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "Landroidx/work/impl/Processor;",

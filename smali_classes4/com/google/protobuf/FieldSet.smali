@@ -305,7 +305,7 @@
 
     invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz p2, :cond_1
@@ -322,12 +322,11 @@
 
     invoke-interface {p0, v0, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -1105,7 +1104,7 @@
     goto :goto_0
 
     :cond_0
-    move v0, v1
+    return v1
 
     :cond_1
     :goto_0
@@ -1123,7 +1122,7 @@
     goto :goto_1
 
     :cond_2
-    move v0, v1
+    return v1
 
     :cond_3
     :goto_1
@@ -1141,7 +1140,7 @@
     goto :goto_2
 
     :cond_4
-    move v0, v1
+    return v1
 
     :cond_5
     :goto_2
@@ -1275,7 +1274,7 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/google/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-interface {v0}, Lcom/google/protobuf/FieldSet$FieldDescriptorLite;->getLiteJavaType()Lcom/google/protobuf/WireFormat$JavaType;
@@ -1300,7 +1299,7 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/google/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
     :cond_4
     check-cast v1, Lcom/google/protobuf/MessageLite;
@@ -1323,7 +1322,7 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/google/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
     :cond_5
     iget-object p0, p0, Lcom/google/protobuf/FieldSet;->fields:Lcom/google/protobuf/SmallSortedMap;
@@ -1334,7 +1333,6 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/google/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_1
     return-void
 .end method
 
@@ -1486,7 +1484,7 @@
 
     invoke-virtual {p0, p2, p3}, Lcom/google/protobuf/CodedOutputStream;->writeGroup(ILcom/google/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -1499,7 +1497,6 @@
 
     invoke-static {p0, p1, p3}, Lcom/google/protobuf/FieldSet;->writeElementNoTag(Lcom/google/protobuf/CodedOutputStream;Lcom/google/protobuf/WireFormat$FieldType;Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1521,7 +1518,7 @@
 
     packed-switch p1, :pswitch_data_0
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_0
     instance-of p1, p2, Lcom/google/protobuf/Internal$EnumLite;
@@ -1536,7 +1533,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeEnumNoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     check-cast p2, Ljava/lang/Integer;
@@ -1547,7 +1544,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeEnumNoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
     check-cast p2, Ljava/lang/Long;
@@ -1558,7 +1555,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/protobuf/CodedOutputStream;->writeSInt64NoTag(J)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
     check-cast p2, Ljava/lang/Integer;
@@ -1569,7 +1566,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeSInt32NoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_3
     check-cast p2, Ljava/lang/Long;
@@ -1580,7 +1577,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/protobuf/CodedOutputStream;->writeSFixed64NoTag(J)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_4
     check-cast p2, Ljava/lang/Integer;
@@ -1591,7 +1588,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeSFixed32NoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_5
     check-cast p2, Ljava/lang/Integer;
@@ -1602,7 +1599,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeUInt32NoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_6
     instance-of p1, p2, Lcom/google/protobuf/ByteString;
@@ -1613,14 +1610,14 @@
 
     invoke-virtual {p0, p2}, Lcom/google/protobuf/CodedOutputStream;->writeBytesNoTag(Lcom/google/protobuf/ByteString;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     check-cast p2, [B
 
     invoke-virtual {p0, p2}, Lcom/google/protobuf/CodedOutputStream;->writeByteArrayNoTag([B)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_7
     instance-of p1, p2, Lcom/google/protobuf/ByteString;
@@ -1631,28 +1628,28 @@
 
     invoke-virtual {p0, p2}, Lcom/google/protobuf/CodedOutputStream;->writeBytesNoTag(Lcom/google/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     check-cast p2, Ljava/lang/String;
 
     invoke-virtual {p0, p2}, Lcom/google/protobuf/CodedOutputStream;->writeStringNoTag(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_8
     check-cast p2, Lcom/google/protobuf/MessageLite;
 
     invoke-virtual {p0, p2}, Lcom/google/protobuf/CodedOutputStream;->writeMessageNoTag(Lcom/google/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_9
     check-cast p2, Lcom/google/protobuf/MessageLite;
 
     invoke-virtual {p0, p2}, Lcom/google/protobuf/CodedOutputStream;->writeGroupNoTag(Lcom/google/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_a
     check-cast p2, Ljava/lang/Boolean;
@@ -1663,7 +1660,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeBoolNoTag(Z)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_b
     check-cast p2, Ljava/lang/Integer;
@@ -1674,7 +1671,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeFixed32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_c
     check-cast p2, Ljava/lang/Long;
@@ -1685,7 +1682,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/protobuf/CodedOutputStream;->writeFixed64NoTag(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_d
     check-cast p2, Ljava/lang/Integer;
@@ -1696,7 +1693,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeInt32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_e
     check-cast p2, Ljava/lang/Long;
@@ -1707,7 +1704,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/protobuf/CodedOutputStream;->writeUInt64NoTag(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_f
     check-cast p2, Ljava/lang/Long;
@@ -1718,7 +1715,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/protobuf/CodedOutputStream;->writeInt64NoTag(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_10
     check-cast p2, Ljava/lang/Float;
@@ -1729,7 +1726,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream;->writeFloatNoTag(F)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_11
     check-cast p2, Ljava/lang/Double;
@@ -1740,7 +1737,6 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/protobuf/CodedOutputStream;->writeDoubleNoTag(D)V
 
-    :goto_0
     return-void
 
     :pswitch_data_0
@@ -1797,7 +1793,7 @@
 
     move-result v2
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_3
 
     check-cast p1, Ljava/util/List;
 
@@ -1848,7 +1844,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_2
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -1868,7 +1864,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_2
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -1879,9 +1875,12 @@
     goto :goto_2
 
     :cond_2
+    return-void
+
+    :cond_3
     instance-of p0, p1, Lcom/google/protobuf/LazyField;
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_4
 
     check-cast p1, Lcom/google/protobuf/LazyField;
 
@@ -1891,13 +1890,11 @@
 
     invoke-static {p2, v0, v1, p0}, Lcom/google/protobuf/FieldSet;->writeElement(Lcom/google/protobuf/CodedOutputStream;Lcom/google/protobuf/WireFormat$FieldType;ILjava/lang/Object;)V
 
-    goto :goto_3
-
-    :cond_3
-    invoke-static {p2, v0, v1, p1}, Lcom/google/protobuf/FieldSet;->writeElement(Lcom/google/protobuf/CodedOutputStream;Lcom/google/protobuf/WireFormat$FieldType;ILjava/lang/Object;)V
+    return-void
 
     :cond_4
-    :goto_3
+    invoke-static {p2, v0, v1, p1}, Lcom/google/protobuf/FieldSet;->writeElement(Lcom/google/protobuf/CodedOutputStream;Lcom/google/protobuf/WireFormat$FieldType;ILjava/lang/Object;)V
+
     return-void
 .end method
 
@@ -1984,7 +1981,7 @@
 
     invoke-virtual {p2, p1, p0}, Lcom/google/protobuf/CodedOutputStream;->writeMessageSetExtension(ILcom/google/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     .line 13
     :cond_1
@@ -1994,7 +1991,6 @@
 
     invoke-static {p0, p1, p2}, Lcom/google/protobuf/FieldSet;->writeField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;Lcom/google/protobuf/CodedOutputStream;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2337,14 +2333,13 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-static {p0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2650,12 +2645,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :cond_1

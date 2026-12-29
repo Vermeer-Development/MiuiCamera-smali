@@ -112,18 +112,20 @@
     :cond_1
     new-instance v0, Lcom/google/common/io/BaseEncoding$DecodingException;
 
-    iget p0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->readChars:I
-
-    const/16 v1, 0x20
+    new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "Invalid input length "
 
-    .line 4
-    invoke-static {v1, p0, v2}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget p0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->readChars:I
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 5
     invoke-direct {v0, p0}, Lcom/google/common/io/BaseEncoding$DecodingException;-><init>(Ljava/lang/String;)V
 
     throw v0
@@ -132,7 +134,7 @@
     :goto_1
     return v1
 
-    .line 6
+    .line 4
     :cond_3
     iget v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->readChars:I
 
@@ -144,7 +146,7 @@
 
     int-to-char v0, v0
 
-    .line 7
+    .line 5
     iget-object v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->this$0:Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;
 
     iget-object v1, v1, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->paddingChar:Ljava/lang/Character;
@@ -157,7 +159,7 @@
 
     if-ne v1, v0, :cond_6
 
-    .line 8
+    .line 6
     iget-boolean v0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->hitPadding:Z
 
     if-nez v0, :cond_5
@@ -172,7 +174,7 @@
 
     add-int/lit8 v0, v0, -0x1
 
-    .line 9
+    .line 7
     invoke-virtual {v1, v0}, Lcom/google/common/io/BaseEncoding$Alphabet;->isValidPaddingStartPosition(I)Z
 
     move-result v0
@@ -181,40 +183,42 @@
 
     goto :goto_2
 
-    .line 10
+    .line 8
     :cond_4
     new-instance v0, Lcom/google/common/io/BaseEncoding$DecodingException;
 
-    iget p0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->readChars:I
-
-    const/16 v1, 0x29
+    new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "Padding cannot start at index "
 
-    .line 11
-    invoke-static {v1, p0, v2}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget p0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->readChars:I
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 12
     invoke-direct {v0, p0}, Lcom/google/common/io/BaseEncoding$DecodingException;-><init>(Ljava/lang/String;)V
 
     throw v0
 
-    .line 13
+    .line 9
     :cond_5
     :goto_2
     iput-boolean v2, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->hitPadding:Z
 
     goto :goto_0
 
-    .line 14
+    .line 10
     :cond_6
     iget-boolean v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->hitPadding:Z
 
     if-nez v1, :cond_7
 
-    .line 15
+    .line 11
     iget v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->bitBuffer:I
 
     iget-object v2, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->this$0:Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;
@@ -227,7 +231,7 @@
 
     iput v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->bitBuffer:I
 
-    .line 16
+    .line 12
     invoke-virtual {v2, v0}, Lcom/google/common/io/BaseEncoding$Alphabet;->decode(C)I
 
     move-result v0
@@ -236,7 +240,7 @@
 
     iput v0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->bitBuffer:I
 
-    .line 17
+    .line 13
     iget v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->bitBufferLength:I
 
     iget-object v2, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->this$0:Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;
@@ -255,7 +259,7 @@
 
     sub-int/2addr v1, v2
 
-    .line 18
+    .line 14
     iput v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->bitBufferLength:I
 
     shr-int p0, v0, v1
@@ -264,27 +268,23 @@
 
     return p0
 
-    .line 19
+    .line 15
     :cond_7
     new-instance v1, Lcom/google/common/io/BaseEncoding$DecodingException;
 
-    iget p0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->readChars:I
-
     new-instance v2, Ljava/lang/StringBuilder;
-
-    const/16 v3, 0x3d
-
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(I)V
 
     const-string v3, "Expected padding character but found \'"
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     const-string v0, "\' at index "
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget p0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->readChars:I
 
     invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -307,7 +307,7 @@
 
     add-int/2addr p3, p2
 
-    .line 30
+    .line 16
     array-length v0, p1
 
     invoke-static {p2, p3, v0}, Lcom/google/common/base/Preconditions;->checkPositionIndexes(III)V
@@ -317,7 +317,7 @@
     :goto_0
     if-ge v0, p3, :cond_2
 
-    .line 31
+    .line 17
     invoke-virtual {p0}, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$2;->read()I
 
     move-result v1
@@ -330,18 +330,15 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_1
+    return v2
 
     :cond_0
-    move v2, v0
-
-    :goto_1
-    return v2
+    return v0
 
     :cond_1
     int-to-byte v1, v1
 
-    .line 32
+    .line 18
     aput-byte v1, p1, v0
 
     add-int/lit8 v0, v0, 0x1

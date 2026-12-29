@@ -11,7 +11,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Li4/b;",
+            "Lk4/a;",
             ">;"
         }
     .end annotation
@@ -40,7 +40,7 @@
 .method static constructor <clinit>()V
     .locals 9
 
-    new-instance v0, Li4/b;
+    new-instance v0, Lk4/a;
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -58,59 +58,59 @@
 
     const-string v2, "custom_shutter_default"
 
-    const v3, 0x7f1402e9
+    const v3, 0x7f1402ef
 
-    invoke-direct {v0, v2, v3, v1}, Li4/b;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v2, v3, v1}, Lk4/a;-><init>(Ljava/lang/String;II)V
 
-    new-instance v1, Li4/b;
+    new-instance v1, Lk4/a;
 
-    const v2, 0x7f1402ea
+    const v2, 0x7f1402f0
 
     const v3, 0x7f0801fd
 
     const-string v4, "custom_shutter_gold"
 
-    invoke-direct {v1, v4, v2, v3}, Li4/b;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v1, v4, v2, v3}, Lk4/a;-><init>(Ljava/lang/String;II)V
 
-    new-instance v2, Li4/b;
+    new-instance v2, Lk4/a;
 
-    const v3, 0x7f1402ed
+    const v3, 0x7f1402f3
 
     const v4, 0x7f080208
 
     const-string v5, "custom_shutter_red"
 
-    invoke-direct {v2, v5, v3, v4}, Li4/b;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v5, v3, v4}, Lk4/a;-><init>(Ljava/lang/String;II)V
 
-    new-instance v3, Li4/b;
+    new-instance v3, Lk4/a;
 
-    const v4, 0x7f1402eb
+    const v4, 0x7f1402f1
 
     const v5, 0x7f080202
 
     const-string v6, "custom_shutter_grey"
 
-    invoke-direct {v3, v6, v4, v5}, Li4/b;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v6, v4, v5}, Lk4/a;-><init>(Ljava/lang/String;II)V
 
-    new-instance v4, Li4/b;
+    new-instance v4, Lk4/a;
 
-    const v5, 0x7f1402ee
+    const v5, 0x7f1402f4
 
     const v6, 0x7f08020e
 
     const-string v7, "custom_shutter_white"
 
-    invoke-direct {v4, v7, v5, v6}, Li4/b;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v7, v5, v6}, Lk4/a;-><init>(Ljava/lang/String;II)V
 
-    new-instance v5, Li4/b;
+    new-instance v5, Lk4/a;
 
-    const v6, 0x7f1402e8
+    const v6, 0x7f1402ee
 
     const v7, 0x7f0801f4
 
     const-string v8, "custom_shutter_dark"
 
-    invoke-direct {v5, v8, v6, v7}, Li4/b;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v5, v8, v6, v7}, Lk4/a;-><init>(Ljava/lang/String;II)V
 
     filled-new-array/range {v0 .. v5}, [Ljava/lang/Object;
 
@@ -152,11 +152,11 @@
 
     invoke-direct {p0}, Lcom/android/camera/fragment/BaseFragment;-><init>()V
 
-    new-instance v0, LA/Y1;
+    new-instance v0, LC/O1;
 
-    invoke-direct {v0, p0}, LA/Y1;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, LC/O1;-><init>(Ljava/lang/Object;)V
 
-    invoke-static {p0, v0}, Ljc/b;->a(Landroidx/fragment/app/Fragment;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
+    invoke-static {p0, v0}, Llc/b;->a(Landroidx/fragment/app/Fragment;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
 
     move-result-object v0
 
@@ -167,76 +167,41 @@
 
 
 # virtual methods
-.method public final Wc()V
-    .locals 6
-
-    invoke-static {}, Li4/c;->a()Ljava/util/ArrayList;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    move v2, v1
-
-    :goto_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    move-result v3
-
-    if-ge v2, v3, :cond_2
-
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Li4/b;
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->u()Ljava/lang/String;
-
-    move-result-object v4
-
-    iget-object v5, v3, Li4/b;->d:Ljava/lang/String;
-
-    invoke-static {v4, v5}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_1
+.method public final M0(ILk4/a;Z)V
+    .locals 2
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "NotifyDataSetChanged"
+        }
+    .end annotation
 
     iget-object v0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->d:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
 
-    invoke-virtual {v0, v2, v1, v1}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f(IZZ)V
+    const/4 v1, 0x0
 
-    iget-object v0, v3, Li4/b;->b:Ljava/lang/String;
+    invoke-virtual {v0, p1, p3, v1}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f(IZZ)V
 
-    if-nez v0, :cond_0
+    iget-object p1, p2, Lk4/a;->b:Ljava/lang/String;
+
+    if-nez p1, :cond_0
 
     iget-object p0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->c:Landroid/widget/ImageView;
 
-    iget v0, v3, Li4/b;->a:I
+    iget p1, p2, Lk4/a;->a:I
 
-    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->c:Landroid/widget/ImageView;
 
-    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+    invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageURI(Landroid/net/Uri;)V
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageURI(Landroid/net/Uri;)V
 
-    goto :goto_1
-
-    :cond_1
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -264,6 +229,78 @@
     const-string p0, "ShutterStyleFragment"
 
     return-object p0
+.end method
+
+.method public final id()V
+    .locals 6
+
+    invoke-static {}, Lk4/b;->a()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    move v2, v1
+
+    :goto_0
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    if-ge v2, v3, :cond_2
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lk4/a;
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->u()Ljava/lang/String;
+
+    move-result-object v4
+
+    iget-object v5, v3, Lk4/a;->d:Ljava/lang/String;
+
+    invoke-static {v4, v5}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    iget-object v0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->d:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+
+    invoke-virtual {v0, v2, v1, v1}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f(IZZ)V
+
+    iget-object v0, v3, Lk4/a;->b:Ljava/lang/String;
+
+    if-nez v0, :cond_0
+
+    iget-object p0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->c:Landroid/widget/ImageView;
+
+    iget v0, v3, Lk4/a;->a:I
+
+    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    return-void
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->c:Landroid/widget/ImageView;
+
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageURI(Landroid/net/Uri;)V
+
+    return-void
+
+    :cond_1
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    return-void
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -372,55 +409,16 @@
     return-void
 .end method
 
-.method public final m5(ILi4/b;Z)V
-    .locals 2
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NotifyDataSetChanged"
-        }
-    .end annotation
-
-    iget-object v0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->d:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, p1, p3, v1}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f(IZZ)V
-
-    iget-object p1, p2, Li4/b;->b:Ljava/lang/String;
-
-    if-nez p1, :cond_0
-
-    iget-object p0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->c:Landroid/widget/ImageView;
-
-    iget p1, p2, Li4/b;->a:I
-
-    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->c:Landroid/widget/ImageView;
-
-    invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageURI(Landroid/net/Uri;)V
-
-    :goto_0
-    return-void
-.end method
-
 .method public final onDestroy()V
     .locals 1
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onDestroy()V
 
-    sget-object p0, Lf3/b$b;->a:Lf3/b;
+    sget-object p0, Lh3/b$b;->a:Lh3/b;
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lf3/b;->a:Lf3/b$a;
+    iput-object v0, p0, Lh3/b;->a:Lh3/b$a;
 
     return-void
 .end method
@@ -453,7 +451,7 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onResume()V
 
-    invoke-virtual {p0}, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->Wc()V
+    invoke-virtual {p0}, Lcom/android/camera/shutterstyle/ShutterStyleFragment;->id()V
 
     return-void
 .end method

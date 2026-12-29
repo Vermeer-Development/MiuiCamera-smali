@@ -18,18 +18,18 @@
 
 
 # instance fields
-.field private final mEglCore:LUe/c;
+.field private final mEglCore:LWe/c;
 
-.field public mEglSurface:LUe/f;
+.field public mEglSurface:LWe/f;
 
 
 # direct methods
-.method public constructor <init>(LUe/c;)V
+.method public constructor <init>(LWe/c;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglCore:LUe/c;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglCore:LWe/c;
 
     return-void
 .end method
@@ -43,21 +43,21 @@
         .end annotation
     .end param
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglCore:LUe/c;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglCore:LWe/c;
 
     if-eqz p2, :cond_0
 
-    iget-boolean p3, p2, LUe/c;->d:Z
+    iget-boolean p3, p2, LWe/c;->d:Z
 
     if-nez p3, :cond_0
 
-    new-instance p3, LUe/f;
+    new-instance p3, LWe/f;
 
     const/4 v0, 0x0
 
-    invoke-direct {p3, p2, p1, v0}, LUe/f;-><init>(LUe/c;Landroid/graphics/SurfaceTexture;[I)V
+    invoke-direct {p3, p2, p1, v0}, LWe/f;-><init>(LWe/c;Landroid/graphics/SurfaceTexture;[I)V
 
-    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LUe/f;
+    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LWe/f;
 
     :cond_0
     return-void
@@ -73,15 +73,15 @@
     monitor-enter p0
 
     :try_start_0
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LUe/f;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LWe/f;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, LUe/f;->d()Z
+    invoke-virtual {p1}, LWe/f;->d()Z
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LUe/f;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LWe/f;
 
     goto :goto_0
 

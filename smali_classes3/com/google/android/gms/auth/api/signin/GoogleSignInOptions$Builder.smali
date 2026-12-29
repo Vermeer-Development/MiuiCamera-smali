@@ -319,13 +319,13 @@
     invoke-virtual {p0}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder;->requestId()Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder;
 
     :cond_2
-    new-instance v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
+    new-instance v1, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
 
     new-instance v3, Ljava/util/ArrayList;
 
-    iget-object v1, p0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder;->zaa:Ljava/util/Set;
+    iget-object v0, p0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder;->zaa:Ljava/util/Set;
 
-    invoke-direct {v3, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v3, v0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
     iget-object v4, p0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder;->zaf:Landroid/accounts/Account;
 
@@ -347,11 +347,9 @@
 
     const/4 v2, 0x3
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v12}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;-><init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;Lcom/google/android/gms/auth/api/signin/zad;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public requestEmail()Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions$Builder;

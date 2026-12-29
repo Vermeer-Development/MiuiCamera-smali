@@ -293,7 +293,7 @@
     return-object p0
 .end method
 
-.method private static dumpImage(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;Laa/o;Ljava/lang/String;)V
+.method private static dumpImage(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;Lca/n;Ljava/lang/String;)V
     .locals 2
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -301,11 +301,11 @@
         type = 0x0
     .end annotation
 
-    sget-boolean v0, LC9/e;->c:Z
+    sget-boolean v0, LD9/e;->c:Z
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LC9/e;->i()Z
+    invoke-static {}, LD9/e;->i()Z
 
     move-result v0
 
@@ -325,7 +325,7 @@
 
     aget-object p0, p0, v0
 
-    iget-object p1, p1, Laa/o;->W:Ljava/lang/String;
+    iget-object p1, p1, Lca/n;->W:Ljava/lang/String;
 
     const-string v0, ".jpg"
 
@@ -335,13 +335,13 @@
 
     move-result-object p1
 
-    invoke-static {p0, p1, p2}, LC9/e;->d(Landroid/media/Image;Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {p0, p1, p2}, LD9/e;->d(Landroid/media/Image;Ljava/lang/String;Ljava/lang/String;)Z
 
     :cond_0
     return-void
 .end method
 
-.method private getParallelTaskData(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;ZLjava/lang/String;)Laa/o;
+.method private getParallelTaskData(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;ZLjava/lang/String;)Lca/n;
     .locals 11
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getPictureName()Ljava/lang/String;
@@ -352,7 +352,7 @@
 
     move-result-wide v1
 
-    invoke-static {v0, v1, v2, p2}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->getParallelTaskData(Ljava/lang/String;JZ)Laa/o;
+    invoke-static {v0, v1, v2, p2}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->getParallelTaskData(Ljava/lang/String;JZ)Lca/n;
 
     move-result-object v0
 
@@ -408,7 +408,7 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v1, v3}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->readParallelTaskDataFromSmallJpeg(Landroid/content/Context;Ljava/lang/String;)Laa/o;
+    invoke-virtual {v0, v1, v3}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->readParallelTaskDataFromSmallJpeg(Landroid/content/Context;Ljava/lang/String;)Lca/n;
 
     move-result-object v0
 
@@ -483,11 +483,11 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Ll4/A;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Ln4/C;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
-    new-instance v0, Laa/o;
+    new-instance v5, Lca/n;
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getCaptureResult()Landroid/hardware/camera2/TotalCaptureResult;
 
@@ -509,47 +509,45 @@
 
     move-result-wide v9
 
-    move-object v5, v0
-
-    invoke-direct/range {v5 .. v10}, Laa/o;-><init>(IILjava/lang/String;J)V
+    invoke-direct/range {v5 .. v10}, Lca/n;-><init>(IILjava/lang/String;J)V
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getCaptureResult()Landroid/hardware/camera2/TotalCaptureResult;
 
     move-result-object p0
 
-    iput-object p0, v0, Laa/o;->h:Landroid/hardware/camera2/TotalCaptureResult;
+    iput-object p0, v5, Lca/n;->h:Landroid/hardware/camera2/TotalCaptureResult;
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getPictureName()Ljava/lang/String;
 
     move-result-object p0
 
-    iput-object p0, v0, Laa/o;->W:Ljava/lang/String;
+    iput-object p0, v5, Lca/n;->W:Ljava/lang/String;
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getFrameNumber()J
 
-    move-result-wide v5
+    move-result-wide v6
 
-    iput-wide v5, v0, Laa/o;->b0:J
+    iput-wide v6, v5, Lca/n;->b0:J
 
-    new-instance p0, Laa/p;
+    new-instance p0, Lca/o;
 
-    invoke-direct {p0}, Laa/p;-><init>()V
+    invoke-direct {p0}, Lca/o;-><init>()V
 
-    new-instance p2, LG9/f;
+    new-instance p2, LH9/f;
 
-    invoke-direct {p2}, LG9/f;-><init>()V
+    invoke-direct {p2}, LH9/f;-><init>()V
 
-    iput-object p2, p0, Laa/p;->Q:LG9/f;
+    iput-object p2, p0, Lca/o;->Q:LH9/f;
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getOutputSize()Landroid/util/Size;
 
     move-result-object p1
 
-    iput-object p1, p0, Laa/p;->M:Landroid/util/Size;
+    iput-object p1, p0, Lca/o;->M:Landroid/util/Size;
 
-    iput-object p0, v0, Laa/o;->r:Laa/p;
+    iput-object p0, v5, Lca/n;->r:Lca/o;
 
-    iput-boolean v1, v0, Laa/o;->m0:Z
+    iput-boolean v1, v5, Lca/n;->m0:Z
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -561,7 +559,7 @@
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -571,19 +569,18 @@
 
     invoke-static {v4, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_2
+    return-object v5
 
     :cond_1
     if-eqz v0, :cond_2
 
-    iput-boolean v1, v0, Laa/o;->m0:Z
+    iput-boolean v1, v0, Lca/n;->m0:Z
 
     :cond_2
-    :goto_2
     return-object v0
 .end method
 
-.method private initReprocessProxy(Laa/o;ZLjava/lang/String;)V
+.method private initReprocessProxy(Lca/n;ZLjava/lang/String;)V
     .locals 2
 
     const/4 v0, 0x0
@@ -594,9 +591,9 @@
 
     if-eqz p1, :cond_2
 
-    iget-object p2, p1, Laa/o;->r:Laa/p;
+    iget-object p2, p1, Lca/n;->r:Lca/o;
 
-    iget-boolean p2, p2, Laa/p;->a:Z
+    iget-boolean p2, p2, Lca/o;->a:Z
 
     if-eqz p2, :cond_2
 
@@ -618,7 +615,7 @@
     :cond_1
     const-string p0, "reprocess with CvReProcessor"
 
-    invoke-static {p3, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -647,7 +644,7 @@
     :cond_4
     const-string p0, "reprocess with VtReProcessorProxy"
 
-    invoke-static {p3, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -656,9 +653,9 @@
     invoke-static {v1, p0, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :goto_0
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_6
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object p0
 
@@ -668,7 +665,7 @@
 
     invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v0, p1, Laa/o;->e:J
+    iget-wide v0, p1, Lca/n;->e:J
 
     invoke-virtual {p2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
@@ -676,14 +673,14 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, LL3/n;->m(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, LN3/m;->m(Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     const-string p1, "bypass reprocess for watermark down"
 
-    invoke-static {p3, p1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -693,21 +690,25 @@
 
     iget-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->mReprocessProxy:Lcom/xiaomi/camera/mivi/qcom/IReProcessor;
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_7
 
     instance-of p1, p1, Lcom/xiaomi/camera/mivi/qcom/BypassReprocessor;
 
-    if-nez p1, :cond_7
+    if-nez p1, :cond_6
+
+    goto :goto_1
 
     :cond_6
+    return-void
+
+    :cond_7
+    :goto_1
     new-instance p1, Lcom/xiaomi/camera/mivi/qcom/BypassReprocessor;
 
     invoke-direct {p1}, Lcom/xiaomi/camera/mivi/qcom/BypassReprocessor;-><init>()V
 
     iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->mReprocessProxy:Lcom/xiaomi/camera/mivi/qcom/IReProcessor;
 
-    :cond_7
-    :goto_1
     return-void
 .end method
 
@@ -831,7 +832,7 @@
 
     if-eqz v5, :cond_2
 
-    invoke-static {}, Ll0/b;->b()Lo0/b;
+    invoke-static {}, Ln0/b;->b()Lq0/b;
 
     move-result-object v5
 
@@ -841,7 +842,7 @@
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v6, v7}, Lo0/b;->I(ILjava/lang/String;)V
+    invoke-static {v6, v7}, Lq0/b;->J(ILjava/lang/String;)V
 
     :cond_2
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->getInstance()Lcom/xiaomi/camera/mivi/MIVISDKConfig;
@@ -876,7 +877,7 @@
     move v5, v6
 
     :goto_2
-    invoke-direct {p0, v3, v5, v4}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->getParallelTaskData(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;ZLjava/lang/String;)Laa/o;
+    invoke-direct {p0, v3, v5, v4}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->getParallelTaskData(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;ZLjava/lang/String;)Lca/n;
 
     move-result-object v5
 
@@ -892,7 +893,7 @@
 
     if-eqz v5, :cond_5
 
-    iget-boolean v7, v5, Laa/o;->G:Z
+    iget-boolean v7, v5, Lca/n;->G:Z
 
     if-eqz v7, :cond_7
 
@@ -962,9 +963,9 @@
 
     move-result v7
 
-    iput v7, v5, Laa/o;->v0:I
+    iput v7, v5, Lca/n;->v0:I
 
-    invoke-virtual {v3, v5}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->setParallelTaskData(Laa/o;)V
+    invoke-virtual {v3, v5}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->setParallelTaskData(Lca/n;)V
 
     iget-object v7, p0, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->mReprocessSemaphore:Ljava/util/concurrent/Semaphore;
 
@@ -980,26 +981,26 @@
 
     if-nez v7, :cond_9
 
-    sget-boolean v7, LC9/e;->d:Z
+    sget-boolean v7, LD9/e;->d:Z
 
     if-eqz v7, :cond_8
 
     const-string v7, "algo_done"
 
-    invoke-static {v3, v5, v7}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->dumpImage(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;Laa/o;Ljava/lang/String;)V
+    invoke-static {v3, v5, v7}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->dumpImage(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;Lca/n;Ljava/lang/String;)V
 
     :cond_8
     iget-object v7, p0, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->mIProcessor:Lcom/xiaomi/camera/mivi/qcom/IProcessor;
 
     invoke-virtual {v7, v3}, Lcom/xiaomi/camera/mivi/qcom/IProcessor;->process(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;)V
 
-    sget-boolean v7, LC9/e;->e:Z
+    sget-boolean v7, LD9/e;->e:Z
 
     if-eqz v7, :cond_9
 
     const-string v7, "filter_done"
 
-    invoke-static {v3, v5, v7}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->dumpImage(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;Laa/o;Ljava/lang/String;)V
+    invoke-static {v3, v5, v7}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->dumpImage(Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;Lca/n;Ljava/lang/String;)V
 
     :cond_9
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->getInstance()Lcom/xiaomi/camera/mivi/MIVISDKConfig;
@@ -1012,7 +1013,7 @@
 
     xor-int/2addr v6, v7
 
-    invoke-direct {p0, v5, v6, v4}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->initReprocessProxy(Laa/o;ZLjava/lang/String;)V
+    invoke-direct {p0, v5, v6, v4}, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->initReprocessProxy(Lca/n;ZLjava/lang/String;)V
 
     iget-object v5, p0, Lcom/xiaomi/camera/mivi/qcom/ImageReceiverExecutor;->mReprocessProxy:Lcom/xiaomi/camera/mivi/qcom/IReProcessor;
 
@@ -1220,11 +1221,11 @@
 
     new-instance v0, Ljava/lang/Thread;
 
-    new-instance v1, LA/d4;
+    new-instance v1, LC/a1;
 
-    const/16 v2, 0x17
+    const/16 v2, 0x13
 
-    invoke-direct {v1, p0, v2}, LA/d4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
     const-string v2, "MockCameraReprocessThread"
 
@@ -1464,13 +1465,13 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/xiaomi/camera/mivi/qcom/a;
+    new-instance v1, LC/B2;
 
-    const/4 v2, 0x0
+    const/16 v2, 0x14
 
-    invoke-direct {v1, p0, v2}, Lcom/xiaomi/camera/mivi/qcom/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -1485,11 +1486,11 @@
 
     new-instance v0, Ljava/lang/Thread;
 
-    new-instance v1, LA/Y2;
+    new-instance v1, LC3/V1;
 
-    const/16 v2, 0x19
+    const/16 v2, 0x12
 
-    invoke-direct {v1, p0, v2}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/V1;-><init>(Ljava/lang/Object;I)V
 
     const-string v2, "MockCameraReceiveThread"
 

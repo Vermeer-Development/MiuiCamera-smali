@@ -43,7 +43,7 @@
         "",
         "condition",
         "require",
-        "(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;",
+        "(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;",
         "compute",
         "()Ljava/lang/Object;",
         "Ljava/lang/Object;",
@@ -172,7 +172,7 @@
 
     if-nez p3, :cond_1
 
-    sget-object p1, Llf/v;->a:Llf/v;
+    sget-object p1, Lof/w;->a:Lof/w;
 
     goto :goto_1
 
@@ -181,7 +181,7 @@
 
     if-lt p3, p5, :cond_2
 
-    invoke-static {p1}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p1
 
@@ -196,7 +196,7 @@
 
     aget-object p1, p1, p5
 
-    invoke-static {p1}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p1
 
@@ -256,7 +256,7 @@
 
     const-string p1, " is less than zero."
 
-    invoke-static {p0, p3, p1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p0, p1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -274,7 +274,7 @@
 
 # virtual methods
 .method public compute()Ljava/lang/Object;
-    .locals 4
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()TT;"
@@ -297,16 +297,18 @@
 
     const/4 v1, 0x2
 
+    const/4 v2, 0x0
+
     if-eq v0, v1, :cond_1
 
     const/4 p0, 0x3
 
     if-ne v0, p0, :cond_0
 
-    goto :goto_0
+    return-object v2
 
     :cond_0
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
@@ -317,20 +319,17 @@
 
     iget-object v1, p0, Landroidx/window/core/FailedSpecification;->tag:Ljava/lang/String;
 
-    iget-object v2, p0, Landroidx/window/core/FailedSpecification;->value:Ljava/lang/Object;
+    iget-object v3, p0, Landroidx/window/core/FailedSpecification;->value:Ljava/lang/Object;
 
-    iget-object v3, p0, Landroidx/window/core/FailedSpecification;->message:Ljava/lang/String;
+    iget-object v4, p0, Landroidx/window/core/FailedSpecification;->message:Ljava/lang/String;
 
-    invoke-virtual {p0, v2, v3}, Landroidx/window/core/SpecificationComputer;->createMessage(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p0, v3, v4}, Landroidx/window/core/SpecificationComputer;->createMessage(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     invoke-interface {v0, v1, p0}, Landroidx/window/core/Logger;->debug(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
-    const/4 p0, 0x0
-
-    return-object p0
+    return-object v2
 
     :cond_2
     iget-object p0, p0, Landroidx/window/core/FailedSpecification;->exception:Landroidx/window/core/WindowStrictModeException;
@@ -391,13 +390,13 @@
     return-object p0
 .end method
 
-.method public require(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;
+.method public require(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;",
             "Ljava/lang/Boolean;",
             ">;)",

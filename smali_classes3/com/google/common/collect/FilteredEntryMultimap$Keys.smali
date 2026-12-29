@@ -58,10 +58,6 @@
 
 .method public remove(Ljava/lang/Object;I)I
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const-string v0, "occurrences"
 

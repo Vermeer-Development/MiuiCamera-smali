@@ -190,17 +190,7 @@
 
     if-eqz v2, :cond_7
 
-    return-void
-
-    :catch_0
-    move-exception p0
-
     goto/16 :goto_4
-
-    :catch_1
-    move-exception p0
-
-    goto/16 :goto_5
 
     :cond_1
     invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
@@ -384,17 +374,23 @@
 
     goto/16 :goto_0
 
-    :goto_4
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    goto :goto_6
+    goto :goto_4
 
-    :goto_5
+    :catch_1
+    move-exception p0
+
     invoke-virtual {p0}, Lorg/xmlpull/v1/XmlPullParserException;->printStackTrace()V
 
     :cond_8
-    :goto_6
+    :goto_4
     return-void
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -920,15 +916,15 @@
 .method public applyIndependentTransition(Landroidx/constraintlayout/motion/widget/ViewTransitionController;Landroidx/constraintlayout/motion/widget/MotionLayout;Landroid/view/View;)V
     .locals 9
 
-    new-instance v6, Landroidx/constraintlayout/motion/widget/MotionController;
+    new-instance v0, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    invoke-direct {v6, p3}, Landroidx/constraintlayout/motion/widget/MotionController;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p3}, Landroidx/constraintlayout/motion/widget/MotionController;-><init>(Landroid/view/View;)V
 
-    invoke-virtual {v6, p3}, Landroidx/constraintlayout/motion/widget/MotionController;->setBothStates(Landroid/view/View;)V
+    invoke-virtual {v0, p3}, Landroidx/constraintlayout/motion/widget/MotionController;->setBothStates(Landroid/view/View;)V
 
     iget-object p3, p0, Landroidx/constraintlayout/motion/widget/ViewTransition;->mKeyFrames:Landroidx/constraintlayout/motion/widget/KeyFrames;
 
-    invoke-virtual {p3, v6}, Landroidx/constraintlayout/motion/widget/KeyFrames;->addAllFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
+    invoke-virtual {p3, v0}, Landroidx/constraintlayout/motion/widget/KeyFrames;->addAllFrames(Landroidx/constraintlayout/motion/widget/MotionController;)V
 
     invoke-virtual {p2}, Landroid/view/View;->getWidth()I
 
@@ -946,11 +942,9 @@
 
     move-result-wide v4
 
-    move-object v0, v6
-
     invoke-virtual/range {v0 .. v5}, Landroidx/constraintlayout/motion/widget/MotionController;->setup(IIFJ)V
 
-    new-instance v0, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;
+    new-instance p3, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;
 
     iget v3, p0, Landroidx/constraintlayout/motion/widget/ViewTransition;->mDuration:I
 
@@ -964,7 +958,7 @@
 
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/ViewTransition;->getInterpolator(Landroid/content/Context;)Landroid/view/animation/Interpolator;
 
-    move-result-object p2
+    move-result-object v6
 
     iget v7, p0, Landroidx/constraintlayout/motion/widget/ViewTransition;->mSetsTag:I
 
@@ -972,9 +966,9 @@
 
     move-object v1, p1
 
-    move-object v2, v6
+    move-object v2, v0
 
-    move-object v6, p2
+    move-object v0, p3
 
     invoke-direct/range {v0 .. v8}, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;-><init>(Landroidx/constraintlayout/motion/widget/ViewTransitionController;Landroidx/constraintlayout/motion/widget/MotionController;IIILandroid/view/animation/Interpolator;II)V
 
@@ -1150,11 +1144,11 @@
     :cond_8
     invoke-virtual {p2, v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setTransition(Landroidx/constraintlayout/motion/widget/MotionScene$Transition;)V
 
-    new-instance p1, LPe/e;
+    new-instance p1, LCb/t;
 
     const/4 p3, 0x3
 
-    invoke-direct {p1, p3, p0, p5}, LPe/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, p3, p0, p5}, LCb/t;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p2, p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToEnd(Ljava/lang/Runnable;)V
 
@@ -1218,7 +1212,7 @@
 
     if-eqz p0, :cond_4
 
-    move v1, v2
+    return v2
 
     :cond_4
     return v1
@@ -1525,7 +1519,7 @@
 
     if-nez p1, :cond_0
 
-    move v0, v1
+    return v1
 
     :cond_0
     return v0
@@ -1537,7 +1531,7 @@
 
     if-ne p1, v1, :cond_2
 
-    move v0, v1
+    return v1
 
     :cond_2
     return v0
@@ -1549,7 +1543,7 @@
 
     if-nez p1, :cond_4
 
-    move v0, v1
+    return v1
 
     :cond_4
     return v0

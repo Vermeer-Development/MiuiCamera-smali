@@ -108,7 +108,7 @@
     return-void
 .end method
 
-.method public static synthetic Ti(Landroid/content/Context;Landroidx/fragment/app/FragmentActivity;)V
+.method public static synthetic Ui(Landroid/content/Context;Landroidx/fragment/app/FragmentActivity;)V
     .locals 0
 
     invoke-direct {p1, p0}, Landroidx/fragment/app/FragmentActivity;->lambda$init$3(Landroid/content/Context;)V
@@ -116,7 +116,7 @@
     return-void
 .end method
 
-.method public static synthetic Ui(Landroidx/fragment/app/FragmentActivity;Landroid/content/res/Configuration;)V
+.method public static synthetic Vi(Landroidx/fragment/app/FragmentActivity;Landroid/content/res/Configuration;)V
     .locals 0
 
     invoke-direct {p0, p1}, Landroidx/fragment/app/FragmentActivity;->lambda$init$1(Landroid/content/res/Configuration;)V
@@ -124,7 +124,7 @@
     return-void
 .end method
 
-.method public static synthetic Vi(Landroidx/fragment/app/FragmentActivity;)Landroid/os/Bundle;
+.method public static synthetic Wi(Landroidx/fragment/app/FragmentActivity;)Landroid/os/Bundle;
     .locals 0
 
     invoke-direct {p0}, Landroidx/fragment/app/FragmentActivity;->lambda$init$0()Landroid/os/Bundle;
@@ -134,7 +134,7 @@
     return-object p0
 .end method
 
-.method public static synthetic Wi(Landroid/content/Intent;Landroidx/fragment/app/FragmentActivity;)V
+.method public static synthetic Xi(Landroid/content/Intent;Landroidx/fragment/app/FragmentActivity;)V
     .locals 0
 
     invoke-direct {p1, p0}, Landroidx/fragment/app/FragmentActivity;->lambda$init$2(Landroid/content/Intent;)V
@@ -151,7 +151,9 @@
 
     new-instance v1, Landroidx/fragment/app/i;
 
-    invoke-direct {v1, p0}, Landroidx/fragment/app/i;-><init>(Landroidx/fragment/app/FragmentActivity;)V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, p0, v2}, Landroidx/fragment/app/i;-><init>(Ljava/lang/Object;I)V
 
     const-string v2, "android:support:lifecycle"
 
@@ -169,9 +171,11 @@
 
     invoke-virtual {p0, v0}, Landroidx/activity/ComponentActivity;->addOnNewIntentListener(Landroidx/core/util/Consumer;)V
 
-    new-instance v0, Landroidx/fragment/app/l;
+    new-instance v0, Landroidx/activity/d;
 
-    invoke-direct {v0, p0}, Landroidx/fragment/app/l;-><init>(Landroidx/fragment/app/FragmentActivity;)V
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, v1}, Landroidx/activity/d;-><init>(Landroidx/activity/ComponentActivity;I)V
 
     invoke-virtual {p0, v0}, Landroidx/activity/ComponentActivity;->addOnContextAvailableListener(Landroidx/activity/contextaware/OnContextAvailableListener;)V
 
@@ -981,9 +985,7 @@
 
     const/4 v0, -0x1
 
-    move v3, p3
-
-    if-ne v3, v0, :cond_0
+    if-ne p3, v0, :cond_0
 
     move-object v1, p0
 

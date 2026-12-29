@@ -114,7 +114,7 @@
     iput-object p2, p0, Lcom/google/android/exoplayer2/video/spherical/SphericalGLSurfaceView;->mainHandler:Landroid/os/Handler;
 
     .line 5
-    const-string/jumbo p2, "sensor"
+    const-string p2, "sensor"
 
     .line 6
     invoke-virtual {p1, p2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
@@ -350,11 +350,11 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/spherical/SphericalGLSurfaceView;->mainHandler:Landroid/os/Handler;
 
-    new-instance v1, LA3/M0;
+    new-instance v1, LC/V0;
 
     const/4 v2, 0x7
 
-    invoke-direct {v1, v2, p0, p1}, LA3/M0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LC/V0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -487,11 +487,11 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/spherical/SphericalGLSurfaceView;->mainHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/Y2;
+    new-instance v1, LC/h;
 
     const/16 v2, 0x18
 
-    invoke-direct {v1, p0, v2}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

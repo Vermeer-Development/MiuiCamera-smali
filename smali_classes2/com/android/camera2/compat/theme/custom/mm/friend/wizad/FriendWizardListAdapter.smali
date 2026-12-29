@@ -37,7 +37,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "LI0/c;",
+            "LK0/c;",
             ">;"
         }
     .end annotation
@@ -54,7 +54,7 @@
             "(",
             "Landroid/content/Context;",
             "Ljava/util/List<",
-            "LI0/c;",
+            "LK0/c;",
             ">;II",
             "Landroid/view/View$OnClickListener;",
             ")V"
@@ -76,7 +76,7 @@
     return-void
 .end method
 
-.method private checkDevice(LI0/c;Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;)Z
+.method private checkDevice(LK0/c;Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;)Z
     .locals 3
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -85,7 +85,7 @@
 
     if-nez p1, :cond_0
 
-    sget-boolean p1, LFb/b;->a:Z
+    sget-boolean p1, LHb/b;->a:Z
 
     const/4 p1, 0x3
 
@@ -121,7 +121,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;->mContext:Landroid/content/Context;
 
-    const p1, 0x7f0805f1
+    const p1, 0x7f0805f2
 
     invoke-virtual {p0, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -179,12 +179,12 @@
     const-string v0, "onBindViewHolder: position = "
 
     .line 3
-    invoke-static {p2, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
     .line 4
-    sget-boolean v1, LFb/b;->a:Z
+    sget-boolean v1, LHb/b;->a:Z
 
     const/4 v1, 0x3
 
@@ -200,10 +200,10 @@
 
     move-result-object p2
 
-    check-cast p2, LI0/c;
+    check-cast p2, LK0/c;
 
     .line 7
-    invoke-direct {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;->checkDevice(LI0/c;Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;)Z
+    invoke-direct {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;->checkDevice(LK0/c;Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;)Z
 
     move-result v0
 
@@ -240,7 +240,7 @@
 
     const/4 v4, 0x1
 
-    const v5, 0x7f0805f1
+    const v5, 0x7f0805f2
 
     const/4 v6, 0x0
 
@@ -249,7 +249,7 @@
     if-nez v3, :cond_6
 
     .line 12
-    iget-object v3, p2, LI0/c;->b:Ljava/lang/String;
+    iget-object v3, p2, LK0/c;->b:Ljava/lang/String;
 
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -259,12 +259,12 @@
     invoke-virtual {p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->setEnabled(Z)V
 
     .line 14
-    iget-object v3, p2, LI0/c;->d:Ljava/lang/String;
+    iget-object v3, p2, LK0/c;->d:Ljava/lang/String;
 
     invoke-virtual {p1, v3}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->setDeviceName(Ljava/lang/String;)V
 
     .line 15
-    iget-object v3, p2, LI0/c;->b:Ljava/lang/String;
+    iget-object v3, p2, LK0/c;->b:Ljava/lang/String;
 
     invoke-virtual {p1, v3}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->setDeviceId(Ljava/lang/String;)V
 
@@ -292,13 +292,13 @@
     invoke-static {v1, v2, v0}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
     .line 19
-    iget p2, p2, LI0/c;->i:I
+    iget p2, p2, LK0/c;->i:I
 
     if-eq p2, v4, :cond_4
 
     const/4 v0, 0x7
 
-    const v2, 0x7f0805ec
+    const v2, 0x7f0805ed
 
     const v3, 0x7f060a0b
 
@@ -338,7 +338,7 @@
     .line 23
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->stopRotate()V
 
-    goto/16 :goto_0
+    return-void
 
     .line 24
     :cond_1
@@ -348,7 +348,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f140a71
+    const v0, 0x7f140b40
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -377,7 +377,7 @@
     .line 27
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->stopRotate()V
 
-    goto/16 :goto_0
+    return-void
 
     .line 28
     :cond_2
@@ -387,7 +387,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f140a70
+    const v0, 0x7f140b3f
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -416,7 +416,7 @@
     .line 31
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->stopRotate()V
 
-    goto :goto_0
+    return-void
 
     .line 32
     :cond_3
@@ -426,7 +426,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f140a6c
+    const v0, 0x7f140b3b
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -455,7 +455,7 @@
     .line 35
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->stopRotate()V
 
-    goto :goto_0
+    return-void
 
     .line 36
     :cond_4
@@ -465,7 +465,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f140a6d
+    const v0, 0x7f140b3c
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -485,7 +485,7 @@
     .line 38
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;->mContext:Landroid/content/Context;
 
-    const p2, 0x7f0805ed
+    const p2, 0x7f0805ee
 
     invoke-virtual {p0, p2}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -496,7 +496,7 @@
     .line 39
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->startRotate()V
 
-    goto :goto_0
+    return-void
 
     .line 40
     :cond_5
@@ -528,7 +528,6 @@
     .line 44
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->stopRotate()V
 
-    :goto_0
     return-void
 
     .line 45
@@ -541,12 +540,12 @@
     invoke-virtual {p1, v4}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->setEnabled(Z)V
 
     .line 47
-    iget-object v0, p2, LI0/c;->d:Ljava/lang/String;
+    iget-object v0, p2, LK0/c;->d:Ljava/lang/String;
 
     invoke-virtual {p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->setDeviceName(Ljava/lang/String;)V
 
     .line 48
-    iget-object p2, p2, LI0/c;->b:Ljava/lang/String;
+    iget-object p2, p2, LK0/c;->b:Ljava/lang/String;
 
     invoke-virtual {p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->setDeviceId(Ljava/lang/String;)V
 
@@ -619,7 +618,7 @@
     move-result-object p1
 
     .line 3
-    invoke-static {p1}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->e(Landroid/view/View;)V
 
     .line 4
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;->mOnClickListener:Landroid/view/View$OnClickListener;

@@ -42,7 +42,7 @@
         "",
         "Lokhttp3/Protocol;",
         "protocols",
-        "Lkf/A;",
+        "Lnf/x;",
         "configureTlsExtensions",
         "(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V",
         "Companion",
@@ -110,7 +110,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -153,11 +153,6 @@
 
     return-void
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     new-instance p0, Ljava/lang/NullPointerException;
 
@@ -169,7 +164,9 @@
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     const-string p2, "Android internal error"
@@ -187,7 +184,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -232,7 +229,7 @@
 .method public matchesSocket(Ljavax/net/ssl/SSLSocket;)Z
     .locals 0
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

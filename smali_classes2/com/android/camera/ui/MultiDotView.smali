@@ -43,7 +43,7 @@
 
     move-result-object p2
 
-    sget v0, Lec/b;->alpha80_black:I
+    sget v0, Lgc/b;->alpha80_black:I
 
     invoke-virtual {p2, v0}, Landroid/content/Context;->getColor(I)I
 
@@ -57,7 +57,7 @@
 
     move-result-object p2
 
-    sget v0, Lec/b;->alpha20_black:I
+    sget v0, Lgc/b;->alpha20_black:I
 
     invoke-virtual {p2, v0}, Landroid/content/Context;->getColor(I)I
 

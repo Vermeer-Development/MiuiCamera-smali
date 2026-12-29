@@ -82,7 +82,7 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-interface {p0}, Lcom/google/firebase/crashlytics/internal/common/CurrentTimeProvider;->getCurrentTimeMillis()J
@@ -93,10 +93,9 @@
 
     mul-long/2addr p1, v2
 
-    add-long p0, p1, v0
+    add-long/2addr p1, v0
 
-    :goto_0
-    return-wide p0
+    return-wide p1
 .end method
 
 
@@ -149,7 +148,7 @@
 
     move-result v12
 
-    const-string/jumbo p0, "session"
+    const-string p0, "session"
 
     invoke-virtual {p2, p0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
@@ -198,11 +197,9 @@
 
     move-result-wide v2
 
-    new-instance p0, Lcom/google/firebase/crashlytics/internal/settings/Settings;
-
-    move-object v1, p0
+    new-instance v1, Lcom/google/firebase/crashlytics/internal/settings/Settings;
 
     invoke-direct/range {v1 .. v12}, Lcom/google/firebase/crashlytics/internal/settings/Settings;-><init>(JLcom/google/firebase/crashlytics/internal/settings/Settings$SessionData;Lcom/google/firebase/crashlytics/internal/settings/Settings$FeatureFlagData;IIDDI)V
 
-    return-object p0
+    return-object v1
 .end method

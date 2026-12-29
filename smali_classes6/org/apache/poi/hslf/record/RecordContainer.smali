@@ -203,11 +203,12 @@
 
     if-ne p1, p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-nez p3, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -688,7 +689,7 @@
 
     invoke-virtual {p6, p1, v0}, Lorg/apache/poi/hslf/util/MutableByteArrayOutputStream;->overwrite([BI)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     new-instance v0, Ljava/io/ByteArrayOutputStream;
@@ -745,7 +746,6 @@
 
     invoke-virtual {p6, p0}, Ljava/io/OutputStream;->write([B)V
 
-    :goto_2
     return-void
 
     :array_0

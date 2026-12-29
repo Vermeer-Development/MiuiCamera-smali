@@ -539,7 +539,7 @@
     :goto_0
     monitor-exit v1
 
-    goto :goto_2
+    return-object v0
 
     :goto_1
     monitor-exit v1
@@ -549,7 +549,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object v0
 .end method
 
@@ -562,12 +561,11 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 
@@ -582,13 +580,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private loadMetadata()V
@@ -1340,7 +1337,7 @@
 .end method
 
 .method public process(Ljava/lang/CharSequence;IIII)Ljava/lang/CharSequence;
-    .locals 7
+    .locals 4
     .param p1    # Ljava/lang/CharSequence;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -1476,26 +1473,18 @@
     iget-boolean v0, p0, Landroidx/emoji2/text/EmojiCompat;->mReplaceAll:Z
 
     :cond_5
-    move v6, v0
+    move p5, v0
 
     goto :goto_3
 
     :cond_6
-    move v6, v1
+    move p5, v1
 
     .line 14
     :goto_3
-    iget-object v1, p0, Landroidx/emoji2/text/EmojiCompat;->mHelper:Landroidx/emoji2/text/EmojiCompat$CompatInternal;
+    iget-object p0, p0, Landroidx/emoji2/text/EmojiCompat;->mHelper:Landroidx/emoji2/text/EmojiCompat$CompatInternal;
 
-    move-object v2, p1
-
-    move v3, p2
-
-    move v4, p3
-
-    move v5, p4
-
-    invoke-virtual/range {v1 .. v6}, Landroidx/emoji2/text/EmojiCompat$CompatInternal;->process(Ljava/lang/CharSequence;IIIZ)Ljava/lang/CharSequence;
+    invoke-virtual/range {p0 .. p5}, Landroidx/emoji2/text/EmojiCompat$CompatInternal;->process(Ljava/lang/CharSequence;IIIZ)Ljava/lang/CharSequence;
 
     move-result-object p0
 

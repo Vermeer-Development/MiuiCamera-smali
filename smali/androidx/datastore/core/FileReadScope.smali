@@ -33,8 +33,8 @@
         "<init>",
         "(Ljava/io/File;Landroidx/datastore/core/Serializer;)V",
         "readData",
-        "(Lof/e;)Ljava/lang/Object;",
-        "Lkf/A;",
+        "(Lrf/e;)Ljava/lang/Object;",
+        "Lnf/x;",
         "close",
         "()V",
         "checkNotClosed",
@@ -111,7 +111,7 @@
     return-void
 .end method
 
-.method public static readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lof/e;)Ljava/lang/Object;
+.method public static readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lrf/e;)Ljava/lang/Object;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -120,7 +120,7 @@
             ">(",
             "Landroidx/datastore/core/FileReadScope<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -151,12 +151,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/FileReadScope$readData$1;
 
-    invoke-direct {v0, p0, p1}, Landroidx/datastore/core/FileReadScope$readData$1;-><init>(Landroidx/datastore/core/FileReadScope;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Landroidx/datastore/core/FileReadScope$readData$1;-><init>(Landroidx/datastore/core/FileReadScope;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Landroidx/datastore/core/FileReadScope$readData$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/FileReadScope$readData$1;->label:I
 
@@ -177,16 +177,16 @@
     check-cast p0, Ljava/io/Closeable;
 
     :try_start_0
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :catchall_0
     move-exception p1
 
-    goto/16 :goto_5
+    goto/16 :goto_6
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -207,7 +207,7 @@
     check-cast v2, Landroidx/datastore/core/FileReadScope;
 
     :try_start_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -219,7 +219,7 @@
     goto :goto_2
 
     :cond_3
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Landroidx/datastore/core/FileReadScope;->checkNotClosed()V
 
@@ -241,7 +241,7 @@
 
     iput v4, v0, Landroidx/datastore/core/FileReadScope$readData$1;->label:I
 
-    invoke-interface {v2, p1, v0}, Landroidx/datastore/core/Serializer;->readFrom(Ljava/io/InputStream;Lof/e;)Ljava/lang/Object;
+    invoke-interface {v2, p1, v0}, Landroidx/datastore/core/Serializer;->readFrom(Ljava/io/InputStream;Lrf/e;)Ljava/lang/Object;
 
     move-result-object v2
     :try_end_3
@@ -249,7 +249,7 @@
 
     if-ne v2, v1, :cond_4
 
-    return-object v1
+    goto :goto_4
 
     :cond_4
     move-object v6, v2
@@ -262,11 +262,11 @@
 
     :goto_1
     :try_start_4
-    invoke-static {p0, v5}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v5}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_4
     .catch Ljava/io/FileNotFoundException; {:try_start_4 .. :try_end_4} :catch_0
 
-    goto :goto_6
+    return-object p1
 
     :catch_0
     move-object p0, v2
@@ -294,7 +294,7 @@
     move-exception v4
 
     :try_start_6
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v4
     :try_end_6
@@ -325,7 +325,7 @@
 
     iput v3, v0, Landroidx/datastore/core/FileReadScope$readData$1;->label:I
 
-    invoke-interface {p0, p1, v0}, Landroidx/datastore/core/Serializer;->readFrom(Ljava/io/InputStream;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1, v0}, Landroidx/datastore/core/Serializer;->readFrom(Ljava/io/InputStream;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_7
@@ -333,6 +333,7 @@
 
     if-ne p0, v1, :cond_5
 
+    :goto_4
     return-object v1
 
     :cond_5
@@ -342,8 +343,8 @@
 
     move-object p0, v6
 
-    :goto_4
-    invoke-static {p0, v5}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    :goto_5
+    invoke-static {p0, v5}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     return-object p1
 
@@ -356,7 +357,7 @@
 
     move-object p0, v6
 
-    :goto_5
+    :goto_6
     :try_start_8
     throw p1
     :try_end_8
@@ -365,7 +366,7 @@
     :catchall_5
     move-exception v0
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 
@@ -374,10 +375,9 @@
 
     invoke-interface {p0}, Landroidx/datastore/core/Serializer;->getDefaultValue()Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    :goto_6
-    return-object p1
+    return-object p0
 .end method
 
 
@@ -440,18 +440,18 @@
     return-object p0
 .end method
 
-.method public readData(Lof/e;)Ljava/lang/Object;
+.method public readData(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Landroidx/datastore/core/FileReadScope;->readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Landroidx/datastore/core/FileReadScope;->readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

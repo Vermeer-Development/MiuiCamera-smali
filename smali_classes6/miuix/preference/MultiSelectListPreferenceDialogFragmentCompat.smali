@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:LJi/h;
+.field public final a:LNi/h;
 
 
 # direct methods
@@ -17,27 +17,27 @@
 
     invoke-direct {v0, p0}, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat$a;-><init>(Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;)V
 
-    new-instance v1, LJi/h;
+    new-instance v1, LNi/h;
 
-    invoke-direct {v1, v0, p0}, LJi/h;-><init>(LJi/d;Landroidx/preference/PreferenceDialogFragmentCompat;)V
+    invoke-direct {v1, v0, p0}, LNi/h;-><init>(LNi/d;Landroidx/preference/PreferenceDialogFragmentCompat;)V
 
-    iput-object v1, p0, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;->a:LJi/h;
+    iput-object v1, p0, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;->a:LNi/h;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final J9(Lmiuix/appcompat/app/AlertDialog$a;)V
+.method public final V9(Lmiuix/appcompat/app/AlertDialog$a;)V
     .locals 2
 
-    new-instance v0, LJi/a;
+    new-instance v0, LNi/a;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-direct {v0, v1, p1}, LJi/a;-><init>(Landroid/content/Context;Lmiuix/appcompat/app/AlertDialog$a;)V
+    invoke-direct {v0, v1, p1}, LNi/a;-><init>(Landroid/content/Context;Lmiuix/appcompat/app/AlertDialog$a;)V
 
     invoke-super {p0, v0}, Landroidx/preference/MultiSelectListPreferenceDialogFragmentCompat;->onPrepareDialogBuilder(Landroidx/appcompat/app/AlertDialog$Builder;)V
 
@@ -49,9 +49,9 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    iget-object p0, p0, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;->a:LJi/h;
+    iget-object p0, p0, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;->a:LNi/h;
 
-    invoke-virtual {p0}, LJi/h;->a()Lmiuix/appcompat/app/AlertDialog;
+    invoke-virtual {p0}, LNi/h;->a()Lmiuix/appcompat/app/AlertDialog;
 
     move-result-object p0
 
@@ -63,7 +63,7 @@
 
     new-instance p0, Ljava/lang/UnsupportedOperationException;
 
-    const-string/jumbo p1, "using miuix builder instead"
+    const-string p1, "using miuix builder instead"
 
     invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 

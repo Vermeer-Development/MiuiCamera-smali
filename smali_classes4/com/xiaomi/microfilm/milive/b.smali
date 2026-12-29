@@ -20,7 +20,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Ld0/k;",
+            "Lf0/k;",
             ">;)J"
         }
     .end annotation
@@ -53,9 +53,9 @@
 
     move-result-object v2
 
-    check-cast v2, Ld0/k;
+    check-cast v2, Lf0/k;
 
-    invoke-interface {v2}, Ld0/k;->getDuration()J
+    invoke-interface {v2}, Lf0/k;->getDuration()J
 
     move-result-wide v2
 

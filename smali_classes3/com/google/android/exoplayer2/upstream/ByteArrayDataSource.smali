@@ -144,15 +144,14 @@
 
     if-eqz p1, :cond_1
 
-    goto :goto_0
+    return-wide v0
 
     :cond_1
     iget p0, p0, Lcom/google/android/exoplayer2/upstream/ByteArrayDataSource;->bytesRemaining:I
 
-    int-to-long v0, p0
+    int-to-long p0, p0
 
-    :goto_0
-    return-wide v0
+    return-wide p0
 
     :cond_2
     new-instance p0, Lcom/google/android/exoplayer2/upstream/DataSourceException;

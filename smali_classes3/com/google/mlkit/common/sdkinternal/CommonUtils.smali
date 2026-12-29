@@ -72,7 +72,7 @@
     :try_end_0
     .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
@@ -95,7 +95,6 @@
 
     const-string p0, ""
 
-    :goto_0
     return-object p0
 .end method
 

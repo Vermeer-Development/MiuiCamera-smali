@@ -119,7 +119,7 @@
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/Table;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    goto :goto_1
+    return-object v0
 
     :catch_0
     move-exception v0
@@ -133,7 +133,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-object v0
 
     :goto_0
     sget-object v1, Lorg/apache/poi/hslf/model/ShapeFactory;->logger:Lorg/apache/poi/util/POILogger;
@@ -150,14 +150,13 @@
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/ShapeGroup;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     new-instance v0, Lorg/apache/poi/hslf/model/ShapeGroup;
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/ShapeGroup;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    :goto_1
     return-object v0
 .end method
 
@@ -178,11 +177,11 @@
 
     const/4 v1, 0x5
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_8
 
     const/16 v2, 0x14
 
-    if-eq v0, v2, :cond_6
+    if-eq v0, v2, :cond_7
 
     const/16 v2, 0x4b
 
@@ -200,14 +199,14 @@
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/AutoShape;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    goto/16 :goto_2
+    return-object v0
 
     :cond_0
     new-instance v0, Lorg/apache/poi/hslf/model/TextBox;
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/TextBox;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    goto/16 :goto_2
+    return-object v0
 
     :cond_1
     sget-object v0, Lorg/apache/poi/hslf/record/RecordTypes;->InteractiveInfo:Lorg/apache/poi/hslf/record/RecordTypes$Type;
@@ -282,22 +281,23 @@
     const/4 v0, 0x0
 
     :goto_1
-    if-nez v0, :cond_9
+    if-nez v0, :cond_6
 
     new-instance v0, Lorg/apache/poi/hslf/model/Picture;
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/Picture;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    goto :goto_2
-
     :cond_6
+    return-object v0
+
+    :cond_7
     new-instance v0, Lorg/apache/poi/hslf/model/Line;
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/Line;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    goto :goto_2
+    return-object v0
 
-    :cond_7
+    :cond_8
     const/16 v0, -0xff5
 
     invoke-static {p0, v0}, Lorg/apache/poi/hslf/model/Shape;->getEscherChild(Lorg/apache/poi/ddf/EscherContainerRecord;I)Lorg/apache/poi/ddf/EscherRecord;
@@ -312,15 +312,15 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_9
 
     new-instance v0, Lorg/apache/poi/hslf/model/Freeform;
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/Freeform;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    goto :goto_2
+    return-object v0
 
-    :cond_8
+    :cond_9
     sget-object v0, Lorg/apache/poi/hslf/model/ShapeFactory;->logger:Lorg/apache/poi/util/POILogger;
 
     const-string v2, "Creating AutoShape for a NotPrimitive shape"
@@ -331,8 +331,6 @@
 
     invoke-direct {v0, p0, p1}, Lorg/apache/poi/hslf/model/AutoShape;-><init>(Lorg/apache/poi/ddf/EscherContainerRecord;Lorg/apache/poi/hslf/model/Shape;)V
 
-    :cond_9
-    :goto_2
     return-object v0
 .end method
 

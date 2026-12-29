@@ -105,199 +105,165 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 45
+    .locals 44
 
     new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v0, v1
+    const-string v0, "ANM_AlphaLcPeriod"
 
-    const-string v2, "ANM_AlphaLcPeriod"
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
-
-    invoke-direct {v1, v2, v3, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v1, v0, v2, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_AlphaLcPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v2, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v1, v2
+    const-string v0, "ANM_AlphaUcPeriod"
 
-    const-string v3, "ANM_AlphaUcPeriod"
+    const/4 v3, 0x1
 
-    const/4 v4, 0x1
-
-    invoke-direct {v2, v3, v4, v4}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v2, v0, v3, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v2, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_AlphaUcPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v3, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v2, v3
+    const-string v0, "ANM_ArabicParenRight"
 
-    const-string v4, "ANM_ArabicParenRight"
+    const/4 v4, 0x2
 
-    const/4 v5, 0x2
-
-    invoke-direct {v3, v4, v5, v5}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v3, v0, v4, v4}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v3, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v4, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v3, v4
+    const-string v0, "ANM_ArabicPeriod"
 
-    const-string v5, "ANM_ArabicPeriod"
+    const/4 v5, 0x3
 
-    const/4 v6, 0x3
-
-    invoke-direct {v4, v5, v6, v6}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v4, v0, v5, v5}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v4, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v5, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v4, v5
+    const-string v0, "ANM_RomanLcParenBoth"
 
-    const-string v6, "ANM_RomanLcParenBoth"
+    const/4 v6, 0x4
 
-    const/4 v7, 0x4
-
-    invoke-direct {v5, v6, v7, v7}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v5, v0, v6, v6}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v5, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_RomanLcParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v6, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v5, v6
+    const-string v0, "ANM_RomanLcParenRight"
 
-    const-string v7, "ANM_RomanLcParenRight"
+    const/4 v7, 0x5
 
-    const/4 v8, 0x5
-
-    invoke-direct {v6, v7, v8, v8}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v6, v0, v7, v7}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v6, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_RomanLcParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v7, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v6, v7
+    const-string v0, "ANM_RomanLcPeriod"
 
-    const-string v8, "ANM_RomanLcPeriod"
+    const/4 v8, 0x6
 
-    const/4 v9, 0x6
-
-    invoke-direct {v7, v8, v9, v9}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v7, v0, v8, v8}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v7, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_RomanLcPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v8, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v7, v8
+    const-string v0, "ANM_RomanUcPeriod"
 
-    const-string v9, "ANM_RomanUcPeriod"
+    const/4 v9, 0x7
 
-    const/4 v10, 0x7
-
-    invoke-direct {v8, v9, v10, v10}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v8, v0, v9, v9}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v8, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_RomanUcPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v9, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v8, v9
+    const-string v0, "ANM_AlphaLcParenBoth"
 
-    const-string v10, "ANM_AlphaLcParenBoth"
+    const/16 v10, 0x8
 
-    const/16 v11, 0x8
-
-    invoke-direct {v9, v10, v11, v11}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v9, v0, v10, v10}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v9, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_AlphaLcParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v10, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v9, v10
+    const-string v0, "ANM_AlphaLcParenRight"
 
-    const-string v11, "ANM_AlphaLcParenRight"
+    const/16 v11, 0x9
 
-    const/16 v12, 0x9
-
-    invoke-direct {v10, v11, v12, v12}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v10, v0, v11, v11}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v10, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_AlphaLcParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v11, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v10, v11
+    const-string v0, "ANM_AlphaUcParenBoth"
 
-    const-string v12, "ANM_AlphaUcParenBoth"
+    const/16 v12, 0xa
 
-    const/16 v13, 0xa
-
-    invoke-direct {v11, v12, v13, v13}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v11, v0, v12, v12}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v11, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_AlphaUcParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v12, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v11, v12
+    const-string v0, "ANM_AlphaUcParenRight"
 
-    const-string v13, "ANM_AlphaUcParenRight"
+    const/16 v13, 0xb
 
-    const/16 v14, 0xb
-
-    invoke-direct {v12, v13, v14, v14}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v12, v0, v13, v13}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v12, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_AlphaUcParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v13, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v12, v13
+    const-string v0, "ANM_ArabicParenBoth"
 
-    const-string v14, "ANM_ArabicParenBoth"
+    const/16 v14, 0xc
 
-    const/16 v15, 0xc
-
-    invoke-direct {v13, v14, v15, v15}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v13, v0, v14, v14}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v13, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v14, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v13, v14
+    const-string v0, "ANM_ArabicPlain"
 
-    const-string v15, "ANM_ArabicPlain"
+    const/16 v15, 0xd
 
-    move-object/from16 v41, v0
-
-    const/16 v0, 0xd
-
-    invoke-direct {v14, v15, v0, v0}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v14, v0, v15, v15}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v14, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v15, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v14, v0
+    const-string v0, "ANM_RomanUcParenBoth"
 
-    const-string v15, "ANM_RomanUcParenBoth"
-
-    move-object/from16 v42, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v15, v1, v1}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v15, v0, v1, v1}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_RomanUcParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v15, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_RomanUcParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object v15, v0
-
     const-string v1, "ANM_RomanUcParenRight"
 
-    move-object/from16 v43, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xf
 
@@ -305,355 +271,405 @@
 
     sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_RomanUcParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v16, v0
-
-    const-string v1, "ANM_ChsPlain"
-
-    const/16 v2, 0x10
-
-    invoke-direct {v0, v1, v2, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChsPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    move-object/from16 v17, v0
-
-    const-string v1, "ANM_ChsPeriod"
-
-    const/16 v2, 0x11
-
-    invoke-direct {v0, v1, v2, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChsPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    const-string v2, "ANM_ChsPlain"
 
     move-object/from16 v18, v0
 
-    const-string v1, "ANM_CircleNumDBPlain"
+    const/16 v0, 0x10
 
-    const/16 v2, 0x12
+    invoke-direct {v1, v2, v0, v0}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    invoke-direct {v0, v1, v2, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_CircleNumDBPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChsPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v19, v0
+    const-string v2, "ANM_ChsPeriod"
 
-    const-string v1, "ANM_CircleNumWDBWhitePlain"
+    move-object/from16 v19, v1
 
-    const/16 v2, 0x13
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1, v2, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v2, v1, v1}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_CircleNumWDBWhitePlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChsPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const-string v2, "ANM_CircleNumDBPlain"
 
     move-object/from16 v20, v0
 
-    const-string v1, "ANM_CircleNumWDBBlackPlain"
+    const/16 v0, 0x12
 
-    const/16 v2, 0x14
+    invoke-direct {v1, v2, v0, v0}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    invoke-direct {v0, v1, v2, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_CircleNumWDBBlackPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_CircleNumDBPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v21, v0
+    const-string v2, "ANM_CircleNumWDBWhitePlain"
 
-    const-string v1, "ANM_ChtPlain"
+    move-object/from16 v21, v1
 
-    const/16 v2, 0x15
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1, v2, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v2, v1, v1}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChtPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_CircleNumWDBWhitePlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const-string v2, "ANM_CircleNumWDBBlackPlain"
 
     move-object/from16 v22, v0
 
-    const/16 v1, 0x16
+    const/16 v0, 0x14
+
+    invoke-direct {v1, v2, v0, v0}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_CircleNumWDBBlackPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const-string v2, "ANM_ChtPlain"
+
+    move-object/from16 v23, v1
+
+    const/16 v1, 0x15
+
+    invoke-direct {v0, v2, v1, v1}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChtPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     const/16 v2, 0x16
 
-    move-object/from16 v44, v3
+    move-object/from16 v24, v0
+
+    const/16 v0, 0x16
+
+    move-object/from16 v25, v3
 
     const-string v3, "ANM_ChtPeriod"
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v1, v3, v2, v0}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChtPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ChtPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    move-object/from16 v23, v0
-
-    const/16 v1, 0x17
 
     const/16 v2, 0x17
 
-    const-string v3, "ANM_Arabic1Minus"
+    const/16 v3, 0x17
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    move-object/from16 v26, v1
+
+    const-string v1, "ANM_Arabic1Minus"
+
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
     sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_Arabic1Minus:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    move-object/from16 v24, v0
-
-    const/16 v1, 0x18
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     const/16 v2, 0x18
 
-    const-string v3, "ANM_Arabic2Minus"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_Arabic2Minus:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    move-object/from16 v25, v0
-
-    const/16 v1, 0x19
-
-    const/16 v2, 0x19
-
-    const-string v3, "ANM_Hebrew2Minus"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_Hebrew2Minus:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    move-object/from16 v26, v0
-
-    const/16 v1, 0x1a
-
-    const/16 v2, 0x1a
-
-    const-string v3, "ANM_JpnKorPlain"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_JpnKorPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
-
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    const/16 v3, 0x18
 
     move-object/from16 v27, v0
 
-    const/16 v1, 0x1b
+    const-string v0, "ANM_Arabic2Minus"
 
-    const/16 v2, 0x1b
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    const-string v3, "ANM_JpnKorPeriod"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_JpnKorPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_Arabic2Minus:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v28, v0
+    const/16 v2, 0x19
 
-    const/16 v1, 0x1c
+    const/16 v3, 0x19
 
-    const/16 v2, 0x1c
+    move-object/from16 v28, v1
 
-    const-string v3, "ANM_ArabicDbPlain"
+    const-string v1, "ANM_Hebrew2Minus"
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicDbPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_Hebrew2Minus:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x1a
+
+    const/16 v3, 0x1a
 
     move-object/from16 v29, v0
 
-    const/16 v1, 0x1d
+    const-string v0, "ANM_JpnKorPlain"
 
-    const/16 v2, 0x1d
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    const-string v3, "ANM_ArabicDbPeriod"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicDbPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_JpnKorPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v30, v0
+    const/16 v2, 0x1b
 
-    const/16 v1, 0x1e
+    const/16 v3, 0x1b
 
-    const/16 v2, 0x1e
+    move-object/from16 v30, v1
 
-    const-string v3, "ANM_ThaiAlphaPeriod"
+    const-string v1, "ANM_JpnKorPeriod"
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiAlphaPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_JpnKorPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x1c
+
+    const/16 v3, 0x1c
 
     move-object/from16 v31, v0
 
-    const/16 v1, 0x1f
+    const-string v0, "ANM_ArabicDbPlain"
 
-    const/16 v2, 0x1f
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    const-string v3, "ANM_ThaiAlphaParenRight"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiAlphaParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicDbPlain:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v32, v0
+    const/16 v2, 0x1d
 
-    const/16 v1, 0x20
+    const/16 v3, 0x1d
 
-    const/16 v2, 0x20
+    move-object/from16 v32, v1
 
-    const-string v3, "ANM_ThaiAlphaParenBoth"
+    const-string v1, "ANM_ArabicDbPeriod"
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiAlphaParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ArabicDbPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x1e
+
+    const/16 v3, 0x1e
 
     move-object/from16 v33, v0
 
-    const/16 v1, 0x21
+    const-string v0, "ANM_ThaiAlphaPeriod"
 
-    const/16 v2, 0x21
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    const-string v3, "ANM_ThaiNumPeriod"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiNumPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiAlphaPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v34, v0
+    const/16 v2, 0x1f
 
-    const/16 v1, 0x22
+    const/16 v3, 0x1f
 
-    const/16 v2, 0x22
+    move-object/from16 v34, v1
 
-    const-string v3, "ANM_ThaiNumParenRight"
+    const-string v1, "ANM_ThaiAlphaParenRight"
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiNumParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiAlphaParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x20
+
+    const/16 v3, 0x20
 
     move-object/from16 v35, v0
 
-    const/16 v1, 0x23
+    const-string v0, "ANM_ThaiAlphaParenBoth"
 
-    const/16 v2, 0x23
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    const-string v3, "ANM_ThaiNumParenBoth"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiNumParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiAlphaParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v36, v0
+    const/16 v2, 0x21
 
-    const/16 v1, 0x24
+    const/16 v3, 0x21
 
-    const/16 v2, 0x24
+    move-object/from16 v36, v1
 
-    const-string v3, "ANM_HindiAlphaPeriod"
+    const-string v1, "ANM_ThaiNumPeriod"
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiAlphaPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiNumPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x22
+
+    const/16 v3, 0x22
 
     move-object/from16 v37, v0
 
-    const/16 v1, 0x25
+    const-string v0, "ANM_ThaiNumParenRight"
 
-    const/16 v2, 0x25
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    const-string v3, "ANM_HindiNumPeriod"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiNumPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiNumParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v38, v0
+    const/16 v2, 0x23
 
-    const/16 v1, 0x26
+    const/16 v3, 0x23
 
-    const/16 v2, 0x26
+    move-object/from16 v38, v1
 
-    const-string v3, "ANM_JpnChsDBPeriod"
+    const-string v1, "ANM_ThaiNumParenBoth"
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_JpnChsDBPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_ThaiNumParenBoth:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x24
+
+    const/16 v3, 0x24
 
     move-object/from16 v39, v0
 
-    const/16 v1, 0x27
+    const-string v0, "ANM_HindiAlphaPeriod"
 
-    const/16 v2, 0x27
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    const-string v3, "ANM_HindiNumParenRight"
-
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
-
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiNumParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiAlphaPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v40, v0
+    const/16 v2, 0x25
 
-    const/16 v1, 0x28
+    const/16 v3, 0x25
+
+    move-object/from16 v40, v1
+
+    const-string v1, "ANM_HindiNumPeriod"
+
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiNumPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x26
+
+    const/16 v3, 0x26
+
+    move-object/from16 v41, v0
+
+    const-string v0, "ANM_JpnChsDBPeriod"
+
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_JpnChsDBPeriod:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    new-instance v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    const/16 v2, 0x27
+
+    const/16 v3, 0x27
+
+    move-object/from16 v42, v1
+
+    const-string v1, "ANM_HindiNumParenRight"
+
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+
+    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiNumParenRight:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+
+    new-instance v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     const/16 v2, 0x28
 
-    const-string v3, "ANM_HindiAlpha1Period"
+    const/16 v3, 0x28
 
-    invoke-direct {v0, v3, v1, v2}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
+    move-object/from16 v43, v0
 
-    sput-object v0, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiAlpha1Period:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    const-string v0, "ANM_HindiAlpha1Period"
 
-    move-object/from16 v0, v41
+    invoke-direct {v1, v0, v2, v3}, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;-><init>(Ljava/lang/String;IS)V
 
-    move-object/from16 v1, v42
+    sput-object v1, Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;->ANM_HindiAlpha1Period:Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
-    move-object/from16 v2, v43
+    move-object/from16 v2, v17
 
-    move-object/from16 v3, v44
+    move-object/from16 v17, v19
 
-    filled-new-array/range {v0 .. v40}, [Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
+    move-object/from16 v19, v21
+
+    move-object/from16 v21, v23
+
+    move-object/from16 v3, v25
+
+    move-object/from16 v23, v26
+
+    move-object/from16 v25, v28
+
+    move-object/from16 v26, v29
+
+    move-object/from16 v28, v31
+
+    move-object/from16 v29, v32
+
+    move-object/from16 v31, v34
+
+    move-object/from16 v32, v35
+
+    move-object/from16 v34, v37
+
+    move-object/from16 v35, v38
+
+    move-object/from16 v37, v40
+
+    move-object/from16 v38, v41
+
+    move-object/from16 v40, v43
+
+    move-object/from16 v41, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v18
+
+    move-object/from16 v18, v20
+
+    move-object/from16 v20, v22
+
+    move-object/from16 v22, v24
+
+    move-object/from16 v24, v27
+
+    move-object/from16 v27, v30
+
+    move-object/from16 v30, v33
+
+    move-object/from16 v33, v36
+
+    move-object/from16 v36, v39
+
+    move-object/from16 v39, v42
+
+    filled-new-array/range {v1 .. v41}, [Lorg/apache/poi/hslf/record/TextAutoNumberSchemeEnum;
 
     move-result-object v0
 

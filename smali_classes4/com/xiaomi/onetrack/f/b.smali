@@ -1148,7 +1148,7 @@
 
     invoke-virtual {p0, p1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    goto :goto_0
+    return-void
 
     .line 106
     :cond_0
@@ -1160,7 +1160,6 @@
 
     invoke-virtual {p0, p2, p1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    :goto_0
     return-void
 .end method
 

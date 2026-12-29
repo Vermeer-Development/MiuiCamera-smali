@@ -38,7 +38,7 @@
 .end method
 
 .method public static create(JJLcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;Lcom/google/android/exoplayer2/util/ParsableByteArray;)Lcom/google/android/exoplayer2/extractor/mp3/VbriSeeker;
-    .locals 24
+    .locals 22
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -52,7 +52,7 @@
 
     invoke-virtual {v3, v4}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
 
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
 
     move-result v4
 
@@ -91,15 +91,15 @@
 
     move-result-wide v16
 
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
     move-result v4
 
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
     move-result v6
 
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
     move-result v7
 
@@ -124,115 +124,101 @@
     :goto_1
     if-ge v2, v4, :cond_6
 
+    move-object v13, v5
+
     move/from16 v18, v6
 
     int-to-long v5, v2
 
     mul-long v5, v5, v16
 
-    move-wide/from16 v20, v9
+    move-object/from16 p2, v13
 
-    int-to-long v8, v4
+    move-object/from16 v19, v14
 
-    div-long/2addr v5, v8
+    int-to-long v13, v4
 
-    aput-wide v5, v14, v2
+    div-long/2addr v5, v13
 
-    move-wide/from16 v5, v20
+    aput-wide v5, v19, v2
 
-    invoke-static {v11, v12, v5, v6}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v11, v12, v9, v10}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v8
+    move-result-wide v5
 
-    aput-wide v8, v15, v2
+    aput-wide v5, v15, v2
 
-    const/4 v8, 0x1
+    const/4 v5, 0x1
 
-    if-eq v7, v8, :cond_5
-
-    const/4 v8, 0x2
+    if-eq v7, v5, :cond_5
 
     if-eq v7, v8, :cond_4
 
-    const/4 v9, 0x3
+    const/4 v5, 0x3
 
-    if-eq v7, v9, :cond_3
+    if-eq v7, v5, :cond_3
 
-    const/4 v9, 0x4
+    const/4 v5, 0x4
 
-    if-eq v7, v9, :cond_2
+    if-eq v7, v5, :cond_2
 
-    const/4 v9, 0x0
-
-    return-object v9
+    return-object p2
 
     :cond_2
-    const/4 v9, 0x0
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedIntToInt()I
 
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedIntToInt()I
-
-    move-result v10
+    move-result v5
 
     goto :goto_2
 
     :cond_3
-    const/4 v9, 0x0
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
 
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt24()I
-
-    move-result v10
+    move-result v5
 
     goto :goto_2
 
     :cond_4
-    const/4 v9, 0x0
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
-
-    move-result v10
+    move-result v5
 
     goto :goto_2
 
     :cond_5
-    const/4 v8, 0x2
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
-    const/4 v9, 0x0
-
-    invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
-
-    move-result v10
+    move-result v5
 
     :goto_2
-    int-to-long v8, v10
+    int-to-long v5, v5
 
-    move/from16 v10, v18
+    move-wide/from16 v20, v9
 
-    move-object/from16 v18, v14
+    move/from16 v13, v18
 
-    int-to-long v13, v10
+    int-to-long v8, v13
 
-    mul-long/2addr v8, v13
+    mul-long/2addr v5, v8
 
-    add-long/2addr v11, v8
+    add-long/2addr v11, v5
 
     add-int/lit8 v2, v2, 0x1
 
-    move-object/from16 v14, v18
+    move-object/from16 v5, p2
+
+    move v6, v13
+
+    move-object/from16 v14, v19
+
+    move-wide/from16 v9, v20
 
     const/4 v8, 0x2
-
-    move-wide/from16 v22, v5
-
-    move v6, v10
-
-    move-wide/from16 v9, v22
-
-    const/4 v5, 0x0
 
     goto :goto_1
 
     :cond_6
-    move-object/from16 v18, v14
+    move-object/from16 v19, v14
 
     const-wide/16 v2, -0x1
 
@@ -248,7 +234,7 @@
 
     const-string v3, ", "
 
-    invoke-static {v0, v1, v2, v3}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2, v3}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -263,17 +249,15 @@
     invoke-static {v1, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_7
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp3/VbriSeeker;
+    new-instance v13, Lcom/google/android/exoplayer2/extractor/mp3/VbriSeeker;
 
-    move-object v13, v0
-
-    move-object/from16 v14, v18
+    move-object/from16 v14, v19
 
     move-wide/from16 v18, v11
 
     invoke-direct/range {v13 .. v19}, Lcom/google/android/exoplayer2/extractor/mp3/VbriSeeker;-><init>([J[JJJ)V
 
-    return-object v0
+    return-object v13
 .end method
 
 

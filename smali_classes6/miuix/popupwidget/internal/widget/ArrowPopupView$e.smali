@@ -39,9 +39,9 @@
 
     iget-object p0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView$e;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    iget-object p0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->A:LIi/a;
+    iget-object p0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->A:LMi/a;
 
-    invoke-virtual {p0}, LIi/a;->a()V
+    invoke-virtual {p0}, LMi/a;->a()V
 
     return-void
 .end method

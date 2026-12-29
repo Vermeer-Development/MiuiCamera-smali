@@ -265,9 +265,9 @@
 
     iget p1, p1, Landroid/graphics/BitmapFactory$Options;->outWidth:I
 
-    sget v3, Ls0/e;->k:I
+    sget v3, Lu0/d;->k:I
 
-    sget v4, Ls0/e;->j:I
+    sget v4, Lu0/d;->j:I
 
     div-int/2addr p1, v4
 
@@ -283,16 +283,16 @@
 
     double-to-int v0, v2
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-static {p0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
+    return v0
 
     :catch_0
     move-exception p0
@@ -311,7 +311,7 @@
     move-exception v1
 
     :try_start_4
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v1
     :try_end_4
@@ -324,7 +324,7 @@
 
     const-string p1, "getInSampleSize exception: "
 
-    invoke-static {p1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -336,7 +336,6 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return v0
 .end method
 
@@ -412,7 +411,7 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 8
+    .locals 14
 
     const-string v0, "canvas"
 
@@ -528,7 +527,7 @@
 
     invoke-virtual {p0, v0}, Lcom/github/chrisbanes/photoview/PhotoView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
-    new-instance v0, LK2/l;
+    new-instance v0, LM2/j;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -569,45 +568,51 @@
 
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    move-result v0
+    move-result p1
 
-    int-to-float v4, v0
+    int-to-float v11, p1
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result v0
+    move-result p1
 
-    int-to-float v5, v0
+    int-to-float v12, p1
 
-    iget-object v6, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->g:Landroid/graphics/Paint;
+    iget-object v13, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->g:Landroid/graphics/Paint;
 
-    invoke-static {v6}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v13}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    const/4 v9, 0x0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->e:Landroid/graphics/Paint;
+    const/4 v10, 0x0
 
-    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    move-object v8, v1
 
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->h:Landroid/graphics/PorterDuffXfermode;
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+    iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->e:Landroid/graphics/Paint;
+
+    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->h:Landroid/graphics/PorterDuffXfermode;
+
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+
+    iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->d:Landroid/graphics/RectF;
+
+    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Landroid/graphics/RectF;->centerX()F
+
+    move-result p1
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->d:Landroid/graphics/RectF;
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, Landroid/graphics/RectF;->centerX()F
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerY()F
 
     move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->d:Landroid/graphics/RectF;
-
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v1}, Landroid/graphics/RectF;->centerY()F
-
-    move-result v1
 
     iget v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->c:F
 
@@ -615,23 +620,23 @@
 
     invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p1, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, p1, v0, v2, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->d:Landroid/graphics/RectF;
+
+    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Landroid/graphics/RectF;->centerX()F
+
+    move-result p1
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->d:Landroid/graphics/RectF;
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, Landroid/graphics/RectF;->centerX()F
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerY()F
 
     move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->d:Landroid/graphics/RectF;
-
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v1}, Landroid/graphics/RectF;->centerY()F
-
-    move-result v1
 
     iget v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmIconCropView;->c:F
 
@@ -639,7 +644,7 @@
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p1, v0, v1, v2, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, p1, v0, v2, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :cond_1
     return-void

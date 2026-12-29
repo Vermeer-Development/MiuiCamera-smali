@@ -98,7 +98,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 7
+    .locals 6
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -120,16 +120,14 @@
     .line 4
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 5
     sget-object v2, Lcom/google/android/material/R$styleable;->MaterialToolbar:[I
 
-    const/4 v6, 0x0
+    const/4 p1, 0x0
 
-    new-array v5, v6, [I
-
-    move-object v0, p1
+    new-array v5, p1, [I
 
     move-object v1, p2
 
@@ -145,14 +143,14 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    const/4 v1, -0x1
+    const/4 v2, -0x1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     .line 8
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getColor(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getColor(II)I
 
     move-result p3
 
@@ -162,7 +160,7 @@
     :cond_0
     sget p3, Lcom/google/android/material/R$styleable;->MaterialToolbar_titleCentered:I
 
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result p3
 
@@ -171,7 +169,7 @@
     .line 10
     sget p3, Lcom/google/android/material/R$styleable;->MaterialToolbar_subtitleCentered:I
 
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result p3
 
@@ -180,21 +178,21 @@
     .line 11
     sget p3, Lcom/google/android/material/R$styleable;->MaterialToolbar_logoScaleType:I
 
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p3
 
     if-ltz p3, :cond_1
 
     .line 12
-    sget-object v0, Lcom/google/android/material/appbar/MaterialToolbar;->LOGO_SCALE_TYPE_ARRAY:[Landroid/widget/ImageView$ScaleType;
+    sget-object v1, Lcom/google/android/material/appbar/MaterialToolbar;->LOGO_SCALE_TYPE_ARRAY:[Landroid/widget/ImageView$ScaleType;
 
-    array-length v1, v0
+    array-length v2, v1
 
-    if-ge p3, v1, :cond_1
+    if-ge p3, v2, :cond_1
 
     .line 13
-    aget-object p3, v0, p3
+    aget-object p3, v1, p3
 
     iput-object p3, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoScaleType:Landroid/widget/ImageView$ScaleType;
 
@@ -204,27 +202,27 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_2
+    if-eqz v1, :cond_2
 
     .line 15
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result p3
+    move-result p1
 
-    invoke-static {p3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    move-result-object p3
+    move-result-object p1
 
-    iput-object p3, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
+    iput-object p1, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
 
     .line 16
     :cond_2
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 17
-    invoke-direct {p0, p1}, Lcom/google/android/material/appbar/MaterialToolbar;->initBackground(Landroid/content/Context;)V
+    invoke-direct {p0, v0}, Lcom/google/android/material/appbar/MaterialToolbar;->initBackground(Landroid/content/Context;)V
 
     return-void
 .end method
@@ -500,7 +498,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {p0}, Lcom/google/android/material/internal/ToolbarUtils;->getTitleTextView(Landroidx/appcompat/widget/Toolbar;)Landroid/widget/TextView;
@@ -515,7 +513,7 @@
 
     if-nez v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-direct {p0, v0, v1}, Lcom/google/android/material/appbar/MaterialToolbar;->calculateTitleBoundLimits(Landroid/widget/TextView;Landroid/widget/TextView;)Landroid/util/Pair;
@@ -540,6 +538,7 @@
     invoke-direct {p0, v1, v2}, Lcom/google/android/material/appbar/MaterialToolbar;->layoutTitleCenteredHorizontally(Landroid/view/View;Landroid/util/Pair;)V
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -707,12 +706,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -772,15 +770,21 @@
 
     iget-object v0, p0, Lcom/google/android/material/appbar/MaterialToolbar;->logoAdjustViewBounds:Ljava/lang/Boolean;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v0
 
-    if-eq v0, p1, :cond_1
+    if-eq v0, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p1
@@ -789,7 +793,6 @@
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
-    :cond_1
     return-void
 .end method
 

@@ -32,13 +32,13 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LA/T;->c(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
+    invoke-static {v1, v0}, LIg/v0;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
 
     move-result-object v0
 
     sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_common/zzhb;->zzb:Lcom/google/firebase/encoders/FieldDescriptor;
 
-    const-string/jumbo v0, "result"
+    const-string v0, "result"
 
     invoke-static {v0}, Lcom/google/firebase/encoders/FieldDescriptor;->builder(Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
@@ -46,7 +46,7 @@
 
     const/4 v1, 0x2
 
-    invoke-static {v1, v0}, LA/T;->c(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
+    invoke-static {v1, v0}, LIg/v0;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
 
     move-result-object v0
 

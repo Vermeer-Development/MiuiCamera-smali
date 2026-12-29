@@ -1,466 +1,528 @@
 .class public final LJ/i;
-.super LJ/o;
+.super LJ/b;
 .source "SourceFile"
 
 
 # instance fields
-.field public j:Z
+.field public c:Ljava/util/HashMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/HashMap<",
+            "Ljava/lang/String;",
+            "LJ/h;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public d:Ljava/util/HashMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/HashMap<",
+            "Ljava/lang/String;",
+            "LJ/h;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    iput-object v0, p0, LJ/i;->c:Ljava/util/HashMap;
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    iput-object v0, p0, LJ/i;->d:Ljava/util/HashMap;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a(LH/m;)V
-    .locals 8
-
-    iget-object v0, p0, LJ/o;->a:Landroid/view/View;
-
-    const v1, 0x7f0b04e5
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/TextView;
-
-    sget-object v2, LH/d;->d:Ljava/util/ArrayList;
-
-    sget-object v2, LH/d$c;->a:LH/d;
-
-    iget-object p1, p1, LH/m;->a:Ljava/lang/String;
-
-    const/4 v3, 0x1
-
-    invoke-virtual {v2, v3, v3, p1}, LH/d;->b(IILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_0
-
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, LJ/i;->j:Z
-
-    return-void
-
-    :cond_0
-    iput-boolean v3, p0, LJ/i;->j:Z
-
-    invoke-virtual {p0, v1, p1}, LJ/o;->k(Landroid/widget/TextView;Ljava/lang/String;)V
-
-    invoke-virtual {v1}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v2
-
-    invoke-virtual {v2, p1}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result p1
-
-    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v2, 0x7f07009e
-
-    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    invoke-static {v1, p1, v0}, LJ/o;->j(Landroid/widget/TextView;FF)I
-
-    move-result v2
-
-    const/4 v4, 0x3
-
-    invoke-static {v2, v4}, Ljava/lang/Math;->min(II)I
-
-    move-result v2
-
-    iget v4, p0, LJ/o;->e:I
-
-    iget v5, p0, LJ/o;->f:I
-
-    if-gt v2, v3, :cond_1
-
-    float-to-double v6, p1
-
-    invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
-
-    move-result-wide v6
-
-    double-to-int p1, v6
-
-    goto :goto_0
-
-    :cond_1
-    float-to-int p1, v0
-
-    :goto_0
-    iput p1, p0, LJ/o;->e:I
-
-    invoke-virtual {v1}, Landroid/widget/TextView;->getLineHeight()I
-
-    move-result p1
-
-    mul-int/2addr p1, v2
-
-    iput p1, p0, LJ/o;->f:I
-
-    iget v0, p0, LJ/o;->e:I
-
-    sub-int/2addr v0, v4
-
-    iput v0, p0, LJ/o;->g:I
-
-    sub-int/2addr p1, v5
-
-    iput p1, p0, LJ/o;->h:I
-
-    return-void
-.end method
-
-.method public final c()Z
-    .locals 3
-
-    iget-boolean p0, p0, LJ/i;->j:Z
-
-    const/4 v0, 0x0
-
-    if-nez p0, :cond_1
-
-    invoke-static {}, LN3/d;->c()Z
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    invoke-static {}, LV3/a;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v1, LA/H;
-
-    const/16 v2, 0x18
-
-    invoke-direct {v1, v2}, LA/H;-><init>(I)V
-
-    invoke-virtual {p0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :cond_0
-    return v0
-
-    :cond_1
-    sget-object p0, LH/d;->d:Ljava/util/ArrayList;
-
-    sget-object p0, LH/d$c;->a:LH/d;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object p0, LH/d;->d:Ljava/util/ArrayList;
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    return v0
-
-    :cond_2
-    invoke-static {}, LV3/a;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LA/I;
-
-    const/16 v1, 0x15
-
-    invoke-direct {v0, v1}, LA/I;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final d(FILH/m;Landroid/graphics/Rect;)Landroid/widget/FrameLayout$LayoutParams;
+.method public final a()Ljava/util/ArrayList;
     .locals 0
-
-    new-instance p1, Landroid/widget/FrameLayout$LayoutParams;
-
-    const/4 p3, -0x2
-
-    invoke-direct {p1, p3, p3}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
-
-    invoke-static {}, Ls0/b;->U()Z
-
-    move-result p3
-
-    if-eqz p3, :cond_0
-
-    iget-object p0, p0, LJ/o;->a:Landroid/view/View;
-
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p3
-
-    const p4, 0x7f070fb1
-
-    invoke-virtual {p3, p4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result p3
-
-    iput p3, p1, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p0
-
-    const p3, 0x7f070fb0
-
-    invoke-virtual {p0, p3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result p0
-
-    iput p0, p1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    :cond_0
-    const/16 p0, 0x5a
-
-    if-eq p2, p0, :cond_3
-
-    const/16 p0, 0xb4
-
-    if-eq p2, p0, :cond_2
-
-    const/16 p0, 0x10e
-
-    if-eq p2, p0, :cond_1
-
-    const/16 p0, 0x50
-
-    iput p0, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
-
-    goto :goto_0
-
-    :cond_1
-    const p0, 0x800055
-
-    iput p0, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
-
-    goto :goto_0
-
-    :cond_2
-    const p0, 0x800005
-
-    iput p0, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
-
-    :cond_3
-    :goto_0
-    return-object p1
-.end method
-
-.method public final e(FILH/m;Landroid/graphics/Rect;)V
-    .locals 1
-
-    iget-boolean v0, p0, LJ/i;->j:Z
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-super {p0, p1, p2, p3, p4}, LJ/o;->e(FILH/m;Landroid/graphics/Rect;)V
-
-    return-void
-.end method
-
-.method public final f()I
-    .locals 0
-
-    const p0, 0x7f0b04f0
-
-    return p0
-.end method
-
-.method public final g(LH/m;FIZ)V
-    .locals 6
-
-    if-eqz p4, :cond_0
-
-    iget-object p4, p0, LJ/o;->a:Landroid/view/View;
-
-    :goto_0
-    move-object v1, p4
-
-    goto :goto_1
-
-    :cond_0
-    const/4 p4, 0x0
-
-    goto :goto_0
-
-    :goto_1
-    iget-object p4, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {p4}, Landroid/graphics/Rect;->width()I
-
-    move-result v3
-
-    iget-object p0, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {p0}, Landroid/graphics/Rect;->height()I
-
-    move-result v4
-
-    neg-int v5, p3
-
-    move-object v0, p1
-
-    move v2, p2
-
-    invoke-virtual/range {v0 .. v5}, LH/m;->b(Landroid/view/View;FIII)V
-
-    return-void
-.end method
-
-.method public final getId()I
-    .locals 0
-
-    const p0, 0x7f0b04e3
-
-    return p0
-.end method
-
-.method public final i()Landroid/view/View;
-    .locals 1
-
-    iget-object p0, p0, LJ/o;->a:Landroid/view/View;
-
-    const v0, 0x7f0b04e5
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "LJ/m;",
+            ">;"
+        }
+    .end annotation
+
+    const/4 p0, 0x5
+
+    invoke-static {p0}, LJ/b;->c(I)Ljava/util/ArrayList;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final l(ILandroid/graphics/Rect;Landroid/util/Size;)V
-    .locals 5
+.method public final b()Ljava/util/ArrayList;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "LJ/m;",
+            ">;"
+        }
+    .end annotation
 
-    invoke-static {}, Ls0/b;->U()Z
+    const/4 p0, 0x1
 
-    move-result v0
+    invoke-static {p0}, LJ/b;->c(I)Ljava/util/ArrayList;
 
-    if-eqz v0, :cond_1
+    move-result-object p0
 
-    sget-boolean p1, Ls0/e;->n:Z
+    return-object p0
+.end method
 
-    iget-object v0, p0, LJ/o;->a:Landroid/view/View;
+.method public final d(I)Ljava/util/HashMap;
+    .locals 21
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I)",
+            "Ljava/util/HashMap<",
+            "Ljava/lang/String;",
+            "LJ/h;",
+            ">;"
+        }
+    .end annotation
 
-    const v1, 0x7f070fb0
+    move-object/from16 v0, p0
 
-    const v2, 0x7f070093
+    move/from16 v1, p1
 
-    if-eqz p1, :cond_0
+    const/4 v2, 0x1
 
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
+    if-eq v1, v2, :cond_2
 
-    invoke-static {}, Ls0/b;->i()I
+    const/4 v2, 0x2
 
-    move-result v3
+    if-eq v1, v2, :cond_0
 
-    invoke-static {v2, v0, v3}, LJ/b;->e(ILandroid/view/View;I)I
+    const/4 v0, 0x0
 
-    move-result v2
-
-    iput v2, p1, Landroid/graphics/Rect;->left:I
-
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {p2}, Landroid/graphics/Rect;->height()I
-
-    move-result p2
-
-    invoke-static {v1, v0, p2}, LJ/b;->e(ILandroid/view/View;I)I
-
-    move-result p2
-
-    iput p2, p1, Landroid/graphics/Rect;->bottom:I
-
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
+    iget-object v1, v0, LJ/i;->d:Ljava/util/HashMap;
 
-    const/4 v3, 0x0
+    invoke-virtual {v1}, Ljava/util/HashMap;->isEmpty()Z
 
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    move-result v1
 
-    move-result-object v3
+    if-eqz v1, :cond_1
 
-    iget v3, v3, Landroid/graphics/Rect;->left:I
+    new-instance v1, Ljava/util/HashMap;
 
-    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
 
-    move-result-object v4
+    new-instance v2, LJ/h;
 
-    invoke-virtual {v4, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    const-wide v7, 0x405382933e35c5b5L    # 78.040237
 
-    move-result v2
+    const-wide v9, 0x405382cbd1244a62L    # 78.04369
 
-    add-int/2addr v2, v3
+    const-wide v3, 0x403b2b823c85c24cL    # 27.169956
 
-    iput v2, p1, Landroid/graphics/Rect;->left:I
+    const-wide v5, 0x403b2ced916872b0L    # 27.1755
 
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
+    invoke-direct/range {v2 .. v10}, LJ/h;-><init>(DDDD)V
 
-    invoke-virtual {p2}, Landroid/graphics/Rect;->height()I
+    const-string/jumbo v3, "taj_mahal"
 
-    move-result p2
+    invoke-virtual {v1, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {v1, v0, p2}, LJ/b;->e(ILandroid/view/View;I)I
+    new-instance v4, LJ/h;
 
-    move-result p2
+    const-wide v9, 0x40534f36933a0408L    # 77.237706
 
-    iput p2, p1, Landroid/graphics/Rect;->bottom:I
+    const-wide v11, 0x40534fa133c1ce6cL    # 77.244214
 
-    :goto_0
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
+    const-wide v5, 0x403ca699b6f5caf3L    # 28.650783
 
-    iget p2, p1, Landroid/graphics/Rect;->bottom:I
+    const-wide v7, 0x403ca91b823c85c2L    # 28.660576
 
-    invoke-virtual {p3}, Landroid/util/Size;->getHeight()I
+    invoke-direct/range {v4 .. v12}, LJ/h;-><init>(DDDD)V
 
-    move-result v0
+    const-string/jumbo v2, "red_fort"
 
-    sub-int/2addr p2, v0
+    invoke-virtual {v1, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iput p2, p1, Landroid/graphics/Rect;->top:I
+    new-instance v5, LJ/h;
 
-    iget-object p0, p0, LJ/o;->d:Landroid/graphics/Rect;
+    const-wide v10, 0x4052356494d50ebbL    # 72.834264
 
-    iget p1, p0, Landroid/graphics/Rect;->left:I
+    const-wide v12, 0x4052356fd651b0cdL    # 72.834951
 
-    invoke-virtual {p3}, Landroid/util/Size;->getWidth()I
+    const-wide v6, 0x4032ebf7164c729fL    # 18.921739
 
-    move-result p2
+    const-wide v8, 0x4032ec195cc857f3L    # 18.922262
 
-    add-int/2addr p2, p1
+    invoke-direct/range {v5 .. v13}, LJ/h;-><init>(DDDD)V
 
-    iput p2, p0, Landroid/graphics/Rect;->right:I
+    const-string v2, "gateway_mumbai"
 
-    goto :goto_1
+    invoke-virtual {v1, v2, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v6, LJ/h;
+
+    const-wide v11, 0x40534eadff822bbfL    # 77.22937
+
+    const-wide v13, 0x40534eb4202d9cf1L    # 77.229744
+
+    const-wide v7, 0x403c9cdd1e53a81eL    # 28.612749
+
+    const-wide v9, 0x403c9cf61672324dL    # 28.61313
+
+    invoke-direct/range {v6 .. v14}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "gateway_delhi"
+
+    invoke-virtual {v1, v2, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v7, LJ/h;
+
+    const-wide v12, 0x4052356deb95e5b0L    # 72.834834
+
+    const-wide v14, 0x40523588051c9f73L    # 72.836427
+
+    const-wide v8, 0x4032f07d912556d2L    # 18.939416
+
+    const-wide v10, 0x4032f0c32a8c9b84L    # 18.940478
+
+    invoke-direct/range {v7 .. v15}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "jatrapatti_shiwaji"
+
+    invoke-virtual {v1, v2, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v8, LJ/h;
+
+    const-wide v13, 0x40538123e5b8561dL    # 78.017816
+
+    const-wide v15, 0x40538198244e93e2L    # 78.024911
+
+    const-wide v9, 0x403b2d15df6555c5L    # 27.176115
+
+    const-wide v11, 0x403b2ee1cde5d181L    # 27.183133
+
+    invoke-direct/range {v8 .. v16}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "agra_fort"
+
+    invoke-virtual {v1, v2, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v9, LJ/h;
+
+    const-wide v14, 0x4052f66a11ec918eL    # 75.850224
+
+    const-wide v16, 0x4052f6c4a4095f24L    # 75.855752
+
+    const-wide v10, 0x403afaec5b078d93L    # 26.980169
+
+    const-wide v12, 0x403afcdcebfec13cL    # 26.987746
+
+    invoke-direct/range {v9 .. v17}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "amber_fort"
+
+    invoke-virtual {v1, v2, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v10, LJ/h;
+
+    const-wide v15, 0x4052f4e3193f6c27L    # 75.826361
+
+    const-wide v17, 0x4052f4ef954eb13eL    # 75.827123
+
+    const-wide v11, 0x403aec61a60d4563L    # 26.923365
+
+    const-wide v13, 0x403aecb4bf8fcd68L    # 26.924633
+
+    invoke-direct/range {v10 .. v18}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "hawa_mahal"
+
+    invoke-virtual {v1, v2, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object v1, v0, LJ/i;->d:Ljava/util/HashMap;
 
     :cond_1
-    invoke-super {p0, p1, p2, p3}, LJ/o;->l(ILandroid/graphics/Rect;Landroid/util/Size;)V
+    iget-object v0, v0, LJ/i;->d:Ljava/util/HashMap;
 
-    :goto_1
-    return-void
+    return-object v0
+
+    :cond_2
+    iget-object v1, v0, LJ/i;->c:Ljava/util/HashMap;
+
+    invoke-virtual {v1}, Ljava/util/HashMap;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    new-instance v1, Ljava/util/HashMap;
+
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+
+    new-instance v2, LJ/h;
+
+    const-wide v7, 0x405d0088a8b08dd2L    # 116.008341
+
+    const-wide v9, 0x405d016262cba733L    # 116.02163
+
+    const-wide v3, 0x40442d2d666a9824L    # 40.352948
+
+    const-wide v5, 0x40442e44a6223e18L    # 40.36147
+
+    invoke-direct/range {v2 .. v10}, LJ/h;-><init>(DDDD)V
+
+    const-string v3, "great_wall"
+
+    invoke-virtual {v1, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v4, LJ/h;
+
+    const-wide v9, 0x405d18a86d71f362L    # 116.38528
+
+    const-wide v11, 0x405d195cd4ed2cbfL    # 116.396291
+
+    const-wide v5, 0x4043f4b5b2d4d402L    # 39.911795
+
+    const-wide v7, 0x4043f5fd71b04684L    # 39.921797
+
+    invoke-direct/range {v4 .. v12}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "the_palace_museum"
+
+    invoke-virtual {v1, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v5, LJ/h;
+
+    const-wide v10, 0x405d1986d71f3626L    # 116.398855
+
+    const-wide v12, 0x405d1a7564302b41L    # 116.413415
+
+    const-wide v6, 0x4043efde05037500L    # 39.873963
+
+    const-wide v8, 0x4043f176bc1effa0L    # 39.886436
+
+    invoke-direct/range {v5 .. v13}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "temple_of_heaven"
+
+    invoke-virtual {v1, v2, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v6, LJ/h;
+
+    const-wide v11, 0x405d10b57c4e2f38L    # 116.261077
+
+    const-wide v13, 0x405d11aa582dbe7fL    # 116.276022
+
+    const-wide v7, 0x4043fd765fd8adacL    # 39.980175
+
+    const-wide v9, 0x4044001dc0db2703L    # 40.000908
+
+    invoke-direct/range {v6 .. v14}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "the_summer_palace"
+
+    invoke-virtual {v1, v2, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v7, LJ/h;
+
+    const-wide v12, 0x405e08717df19d67L    # 120.131927
+
+    const-wide v14, 0x405e09c970f7b9e0L    # 120.15292
+
+    const-wide v8, 0x403e3b40d4dc65c7L    # 30.231458
+
+    const-wide v10, 0x403e4285015c2092L    # 30.259842
+
+    invoke-direct/range {v7 .. v15}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "west_lake"
+
+    invoke-virtual {v1, v2, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v8, LJ/h;
+
+    const-wide v13, 0x405e25d7fd82773eL    # 120.591308
+
+    const-wide v15, 0x405e28b990afe60cL    # 120.636326
+
+    const-wide v9, 0x403f4c33b5393251L    # 31.297664
+
+    const-wide v11, 0x403f532d905c0336L    # 31.324914
+
+    invoke-direct/range {v8 .. v16}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "suzhou_gardens"
+
+    invoke-virtual {v1, v2, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v9, LJ/h;
+
+    const-wide v14, 0x405d85a6b50b0f28L    # 118.0883
+
+    const-wide v16, 0x405d8e101f31f46fL    # 118.219734
+
+    const-wide v10, 0x403e155821294574L    # 30.083376
+
+    const-wide v12, 0x403e325cb35f3d7dL    # 30.196727
+
+    invoke-direct/range {v9 .. v17}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "mount_huang"
+
+    invoke-virtual {v1, v2, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v10, LJ/h;
+
+    const-wide v15, 0x405b51a5e353f7cfL    # 109.27575
+
+    const-wide v17, 0x405b5230941c8217L    # 109.284215
+
+    const-wide v11, 0x404130d9ad85dfa8L    # 34.381643
+
+    const-wide v13, 0x4041319e6256366dL    # 34.387646
+
+    invoke-direct/range {v10 .. v18}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "the_terracotta_army"
+
+    invoke-virtual {v1, v2, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v11, LJ/h;
+
+    const-wide v16, 0x405b91de093532e8L    # 110.279177
+
+    const-wide v18, 0x405bab09c3ce208aL    # 110.672471
+
+    const-wide v12, 0x403d01df00abf76aL    # 29.007309
+
+    const-wide v14, 0x403d6e1511dffc54L    # 29.430009
+
+    invoke-direct/range {v11 .. v19}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "zhang_jia_jie"
+
+    invoke-virtual {v1, v2, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v12, LJ/h;
+
+    const-wide v17, 0x405aa4bb98c7e282L    # 106.57395
+
+    const-wide v19, 0x405aa524894c447cL    # 106.580355
+
+    const-wide v13, 0x403d8fa6266fd652L    # 29.561129
+
+    const-wide v15, 0x403d9030f49491f3L    # 29.563247
+
+    invoke-direct/range {v12 .. v20}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "hang_ya_cave"
+
+    invoke-virtual {v1, v2, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v3, LJ/h;
+
+    const-wide v8, 0x405b3e0b5aa71583L    # 108.969443
+
+    const-wide v10, 0x405b3ead46f587d7L    # 108.979326
+
+    const-wide v4, 0x40411ac753e707e1L    # 34.209208
+
+    const-wide v6, 0x40411bba2be0589bL    # 34.216619
+
+    invoke-direct/range {v3 .. v11}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "tang_paradise"
+
+    invoke-virtual {v1, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v4, LJ/h;
+
+    const-wide v9, 0x405d83b3e1437c57L    # 118.057854
+
+    const-wide v11, 0x405d84face67d780L    # 118.077808
+
+    const-wide v5, 0x40386fccaf709b74L    # 24.436717
+
+    const-wide v7, 0x403873fe2a3cea6cL    # 24.453097
+
+    invoke-direct/range {v4 .. v12}, LJ/h;-><init>(DDDD)V
+
+    const-string v2, "gu_lang_island"
+
+    invoke-virtual {v1, v2, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v5, LJ/h;
+
+    const-wide v10, 0x4056c768e820e62aL    # 91.115778
+
+    const-wide v12, 0x4056c7c532a497faL    # 91.121411
+
+    const-wide v6, 0x403da70d413122b8L    # 29.652546
+
+    const-wide v8, 0x403da86dd69d3027L    # 29.657926
+
+    invoke-direct/range {v5 .. v13}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "the_potala_palace"
+
+    invoke-virtual {v1, v2, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v6, LJ/h;
+
+    const-wide v11, 0x405e5f347e8ccdd9L    # 121.487579
+
+    const-wide v13, 0x405e5f9fa97e132bL    # 121.49412
+
+    const-wide v7, 0x403f3b3de1e2de87L    # 31.231413
+
+    const-wide v9, 0x403f3e6efc371da3L    # 31.243881
+
+    invoke-direct/range {v6 .. v14}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "the_bund"
+
+    invoke-virtual {v1, v2, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v7, LJ/h;
+
+    const-wide v12, 0x405c88e8576cce5fL    # 114.139181
+
+    const-wide v14, 0x405c8cdf00abf76aL    # 114.201111
+
+    const-wide v8, 0x4036484ed6fda837L    # 22.282453
+
+    const-wide v10, 0x40364d6c0d6f544cL    # 22.30243
+
+    invoke-direct/range {v7 .. v15}, LJ/h;-><init>(DDDD)V
+
+    const-string/jumbo v2, "victoria_harbor"
+
+    invoke-virtual {v1, v2, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object v1, v0, LJ/i;->c:Ljava/util/HashMap;
+
+    :cond_3
+    iget-object v0, v0, LJ/i;->c:Ljava/util/HashMap;
+
+    return-object v0
 .end method

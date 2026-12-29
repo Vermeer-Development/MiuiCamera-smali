@@ -130,7 +130,9 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/Timeline$RemotableTimeline;->shuffledWindowIndices:[I
 
-    aget v0, p0, v0
+    aget p0, p0, v0
+
+    return p0
 
     :cond_1
     return v0
@@ -172,7 +174,7 @@
 
     aget p0, p1, p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/Timeline$RemotableTimeline;->getWindowCount()I
@@ -181,7 +183,6 @@
 
     add-int/lit8 p0, p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -209,12 +210,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 
     :cond_2
@@ -230,13 +230,12 @@
 
     aget p0, p2, p0
 
-    goto :goto_1
+    return p0
 
     :cond_3
-    add-int/lit8 p0, p1, 0x1
+    add-int/2addr p1, v0
 
-    :goto_1
-    return p0
+    return p1
 .end method
 
 .method public getPeriod(ILcom/google/android/exoplayer2/Timeline$Period;Z)Lcom/google/android/exoplayer2/Timeline$Period;
@@ -270,7 +269,7 @@
 
     invoke-virtual/range {v0 .. v9}, Lcom/google/android/exoplayer2/Timeline$Period;->set(Ljava/lang/Object;Ljava/lang/Object;IJJLcom/google/android/exoplayer2/source/ads/AdPlaybackState;Z)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    return-object p2
+    return-object v0
 .end method
 
 .method public getPeriodCount()I
@@ -309,12 +308,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 
     :cond_2
@@ -330,13 +328,12 @@
 
     aget p0, p2, p0
 
-    goto :goto_1
+    return p0
 
     :cond_3
-    add-int/lit8 p0, p1, -0x1
+    sub-int/2addr p1, v0
 
-    :goto_1
-    return p0
+    return p1
 .end method
 
 .method public getUidOfPeriod(I)Ljava/lang/Object;
@@ -350,91 +347,85 @@
 .end method
 
 .method public getWindow(ILcom/google/android/exoplayer2/Timeline$Window;J)Lcom/google/android/exoplayer2/Timeline$Window;
-    .locals 22
+    .locals 24
 
-    move-object/from16 v15, p2
+    move-object/from16 v0, p0
 
-    move-object/from16 v0, p2
+    iget-object v0, v0, Lcom/google/android/exoplayer2/Timeline$RemotableTimeline;->windows:Lcom/google/common/collect/ImmutableList;
 
-    move-object/from16 v1, p0
+    move/from16 v1, p1
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/Timeline$RemotableTimeline;->windows:Lcom/google/common/collect/ImmutableList;
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move/from16 v2, p1
+    move-result-object v0
 
-    invoke-interface {v1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    check-cast v0, Lcom/google/android/exoplayer2/Timeline$Window;
 
-    move-result-object v1
+    iget-object v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->uid:Ljava/lang/Object;
 
-    move-object v13, v1
+    iget-object v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
-    check-cast v13, Lcom/google/android/exoplayer2/Timeline$Window;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/Timeline$Window;->manifest:Ljava/lang/Object;
 
-    iget-object v1, v13, Lcom/google/android/exoplayer2/Timeline$Window;->uid:Ljava/lang/Object;
+    iget-wide v4, v0, Lcom/google/android/exoplayer2/Timeline$Window;->presentationStartTimeMs:J
 
-    iget-object v2, v13, Lcom/google/android/exoplayer2/Timeline$Window;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
+    iget-wide v6, v0, Lcom/google/android/exoplayer2/Timeline$Window;->windowStartTimeMs:J
 
-    iget-object v3, v13, Lcom/google/android/exoplayer2/Timeline$Window;->manifest:Ljava/lang/Object;
+    iget-wide v8, v0, Lcom/google/android/exoplayer2/Timeline$Window;->elapsedRealtimeEpochOffsetMs:J
 
-    iget-wide v4, v13, Lcom/google/android/exoplayer2/Timeline$Window;->presentationStartTimeMs:J
+    iget-boolean v10, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isSeekable:Z
 
-    iget-wide v6, v13, Lcom/google/android/exoplayer2/Timeline$Window;->windowStartTimeMs:J
+    iget-boolean v11, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isDynamic:Z
 
-    iget-wide v8, v13, Lcom/google/android/exoplayer2/Timeline$Window;->elapsedRealtimeEpochOffsetMs:J
+    iget-object v12, v0, Lcom/google/android/exoplayer2/Timeline$Window;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
-    iget-boolean v10, v13, Lcom/google/android/exoplayer2/Timeline$Window;->isSeekable:Z
+    iget-wide v13, v0, Lcom/google/android/exoplayer2/Timeline$Window;->defaultPositionUs:J
 
-    iget-boolean v11, v13, Lcom/google/android/exoplayer2/Timeline$Window;->isDynamic:Z
+    move-object v15, v1
 
-    iget-object v12, v13, Lcom/google/android/exoplayer2/Timeline$Window;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
-
-    iget-wide v14, v13, Lcom/google/android/exoplayer2/Timeline$Window;->defaultPositionUs:J
-
-    move-object/from16 p3, v0
-
-    move-object v0, v13
-
-    move-wide v13, v14
-
-    move-object/from16 p0, v1
-
-    move-object/from16 p1, v2
+    move-object/from16 v16, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->durationUs:J
 
-    move-wide v15, v1
+    move-wide/from16 v17, v1
 
     iget v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
 
-    move/from16 v17, v1
+    iget v2, v0, Lcom/google/android/exoplayer2/Timeline$Window;->lastPeriodIndex:I
 
-    iget v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->lastPeriodIndex:I
+    move/from16 v19, v1
 
-    move/from16 v18, v1
+    move/from16 v20, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->positionInFirstPeriodUs:J
 
-    move-wide/from16 v19, v1
-
-    move-object/from16 v1, p0
-
-    move-object/from16 v2, p1
-
     move-object/from16 v21, v0
 
-    move-object/from16 v0, p3
+    move-object/from16 v0, p2
+
+    move-wide/from16 v22, v1
+
+    move-object v1, v15
+
+    move-object/from16 v2, v16
+
+    move-wide/from16 v15, v17
+
+    move/from16 v17, v19
+
+    move/from16 v18, v20
+
+    move-wide/from16 v19, v22
 
     invoke-virtual/range {v0 .. v20}, Lcom/google/android/exoplayer2/Timeline$Window;->set(Ljava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Ljava/lang/Object;JJJZZLcom/google/android/exoplayer2/MediaItem$LiveConfiguration;JJIIJ)Lcom/google/android/exoplayer2/Timeline$Window;
 
     move-object/from16 v1, v21
 
-    iget-boolean v0, v1, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
+    iget-boolean v1, v1, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
 
-    move-object/from16 v1, p2
+    iput-boolean v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
 
-    iput-boolean v0, v1, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
-
-    return-object v1
+    return-object v0
 .end method
 
 .method public getWindowCount()I

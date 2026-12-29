@@ -30,7 +30,7 @@
         "()V",
         "Landroidx/lifecycle/ViewModel;",
         "viewModel",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRequery",
         "(Landroidx/lifecycle/ViewModel;)V",
         "lifecycle-viewmodel_release"

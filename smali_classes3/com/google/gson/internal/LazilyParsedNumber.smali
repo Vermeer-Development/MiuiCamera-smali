@@ -99,7 +99,7 @@
     goto :goto_0
 
     :cond_1
-    move v0, v2
+    return v2
 
     :cond_2
     :goto_0

@@ -3,42 +3,60 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/animation/Interpolator;
+.implements Landroid/view/View$OnTouchListener;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+    .locals 0
+
+    iput p2, p0, LZ1/d;->a:I
+
+    iput-object p1, p0, LZ1/d;->b:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 2
+.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
+    .locals 1
 
-    const/high16 p0, 0x3f800000    # 1.0f
+    iget v0, p0, LZ1/d;->a:I
 
-    cmpl-float v0, p1, p0
+    iget-object p0, p0, LZ1/d;->b:Ljava/lang/Object;
 
-    if-nez v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    check-cast p0, Lcom/google/android/material/search/SearchView;
 
-    :cond_0
-    const/high16 p0, -0x3ee00000    # -10.0f
+    invoke-static {p0, p1, p2}, Lcom/google/android/material/search/SearchView;->c(Lcom/google/android/material/search/SearchView;Landroid/view/View;Landroid/view/MotionEvent;)Z
 
-    mul-float/2addr p1, p0
+    move-result p0
 
-    float-to-double p0, p1
-
-    const-wide/high16 v0, 0x4000000000000000L    # 2.0
-
-    invoke-static {v0, v1, p0, p1}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide p0
-
-    neg-double p0, p0
-
-    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
-
-    add-double/2addr p0, v0
-
-    double-to-float p0, p0
-
-    :goto_0
     return p0
+
+    :pswitch_0
+    check-cast p0, Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;
+
+    invoke-static {p0, p1, p2}, Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;->V9(Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;Landroid/view/View;Landroid/view/MotionEvent;)Z
+
+    move-result p0
+
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -252,7 +252,7 @@
     goto/16 :goto_2
 
     :pswitch_5
-    const-string/jumbo v11, "s"
+    const-string v11, "s"
 
     invoke-virtual {v9, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -668,6 +668,8 @@
     move-result-object p0
 
     throw p0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x61

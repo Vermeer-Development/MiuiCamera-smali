@@ -119,7 +119,7 @@
     const-string v0, "."
 
     :goto_2
-    invoke-static {v2, v0, p0}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v2, v0, p0}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 

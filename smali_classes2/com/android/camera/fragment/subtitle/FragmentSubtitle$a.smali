@@ -49,9 +49,9 @@
     goto :goto_0
 
     :pswitch_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->Ge()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->Ke()V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
@@ -66,7 +66,7 @@
 
     move-result-object p0
 
-    sget v0, Lza/d;->hint_subtitle_prompt:I
+    sget v0, LBa/d;->hint_subtitle_prompt:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -74,7 +74,9 @@
 
     invoke-virtual {p1, p0}, Lcom/android/camera/fragment/subtitle/FragmentSubtitle$b;->a(Ljava/lang/String;)V
 
-    goto :goto_0
+    :cond_0
+    :goto_0
+    return-void
 
     :pswitch_2
     iget-object p1, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->b:Landroid/widget/TextView;
@@ -91,8 +93,6 @@
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :cond_0
-    :goto_0
     return-void
 
     nop

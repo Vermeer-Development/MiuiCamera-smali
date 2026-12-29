@@ -48,11 +48,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/text/CueGroup;->EMPTY:Lcom/google/android/exoplayer2/text/CueGroup;
 
-    new-instance v0, LJ/b;
+    new-instance v0, LC/S1;
 
-    const/16 v1, 0x10
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LJ/b;-><init>(I)V
+    invoke-direct {v0, v1}, LC/S1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/text/CueGroup;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 

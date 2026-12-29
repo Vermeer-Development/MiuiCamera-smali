@@ -66,9 +66,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object v0, p0, Lcom/google/common/collect/ConsumingQueueIterator;->queue:Ljava/util/Queue;
 
     invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z

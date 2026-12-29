@@ -15,7 +15,7 @@
         "()V",
         "Lcom/faceunity/core/avatar/control/AvatarController;",
         "mFUAvatarController$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFUAvatarController$lib_core_release",
         "()Lcom/faceunity/core/avatar/control/AvatarController;",
         "mFUAvatarController",
@@ -49,7 +49,7 @@
 
 .field private mAvatarId:J
 
-.field private final mFUAvatarController$delegate:Lkf/f;
+.field private final mFUAvatarController$delegate:Lnf/e;
 
 
 # direct methods
@@ -60,11 +60,11 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute$mFUAvatarController$2;->INSTANCE:Lcom/faceunity/core/avatar/base/BaseAvatarAttribute$mFUAvatarController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->mFUAvatarController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->mFUAvatarController$delegate:Lnf/e;
 
     const-wide/16 v0, -0x1
 
@@ -94,9 +94,9 @@
 .method public final getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->mFUAvatarController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->mFUAvatarController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 

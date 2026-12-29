@@ -22,11 +22,7 @@
 .end method
 
 .method public static checkElementNotNull(Ljava/lang/Object;I)Ljava/lang/Object;
-    .locals 2
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
+    .locals 1
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -37,11 +33,9 @@
     :cond_0
     new-instance p0, Ljava/lang/NullPointerException;
 
-    const/16 v0, 0x14
+    const-string v0, "at index "
 
-    const-string v1, "at index "
-
-    invoke-static {v0, p1, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

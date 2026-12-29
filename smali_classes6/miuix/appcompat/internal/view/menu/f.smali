@@ -27,7 +27,7 @@
 
 .field public j:C
 
-.field public k:LRh/a;
+.field public k:LVh/a;
 
 .field public l:Z
 
@@ -105,11 +105,11 @@
     iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/f;->v:Landroid/view/View;
 
     :cond_0
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/f;->k:LRh/a;
+    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/f;->k:LVh/a;
 
     if-eqz v0, :cond_2
 
-    iget-object v0, v0, LRh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
+    iget-object v0, v0, LVh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
 
     if-eqz v0, :cond_1
 
@@ -122,9 +122,9 @@
     :cond_1
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/f;->k:LRh/a;
+    iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/f;->k:LVh/a;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/f;->v:Landroid/view/View;
@@ -138,7 +138,6 @@
     invoke-virtual {p0}, Landroid/view/ViewOverlay;->clear()V
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -177,12 +176,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -220,12 +218,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -389,13 +386,12 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/f;->e:Ljava/lang/CharSequence;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/f;->e:Ljava/lang/CharSequence;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public final hasSubMenu()Z
@@ -407,12 +403,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -435,13 +430,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public final isChecked()Z
@@ -457,12 +451,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -477,12 +470,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -497,12 +489,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -1,259 +1,153 @@
 .class public final LR4/b;
-.super Ljava/lang/Object;
+.super LWb/a;
 .source "SourceFile"
-
-# interfaces
-.implements LUb/e;
-
-
-# instance fields
-.field public final synthetic a:I
-
-
-# direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    iput p1, p0, LR4/b;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
 
 
 # virtual methods
 .method public final a()Ljava/lang/String;
     .locals 0
 
-    iget p0, p0, LR4/b;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    const-string p0, "key_beauty_click"
+    const-string p0, "key_zoom"
 
     return-object p0
-
-    :pswitch_0
-    const-string p0, "key_location"
-
-    return-object p0
-
-    :pswitch_1
-    const-string p0, "M_cinemaster_"
-
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method
 
-.method public final b(Ljava/lang/Object;LUb/f;)V
-    .locals 4
-
-    iget p0, p0, LR4/b;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    check-cast p1, Lx4/a;
+.method public final d(LWb/f;)V
+    .locals 3
 
     const-string p0, "params"
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "attr_trigger_mode"
-
-    iget-object v0, p1, Lx4/a;->c:Ljava/lang/String;
-
-    invoke-virtual {p2, v0, p0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string p0, "attr_feature_name"
-
-    iget-object v0, p1, Lx4/a;->a:Ljava/lang/String;
-
-    invoke-virtual {p2, v0, p0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object p0, p1, Lx4/a;->b:Ljava/lang/String;
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    const-string p1, "attr_value"
+    iget v0, p0, Lg0/s;->s:I
 
-    invoke-virtual {p2, p0, p1}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Lg0/s;->B(I)I
+
+    move-result p0
+
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->K(I)F
+
+    move-result p0
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    cmpg-float v1, p0, v0
+
+    const/4 v2, 0x1
+
+    if-ltz v1, :cond_2
+
+    const/high16 v1, 0x41700000    # 15.0f
+
+    cmpl-float v1, p0, v1
+
+    if-lez v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    return-void
+    sub-float v0, p0, v0
 
-    :pswitch_0
-    check-cast p1, Lcc/a;
+    const/high16 v1, 0x40000000    # 2.0f
 
-    const-string p0, "params"
+    div-float/2addr v0, v1
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    float-to-int v0, v0
 
-    iget-boolean p0, p1, Lcc/a;->a:Z
+    const/4 v1, 0x6
 
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    if-le v0, v1, :cond_1
 
-    move-result-object p0
-
-    const-string v0, "attr_result"
-
-    invoke-virtual {p2, p0, v0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-wide/16 v0, 0x0
-
-    iget-wide v2, p1, Lcc/a;->b:J
-
-    cmp-long p0, v2, v0
-
-    if-eqz p0, :cond_1
-
-    new-instance p0, Ljava/text/SimpleDateFormat;
-
-    const-string/jumbo v0, "yyyy-MM-dd HH:mm"
-
-    sget-object v1, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    invoke-direct {p0, v0, v1}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
-
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v0
-
-    invoke-virtual {p0, v0}, Ljava/text/Format;->format(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v0, "attr_start_time"
-
-    invoke-virtual {p2, p0, v0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    move v0, v1
 
     :cond_1
-    iget-wide v0, p1, Lcc/a;->c:J
+    add-int/2addr v0, v2
 
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    goto :goto_1
 
-    move-result-object p0
+    :cond_2
+    :goto_0
+    const/4 v0, 0x0
 
-    const-string v0, "attr_cost_time"
+    :goto_1
+    packed-switch v0, :pswitch_data_0
 
-    invoke-virtual {p2, p0, v0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v0, 0x0
 
-    iget-boolean p0, p1, Lcc/a;->d:Z
+    goto :goto_2
 
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    :pswitch_0
+    const-string v0, "attr_video_zoom_13x_to_15x"
 
-    move-result-object p0
-
-    const-string p1, "attr_hit_cache"
-
-    invoke-virtual {p2, p0, p1}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    return-void
+    goto :goto_2
 
     :pswitch_1
-    check-cast p1, LTb/a;
+    const-string v0, "attr_video_zoom_11x_to_13x"
 
-    const-string p0, "params"
+    goto :goto_2
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    :pswitch_2
+    const-string v0, "attr_video_zoom_9x_to_11x"
 
-    iget p0, p1, LTb/a;->c:I
+    goto :goto_2
 
-    invoke-static {p0}, Lcom/android/camera/data/data/j;->L0(I)Z
+    :pswitch_3
+    const-string v0, "attr_video_zoom_7x_to_9x"
 
-    move-result p0
+    goto :goto_2
 
-    invoke-static {p0}, LK3/a;->g(Z)Ljava/lang/String;
+    :pswitch_4
+    const-string v0, "attr_video_zoom_5x_to_7x"
 
-    move-result-object p0
+    goto :goto_2
 
-    const-string v0, "attr_audio_map_video"
+    :pswitch_5
+    const-string v0, "attr_video_zoom_3x_to_5x"
 
-    invoke-virtual {p2, p0, v0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    goto :goto_2
 
-    invoke-static {}, Lcom/android/camera/data/data/s;->j()Z
+    :pswitch_6
+    const-string v0, "attr_video_zoom_1x_to_3x"
 
-    move-result p0
+    goto :goto_2
 
-    invoke-static {p0}, LK3/a;->g(Z)Ljava/lang/String;
+    :pswitch_7
+    const-string v0, "attr_video_zoom_min_to_1x"
 
-    move-result-object p0
+    :goto_2
+    if-eqz v0, :cond_3
 
-    const-string v0, "attr_pro_mode_karaoke_video"
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    invoke-virtual {p2, p0, v0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result-object v1
 
-    iget-wide p0, p1, LTb/a;->k:J
+    invoke-virtual {p1, v1, v0}, LWb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0, p1}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string p1, "attr_video_time"
-
-    invoke-virtual {p2, p0, p1}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string p0, "attr_device_role"
-
-    const-string p1, "camera"
-
-    invoke-virtual {p2, p1, p0}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
-
-    move-result p0
-
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
+    invoke-static {p0}, Lkc/g;->n(F)Ljava/lang/String;
 
     move-result-object p0
 
-    const-string p1, "attr_disp"
+    const-string v0, "attr_video_zoom_value"
 
-    invoke-virtual {p2, p0, p1}, LUb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1, p0, v0}, LWb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
 
+    :cond_3
     return-void
 
     nop
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c()Ljava/lang/Class;
-    .locals 0
-
-    iget p0, p0, LR4/b;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    const-class p0, Lx4/a;
-
-    return-object p0
-
-    :pswitch_0
-    const-class p0, Lcc/a;
-
-    return-object p0
-
-    :pswitch_1
-    const-class p0, LTb/a;
-
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

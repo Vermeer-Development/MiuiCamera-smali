@@ -15,14 +15,14 @@
 
 
 # virtual methods
-.method public abstract E2()V
+.method public abstract D2()V
 .end method
 
-.method public abstract T(F)V
+.method public abstract S()V
 .end method
 
-.method public abstract W()V
+.method public abstract U(F)V
 .end method
 
-.method public abstract q8()V
+.method public abstract e9()V
 .end method

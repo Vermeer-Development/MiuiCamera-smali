@@ -41,7 +41,7 @@
         "tableNames",
         "<init>",
         "(Landroidx/room/RoomDatabase;Landroidx/room/InvalidationLiveDataContainer;ZLjava/util/concurrent/Callable;[Ljava/lang/String;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActive",
         "()V",
         "onInactive",
@@ -191,19 +191,19 @@
 
     iput-object p1, p0, Landroidx/room/RoomTrackingLiveData;->registeredObserver:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    new-instance p1, LA/B2;
+    new-instance p1, LC/e0;
 
-    const/16 p2, 0xc
+    const/16 p2, 0xf
 
-    invoke-direct {p1, p0, p2}, LA/B2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/room/RoomTrackingLiveData;->refreshRunnable:Ljava/lang/Runnable;
 
-    new-instance p1, LA/C2;
+    new-instance p1, LC/r1;
 
-    const/16 p2, 0x10
+    const/16 p2, 0xb
 
-    invoke-direct {p1, p0, p2}, LA/C2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/room/RoomTrackingLiveData;->invalidationRunnable:Ljava/lang/Runnable;
 
@@ -465,7 +465,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Landroidx/room/RoomTrackingLiveData;->database:Landroidx/room/RoomDatabase;
@@ -474,7 +474,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

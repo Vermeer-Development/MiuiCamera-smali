@@ -451,30 +451,24 @@
     .catch Lorg/apache/poi/hpsf/HPSFRuntimeException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    goto :goto_0
 
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance v0, Lorg/apache/poi/hpsf/HPSFRuntimeException;
 
     invoke-direct {v0, p0}, Lorg/apache/poi/hpsf/HPSFRuntimeException;-><init>(Ljava/lang/Throwable;)V
 
     throw v0
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     throw p0
 
     :cond_0
-    :goto_2
+    :goto_0
     iget p0, p0, Lorg/apache/poi/hpsf/Section;->size:I
 
     return p0
@@ -554,7 +548,7 @@
         }
     .end annotation
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     iput-object p1, p0, Lorg/apache/poi/hpsf/Section;->dictionary:Ljava/util/Map;
 
@@ -572,7 +566,7 @@
 
     check-cast p1, Ljava/lang/Integer;
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_0
 
     const/16 p1, 0x4b0
 
@@ -586,15 +580,14 @@
 
     invoke-virtual {p0, v0, v1, v2, p1}, Lorg/apache/poi/hpsf/MutableSection;->setProperty(IJLjava/lang/Object;)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     const-wide/16 v0, 0x0
 
     invoke-virtual {p0, v0, v1}, Lorg/apache/poi/hpsf/MutableSection;->removeProperty(J)V
 
-    :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -751,7 +744,7 @@
 
     invoke-virtual {p0, p1, p2}, Lorg/apache/poi/hpsf/MutableSection;->setProperty(ILjava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     .line 21
     :cond_0
@@ -768,7 +761,7 @@
 
     invoke-virtual {p0, p1, v0, v1}, Lorg/apache/poi/hpsf/MutableSection;->setProperty(IJ)V
 
-    goto :goto_0
+    return-void
 
     .line 23
     :cond_1
@@ -785,7 +778,7 @@
 
     invoke-virtual {p0, p1, p2}, Lorg/apache/poi/hpsf/MutableSection;->setProperty(II)V
 
-    goto :goto_0
+    return-void
 
     .line 25
     :cond_2
@@ -802,7 +795,7 @@
 
     invoke-virtual {p0, p1, p2}, Lorg/apache/poi/hpsf/MutableSection;->setProperty(II)V
 
-    goto :goto_0
+    return-void
 
     .line 27
     :cond_3
@@ -819,7 +812,7 @@
 
     invoke-virtual {p0, p1, p2}, Lorg/apache/poi/hpsf/MutableSection;->setProperty(IZ)V
 
-    goto :goto_0
+    return-void
 
     .line 29
     :cond_4
@@ -832,7 +825,6 @@
     .line 30
     invoke-virtual {p0, p1, v0, v1, p2}, Lorg/apache/poi/hpsf/MutableSection;->setProperty(IJLjava/lang/Object;)V
 
-    :goto_0
     return-void
 
     .line 31

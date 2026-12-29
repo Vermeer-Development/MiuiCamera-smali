@@ -13,7 +13,7 @@
 .end method
 
 .method public static zzg(Ljava/lang/Iterable;IIF)Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/Iterable;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -89,7 +89,7 @@
 
     int-to-float v0, v0
 
-    new-instance v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxg;
+    new-instance v3, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxg;
 
     div-float v4, p0, p1
 
@@ -105,11 +105,9 @@
 
     const/4 v8, 0x0
 
-    move-object v3, v9
-
     invoke-direct/range {v3 .. v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxg;-><init>(FFFFF)V
 
-    return-object v9
+    return-object v3
 .end method
 
 

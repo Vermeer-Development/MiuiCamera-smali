@@ -19,15 +19,9 @@
             ">;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field private static final inheritableThreadLocals:Ljava/lang/reflect/Field;
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-.end field
 
 .field private static final logger:Ljava/util/logging/Logger;
 
@@ -164,9 +158,9 @@
     return v1
 
     :cond_1
-    const/4 v2, 0x0
-
     :try_start_0
+    new-array v2, v1, [Ljava/lang/Object;
+
     invoke-virtual {v0, p1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -209,9 +203,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-
     :try_start_0
     const-class v0, Ljava/lang/Thread;
 
@@ -245,8 +236,6 @@
 
 .method private getFinalizeReferentMethod()Ljava/lang/reflect/Method;
     .locals 2
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 
     iget-object p0, p0, Lcom/google/common/base/internal/Finalizer;->finalizableReferenceClassReference:Ljava/lang/ref/WeakReference;
 
@@ -256,17 +245,21 @@
 
     check-cast p0, Ljava/lang/Class;
 
-    const/4 v0, 0x0
-
     if-nez p0, :cond_0
 
-    return-object v0
+    const/4 p0, 0x0
+
+    return-object p0
 
     :cond_0
     :try_start_0
-    const-string v1, "finalizeReferent"
+    const-string v0, "finalizeReferent"
 
-    invoke-virtual {p0, v1, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
     :try_end_0
@@ -286,8 +279,6 @@
 
 .method private static getInheritableThreadLocalsField()Ljava/lang/reflect/Field;
     .locals 3
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 
     :try_start_0
     const-class v0, Ljava/lang/Thread;

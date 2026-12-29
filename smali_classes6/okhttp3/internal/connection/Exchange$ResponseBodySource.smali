@@ -31,7 +31,7 @@
         "byteCount",
         "read",
         "(Lokio/Buffer;J)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Ljava/io/IOException;",
@@ -83,7 +83,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -230,7 +230,7 @@
 
     const-string v0, "expected "
 
-    const-string/jumbo v1, "sink"
+    const-string v1, "sink"
 
     invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

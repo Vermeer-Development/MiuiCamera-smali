@@ -36,10 +36,6 @@
 
 # virtual methods
 .method public abstract casListeners(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Listener;Lcom/google/common/util/concurrent/AbstractFuture$Listener;)Z
-    .param p2    # Lcom/google/common/util/concurrent/AbstractFuture$Listener;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -53,10 +49,6 @@
 .end method
 
 .method public abstract casValue(Lcom/google/common/util/concurrent/AbstractFuture;Ljava/lang/Object;Ljava/lang/Object;)Z
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -70,14 +62,6 @@
 .end method
 
 .method public abstract casWaiters(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)Z
-    .param p2    # Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p3    # Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -90,11 +74,33 @@
     .end annotation
 .end method
 
+.method public abstract gasListeners(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Listener;)Lcom/google/common/util/concurrent/AbstractFuture$Listener;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/common/util/concurrent/AbstractFuture<",
+            "*>;",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Listener;",
+            ")",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Listener;"
+        }
+    .end annotation
+.end method
+
+.method public abstract gasWaiters(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/common/util/concurrent/AbstractFuture<",
+            "*>;",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Waiter;",
+            ")",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Waiter;"
+        }
+    .end annotation
+.end method
+
 .method public abstract putNext(Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)V
-    .param p2    # Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public abstract putThread(Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Ljava/lang/Thread;)V

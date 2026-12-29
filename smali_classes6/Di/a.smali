@@ -2,80 +2,38 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/View$OnFocusChangeListener;
 
+# static fields
+.field public static final am_pms:I = 0x7f030007
 
-# instance fields
-.field public final synthetic a:Lmiuix/pickerwidget/widget/NumberPicker;
+.field public static final chinese_days:I = 0x7f03000b
 
+.field public static final chinese_digits:I = 0x7f03000c
 
-# direct methods
-.method public constructor <init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
-    .locals 0
+.field public static final chinese_leap_months:I = 0x7f03000d
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public static final chinese_months:I = 0x7f03000e
 
-    iput-object p1, p0, LDi/a;->a:Lmiuix/pickerwidget/widget/NumberPicker;
+.field public static final chinese_symbol_animals:I = 0x7f03000f
 
-    return-void
-.end method
+.field public static final detailed_am_pms:I = 0x7f030017
 
+.field public static final earthly_branches:I = 0x7f030018
 
-# virtual methods
-.method public final onFocusChange(Landroid/view/View;Z)V
-    .locals 1
+.field public static final eras:I = 0x7f030019
 
-    iget-object p0, p0, LDi/a;->a:Lmiuix/pickerwidget/widget/NumberPicker;
+.field public static final heavenly_stems:I = 0x7f03001b
 
-    if-eqz p2, :cond_0
+.field public static final months:I = 0x7f030026
 
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e:Landroid/widget/EditText;
+.field public static final months_short:I = 0x7f030027
 
-    invoke-virtual {p0}, Landroid/widget/EditText;->selectAll()V
+.field public static final months_shortest:I = 0x7f030028
 
-    goto :goto_0
+.field public static final solar_terms:I = 0x7f030062
 
-    :cond_0
-    iget-object p2, p0, Lmiuix/pickerwidget/widget/NumberPicker;->e:Landroid/widget/EditText;
+.field public static final week_days:I = 0x7f030065
 
-    const/4 v0, 0x0
+.field public static final week_days_short:I = 0x7f030066
 
-    invoke-virtual {p2, v0, v0}, Landroid/widget/EditText;->setSelection(II)V
-
-    check-cast p1, Landroid/widget/TextView;
-
-    invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object p1
-
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_1
-
-    invoke-virtual {p0}, Lmiuix/pickerwidget/widget/NumberPicker;->s()V
-
-    goto :goto_0
-
-    :cond_1
-    invoke-virtual {p1}, Ljava/lang/String;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->f(Ljava/lang/String;)I
-
-    move-result p1
-
-    const/4 p2, 0x1
-
-    invoke-virtual {p0, p1, p2}, Lmiuix/pickerwidget/widget/NumberPicker;->q(IZ)V
-
-    :goto_0
-    return-void
-.end method
+.field public static final week_days_shortest:I = 0x7f030067

@@ -4,13 +4,7 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
-.end annotation
-
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
 .end annotation
 
 .annotation system Ldalvik/annotation/EnclosingClass;
@@ -83,9 +77,6 @@
 # virtual methods
 .method public call(Ljava/util/concurrent/Callable;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 2
-    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<C:",

@@ -27,9 +27,9 @@
         "T",
         "Landroidx/datastore/core/ReadScope;",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeData",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x1
@@ -43,13 +43,13 @@
 
 
 # virtual methods
-.method public abstract writeData(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public abstract writeData(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }

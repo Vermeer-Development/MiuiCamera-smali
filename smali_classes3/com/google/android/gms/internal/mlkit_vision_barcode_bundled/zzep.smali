@@ -11,7 +11,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 8
+    .locals 7
 
     const-string v0, "US-ASCII"
 
@@ -37,7 +37,7 @@
 
     invoke-static {v2}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
 
-    new-instance v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdh;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdh;
 
     const/4 v5, 0x0
 
@@ -47,12 +47,10 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v7
-
     invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdh;-><init>([BIIZLcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdg;)V
 
     :try_start_0
-    invoke-virtual {v7, v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdh;->zza(I)I
+    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdh;->zza(I)I
     :try_end_0
     .catch Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzer; {:try_start_0 .. :try_end_0} :catch_0
 

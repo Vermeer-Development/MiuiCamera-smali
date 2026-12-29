@@ -142,7 +142,7 @@
 
     invoke-static/range {v0 .. v5}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
 
-    invoke-static {p1}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    invoke-static {v0}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
 
     const/4 p0, 0x0
 
@@ -158,9 +158,9 @@
 
 # virtual methods
 .method public draw([BII[I)V
-    .locals 12
+    .locals 18
 
-    move-object v0, p0
+    move-object/from16 v0, p0
 
     iget-object v1, v0, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;->shader:Lcom/miui/extravideo/watermark/gles/ShaderProgram;
 
@@ -200,41 +200,41 @@
 
     iget-object v3, v0, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;->orientationMatrix:[F
 
-    const/4 v7, 0x1
+    const/4 v4, 0x1
 
-    const/4 v8, 0x0
+    const/4 v5, 0x0
 
-    invoke-static {v1, v7, v8, v3, v8}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
+    invoke-static {v1, v4, v5, v3, v5}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
 
     iget-object v1, v0, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;->transformMatrix:[F
 
-    invoke-static {v2, v7, v8, v1, v8}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
+    invoke-static {v2, v4, v5, v1, v5}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
 
-    const/4 v3, 0x1
+    const/4 v14, 0x1
 
-    const/4 v4, 0x2
+    const/4 v15, 0x2
 
-    move v1, p2
+    move/from16 v16, p2
 
-    move v2, p3
+    move/from16 v17, p2
 
-    move v5, p2
+    move/from16 v12, p2
 
-    move v6, p2
+    move/from16 v13, p3
 
-    invoke-static/range {v1 .. v6}, Lcom/miui/extravideo/watermark/render/YuvTextureJNI;->setup(IIIIII)V
+    invoke-static/range {v12 .. v17}, Lcom/miui/extravideo/watermark/render/YuvTextureJNI;->setup(IIIIII)V
 
-    aget v1, p4, v7
+    aget v1, p4, v4
 
     mul-int v2, v1, p2
 
-    aget v3, p4, v8
+    aget v3, p4, v5
 
-    add-int v4, v2, v3
+    add-int/2addr v2, v3
 
-    shr-int/2addr v1, v7
+    shr-int/2addr v1, v4
 
-    mul-int/2addr v1, p2
+    mul-int v1, v1, p2
 
     add-int v5, v1, v3
 
@@ -250,7 +250,9 @@
 
     iget v9, v0, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;->mTextureUV:I
 
-    move-object v3, p1
+    move-object/from16 v3, p1
+
+    move v4, v2
 
     invoke-static/range {v3 .. v11}, Lcom/miui/extravideo/watermark/render/YuvTextureJNI;->texture([BIIIIIIII)V
 
@@ -262,7 +264,7 @@
 
     move-result v1
 
-    invoke-direct {p0, v1}, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;->renderQuad(I)V
+    invoke-direct {v0, v1}, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;->renderQuad(I)V
 
     iget-object v0, v0, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;->shader:Lcom/miui/extravideo/watermark/gles/ShaderProgram;
 

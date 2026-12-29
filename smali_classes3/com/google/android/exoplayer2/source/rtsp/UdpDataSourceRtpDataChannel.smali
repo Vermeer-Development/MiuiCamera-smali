@@ -92,7 +92,7 @@
 
     if-ne p0, v0, :cond_0
 
-    move p0, v0
+    return v0
 
     :cond_0
     return p0

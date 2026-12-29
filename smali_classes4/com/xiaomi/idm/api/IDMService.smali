@@ -491,7 +491,7 @@
 
     const-string p1, "]"
 
-    invoke-static {v0, p1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, p1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -639,7 +639,7 @@
 
     const-string p0, "]"
 
-    invoke-static {v0, p0, p2}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, p0, p2}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -748,7 +748,7 @@
 
     invoke-virtual {v0, p0}, Lcom/xiaomi/idm/bean/EndPoint;->updateFromProto(Lcom/xiaomi/idm/api/proto/IDMServiceProto$Endpoint;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMService;->getEndpoint()Lcom/xiaomi/idm/api/proto/IDMServiceProto$Endpoint;
@@ -761,7 +761,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/idm/api/IDMService;->mEndpoint:Lcom/xiaomi/idm/bean/EndPoint;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance p1, Ljava/lang/StringBuilder;
@@ -776,7 +776,7 @@
 
     const-string v4, "] or type["
 
-    invoke-static {p1, v2, v3, v0, v4}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v2, v3, v0, v4}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -794,7 +794,7 @@
 
     const-string v0, "]"
 
-    invoke-static {p1, p0, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -806,6 +806,5 @@
 
     invoke-static {v0, p0, p1}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

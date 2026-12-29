@@ -34,7 +34,7 @@
         "fromIndex",
         "toIndex",
         "indexes",
-        "Lkf/A;",
+        "Lnf/x;",
         "buildTrieRecursive",
         "(JLokio/Buffer;ILjava/util/List;IILjava/util/List;)V",
         "",
@@ -92,76 +92,286 @@
         }
     .end annotation
 
-    move-object/from16 v9, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v10, p3
+    move-object/from16 v9, p3
 
-    move/from16 v11, p4
+    move/from16 v10, p4
 
-    move-object/from16 v12, p5
+    move-object/from16 v5, p5
 
-    move/from16 v0, p6
+    move/from16 v1, p6
 
-    move/from16 v13, p7
+    move/from16 v11, p7
 
-    move-object/from16 v14, p8
+    move-object/from16 v8, p8
 
-    const-string v1, "Failed requirement."
+    const-string v2, "Failed requirement."
 
-    if-ge v0, v13, :cond_11
+    if-ge v1, v11, :cond_11
 
-    move v2, v0
+    move v3, v1
 
     :goto_0
-    if-ge v2, v13, :cond_1
+    if-ge v3, v11, :cond_1
 
-    invoke-interface {v12, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v5, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    check-cast v3, Lokio/ByteString;
+    check-cast v4, Lokio/ByteString;
 
-    invoke-virtual {v3}, Lokio/ByteString;->size()I
+    invoke-virtual {v4}, Lokio/ByteString;->size()I
 
-    move-result v3
+    move-result v4
 
-    if-lt v3, v11, :cond_0
+    if-lt v4, v10, :cond_0
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw v0
 
     :cond_1
     invoke-interface/range {p5 .. p6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Lokio/ByteString;
+    check-cast v2, Lokio/ByteString;
 
-    add-int/lit8 v2, v13, -0x1
+    add-int/lit8 v3, v11, -0x1
 
-    invoke-interface {v12, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v5, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lokio/ByteString;
+
+    invoke-virtual {v2}, Lokio/ByteString;->size()I
+
+    move-result v4
+
+    if-ne v10, v4, :cond_2
+
+    invoke-interface {v8, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Number;
+
+    invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
+
+    move-result v2
+
+    add-int/lit8 v1, v1, 0x1
+
+    invoke-interface {v5, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lokio/ByteString;
+
+    move v6, v1
+
+    move v1, v2
+
+    move-object v2, v4
+
+    goto :goto_1
+
+    :cond_2
+    move v6, v1
+
+    const/4 v1, -0x1
+
+    :goto_1
+    invoke-virtual {v2, v10}, Lokio/ByteString;->getByte(I)B
+
+    move-result v4
+
+    invoke-virtual {v3, v10}, Lokio/ByteString;->getByte(I)B
+
+    move-result v7
+
+    const/4 v13, 0x2
+
+    if-eq v4, v7, :cond_c
+
+    add-int/lit8 v2, v6, 0x1
+
+    const/4 v3, 0x1
+
+    :goto_2
+    if-ge v2, v11, :cond_4
+
+    add-int/lit8 v4, v2, -0x1
+
+    invoke-interface {v5, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lokio/ByteString;
+
+    invoke-virtual {v4, v10}, Lokio/ByteString;->getByte(I)B
+
+    move-result v4
+
+    invoke-interface {v5, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Lokio/ByteString;
+
+    invoke-virtual {v7, v10}, Lokio/ByteString;->getByte(I)B
+
+    move-result v7
+
+    if-eq v4, v7, :cond_3
+
+    add-int/lit8 v3, v3, 0x1
+
+    :cond_3
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2
+
+    :cond_4
+    invoke-direct {v0, v9}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
+
+    move-result-wide v14
+
+    add-long v14, p1, v14
+
+    const/16 v16, -0x1
+
+    int-to-long v12, v13
+
+    add-long/2addr v14, v12
+
+    mul-int/lit8 v2, v3, 0x2
+
+    int-to-long v12, v2
+
+    add-long/2addr v14, v12
+
+    invoke-virtual {v9, v3}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+
+    invoke-virtual {v9, v1}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+
+    move v1, v6
+
+    :goto_3
+    if-ge v1, v11, :cond_7
+
+    invoke-interface {v5, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Lokio/ByteString;
 
-    invoke-virtual {v1}, Lokio/ByteString;->size()I
+    invoke-virtual {v2, v10}, Lokio/ByteString;->getByte(I)B
+
+    move-result v2
+
+    if-eq v1, v6, :cond_5
+
+    add-int/lit8 v3, v1, -0x1
+
+    invoke-interface {v5, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lokio/ByteString;
+
+    invoke-virtual {v3, v10}, Lokio/ByteString;->getByte(I)B
 
     move-result v3
 
-    const/4 v15, -0x1
+    if-eq v2, v3, :cond_6
 
-    if-ne v11, v3, :cond_2
+    :cond_5
+    and-int/lit16 v2, v2, 0xff
 
-    invoke-interface {v14, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v9, v2}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+
+    :cond_6
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_3
+
+    :cond_7
+    new-instance v3, Lokio/Buffer;
+
+    invoke-direct {v3}, Lokio/Buffer;-><init>()V
+
+    :goto_4
+    if-ge v6, v11, :cond_b
+
+    invoke-interface {v5, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lokio/ByteString;
+
+    invoke-virtual {v1, v10}, Lokio/ByteString;->getByte(I)B
+
+    move-result v1
+
+    add-int/lit8 v2, v6, 0x1
+
+    move v4, v2
+
+    :goto_5
+    if-ge v4, v11, :cond_9
+
+    invoke-interface {v5, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Lokio/ByteString;
+
+    invoke-virtual {v7, v10}, Lokio/ByteString;->getByte(I)B
+
+    move-result v7
+
+    if-eq v1, v7, :cond_8
+
+    move v7, v4
+
+    goto :goto_6
+
+    :cond_8
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_5
+
+    :cond_9
+    move v7, v11
+
+    :goto_6
+    if-ne v2, v7, :cond_a
+
+    add-int/lit8 v1, v10, 0x1
+
+    invoke-interface {v5, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lokio/ByteString;
+
+    invoke-virtual {v2}, Lokio/ByteString;->size()I
+
+    move-result v2
+
+    if-ne v1, v2, :cond_a
+
+    invoke-interface {v8, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -171,355 +381,129 @@
 
     move-result v1
 
-    add-int/lit8 v0, v0, 0x1
+    invoke-virtual {v9, v1}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
 
-    invoke-interface {v12, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lokio/ByteString;
-
-    move v6, v0
-
-    move v0, v1
-
-    move-object v1, v3
-
-    goto :goto_1
-
-    :cond_2
-    move v6, v0
-
-    move v0, v15
-
-    :goto_1
-    invoke-virtual {v1, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v3
-
-    invoke-virtual {v2, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v4
-
-    const/4 v5, 0x2
-
-    if-eq v3, v4, :cond_c
-
-    add-int/lit8 v1, v6, 0x1
-
-    const/4 v2, 0x1
-
-    :goto_2
-    if-ge v1, v13, :cond_4
-
-    add-int/lit8 v3, v1, -0x1
-
-    invoke-interface {v12, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lokio/ByteString;
-
-    invoke-virtual {v3, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v3
-
-    invoke-interface {v12, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Lokio/ByteString;
-
-    invoke-virtual {v4, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v4
-
-    if-eq v3, v4, :cond_3
-
-    add-int/lit8 v2, v2, 0x1
-
-    :cond_3
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_2
-
-    :cond_4
-    invoke-direct {v9, v10}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
-
-    move-result-wide v3
-
-    add-long v3, p1, v3
-
-    int-to-long v7, v5
-
-    add-long/2addr v3, v7
-
-    mul-int/lit8 v1, v2, 0x2
-
-    int-to-long v7, v1
-
-    add-long v16, v3, v7
-
-    invoke-virtual {v10, v2}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
-
-    invoke-virtual {v10, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
-
-    move v0, v6
-
-    :goto_3
-    if-ge v0, v13, :cond_7
-
-    invoke-interface {v12, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Lokio/ByteString;
-
-    invoke-virtual {v1, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v1
-
-    if-eq v0, v6, :cond_5
-
-    add-int/lit8 v2, v0, -0x1
-
-    invoke-interface {v12, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lokio/ByteString;
-
-    invoke-virtual {v2, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v2
-
-    if-eq v1, v2, :cond_6
-
-    :cond_5
-    and-int/lit16 v1, v1, 0xff
-
-    invoke-virtual {v10, v1}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
-
-    :cond_6
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_3
-
-    :cond_7
-    new-instance v8, Lokio/Buffer;
-
-    invoke-direct {v8}, Lokio/Buffer;-><init>()V
-
-    :goto_4
-    if-ge v6, v13, :cond_b
-
-    invoke-interface {v12, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lokio/ByteString;
-
-    invoke-virtual {v0, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v0
-
-    add-int/lit8 v1, v6, 0x1
-
-    move v2, v1
-
-    :goto_5
-    if-ge v2, v13, :cond_9
-
-    invoke-interface {v12, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lokio/ByteString;
-
-    invoke-virtual {v3, v11}, Lokio/ByteString;->getByte(I)B
-
-    move-result v3
-
-    if-eq v0, v3, :cond_8
-
-    move v7, v2
-
-    goto :goto_6
-
-    :cond_8
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_5
-
-    :cond_9
-    move v7, v13
-
-    :goto_6
-    if-ne v1, v7, :cond_a
-
-    add-int/lit8 v0, v11, 0x1
-
-    invoke-interface {v12, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Lokio/ByteString;
-
-    invoke-virtual {v1}, Lokio/ByteString;->size()I
-
-    move-result v1
-
-    if-ne v0, v1, :cond_a
-
-    invoke-interface {v14, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Number;
-
-    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
-
-    move-result v0
-
-    invoke-virtual {v10, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
-
-    move/from16 v18, v7
-
-    move-object v15, v8
+    move-wide v1, v14
 
     goto :goto_7
 
     :cond_a
-    invoke-direct {v9, v8}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
+    invoke-direct {v0, v3}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
 
-    move-result-wide v0
+    move-result-wide v1
 
-    add-long v0, v16, v0
+    add-long/2addr v1, v14
 
-    long-to-int v0, v0
+    long-to-int v1, v1
 
-    mul-int/2addr v0, v15
+    mul-int/lit8 v1, v1, -0x1
 
-    invoke-virtual {v10, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+    invoke-virtual {v9, v1}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
 
-    add-int/lit8 v4, v11, 0x1
+    add-int/lit8 v4, v10, 0x1
 
-    move-object/from16 v0, p0
-
-    move-wide/from16 v1, v16
-
-    move-object v3, v8
-
-    move-object/from16 v5, p5
-
-    move/from16 v18, v7
-
-    move-object v15, v8
-
-    move-object/from16 v8, p8
+    move-wide v1, v14
 
     invoke-direct/range {v0 .. v8}, Lokio/Options$Companion;->buildTrieRecursive(JLokio/Buffer;ILjava/util/List;IILjava/util/List;)V
 
     :goto_7
-    move-object v8, v15
+    move-wide v14, v1
 
-    move/from16 v6, v18
-
-    const/4 v15, -0x1
+    move v6, v7
 
     goto :goto_4
 
     :cond_b
-    move-object v15, v8
+    invoke-virtual {v9, v3}, Lokio/Buffer;->writeAll(Lokio/Source;)J
 
-    invoke-virtual {v10, v15}, Lokio/Buffer;->writeAll(Lokio/Source;)J
-
-    goto/16 :goto_a
+    return-void
 
     :cond_c
-    invoke-virtual {v1}, Lokio/ByteString;->size()I
-
-    move-result v3
+    const/16 v16, -0x1
 
     invoke-virtual {v2}, Lokio/ByteString;->size()I
 
     move-result v4
 
-    invoke-static {v3, v4}, Ljava/lang/Math;->min(II)I
+    invoke-virtual {v3}, Lokio/ByteString;->size()I
 
-    move-result v3
+    move-result v7
 
-    const/4 v4, 0x0
+    invoke-static {v4, v7}, Ljava/lang/Math;->min(II)I
 
-    move v7, v11
+    move-result v4
+
+    const/4 v7, 0x0
+
+    move v12, v10
 
     :goto_8
-    if-ge v7, v3, :cond_d
+    if-ge v12, v4, :cond_d
 
-    invoke-virtual {v1, v7}, Lokio/ByteString;->getByte(I)B
+    invoke-virtual {v2, v12}, Lokio/ByteString;->getByte(I)B
 
-    move-result v8
+    move-result v14
 
-    invoke-virtual {v2, v7}, Lokio/ByteString;->getByte(I)B
+    invoke-virtual {v3, v12}, Lokio/ByteString;->getByte(I)B
 
     move-result v15
 
-    if-ne v8, v15, :cond_d
-
-    add-int/lit8 v4, v4, 0x1
+    if-ne v14, v15, :cond_d
 
     add-int/lit8 v7, v7, 0x1
+
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_8
 
     :cond_d
-    invoke-direct {v9, v10}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
+    invoke-direct {v0, v9}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
 
-    move-result-wide v2
+    move-result-wide v3
 
-    add-long v2, p1, v2
+    add-long v3, p1, v3
 
-    int-to-long v7, v5
+    int-to-long v12, v13
 
-    add-long/2addr v2, v7
+    add-long/2addr v3, v12
 
-    int-to-long v7, v4
+    int-to-long v12, v7
 
-    add-long/2addr v2, v7
+    add-long/2addr v3, v12
 
-    const-wide/16 v7, 0x1
+    const-wide/16 v12, 0x1
 
-    add-long/2addr v2, v7
+    add-long/2addr v3, v12
 
-    neg-int v5, v4
+    neg-int v12, v7
 
-    invoke-virtual {v10, v5}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+    invoke-virtual {v9, v12}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
 
-    invoke-virtual {v10, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+    invoke-virtual {v9, v1}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
 
-    add-int/2addr v4, v11
+    add-int v1, v10, v7
 
     :goto_9
-    if-ge v11, v4, :cond_e
+    if-ge v10, v1, :cond_e
 
-    invoke-virtual {v1, v11}, Lokio/ByteString;->getByte(I)B
+    invoke-virtual {v2, v10}, Lokio/ByteString;->getByte(I)B
 
-    move-result v0
+    move-result v7
 
-    and-int/lit16 v0, v0, 0xff
+    and-int/lit16 v7, v7, 0xff
 
-    invoke-virtual {v10, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+    invoke-virtual {v9, v7}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
 
-    add-int/lit8 v11, v11, 0x1
+    add-int/lit8 v10, v10, 0x1
 
     goto :goto_9
 
     :cond_e
-    add-int/lit8 v0, v6, 0x1
+    add-int/lit8 v2, v6, 0x1
 
-    if-ne v0, v13, :cond_10
+    if-ne v2, v11, :cond_10
 
-    invoke-interface {v12, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v5, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -529,9 +513,9 @@
 
     move-result v0
 
-    if-ne v4, v0, :cond_f
+    if-ne v1, v0, :cond_f
 
-    invoke-interface {v14, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v8, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -541,9 +525,9 @@
 
     move-result v0
 
-    invoke-virtual {v10, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+    invoke-virtual {v9, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
 
-    goto :goto_a
+    return-void
 
     :cond_f
     new-instance v0, Ljava/lang/IllegalStateException;
@@ -555,119 +539,110 @@
     throw v0
 
     :cond_10
-    new-instance v11, Lokio/Buffer;
+    move-wide/from16 v17, v3
 
-    invoke-direct {v11}, Lokio/Buffer;-><init>()V
+    move v4, v1
 
-    invoke-direct {v9, v11}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
+    move-wide/from16 v1, v17
 
-    move-result-wide v0
+    new-instance v3, Lokio/Buffer;
 
-    add-long/2addr v0, v2
+    invoke-direct {v3}, Lokio/Buffer;-><init>()V
 
-    long-to-int v0, v0
+    invoke-direct {v0, v3}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
 
-    const/4 v1, -0x1
+    move-result-wide v12
 
-    mul-int/2addr v0, v1
+    add-long/2addr v12, v1
 
-    invoke-virtual {v10, v0}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
+    long-to-int v7, v12
 
-    move-object/from16 v0, p0
+    mul-int/lit8 v7, v7, -0x1
 
-    move-wide v1, v2
+    invoke-virtual {v9, v7}, Lokio/Buffer;->writeInt(I)Lokio/Buffer;
 
-    move-object v3, v11
-
-    move-object/from16 v5, p5
-
-    move/from16 v7, p7
-
-    move-object/from16 v8, p8
+    move v7, v11
 
     invoke-direct/range {v0 .. v8}, Lokio/Options$Companion;->buildTrieRecursive(JLokio/Buffer;ILjava/util/List;IILjava/util/List;)V
 
-    invoke-virtual {v10, v11}, Lokio/Buffer;->writeAll(Lokio/Source;)J
+    invoke-virtual {v9, v3}, Lokio/Buffer;->writeAll(Lokio/Source;)J
 
-    :goto_a
     return-void
 
     :cond_11
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
 
 .method public static synthetic buildTrieRecursive$default(Lokio/Options$Companion;JLokio/Buffer;ILjava/util/List;IILjava/util/List;ILjava/lang/Object;)V
-    .locals 11
+    .locals 9
 
     and-int/lit8 v0, p9, 0x1
 
     if-eqz v0, :cond_0
 
-    const-wide/16 v0, 0x0
+    const-wide/16 p1, 0x0
 
-    move-wide v3, v0
+    :cond_0
+    move-wide v1, p1
+
+    and-int/lit8 p1, p9, 0x4
+
+    const/4 p2, 0x0
+
+    if-eqz p1, :cond_1
+
+    move v4, p2
 
     goto :goto_0
 
-    :cond_0
-    move-wide v3, p1
+    :cond_1
+    move v4, p4
 
     :goto_0
-    and-int/lit8 v0, p9, 0x4
+    and-int/lit8 p1, p9, 0x10
 
-    const/4 v1, 0x0
+    if-eqz p1, :cond_2
 
-    if-eqz v0, :cond_1
-
-    move v6, v1
+    move v6, p2
 
     goto :goto_1
 
-    :cond_1
-    move v6, p4
+    :cond_2
+    move v6, p6
 
     :goto_1
-    and-int/lit8 v0, p9, 0x10
+    and-int/lit8 p1, p9, 0x20
 
-    if-eqz v0, :cond_2
+    if-eqz p1, :cond_3
 
-    move v8, v1
+    invoke-interface {p5}, Ljava/util/List;->size()I
 
-    goto :goto_2
+    move-result p1
 
-    :cond_2
-    move/from16 v8, p6
+    move v7, p1
 
     :goto_2
-    and-int/lit8 v0, p9, 0x20
+    move-object v0, p0
 
-    if-eqz v0, :cond_3
+    move-object v3, p3
 
-    invoke-interface/range {p5 .. p5}, Ljava/util/List;->size()I
+    move-object v5, p5
 
-    move-result v0
-
-    move v9, v0
+    move-object/from16 v8, p8
 
     goto :goto_3
 
     :cond_3
-    move/from16 v9, p7
+    move/from16 v7, p7
+
+    goto :goto_2
 
     :goto_3
-    move-object v2, p0
-
-    move-object v5, p3
-
-    move-object/from16 v7, p5
-
-    move-object/from16 v10, p8
-
-    invoke-direct/range {v2 .. v10}, Lokio/Options$Companion;->buildTrieRecursive(JLokio/Buffer;ILjava/util/List;IILjava/util/List;)V
+    invoke-direct/range {v0 .. v8}, Lokio/Options$Companion;->buildTrieRecursive(JLokio/Buffer;ILjava/util/List;IILjava/util/List;)V
 
     return-void
 .end method
@@ -724,13 +699,13 @@
     :cond_0
     new-instance v10, Ljava/util/ArrayList;
 
-    new-instance v1, Llf/g;
+    new-instance v1, Lof/g;
 
-    invoke-direct {v1, v0, v4}, Llf/g;-><init>([Ljava/lang/Object;Z)V
+    invoke-direct {v1, v0, v4}, Lof/g;-><init>([Ljava/lang/Object;Z)V
 
     invoke-direct {v10, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    invoke-static {v10}, Llf/r;->G(Ljava/util/List;)V
+    invoke-static {v10}, Lof/s;->I(Ljava/util/List;)V
 
     new-instance v1, Ljava/util/ArrayList;
 
@@ -772,7 +747,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Llf/n;->x([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {v1}, Lof/o;->z([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object v13
 
@@ -820,7 +795,7 @@
 
     check-cast v12, Ljava/lang/Comparable;
 
-    invoke-static {v12, v6}, LFg/y;->e(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {v12, v6}, LIg/H;->b(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     move-result v12
 
@@ -847,7 +822,7 @@
 
     move-result-object v5
 
-    invoke-interface {v13, v11, v5}, Ljava/util/List;->set(ILjava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v13, v11, v5}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v3, v3, 0x1
 
@@ -858,11 +833,11 @@
     :cond_5
     new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 
-    const-string/jumbo v1, "toIndex ("
+    const-string v1, "toIndex ("
 
     const-string v2, ") is greater than size ("
 
-    invoke-static {v8, v9, v1, v2, v11}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v9, v1, v2, v11}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -875,7 +850,7 @@
 
     const-string v1, "fromIndex (0) is greater than toIndex ("
 
-    invoke-static {v1, v8, v11}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v1, v11}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -944,7 +919,7 @@
 
     if-eq v8, v9, :cond_9
 
-    invoke-interface {v13, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v13, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v7
 
@@ -954,7 +929,7 @@
 
     move-result v7
 
-    invoke-interface {v13, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v13, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v8
 
@@ -968,7 +943,7 @@
 
     invoke-virtual {v10, v6}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
-    invoke-interface {v13, v6}, Ljava/util/List;->remove(I)Ljava/lang/Object;
+    invoke-virtual {v13, v6}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     goto :goto_4
 
@@ -1006,9 +981,9 @@
     goto :goto_3
 
     :cond_b
-    new-instance v1, Lokio/Buffer;
+    new-instance v8, Lokio/Buffer;
 
-    invoke-direct {v1}, Lokio/Buffer;-><init>()V
+    invoke-direct {v8}, Lokio/Buffer;-><init>()V
 
     const/4 v11, 0x0
 
@@ -1024,41 +999,37 @@
 
     move-object/from16 v5, p0
 
-    move-object v8, v1
-
     invoke-static/range {v5 .. v15}, Lokio/Options$Companion;->buildTrieRecursive$default(Lokio/Options$Companion;JLokio/Buffer;ILjava/util/List;IILjava/util/List;ILjava/lang/Object;)V
 
-    move-object/from16 v3, p0
-
-    invoke-direct {v3, v1}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
+    invoke-direct {v5, v8}, Lokio/Options$Companion;->getIntCount(Lokio/Buffer;)J
 
     move-result-wide v5
 
-    long-to-int v3, v5
+    long-to-int v1, v5
 
-    new-array v3, v3, [I
+    new-array v1, v1, [I
 
     :goto_5
-    invoke-virtual {v1}, Lokio/Buffer;->exhausted()Z
+    invoke-virtual {v8}, Lokio/Buffer;->exhausted()Z
+
+    move-result v3
+
+    if-nez v3, :cond_c
+
+    add-int/lit8 v3, v4, 0x1
+
+    invoke-virtual {v8}, Lokio/Buffer;->readInt()I
 
     move-result v5
 
-    if-nez v5, :cond_c
+    aput v5, v1, v4
 
-    add-int/lit8 v5, v4, 0x1
-
-    invoke-virtual {v1}, Lokio/Buffer;->readInt()I
-
-    move-result v6
-
-    aput v6, v3, v4
-
-    move v4, v5
+    move v4, v3
 
     goto :goto_5
 
     :cond_c
-    new-instance v1, Lokio/Options;
+    new-instance v3, Lokio/Options;
 
     array-length v4, v0
 
@@ -1072,14 +1043,14 @@
 
     check-cast v0, [Lokio/ByteString;
 
-    invoke-direct {v1, v0, v3, v2}, Lokio/Options;-><init>([Lokio/ByteString;[ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {v3, v0, v1, v2}, Lokio/Options;-><init>([Lokio/ByteString;[ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v1
+    return-object v3
 
     :cond_d
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo v1, "the empty byte string is not a supported option"
+    const-string v1, "the empty byte string is not a supported option"
 
     invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 

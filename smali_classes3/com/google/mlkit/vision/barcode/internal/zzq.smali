@@ -49,7 +49,7 @@
 
 # virtual methods
 .method public final zza(Lcom/google/mlkit/vision/common/InputImage;)Ljava/util/List;
-    .locals 9
+    .locals 8
     .annotation build Landroidx/annotation/WorkerThread;
     .end annotation
 
@@ -78,7 +78,7 @@
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;
 
-    new-instance v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;
 
     invoke-virtual {p1}, Lcom/google/mlkit/vision/common/InputImage;->getWidth()I
 
@@ -90,9 +90,9 @@
 
     invoke-virtual {p1}, Lcom/google/mlkit/vision/common/InputImage;->getRotationDegrees()I
 
-    move-result v1
+    move-result v4
 
-    invoke-static {v1}, Lcom/google/mlkit/vision/common/internal/CommonConvertUtils;->convertToMVRotation(I)I
+    invoke-static {v4}, Lcom/google/mlkit/vision/common/internal/CommonConvertUtils;->convertToMVRotation(I)I
 
     move-result v7
 
@@ -100,38 +100,36 @@
 
     const-wide/16 v5, 0x0
 
-    move-object v1, v8
-
     invoke-direct/range {v1 .. v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;-><init>(IIIJI)V
 
     :try_start_0
     invoke-virtual {p1}, Lcom/google/mlkit/vision/common/InputImage;->getFormat()I
 
-    move-result v1
+    move-result v2
 
-    const/4 v2, -0x1
+    const/4 v3, -0x1
 
-    const/4 v3, 0x0
+    const/4 v4, 0x0
 
-    if-eq v1, v2, :cond_4
+    if-eq v2, v3, :cond_4
 
-    const/16 v2, 0x11
+    const/16 v3, 0x11
 
-    if-eq v1, v2, :cond_3
+    if-eq v2, v3, :cond_3
 
-    const/16 v2, 0x23
+    const/16 v3, 0x23
 
-    if-eq v1, v2, :cond_2
+    if-eq v2, v3, :cond_2
 
-    const v2, 0x32315659
+    const v3, 0x32315659
 
-    if-ne v1, v2, :cond_1
+    if-ne v2, v3, :cond_1
 
     invoke-static {}, Lcom/google/mlkit/vision/common/internal/ImageConvertUtils;->getInstance()Lcom/google/mlkit/vision/common/internal/ImageConvertUtils;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1, v3}, Lcom/google/mlkit/vision/common/internal/ImageConvertUtils;->convertToNv21Buffer(Lcom/google/mlkit/vision/common/InputImage;Z)Ljava/nio/ByteBuffer;
+    invoke-virtual {v0, p1, v4}, Lcom/google/mlkit/vision/common/internal/ImageConvertUtils;->convertToNv21Buffer(Lcom/google/mlkit/vision/common/InputImage;Z)Ljava/nio/ByteBuffer;
 
     move-result-object v0
 
@@ -139,16 +137,11 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
+    invoke-virtual {p0, v0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
 
     move-result-object p0
 
     goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
 
     :cond_1
     new-instance p0, Lcom/google/mlkit/common/MlKitException;
@@ -184,15 +177,15 @@
 
     check-cast v0, [Landroid/media/Image$Plane;
 
-    aget-object v1, v0, v3
+    aget-object v2, v0, v4
 
-    invoke-virtual {v1}, Landroid/media/Image$Plane;->getRowStride()I
+    invoke-virtual {v2}, Landroid/media/Image$Plane;->getRowStride()I
 
-    move-result v1
+    move-result v2
 
-    iput v1, v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;->zza:I
+    iput v2, v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;->zza:I
 
-    aget-object v0, v0, v3
+    aget-object v0, v0, v4
 
     invoke-virtual {v0}, Landroid/media/Image$Plane;->getBuffer()Ljava/nio/ByteBuffer;
 
@@ -202,7 +195,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
+    invoke-virtual {p0, v0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
 
     move-result-object p0
 
@@ -217,7 +210,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
+    invoke-virtual {p0, v0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zze(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
 
     move-result-object p0
 
@@ -232,7 +225,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zzf(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
+    invoke-virtual {p0, v0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzaj;->zzf(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzan;)[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
 
     move-result-object p0
 
@@ -244,11 +237,11 @@
     array-length v1, p0
 
     :goto_1
-    if-ge v3, v1, :cond_5
+    if-ge v4, v1, :cond_5
 
-    aget-object v2, p0, v3
+    aget-object v2, p0, v4
 
-    new-instance v4, Lcom/google/mlkit/vision/barcode/common/Barcode;
+    new-instance v3, Lcom/google/mlkit/vision/barcode/common/Barcode;
 
     new-instance v5, Lcom/google/mlkit/vision/barcode/internal/zzp;
 
@@ -258,20 +251,24 @@
 
     move-result-object v2
 
-    invoke-direct {v4, v5, v2}, Lcom/google/mlkit/vision/barcode/common/Barcode;-><init>(Lcom/google/mlkit/vision/barcode/common/internal/BarcodeSource;Landroid/graphics/Matrix;)V
+    invoke-direct {v3, v5, v2}, Lcom/google/mlkit/vision/barcode/common/Barcode;-><init>(Lcom/google/mlkit/vision/barcode/common/internal/BarcodeSource;Landroid/graphics/Matrix;)V
 
-    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_1
 
     :cond_5
     return-object v0
 
-    :goto_2
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     new-instance p1, Lcom/google/mlkit/common/MlKitException;
 
     const-string v0, "Failed to detect with legacy barcode detector"

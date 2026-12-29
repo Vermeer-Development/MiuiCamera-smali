@@ -47,7 +47,7 @@
 
     move-result-object p2
 
-    sget v0, Lec/b;->common_color_f5a92d:I
+    sget v0, Lgc/b;->common_color_f5a92d:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getColor(I)I
 

@@ -24,7 +24,7 @@
 
 .field public h:Landroid/os/HandlerThread;
 
-.field public i:LA/E3;
+.field public i:LC/d3;
 
 .field public volatile j:Z
 
@@ -32,7 +32,7 @@
 
 .field public final l:I
 
-.field public m:LA/D3;
+.field public m:LC/c3;
 
 
 # direct methods
@@ -57,7 +57,7 @@
 
     const-string p1, "from volume key ->"
 
-    invoke-static {p1, p2}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p1, p2}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p1
 
@@ -71,7 +71,7 @@
 
     const/16 p1, 0x18
 
-    invoke-static {p1}, Lcom/android/camera/ProximitySensorLock;->e(I)I
+    invoke-static {p1}, Lcom/android/camera/ProximitySensorLock;->d(I)I
 
     move-result p1
 
@@ -93,7 +93,7 @@
 
     invoke-virtual {p1}, Ljava/lang/Thread;->start()V
 
-    new-instance p1, LA/E3;
+    new-instance p1, LC/d3;
 
     iget-object p2, p0, Lcom/android/camera/ProximitySensorLock;->h:Landroid/os/HandlerThread;
 
@@ -101,27 +101,27 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p0, p2}, LA/E3;-><init>(Lcom/android/camera/ProximitySensorLock;Landroid/os/Looper;)V
+    invoke-direct {p1, p0, p2}, LC/d3;-><init>(Lcom/android/camera/ProximitySensorLock;Landroid/os/Looper;)V
 
-    iput-object p1, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iput-object p1, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     return-void
 .end method
 
-.method public static c()Z
+.method public static b()Z
     .locals 3
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->E0()Z
+    invoke-virtual {v0}, LI7/c;->D0()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
@@ -129,14 +129,14 @@
 
     const/4 v2, 0x1
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v0, v1, v2}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    iget-object v1, v0, LG7/b;->d:Ljava/lang/Boolean;
+    iget-object v1, v0, LI7/c;->d:Ljava/lang/Boolean;
 
     if-nez v1, :cond_1
 
@@ -144,7 +144,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v1, v2}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v1, v2}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v1
 
@@ -152,20 +152,19 @@
 
     move-result-object v1
 
-    iput-object v1, v0, LG7/b;->d:Ljava/lang/Boolean;
+    iput-object v1, v0, LI7/c;->d:Ljava/lang/Boolean;
 
     :cond_1
-    iget-object v0, v0, LG7/b;->d:Ljava/lang/Boolean;
+    iget-object v0, v0, LI7/c;->d:Ljava/lang/Boolean;
 
     invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v0
 
-    :goto_0
     return v0
 .end method
 
-.method public static e(I)I
+.method public static d(I)I
     .locals 2
 
     const/4 v0, 0x3
@@ -226,18 +225,18 @@
     .end packed-switch
 .end method
 
-.method public static k()V
+.method public static j()V
     .locals 3
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_enter_fault"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -245,75 +244,52 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
     const-string v1, "attr_operate_state"
 
-    const-string v2, "pocket_mode_enter"
+    const-string/jumbo v2, "pocket_mode_enter"
 
-    invoke-virtual {v0, v2, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Z
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/ProximitySensorLock;->b:Landroid/view/View;
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final b()V
+.method public final a()V
     .locals 5
 
-    invoke-static {}, Ls0/e;->t()Z
+    invoke-static {}, Lu0/d;->t()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->b:Landroid/view/View;
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -329,41 +305,41 @@
 
     move-result-object v1
 
-    new-instance v2, LA/C3;
+    new-instance v2, LC/B;
+
+    const/4 v3, 0x1
+
+    invoke-direct {v2, v3}, LC/B;-><init>(I)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LC/a0;
+
+    const/4 v3, 0x2
+
+    invoke-direct {v2, v3}, LC/a0;-><init>(I)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LC/p;
+
+    const/4 v3, 0x2
+
+    invoke-direct {v2, v3}, LC/p;-><init>(I)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LC/b3;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, v3}, LA/C3;-><init>(I)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, LA/V1;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v2, v3}, LA/V1;-><init>(I)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, LA/K;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v2, v3}, LA/K;-><init>(I)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, LA/n0;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v2, v3}, LA/n0;-><init>(I)V
+    invoke-direct {v2, v3}, LC/b3;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -385,7 +361,7 @@
 
     move-result v1
 
-    invoke-static {}, Ls0/b;->X()Z
+    invoke-static {}, Lu0/b;->X()Z
 
     move-result v3
 
@@ -403,7 +379,7 @@
 
     move-result-object p0
 
-    const v1, 0x7f080d2f
+    const v1, 0x7f080d33
 
     invoke-static {p0, v1, v4}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
@@ -411,7 +387,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v3, p0, Lcom/android/camera/ProximitySensorLock;->b:Landroid/view/View;
@@ -424,7 +400,7 @@
 
     move-result-object p0
 
-    const v1, 0x7f080d2e
+    const v1, 0x7f080d32
 
     invoke-static {p0, v1, v4}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
@@ -432,11 +408,10 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final d()V
+.method public final c()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->a:Landroidx/activity/ComponentActivity;
@@ -471,7 +446,7 @@
     return-void
 .end method
 
-.method public final f()V
+.method public final e()V
     .locals 2
 
     const/4 v0, 0x0
@@ -480,7 +455,7 @@
 
     iput v0, p0, Lcom/android/camera/ProximitySensorLock;->e:I
 
-    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     if-eqz v0, :cond_0
 
@@ -493,9 +468,9 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v1, LA/G3;
+    new-instance v1, LC/f3;
 
-    invoke-direct {v1, p0}, LA/G3;-><init>(Lcom/android/camera/ProximitySensorLock;)V
+    invoke-direct {v1, p0}, LC/f3;-><init>(Lcom/android/camera/ProximitySensorLock;)V
 
     invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
@@ -503,7 +478,7 @@
     return-void
 .end method
 
-.method public final g()V
+.method public final f()V
     .locals 2
 
     sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
@@ -520,31 +495,31 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->k()V
+    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->j()V
 
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->j()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->i()V
 
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->d()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->c()V
 
     goto :goto_0
 
     :cond_0
     if-eqz v0, :cond_1
 
-    invoke-static {}, Lt6/g;->d()Z
+    invoke-static {}, Lv6/g;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->k()V
+    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->j()V
 
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->h()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->g()V
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->j()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->i()V
 
     :goto_0
     const/4 v0, 0x1
@@ -554,10 +529,10 @@
     return-void
 .end method
 
-.method public final h()V
+.method public final g()V
     .locals 3
 
-    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->c()Z
+    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->b()Z
 
     move-result v0
 
@@ -570,7 +545,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     if-eqz v0, :cond_1
 
@@ -578,11 +553,11 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v1, LA/F3;
+    new-instance v1, LC/e3;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LA/F3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/e3;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
@@ -591,10 +566,10 @@
     return-void
 .end method
 
-.method public final i()V
+.method public final h()V
     .locals 4
 
-    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->c()Z
+    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->b()Z
 
     move-result v0
 
@@ -668,17 +643,17 @@
     :cond_1
     iget-object v2, p0, Lcom/android/camera/ProximitySensorLock;->c:Landroid/hardware/Sensor;
 
-    iget-object v3, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iget-object v3, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     invoke-virtual {v0, p0, v2, v1, v3}, Landroid/hardware/SensorManager;->registerListener(Landroid/hardware/SensorEventListener;Landroid/hardware/Sensor;ILandroid/os/Handler;)Z
 
-    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     const/4 v1, 0x2
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
 
-    iget-object p0, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iget-object p0, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     const-wide/16 v2, 0x12c
 
@@ -689,10 +664,10 @@
     return-void
 .end method
 
-.method public final j()V
+.method public final i()V
     .locals 4
 
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->f()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->e()V
 
     iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->c:Landroid/hardware/Sensor;
 
@@ -756,7 +731,7 @@
     iput-object v0, p0, Lcom/android/camera/ProximitySensorLock;->h:Landroid/os/HandlerThread;
 
     :cond_1
-    iput-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iput-object v0, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     iput-boolean v1, p0, Lcom/android/camera/ProximitySensorLock;->j:Z
 
@@ -784,13 +759,13 @@
 
     new-array v0, p1, [Ljava/lang/Object;
 
-    const-string v1, "onCreate"
+    const-string/jumbo v1, "onCreate"
 
     const-string v2, "ProximitySensorLock"
 
     invoke-static {v2, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lcom/xiaomi/camera/cta/requester/c;->c()Z
+    invoke-static {}, Lcom/xiaomi/camera/cta/requester/b;->c()Z
 
     move-result v0
 
@@ -802,18 +777,18 @@
 
     invoke-static {v2, v0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance p1, LA/D3;
+    new-instance p1, LC/c3;
 
-    invoke-direct {p1, p0}, LA/D3;-><init>(Lcom/android/camera/ProximitySensorLock;)V
+    invoke-direct {p1, p0}, LC/c3;-><init>(Lcom/android/camera/ProximitySensorLock;)V
 
-    iput-object p1, p0, Lcom/android/camera/ProximitySensorLock;->m:LA/D3;
+    iput-object p1, p0, Lcom/android/camera/ProximitySensorLock;->m:LC/c3;
 
-    invoke-static {p1}, Lcom/xiaomi/camera/cta/requester/c;->d(Lba/b;)V
+    invoke-static {p1}, Lcom/xiaomi/camera/cta/requester/b;->d(Lda/b;)V
 
     return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->i()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->h()V
 
     return-void
 .end method
@@ -831,18 +806,18 @@
 
     const-string v1, "ProximitySensorLock"
 
-    const-string v2, "onDestroy"
+    const-string/jumbo v2, "onDestroy"
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->m:LA/D3;
+    iget-object v0, p0, Lcom/android/camera/ProximitySensorLock;->m:LC/c3;
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0}, Lcom/xiaomi/camera/cta/requester/c;->e(Lba/b;)V
+    invoke-static {v0}, Lcom/xiaomi/camera/cta/requester/b;->e(Lda/b;)V
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->j()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->i()V
 
     iput-boolean p1, p0, Lcom/android/camera/ProximitySensorLock;->j:Z
 
@@ -864,11 +839,11 @@
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string v0, "onResume enabled "
+    const-string/jumbo v0, "onResume enabled "
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->c()Z
+    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->b()Z
 
     move-result v0
 
@@ -894,7 +869,7 @@
 
     invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lt6/g;->d()Z
+    invoke-static {}, Lv6/g;->c()Z
 
     move-result v0
 
@@ -912,13 +887,13 @@
 
     invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->c()Z
+    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->b()Z
 
     move-result p1
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 p1, 0x1
@@ -929,10 +904,11 @@
 
     if-nez p1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->g()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->f()V
 
     return-void
 .end method
@@ -976,7 +952,7 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string v5, "onSensorChanged near "
+    const-string/jumbo v5, "onSensorChanged near "
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1029,11 +1005,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    iget-object p1, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iget-object p1, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     if-nez p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     const/4 v3, 0x2
@@ -1043,7 +1019,7 @@
 
     move-result p1
 
-    iget-object v4, p0, Lcom/android/camera/ProximitySensorLock;->i:LA/E3;
+    iget-object v4, p0, Lcom/android/camera/ProximitySensorLock;->i:LC/d3;
 
     invoke-virtual {v4, v3}, Landroid/os/Handler;->removeMessages(I)V
     :try_end_1
@@ -1053,21 +1029,21 @@
 
     if-nez v2, :cond_3
 
-    return-void
+    goto :goto_2
 
     :cond_3
     iget-boolean v2, p0, Lcom/android/camera/ProximitySensorLock;->k:Z
 
     if-nez v2, :cond_4
 
-    return-void
+    goto :goto_2
 
     :cond_4
     if-eqz v0, :cond_5
 
     if-eqz p1, :cond_5
 
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->g()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->f()V
 
     return-void
 
@@ -1084,13 +1060,13 @@
 
     const-string p1, "key_pocket_mode_keyguard_exit"
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -1098,38 +1074,38 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, v0, LUb/h;->b:LUb/f;
+    iput-object p1, v0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_operate_state"
 
     const-string v1, "keyguard_exit_unlock"
 
-    invoke-virtual {v0, v1, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->f()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->e()V
 
-    goto :goto_2
+    return-void
 
     :cond_6
-    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->k()V
+    invoke-static {}, Lcom/android/camera/ProximitySensorLock;->j()V
 
-    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->h()V
+    invoke-virtual {p0}, Lcom/android/camera/ProximitySensorLock;->g()V
 
     :cond_7
     :goto_2

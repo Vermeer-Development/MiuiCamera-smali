@@ -125,7 +125,7 @@
     .line 9
     iget-object v1, p0, Lcom/faceunity/core/entity/FUAvatarComponentModifyResult;->needAddPaths:Ljava/util/ArrayList;
 
-    invoke-static {v0}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
 
@@ -142,7 +142,7 @@
     .line 11
     iget-object v1, p0, Lcom/faceunity/core/entity/FUAvatarComponentModifyResult;->needRemovePaths:Ljava/util/ArrayList;
 
-    invoke-static {v0}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
 
@@ -159,7 +159,7 @@
     .line 13
     iget-object p0, p0, Lcom/faceunity/core/entity/FUAvatarComponentModifyResult;->needAddSlot:Ljava/util/ArrayList;
 
-    invoke-static {p1}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p1
 
@@ -429,7 +429,7 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, p0, v1}, LA/H2;->e(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LM4/w;->i(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

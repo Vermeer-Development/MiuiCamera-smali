@@ -40,7 +40,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget v0, p1, Landroid/os/Message;->arg1:I
@@ -57,12 +57,11 @@
     const/4 v1, 0x0
 
     :goto_0
-    sget-boolean p1, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean p1, Lcom/android/camera/SensorStateManager;->r0:Z
 
     iget-object p0, p0, Lcom/android/camera/SensorStateManager$n;->a:Lcom/android/camera/SensorStateManager;
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/SensorStateManager;->q(IZ)V
 
-    :goto_1
     return-void
 .end method

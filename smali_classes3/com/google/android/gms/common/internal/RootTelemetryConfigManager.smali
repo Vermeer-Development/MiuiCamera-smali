@@ -26,9 +26,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;
+    new-instance v0, Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;
 
     const/4 v4, 0x0
 
@@ -40,11 +40,9 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;-><init>(IZZII)V
 
-    sput-object v6, Lcom/google/android/gms/common/internal/RootTelemetryConfigManager;->zzb:Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;
+    sput-object v0, Lcom/google/android/gms/common/internal/RootTelemetryConfigManager;->zzb:Lcom/google/android/gms/common/internal/RootTelemetryConfiguration;
 
     return-void
 .end method

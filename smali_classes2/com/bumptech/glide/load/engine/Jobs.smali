@@ -64,12 +64,11 @@
 
     iget-object p0, p0, Lcom/bumptech/glide/load/engine/Jobs;->onlyCacheJobs:Ljava/util/Map;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/bumptech/glide/load/engine/Jobs;->jobs:Ljava/util/Map;
 
-    :goto_0
     return-object p0
 .end method
 

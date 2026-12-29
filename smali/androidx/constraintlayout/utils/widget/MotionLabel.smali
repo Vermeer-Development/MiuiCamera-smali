@@ -729,7 +729,7 @@
 
     iget v2, v2, Landroid/graphics/Paint$FontMetrics;->ascent:F
 
-    invoke-static {v4, v2, v0, v3}, LA/A2;->b(FFFF)F
+    invoke-static {v4, v2, v0, v3}, LC/H;->a(FFFF)F
 
     move-result v3
 
@@ -1263,7 +1263,7 @@
     :cond_8
     invoke-virtual {p0, p2}, Landroid/graphics/Paint;->setTextSkewX(F)V
 
-    goto :goto_4
+    return-void
 
     :cond_9
     iget-object p3, p0, Landroidx/constraintlayout/utils/widget/MotionLabel;->mPaint:Landroid/text/TextPaint;
@@ -1276,7 +1276,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/utils/widget/MotionLabel;->setTypeface(Landroid/graphics/Typeface;)V
 
-    :goto_4
     return-void
 .end method
 
@@ -2477,11 +2476,17 @@
     :goto_1
     iget-boolean v2, p0, Landroidx/constraintlayout/utils/widget/MotionLabel;->mUseOutline:Z
 
-    if-nez v2, :cond_6
+    if-nez v2, :cond_7
 
-    if-nez v0, :cond_7
+    if-nez v0, :cond_6
+
+    goto :goto_2
 
     :cond_6
+    return-void
+
+    :cond_7
+    :goto_2
     int-to-float p1, p1
 
     int-to-float p2, p2
@@ -2496,7 +2501,6 @@
     .line 21
     invoke-virtual {p0, v1}, Landroidx/constraintlayout/utils/widget/MotionLabel;->buildShape(F)V
 
-    :cond_7
     return-void
 .end method
 
@@ -2737,7 +2741,7 @@
 
     invoke-virtual {p1, p0}, Landroid/graphics/Paint;->set(Landroid/graphics/Paint;)V
 
-    goto :goto_2
+    return-void
 
     :cond_6
     iget v0, p0, Landroidx/constraintlayout/utils/widget/MotionLabel;->mPaddingLeft:I
@@ -2816,7 +2820,6 @@
 
     invoke-virtual {p1, p0}, Landroid/graphics/Path;->transform(Landroid/graphics/Matrix;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -3047,17 +3050,16 @@
 
     iput v5, p0, Landroidx/constraintlayout/utils/widget/MotionLabel;->mTextPanX:F
 
-    goto :goto_1
+    return-void
 
     :cond_5
     iput v4, p0, Landroidx/constraintlayout/utils/widget/MotionLabel;->mTextPanX:F
 
-    goto :goto_1
+    return-void
 
     :cond_6
     iput v3, p0, Landroidx/constraintlayout/utils/widget/MotionLabel;->mTextPanX:F
 
-    :goto_1
     return-void
 .end method
 

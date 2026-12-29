@@ -3,81 +3,38 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/recyclerview/widget/RecyclerView;
-
-.field public final synthetic b:Ljava/util/ArrayList;
+.field public final synthetic a:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/recyclerview/widget/RecyclerView;Ljava/util/ArrayList;)V
+.method public synthetic constructor <init>(F)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/features/mode/capture/t;->a:Landroidx/recyclerview/widget/RecyclerView;
-
-    iput-object p2, p0, Lcom/android/camera/features/mode/capture/t;->b:Ljava/util/ArrayList;
+    iput p1, p0, Lcom/android/camera/features/mode/capture/t;->a:F
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 4
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    const/4 v0, 0x0
+    check-cast p1, LX3/s;
 
-    :goto_0
-    iget-object v1, p0, Lcom/android/camera/features/mode/capture/t;->a:Landroidx/recyclerview/widget/RecyclerView;
+    const/high16 v0, 0x42480000    # 50.0f
 
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
+    iget p0, p0, Lcom/android/camera/features/mode/capture/t;->a:F
 
-    move-result v2
+    add-float/2addr p0, v0
 
-    if-ge v0, v2, :cond_1
+    invoke-interface {p1, p0}, LX3/s;->setGainValue(F)V
 
-    add-int/lit8 v2, v0, 0x1
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Ljava/lang/Integer;
-
-    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
-
-    move-result v3
-
-    mul-int/2addr v3, v2
-
-    invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v0
-
-    int-to-float v1, v3
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationX(F)V
-
-    iget-object v1, p0, Lcom/android/camera/features/mode/capture/t;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_0
-
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :cond_0
-    move v0, v2
-
-    goto :goto_0
-
-    :cond_1
     return-void
 .end method

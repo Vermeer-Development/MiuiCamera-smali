@@ -126,7 +126,7 @@
 
     const-string v9, "Found PersistPtrFullBlock at "
 
-    invoke-static {v4, v9, v7}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v9, v7}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v9
 
@@ -159,7 +159,7 @@
 
     const-string v9, "Found PersistPtrIncrementalBlock at "
 
-    invoke-static {v4, v9, v7}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v9, v7}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
@@ -224,19 +224,21 @@
 
     invoke-virtual {v11, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v9, Ljava/lang/StringBuilder;
+    sget-object v9, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    new-instance v11, Ljava/lang/StringBuilder;
 
     const-string v12, "    That sheet lives at "
 
-    invoke-direct {v9, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v11, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v11
 
-    invoke-virtual {v11, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v9, v11}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     invoke-virtual {v10}, Ljava/lang/Integer;->intValue()I
 
@@ -246,47 +248,53 @@
 
     move-result-object v9
 
-    new-instance v10, Ljava/lang/StringBuilder;
+    sget-object v10, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    new-instance v11, Ljava/lang/StringBuilder;
 
     const-string v12, "    The record at that pos is of type "
 
-    invoke-direct {v10, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v11, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v9}, Lorg/apache/poi/hslf/record/Record;->getRecordType()J
 
     move-result-wide v12
 
-    invoke-virtual {v10, v12, v13}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v11, v12, v13}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-virtual {v11, v10}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v10, v11}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v10, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-virtual {v10}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    invoke-virtual {v11}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v11
 
     const-string v12, "    The record at that pos has class "
 
-    invoke-virtual {v12, v10}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v12, v11}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-virtual {v11, v10}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v10, v11}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     instance-of v9, v9, Lorg/apache/poi/hslf/record/PositionDependentRecord;
 
     if-nez v9, :cond_2
 
-    const-string v9, "    ** The record class isn\'t position aware! **"
+    sget-object v9, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-virtual {v11, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    const-string v10, "    ** The record class isn\'t position aware! **"
+
+    invoke-virtual {v9, v10}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_2
     add-int/lit8 v8, v8, 0x1
@@ -336,7 +344,7 @@
 
     const-string v9, "Found UserEditAtom at "
 
-    invoke-static {v3, v9, v7}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v9, v7}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v9
 
@@ -353,6 +361,8 @@
     move-result-object v9
 
     invoke-virtual {v8, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v8, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v9, Ljava/lang/StringBuilder;
 
@@ -372,6 +382,8 @@
 
     invoke-virtual {v8, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v8, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v9, Ljava/lang/StringBuilder;
 
     const-string v10, "  persistPointersOffset  = "
@@ -390,6 +402,8 @@
 
     invoke-virtual {v8, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v8, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v9, Ljava/lang/StringBuilder;
 
     const-string v10, "  docPersistRef          = "
@@ -407,6 +421,8 @@
     move-result-object v9
 
     invoke-virtual {v8, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v8, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v9, Ljava/lang/StringBuilder;
 
@@ -450,11 +466,15 @@
 
     invoke-virtual {v0}, Lorg/apache/poi/hslf/HSLFSlideShow;->getCurrentUserAtom()Lorg/apache/poi/hslf/record/CurrentUserAtom;
 
-    move-result-object v0
+    move-result-object p0
+
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     const-string v1, "Checking Current User Atom"
 
-    invoke-virtual {p0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -462,7 +482,7 @@
 
     invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Lorg/apache/poi/hslf/record/CurrentUserAtom;->getCurrentEditOffset()J
+    invoke-virtual {p0}, Lorg/apache/poi/hslf/record/CurrentUserAtom;->getCurrentEditOffset()J
 
     move-result-wide v3
 
@@ -470,9 +490,11 @@
 
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {p0, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v0, p0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     invoke-virtual {p0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 

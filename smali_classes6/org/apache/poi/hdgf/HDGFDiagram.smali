@@ -281,6 +281,8 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "Trailer has type "
@@ -301,6 +303,8 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "Trailer has length "
@@ -320,6 +324,8 @@
     move-result-object v1
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -370,19 +376,11 @@
 
     sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    const-string v5, "Looking at pointer "
 
-    const-string v6, "Looking at pointer "
+    invoke-static {v5, v1, v4}, LAc/N;->k(Ljava/lang/String;ILjava/io/PrintStream;)V
 
-    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -416,6 +414,8 @@
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     new-instance v5, Ljava/lang/StringBuilder;
 
     const-string v7, "\tOffset is "
@@ -447,6 +447,8 @@
     move-result-object v5
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -482,6 +484,8 @@
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     new-instance v5, Ljava/lang/StringBuilder;
 
     const-string v7, "\tLength is "
@@ -513,6 +517,8 @@
     move-result-object v5
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -546,6 +552,8 @@
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     new-instance v5, Ljava/lang/StringBuilder;
 
     const-string v7, "\tCompressed is "
@@ -564,23 +572,25 @@
 
     invoke-virtual {v4, v3}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    sget-object v3, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
+    new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v5, "\tStream is "
 
-    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v5
 
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-virtual {v4, v3}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     instance-of v3, v2, Lorg/apache/poi/hdgf/streams/PointerContainingStream;
 
@@ -592,17 +602,19 @@
 
     invoke-virtual {v3}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
 
-    move-result-object v5
+    move-result-object v4
 
-    if-eqz v5, :cond_0
+    if-eqz v4, :cond_0
 
     invoke-virtual {v3}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
 
-    move-result-object v5
+    move-result-object v4
 
-    array-length v5, v5
+    array-length v4, v4
 
-    if-lez v5, :cond_0
+    if-lez v4, :cond_0
+
+    sget-object v4, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -653,7 +665,7 @@
 
     const-string v8, " - Type is "
 
-    invoke-static {v4, v6, v8}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v6, v8}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
 
@@ -681,15 +693,13 @@
 
     invoke-virtual {v7, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    sget-object v7, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
-    invoke-direct {v8, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v8, " - Length is "
 
-    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {v4, v6, v8}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v9, " - Length is "
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v8
 
     invoke-virtual {v5}, Lorg/apache/poi/hdgf/pointers/Pointer;->getLength()I
 
@@ -733,6 +743,8 @@
     invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     check-cast v2, Lorg/apache/poi/hdgf/streams/StringsStream;
+
+    sget-object v3, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     new-instance v4, Ljava/lang/StringBuilder;
 

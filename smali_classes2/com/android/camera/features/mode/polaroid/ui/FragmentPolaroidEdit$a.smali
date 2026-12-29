@@ -36,11 +36,11 @@
 
     iget-object p0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit$a;->a:Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;
 
-    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->d:LG1/n;
+    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->d:LI1/m;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LG1/n;->b:Ljava/lang/Object;
+    iget-object p1, p1, LI1/m;->a:Ljava/lang/Object;
 
     check-cast p1, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;
 
@@ -75,7 +75,7 @@
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
+    invoke-static {p1, p0}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     return-void
 .end method

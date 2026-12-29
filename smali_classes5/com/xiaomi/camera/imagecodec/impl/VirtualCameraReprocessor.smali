@@ -1014,13 +1014,13 @@
 
     const-string v8, "] output["
 
-    invoke-static {v1, v2, v6, v7, v8}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v2, v6, v7, v8}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
     const-string v2, "@"
 
-    invoke-static {v1, v3, v7, v4, v2}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v3, v7, v4, v2}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1090,11 +1090,6 @@
     move-result-object p2
 
     goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto/16 :goto_4
 
     :cond_0
     iget-object p2, p0, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;->mPicImageReader:Landroid/media/ImageReader;
@@ -1258,12 +1253,16 @@
     :try_end_0
     .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_5
+    goto :goto_4
 
-    :goto_4
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_5
+    :goto_4
     sget-object p0, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;->TAG:Ljava/lang/String;
 
     const-string p1, "createReprocessSession<<"
@@ -1532,7 +1531,7 @@
 
     const-string v3, "@"
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1776,7 +1775,7 @@
     :try_end_0
     .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1787,7 +1786,6 @@
 
     invoke-static {p1, v0, p0}, Lcom/xiaomi/engine/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -1817,7 +1815,7 @@
 .end method
 
 .method private reprocessImage()V
-    .locals 17
+    .locals 18
     .annotation build Landroidx/annotation/WorkerThread;
     .end annotation
 
@@ -1961,6 +1959,8 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    move v15, v12
+
     move-object/from16 v16, v13
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -1984,6 +1984,8 @@
 
     if-eqz v13, :cond_2
 
+    move/from16 v17, v15
+
     sget-object v15, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AE_TARGET_FPS_RANGE:Landroid/hardware/camera2/CaptureRequest$Key;
 
     invoke-virtual {v7, v15, v13}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
@@ -2001,6 +2003,8 @@
     goto/16 :goto_3
 
     :cond_2
+    move/from16 v17, v15
+
     :goto_0
     const/16 v13, 0x23
 
@@ -2100,9 +2104,7 @@
     :goto_1
     sget-object v0, Landroid/hardware/camera2/CaptureRequest;->JPEG_ORIENTATION:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    const/4 v4, 0x0
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
@@ -2287,7 +2289,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
     monitor-exit v1
@@ -2326,7 +2328,7 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     iget-object v1, p0, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;->mReprocessHandler:Landroid/os/Handler;
@@ -2360,7 +2362,7 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/engine/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const-string v1, "sendReprocessRequest: send MSG_REPROCESS_IMG"
@@ -2373,10 +2375,9 @@
 
     invoke-virtual {p0, v2, v0, v1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    :goto_0
     return-void
 
-    :goto_1
+    :goto_0
     :try_start_2
     monitor-exit v2
     :try_end_2
@@ -2384,7 +2385,7 @@
 
     throw p0
 
-    :goto_2
+    :goto_1
     :try_start_3
     monitor-exit v1
     :try_end_3
@@ -2696,7 +2697,7 @@
 
     const-string v3, "@"
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 

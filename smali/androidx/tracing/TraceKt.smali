@@ -15,20 +15,20 @@
         "Lkotlin/Function0;",
         "block",
         "trace",
-        "(Ljava/lang/String;Lzf/a;)Ljava/lang/Object;",
+        "(Ljava/lang/String;LCf/a;)Ljava/lang/Object;",
         "lazyLabel",
-        "(Lzf/a;Lzf/a;)Ljava/lang/Object;",
+        "(LCf/a;LCf/a;)Ljava/lang/Object;",
         "methodName",
         "",
         "cookie",
         "Lkotlin/Function1;",
-        "Lof/e;",
+        "Lrf/e;",
         "",
         "traceAsync",
-        "(Ljava/lang/String;ILzf/l;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/String;ILCf/l;Lrf/e;)Ljava/lang/Object;",
         "lazyMethodName",
         "lazyCookie",
-        "(Lzf/a;Lzf/a;Lzf/a;)Ljava/lang/Object;",
+        "(LCf/a;LCf/a;LCf/a;)Ljava/lang/Object;",
         "tracing-ktx_release"
     }
     k = 0x2
@@ -42,62 +42,17 @@
 
 
 # direct methods
-.method public static final trace(Ljava/lang/String;Lzf/a;)Ljava/lang/Object;
+.method public static final trace(LCf/a;LCf/a;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Ljava/lang/String;",
-            "Lzf/a<",
-            "+TT;>;)TT;"
-        }
-    .end annotation
-
-    const-string v0, "label"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "block"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 1
-    invoke-static {p0}, Landroidx/tracing/Trace;->beginSection(Ljava/lang/String;)V
-
-    .line 2
-    :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
-
-    move-result-object p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 3
-    invoke-static {}, Landroidx/tracing/Trace;->endSection()V
-
-    return-object p0
-
-    :catchall_0
-    move-exception p0
-
-    invoke-static {}, Landroidx/tracing/Trace;->endSection()V
-
-    throw p0
-.end method
-
-.method public static final trace(Lzf/a;Lzf/a;)Ljava/lang/Object;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
@@ -118,7 +73,7 @@
     if-eqz v0, :cond_0
 
     .line 5
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -129,7 +84,7 @@
     .line 6
     :cond_0
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
     :try_end_0
@@ -154,7 +109,145 @@
     throw p0
 .end method
 
-.method public static final traceAsync(Ljava/lang/String;ILzf/l;Lof/e;)Ljava/lang/Object;
+.method public static final trace(Ljava/lang/String;LCf/a;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/String;",
+            "LCf/a<",
+            "+TT;>;)TT;"
+        }
+    .end annotation
+
+    const-string v0, "label"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "block"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 1
+    invoke-static {p0}, Landroidx/tracing/Trace;->beginSection(Ljava/lang/String;)V
+
+    .line 2
+    :try_start_0
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
+
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 3
+    invoke-static {}, Landroidx/tracing/Trace;->endSection()V
+
+    return-object p0
+
+    :catchall_0
+    move-exception p0
+
+    invoke-static {}, Landroidx/tracing/Trace;->endSection()V
+
+    throw p0
+.end method
+
+.method public static final traceAsync(LCf/a;LCf/a;LCf/a;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "LCf/a<",
+            "Ljava/lang/String;",
+            ">;",
+            "LCf/a<",
+            "Ljava/lang/Integer;",
+            ">;",
+            "LCf/a<",
+            "+TT;>;)TT;"
+        }
+    .end annotation
+
+    const-string v0, "lazyMethodName"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "lazyCookie"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "block"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    invoke-static {}, Landroidx/tracing/Trace;->isEnabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 6
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/String;
+
+    .line 7
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    .line 8
+    invoke-static {p0, p1}, Landroidx/tracing/Trace;->beginAsyncSection(Ljava/lang/String;I)V
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    const/4 p1, 0x0
+
+    .line 9
+    :goto_0
+    :try_start_0
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
+
+    move-result-object p2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-eqz p0, :cond_1
+
+    .line 10
+    invoke-static {p0, p1}, Landroidx/tracing/Trace;->endAsyncSection(Ljava/lang/String;I)V
+
+    :cond_1
+    return-object p2
+
+    :catchall_0
+    move-exception p2
+
+    if-eqz p0, :cond_2
+
+    invoke-static {p0, p1}, Landroidx/tracing/Trace;->endAsyncSection(Ljava/lang/String;I)V
+
+    :cond_2
+    throw p2
+.end method
+
+.method public static final traceAsync(Ljava/lang/String;ILCf/l;Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -163,13 +256,13 @@
             ">(",
             "Ljava/lang/String;",
             "I",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -200,12 +293,12 @@
     :cond_0
     new-instance v0, Landroidx/tracing/TraceKt$traceAsync$1;
 
-    invoke-direct {v0, p3}, Landroidx/tracing/TraceKt$traceAsync$1;-><init>(Lof/e;)V
+    invoke-direct {v0, p3}, Landroidx/tracing/TraceKt$traceAsync$1;-><init>(Lrf/e;)V
 
     :goto_0
     iget-object p3, v0, Landroidx/tracing/TraceKt$traceAsync$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     .line 1
     iget v2, v0, Landroidx/tracing/TraceKt$traceAsync$1;->label:I
@@ -223,7 +316,7 @@
     check-cast p0, Ljava/lang/String;
 
     :try_start_0
-    invoke-static {p3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -244,7 +337,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, Lnf/j;->b(Ljava/lang/Object;)V
 
     .line 2
     invoke-static {p0, p1}, Landroidx/tracing/Trace;->beginAsyncSection(Ljava/lang/String;I)V
@@ -257,7 +350,7 @@
 
     iput v3, v0, Landroidx/tracing/TraceKt$traceAsync$1;->label:I
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p3
     :try_end_1
@@ -280,100 +373,7 @@
     throw p2
 .end method
 
-.method public static final traceAsync(Lzf/a;Lzf/a;Lzf/a;)Ljava/lang/Object;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lzf/a<",
-            "Ljava/lang/String;",
-            ">;",
-            "Lzf/a<",
-            "Ljava/lang/Integer;",
-            ">;",
-            "Lzf/a<",
-            "+TT;>;)TT;"
-        }
-    .end annotation
-
-    const-string v0, "lazyMethodName"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "lazyCookie"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "block"
-
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 5
-    invoke-static {}, Landroidx/tracing/Trace;->isEnabled()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    .line 6
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/String;
-
-    .line 7
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Number;
-
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
-
-    move-result p1
-
-    .line 8
-    invoke-static {p0, p1}, Landroidx/tracing/Trace;->beginAsyncSection(Ljava/lang/String;I)V
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    const/4 p1, 0x0
-
-    .line 9
-    :goto_0
-    :try_start_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
-
-    move-result-object p2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    if-eqz p0, :cond_1
-
-    .line 10
-    invoke-static {p0, p1}, Landroidx/tracing/Trace;->endAsyncSection(Ljava/lang/String;I)V
-
-    :cond_1
-    return-object p2
-
-    :catchall_0
-    move-exception p2
-
-    if-eqz p0, :cond_2
-
-    invoke-static {p0, p1}, Landroidx/tracing/Trace;->endAsyncSection(Ljava/lang/String;I)V
-
-    :cond_2
-    throw p2
-.end method
-
-.method private static final traceAsync$$forInline(Ljava/lang/String;ILzf/l;Lof/e;)Ljava/lang/Object;
+.method private static final traceAsync$$forInline(Ljava/lang/String;ILCf/l;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -382,13 +382,13 @@
             ">(",
             "Ljava/lang/String;",
             "I",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -397,7 +397,7 @@
     invoke-static {p0, p1}, Landroidx/tracing/Trace;->beginAsyncSection(Ljava/lang/String;I)V
 
     :try_start_0
-    invoke-interface {p2, p3}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p3}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0

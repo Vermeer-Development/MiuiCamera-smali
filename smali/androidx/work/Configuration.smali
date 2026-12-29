@@ -28,11 +28,11 @@
         "Ljava/util/concurrent/Executor;",
         "getExecutor",
         "()Ljava/util/concurrent/Executor;",
-        "Lof/h;",
+        "Lrf/g;",
         "workerCoroutineContext",
-        "Lof/h;",
+        "Lrf/g;",
         "getWorkerCoroutineContext",
-        "()Lof/h;",
+        "()Lrf/g;",
         "taskExecutor",
         "getTaskExecutor",
         "Landroidx/work/Clock;",
@@ -168,7 +168,7 @@
 
 .field private final tracer:Landroidx/work/Tracer;
 
-.field private final workerCoroutineContext:Lof/h;
+.field private final workerCoroutineContext:Lrf/g;
 
 .field private final workerExecutionExceptionHandler:Landroidx/core/util/Consumer;
     .annotation system Ldalvik/annotation/Signature;
@@ -217,7 +217,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p1}, Landroidx/work/Configuration$Builder;->getWorkerContext$work_runtime_release()Lof/h;
+    invoke-virtual {p1}, Landroidx/work/Configuration$Builder;->getWorkerContext$work_runtime_release()Lrf/g;
 
     move-result-object v0
 
@@ -231,7 +231,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0}, Landroidx/work/ConfigurationKt;->access$asExecutor(Lof/h;)Ljava/util/concurrent/Executor;
+    invoke-static {v0}, Landroidx/work/ConfigurationKt;->access$asExecutor(Lrf/g;)Ljava/util/concurrent/Executor;
 
     move-result-object v1
 
@@ -258,18 +258,18 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {v1}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {v1}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object v0
 
     goto :goto_1
 
     :cond_2
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
     :cond_3
     :goto_1
-    iput-object v0, p0, Landroidx/work/Configuration;->workerCoroutineContext:Lof/h;
+    iput-object v0, p0, Landroidx/work/Configuration;->workerCoroutineContext:Lrf/g;
 
     invoke-virtual {p1}, Landroidx/work/Configuration$Builder;->getTaskExecutor$work_runtime_release()Ljava/util/concurrent/Executor;
 
@@ -585,10 +585,10 @@
     return-object p0
 .end method
 
-.method public final getWorkerCoroutineContext()Lof/h;
+.method public final getWorkerCoroutineContext()Lrf/g;
     .locals 0
 
-    iget-object p0, p0, Landroidx/work/Configuration;->workerCoroutineContext:Lof/h;
+    iget-object p0, p0, Landroidx/work/Configuration;->workerCoroutineContext:Lrf/g;
 
     return-object p0
 .end method

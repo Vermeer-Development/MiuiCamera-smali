@@ -184,7 +184,7 @@
 
 # virtual methods
 .method public final declared-synchronized zzc(IIJJI)V
-    .locals 18
+    .locals 17
 
     move-object/from16 v1, p0
 
@@ -260,7 +260,7 @@
     :cond_1
     new-instance v2, Lcom/google/android/gms/common/internal/TelemetryData;
 
-    new-instance v17, Lcom/google/android/gms/common/internal/MethodInvocation;
+    new-instance v5, Lcom/google/android/gms/common/internal/MethodInvocation;
 
     const/4 v14, 0x0
 
@@ -272,8 +272,6 @@
 
     const/4 v13, 0x0
 
-    move-object/from16 v5, v17
-
     move/from16 v7, p2
 
     move-wide/from16 v9, p3
@@ -284,7 +282,7 @@
 
     invoke-direct/range {v5 .. v16}, Lcom/google/android/gms/common/internal/MethodInvocation;-><init>(IIIJJLjava/lang/String;Ljava/lang/String;II)V
 
-    filled-new-array/range {v17 .. v17}, [Lcom/google/android/gms/common/internal/MethodInvocation;
+    filled-new-array {v5}, [Lcom/google/android/gms/common/internal/MethodInvocation;
 
     move-result-object v5
 

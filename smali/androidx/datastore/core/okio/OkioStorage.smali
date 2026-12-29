@@ -43,16 +43,16 @@
         "Lkotlin/Function0;",
         "producePath",
         "<init>",
-        "(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;Lzf/p;Lzf/a;)V",
+        "(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;LCf/p;LCf/a;)V",
         "Landroidx/datastore/core/StorageConnection;",
         "createConnection",
         "()Landroidx/datastore/core/StorageConnection;",
         "Lokio/FileSystem;",
         "Landroidx/datastore/core/okio/OkioSerializer;",
-        "Lzf/p;",
-        "Lzf/a;",
+        "LCf/p;",
+        "LCf/a;",
         "canonicalPath$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getCanonicalPath",
         "()Lokio/Path;",
         "canonicalPath",
@@ -86,12 +86,12 @@
 
 
 # instance fields
-.field private final canonicalPath$delegate:Lkf/f;
+.field private final canonicalPath$delegate:Lnf/e;
 
-.field private final coordinatorProducer:Lzf/p;
+.field private final coordinatorProducer:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
+            "LCf/p<",
             "Lokio/Path;",
             "Lokio/FileSystem;",
             "Landroidx/datastore/core/InterProcessCoordinator;",
@@ -102,10 +102,10 @@
 
 .field private final fileSystem:Lokio/FileSystem;
 
-.field private final producePath:Lzf/a;
+.field private final producePath:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Lokio/Path;",
             ">;"
         }
@@ -149,7 +149,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;Lzf/p;Lzf/a;)V
+.method public constructor <init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;LCf/p;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -157,7 +157,7 @@
             "Lokio/FileSystem;",
             "Landroidx/datastore/core/okio/OkioSerializer<",
             "TT;>;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Lokio/Path;",
             "-",
@@ -165,7 +165,7 @@
             "+",
             "Landroidx/datastore/core/InterProcessCoordinator;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "Lokio/Path;",
             ">;)V"
         }
@@ -197,26 +197,26 @@
     iput-object p2, p0, Landroidx/datastore/core/okio/OkioStorage;->serializer:Landroidx/datastore/core/okio/OkioSerializer;
 
     .line 4
-    iput-object p3, p0, Landroidx/datastore/core/okio/OkioStorage;->coordinatorProducer:Lzf/p;
+    iput-object p3, p0, Landroidx/datastore/core/okio/OkioStorage;->coordinatorProducer:LCf/p;
 
     .line 5
-    iput-object p4, p0, Landroidx/datastore/core/okio/OkioStorage;->producePath:Lzf/a;
+    iput-object p4, p0, Landroidx/datastore/core/okio/OkioStorage;->producePath:LCf/a;
 
     .line 6
     new-instance p1, Landroidx/datastore/core/okio/OkioStorage$canonicalPath$2;
 
     invoke-direct {p1, p0}, Landroidx/datastore/core/okio/OkioStorage$canonicalPath$2;-><init>(Landroidx/datastore/core/okio/OkioStorage;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/datastore/core/okio/OkioStorage;->canonicalPath$delegate:Lkf/f;
+    iput-object p1, p0, Landroidx/datastore/core/okio/OkioStorage;->canonicalPath$delegate:Lnf/e;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;Lzf/p;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;LCf/p;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
     and-int/lit8 p5, p5, 0x4
@@ -228,7 +228,7 @@
 
     .line 8
     :cond_0
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/datastore/core/okio/OkioStorage;-><init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;Lzf/p;Lzf/a;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/datastore/core/okio/OkioStorage;-><init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;LCf/p;LCf/a;)V
 
     return-void
 .end method
@@ -259,10 +259,10 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$getProducePath$p(Landroidx/datastore/core/okio/OkioStorage;)Lzf/a;
+.method public static final synthetic access$getProducePath$p(Landroidx/datastore/core/okio/OkioStorage;)LCf/a;
     .locals 0
 
-    iget-object p0, p0, Landroidx/datastore/core/okio/OkioStorage;->producePath:Lzf/a;
+    iget-object p0, p0, Landroidx/datastore/core/okio/OkioStorage;->producePath:LCf/a;
 
     return-object p0
 .end method
@@ -270,9 +270,9 @@
 .method private final getCanonicalPath()Lokio/Path;
     .locals 0
 
-    iget-object p0, p0, Landroidx/datastore/core/okio/OkioStorage;->canonicalPath$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/datastore/core/okio/OkioStorage;->canonicalPath$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -322,7 +322,7 @@
 
     monitor-exit v2
 
-    new-instance v0, Landroidx/datastore/core/okio/OkioStorageConnection;
+    new-instance v5, Landroidx/datastore/core/okio/OkioStorageConnection;
 
     iget-object v6, p0, Landroidx/datastore/core/okio/OkioStorage;->fileSystem:Lokio/FileSystem;
 
@@ -332,19 +332,19 @@
 
     iget-object v8, p0, Landroidx/datastore/core/okio/OkioStorage;->serializer:Landroidx/datastore/core/okio/OkioSerializer;
 
-    iget-object v1, p0, Landroidx/datastore/core/okio/OkioStorage;->coordinatorProducer:Lzf/p;
+    iget-object v0, p0, Landroidx/datastore/core/okio/OkioStorage;->coordinatorProducer:LCf/p;
 
     invoke-direct {p0}, Landroidx/datastore/core/okio/OkioStorage;->getCanonicalPath()Lokio/Path;
 
-    move-result-object v2
-
-    iget-object v3, p0, Landroidx/datastore/core/okio/OkioStorage;->fileSystem:Lokio/FileSystem;
-
-    invoke-interface {v1, v2, v3}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object v1
 
-    move-object v9, v1
+    iget-object v2, p0, Landroidx/datastore/core/okio/OkioStorage;->fileSystem:Lokio/FileSystem;
+
+    invoke-interface {v0, v1, v2}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v9, v0
 
     check-cast v9, Landroidx/datastore/core/InterProcessCoordinator;
 
@@ -352,14 +352,14 @@
 
     invoke-direct {v10, p0}, Landroidx/datastore/core/okio/OkioStorage$createConnection$2;-><init>(Landroidx/datastore/core/okio/OkioStorage;)V
 
-    move-object v5, v0
+    invoke-direct/range {v5 .. v10}, Landroidx/datastore/core/okio/OkioStorageConnection;-><init>(Lokio/FileSystem;Lokio/Path;Landroidx/datastore/core/okio/OkioSerializer;Landroidx/datastore/core/InterProcessCoordinator;LCf/a;)V
 
-    invoke-direct/range {v5 .. v10}, Landroidx/datastore/core/okio/OkioStorageConnection;-><init>(Lokio/FileSystem;Lokio/Path;Landroidx/datastore/core/okio/OkioSerializer;Landroidx/datastore/core/InterProcessCoordinator;Lzf/a;)V
-
-    return-object v0
+    return-object v5
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 

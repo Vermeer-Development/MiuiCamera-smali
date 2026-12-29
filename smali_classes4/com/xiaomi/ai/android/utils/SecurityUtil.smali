@@ -60,7 +60,7 @@
 
     const-string v0, "aesEncrypt: msg is empty"
 
-    invoke-static {p0, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 

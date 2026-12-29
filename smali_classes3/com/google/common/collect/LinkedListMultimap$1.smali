@@ -84,11 +84,10 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/google/common/collect/LinkedListMultimap$KeyList;->count:I
 
-    :goto_0
     return p0
 .end method

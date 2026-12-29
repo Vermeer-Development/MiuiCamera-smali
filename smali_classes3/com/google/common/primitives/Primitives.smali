@@ -4,7 +4,7 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/primitives/ElementTypesAreNonnullByDefault;
@@ -246,13 +246,10 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static wrap(Ljava/lang/Class;)Ljava/lang/Class;
@@ -281,11 +278,8 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method

@@ -235,7 +235,7 @@
 
     const-string v1, "Unsupported static paylod type "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -286,7 +286,7 @@
 .method public build()Lcom/google/android/exoplayer2/source/rtsp/MediaDescription;
     .locals 4
 
-    const-string/jumbo v0, "rtpmap"
+    const-string v0, "rtpmap"
 
     :try_start_0
     iget-object v1, p0, Lcom/google/android/exoplayer2/source/rtsp/MediaDescription$Builder;->attributes:Ljava/util/HashMap;
@@ -317,11 +317,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     iget v0, p0, Lcom/google/android/exoplayer2/source/rtsp/MediaDescription$Builder;->payloadType:I
 
@@ -350,7 +345,9 @@
 
     return-object v1
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/IllegalStateException;
 
     invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/Throwable;)V

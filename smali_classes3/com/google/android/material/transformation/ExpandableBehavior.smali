@@ -76,24 +76,27 @@
 
     iget p0, p0, Lcom/google/android/material/transformation/ExpandableBehavior;->currentState:I
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     const/4 p1, 0x2
 
-    if-ne p0, p1, :cond_1
+    if-ne p0, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    move v0, v1
+    return v0
 
     :cond_1
-    return v0
+    :goto_0
+    return v1
 
     :cond_2
     iget p0, p0, Lcom/google/android/material/transformation/ExpandableBehavior;->currentState:I
 
     if-ne p0, v1, :cond_3
 
-    move v0, v1
+    return v1
 
     :cond_3
     return v0

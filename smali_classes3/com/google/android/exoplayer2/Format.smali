@@ -209,11 +209,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/Format;->DEFAULT:Lcom/google/android/exoplayer2/Format;
 
-    new-instance v0, LA/P2;
+    new-instance v0, LQ1/w;
 
-    const/16 v1, 0x8
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, LA/P2;-><init>(I)V
+    invoke-direct {v0, v1}, LQ1/w;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Format;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -331,9 +331,7 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     goto :goto_0
 
@@ -523,7 +521,7 @@
     .line 34
     iput p1, p0, Lcom/google/android/exoplayer2/Format;->cryptoType:I
 
-    goto :goto_5
+    return-void
 
     .line 35
     :cond_6
@@ -533,7 +531,6 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/Format;->cryptoType:I
 
-    :goto_5
     return-void
 .end method
 
@@ -1160,13 +1157,10 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, p1
-
-    :goto_0
-    return-object p0
+    return-object p1
 .end method
 
 .method private static fromBundle(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/Format;
@@ -1784,7 +1778,7 @@
     :cond_0
     const-string v0, "id="
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -2574,7 +2568,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -2584,7 +2578,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto/16 :goto_1
+    goto/16 :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/Format;
@@ -2832,16 +2826,10 @@
 
     if-eqz p0, :cond_3
 
-    goto :goto_0
-
-    :cond_3
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_4
-    :goto_1
+    :cond_3
+    :goto_0
     return v1
 .end method
 
@@ -2861,7 +2849,9 @@
     goto :goto_0
 
     :cond_0
-    mul-int v1, v0, p0
+    mul-int/2addr v0, p0
+
+    return v0
 
     :cond_1
     :goto_0
@@ -3623,7 +3613,7 @@
 
     const-string v1, "])"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

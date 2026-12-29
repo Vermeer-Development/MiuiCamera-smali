@@ -182,31 +182,31 @@
 
     const/16 v0, 0x9
 
-    if-eq p2, v0, :cond_7
+    if-eq p2, v0, :cond_2
 
     const/16 v0, 0xa
 
-    if-eq p2, v0, :cond_7
+    if-eq p2, v0, :cond_2
 
     const/16 v0, 0xd
 
-    if-eq p2, v0, :cond_7
+    if-eq p2, v0, :cond_2
 
     const/16 v0, 0x20
 
-    if-eq p2, v0, :cond_7
+    if-eq p2, v0, :cond_2
 
     const/16 v0, 0x22
 
-    if-eq p2, v0, :cond_5
+    if-eq p2, v0, :cond_6
 
     const/16 v0, 0x27
 
-    if-eq p2, v0, :cond_5
+    if-eq p2, v0, :cond_6
 
     const/16 v0, 0x5b
 
-    if-eq p2, v0, :cond_4
+    if-eq p2, v0, :cond_5
 
     const/16 v0, 0x5d
 
@@ -214,7 +214,7 @@
 
     const/16 v0, 0x7b
 
-    if-eq p2, v0, :cond_2
+    if-eq p2, v0, :cond_4
 
     const/16 v0, 0x7d
 
@@ -236,38 +236,42 @@
 
     move-object v1, p0
 
-    move-object v2, p3
-
     move v3, p1
+
+    move-object v2, p3
 
     move-object v6, p4
 
     invoke-direct/range {v1 .. v6}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
 
-    move-result-object p3
+    move-result-object p0
 
-    move-object p4, p3
+    move-object v0, v1
 
-    check-cast p4, Landroidx/constraintlayout/core/parser/CLToken;
+    move v2, v3
 
-    int-to-long v0, p1
+    move-object p1, p0
 
-    invoke-virtual {p4, p2, v0, v1}, Landroidx/constraintlayout/core/parser/CLToken;->validate(CJ)Z
+    check-cast p1, Landroidx/constraintlayout/core/parser/CLToken;
 
-    move-result p1
+    int-to-long p3, v2
 
-    if-eqz p1, :cond_0
+    invoke-virtual {p1, p2, p3, p4}, Landroidx/constraintlayout/core/parser/CLToken;->validate(CJ)Z
 
-    goto/16 :goto_0
+    move-result p3
+
+    if-eqz p3, :cond_0
+
+    return-object p0
 
     :cond_0
-    new-instance p1, Landroidx/constraintlayout/core/parser/CLParsingException;
+    new-instance p0, Landroidx/constraintlayout/core/parser/CLParsingException;
 
     new-instance p3, Ljava/lang/StringBuilder;
 
-    const-string v0, "incorrect token <"
+    const-string p4, "incorrect token <"
 
-    invoke-direct {p3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
@@ -275,195 +279,209 @@
 
     invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget p0, p0, Landroidx/constraintlayout/core/parser/CLParser;->lineNumber:I
+    iget p2, v0, Landroidx/constraintlayout/core/parser/CLParser;->lineNumber:I
 
-    invoke-virtual {p3, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p2
 
-    invoke-direct {p1, p0, p4}, Landroidx/constraintlayout/core/parser/CLParsingException;-><init>(Ljava/lang/String;Landroidx/constraintlayout/core/parser/CLElement;)V
+    invoke-direct {p0, p2, p1}, Landroidx/constraintlayout/core/parser/CLParsingException;-><init>(Ljava/lang/String;Landroidx/constraintlayout/core/parser/CLElement;)V
 
-    throw p1
+    throw p0
 
     :cond_1
+    move-object v0, p0
+
+    move v2, p1
+
+    move-object v1, p3
+
+    move-object v5, p4
+
     sget-object v3, Landroidx/constraintlayout/core/parser/CLParser$TYPE;->KEY:Landroidx/constraintlayout/core/parser/CLParser$TYPE;
 
     const/4 v4, 0x1
 
-    move-object v0, p0
+    invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
 
-    move-object v1, p3
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    move-object v0, p0
 
     move v2, p1
 
+    move-object v1, p3
+
     move-object v5, p4
 
-    invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
+    const/4 p0, 0x1
 
-    move-result-object p3
+    add-int/lit8 p1, v2, 0x1
 
-    goto/16 :goto_0
+    array-length p2, v5
 
-    :pswitch_0
-    const/4 p2, 0x1
+    if-ge p1, p2, :cond_8
 
-    add-int/2addr p1, p2
+    aget-char p1, v5, p1
 
-    array-length v0, p4
+    const/16 p2, 0x2f
 
-    if-ge p1, v0, :cond_7
+    if-ne p1, p2, :cond_8
 
-    aget-char p1, p4, p1
+    iput-boolean p0, v0, Landroidx/constraintlayout/core/parser/CLParser;->hasComment:Z
 
-    const/16 p4, 0x2f
+    return-object v1
 
-    if-ne p1, p4, :cond_7
-
-    iput-boolean p2, p0, Landroidx/constraintlayout/core/parser/CLParser;->hasComment:Z
-
-    goto/16 :goto_0
-
+    :cond_2
     :pswitch_1
+    move-object v1, p3
+
+    goto :goto_1
+
+    :pswitch_2
+    move-object v0, p0
+
+    move v2, p1
+
+    move-object v1, p3
+
+    move-object v5, p4
+
     sget-object v3, Landroidx/constraintlayout/core/parser/CLParser$TYPE;->NUMBER:Landroidx/constraintlayout/core/parser/CLParser$TYPE;
 
     const/4 v4, 0x1
 
-    move-object v0, p0
-
-    move-object v1, p3
-
-    move v2, p1
-
-    move-object v5, p4
-
     invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
 
-    move-result-object p3
+    move-result-object p0
 
-    goto :goto_0
-
-    :cond_2
-    sget-object v3, Landroidx/constraintlayout/core/parser/CLParser$TYPE;->OBJECT:Landroidx/constraintlayout/core/parser/CLParser$TYPE;
-
-    const/4 v4, 0x1
-
-    move-object v0, p0
-
-    move-object v1, p3
-
-    move v2, p1
-
-    move-object v5, p4
-
-    invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
-
-    move-result-object p3
-
-    goto :goto_0
+    return-object p0
 
     :cond_3
-    add-int/lit8 p0, p1, -0x1
+    move v2, p1
 
-    int-to-long v0, p0
-
-    invoke-virtual {p3, v0, v1}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
-
-    invoke-virtual {p3}, Landroidx/constraintlayout/core/parser/CLElement;->getContainer()Landroidx/constraintlayout/core/parser/CLElement;
-
-    move-result-object p3
-
-    int-to-long p0, p1
-
-    invoke-virtual {p3, p0, p1}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
+    move-object v1, p3
 
     goto :goto_0
 
     :cond_4
+    move-object v0, p0
+
+    move v2, p1
+
+    move-object v1, p3
+
+    move-object v5, p4
+
+    sget-object v3, Landroidx/constraintlayout/core/parser/CLParser$TYPE;->OBJECT:Landroidx/constraintlayout/core/parser/CLParser$TYPE;
+
+    const/4 v4, 0x1
+
+    invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
+
+    move-result-object p0
+
+    return-object p0
+
+    :goto_0
+    add-int/lit8 p1, v2, -0x1
+
+    int-to-long p0, p1
+
+    invoke-virtual {v1, p0, p1}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
+
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/parser/CLElement;->getContainer()Landroidx/constraintlayout/core/parser/CLElement;
+
+    move-result-object p0
+
+    int-to-long p1, v2
+
+    invoke-virtual {p0, p1, p2}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
+
+    return-object p0
+
+    :cond_5
+    move-object v0, p0
+
+    move v2, p1
+
+    move-object v1, p3
+
+    move-object v5, p4
+
     sget-object v3, Landroidx/constraintlayout/core/parser/CLParser$TYPE;->ARRAY:Landroidx/constraintlayout/core/parser/CLParser$TYPE;
 
     const/4 v4, 0x1
 
-    move-object v0, p0
+    invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
 
-    move-object v1, p3
+    move-result-object p0
+
+    return-object p0
+
+    :cond_6
+    move-object v0, p0
 
     move v2, p1
 
+    move-object v1, p3
+
     move-object v5, p4
 
-    invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
+    instance-of p0, v1, Landroidx/constraintlayout/core/parser/CLObject;
 
-    move-result-object p3
-
-    goto :goto_0
-
-    :cond_5
-    instance-of p2, p3, Landroidx/constraintlayout/core/parser/CLObject;
-
-    if-eqz p2, :cond_6
+    if-eqz p0, :cond_7
 
     sget-object v3, Landroidx/constraintlayout/core/parser/CLParser$TYPE;->KEY:Landroidx/constraintlayout/core/parser/CLParser$TYPE;
 
     const/4 v4, 0x1
 
-    move-object v0, p0
-
-    move-object v1, p3
-
-    move v2, p1
-
-    move-object v5, p4
-
     invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
 
-    move-result-object p3
+    move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
-    :cond_6
+    :cond_7
     sget-object v3, Landroidx/constraintlayout/core/parser/CLParser$TYPE;->STRING:Landroidx/constraintlayout/core/parser/CLParser$TYPE;
 
     const/4 v4, 0x1
 
-    move-object v0, p0
-
-    move-object v1, p3
-
-    move v2, p1
-
-    move-object v5, p4
-
     invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/parser/CLParser;->createElement(Landroidx/constraintlayout/core/parser/CLElement;ILandroidx/constraintlayout/core/parser/CLParser$TYPE;Z[C)Landroidx/constraintlayout/core/parser/CLElement;
 
-    move-result-object p3
+    move-result-object p0
 
-    :cond_7
-    :goto_0
-    :pswitch_2
-    return-object p3
+    return-object p0
+
+    :cond_8
+    :goto_1
+    return-object v1
 
     nop
 
     :pswitch_data_0
     .packed-switch 0x2b
-        :pswitch_1
         :pswitch_2
         :pswitch_1
-        :pswitch_1
+        :pswitch_2
+        :pswitch_2
         :pswitch_0
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
         :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_1
     .end packed-switch
 .end method
 
@@ -490,7 +508,7 @@
 
 # virtual methods
 .method public parse()Landroidx/constraintlayout/core/parser/CLObject;
-    .locals 16
+    .locals 17
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroidx/constraintlayout/core/parser/CLParsingException;
@@ -553,7 +571,7 @@
     move v5, v7
 
     :goto_1
-    if-eq v5, v7, :cond_1a
+    if-eq v5, v7, :cond_1c
 
     .line 7
     invoke-static {v1}, Landroidx/constraintlayout/core/parser/CLObject;->allocate([C)Landroidx/constraintlayout/core/parser/CLObject;
@@ -575,7 +593,7 @@
     move-object v8, v7
 
     :goto_2
-    if-ge v5, v2, :cond_16
+    if-ge v5, v2, :cond_6
 
     .line 10
     aget-char v9, v1, v5
@@ -593,42 +611,57 @@
     :cond_3
     iget-boolean v10, v0, Landroidx/constraintlayout/core/parser/CLParser;->hasComment:Z
 
-    if-eqz v10, :cond_4
+    if-eqz v10, :cond_5
 
-    if-ne v9, v6, :cond_15
+    if-ne v9, v6, :cond_4
 
     .line 13
     iput-boolean v4, v0, Landroidx/constraintlayout/core/parser/CLParser;->hasComment:Z
 
-    :cond_4
-    if-nez v8, :cond_5
+    goto :goto_3
 
-    goto/16 :goto_5
+    :cond_4
+    move/from16 v16, v3
+
+    goto/16 :goto_7
+
+    :cond_5
+    :goto_3
+    if-nez v8, :cond_7
+
+    :cond_6
+    move/from16 v16, v3
+
+    goto/16 :goto_8
 
     .line 14
-    :cond_5
+    :cond_7
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->isDone()Z
 
     move-result v10
 
-    if-eqz v10, :cond_6
+    if-eqz v10, :cond_9
 
     .line 15
     invoke-direct {v0, v5, v9, v8, v1}, Landroidx/constraintlayout/core/parser/CLParser;->getNextJsonElement(ICLandroidx/constraintlayout/core/parser/CLElement;[C)Landroidx/constraintlayout/core/parser/CLElement;
 
     move-result-object v8
 
-    goto/16 :goto_4
+    :cond_8
+    :goto_4
+    move/from16 v16, v3
+
+    goto/16 :goto_6
 
     .line 16
-    :cond_6
+    :cond_9
     instance-of v10, v8, Landroidx/constraintlayout/core/parser/CLObject;
 
     const/16 v11, 0x7d
 
-    if-eqz v10, :cond_8
+    if-eqz v10, :cond_b
 
-    if-ne v9, v11, :cond_7
+    if-ne v9, v11, :cond_a
 
     add-int/lit8 v9, v5, -0x1
 
@@ -637,25 +670,25 @@
     .line 17
     invoke-virtual {v8, v9, v10}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
 
-    goto/16 :goto_4
+    goto :goto_4
 
     .line 18
-    :cond_7
+    :cond_a
     invoke-direct {v0, v5, v9, v8, v1}, Landroidx/constraintlayout/core/parser/CLParser;->getNextJsonElement(ICLandroidx/constraintlayout/core/parser/CLElement;[C)Landroidx/constraintlayout/core/parser/CLElement;
 
     move-result-object v8
 
-    goto/16 :goto_4
+    goto :goto_4
 
     .line 19
-    :cond_8
+    :cond_b
     instance-of v10, v8, Landroidx/constraintlayout/core/parser/CLArray;
 
     const/16 v12, 0x5d
 
-    if-eqz v10, :cond_a
+    if-eqz v10, :cond_d
 
-    if-ne v9, v12, :cond_9
+    if-ne v9, v12, :cond_c
 
     add-int/lit8 v9, v5, -0x1
 
@@ -664,23 +697,23 @@
     .line 20
     invoke-virtual {v8, v9, v10}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
 
-    goto/16 :goto_4
+    goto :goto_4
 
     .line 21
-    :cond_9
+    :cond_c
     invoke-direct {v0, v5, v9, v8, v1}, Landroidx/constraintlayout/core/parser/CLParser;->getNextJsonElement(ICLandroidx/constraintlayout/core/parser/CLElement;[C)Landroidx/constraintlayout/core/parser/CLElement;
 
     move-result-object v8
 
-    goto/16 :goto_4
+    goto :goto_4
 
     .line 22
-    :cond_a
+    :cond_d
     instance-of v10, v8, Landroidx/constraintlayout/core/parser/CLString;
 
     const-wide/16 v13, 0x1
 
-    if-eqz v10, :cond_b
+    if-eqz v10, :cond_e
 
     .line 23
     iget-wide v10, v8, Landroidx/constraintlayout/core/parser/CLElement;->start:J
@@ -689,7 +722,7 @@
 
     aget-char v12, v1, v12
 
-    if-ne v12, v9, :cond_13
+    if-ne v12, v9, :cond_8
 
     add-long/2addr v10, v13
 
@@ -703,18 +736,20 @@
     .line 25
     invoke-virtual {v8, v9, v10}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
 
-    goto/16 :goto_4
+    goto :goto_4
 
     .line 26
-    :cond_b
+    :cond_e
     instance-of v15, v8, Landroidx/constraintlayout/core/parser/CLToken;
 
-    if-eqz v15, :cond_d
+    if-eqz v15, :cond_10
 
     .line 27
     move-object v15, v8
 
     check-cast v15, Landroidx/constraintlayout/core/parser/CLToken;
+
+    move/from16 v16, v3
 
     int-to-long v3, v5
 
@@ -723,17 +758,17 @@
 
     move-result v3
 
-    if-eqz v3, :cond_c
+    if-eqz v3, :cond_f
 
-    goto :goto_3
+    goto :goto_5
 
     .line 29
-    :cond_c
+    :cond_f
     new-instance v1, Landroidx/constraintlayout/core/parser/CLParsingException;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v3, "parsing incorrect token "
+    const-string/jumbo v3, "parsing incorrect token "
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -759,17 +794,19 @@
 
     throw v1
 
+    :cond_10
+    move/from16 v16, v3
+
     .line 30
-    :cond_d
-    :goto_3
+    :goto_5
     instance-of v3, v8, Landroidx/constraintlayout/core/parser/CLKey;
 
-    if-nez v3, :cond_e
+    if-nez v3, :cond_11
 
-    if-eqz v10, :cond_10
+    if-eqz v10, :cond_13
 
     .line 31
-    :cond_e
+    :cond_11
     iget-wide v3, v8, Landroidx/constraintlayout/core/parser/CLElement;->start:J
 
     long-to-int v10, v3
@@ -778,14 +815,14 @@
 
     const/16 v15, 0x27
 
-    if-eq v10, v15, :cond_f
+    if-eq v10, v15, :cond_12
 
     const/16 v15, 0x22
 
-    if-ne v10, v15, :cond_10
+    if-ne v10, v15, :cond_13
 
-    :cond_f
-    if-ne v10, v9, :cond_10
+    :cond_12
+    if-ne v10, v9, :cond_13
 
     add-long/2addr v3, v13
 
@@ -800,40 +837,40 @@
     invoke-virtual {v8, v3, v4}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
 
     .line 34
-    :cond_10
+    :cond_13
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->isDone()Z
 
     move-result v3
 
-    if-nez v3, :cond_13
+    if-nez v3, :cond_16
 
-    if-eq v9, v11, :cond_11
+    if-eq v9, v11, :cond_14
 
-    if-eq v9, v12, :cond_11
+    if-eq v9, v12, :cond_14
 
     const/16 v3, 0x2c
 
-    if-eq v9, v3, :cond_11
+    if-eq v9, v3, :cond_14
 
     const/16 v3, 0x20
 
-    if-eq v9, v3, :cond_11
+    if-eq v9, v3, :cond_14
 
     const/16 v3, 0x9
 
-    if-eq v9, v3, :cond_11
+    if-eq v9, v3, :cond_14
 
     const/16 v3, 0xd
 
-    if-eq v9, v3, :cond_11
+    if-eq v9, v3, :cond_14
 
-    if-eq v9, v6, :cond_11
+    if-eq v9, v6, :cond_14
 
     const/16 v3, 0x3a
 
-    if-ne v9, v3, :cond_13
+    if-ne v9, v3, :cond_16
 
-    :cond_11
+    :cond_14
     add-int/lit8 v3, v5, -0x1
 
     int-to-long v3, v3
@@ -841,12 +878,12 @@
     .line 35
     invoke-virtual {v8, v3, v4}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
 
-    if-eq v9, v11, :cond_12
+    if-eq v9, v11, :cond_15
 
-    if-ne v9, v12, :cond_13
+    if-ne v9, v12, :cond_16
 
     .line 36
-    :cond_12
+    :cond_15
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->getContainer()Landroidx/constraintlayout/core/parser/CLElement;
 
     move-result-object v8
@@ -857,7 +894,7 @@
     .line 38
     instance-of v9, v8, Landroidx/constraintlayout/core/parser/CLKey;
 
-    if-eqz v9, :cond_13
+    if-eqz v9, :cond_16
 
     .line 39
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->getContainer()Landroidx/constraintlayout/core/parser/CLElement;
@@ -868,17 +905,17 @@
     invoke-virtual {v8, v3, v4}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
 
     .line 41
-    :cond_13
-    :goto_4
+    :cond_16
+    :goto_6
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->isDone()Z
 
     move-result v3
 
-    if-eqz v3, :cond_15
+    if-eqz v3, :cond_18
 
     instance-of v3, v8, Landroidx/constraintlayout/core/parser/CLKey;
 
-    if-eqz v3, :cond_14
+    if-eqz v3, :cond_17
 
     move-object v3, v8
 
@@ -890,77 +927,70 @@
 
     move-result v3
 
-    if-lez v3, :cond_15
+    if-lez v3, :cond_18
 
     .line 42
-    :cond_14
+    :cond_17
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->getContainer()Landroidx/constraintlayout/core/parser/CLElement;
 
     move-result-object v8
 
-    :cond_15
+    :cond_18
+    :goto_7
     add-int/lit8 v5, v5, 0x1
 
-    const/4 v3, 0x1
+    move/from16 v3, v16
 
     const/4 v4, 0x0
 
     goto/16 :goto_2
 
-    :cond_16
-    :goto_5
-    if-eqz v8, :cond_18
+    :goto_8
+    if-eqz v8, :cond_1a
 
     .line 43
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->isDone()Z
 
     move-result v0
 
-    if-nez v0, :cond_18
+    if-nez v0, :cond_1a
 
     .line 44
     instance-of v0, v8, Landroidx/constraintlayout/core/parser/CLString;
 
-    if-eqz v0, :cond_17
+    if-eqz v0, :cond_19
 
     .line 45
     iget-wide v0, v8, Landroidx/constraintlayout/core/parser/CLElement;->start:J
 
     long-to-int v0, v0
 
-    const/4 v1, 0x1
+    add-int/lit8 v0, v0, 0x1
 
-    add-int/2addr v0, v1
+    int-to-long v0, v0
 
-    int-to-long v3, v0
+    invoke-virtual {v8, v0, v1}, Landroidx/constraintlayout/core/parser/CLElement;->setStart(J)V
 
-    invoke-virtual {v8, v3, v4}, Landroidx/constraintlayout/core/parser/CLElement;->setStart(J)V
-
-    goto :goto_6
-
-    :cond_17
-    const/4 v1, 0x1
-
-    :goto_6
+    :cond_19
     add-int/lit8 v0, v2, -0x1
 
-    int-to-long v3, v0
+    int-to-long v0, v0
 
     .line 46
-    invoke-virtual {v8, v3, v4}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
+    invoke-virtual {v8, v0, v1}, Landroidx/constraintlayout/core/parser/CLElement;->setEnd(J)V
 
     .line 47
     invoke-virtual {v8}, Landroidx/constraintlayout/core/parser/CLElement;->getContainer()Landroidx/constraintlayout/core/parser/CLElement;
 
     move-result-object v8
 
-    goto :goto_5
+    goto :goto_8
 
     .line 48
-    :cond_18
+    :cond_1a
     sget-boolean v0, Landroidx/constraintlayout/core/parser/CLParser;->DEBUG:Z
 
-    if-eqz v0, :cond_19
+    if-eqz v0, :cond_1b
 
     .line 49
     sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
@@ -983,11 +1013,11 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    :cond_19
+    :cond_1b
     return-object v7
 
     .line 50
-    :cond_1a
+    :cond_1c
     new-instance v0, Landroidx/constraintlayout/core/parser/CLParsingException;
 
     const-string v1, "invalid json content"

@@ -45,7 +45,7 @@
 
     if-eqz v3, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     new-instance v3, Lorg/json/JSONArray;
@@ -170,8 +170,9 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_4
+    :goto_4
     return-void
 .end method

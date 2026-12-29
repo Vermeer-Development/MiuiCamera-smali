@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/features/mode/portrait/PortraitModule$b;
-.super Lv3/C;
+.super Lx3/I;
 .source "SourceFile"
 
 
@@ -30,7 +30,7 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/portrait/PortraitModule$b;->d:Lcom/android/camera/features/mode/portrait/PortraitModule;
 
-    invoke-direct {p0, p2}, Lv3/C;-><init>(Lcom/android/camera/module/Camera2Module;)V
+    invoke-direct {p0, p2}, Lx3/I;-><init>(Lcom/android/camera/module/Camera2Module;)V
 
     return-void
 .end method
@@ -38,90 +38,91 @@
 
 # virtual methods
 .method public final c()Z
-    .locals 4
+    .locals 3
 
     iget-object v0, p0, Lcom/android/camera/features/mode/portrait/PortraitModule$b;->d:Lcom/android/camera/features/mode/portrait/PortraitModule;
 
-    invoke-static {v0}, Lcom/android/camera/features/mode/portrait/PortraitModule;->access$000(Lcom/android/camera/features/mode/portrait/PortraitModule;)Ls3/j;
+    invoke-static {v0}, Lcom/android/camera/features/mode/portrait/PortraitModule;->access$000(Lcom/android/camera/features/mode/portrait/PortraitModule;)Lu3/k;
 
     move-result-object v1
 
-    invoke-interface {v1}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {v1}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object v1
 
-    invoke-static {v1}, LZ5/e;->X0(LZ5/d;)Z
+    invoke-static {v1}, Lb6/d;->X0(Lb6/c;)Z
 
     move-result v1
 
-    const/4 v2, 0x0
-
     if-nez v1, :cond_0
 
-    return v2
+    goto :goto_0
 
     :cond_0
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->C3()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->E3()Z
 
     move-result v1
 
     if-nez v1, :cond_2
 
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Ls3/f;
+    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Lu3/g;
 
     move-result-object v1
 
-    invoke-interface {v1}, Ls3/f;->o()Lcom/android/camera/fragment/beauty/o;
+    invoke-interface {v1}, Lu3/g;->o()Lcom/android/camera/fragment/beauty/k;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Ls3/f;
+    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Lu3/g;
 
     move-result-object v1
 
-    invoke-interface {v1}, Ls3/f;->o()Lcom/android/camera/fragment/beauty/o;
+    invoke-interface {v1}, Lu3/g;->o()Lcom/android/camera/fragment/beauty/k;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/android/camera/fragment/beauty/o;->f()Z
+    invoke-virtual {v1}, Lcom/android/camera/fragment/beauty/k;->f()Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    return v2
+    goto :goto_0
 
     :cond_1
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Ls3/f;
+    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Lu3/g;
 
     move-result-object v1
 
-    invoke-interface {v1}, Ls3/f;->n()I
+    invoke-interface {v1}, Lu3/g;->n()I
 
     move-result v1
 
-    sget v3, LP0/d;->w:I
+    sget v2, LR0/d;->w:I
 
-    if-eq v1, v3, :cond_2
+    if-eq v1, v2, :cond_2
 
-    return v2
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_2
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Ls3/f;
+    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleState()Lu3/g;
 
     move-result-object v0
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {p0}, Lv3/C;->e()Z
+    invoke-virtual {p0}, Lx3/I;->e()Z
 
     move-result p0
 

@@ -67,11 +67,11 @@
 
     sput-object v0, Lcom/google/firebase/crashlytics/internal/send/DataTransportCrashlyticsReportSender;->CRASHLYTICS_API_KEY:Ljava/lang/String;
 
-    new-instance v0, LA/P2;
+    new-instance v0, LM4/w;
 
-    const/16 v1, 0xc
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LA/P2;-><init>(I)V
+    invoke-direct {v0, v1}, LM4/w;-><init>(I)V
 
     sput-object v0, Lcom/google/firebase/crashlytics/internal/send/DataTransportCrashlyticsReportSender;->DEFAULT_TRANSFORM:Lcom/google/android/datatransport/Transformer;
 

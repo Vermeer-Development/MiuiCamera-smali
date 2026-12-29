@@ -144,7 +144,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p0
 
@@ -172,11 +172,9 @@
     :goto_0
     const/4 v2, -0x1
 
-    const/4 v3, 0x0
-
     if-ne v1, v2, :cond_2
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_2
     move-object v2, p1
@@ -189,60 +187,62 @@
 
     invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getItemCount()I
 
-    move-result v4
+    move-result v3
 
-    add-int/lit8 v4, v4, -0x1
+    add-int/lit8 v3, v3, -0x1
 
-    if-ne v2, v4, :cond_3
+    if-ne v2, v3, :cond_3
 
-    goto :goto_2
+    :goto_1
+    const/4 p0, 0x0
+
+    return-object p0
 
     :cond_3
     invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->findViewByPosition(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v0, v3}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
-    move-result v2
+    move-result v3
 
-    invoke-virtual {v0, v3}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurement(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurement(Landroid/view/View;)I
 
     move-result v4
 
     div-int/lit8 v4, v4, 0x2
 
-    if-lt v2, v4, :cond_4
+    if-lt v3, v4, :cond_4
 
-    invoke-virtual {v0, v3}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
     move-result v0
 
     if-lez v0, :cond_4
 
-    goto :goto_2
+    return-object v2
 
     :cond_4
     if-eqz p0, :cond_5
 
     add-int/lit8 v1, v1, -0x4
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_5
     add-int/lit8 v1, v1, 0x4
 
-    :goto_1
+    :goto_2
     invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->findViewByPosition(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object p0
 
-    :goto_2
-    return-object v3
+    return-object p0
 .end method
 
 .method public final findTargetSnapPosition(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;II)I
-    .locals 17
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -254,16 +254,16 @@
 
     if-nez v2, :cond_0
 
-    return v3
+    goto/16 :goto_7
 
     :cond_0
-    invoke-virtual/range {p1 .. p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getItemCount()I
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getItemCount()I
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    return v3
+    goto/16 :goto_7
 
     :cond_1
     invoke-virtual/range {p0 .. p1}, Lcom/android/camera/fragment/top/MenuGridSnapHelper;->findSnapView(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroid/view/View;
@@ -272,7 +272,7 @@
 
     if-nez v4, :cond_2
 
-    return v3
+    goto/16 :goto_7
 
     :cond_2
     invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
@@ -281,7 +281,7 @@
 
     if-ne v5, v3, :cond_3
 
-    return v3
+    goto/16 :goto_7
 
     :cond_3
     move-object v6, v1
@@ -296,10 +296,10 @@
 
     if-nez v6, :cond_4
 
-    return v3
+    goto/16 :goto_7
 
     :cond_4
-    invoke-virtual/range {p1 .. p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
 
     move-result v8
 
@@ -307,7 +307,7 @@
 
     if-nez v9, :cond_5
 
-    invoke-static/range {p1 .. p1}, Landroidx/recyclerview/widget/OrientationHelper;->createHorizontalHelper(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroidx/recyclerview/widget/OrientationHelper;
+    invoke-static {v1}, Landroidx/recyclerview/widget/OrientationHelper;->createHorizontalHelper(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroidx/recyclerview/widget/OrientationHelper;
 
     move-result-object v9
 
@@ -322,7 +322,7 @@
 
     div-int/2addr v8, v4
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollHorizontally()Z
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollHorizontally()Z
 
     move-result v4
 
@@ -334,7 +334,7 @@
 
     if-nez v4, :cond_6
 
-    invoke-static/range {p1 .. p1}, Landroidx/recyclerview/widget/OrientationHelper;->createHorizontalHelper(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroidx/recyclerview/widget/OrientationHelper;
+    invoke-static {v1}, Landroidx/recyclerview/widget/OrientationHelper;->createHorizontalHelper(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroidx/recyclerview/widget/OrientationHelper;
 
     move-result-object v4
 
@@ -349,18 +349,19 @@
 
     move-result-object v0
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
 
     move-result v10
 
     if-nez v10, :cond_7
 
-    move/from16 v16, v7
+    move-object/from16 p2, v0
 
-    :goto_0
+    move/from16 p3, v9
+
     const/high16 v11, 0x3f800000    # 1.0f
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :cond_7
     const/4 v12, 0x0
@@ -369,210 +370,205 @@
 
     const/high16 v14, -0x80000000
 
+    move/from16 p3, v9
+
     move v15, v14
 
     move v14, v13
 
     move-object v13, v12
 
-    :goto_1
+    :goto_0
     if-ge v9, v10, :cond_b
+
+    const/high16 p0, 0x3f800000    # 1.0f
 
     invoke-virtual {v1, v9}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
 
     move-result-object v11
 
-    move/from16 v16, v7
+    move-object/from16 p2, v0
 
     if-eqz v11, :cond_a
 
     invoke-virtual {v1, v11}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
 
-    move-result v7
+    move-result v0
 
-    if-ne v7, v3, :cond_8
+    if-ne v0, v3, :cond_8
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_8
     invoke-virtual {v1, v11}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
 
-    move-result v7
+    move-result v0
 
-    if-ge v7, v14, :cond_9
+    if-ge v0, v14, :cond_9
 
-    move v14, v7
+    move v14, v0
 
     move-object v12, v11
 
     :cond_9
-    if-le v7, v15, :cond_a
+    if-le v0, v15, :cond_a
 
-    move v15, v7
+    move v15, v0
 
     move-object v13, v11
 
     :cond_a
-    :goto_2
+    :goto_1
     add-int/lit8 v9, v9, 0x1
 
-    move/from16 v7, v16
+    move-object/from16 v0, p2
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_b
-    move/from16 v16, v7
+    move-object/from16 p2, v0
 
-    if-eqz v12, :cond_c
+    const/high16 p0, 0x3f800000    # 1.0f
 
-    if-nez v13, :cond_d
+    if-eqz v12, :cond_d
+
+    if-nez v13, :cond_c
+
+    goto :goto_2
 
     :cond_c
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    goto :goto_3
-
-    :cond_d
     invoke-virtual {v4, v12}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedStart(Landroid/view/View;)I
 
-    move-result v1
+    move-result v0
 
     invoke-virtual {v4, v13}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedStart(Landroid/view/View;)I
 
-    move-result v7
-
-    invoke-static {v1, v7}, Ljava/lang/Math;->min(II)I
-
     move-result v1
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
 
     invoke-virtual {v4, v12}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
-    move-result v7
+    move-result v1
 
     invoke-virtual {v4, v13}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
     move-result v4
 
-    invoke-static {v7, v4}, Ljava/lang/Math;->max(II)I
+    invoke-static {v1, v4}, Ljava/lang/Math;->max(II)I
 
-    move-result v4
+    move-result v1
 
-    sub-int/2addr v4, v1
+    sub-int/2addr v1, v0
 
-    if-nez v4, :cond_e
+    if-nez v1, :cond_e
 
-    goto :goto_0
+    :cond_d
+    :goto_2
+    move/from16 v11, p0
+
+    goto :goto_3
 
     :cond_e
-    int-to-float v1, v4
+    int-to-float v0, v1
 
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    mul-float/2addr v1, v4
+    mul-float v0, v0, p0
 
     sub-int/2addr v15, v14
 
     add-int/lit8 v15, v15, 0x1
 
-    int-to-float v4, v15
+    int-to-float v1, v15
 
-    div-float v11, v1, v4
-
-    goto :goto_4
+    div-float v11, v0, v1
 
     :goto_3
-    move v11, v4
-
-    :goto_4
-    const/4 v1, 0x0
-
-    cmpg-float v4, v11, v1
-
-    if-gtz v4, :cond_f
-
     const/4 v0, 0x0
 
-    const/4 v4, 0x0
+    cmpg-float v1, v11, v0
 
-    goto :goto_6
+    if-gtz v1, :cond_f
+
+    move/from16 v1, p3
+
+    goto :goto_5
 
     :cond_f
-    const/4 v4, 0x0
+    aget v1, p2, p3
 
-    aget v0, v0, v4
+    if-lez v1, :cond_10
 
-    if-lez v0, :cond_10
+    int-to-float v1, v1
 
-    int-to-float v0, v0
+    div-float/2addr v1, v11
 
-    div-float/2addr v0, v11
-
-    float-to-double v9, v0
+    float-to-double v9, v1
 
     invoke-static {v9, v10}, Ljava/lang/Math;->floor(D)D
 
     move-result-wide v9
 
-    :goto_5
-    double-to-int v0, v9
+    :goto_4
+    double-to-int v1, v9
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_10
-    int-to-float v0, v0
+    int-to-float v1, v1
 
-    div-float/2addr v0, v11
+    div-float/2addr v1, v11
 
-    float-to-double v9, v0
+    float-to-double v9, v1
 
     invoke-static {v9, v10}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v9
 
-    goto :goto_5
+    goto :goto_4
 
-    :goto_6
-    if-le v0, v8, :cond_11
+    :goto_5
+    if-le v1, v8, :cond_11
 
-    move v0, v8
+    move v1, v8
 
     :cond_11
-    neg-int v7, v8
+    neg-int v4, v8
 
-    if-ge v0, v7, :cond_12
+    if-ge v1, v4, :cond_12
 
-    move v0, v7
+    move v1, v4
 
     :cond_12
-    iget v6, v6, Landroid/graphics/PointF;->x:F
+    iget v4, v6, Landroid/graphics/PointF;->x:F
 
-    cmpg-float v1, v6, v1
+    cmpg-float v0, v4, v0
 
-    if-gez v1, :cond_14
+    if-gez v0, :cond_14
 
-    neg-int v0, v0
+    neg-int v1, v1
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_13
-    move/from16 v16, v7
+    move/from16 p3, v9
 
-    move v4, v9
-
-    move v0, v4
+    move/from16 v1, p3
 
     :cond_14
-    :goto_7
-    if-nez v0, :cond_15
+    :goto_6
+    if-nez v1, :cond_15
 
+    :goto_7
     return v3
 
     :cond_15
-    add-int/2addr v5, v0
+    add-int/2addr v5, v1
 
     if-gez v5, :cond_16
 
-    move v9, v4
+    move/from16 v9, p3
 
     goto :goto_8
 
@@ -582,13 +578,8 @@
     :goto_8
     if-lt v9, v2, :cond_17
 
-    move/from16 v7, v16
-
-    goto :goto_9
+    return v7
 
     :cond_17
-    move v7, v9
-
-    :goto_9
-    return v7
+    return v9
 .end method

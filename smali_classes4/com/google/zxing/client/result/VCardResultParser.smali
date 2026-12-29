@@ -358,13 +358,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -405,18 +404,17 @@
 
     check-cast p0, Ljava/util/List;
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return-object p0
 .end method
 
 .method public static matchVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
-    .locals 16
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -432,7 +430,7 @@
 
     move-object/from16 v0, p1
 
-    invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->length()I
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v1
 
@@ -484,7 +482,7 @@
 
     if-nez v4, :cond_1
 
-    goto/16 :goto_a
+    goto/16 :goto_b
 
     :cond_1
     invoke-virtual {v6, v3}, Ljava/util/regex/Matcher;->end(I)I
@@ -497,7 +495,7 @@
 
     move-result-object v6
 
-    if-eqz v6, :cond_6
+    if-eqz v6, :cond_7
 
     sget-object v10, Lcom/google/zxing/client/result/VCardResultParser;->SEMICOLON:Ljava/util/regex/Pattern;
 
@@ -518,7 +516,7 @@
     const/4 v15, 0x0
 
     :goto_1
-    if-ge v11, v10, :cond_7
+    if-ge v11, v10, :cond_6
 
     aget-object v2, v6, v11
 
@@ -531,6 +529,8 @@
     :cond_2
     invoke-interface {v12, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
+    move/from16 v16, v3
+
     sget-object v3, Lcom/google/zxing/client/result/VCardResultParser;->EQUALS:Ljava/util/regex/Pattern;
 
     invoke-virtual {v3, v2, v8}, Ljava/util/regex/Pattern;->split(Ljava/lang/CharSequence;I)[Ljava/lang/String;
@@ -541,49 +541,47 @@
 
     if-le v3, v9, :cond_5
 
-    const/4 v3, 0x0
-
-    aget-object v8, v2, v3
+    aget-object v3, v2, v16
 
     aget-object v2, v2, v9
 
-    const-string v3, "ENCODING"
+    const-string v8, "ENCODING"
 
-    invoke-virtual {v3, v8}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {v8, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v3
+    move-result v8
 
-    if-eqz v3, :cond_3
+    if-eqz v8, :cond_3
 
-    const-string v3, "QUOTED-PRINTABLE"
+    const-string v8, "QUOTED-PRINTABLE"
 
-    invoke-virtual {v3, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {v8, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v3
+    move-result v8
 
-    if-eqz v3, :cond_3
+    if-eqz v8, :cond_3
 
     move v13, v9
 
     goto :goto_2
 
     :cond_3
-    const-string v3, "CHARSET"
+    const-string v8, "CHARSET"
 
-    invoke-virtual {v3, v8}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {v8, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v3
+    move-result v8
 
-    if-eqz v3, :cond_4
+    if-eqz v8, :cond_4
 
     move-object v14, v2
 
     goto :goto_2
 
     :cond_4
-    const-string v3, "VALUE"
+    const-string v8, "VALUE"
 
-    invoke-virtual {v3, v8}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {v8, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v3
 
@@ -595,25 +593,32 @@
     :goto_2
     add-int/lit8 v11, v11, 0x1
 
-    const/4 v3, 0x0
+    move/from16 v3, v16
 
     const/4 v8, 0x2
 
     goto :goto_1
 
     :cond_6
-    const/4 v12, 0x0
+    move/from16 v16, v3
 
-    const/4 v13, 0x0
+    goto :goto_3
+
+    :cond_7
+    move/from16 v16, v3
+
+    move/from16 v13, v16
+
+    const/4 v12, 0x0
 
     const/4 v14, 0x0
 
     const/4 v15, 0x0
 
-    :cond_7
+    :goto_3
     move v2, v4
 
-    :goto_3
+    :goto_4
     const/16 v3, 0xa
 
     invoke-virtual {v0, v3, v2}, Ljava/lang/String;->indexOf(II)I
@@ -622,7 +627,7 @@
 
     if-ltz v2, :cond_c
 
-    invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->length()I
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v3
 
@@ -651,7 +656,7 @@
     :cond_8
     add-int/lit8 v2, v2, 0x2
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_9
     if-eqz v13, :cond_c
@@ -671,14 +676,14 @@
     :cond_a
     const/4 v6, 0x2
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_b
     const/4 v6, 0x2
 
-    goto :goto_5
+    goto :goto_6
 
-    :goto_4
+    :goto_5
     if-lt v2, v6, :cond_c
 
     add-int/lit8 v8, v2, -0x2
@@ -689,19 +694,19 @@
 
     if-ne v8, v3, :cond_c
 
-    :goto_5
+    :goto_6
     add-int/lit8 v2, v2, 0x1
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_c
     if-gez v2, :cond_d
 
     move v2, v1
 
-    const/4 v4, 0x0
+    move/from16 v4, v16
 
-    goto/16 :goto_9
+    goto/16 :goto_a
 
     :cond_d
     if-le v2, v4, :cond_16
@@ -763,7 +768,7 @@
 
     move-result-object v3
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_11
     if-eqz p3, :cond_12
@@ -818,7 +823,7 @@
     move-result-object v3
 
     :cond_13
-    :goto_6
+    :goto_7
     const-string v4, "uri"
 
     invoke-virtual {v4, v15}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -850,27 +855,27 @@
 
     invoke-interface {v5, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_8
+    goto :goto_9
 
     :cond_15
-    const/4 v4, 0x0
+    move/from16 v4, v16
 
     invoke-interface {v12, v4, v3}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     invoke-interface {v5, v12}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    :goto_7
+    :goto_8
     add-int/lit8 v2, v2, 0x1
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_16
-    :goto_8
-    const/4 v4, 0x0
-
-    goto :goto_7
-
     :goto_9
+    move/from16 v4, v16
+
+    goto :goto_8
+
+    :goto_a
     move v3, v4
 
     move v4, v2
@@ -878,7 +883,7 @@
     goto/16 :goto_0
 
     :cond_17
-    :goto_a
+    :goto_b
     return-object v5
 .end method
 
@@ -996,13 +1001,12 @@
 
     check-cast p0, Ljava/lang/String;
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -1338,84 +1342,79 @@
 
     invoke-static {v6, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
-    move-result-object v9
-
-    .line 12
-    const-string v6, "NOTE"
-
-    invoke-static {v6, v0, v4, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
-
-    move-result-object v15
-
-    .line 13
-    const-string v6, "ADR"
-
-    invoke-static {v6, v0, v2, v2}, Lcom/google/zxing/client/result/VCardResultParser;->matchVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
-
-    move-result-object v17
-
-    .line 14
-    const-string v6, "ORG"
-
-    invoke-static {v6, v0, v2, v2}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
-
-    move-result-object v18
-
-    .line 15
-    const-string v6, "BDAY"
-
-    invoke-static {v6, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
-
     move-result-object v6
 
-    if-eqz v6, :cond_3
+    .line 12
+    const-string v7, "NOTE"
 
-    .line 16
-    invoke-interface {v6, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-static {v7, v0, v4, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
     move-result-object v7
 
-    check-cast v7, Ljava/lang/CharSequence;
+    .line 13
+    const-string v9, "ADR"
 
-    invoke-static {v7}, Lcom/google/zxing/client/result/VCardResultParser;->isLikeVCardDate(Ljava/lang/CharSequence;)Z
+    invoke-static {v9, v0, v2, v2}, Lcom/google/zxing/client/result/VCardResultParser;->matchVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
-    move-result v7
+    move-result-object v9
 
-    if-nez v7, :cond_3
+    .line 14
+    const-string v10, "ORG"
 
-    move-object/from16 v19, v3
+    invoke-static {v10, v0, v2, v2}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
-    goto :goto_1
+    move-result-object v10
 
-    :cond_3
-    move-object/from16 v19, v6
+    .line 15
+    const-string v11, "BDAY"
+
+    invoke-static {v11, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
+
+    move-result-object v11
+
+    if-eqz v11, :cond_3
+
+    .line 16
+    invoke-interface {v11, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, Ljava/lang/CharSequence;
+
+    invoke-static {v12}, Lcom/google/zxing/client/result/VCardResultParser;->isLikeVCardDate(Ljava/lang/CharSequence;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_3
+
+    move-object v11, v3
 
     .line 17
-    :goto_1
-    const-string v6, "TITLE"
+    :cond_3
+    const-string v12, "TITLE"
 
-    invoke-static {v6, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
+    invoke-static {v12, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
-    move-result-object v20
+    move-result-object v12
 
     .line 18
-    const-string v6, "URL"
+    const-string v13, "URL"
 
-    invoke-static {v6, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
+    invoke-static {v13, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
-    move-result-object v21
+    move-result-object v13
 
     .line 19
-    const-string v6, "IMPP"
+    const-string v14, "IMPP"
 
-    invoke-static {v6, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
+    invoke-static {v14, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
     move-result-object v14
 
     .line 20
-    const-string v6, "GEO"
+    const-string v15, "GEO"
 
-    invoke-static {v6, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
+    invoke-static {v15, v0, v2, v4}, Lcom/google/zxing/client/result/VCardResultParser;->matchSingleVCardPrefixedField(Ljava/lang/CharSequence;Ljava/lang/String;ZZ)Ljava/util/List;
 
     move-result-object v0
 
@@ -1423,7 +1422,7 @@
 
     move-object v0, v3
 
-    goto :goto_2
+    goto :goto_1
 
     .line 21
     :cond_4
@@ -1439,7 +1438,7 @@
 
     move-result-object v0
 
-    :goto_2
+    :goto_1
     if-eqz v0, :cond_5
 
     .line 22
@@ -1451,20 +1450,25 @@
 
     move-object/from16 v22, v3
 
+    :goto_2
+    move-object v0, v6
+
     goto :goto_3
 
     :cond_5
     move-object/from16 v22, v0
 
+    goto :goto_2
+
     .line 23
     :goto_3
-    new-instance v0, Lcom/google/zxing/client/result/AddressBookParsedResult;
-
-    move-object v6, v0
+    new-instance v6, Lcom/google/zxing/client/result/AddressBookParsedResult;
 
     invoke-static {v1}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v1
+
+    move-object v2, v10
 
     .line 24
     invoke-static {v5}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
@@ -1474,17 +1478,19 @@
     .line 25
     invoke-static {v5}, Lcom/google/zxing/client/result/VCardResultParser;->toTypes(Ljava/util/Collection;)[Ljava/lang/String;
 
-    move-result-object v11
+    move-result-object v3
+
+    move-object v4, v12
 
     .line 26
-    invoke-static {v9}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
+    invoke-static {v0}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
 
     move-result-object v12
 
     .line 27
-    invoke-static {v9}, Lcom/google/zxing/client/result/VCardResultParser;->toTypes(Ljava/util/Collection;)[Ljava/lang/String;
+    invoke-static {v0}, Lcom/google/zxing/client/result/VCardResultParser;->toTypes(Ljava/util/Collection;)[Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v0
 
     .line 28
     invoke-static {v14}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
@@ -1492,45 +1498,51 @@
     move-result-object v14
 
     .line 29
-    invoke-static {v15}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
 
     move-result-object v15
 
     .line 30
-    invoke-static/range {v17 .. v17}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
+    invoke-static {v9}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
 
     move-result-object v16
 
     .line 31
-    invoke-static/range {v17 .. v17}, Lcom/google/zxing/client/result/VCardResultParser;->toTypes(Ljava/util/Collection;)[Ljava/lang/String;
+    invoke-static {v9}, Lcom/google/zxing/client/result/VCardResultParser;->toTypes(Ljava/util/Collection;)[Ljava/lang/String;
 
     move-result-object v17
 
     .line 32
-    invoke-static/range {v18 .. v18}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
 
     move-result-object v18
 
     .line 33
-    invoke-static/range {v19 .. v19}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v11}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
 
     move-result-object v19
 
     .line 34
-    invoke-static/range {v20 .. v20}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValue(Ljava/util/List;)Ljava/lang/String;
 
     move-result-object v20
 
     .line 35
-    invoke-static/range {v21 .. v21}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
+    invoke-static {v13}, Lcom/google/zxing/client/result/VCardResultParser;->toPrimaryValues(Ljava/util/Collection;)[Ljava/lang/String;
 
     move-result-object v21
 
     const/4 v9, 0x0
 
+    move-object v13, v0
+
+    move-object v7, v1
+
+    move-object v11, v3
+
     invoke-direct/range {v6 .. v22}, Lcom/google/zxing/client/result/AddressBookParsedResult;-><init>([Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
 
-    return-object v0
+    return-object v6
 
     :cond_6
     :goto_4

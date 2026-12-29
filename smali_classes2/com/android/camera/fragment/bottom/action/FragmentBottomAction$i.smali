@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->aj(ZZ)V
+    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->cj(ZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -46,7 +46,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x1
@@ -71,7 +71,7 @@
     invoke-virtual {p1, v0, v1, v2}, Lcom/android/camera/fragment/BaseFragment;->animateViews(ILjava/util/List;Landroid/view/View;)V
 
     :goto_0
-    invoke-static {}, LV3/E0;->a()LV3/E0;
+    invoke-static {}, LX3/E0;->a()LX3/E0;
 
     move-result-object p1
 
@@ -79,12 +79,12 @@
 
     if-eqz p0, :cond_2
 
-    invoke-interface {p1}, LV3/E0;->y6()V
+    invoke-interface {p1}, LX3/E0;->z6()V
 
-    goto :goto_1
+    return-void
 
     :cond_2
-    invoke-interface {p1, v0}, LV3/E0;->v1(Z)V
+    invoke-interface {p1, v0}, LX3/E0;->v1(Z)V
 
     :cond_3
     :goto_1

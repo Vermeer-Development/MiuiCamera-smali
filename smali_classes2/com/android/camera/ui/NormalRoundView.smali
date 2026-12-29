@@ -37,7 +37,7 @@
 
     iput-object v0, p0, Lcom/android/camera/ui/NormalRoundView;->g:Landroid/graphics/RectF;
 
-    sget-object v0, LA/H3;->NormalRoundView:[I
+    sget-object v0, LC/g3;->NormalRoundView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -63,13 +63,13 @@
 
     iput p2, p0, Lcom/android/camera/ui/NormalRoundView;->d:I
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f060933
 
     const/4 v2, 0x1
 
-    invoke-virtual {v0, v1, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, v2}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -113,11 +113,11 @@
 
     invoke-virtual {p1, v0, v1}, Landroid/graphics/drawable/GradientDrawable;->setSize(II)V
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x106000d
 
-    invoke-virtual {v0, v1, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, v2}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -222,15 +222,15 @@
     invoke-virtual {p3, p1, p2}, Landroid/graphics/drawable/GradientDrawable;->setSize(II)V
 
     :cond_0
-    iget-object p3, p0, Lcom/android/camera/ui/NormalRoundView;->f:Landroid/graphics/Path;
+    iget-object v0, p0, Lcom/android/camera/ui/NormalRoundView;->f:Landroid/graphics/Path;
 
-    invoke-virtual {p3}, Landroid/graphics/Path;->reset()V
+    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
 
     int-to-float v3, p1
 
     int-to-float v4, p2
 
-    iget v6, p0, Lcom/android/camera/ui/NormalRoundView;->a:F
+    iget v5, p0, Lcom/android/camera/ui/NormalRoundView;->a:F
 
     sget-object v7, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
@@ -238,13 +238,11 @@
 
     const/4 v2, 0x0
 
-    move-object v0, p3
-
-    move v5, v6
+    move v6, v5
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Path;->addRoundRect(FFFFFFLandroid/graphics/Path$Direction;)V
 
-    invoke-virtual {p3}, Landroid/graphics/Path;->close()V
+    invoke-virtual {v0}, Landroid/graphics/Path;->close()V
 
     return-void
 .end method
@@ -282,13 +280,13 @@
 
     iput-boolean p1, p0, Lcom/android/camera/ui/NormalRoundView;->c:Z
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const v0, 0x7f060933
 
     const/4 v1, 0x1
 
-    invoke-virtual {p1, v0, v1}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v0, v1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -304,9 +302,9 @@
 
     if-eqz v2, :cond_0
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
-    invoke-virtual {v2, v0, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v0, v1}, La0/d;->a(IZ)I
 
     move-result v0
 

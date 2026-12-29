@@ -260,13 +260,13 @@
 
     iget v0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment$GuideData;->c:I
 
-    invoke-static {v0, v2, v1}, LA3/h2;->d(III)I
+    invoke-static {v0, v2, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget v2, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment$GuideData;->d:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
@@ -374,10 +374,9 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     const/4 p2, 0x1
@@ -388,8 +387,7 @@
 
     move-result p0
 
-    goto :goto_0
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
-    :goto_1
     return-void
 .end method

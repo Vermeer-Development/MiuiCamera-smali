@@ -41,18 +41,18 @@
         "name",
         "Landroidx/datastore/preferences/core/MutablePreferences;",
         "mutablePreferences",
-        "Lkf/A;",
+        "Lnf/x;",
         "addProtoEntryToPreferences",
         "(Ljava/lang/String;Landroidx/datastore/preferences/PreferencesProto$Value;Landroidx/datastore/preferences/core/MutablePreferences;)V",
         "Lokio/BufferedSource;",
         "source",
         "readFrom",
-        "(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;",
+        "(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;",
         "t",
         "Lokio/BufferedSink;",
         "sink",
         "writeTo",
-        "(Landroidx/datastore/preferences/core/Preferences;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/datastore/preferences/core/Preferences;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;",
         "fileExtension",
         "Ljava/lang/String;",
         "getDefaultValue",
@@ -127,7 +127,7 @@
     packed-switch p0, :pswitch_data_0
 
     :pswitch_0
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
@@ -161,7 +161,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_3
     invoke-static {p1}, Landroidx/datastore/preferences/core/PreferencesKeys;->stringSetKey(Ljava/lang/String;)Landroidx/datastore/preferences/core/Preferences$Key;
@@ -182,13 +182,13 @@
 
     check-cast p1, Ljava/lang/Iterable;
 
-    invoke-static {p1}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p1}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p1
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_4
     invoke-static {p1}, Landroidx/datastore/preferences/core/PreferencesKeys;->stringKey(Ljava/lang/String;)Landroidx/datastore/preferences/core/Preferences$Key;
@@ -205,7 +205,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_5
     invoke-static {p1}, Landroidx/datastore/preferences/core/PreferencesKeys;->longKey(Ljava/lang/String;)Landroidx/datastore/preferences/core/Preferences$Key;
@@ -222,7 +222,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_6
     invoke-static {p1}, Landroidx/datastore/preferences/core/PreferencesKeys;->intKey(Ljava/lang/String;)Landroidx/datastore/preferences/core/Preferences$Key;
@@ -239,7 +239,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_7
     invoke-static {p1}, Landroidx/datastore/preferences/core/PreferencesKeys;->doubleKey(Ljava/lang/String;)Landroidx/datastore/preferences/core/Preferences$Key;
@@ -256,7 +256,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_8
     invoke-static {p1}, Landroidx/datastore/preferences/core/PreferencesKeys;->floatKey(Ljava/lang/String;)Landroidx/datastore/preferences/core/Preferences$Key;
@@ -273,7 +273,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_9
     invoke-static {p1}, Landroidx/datastore/preferences/core/PreferencesKeys;->booleanKey(Ljava/lang/String;)Landroidx/datastore/preferences/core/Preferences$Key;
@@ -290,7 +290,6 @@
 
     invoke-virtual {p3, p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->set(Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 
     :pswitch_a
@@ -301,6 +300,8 @@
     invoke-direct {p0, p1, v1, v0, v1}, Landroidx/datastore/core/CorruptionException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     throw p0
+
+    nop
 
     :pswitch_data_0
     .packed-switch -0x1
@@ -349,7 +350,7 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_0
     instance-of p0, p1, Ljava/lang/Float;
@@ -380,7 +381,7 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_1
     instance-of p0, p1, Ljava/lang/Double;
@@ -411,7 +412,7 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_2
     instance-of p0, p1, Ljava/lang/Integer;
@@ -442,7 +443,7 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_3
     instance-of p0, p1, Ljava/lang/Long;
@@ -473,7 +474,7 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    goto :goto_0
+    return-object p0
 
     :cond_4
     instance-of p0, p1, Ljava/lang/String;
@@ -500,7 +501,7 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    goto :goto_0
+    return-object p0
 
     :cond_5
     instance-of p0, p1, Ljava/util/Set;
@@ -539,7 +540,7 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    goto :goto_0
+    return-object p0
 
     :cond_6
     instance-of p0, p1, [B
@@ -570,7 +571,6 @@
 
     check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    :goto_0
     return-object p0
 
     :cond_7
@@ -619,13 +619,13 @@
     return-object p0
 .end method
 
-.method public readFrom(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;
+.method public readFrom(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/BufferedSource;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;)",
@@ -721,16 +721,16 @@
     return-object p0
 .end method
 
-.method public writeTo(Landroidx/datastore/preferences/core/Preferences;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;
+.method public writeTo(Landroidx/datastore/preferences/core/Preferences;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/preferences/core/Preferences;",
             "Lokio/BufferedSink;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -813,18 +813,18 @@
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/AbstractMessageLite;->writeTo(Ljava/io/OutputStream;)V
 
     .line 7
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public bridge synthetic writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;
+.method public bridge synthetic writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
     .line 1
     check-cast p1, Landroidx/datastore/preferences/core/Preferences;
 
-    invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/core/PreferencesSerializer;->writeTo(Landroidx/datastore/preferences/core/Preferences;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/core/PreferencesSerializer;->writeTo(Landroidx/datastore/preferences/core/Preferences;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

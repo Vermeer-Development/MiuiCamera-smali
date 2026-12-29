@@ -49,7 +49,7 @@
 
     if-nez p4, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p3, p2}, Landroidx/recyclerview/widget/RecyclerView;->getChildAdapterPosition(Landroid/view/View;)I
@@ -84,6 +84,7 @@
     iput p0, p1, Landroid/graphics/Rect;->right:I
 
     :cond_2
+    :goto_0
     return-void
 .end method
 

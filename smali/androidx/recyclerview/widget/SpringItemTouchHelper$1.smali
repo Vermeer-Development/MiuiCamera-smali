@@ -22,33 +22,27 @@
 
 # direct methods
 .method public constructor <init>(Landroidx/recyclerview/widget/SpringItemTouchHelper;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFFLandroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
-    .locals 8
+    .locals 0
 
-    move-object v0, p0
+    iput-object p1, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;->this$0:Landroidx/recyclerview/widget/SpringItemTouchHelper;
 
-    move-object v1, p1
+    iput-object p9, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;->val$prevSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    iput-object v1, v0, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;->this$0:Landroidx/recyclerview/widget/SpringItemTouchHelper;
+    move-object p1, p2
 
-    move-object/from16 v1, p9
+    move p2, p3
 
-    iput-object v1, v0, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;->val$prevSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    move p3, p4
 
-    move-object v1, p2
+    move p4, p5
 
-    move v2, p3
+    move p5, p6
 
-    move v3, p4
+    move p6, p7
 
-    move v4, p5
+    move p7, p8
 
-    move v5, p6
-
-    move v6, p7
-
-    move/from16 v7, p8
-
-    invoke-direct/range {v0 .. v7}, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFF)V
+    invoke-direct/range {p0 .. p7}, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFF)V
 
     return-void
 .end method
@@ -64,7 +58,7 @@
 
     if-eqz p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p1, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;->this$0:Landroidx/recyclerview/widget/SpringItemTouchHelper;
@@ -90,5 +84,6 @@
     invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/ItemTouchHelper;->removeChildDrawingOrderCallbackIfNecessary(Landroid/view/View;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

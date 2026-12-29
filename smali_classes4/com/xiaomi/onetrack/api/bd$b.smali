@@ -46,7 +46,7 @@
 
     invoke-static {p0}, Lcom/xiaomi/onetrack/api/bd;->h(Lcom/xiaomi/onetrack/api/bd;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x2
@@ -58,6 +58,5 @@
     invoke-static {p0}, Lcom/xiaomi/onetrack/api/bd;->i(Lcom/xiaomi/onetrack/api/bd;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

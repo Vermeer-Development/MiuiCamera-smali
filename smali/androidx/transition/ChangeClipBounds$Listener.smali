@@ -65,7 +65,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setClipBounds(Landroid/graphics/Rect;)V
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
@@ -75,7 +75,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setClipBounds(Landroid/graphics/Rect;)V
 
-    :goto_0
     return-void
 .end method
 

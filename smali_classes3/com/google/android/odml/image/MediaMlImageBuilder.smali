@@ -53,25 +53,25 @@
 
 # virtual methods
 .method public build()Lcom/google/android/odml/image/MlImage;
-    .locals 9
+    .locals 8
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v8, Lcom/google/android/odml/image/MlImage;
+    new-instance v0, Lcom/google/android/odml/image/MlImage;
 
     new-instance v1, Lcom/google/android/odml/image/zzi;
 
-    iget-object v0, p0, Lcom/google/android/odml/image/MediaMlImageBuilder;->zza:Landroid/media/Image;
+    iget-object v2, p0, Lcom/google/android/odml/image/MediaMlImageBuilder;->zza:Landroid/media/Image;
 
-    invoke-direct {v1, v0}, Lcom/google/android/odml/image/zzi;-><init>(Landroid/media/Image;)V
+    invoke-direct {v1, v2}, Lcom/google/android/odml/image/zzi;-><init>(Landroid/media/Image;)V
 
     iget v2, p0, Lcom/google/android/odml/image/MediaMlImageBuilder;->zzb:I
 
     iget-object v3, p0, Lcom/google/android/odml/image/MediaMlImageBuilder;->zzc:Landroid/graphics/Rect;
 
-    iget-object v0, p0, Lcom/google/android/odml/image/MediaMlImageBuilder;->zza:Landroid/media/Image;
+    iget-object v4, p0, Lcom/google/android/odml/image/MediaMlImageBuilder;->zza:Landroid/media/Image;
 
-    invoke-virtual {v0}, Landroid/media/Image;->getWidth()I
+    invoke-virtual {v4}, Landroid/media/Image;->getWidth()I
 
     move-result v6
 
@@ -83,11 +83,9 @@
 
     const-wide/16 v4, 0x0
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/google/android/odml/image/MlImage;-><init>(Lcom/google/android/odml/image/zzg;ILandroid/graphics/Rect;JII)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public setRotation(I)Lcom/google/android/odml/image/MediaMlImageBuilder;

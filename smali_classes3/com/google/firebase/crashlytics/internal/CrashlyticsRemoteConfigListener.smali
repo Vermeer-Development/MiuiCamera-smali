@@ -20,7 +20,7 @@
         "(Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;)V",
         "Lcom/google/firebase/remoteconfig/interop/rollouts/RolloutsState;",
         "rolloutsState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRolloutsStateChanged",
         "(Lcom/google/firebase/remoteconfig/interop/rollouts/RolloutsState;)V",
         "Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;",
@@ -60,7 +60,7 @@
 .method public onRolloutsStateChanged(Lcom/google/firebase/remoteconfig/interop/rollouts/RolloutsState;)V
     .locals 8
 
-    const-string/jumbo v0, "rolloutsState"
+    const-string v0, "rolloutsState"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -78,7 +78,7 @@
 
     const/16 v1, 0xa
 
-    invoke-static {p1, v1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p1, v1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v1
 

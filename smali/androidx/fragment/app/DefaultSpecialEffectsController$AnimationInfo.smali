@@ -55,7 +55,7 @@
 .method public constructor <init>(Landroidx/fragment/app/SpecialEffectsController$Operation;Z)V
     .locals 1
 
-    const-string v0, "operation"
+    const-string/jumbo v0, "operation"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -81,7 +81,7 @@
 
     iget-object p0, p0, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimationInfo;->animation:Landroidx/fragment/app/FragmentAnim$AnimationOrAnimator;
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/DefaultSpecialEffectsController$SpecialEffectsInfo;->getOperation()Landroidx/fragment/app/SpecialEffectsController$Operation;
@@ -124,8 +124,5 @@
 
     iput-boolean v3, p0, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimationInfo;->isAnimLoaded:Z
 
-    move-object p0, p1
-
-    :goto_1
-    return-object p0
+    return-object p1
 .end method

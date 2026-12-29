@@ -144,7 +144,7 @@
 .end method
 
 .method public static synthetic copy$okhttp$default(Lokhttp3/internal/http/RealInterceptorChain;ILokhttp3/internal/connection/Exchange;Lokhttp3/Request;IIIILjava/lang/Object;)Lokhttp3/internal/http/RealInterceptorChain;
-    .locals 4
+    .locals 0
 
     and-int/lit8 p8, p7, 0x1
 
@@ -160,57 +160,47 @@
     iget-object p2, p0, Lokhttp3/internal/http/RealInterceptorChain;->exchange:Lokhttp3/internal/connection/Exchange;
 
     :cond_1
-    move-object p8, p2
+    and-int/lit8 p8, p7, 0x4
 
-    and-int/lit8 p2, p7, 0x4
-
-    if-eqz p2, :cond_2
+    if-eqz p8, :cond_2
 
     iget-object p3, p0, Lokhttp3/internal/http/RealInterceptorChain;->request:Lokhttp3/Request;
 
     :cond_2
-    move-object v0, p3
+    and-int/lit8 p8, p7, 0x8
 
-    and-int/lit8 p2, p7, 0x8
-
-    if-eqz p2, :cond_3
+    if-eqz p8, :cond_3
 
     iget p4, p0, Lokhttp3/internal/http/RealInterceptorChain;->connectTimeoutMillis:I
 
     :cond_3
-    move v1, p4
+    and-int/lit8 p8, p7, 0x10
 
-    and-int/lit8 p2, p7, 0x10
-
-    if-eqz p2, :cond_4
+    if-eqz p8, :cond_4
 
     iget p5, p0, Lokhttp3/internal/http/RealInterceptorChain;->readTimeoutMillis:I
 
     :cond_4
-    move v2, p5
+    and-int/lit8 p7, p7, 0x20
 
-    and-int/lit8 p2, p7, 0x20
-
-    if-eqz p2, :cond_5
+    if-eqz p7, :cond_5
 
     iget p6, p0, Lokhttp3/internal/http/RealInterceptorChain;->writeTimeoutMillis:I
 
     :cond_5
-    move v3, p6
+    move p7, p5
 
-    move-object p2, p0
+    move p8, p6
+
+    move-object p5, p3
+
+    move p6, p4
 
     move p3, p1
 
-    move-object p4, p8
+    move-object p4, p2
 
-    move-object p5, v0
-
-    move p6, v1
-
-    move p7, v2
-
-    move p8, v3
+    move-object p2, p0
 
     invoke-virtual/range {p2 .. p8}, Lokhttp3/internal/http/RealInterceptorChain;->copy$okhttp(ILokhttp3/internal/connection/Exchange;Lokhttp3/Request;III)Lokhttp3/internal/http/RealInterceptorChain;
 
@@ -246,47 +236,42 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lokhttp3/internal/connection/Exchange;->getConnection$okhttp()Lokhttp3/internal/connection/RealConnection;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public final copy$okhttp(ILokhttp3/internal/connection/Exchange;Lokhttp3/Request;III)Lokhttp3/internal/http/RealInterceptorChain;
-    .locals 11
+    .locals 10
 
-    move-object v0, p0
+    const-string v0, "request"
 
-    const-string v1, "request"
-
-    move-object v7, p3
-
-    invoke-static {p3, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v1, Lokhttp3/internal/http/RealInterceptorChain;
 
-    iget-object v3, v0, Lokhttp3/internal/http/RealInterceptorChain;->call:Lokhttp3/internal/connection/RealCall;
+    iget-object v2, p0, Lokhttp3/internal/http/RealInterceptorChain;->call:Lokhttp3/internal/connection/RealCall;
 
-    iget-object v4, v0, Lokhttp3/internal/http/RealInterceptorChain;->interceptors:Ljava/util/List;
+    iget-object v3, p0, Lokhttp3/internal/http/RealInterceptorChain;->interceptors:Ljava/util/List;
 
-    move-object v2, v1
+    move v4, p1
 
-    move v5, p1
+    move-object v5, p2
 
-    move-object v6, p2
+    move-object v6, p3
 
-    move v8, p4
+    move v7, p4
 
-    move/from16 v9, p5
+    move v8, p5
 
-    move/from16 v10, p6
+    move/from16 v9, p6
 
-    invoke-direct/range {v2 .. v10}, Lokhttp3/internal/http/RealInterceptorChain;-><init>(Lokhttp3/internal/connection/RealCall;Ljava/util/List;ILokhttp3/internal/connection/Exchange;Lokhttp3/Request;III)V
+    invoke-direct/range {v1 .. v9}, Lokhttp3/internal/http/RealInterceptorChain;-><init>(Lokhttp3/internal/connection/RealCall;Ljava/util/List;ILokhttp3/internal/connection/Exchange;Lokhttp3/Request;III)V
 
     return-object v1
 .end method
@@ -471,17 +456,17 @@
 
     add-int/lit8 v5, v0, 0x1
 
-    const/16 v11, 0x3a
+    const/4 v9, 0x0
 
-    const/4 v12, 0x0
+    const/4 v10, 0x0
 
     const/4 v6, 0x0
 
     const/4 v8, 0x0
 
-    const/4 v9, 0x0
+    const/16 v11, 0x3a
 
-    const/4 v10, 0x0
+    const/4 v12, 0x0
 
     move-object v4, p0
 
@@ -489,43 +474,43 @@
 
     invoke-static/range {v4 .. v12}, Lokhttp3/internal/http/RealInterceptorChain;->copy$okhttp$default(Lokhttp3/internal/http/RealInterceptorChain;ILokhttp3/internal/connection/Exchange;Lokhttp3/Request;IIIILjava/lang/Object;)Lokhttp3/internal/http/RealInterceptorChain;
 
+    move-result-object p0
+
+    iget-object p1, v4, Lokhttp3/internal/http/RealInterceptorChain;->interceptors:Ljava/util/List;
+
+    iget v0, v4, Lokhttp3/internal/http/RealInterceptorChain;->index:I
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
     move-result-object p1
 
-    iget-object v0, p0, Lokhttp3/internal/http/RealInterceptorChain;->interceptors:Ljava/util/List;
+    check-cast p1, Lokhttp3/Interceptor;
 
-    iget v4, p0, Lokhttp3/internal/http/RealInterceptorChain;->index:I
-
-    invoke-interface {v0, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {p1, p0}, Lokhttp3/Interceptor;->intercept(Lokhttp3/Interceptor$Chain;)Lokhttp3/Response;
 
     move-result-object v0
 
-    check-cast v0, Lokhttp3/Interceptor;
-
-    invoke-interface {v0, p1}, Lokhttp3/Interceptor;->intercept(Lokhttp3/Interceptor$Chain;)Lokhttp3/Response;
-
-    move-result-object v4
-
     const-string v5, "interceptor "
 
-    if-eqz v4, :cond_6
+    if-eqz v0, :cond_6
 
-    iget-object v6, p0, Lokhttp3/internal/http/RealInterceptorChain;->exchange:Lokhttp3/internal/connection/Exchange;
+    iget-object v6, v4, Lokhttp3/internal/http/RealInterceptorChain;->exchange:Lokhttp3/internal/connection/Exchange;
 
     if-eqz v6, :cond_4
 
-    iget v6, p0, Lokhttp3/internal/http/RealInterceptorChain;->index:I
+    iget v6, v4, Lokhttp3/internal/http/RealInterceptorChain;->index:I
 
     add-int/2addr v6, v1
 
-    iget-object p0, p0, Lokhttp3/internal/http/RealInterceptorChain;->interceptors:Ljava/util/List;
+    iget-object v4, v4, Lokhttp3/internal/http/RealInterceptorChain;->interceptors:Ljava/util/List;
 
-    invoke-interface {p0}, Ljava/util/List;->size()I
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    move-result p0
+    move-result v4
 
-    if-ge v6, p0, :cond_4
+    if-ge v6, v4, :cond_4
 
-    iget p0, p1, Lokhttp3/internal/http/RealInterceptorChain;->calls:I
+    iget p0, p0, Lokhttp3/internal/http/RealInterceptorChain;->calls:I
 
     if-ne p0, v1, :cond_3
 
@@ -536,7 +521,7 @@
 
     invoke-direct {p0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -556,20 +541,20 @@
 
     :cond_4
     :goto_1
-    invoke-virtual {v4}, Lokhttp3/Response;->body()Lokhttp3/ResponseBody;
+    invoke-virtual {v0}, Lokhttp3/Response;->body()Lokhttp3/ResponseBody;
 
     move-result-object p0
 
     if-eqz p0, :cond_5
 
-    return-object v4
+    return-object v0
 
     :cond_5
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string p1, " returned a response with no body"
 
@@ -592,17 +577,17 @@
     :cond_6
     new-instance p0, Ljava/lang/NullPointerException;
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-direct {p1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string v0, " returned null"
+    const-string p1, " returned null"
 
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -639,7 +624,7 @@
 .method public withConnectTimeout(ILjava/util/concurrent/TimeUnit;)Lokhttp3/Interceptor$Chain;
     .locals 12
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -690,7 +675,7 @@
 .method public withReadTimeout(ILjava/util/concurrent/TimeUnit;)Lokhttp3/Interceptor$Chain;
     .locals 12
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -741,7 +726,7 @@
 .method public withWriteTimeout(ILjava/util/concurrent/TimeUnit;)Lokhttp3/Interceptor$Chain;
     .locals 12
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -749,7 +734,7 @@
 
     if-nez v0, :cond_0
 
-    const-string/jumbo v0, "writeTimeout"
+    const-string v0, "writeTimeout"
 
     int-to-long v1, p1
 

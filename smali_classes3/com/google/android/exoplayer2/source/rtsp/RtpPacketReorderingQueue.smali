@@ -149,13 +149,12 @@
 
     if-ge p0, p1, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    neg-int v1, v1
+    neg-int p0, v1
 
-    :goto_0
-    return v1
+    return p0
 
     :cond_1
     return v0

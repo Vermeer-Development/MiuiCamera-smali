@@ -16,7 +16,7 @@
         "",
         "Landroidx/work/impl/model/WorkName;",
         "workName",
-        "Lkf/A;",
+        "Lnf/x;",
         "insert",
         "(Landroidx/work/impl/model/WorkName;)V",
         "",

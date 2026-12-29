@@ -37,7 +37,7 @@
 .method public final a(D)V
     .locals 7
 
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
@@ -45,11 +45,11 @@
 
     move-result-object v0
 
-    check-cast v0, LV3/o0;
+    check-cast v0, LX3/o0;
 
     const/4 v1, 0x1
 
-    invoke-interface {v0, v1}, LV3/o0;->wh(Z)Z
+    invoke-interface {v0, v1}, LX3/o0;->xh(Z)Z
 
     move-result v0
 
@@ -57,11 +57,11 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule$a;->a:Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$200(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$200(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
@@ -71,13 +71,13 @@
 
     move-result-wide v1
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->o9(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)J
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->G9(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)J
 
     move-result-wide v3
 
     const-wide/16 v5, 0xbb8
 
-    invoke-static/range {v1 .. v6}, LE2/w;->m(JJJ)Z
+    invoke-static/range {v1 .. v6}, LH7/a;->l(JJJ)Z
 
     move-result v0
 
@@ -89,25 +89,25 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$300(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$300(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$400(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$400(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
-    invoke-interface {v0}, LF3/t;->B0()Z
+    invoke-interface {v0}, LH3/r;->B0()Z
 
     move-result v0
 
@@ -131,30 +131,30 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$600(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$600(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/b;
 
     move-result-object v0
 
-    check-cast v0, Ls3/a;
+    check-cast v0, Lu3/a;
 
-    iget v0, v0, Ls3/a;->c:I
+    iget v0, v0, Lu3/a;->c:I
 
     int-to-float v0, v0
 
     :goto_0
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$700(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$700(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/b;
 
     move-result-object v1
 
-    check-cast v1, Ls3/a;
+    check-cast v1, Lu3/a;
 
-    iput v0, v1, Ls3/a;->d:F
+    iput v0, v1, Lu3/a;->d:F
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$800(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$800(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->q()I
+    invoke-interface {v0}, Lu3/k;->p()I
 
     move-result v0
 
@@ -162,11 +162,11 @@
 
     if-ne v0, v1, :cond_1
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$900(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$900(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->t()Z
+    invoke-interface {v0}, Lu3/g;->t()Z
 
     move-result v0
 
@@ -177,13 +177,13 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1000(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1000(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/b;
 
     move-result-object v1
 
-    check-cast v1, Ls3/a;
+    check-cast v1, Lu3/a;
 
-    iget v1, v1, Ls3/a;->d:F
+    iget v1, v1, Lu3/a;->d:F
 
     invoke-static {p0, v1}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1100(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;F)F
 
@@ -200,11 +200,11 @@
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1300(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1300(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
@@ -222,15 +222,15 @@
 
     move-result p1
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1400(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1400(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/b;
 
     move-result-object p2
 
-    check-cast p2, Ls3/a;
+    check-cast p2, Lu3/a;
 
-    iget p2, p2, Ls3/a;->c:I
+    iget p2, p2, Lu3/a;->c:I
 
-    invoke-static {p1, p2}, LX9/a;->d(II)I
+    invoke-static {p1, p2}, LZ9/a;->d(II)I
 
     move-result p1
 
@@ -261,11 +261,11 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule$a;->a:Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1700(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$1700(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/g;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/f;->isPaused()Z
+    invoke-interface {p0}, Lu3/g;->isPaused()Z
 
     move-result p0
 
@@ -292,21 +292,21 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule$a;->a:Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$000(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$000(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$100(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->access$100(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;)Lu3/k;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/j;->q()I
+    invoke-interface {p0}, Lu3/k;->p()I
 
     move-result p0
 
@@ -314,12 +314,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -14,7 +14,7 @@
         "Landroidx/work/ListenableWorker;",
         "worker",
         "awaitWithin",
-        "(Lcom/google/common/util/concurrent/ListenableFuture;Landroidx/work/ListenableWorker;Lof/e;)Ljava/lang/Object;",
+        "(Lcom/google/common/util/concurrent/ListenableFuture;Landroidx/work/ListenableWorker;Lrf/e;)Ljava/lang/Object;",
         "V",
         "Ljava/util/concurrent/Future;",
         "future",
@@ -90,7 +90,7 @@
     return-object p0
 .end method
 
-.method public static final awaitWithin(Lcom/google/common/util/concurrent/ListenableFuture;Landroidx/work/ListenableWorker;Lof/e;)Ljava/lang/Object;
+.method public static final awaitWithin(Lcom/google/common/util/concurrent/ListenableFuture;Landroidx/work/ListenableWorker;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation build Landroidx/annotation/RestrictTo;
         value = {
@@ -106,7 +106,7 @@
             "Lcom/google/common/util/concurrent/ListenableFuture<",
             "TT;>;",
             "Landroidx/work/ListenableWorker;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -127,27 +127,22 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
-    new-instance v0, LSg/k;
+    new-instance v0, LVg/j;
 
-    invoke-static {p2}, LF2/a;->u(Lof/e;)Lof/e;
+    invoke-static {p2}, LC/r2;->n(Lrf/e;)Lrf/e;
 
     move-result-object p2
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1, p2}, LSg/k;-><init>(ILof/e;)V
+    invoke-direct {v0, v1, p2}, LVg/j;-><init>(ILrf/e;)V
 
-    invoke-virtual {v0}, LSg/k;->q()V
+    invoke-virtual {v0}, LVg/j;->r()V
 
     new-instance p2, Landroidx/work/impl/ToContinuation;
 
-    invoke-direct {p2, p0, v0}, Landroidx/work/impl/ToContinuation;-><init>(Lcom/google/common/util/concurrent/ListenableFuture;LSg/i;)V
+    invoke-direct {p2, p0, v0}, Landroidx/work/impl/ToContinuation;-><init>(Lcom/google/common/util/concurrent/ListenableFuture;LVg/h;)V
 
     sget-object v1, Landroidx/work/DirectExecutor;->INSTANCE:Landroidx/work/DirectExecutor;
 
@@ -157,17 +152,19 @@
 
     invoke-direct {p2, p1, p0}, Landroidx/work/impl/WorkerWrapperKt$awaitWithin$2$1;-><init>(Landroidx/work/ListenableWorker;Lcom/google/common/util/concurrent/ListenableFuture;)V
 
-    invoke-virtual {v0, p2}, LSg/k;->t(Lzf/l;)V
+    invoke-virtual {v0, p2}, LVg/j;->t(LCf/l;)V
 
-    invoke-virtual {v0}, LSg/k;->o()Ljava/lang/Object;
+    invoke-virtual {v0}, LVg/j;->q()Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     return-object p0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     invoke-static {p0}, Landroidx/work/impl/WorkerWrapperKt;->nonNullCause(Ljava/util/concurrent/ExecutionException;)Ljava/lang/Throwable;
 
     move-result-object p0

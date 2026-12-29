@@ -119,7 +119,7 @@
 .end method
 
 .method public constructor <init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;[Landroidx/core/app/RemoteInput;[Landroidx/core/app/RemoteInput;ZIZZZ)V
-    .locals 14
+    .locals 2
     .param p2    # Ljava/lang/CharSequence;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -141,51 +141,27 @@
         .end annotation
     .end param
 
-    move v0, p1
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_0
+    if-nez p1, :cond_0
 
     :goto_0
-    move-object v3, v1
+    move-object p1, v0
 
     goto :goto_1
 
     .line 3
     :cond_0
-    const-string v2, ""
+    const-string v1, ""
 
-    invoke-static {v1, v2, p1}, Landroidx/core/graphics/drawable/IconCompat;->createWithResource(Landroid/content/res/Resources;Ljava/lang/String;I)Landroidx/core/graphics/drawable/IconCompat;
+    invoke-static {v0, v1, p1}, Landroidx/core/graphics/drawable/IconCompat;->createWithResource(Landroid/content/res/Resources;Ljava/lang/String;I)Landroidx/core/graphics/drawable/IconCompat;
 
-    move-result-object v1
+    move-result-object v0
 
     goto :goto_0
 
     :goto_1
-    move-object v2, p0
-
-    move-object/from16 v4, p2
-
-    move-object/from16 v5, p3
-
-    move-object/from16 v6, p4
-
-    move-object/from16 v7, p5
-
-    move-object/from16 v8, p6
-
-    move/from16 v9, p7
-
-    move/from16 v10, p8
-
-    move/from16 v11, p9
-
-    move/from16 v12, p10
-
-    move/from16 v13, p11
-
-    invoke-direct/range {v2 .. v13}, Landroidx/core/app/NotificationCompat$Action;-><init>(Landroidx/core/graphics/drawable/IconCompat;Ljava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;[Landroidx/core/app/RemoteInput;[Landroidx/core/app/RemoteInput;ZIZZZ)V
+    invoke-direct/range {p0 .. p11}, Landroidx/core/app/NotificationCompat$Action;-><init>(Landroidx/core/graphics/drawable/IconCompat;Ljava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;[Landroidx/core/app/RemoteInput;[Landroidx/core/app/RemoteInput;ZIZZZ)V
 
     return-void
 .end method

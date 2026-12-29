@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements LAf/a;
+.implements LDf/a;
 
 
 # annotations
@@ -23,7 +23,7 @@
         "Ljava/util/Iterator<",
         "Ljava/lang/String;",
         ">;",
-        "LAf/a;"
+        "LDf/a;"
     }
 .end annotation
 
@@ -40,7 +40,7 @@
         "()Z",
         "next",
         "()Ljava/lang/String;",
-        "Lkf/A;",
+        "Lnf/x;",
         "remove",
         "()V",
         "Lokhttp3/internal/cache/DiskLruCache$Snapshot;",
@@ -164,7 +164,7 @@
     const/4 v3, 0x0
 
     :try_start_2
-    invoke-static {v2, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, v3}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
@@ -182,7 +182,7 @@
     move-exception v4
 
     :try_start_4
-    invoke-static {v2, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, v3}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v4
     :try_end_4

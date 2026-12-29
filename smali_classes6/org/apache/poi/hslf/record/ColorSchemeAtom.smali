@@ -31,12 +31,12 @@
 .method public constructor <init>()V
     .locals 5
 
-    .line 14
+    .line 18
     invoke-direct {p0}, Lorg/apache/poi/hslf/record/RecordAtom;-><init>()V
 
     const/16 v0, 0x8
 
-    .line 15
+    .line 19
     new-array v0, v0, [B
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->_header:[B
@@ -45,10 +45,10 @@
 
     const/4 v2, 0x0
 
-    .line 16
+    .line 20
     invoke-static {v0, v2, v1}, Lorg/apache/poi/util/LittleEndian;->putUShort([BII)V
 
-    .line 17
+    .line 21
     iget-object v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->_header:[B
 
     sget-wide v3, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->_type:J
@@ -59,7 +59,7 @@
 
     invoke-static {v0, v3, v1}, Lorg/apache/poi/util/LittleEndian;->putUShort([BII)V
 
-    .line 18
+    .line 22
     iget-object v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->_header:[B
 
     const/4 v1, 0x4
@@ -70,38 +70,38 @@
 
     const v0, 0xffffff
 
-    .line 19
+    .line 23
     iput v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->backgroundColourRGB:I
 
-    .line 20
+    .line 24
     iput v2, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->textAndLinesColourRGB:I
 
     const v0, 0x808080
 
-    .line 21
+    .line 25
     iput v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->shadowsColourRGB:I
 
-    .line 22
+    .line 26
     iput v2, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->titleTextColourRGB:I
 
     const v0, 0x99cc00
 
-    .line 23
+    .line 27
     iput v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->fillsColourRGB:I
 
     const v0, 0xcc3333
 
-    .line 24
+    .line 28
     iput v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->accentColourRGB:I
 
     const v0, 0xffcccc
 
-    .line 25
+    .line 29
     iput v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->accentAndHyperlinkColourRGB:I
 
     const v0, 0xb2b2b2
 
-    .line 26
+    .line 30
     iput v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->accentAndFollowingHyperlinkColourRGB:I
 
     return-void
@@ -138,14 +138,12 @@
 
     array-length p1, p1
 
-    sub-int/2addr p1, p2
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 4
+    invoke-static {p3, p1, p2}, LAc/d0;->i(Ljava/lang/StringBuilder;II)Ljava/lang/String;
 
     move-result-object p1
 
+    .line 5
     invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     throw p0
@@ -154,19 +152,19 @@
     :goto_0
     const/16 p3, 0x8
 
-    .line 4
+    .line 6
     new-array v0, p3, [B
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/ColorSchemeAtom;->_header:[B
 
     const/4 v1, 0x0
 
-    .line 5
+    .line 7
     invoke-static {p1, p2, v0, v1, p3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     add-int/lit8 p3, p2, 0x8
 
-    .line 6
+    .line 8
     invoke-static {p1, p3}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p3
@@ -175,7 +173,7 @@
 
     add-int/lit8 p3, p2, 0xc
 
-    .line 7
+    .line 9
     invoke-static {p1, p3}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p3
@@ -184,7 +182,7 @@
 
     add-int/lit8 p3, p2, 0x10
 
-    .line 8
+    .line 10
     invoke-static {p1, p3}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p3
@@ -193,7 +191,7 @@
 
     add-int/lit8 p3, p2, 0x14
 
-    .line 9
+    .line 11
     invoke-static {p1, p3}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p3
@@ -202,7 +200,7 @@
 
     add-int/lit8 p3, p2, 0x18
 
-    .line 10
+    .line 12
     invoke-static {p1, p3}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p3
@@ -211,7 +209,7 @@
 
     add-int/lit8 p3, p2, 0x1c
 
-    .line 11
+    .line 13
     invoke-static {p1, p3}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p3
@@ -220,7 +218,7 @@
 
     add-int/lit8 p3, p2, 0x20
 
-    .line 12
+    .line 14
     invoke-static {p1, p3}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p3
@@ -229,7 +227,7 @@
 
     add-int/lit8 p2, p2, 0x24
 
-    .line 13
+    .line 15
     invoke-static {p1, p2}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p1
@@ -311,7 +309,7 @@
     const-string v2, " values!"
 
     .line 8
-    invoke-static {v1, v2, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, v2, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final a:Ld3/b;
+.field public final a:Lf3/c;
 
 .field public final b:Landroidx/viewpager2/widget/ViewPager2;
 
@@ -65,15 +65,15 @@
 
     iput-object p2, p0, Lcom/android/camera/guide/Banner;->d:Lcom/android/camera/guide/Banner$a;
 
-    new-instance p2, Ld3/b;
+    new-instance p2, Lf3/c;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
     const/4 v1, 0x1
 
-    iput-boolean v1, p2, Ld3/b;->b:Z
+    iput-boolean v1, p2, Lf3/c;->b:Z
 
-    iput-object p2, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iput-object p2, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
     new-instance p2, Ljava/util/ArrayList;
 
@@ -109,7 +109,7 @@
 
     iget-object p1, p0, Lcom/android/camera/guide/Banner;->b:Landroidx/viewpager2/widget/ViewPager2;
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -216,9 +216,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v0, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v0, v0, Ld3/b;->d:Z
+    iget-boolean v0, v0, Lf3/c;->d:Z
 
     invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
 
@@ -228,7 +228,7 @@
 
     move-result v2
 
-    invoke-static {v1, v2, v0}, Ld3/b;->a(IIZ)I
+    invoke-static {v1, v2, v0}, Lf3/c;->a(IIZ)I
 
     move-result v0
 
@@ -272,9 +272,9 @@
 
     invoke-virtual {v0, p1}, Landroidx/viewpager2/widget/ViewPager2;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    iget-object p1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object p1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean p1, p1, Ld3/b;->d:Z
+    iget-boolean p1, p1, Lf3/c;->d:Z
 
     const/4 v0, 0x0
 
@@ -454,13 +454,13 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "start: isAutoLoop: "
+    const-string v1, "start: isAutoLoop: "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v1, Ld3/b;->c:Z
+    iget-boolean v1, v1, Lf3/c;->c:Z
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -468,9 +468,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v1, Ld3/b;->b:Z
+    iget-boolean v1, v1, Lf3/c;->b:Z
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -504,13 +504,13 @@
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v0, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v0, Ld3/b;->c:Z
+    iget-boolean v1, v0, Lf3/c;->c:Z
 
     if-nez v1, :cond_2
 
-    iget-boolean v0, v0, Ld3/b;->b:Z
+    iget-boolean v0, v0, Lf3/c;->b:Z
 
     if-eqz v0, :cond_3
 
@@ -521,7 +521,7 @@
 
     iget-object v0, p0, Lcom/android/camera/guide/Banner;->d:Lcom/android/camera/guide/Banner$a;
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -542,13 +542,13 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "stop: isAutoLoop: "
+    const-string v1, "stop: isAutoLoop: "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v1, Ld3/b;->c:Z
+    iget-boolean v1, v1, Lf3/c;->c:Z
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -556,9 +556,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v1, Ld3/b;->b:Z
+    iget-boolean v1, v1, Lf3/c;->b:Z
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -591,10 +591,10 @@
     return-object p0
 .end method
 
-.method public getBannerConfig()Ld3/b;
+.method public getBannerConfig()Lf3/c;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object p0, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
     return-object p0
 .end method
@@ -680,13 +680,13 @@
 
     if-ne v0, v1, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v0, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v0, Ld3/b;->c:Z
+    iget-boolean v1, v0, Lf3/c;->c:Z
 
     if-nez v1, :cond_0
 
-    iget-boolean v0, v0, Ld3/b;->b:Z
+    iget-boolean v0, v0, Lf3/c;->b:Z
 
     if-eqz v0, :cond_1
 
@@ -710,9 +710,9 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v1, Ld3/b;->c:Z
+    iget-boolean v1, v1, Lf3/c;->c:Z
 
     if-nez v1, :cond_1
 
@@ -732,12 +732,12 @@
 
     if-ne v2, p0, :cond_0
 
-    const p0, 0x7f140313
+    const p0, 0x7f14031d
 
     goto :goto_0
 
     :cond_0
-    const p0, 0x7f14031a
+    const p0, 0x7f140324
 
     :goto_0
     invoke-virtual {v1, p0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;

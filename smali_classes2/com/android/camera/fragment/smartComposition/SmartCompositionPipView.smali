@@ -81,7 +81,7 @@
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
@@ -93,7 +93,7 @@
 
     iput v4, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->j:I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v5
 
@@ -105,7 +105,7 @@
 
     iput v5, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->e:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -117,7 +117,7 @@
 
     iput v6, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -129,7 +129,7 @@
 
     iput v6, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -165,77 +165,69 @@
 
     invoke-virtual {v0, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    new-instance v7, Landroid/graphics/LinearGradient;
+    new-instance v11, Landroid/graphics/LinearGradient;
 
     int-to-float v15, v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v8
+    move-result-object v7
 
-    const v10, 0x7f060024
+    const v8, 0x7f060024
 
-    const/4 v14, 0x0
+    const/4 v10, 0x0
 
-    invoke-virtual {v8, v10, v14}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+    invoke-virtual {v7, v8, v10}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
     move-result v16
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v8
+    move-result-object v7
 
-    const v13, 0x7f060ac5
+    const v12, 0x7f060ac5
 
-    invoke-virtual {v8, v13, v14}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+    invoke-virtual {v7, v12, v10}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
     move-result v17
 
-    sget-object v25, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+    sget-object v18, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
-    const/4 v8, 0x0
-
-    const/16 v18, 0x0
-
-    const/4 v12, 0x0
-
-    move-object v11, v7
-
-    move v9, v13
-
-    move v13, v8
-
-    move-object v8, v14
-
-    move/from16 v14, v18
-
-    move-object/from16 v18, v25
-
-    invoke-direct/range {v11 .. v18}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
-
-    new-instance v11, Landroid/graphics/Paint;
-
-    invoke-direct {v11}, Landroid/graphics/Paint;-><init>()V
-
-    invoke-virtual {v11, v7}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
-
-    new-instance v7, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;
-
-    invoke-direct {v7}, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;-><init>()V
-
-    new-instance v12, Landroid/graphics/Rect;
-
-    iget v13, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
+    const/4 v13, 0x0
 
     const/4 v14, 0x0
 
-    invoke-direct {v12, v14, v14, v13, v6}, Landroid/graphics/Rect;-><init>(IIII)V
+    move v7, v12
 
-    iput-object v12, v7, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->a:Landroid/graphics/Rect;
+    const/4 v12, 0x0
 
-    iput-object v11, v7, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->b:Landroid/graphics/Paint;
+    invoke-direct/range {v11 .. v18}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
 
-    new-instance v11, Landroid/graphics/LinearGradient;
+    new-instance v12, Landroid/graphics/Paint;
+
+    invoke-direct {v12}, Landroid/graphics/Paint;-><init>()V
+
+    invoke-virtual {v12, v11}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+
+    new-instance v11, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;
+
+    invoke-direct {v11}, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;-><init>()V
+
+    new-instance v13, Landroid/graphics/Rect;
+
+    iget v14, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
+
+    const/4 v15, 0x0
+
+    invoke-direct {v13, v15, v15, v14, v6}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    iput-object v13, v11, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->a:Landroid/graphics/Rect;
+
+    iput-object v12, v11, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->b:Landroid/graphics/Paint;
+
+    move-object/from16 v25, v18
+
+    new-instance v18, Landroid/graphics/LinearGradient;
 
     iget v12, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
 
@@ -245,19 +237,19 @@
 
     int-to-float v12, v12
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v15
+    move-result-object v14
 
-    invoke-virtual {v15, v9, v8}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+    invoke-virtual {v14, v7, v10}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
     move-result v23
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v9
+    move-result-object v7
 
-    invoke-virtual {v9, v10, v8}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+    invoke-virtual {v7, v8, v10}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
     move-result v24
 
@@ -265,45 +257,45 @@
 
     const/16 v21, 0x0
 
-    move-object/from16 v18, v11
+    move/from16 v22, v12
 
     move/from16 v20, v13
 
-    move/from16 v22, v12
-
     invoke-direct/range {v18 .. v25}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
 
-    new-instance v9, Landroid/graphics/Paint;
+    move-object/from16 v7, v18
 
-    invoke-direct {v9}, Landroid/graphics/Paint;-><init>()V
+    new-instance v8, Landroid/graphics/Paint;
 
-    invoke-virtual {v9, v11}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-direct {v8}, Landroid/graphics/Paint;-><init>()V
 
-    new-instance v10, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;
+    invoke-virtual {v8, v7}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    invoke-direct {v10}, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;-><init>()V
+    new-instance v7, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;
 
-    new-instance v11, Landroid/graphics/Rect;
+    invoke-direct {v7}, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;-><init>()V
 
-    iget v12, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
+    new-instance v12, Landroid/graphics/Rect;
 
-    sub-int v6, v12, v6
+    iget v13, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
 
-    iget v13, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
+    sub-int v6, v13, v6
 
-    invoke-direct {v11, v14, v6, v13, v12}, Landroid/graphics/Rect;-><init>(IIII)V
+    iget v14, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
 
-    iput-object v11, v10, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->a:Landroid/graphics/Rect;
+    invoke-direct {v12, v15, v6, v14, v13}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    iput-object v9, v10, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->b:Landroid/graphics/Paint;
+    iput-object v12, v7, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->a:Landroid/graphics/Rect;
+
+    iput-object v8, v7, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;->b:Landroid/graphics/Paint;
 
     new-instance v6, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a;
 
-    invoke-direct {v6, v1, v8}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {v6, v1, v10}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     iput-object v6, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->f:Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a;
 
-    filled-new-array {v7, v10}, [Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;
+    filled-new-array {v11, v7}, [Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$a$a;
 
     move-result-object v7
 
@@ -313,13 +305,11 @@
 
     invoke-direct {v7, v1, v2}, Landroid/widget/FrameLayout$LayoutParams;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    const/4 v9, -0x1
-
     iput v9, v7, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    iget v9, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
+    iget v8, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
 
-    iput v9, v7, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    iput v8, v7, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     invoke-virtual {v6, v7}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
@@ -343,11 +333,11 @@
 
     invoke-virtual {v6, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    const v7, 0x7f0805fd
+    const v7, 0x7f0805fe
 
     invoke-virtual {v6, v7}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    const v7, 0x7f140153
+    const v7, 0x7f140156
 
     invoke-virtual {v1, v7}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -369,7 +359,7 @@
 
     invoke-virtual {v3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v6, v8}, LM/i;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
+    invoke-static {v6, v10}, LO/h;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
 
     new-instance v6, Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -393,7 +383,7 @@
 
     invoke-virtual {v6, v7}, Lcom/airbnb/lottie/LottieAnimationView;->setAnimation(I)V
 
-    const v7, 0x7f140155
+    const v7, 0x7f140158
 
     invoke-virtual {v1, v7}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -415,55 +405,53 @@
 
     invoke-virtual {v3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v6, v8}, LM/i;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
+    invoke-static {v6, v10}, LO/h;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
 
-    new-instance v1, Landroid/graphics/Path;
+    new-instance v11, Landroid/graphics/Path;
 
-    invoke-direct {v1}, Landroid/graphics/Path;-><init>()V
+    invoke-direct {v11}, Landroid/graphics/Path;-><init>()V
 
-    iput-object v1, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->i:Landroid/graphics/Path;
+    iput-object v11, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->i:Landroid/graphics/Path;
 
-    invoke-virtual {v1}, Landroid/graphics/Path;->reset()V
+    invoke-virtual {v11}, Landroid/graphics/Path;->reset()V
 
-    iget v2, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
+    iget v1, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
 
-    int-to-float v12, v2
+    int-to-float v14, v1
 
-    iget v2, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
+    iget v1, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
 
-    int-to-float v13, v2
+    int-to-float v15, v1
 
-    int-to-float v2, v4
+    int-to-float v1, v4
 
-    sget-object v16, Landroid/graphics/Path$Direction;->CCW:Landroid/graphics/Path$Direction;
+    sget-object v18, Landroid/graphics/Path$Direction;->CCW:Landroid/graphics/Path$Direction;
 
-    const/4 v10, 0x0
+    const/4 v12, 0x0
 
-    const/4 v11, 0x0
+    const/4 v13, 0x0
 
-    move-object v9, v1
+    move/from16 v17, v1
 
-    move v14, v2
+    move/from16 v16, v1
 
-    move v15, v2
+    invoke-virtual/range {v11 .. v18}, Landroid/graphics/Path;->addRoundRect(FFFFFFLandroid/graphics/Path$Direction;)V
 
-    invoke-virtual/range {v9 .. v16}, Landroid/graphics/Path;->addRoundRect(FFFFFFLandroid/graphics/Path$Direction;)V
+    invoke-virtual {v11}, Landroid/graphics/Path;->close()V
 
-    invoke-virtual {v1}, Landroid/graphics/Path;->close()V
+    new-instance v2, Landroid/graphics/drawable/GradientDrawable;
 
-    new-instance v1, Landroid/graphics/drawable/GradientDrawable;
-
-    invoke-direct {v1}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
+    invoke-direct {v2}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
     iget v3, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->g:I
 
     iget v4, v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->h:I
 
-    invoke-virtual {v1, v3, v4}, Landroid/graphics/drawable/GradientDrawable;->setSize(II)V
+    invoke-virtual {v2, v3, v4}, Landroid/graphics/drawable/GradientDrawable;->setSize(II)V
 
-    invoke-virtual {v1, v2}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
+    invoke-virtual {v2, v1}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, v2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     return-void
 .end method
@@ -528,9 +516,9 @@
 
     check-cast p0, Lcom/android/camera/fragment/smartComposition/FragmentSmartComposition;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/smartComposition/FragmentSmartComposition;->Pd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/smartComposition/FragmentSmartComposition;->Rd()V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     iget-object p0, p0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->k:Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView$b;
@@ -539,7 +527,7 @@
 
     check-cast p0, Lcom/android/camera/fragment/smartComposition/FragmentSmartComposition;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/smartComposition/FragmentSmartComposition;->vd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/smartComposition/FragmentSmartComposition;->yd()V
 
     :cond_1
     :goto_0
@@ -711,7 +699,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/smartComposition/SmartCompositionPipView;->c:Landroid/widget/ImageView;
@@ -721,6 +709,7 @@
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

@@ -65,7 +65,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1}, Landroidx/work/impl/background/systemjob/a;->a(Landroid/app/job/JobScheduler;)Landroid/app/job/JobScheduler;
+    invoke-static {p1}, Landroidx/appsearch/platformstorage/converter/u;->b(Landroid/app/job/JobScheduler;)Landroid/app/job/JobScheduler;
 
     move-result-object p0
 

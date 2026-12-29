@@ -624,7 +624,7 @@
 
     iput-boolean v2, p0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mIsBound:Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mMiAppCallback:Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;
@@ -637,7 +637,6 @@
 
     invoke-interface {p0, v0}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_1
     return-void
 
     :cond_2
@@ -645,7 +644,7 @@
 
     if-eqz v0, :cond_3
 
-    return-void
+    goto :goto_2
 
     :cond_3
     sput-boolean v2, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->sIsBinding:Z
@@ -681,7 +680,7 @@
     :try_end_2
     .catch Ljava/lang/SecurityException; {:try_start_2 .. :try_end_2} :catch_1
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_1
     move-exception v1
@@ -704,7 +703,7 @@
 
     invoke-interface {v1, v3}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_2
+    :goto_1
     iget-object v1, p0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mContext:Landroid/content/Context;
 
     sget-object v3, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mConnection:Landroid/content/ServiceConnection;
@@ -736,6 +735,7 @@
     sput-boolean p0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->sIsBinding:Z
 
     :cond_4
+    :goto_2
     return-void
 
     :catchall_0

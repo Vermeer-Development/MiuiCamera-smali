@@ -127,7 +127,7 @@
     const-string v1, "logcat:\n"
 
     .line 51
-    invoke-static {v1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -539,7 +539,7 @@
     const-string v2, "\'\nStart time: \'"
 
     .line 30
-    invoke-static {v1, p2, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p2, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -566,7 +566,7 @@
     const-string p1, "\'\nApp version: \'"
 
     .line 33
-    invoke-static {p2, p0, p3, p1, p4}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p0, p3, p1, p4}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 34
     const-string p0, "\'\nRooted: \'"
@@ -650,7 +650,7 @@
     const-string p1, "\'\n"
 
     .line 37
-    invoke-static {p2, p0, p1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, p1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -831,22 +831,21 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     .line 81
     :cond_0
-    :goto_1
     :try_start_2
     invoke-virtual {p3}, Ljava/io/BufferedReader;->close()V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_2
 
-    goto :goto_3
+    return-void
 
     :catchall_1
     move-exception p1
@@ -855,7 +854,7 @@
 
     move-object p0, p1
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_1
     move-exception p1
@@ -865,7 +864,7 @@
     move-object p0, p1
 
     .line 82
-    :goto_2
+    :goto_1
     :try_start_3
     const-string p1, "CrashUtil"
 
@@ -877,21 +876,23 @@
 
     if-eqz p3, :cond_1
 
-    goto :goto_1
-
-    :catch_2
-    :cond_1
-    :goto_3
-    return-void
-
-    :goto_4
-    if-eqz p3, :cond_2
-
     .line 83
     :try_start_4
     invoke-virtual {p3}, Ljava/io/BufferedReader;->close()V
     :try_end_4
-    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_3
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_2
+
+    :catch_2
+    :cond_1
+    return-void
+
+    :goto_2
+    if-eqz p3, :cond_2
+
+    :try_start_5
+    invoke-virtual {p3}, Ljava/io/BufferedReader;->close()V
+    :try_end_5
+    .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_3
 
     .line 84
     :catch_3

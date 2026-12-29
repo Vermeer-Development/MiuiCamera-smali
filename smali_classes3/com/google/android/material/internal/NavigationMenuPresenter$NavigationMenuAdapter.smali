@@ -738,7 +738,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto/16 :goto_1
+    return-void
 
     .line 3
     :cond_0
@@ -774,7 +774,7 @@
     .line 7
     invoke-virtual {p1, v0, v1, p0, p2}, Landroid/view/View;->setPadding(IIII)V
 
-    goto/16 :goto_1
+    return-void
 
     .line 8
     :cond_1
@@ -845,7 +845,7 @@
     :cond_2
     invoke-direct {p0, p1, p2, v1}, Lcom/google/android/material/internal/NavigationMenuPresenter$NavigationMenuAdapter;->setAccessibilityDelegate(Landroid/view/View;IZ)V
 
-    goto/16 :goto_1
+    return-void
 
     .line 19
     :cond_3
@@ -989,7 +989,6 @@
     .line 36
     invoke-direct {p0, p1, p2, v0}, Lcom/google/android/material/internal/NavigationMenuPresenter$NavigationMenuAdapter;->setAccessibilityDelegate(Landroid/view/View;IZ)V
 
-    :goto_1
     return-void
 .end method
 

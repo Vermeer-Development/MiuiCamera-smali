@@ -16,13 +16,13 @@
         "Lkotlin/Function0;",
         "",
         "messageBlock",
-        "Lkf/A;",
+        "Lnf/x;",
         "taskLog",
-        "(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;Lzf/a;)V",
+        "(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;LCf/a;)V",
         "T",
         "block",
         "logElapsed",
-        "(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;Lzf/a;)Ljava/lang/Object;",
+        "(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;LCf/a;)Ljava/lang/Object;",
         "message",
         "log",
         "(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;Ljava/lang/String;)V",
@@ -78,7 +78,7 @@
 
     div-long/2addr p0, v2
 
-    invoke-static {p0, p1, v1, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1, v1, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -109,7 +109,7 @@
 
     div-long/2addr p0, v1
 
-    invoke-static {p0, p1, v4, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1, v4, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -140,7 +140,7 @@
 
     div-long/2addr p0, v1
 
-    invoke-static {p0, p1, v7, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1, v7, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -165,7 +165,7 @@
 
     div-long/2addr p0, v1
 
-    invoke-static {p0, p1, v7, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1, v7, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -190,7 +190,7 @@
 
     div-long/2addr p0, v1
 
-    invoke-static {p0, p1, v4, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1, v4, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -209,7 +209,7 @@
 
     div-long/2addr p0, v2
 
-    invoke-static {p0, p1, v1, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1, v1, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -293,7 +293,7 @@
     return-void
 .end method
 
-.method public static final logElapsed(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;Lzf/a;)Ljava/lang/Object;
+.method public static final logElapsed(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;LCf/a;)Ljava/lang/Object;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -302,12 +302,12 @@
             ">(",
             "Lokhttp3/internal/concurrent/Task;",
             "Lokhttp3/internal/concurrent/TaskQueue;",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
 
-    const-string/jumbo v0, "task"
+    const-string v0, "task"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -345,7 +345,7 @@
 
     move-result-wide v1
 
-    const-string/jumbo v3, "starting"
+    const-string v3, "starting"
 
     invoke-static {p0, p1, v3}, Lokhttp3/internal/concurrent/TaskLoggerKt;->access$log(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;Ljava/lang/String;)V
 
@@ -356,7 +356,7 @@
 
     :goto_0
     :try_start_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0
@@ -428,20 +428,20 @@
     throw p2
 .end method
 
-.method public static final taskLog(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;Lzf/a;)V
+.method public static final taskLog(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;LCf/a;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokhttp3/internal/concurrent/Task;",
             "Lokhttp3/internal/concurrent/TaskQueue;",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
     .end annotation
 
-    const-string/jumbo v0, "task"
+    const-string v0, "task"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -467,7 +467,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
 

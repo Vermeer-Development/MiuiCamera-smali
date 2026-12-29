@@ -127,7 +127,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     new-instance p1, Lcom/google/mlkit/common/MlKitException;
 
@@ -172,7 +174,7 @@
     :cond_2
     move v5, p0
 
-    new-instance p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzyu;
+    new-instance v3, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzyu;
 
     invoke-virtual {p1}, Lcom/google/mlkit/vision/common/InputImage;->getFormat()I
 
@@ -184,9 +186,9 @@
 
     invoke-virtual {p1}, Lcom/google/mlkit/vision/common/InputImage;->getRotationDegrees()I
 
-    move-result v1
+    move-result p0
 
-    invoke-static {v1}, Lcom/google/mlkit/vision/common/internal/CommonConvertUtils;->convertToMVRotation(I)I
+    invoke-static {p0}, Lcom/google/mlkit/vision/common/internal/CommonConvertUtils;->convertToMVRotation(I)I
 
     move-result v7
 
@@ -194,20 +196,18 @@
 
     move-result-wide v8
 
-    move-object v3, p0
-
     invoke-direct/range {v3 .. v9}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzyu;-><init>(IIIIJ)V
 
     invoke-static {}, Lcom/google/mlkit/vision/common/internal/ImageUtils;->getInstance()Lcom/google/mlkit/vision/common/internal/ImageUtils;
 
-    move-result-object v1
+    move-result-object p0
 
-    invoke-virtual {v1, p1}, Lcom/google/mlkit/vision/common/internal/ImageUtils;->getImageDataWrapper(Lcom/google/mlkit/vision/common/InputImage;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-virtual {p0, p1}, Lcom/google/mlkit/vision/common/internal/ImageUtils;->getImageDataWrapper(Lcom/google/mlkit/vision/common/InputImage;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
-    move-result-object v1
+    move-result-object p0
 
     :try_start_1
-    invoke-virtual {v0, v1, p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzyl;->zzd(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzyu;)Ljava/util/List;
+    invoke-virtual {v0, p0, v3}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzyl;->zzd(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzyu;)Ljava/util/List;
 
     move-result-object p0
     :try_end_1
@@ -254,7 +254,9 @@
     return-object v0
 
     :catch_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     new-instance p1, Lcom/google/mlkit/common/MlKitException;
 

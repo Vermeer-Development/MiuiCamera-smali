@@ -38,7 +38,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$i;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->y0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->x0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p1}, Landroid/view/View;->getAlpha()F
 
@@ -61,7 +61,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->y0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->x0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
@@ -71,14 +71,14 @@
 
     if-eq p1, v0, :cond_3
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->S1:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->R1:Lmiuix/appcompat/internal/app/widget/a$b;
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/a$b;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->y0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->x0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
@@ -88,14 +88,14 @@
 
     if-eq p1, v0, :cond_3
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->S1:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->R1:Lmiuix/appcompat/internal/app/widget/a$b;
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/a$b;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->y0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->x0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
@@ -103,7 +103,7 @@
 
     if-eqz p1, :cond_3
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->S1:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->R1:Lmiuix/appcompat/internal/app/widget/a$b;
 
     const/4 p1, 0x0
 

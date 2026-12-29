@@ -361,7 +361,7 @@
 
     if-eqz v2, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
     invoke-direct {p0, p1}, Landroidx/core/app/NotificationManagerCompat$SideChannelManager;->ensureServiceBound(Landroidx/core/app/NotificationManagerCompat$SideChannelManager$ListenerRecord;)Z
@@ -374,7 +374,7 @@
 
     if-nez v2, :cond_2
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_2
     :goto_0
@@ -491,10 +491,11 @@
     invoke-direct {p0, p1}, Landroidx/core/app/NotificationManagerCompat$SideChannelManager;->scheduleListenerRetry(Landroidx/core/app/NotificationManagerCompat$SideChannelManager$ListenerRecord;)V
 
     :cond_6
+    :goto_4
     return-void
 
     :cond_7
-    :goto_4
+    :goto_5
     invoke-direct {p0, p1}, Landroidx/core/app/NotificationManagerCompat$SideChannelManager;->scheduleListenerRetry(Landroidx/core/app/NotificationManagerCompat$SideChannelManager$ListenerRecord;)V
 
     return-void
@@ -642,7 +643,7 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     iput-object v0, p0, Landroidx/core/app/NotificationManagerCompat$SideChannelManager;->mCachedEnabledPackages:Ljava/util/Set;
@@ -879,6 +880,7 @@
     goto :goto_2
 
     :cond_9
+    :goto_3
     return-void
 .end method
 

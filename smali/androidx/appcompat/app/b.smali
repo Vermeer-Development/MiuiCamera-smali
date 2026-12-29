@@ -2,39 +2,44 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic a:Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;
-
-.field public final synthetic b:Ljava/lang/Runnable;
-
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;Ljava/lang/Runnable;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Landroidx/appcompat/app/b;->a:Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;
-
-    iput-object p2, p0, Landroidx/appcompat/app/b;->b:Ljava/lang/Runnable;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
+.method public static bridge synthetic a()I
     .locals 1
 
-    iget-object v0, p0, Landroidx/appcompat/app/b;->a:Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;
+    sget-object v0, Landroid/icu/text/DateFormat$HourCycle;->HOUR_CYCLE_24:Landroid/icu/text/DateFormat$HourCycle;
 
-    iget-object p0, p0, Landroidx/appcompat/app/b;->b:Ljava/lang/Runnable;
+    invoke-virtual {v0}, Landroid/icu/text/DateFormat$HourCycle;->ordinal()I
 
-    invoke-static {v0, p0}, Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;->a(Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;Ljava/lang/Runnable;)V
+    move-result v0
 
-    return-void
+    return v0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/Choreographer$FrameTimeline;)J
+    .locals 2
+
+    invoke-virtual {p0}, Landroid/view/Choreographer$FrameTimeline;->getExpectedPresentationTimeNanos()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static bridge synthetic c(Landroid/app/appsearch/SearchResult$MatchInfo;)Landroid/app/appsearch/SearchResult$MatchRange;
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/app/appsearch/SearchResult$MatchInfo;->getSubmatchRange()Landroid/app/appsearch/SearchResult$MatchRange;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic d(Ljava/lang/Object;)Landroid/window/OnBackInvokedCallback;
+    .locals 0
+
+    check-cast p0, Landroid/window/OnBackInvokedCallback;
+
+    return-object p0
 .end method

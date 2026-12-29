@@ -3,6 +3,10 @@
 .source "SourceFile"
 
 
+# static fields
+.field public static final synthetic a:I
+
+
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
@@ -14,7 +18,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -25,7 +29,6 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -56,7 +59,7 @@
 
     const-string v2, " dataLen: "
 
-    invoke-static {p1, p2, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -84,6 +87,9 @@
     return-object p0
 .end method
 
+.method public static native bitmapToJpeg(Landroid/graphics/Bitmap;I)[B
+.end method
+
 .method public static native decodeJpegToRGBA([B)[B
 .end method
 
@@ -103,6 +109,9 @@
 .end method
 
 .method public static native rgba2yuv420sp([BII)[B
+.end method
+
+.method public static native rgbaToJpeg([BIII)[B
 .end method
 
 .method public static native turboI420ToJpeg([BIII)[B

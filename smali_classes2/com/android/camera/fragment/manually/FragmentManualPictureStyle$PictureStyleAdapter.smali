@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public a:Lf0/X;
+.field public a:Lh0/b0;
 
 .field public b:I
 
@@ -39,23 +39,23 @@
     .locals 10
 
     .line 1
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
     .line 2
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     .line 3
-    invoke-virtual {v0}, LG7/b;->h0()V
+    invoke-virtual {v0}, LI7/c;->g0()V
 
     .line 4
     :cond_0
-    invoke-static {}, Lcom/android/camera/data/data/l;->S()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->S()Z
 
     move-result v0
 
@@ -64,7 +64,7 @@
     .line 5
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    const v1, 0x7f0808b5
+    const v1, 0x7f0808b9
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -74,7 +74,7 @@
     :cond_1
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    const v1, 0x7f0808b2
+    const v1, 0x7f0808b6
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -107,7 +107,7 @@
     check-cast v0, Lcom/android/camera/ui/ColorImageView;
 
     .line 10
-    iget-object v1, p0, Lcom/android/camera/fragment/manually/FragmentManualPictureStyle$PictureStyleAdapter;->a:Lf0/X;
+    iget-object v1, p0, Lcom/android/camera/fragment/manually/FragmentManualPictureStyle$PictureStyleAdapter;->a:Lh0/b0;
 
     iget v2, p0, Lcom/android/camera/fragment/manually/FragmentManualPictureStyle$PictureStyleAdapter;->b:I
 
@@ -116,7 +116,7 @@
     move-result-object v2
 
     .line 11
-    invoke-virtual {v1}, Lf0/X;->getItems()Ljava/util/List;
+    invoke-virtual {v1}, Lh0/b0;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -182,7 +182,7 @@
 
     move-result-object v8
 
-    const v9, 0x7f1407a2
+    const v9, 0x7f14086c
 
     invoke-virtual {v8, v9}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -206,7 +206,7 @@
     const-string v6, ", "
 
     .line 21
-    invoke-static {v8, v6}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v8, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
@@ -215,7 +215,7 @@
 
     move-result-object v7
 
-    const v8, 0x7f140102
+    const v8, 0x7f140105
 
     invoke-virtual {v7, v8}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -231,18 +231,18 @@
     invoke-virtual {v4, v6}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     .line 24
-    sget-object v6, LA/t2;->f:LA/t2;
+    sget-object v6, LC/a2;->f:LC/a2;
 
-    iget-boolean v6, v6, LA/t2;->d:Z
+    iget-boolean v6, v6, LC/a2;->d:Z
 
     if-eqz v6, :cond_6
 
     .line 25
-    new-instance v6, Lcom/android/camera2/compat/theme/custom/mm/top/K0;
+    new-instance v6, LE1/c;
 
     const/4 v7, 0x1
 
-    invoke-direct {v6, v4, v7}, Lcom/android/camera2/compat/theme/custom/mm/top/K0;-><init>(Landroid/view/View;I)V
+    invoke-direct {v6, v4, v7}, LE1/c;-><init>(Landroid/view/View;I)V
 
     const-wide/16 v7, 0x64
 
@@ -311,7 +311,7 @@
     .line 35
     iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-static {p0}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->e(Landroid/view/View;)V
 
     .line 36
     iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -349,7 +349,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

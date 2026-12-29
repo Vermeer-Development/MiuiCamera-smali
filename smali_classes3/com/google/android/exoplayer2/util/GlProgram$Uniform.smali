@@ -50,29 +50,27 @@
 .end method
 
 .method public static create(II)Lcom/google/android/exoplayer2/util/GlProgram$Uniform;
-    .locals 15
+    .locals 12
 
-    move v11, p0
+    const/4 v1, 0x1
 
-    const/4 v0, 0x1
+    new-array v2, v1, [I
 
-    new-array v1, v0, [I
+    const v3, 0x8b87
 
-    const v2, 0x8b87
+    const/4 v11, 0x0
 
-    const/4 v12, 0x0
+    invoke-static {p0, v3, v2, v11}, Landroid/opengl/GLES20;->glGetProgramiv(II[II)V
 
-    invoke-static {p0, v2, v1, v12}, Landroid/opengl/GLES20;->glGetProgramiv(II[II)V
+    new-array v7, v1, [I
 
-    new-array v13, v0, [I
+    aget v2, v2, v11
 
-    aget v2, v1, v12
+    new-array v9, v2, [B
 
-    new-array v14, v2, [B
+    new-array v3, v1, [I
 
-    new-array v3, v0, [I
-
-    new-array v5, v0, [I
+    new-array v5, v1, [I
 
     const/4 v8, 0x0
 
@@ -84,31 +82,27 @@
 
     move v0, p0
 
-    move/from16 v1, p1
-
-    move-object v7, v13
-
-    move-object v9, v14
+    move v1, p1
 
     invoke-static/range {v0 .. v10}, Landroid/opengl/GLES20;->glGetActiveUniform(III[II[II[II[BI)V
 
-    new-instance v0, Ljava/lang/String;
+    new-instance v1, Ljava/lang/String;
 
-    invoke-static {v14}, Lcom/google/android/exoplayer2/util/GlProgram;->access$000([B)I
+    invoke-static {v9}, Lcom/google/android/exoplayer2/util/GlProgram;->access$000([B)I
 
-    move-result v1
+    move-result v2
 
-    invoke-direct {v0, v14, v12, v1}, Ljava/lang/String;-><init>([BII)V
+    invoke-direct {v1, v9, v11, v2}, Ljava/lang/String;-><init>([BII)V
 
-    invoke-static {p0, v0}, Lcom/google/android/exoplayer2/util/GlProgram;->access$200(ILjava/lang/String;)I
+    invoke-static {p0, v1}, Lcom/google/android/exoplayer2/util/GlProgram;->access$200(ILjava/lang/String;)I
 
-    move-result v1
+    move-result v0
 
     new-instance v2, Lcom/google/android/exoplayer2/util/GlProgram$Uniform;
 
-    aget v3, v13, v12
+    aget v3, v7, v11
 
-    invoke-direct {v2, v0, v1, v3}, Lcom/google/android/exoplayer2/util/GlProgram$Uniform;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v1, v0, v3}, Lcom/google/android/exoplayer2/util/GlProgram$Uniform;-><init>(Ljava/lang/String;II)V
 
     return-object v2
 .end method
@@ -187,7 +181,7 @@
 
     invoke-static {}, Lcom/google/android/exoplayer2/util/GlUtil;->checkGlError()V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -207,7 +201,7 @@
 
     invoke-static {}, Lcom/google/android/exoplayer2/util/GlUtil;->checkGlError()V
 
-    goto :goto_1
+    return-void
 
     :sswitch_2
     iget v0, p0, Lcom/google/android/exoplayer2/util/GlProgram$Uniform;->location:I
@@ -218,7 +212,7 @@
 
     invoke-static {}, Lcom/google/android/exoplayer2/util/GlUtil;->checkGlError()V
 
-    goto :goto_1
+    return-void
 
     :sswitch_3
     iget v0, p0, Lcom/google/android/exoplayer2/util/GlProgram$Uniform;->location:I
@@ -229,7 +223,7 @@
 
     invoke-static {}, Lcom/google/android/exoplayer2/util/GlUtil;->checkGlError()V
 
-    goto :goto_1
+    return-void
 
     :sswitch_4
     iget v0, p0, Lcom/google/android/exoplayer2/util/GlProgram$Uniform;->location:I
@@ -240,7 +234,7 @@
 
     invoke-static {}, Lcom/google/android/exoplayer2/util/GlUtil;->checkGlError()V
 
-    goto :goto_1
+    return-void
 
     :sswitch_5
     iget v0, p0, Lcom/google/android/exoplayer2/util/GlProgram$Uniform;->location:I
@@ -251,7 +245,6 @@
 
     invoke-static {}, Lcom/google/android/exoplayer2/util/GlUtil;->checkGlError()V
 
-    :goto_1
     return-void
 
     nop

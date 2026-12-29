@@ -43,15 +43,13 @@
 
     invoke-virtual {v1}, Ljava/util/concurrent/ConcurrentLinkedQueue;->isEmpty()Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
     return-void
 
     :cond_0
-    iget-object v1, v0, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->w:Ljava/util/concurrent/ConcurrentLinkedQueue;
-
     invoke-virtual {v1}, Ljava/util/concurrent/ConcurrentLinkedQueue;->poll()Ljava/lang/Object;
 
     move-result-object v1
@@ -60,27 +58,27 @@
 
     iget-boolean v2, v1, Lcom/android/camera/fragment/dual/FragmentZoomPanel$c;->b:Z
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v3
 
-    const-class v4, Lb0/j0;
+    const-class v4, Ld0/i0;
 
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Lb0/j0;
+    check-cast v3, Ld0/i0;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->Pd(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
+    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->Rd(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
 
     move-result v4
 
-    invoke-virtual {v3, v4}, Lb0/j0;->m(I)Ljava/lang/String;
+    invoke-virtual {v3, v4}, Ld0/i0;->n(I)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->fe(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
+    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->je(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
 
     move-result v4
 
@@ -88,7 +86,7 @@
 
     if-eq v4, v5, :cond_1
 
-    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->me(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
+    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->qe(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
 
     move-result v4
 
@@ -96,7 +94,7 @@
 
     if-eq v4, v5, :cond_1
 
-    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->oe(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
+    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->se(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)I
 
     move-result v4
 
@@ -131,7 +129,7 @@
     move v3, v4
 
     :goto_1
-    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->re(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->ve(Lcom/android/camera/fragment/dual/FragmentZoomPanel;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -165,21 +163,21 @@
 
     invoke-static {v5, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/v0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/v0;->impl()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v4, La2/k;
+    new-instance v4, Lc2/j;
 
-    invoke-direct {v4, v7, v1}, La2/k;-><init>(FLcom/android/camera/fragment/dual/FragmentZoomPanel$c;)V
+    invoke-direct {v4, v7, v1}, Lc2/j;-><init>(FLcom/android/camera/fragment/dual/FragmentZoomPanel$c;)V
 
     invoke-virtual {v2, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    new-instance v2, LA/l1;
+    new-instance v2, LC/S0;
 
-    const/4 v4, 0x3
+    const/4 v4, 0x2
 
-    invoke-direct {v2, v4, p0, v1}, LA/l1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v4, p0, v1}, LC/S0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/dual/FragmentZoomPanel;->a:Lcom/android/camera/fragment/dual/FragmentZoomPanel$a;
 

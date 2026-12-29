@@ -32,17 +32,17 @@
 
 # virtual methods
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 7
+    .locals 6
 
     const/4 p1, 0x0
 
-    iget-object v6, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$j;->a:Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
+    iget-object v5, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$j;->a:Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v0, v6, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->e:Lcom/android/camera/ui/CameraSnapView;
+    iget-object v0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->e:Lcom/android/camera/ui/CameraSnapView;
 
     invoke-virtual {v0}, Lcom/android/camera/ui/CameraSnapView;->a()V
 
-    iget-object v0, v6, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LV1/M;
+    iget-object v0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LX1/J;
 
     const/4 v2, 0x1
 
@@ -52,15 +52,13 @@
 
     const/4 v4, 0x0
 
-    move-object v5, v6
+    invoke-virtual/range {v0 .. v5}, LX1/J;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
 
-    invoke-virtual/range {v0 .. v5}, LV1/M;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
-
-    iget-object v0, v6, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->t:Landroid/animation/ValueAnimator;
+    iget-object v0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->t:Landroid/animation/ValueAnimator;
 
     invoke-virtual {v0, p0}, Landroid/animation/ValueAnimator;->removeListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    iget-object v0, v6, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->i0:LV1/M;
+    iget-object v0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:LX1/J;
 
     if-eqz v0, :cond_0
 
@@ -72,33 +70,31 @@
 
     const/4 v4, 0x0
 
-    move-object v5, v6
+    invoke-virtual/range {v0 .. v5}, LX1/J;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
 
-    invoke-virtual/range {v0 .. v5}, LV1/M;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v0, Lf0/s0;
+    const-class v0, Lh0/y0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lf0/s0;
+    check-cast p0, Lh0/y0;
 
-    iget-object p0, p0, Lf0/s0;->b:Lf0/t0;
+    iget-object p0, p0, Lh0/y0;->b:Lh0/z0;
 
-    iget p0, p0, Lf0/t0;->e:I
+    iget p0, p0, Lh0/z0;->e:I
 
-    invoke-static {p0, p1}, LGg/s;->q(IZ)Z
+    invoke-static {p0, p1}, LC5/b;->x(IZ)Z
 
     move-result p0
 
-    iget-object v0, v6, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->i0:LV1/M;
+    iget-object v0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:LX1/J;
 
-    iget-object v0, v0, LV1/M;->a:Landroid/view/ViewGroup;
+    iget-object v0, v0, LX1/J;->a:Landroid/view/ViewGroup;
 
     const/4 v1, 0x1
 

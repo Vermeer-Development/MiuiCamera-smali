@@ -250,7 +250,7 @@
 
     iget-object p0, p0, Lcom/bumptech/glide/load/engine/EngineJob;->sourceUnlimitedExecutor:Lcom/bumptech/glide/load/engine/executor/GlideExecutor;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-boolean v0, p0, Lcom/bumptech/glide/load/engine/EngineJob;->useAnimationPool:Z
@@ -259,12 +259,11 @@
 
     iget-object p0, p0, Lcom/bumptech/glide/load/engine/EngineJob;->animationExecutor:Lcom/bumptech/glide/load/engine/executor/GlideExecutor;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     iget-object p0, p0, Lcom/bumptech/glide/load/engine/EngineJob;->sourceExecutor:Lcom/bumptech/glide/load/engine/executor/GlideExecutor;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -288,13 +287,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

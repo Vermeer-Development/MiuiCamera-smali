@@ -11,7 +11,7 @@
 .method public getDefaultTabTextStyle()I
     .locals 0
 
-    sget p0, LCh/a$c;->actionBarTabTextExpandStyle:I
+    sget p0, LGh/a$c;->actionBarTabTextExpandStyle:I
 
     return p0
 .end method
@@ -19,7 +19,7 @@
 .method public getTabBarLayoutRes()I
     .locals 0
 
-    sget p0, LCh/a$j;->miuix_appcompat_action_bar_tabbar_expand:I
+    sget p0, LGh/a$j;->miuix_appcompat_action_bar_tabbar_expand:I
 
     return p0
 .end method
@@ -35,7 +35,7 @@
 .method public getTabViewLayoutRes()I
     .locals 0
 
-    sget p0, LCh/a$j;->miuix_appcompat_action_bar_tab_expand:I
+    sget p0, LGh/a$j;->miuix_appcompat_action_bar_tab_expand:I
 
     return p0
 .end method
@@ -51,7 +51,7 @@
 
     move-result-object p0
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_bar_tab_expand_margin:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_bar_tab_expand_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -63,7 +63,7 @@
 .method public final m(Lmiuix/appcompat/internal/app/widget/o;)V
     .locals 1
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result p0
 
@@ -71,7 +71,7 @@
 
     if-gt p0, v0, :cond_0
 
-    invoke-static {p1}, LEg/n;->i(Landroid/widget/TextView;)V
+    invoke-static {p1}, Llc/c;->d(Landroid/widget/TextView;)V
 
     :cond_0
     return-void

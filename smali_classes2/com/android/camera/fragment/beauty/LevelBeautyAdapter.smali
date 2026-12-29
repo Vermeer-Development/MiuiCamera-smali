@@ -29,7 +29,7 @@
 
 .field public d:Ljava/util/ArrayList;
 
-.field public e:Lcom/android/camera/fragment/beauty/l;
+.field public e:Lcom/android/camera/fragment/beauty/h;
 
 .field public f:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -54,7 +54,7 @@
 .method public static e()I
     .locals 2
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->W()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
 
     move-result v0
 
@@ -68,7 +68,7 @@
 
     move-result v0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const v0, 0x3e99999a    # 0.3f
@@ -79,7 +79,6 @@
 
     move-result v0
 
-    :goto_0
     return v0
 .end method
 
@@ -130,19 +129,19 @@
 
     iget-object v2, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->d:Landroid/widget/ImageView;
 
-    iget-object v3, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->c:Landroid/widget/TextView;
+    iget-object v3, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->e:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
 
-    const/16 v4, 0x8
+    iget-object v4, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->c:Landroid/widget/TextView;
 
-    const/4 v5, 0x0
+    const/16 v5, 0x8
 
-    iget-object v6, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->e:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
+    const/4 v6, 0x0
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v3, v4}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v4, v5}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {v2, v5}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {v2, v6}, Landroid/widget/ImageView;->setVisibility(I)V
 
     iget v0, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$a;->a:I
 
@@ -151,44 +150,44 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v3, v5}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v4, v6}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {v2, v4}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {v2, v5}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    iget-object v1, v6, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->h:Landroidx/fragment/app/FragmentActivity;
+    iget-object v1, v3, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->h:Landroidx/fragment/app/FragmentActivity;
 
     invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
-    const v4, 0x7f07013b
+    const v5, 0x7f07013b
 
-    invoke-virtual {v1, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v1, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v1
 
     int-to-float v1, v1
 
-    invoke-virtual {v3, v5, v1}, Landroid/widget/TextView;->setTextSize(IF)V
+    invoke-virtual {v4, v6, v1}, Landroid/widget/TextView;->setTextSize(IF)V
 
     iget-object v0, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$a;->b:Ljava/lang/String;
 
-    invoke-virtual {v3, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v4, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :goto_0
     const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-virtual {v3, v0}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v4, v0}, Landroid/view/View;->setAlpha(F)V
 
-    iget v0, v6, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
+    iget v0, v3, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
 
     const/4 v1, -0x1
 
-    const/high16 v4, -0x1000000
+    const/high16 v5, -0x1000000
 
     if-ne p2, v0, :cond_1
 
-    move v0, v4
+    move v0, v5
 
     goto :goto_1
 
@@ -196,9 +195,9 @@
     move v0, v1
 
     :goto_1
-    invoke-virtual {v3, v0}, Landroid/widget/TextView;->setTextColor(I)V
+    invoke-virtual {v4, v0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    iget v0, v6, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
+    iget v0, v3, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
 
     if-ne p2, v0, :cond_2
 
@@ -214,31 +213,31 @@
     move-result v0
 
     :goto_2
-    iget-object v3, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->b:Lcom/android/camera/ui/ColorImageView;
+    iget-object v4, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->b:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-virtual {v3, v0}, Lcom/android/camera/ui/ColorImageView;->setColor(I)V
+    invoke-virtual {v4, v0}, Lcom/android/camera/ui/ColorImageView;->setColor(I)V
 
     check-cast v2, Lcom/android/camera/ui/ColorImageView;
 
-    iget v0, v6, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
+    iget v0, v3, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
 
     if-ne p2, v0, :cond_3
 
-    move v1, v4
+    move v1, v5
 
     :cond_3
     invoke-virtual {v2, v1}, Lcom/android/camera/ui/ColorImageView;->setColor(I)V
 
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    iget v1, v6, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
+    iget v1, v3, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->a:I
 
     if-ne p2, v1, :cond_4
 
-    const/4 v5, 0x1
+    const/4 v6, 0x1
 
     :cond_4
-    invoke-virtual {p1, v0, p2, v5}, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->c(Landroid/view/View;IZ)V
+    invoke-virtual {p1, v0, p2, v6}, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->c(Landroid/view/View;IZ)V
 
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
@@ -258,7 +257,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p1, p2, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 

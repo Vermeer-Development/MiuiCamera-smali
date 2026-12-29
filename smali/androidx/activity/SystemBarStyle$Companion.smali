@@ -31,7 +31,7 @@
         "detectDarkMode",
         "Landroidx/activity/SystemBarStyle;",
         "auto",
-        "(IILzf/l;)Landroidx/activity/SystemBarStyle;",
+        "(IILCf/l;)Landroidx/activity/SystemBarStyle;",
         "scrim",
         "dark",
         "(I)Landroidx/activity/SystemBarStyle;",
@@ -68,7 +68,7 @@
     return-void
 .end method
 
-.method public static synthetic auto$default(Landroidx/activity/SystemBarStyle$Companion;IILzf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
+.method public static synthetic auto$default(Landroidx/activity/SystemBarStyle$Companion;IILCf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
     .locals 0
 
     and-int/lit8 p4, p4, 0x4
@@ -78,7 +78,7 @@
     sget-object p3, Landroidx/activity/SystemBarStyle$Companion$auto$1;->INSTANCE:Landroidx/activity/SystemBarStyle$Companion$auto$1;
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p3}, Landroidx/activity/SystemBarStyle$Companion;->auto(IILzf/l;)Landroidx/activity/SystemBarStyle;
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/activity/SystemBarStyle$Companion;->auto(IILCf/l;)Landroidx/activity/SystemBarStyle;
 
     move-result-object p0
 
@@ -111,14 +111,14 @@
 
     move v2, p2
 
-    invoke-static/range {v0 .. v5}, Landroidx/activity/SystemBarStyle$Companion;->auto$default(Landroidx/activity/SystemBarStyle$Companion;IILzf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
+    invoke-static/range {v0 .. v5}, Landroidx/activity/SystemBarStyle$Companion;->auto$default(Landroidx/activity/SystemBarStyle$Companion;IILCf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final auto(IILzf/l;)Landroidx/activity/SystemBarStyle;
+.method public final auto(IILCf/l;)Landroidx/activity/SystemBarStyle;
     .locals 6
     .param p1    # I
         .annotation build Landroidx/annotation/ColorInt;
@@ -131,7 +131,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/res/Resources;",
             "Ljava/lang/Boolean;",
@@ -145,13 +145,11 @@
     invoke-static {p3, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    new-instance p0, Landroidx/activity/SystemBarStyle;
+    new-instance v0, Landroidx/activity/SystemBarStyle;
 
     const/4 v3, 0x0
 
     const/4 v5, 0x0
-
-    move-object v0, p0
 
     move v1, p1
 
@@ -159,9 +157,9 @@
 
     move-object v4, p3
 
-    invoke-direct/range {v0 .. v5}, Landroidx/activity/SystemBarStyle;-><init>(IIILzf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v0 .. v5}, Landroidx/activity/SystemBarStyle;-><init>(IIILCf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final dark(I)Landroidx/activity/SystemBarStyle;
@@ -171,7 +169,7 @@
         .end annotation
     .end param
 
-    new-instance p0, Landroidx/activity/SystemBarStyle;
+    new-instance v0, Landroidx/activity/SystemBarStyle;
 
     sget-object v4, Landroidx/activity/SystemBarStyle$Companion$dark$1;->INSTANCE:Landroidx/activity/SystemBarStyle$Companion$dark$1;
 
@@ -179,15 +177,13 @@
 
     const/4 v3, 0x2
 
-    move-object v0, p0
+    move v2, p1
 
     move v1, p1
 
-    move v2, p1
+    invoke-direct/range {v0 .. v5}, Landroidx/activity/SystemBarStyle;-><init>(IIILCf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct/range {v0 .. v5}, Landroidx/activity/SystemBarStyle;-><init>(IIILzf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    return-object p0
+    return-object v0
 .end method
 
 .method public final light(II)Landroidx/activity/SystemBarStyle;
@@ -201,7 +197,7 @@
         .end annotation
     .end param
 
-    new-instance p0, Landroidx/activity/SystemBarStyle;
+    new-instance v0, Landroidx/activity/SystemBarStyle;
 
     sget-object v4, Landroidx/activity/SystemBarStyle$Companion$light$1;->INSTANCE:Landroidx/activity/SystemBarStyle$Companion$light$1;
 
@@ -209,13 +205,11 @@
 
     const/4 v3, 0x1
 
-    move-object v0, p0
-
     move v1, p1
 
     move v2, p2
 
-    invoke-direct/range {v0 .. v5}, Landroidx/activity/SystemBarStyle;-><init>(IIILzf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v0 .. v5}, Landroidx/activity/SystemBarStyle;-><init>(IIILCf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method

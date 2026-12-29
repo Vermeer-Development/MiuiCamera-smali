@@ -149,9 +149,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v2
+    sget-object v2, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     const-string v3, ""
 

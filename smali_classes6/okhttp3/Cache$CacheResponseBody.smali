@@ -60,7 +60,7 @@
 .method public constructor <init>(Lokhttp3/internal/cache/DiskLruCache$Snapshot;Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
 
-    const-string/jumbo v0, "snapshot"
+    const-string v0, "snapshot"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -102,14 +102,13 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     invoke-static {p0, v0, v1}, Lokhttp3/internal/Util;->toLongOrDefault(Ljava/lang/String;J)J
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -122,7 +121,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lokhttp3/MediaType;->Companion:Lokhttp3/MediaType$Companion;
@@ -131,7 +130,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

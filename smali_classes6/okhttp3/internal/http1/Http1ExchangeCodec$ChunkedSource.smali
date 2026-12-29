@@ -25,7 +25,7 @@
         "url",
         "<init>",
         "(Lokhttp3/internal/http1/Http1ExchangeCodec;Lokhttp3/HttpUrl;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "readChunkSize",
         "()V",
         "Lokio/Buffer;",
@@ -74,11 +74,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "url"
+    const-string v0, "url"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -144,7 +144,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v1}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v1
 
@@ -170,7 +170,7 @@
 
     const-string v2, ";"
 
-    invoke-static {v1, v2, v3}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v3}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
     :try_end_0
@@ -178,15 +178,7 @@
 
     if-eqz v2, :cond_3
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_1
-    :goto_0
     iget-wide v0, p0, Lokhttp3/internal/http1/Http1ExchangeCodec$ChunkedSource;->bytesRemainingInChunk:J
 
     cmp-long v0, v0, v4
@@ -264,7 +256,9 @@
     :try_end_1
     .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/net/ProtocolException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -325,7 +319,7 @@
 .method public read(Lokio/Buffer;J)J
     .locals 7
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -403,7 +397,7 @@
 
     new-instance p1, Ljava/net/ProtocolException;
 
-    const-string/jumbo p2, "unexpected end of stream"
+    const-string p2, "unexpected end of stream"
 
     invoke-direct {p1, p2}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
 

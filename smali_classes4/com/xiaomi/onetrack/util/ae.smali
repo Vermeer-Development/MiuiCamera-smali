@@ -132,7 +132,7 @@
     const-string v1, "TimeUtil"
 
     .line 30
-    invoke-static {p0, v0, v1}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     const/4 p0, -0x1
 
@@ -289,7 +289,7 @@
     const-string v2, "\n[end]:"
 
     .line 12
-    invoke-static {v4, v5, v0, v2}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v5, v0, v2}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -351,7 +351,7 @@
 
     if-gez p0, :cond_1
 
-    move v3, v4
+    return v4
 
     :cond_1
     return v3
@@ -377,12 +377,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -489,12 +488,11 @@
 
     if-ne v0, p1, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -576,13 +574,12 @@
 
     if-ne v0, v2, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    add-int/lit8 v1, v0, -0x1
+    sub-int/2addr v0, v2
 
-    :goto_0
-    return v1
+    return v0
 
     :catch_0
     move-exception v0

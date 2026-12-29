@@ -10,10 +10,10 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
 
@@ -30,6 +30,9 @@
 # virtual methods
 .method public awaitTermination(JLjava/util/concurrent/TimeUnit;)Z
     .locals 0
+    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/InterruptedException;
@@ -256,6 +259,9 @@
 
 .method public shutdownNow()Ljava/util/List;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",

@@ -46,7 +46,7 @@
         .end annotation
     .end param
 
-    invoke-static {p0}, Ljc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
+    invoke-static {p0}, Llc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -126,7 +126,9 @@
 
     if-gez p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -143,11 +145,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lm3/n;
+    new-instance v1, Lcom/xiaomi/milive/mode/e;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x7
 
-    invoke-direct {v1, v2}, Lm3/n;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/xiaomi/milive/mode/e;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -157,7 +159,7 @@
 
     if-nez p1, :cond_0
 
-    const-string/jumbo p0, "switchSelectedState recyclerView == null"
+    const-string p0, "switchSelectedState recyclerView == null"
 
     new-array p1, v1, [Ljava/lang/Object;
 
@@ -186,7 +188,7 @@
     :goto_0
     if-nez v2, :cond_2
 
-    const-string/jumbo p0, "switchSelectedState select == null"
+    const-string p0, "switchSelectedState select == null"
 
     new-array p1, v1, [Ljava/lang/Object;
 
@@ -213,7 +215,7 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v6, "switchSelectedState isSelected: "
+    const-string v6, "switchSelectedState isSelected: "
 
     invoke-direct {v4, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -241,9 +243,9 @@
 
     invoke-virtual {v2, v7}, Landroid/view/View;->setSelected(Z)V
 
-    invoke-static {v2, v7}, Lm3/h;->a(Landroid/view/View;Z)V
+    invoke-static {v2, v7}, Lo3/h;->a(Landroid/view/View;Z)V
 
-    sget v7, Lm3/z;->share_and_delete:I
+    sget v7, Lo3/w;->share_and_delete:I
 
     invoke-virtual {v2, v7}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -259,9 +261,9 @@
 
     invoke-virtual {v7, v8, v9}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v8, Lij/j;
+    new-instance v8, Lmj/j;
 
-    invoke-direct {v8}, Lij/j;-><init>()V
+    invoke-direct {v8}, Lmj/j;-><init>()V
 
     invoke-virtual {v7, v8}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
@@ -278,9 +280,9 @@
     :cond_3
     invoke-virtual {v2, v1}, Landroid/view/View;->setSelected(Z)V
 
-    invoke-static {v2, v1}, Lm3/h;->a(Landroid/view/View;Z)V
+    invoke-static {v2, v1}, Lo3/h;->a(Landroid/view/View;Z)V
 
-    sget v7, Lm3/z;->share_and_delete:I
+    sget v7, Lo3/w;->share_and_delete:I
 
     invoke-virtual {v2, v7}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -319,7 +321,7 @@
 
     const-string v10, ", mSelectedPosition: "
 
-    invoke-static {v2, v7, v8, v9, v10}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v7, v8, v9, v10}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
 
@@ -368,7 +370,7 @@
     move-object v0, v3
 
     :goto_3
-    invoke-static {v0, v4, v5}, Lm3/h;->b(Landroid/view/View;FF)V
+    invoke-static {v0, v4, v5}, Lo3/h;->b(Landroid/view/View;FF)V
 
     goto :goto_7
 
@@ -387,7 +389,7 @@
     move-object v0, v3
 
     :goto_4
-    invoke-static {v0, v5, v4}, Lm3/h;->b(Landroid/view/View;FF)V
+    invoke-static {v0, v5, v4}, Lo3/h;->b(Landroid/view/View;FF)V
 
     goto :goto_7
 
@@ -412,7 +414,7 @@
     :goto_5
     neg-float v1, v5
 
-    invoke-static {v0, v4, v1}, Lm3/h;->b(Landroid/view/View;FF)V
+    invoke-static {v0, v4, v1}, Lo3/h;->b(Landroid/view/View;FF)V
 
     goto :goto_7
 
@@ -433,7 +435,7 @@
     :goto_6
     neg-float v1, v5
 
-    invoke-static {v0, v1, v4}, Lm3/h;->b(Landroid/view/View;FF)V
+    invoke-static {v0, v1, v4}, Lo3/h;->b(Landroid/view/View;FF)V
 
     :cond_b
     :goto_7
@@ -444,7 +446,7 @@
     :cond_c
     iget p0, p0, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->c:I
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 

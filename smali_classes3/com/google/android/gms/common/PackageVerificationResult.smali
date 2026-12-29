@@ -14,27 +14,13 @@
 .field private final zzb:Z
 
 .field private final zzc:Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field private final zzd:Ljava/lang/Throwable;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 
 # direct methods
 .method private constructor <init>(Ljava/lang/String;IZLjava/lang/String;Ljava/lang/Throwable;)V
     .locals 0
-    .param p4    # Ljava/lang/String;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
-    .param p5    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -50,7 +36,7 @@
 .end method
 
 .method public static zza(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/gms/common/PackageVerificationResult;
-    .locals 7
+    .locals 6
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -59,20 +45,14 @@
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p2    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Lcom/google/android/gms/common/PackageVerificationResult;
+    new-instance v0, Lcom/google/android/gms/common/PackageVerificationResult;
 
     const/4 v2, 0x1
 
     const/4 v3, 0x0
-
-    move-object v0, v6
 
     move-object v1, p0
 
@@ -82,11 +62,11 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/PackageVerificationResult;-><init>(Ljava/lang/String;IZLjava/lang/String;Ljava/lang/Throwable;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static zzd(Ljava/lang/String;I)Lcom/google/android/gms/common/PackageVerificationResult;
-    .locals 7
+    .locals 6
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -94,7 +74,7 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Lcom/google/android/gms/common/PackageVerificationResult;
+    new-instance v0, Lcom/google/android/gms/common/PackageVerificationResult;
 
     const/4 v4, 0x0
 
@@ -102,15 +82,13 @@
 
     const/4 v3, 0x1
 
-    move-object v0, v6
-
     move-object v1, p0
 
     move v2, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/PackageVerificationResult;-><init>(Ljava/lang/String;IZLjava/lang/String;Ljava/lang/Throwable;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 

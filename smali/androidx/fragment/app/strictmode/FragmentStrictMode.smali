@@ -28,7 +28,7 @@
         "(Landroidx/fragment/app/Fragment;)Landroidx/fragment/app/strictmode/FragmentStrictMode$Policy;",
         "",
         "previousFragmentId",
-        "Lkf/A;",
+        "Lnf/x;",
         "onFragmentReuse",
         "(Landroidx/fragment/app/Fragment;Ljava/lang/String;)V",
         "Landroid/view/ViewGroup;",
@@ -234,11 +234,11 @@
 
     if-eqz v2, :cond_1
 
-    new-instance v2, LG1/g;
+    new-instance v2, LC/u;
 
-    const/4 v3, 0x4
+    const/16 v3, 0xb
 
-    invoke-direct {v2, v3, p1, p2}, LG1/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p1, p2}, LC/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-direct {p0, v0, v2}, Landroidx/fragment/app/strictmode/FragmentStrictMode;->runOnHostThread(Landroidx/fragment/app/Fragment;Ljava/lang/Runnable;)V
 
@@ -255,11 +255,9 @@
 
     if-eqz p1, :cond_2
 
-    new-instance p1, LA/z;
+    new-instance p1, LA2/v;
 
-    const/16 v2, 0xe
-
-    invoke-direct {p1, v2, v1, p2}, LA/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, v1, p2}, LA2/v;-><init>(Ljava/lang/String;Landroidx/fragment/app/strictmode/Violation;)V
 
     invoke-direct {p0, v0, p1}, Landroidx/fragment/app/strictmode/FragmentStrictMode;->runOnHostThread(Landroidx/fragment/app/Fragment;Ljava/lang/Runnable;)V
 
@@ -963,17 +961,16 @@
 
     invoke-interface {p2}, Ljava/lang/Runnable;->run()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-interface {p2}, Ljava/lang/Runnable;->run()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1031,7 +1028,7 @@
 
     move-result-object p2
 
-    invoke-static {p0, p2}, Llf/t;->J(Ljava/lang/Iterable;Ljava/lang/Object;)Z
+    invoke-static {p0, p2}, Lof/u;->L(Ljava/lang/Iterable;Ljava/lang/Object;)Z
 
     move-result p2
 

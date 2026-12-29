@@ -1,95 +1,429 @@
-.class public final Lcom/android/camera/fragment/beauty/t;
-.super Landroid/view/animation/LinearInterpolator;
+.class public Lcom/android/camera/fragment/beauty/t;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Lcom/android/camera/fragment/beauty/m;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/ui/ColorImageView;
+.field public a:Ljava/lang/String;
 
-.field public final synthetic b:Landroid/widget/TextView;
+.field public final b:Ljava/util/HashMap;
 
-.field public final synthetic c:Landroid/widget/ImageView;
+.field public c:Ljava/util/ArrayList;
 
-.field public final synthetic d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
+.field public final d:Le6/b;
+
+.field public e:I
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;Lcom/android/camera/ui/ColorImageView;Landroid/widget/TextView;Landroid/widget/ImageView;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;Lh0/B0;Lh0/g0;)V
+    .locals 1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/t;->d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lcom/android/camera/fragment/beauty/t;->a:Lcom/android/camera/ui/ColorImageView;
+    new-instance v0, Ljava/util/HashMap;
 
-    iput-object p3, p0, Lcom/android/camera/fragment/beauty/t;->b:Landroid/widget/TextView;
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    iput-object p4, p0, Lcom/android/camera/fragment/beauty/t;->c:Landroid/widget/ImageView;
+    iput-object v0, p0, Lcom/android/camera/fragment/beauty/t;->b:Ljava/util/HashMap;
 
-    invoke-direct {p0}, Landroid/view/animation/LinearInterpolator;-><init>()V
+    iget-object p3, p3, Lh0/g0;->h:Le6/b;
 
+    iput-object p3, p0, Lcom/android/camera/fragment/beauty/t;->d:Le6/b;
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p3
+
+    invoke-virtual {p3}, Lg0/s;->z()I
+
+    iget v0, p3, Lg0/s;->s:I
+
+    invoke-virtual {p3, v0}, Lg0/s;->B(I)I
+
+    move-result p3
+
+    iput p3, p0, Lcom/android/camera/fragment/beauty/t;->e:I
+
+    invoke-static {}, LH3/f;->V()LH3/f;
+
+    move-result-object p3
+
+    invoke-virtual {p3}, LH3/f;->R()Lb6/c;
+
+    move-result-object p3
+
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/t;->d:Le6/b;
+
+    invoke-virtual {p2, v0, p3, p1}, Lh0/B0;->d(Le6/b;Lb6/c;Ljava/lang/String;)Ljava/util/ArrayList;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/t;->c:Ljava/util/ArrayList;
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/android/camera/data/data/A;
+
+    iget-object p1, p1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    :cond_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 3
+.method public final V()V
+    .locals 0
 
-    invoke-super {p0, p1}, Landroid/view/animation/LinearInterpolator;->getInterpolation(F)F
+    return-void
+.end method
+
+.method public final a()Ljava/util/List;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->c:Ljava/util/ArrayList;
+
+    return-object p0
+.end method
+
+.method public b()I
+    .locals 2
+
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/t;->b:Ljava/util/HashMap;
+
+    iget-object v1, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-nez v1, :cond_0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->q(Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    if-nez p0, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
+    invoke-virtual {v0, p0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Integer;
+
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public c(Le6/a;ZZ)V
+    .locals 0
+
+    iget-boolean p2, p1, Le6/a;->b:Z
+
+    if-eqz p2, :cond_0
+
+    iget-object p1, p1, Le6/a;->c:Ljava/lang/String;
+
+    goto :goto_0
+
+    :cond_0
+    iget p1, p0, Lcom/android/camera/fragment/beauty/t;->e:I
+
+    invoke-static {p1}, Lcom/android/camera/data/data/k;->q(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    :goto_0
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    iget-object p2, p0, Lcom/android/camera/fragment/beauty/t;->b:Ljava/util/HashMap;
+
+    invoke-virtual {p2, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Integer;
+
+    if-eqz p1, :cond_1
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object p2
+
+    const-class p3, Ld0/J;
+
+    invoke-virtual {p2, p3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ld0/J;
+
+    const/16 p3, 0xa0
+
+    invoke-virtual {p2, p3, p0}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
+
+    const-string p0, "pref_beautify_makeups_level_key"
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
     move-result p1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/t;->d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
+    invoke-static {p1, p0}, Lcom/android/camera/data/data/j;->r1(ILjava/lang/String;)V
 
-    iget-object v1, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->e:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
+    const/4 p0, 0x0
 
-    iget-object v1, v1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->g:Landroid/animation/ArgbEvaluator;
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
 
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+    :cond_1
+    return-void
+.end method
+
+.method public e()I
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->q(Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public f()V
+    .locals 4
+
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/t;->c:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/android/camera/data/data/A;
+
+    iget-object v1, v1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v2
+
+    if-nez v2, :cond_0
+
+    invoke-static {v1}, Lcom/android/camera/data/data/j;->v(Ljava/lang/String;)I
+
+    move-result v2
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v2, 0x0
+
+    :goto_1
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/t;->b:Ljava/util/HashMap;
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    iget-object v0, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->e:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
+    invoke-virtual {v3, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    goto :goto_0
 
-    invoke-static {}, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->e()I
+    :cond_1
+    return-void
+.end method
 
-    move-result v0
+.method public g()V
+    .locals 5
 
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/t;->c:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    invoke-virtual {v1, p1, v2, v0}, Landroid/animation/ArgbEvaluator;->evaluate(FLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result-object v0
+    move-result v1
 
-    check-cast v0, Ljava/lang/Integer;
+    if-eqz v1, :cond_0
 
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/android/camera/data/data/A;
+
+    iget-object v1, v1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
+
+    invoke-static {v1}, Lcom/android/camera/data/data/j;->q(Ljava/lang/String;)I
+
+    move-result v2
+
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/t;->b:Ljava/util/HashMap;
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v1, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v2, v1}, Lcom/android/camera/data/data/j;->r1(ILjava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "pref_beautify_makeups_none"
+
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->q(Ljava/lang/String;)I
+
+    move-result p0
+
+    const-string v0, "pref_beautify_makeups_level_key"
+
+    invoke-static {p0, v0}, Lcom/android/camera/data/data/j;->r1(ILjava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
+
+    return-void
+.end method
+
+.method public final h()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public k(I)V
+    .locals 5
+
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/t;->b:Ljava/util/HashMap;
+
+    iget-object v1, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    move v1, v2
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v1, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Integer;
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    :goto_0
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->a:Ljava/lang/String;
+
+    if-ne v1, p1, :cond_2
+
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->q(Ljava/lang/String;)I
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/beauty/t;->a:Lcom/android/camera/ui/ColorImageView;
+    if-ne p1, v0, :cond_1
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
+    goto :goto_1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/t;->b:Landroid/widget/TextView;
+    :cond_1
+    return-void
 
-    const/4 v1, -0x1
+    :cond_2
+    :goto_1
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+    move-result-object v0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/t;->c:Landroid/widget/ImageView;
+    const-class v1, Ld0/J;
 
-    check-cast p0, Lcom/android/camera/ui/ColorImageView;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
+    move-result-object v0
 
-    return p1
+    check-cast v0, Ld0/J;
+
+    const/16 v1, 0xa0
+
+    invoke-virtual {v0, v1, p0}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
+
+    invoke-static {p1, p0}, Lcom/android/camera/data/data/j;->r1(ILjava/lang/String;)V
+
+    const-string p0, "pref_beautify_makeups_level_key"
+
+    invoke-static {p1, p0}, Lcom/android/camera/data/data/j;->r1(ILjava/lang/String;)V
+
+    invoke-static {v2}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
+
+    return-void
 .end method

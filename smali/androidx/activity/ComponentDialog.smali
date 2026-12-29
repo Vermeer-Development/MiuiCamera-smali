@@ -29,7 +29,7 @@
         "onSaveInstanceState",
         "()Landroid/os/Bundle;",
         "savedInstanceState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCreate",
         "(Landroid/os/Bundle;)V",
         "onStart",
@@ -136,11 +136,11 @@
     .line 5
     new-instance p1, Landroidx/activity/OnBackPressedDispatcher;
 
-    new-instance p2, LA/b4;
+    new-instance p2, LB2/k;
 
-    const/16 v0, 0x9
+    const/16 v0, 0xe
 
-    invoke-direct {p2, p0, v0}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {p1, p2}, Landroidx/activity/OnBackPressedDispatcher;-><init>(Ljava/lang/Runnable;)V
 
@@ -333,11 +333,11 @@
 
     iget-object v0, p0, Landroidx/activity/ComponentDialog;->onBackPressedDispatcher:Landroidx/activity/OnBackPressedDispatcher;
 
-    invoke-static {p0}, Landroidx/activity/k;->a(Landroidx/activity/ComponentDialog;)Landroid/window/OnBackInvokedDispatcher;
+    invoke-static {p0}, Landroidx/activity/k;->c(Landroidx/activity/ComponentDialog;)Landroid/window/OnBackInvokedDispatcher;
 
     move-result-object v1
 
-    const-string v2, "onBackInvokedDispatcher"
+    const-string/jumbo v2, "onBackInvokedDispatcher"
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 

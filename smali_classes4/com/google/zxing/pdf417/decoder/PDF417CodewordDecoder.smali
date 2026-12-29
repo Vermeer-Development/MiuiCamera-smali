@@ -280,7 +280,7 @@
 
     if-ne v0, v1, :cond_0
 
-    move p0, v1
+    return v1
 
     :cond_0
     return p0

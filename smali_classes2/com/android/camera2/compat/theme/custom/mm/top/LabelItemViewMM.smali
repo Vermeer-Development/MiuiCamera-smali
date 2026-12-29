@@ -58,7 +58,7 @@
 .method private init(Landroid/content/Context;)V
     .locals 2
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -178,7 +178,7 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-object v1
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -205,7 +205,7 @@
 
     aput p0, v1, v4
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -232,7 +232,7 @@
 
     aput p0, v1, v4
 
-    goto :goto_0
+    return-object v1
 
     :cond_2
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -259,7 +259,7 @@
 
     aput p0, v1, v4
 
-    goto :goto_0
+    return-object v1
 
     :cond_3
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -286,7 +286,6 @@
 
     aput p0, v1, v4
 
-    :goto_0
     return-object v1
 .end method
 
@@ -319,7 +318,7 @@
     :goto_0
     const-string p1, "bo"
 
-    invoke-static {p1}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {p1}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result p1
 
@@ -353,23 +352,23 @@
 
     invoke-virtual {p1, p2}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    sget-object p2, LY/a;->f:LY/a;
+    sget-object p2, La0/a;->f:La0/a;
 
-    invoke-virtual {p2}, LY/a;->m()Z
+    invoke-virtual {p2}, La0/a;->m()Z
 
     move-result p2
 
     const v1, 0x7f060157
 
-    invoke-virtual {p1, v1, p2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v1, p2}, La0/d;->a(IZ)I
 
     move-result p1
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/LabelItemViewMM;->mMainImageView:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p1, v0}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p1, v0}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p1
 
@@ -412,12 +411,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -483,13 +481,13 @@
 .method public setNewLayoutParams(Landroid/widget/GridLayout$LayoutParams;ZI)V
     .locals 1
 
-    invoke-static {}, Ls0/b;->T()Z
+    invoke-static {}, Lu0/b;->T()Z
 
     move-result p3
 
     if-nez p3, :cond_2
 
-    invoke-static {}, Ls0/b;->X()Z
+    invoke-static {}, Lu0/b;->X()Z
 
     move-result p3
 
@@ -498,7 +496,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p3
 
@@ -552,7 +550,7 @@
 
     iput v0, p1, Landroid/widget/GridLayout$LayoutParams;->height:I
 
-    goto :goto_2
+    return-void
 
     :cond_3
     invoke-virtual {p0}, Landroid/util/Size;->getHeight()I
@@ -569,6 +567,5 @@
 
     iput v0, p1, Landroid/widget/GridLayout$LayoutParams;->width:I
 
-    :goto_2
     return-void
 .end method

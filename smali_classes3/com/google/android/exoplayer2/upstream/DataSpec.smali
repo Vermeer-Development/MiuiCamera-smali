@@ -139,9 +139,7 @@
     .end annotation
 
     .line 11
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v12
+    sget-object v12, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     move-object v0, p0
 
@@ -206,8 +204,6 @@
 
     move-object/from16 v5, p3
 
-    move-object/from16 v6, p12
-
     move-wide/from16 v7, p6
 
     move-wide/from16 v9, p8
@@ -216,6 +212,8 @@
 
     move/from16 v12, p11
 
+    move-object/from16 v6, p12
+
     .line 13
     invoke-direct/range {v0 .. v13}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JI[BLjava/util/Map;JJLjava/lang/String;ILjava/lang/Object;)V
 
@@ -223,7 +221,7 @@
 .end method
 
 .method private constructor <init>(Landroid/net/Uri;JI[BLjava/util/Map;JJLjava/lang/String;ILjava/lang/Object;)V
-    .locals 15
+    .locals 14
     .param p5    # [B
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -252,140 +250,136 @@
         }
     .end annotation
 
-    move-object v0, p0
+    move-wide/from16 v0, p2
 
-    move-wide/from16 v1, p2
+    move-object/from16 v2, p5
 
-    move-object/from16 v3, p5
+    move-wide/from16 v3, p7
 
-    move-wide/from16 v4, p7
-
-    move-wide/from16 v6, p9
+    move-wide/from16 v5, p9
 
     .line 14
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    add-long v8, v1, v4
+    add-long v7, v0, v3
 
-    const-wide/16 v10, 0x0
+    const-wide/16 v9, 0x0
 
-    cmp-long v12, v8, v10
+    cmp-long v11, v7, v9
 
-    const/4 v13, 0x0
+    const/4 v12, 0x0
 
-    const/4 v14, 0x1
+    const/4 v13, 0x1
 
-    if-ltz v12, :cond_0
+    if-ltz v11, :cond_0
 
-    move v12, v14
+    move v11, v13
 
     goto :goto_0
 
     :cond_0
-    move v12, v13
+    move v11, v12
 
     .line 15
     :goto_0
-    invoke-static {v12}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {v11}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
-    cmp-long v12, v4, v10
+    cmp-long v11, v3, v9
 
-    if-ltz v12, :cond_1
+    if-ltz v11, :cond_1
 
-    move v12, v14
+    move v11, v13
 
     goto :goto_1
 
     :cond_1
-    move v12, v13
+    move v11, v12
 
     .line 16
     :goto_1
-    invoke-static {v12}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {v11}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
-    cmp-long v10, v6, v10
+    cmp-long v9, v5, v9
 
-    if-gtz v10, :cond_2
+    if-gtz v9, :cond_2
 
-    const-wide/16 v10, -0x1
+    const-wide/16 v9, -0x1
 
-    cmp-long v10, v6, v10
+    cmp-long v9, v5, v9
 
-    if-nez v10, :cond_3
+    if-nez v9, :cond_3
 
     :cond_2
-    move v13, v14
+    move v12, v13
 
     .line 17
     :cond_3
-    invoke-static {v13}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
-
-    move-object/from16 v10, p1
+    invoke-static {v12}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
     .line 18
-    iput-object v10, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
     .line 19
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
+    iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
 
-    move/from16 v1, p4
+    move/from16 p1, p4
 
     .line 20
-    iput v1, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
+    iput p1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
 
-    if-eqz v3, :cond_4
+    if-eqz v2, :cond_4
 
     .line 21
-    array-length v1, v3
+    array-length p1, v2
 
-    if-eqz v1, :cond_4
+    if-eqz p1, :cond_4
 
     goto :goto_2
 
     :cond_4
-    const/4 v1, 0x0
+    const/4 p1, 0x0
 
-    move-object v3, v1
+    move-object v2, p1
 
     :goto_2
-    iput-object v3, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
+    iput-object v2, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
 
     .line 22
-    new-instance v1, Ljava/util/HashMap;
+    new-instance p1, Ljava/util/HashMap;
 
-    move-object/from16 v2, p6
+    move-object/from16 v0, p6
 
-    invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
+    invoke-direct {p1, v0}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
 
-    invoke-static {v1}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
+    invoke-static {p1}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpRequestHeaders:Ljava/util/Map;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpRequestHeaders:Ljava/util/Map;
 
     .line 23
-    iput-wide v4, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iput-wide v3, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
     .line 24
-    iput-wide v8, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->absoluteStreamPosition:J
+    iput-wide v7, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->absoluteStreamPosition:J
 
     .line 25
-    iput-wide v6, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
+    iput-wide v5, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
 
-    move-object/from16 v1, p11
+    move-object/from16 p1, p11
 
     .line 26
-    iput-object v1, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
 
-    move/from16 v1, p12
+    move/from16 p1, p12
 
     .line 27
-    iput v1, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
+    iput p1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
 
-    move-object/from16 v1, p13
+    move-object/from16 p1, p13
 
     .line 28
-    iput-object v1, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
 
     return-void
 .end method
@@ -403,9 +397,7 @@
     .locals 14
 
     .line 3
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v6
+    sget-object v6, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     const/4 v12, 0x0
 
@@ -475,13 +467,13 @@
 
     const/4 v9, 0x0
 
+    move-wide v4, p2
+
     move-object v0, p0
 
     move-object v1, p1
 
     move-wide v2, p2
-
-    move-wide v4, p2
 
     move-wide v6, p4
 
@@ -502,13 +494,13 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
+    move-wide v4, p2
+
     move-object v0, p0
 
     move-object v1, p1
 
     move-wide v2, p2
-
-    move-wide v4, p2
 
     move-wide v6, p4
 
@@ -549,13 +541,13 @@
 
     const/4 v3, 0x0
 
+    move-wide v6, p2
+
     move-object v0, p0
 
     move-object v1, p1
 
     move-wide v4, p2
-
-    move-wide v6, p2
 
     move-wide/from16 v8, p4
 
@@ -572,7 +564,7 @@
 .end method
 
 .method public constructor <init>(Landroid/net/Uri;[BJJJLjava/lang/String;I)V
-    .locals 12
+    .locals 13
     .param p2    # [B
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -589,7 +581,23 @@
     const/4 v0, 0x2
 
     :goto_0
-    move v2, v0
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v4, p2
+
+    move-wide/from16 v5, p3
+
+    move-wide/from16 v7, p5
+
+    move-wide/from16 v9, p7
+
+    move-object/from16 v11, p9
+
+    move/from16 v12, p10
+
+    move v3, v0
 
     goto :goto_1
 
@@ -598,25 +606,9 @@
 
     goto :goto_0
 
-    :goto_1
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object v3, p2
-
-    move-wide v4, p3
-
-    move-wide/from16 v6, p5
-
-    move-wide/from16 v8, p7
-
-    move-object/from16 v10, p9
-
-    move/from16 v11, p10
-
     .line 10
-    invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;I[BJJJLjava/lang/String;I)V
+    :goto_1
+    invoke-direct/range {v1 .. v12}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;I[BJJJLjava/lang/String;I)V
 
     return-void
 .end method
@@ -695,12 +687,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -730,7 +721,7 @@
 .end method
 
 .method public subrange(JJ)Lcom/google/android/exoplayer2/upstream/DataSpec;
-    .locals 17
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -751,37 +742,33 @@
 
     .line 3
     :cond_0
-    new-instance v1, Lcom/google/android/exoplayer2/upstream/DataSpec;
+    new-instance v2, Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
+    iget-wide v4, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
 
-    iget v7, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
+    iget v6, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
 
-    iget-object v8, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
+    iget-object v7, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpRequestHeaders:Ljava/util/Map;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpRequestHeaders:Ljava/util/Map;
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v9, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    add-long v10, v2, p1
+    add-long v9, v9, p1
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
+    iget-object v13, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
 
-    iget v15, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
+    iget v14, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
 
-    iget-object v0, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
+    iget-object v15, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
 
-    move-object v3, v1
+    move-wide/from16 v11, p3
 
-    move-wide/from16 v12, p3
+    invoke-direct/range {v2 .. v15}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JI[BLjava/util/Map;JJLjava/lang/String;ILjava/lang/Object;)V
 
-    move-object/from16 v16, v0
-
-    invoke-direct/range {v3 .. v16}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JI[BLjava/util/Map;JJLjava/lang/String;ILjava/lang/Object;)V
-
-    return-object v1
+    return-object v2
 .end method
 
 .method public toString()Ljava/lang/String;
@@ -833,7 +820,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -861,7 +848,7 @@
 
     invoke-virtual {v6, p1}, Ljava/util/HashMap;->putAll(Ljava/util/Map;)V
 
-    new-instance p1, Lcom/google/android/exoplayer2/upstream/DataSpec;
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
@@ -881,15 +868,13 @@
 
     iget-object v13, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v13}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JI[BLjava/util/Map;JJLjava/lang/String;ILjava/lang/Object;)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public withRequestHeaders(Ljava/util/Map;)Lcom/google/android/exoplayer2/upstream/DataSpec;
-    .locals 15
+    .locals 14
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -901,67 +886,59 @@
         }
     .end annotation
 
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    new-instance v14, Lcom/google/android/exoplayer2/upstream/DataSpec;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
+    iget v4, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
 
-    iget v4, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
+    iget-object v5, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
+    iget-wide v7, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    iget-wide v7, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v9, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
 
-    iget-wide v9, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
+    iget-object v11, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
+    iget v12, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
 
-    iget v12, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
+    iget-object v13, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
-
-    move-object v0, v14
-
-    move-object/from16 v6, p1
+    move-object v6, p1
 
     invoke-direct/range {v0 .. v13}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JI[BLjava/util/Map;JJLjava/lang/String;ILjava/lang/Object;)V
 
-    return-object v14
+    return-object v0
 .end method
 
 .method public withUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/DataSpec;
-    .locals 15
+    .locals 14
 
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    new-instance v14, Lcom/google/android/exoplayer2/upstream/DataSpec;
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
+    iget v4, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
 
-    iget v4, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpMethod:I
+    iget-object v5, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpBody:[B
+    iget-object v6, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpRequestHeaders:Ljava/util/Map;
 
-    iget-object v6, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->httpRequestHeaders:Ljava/util/Map;
+    iget-wide v7, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    iget-wide v7, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v9, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
 
-    iget-wide v9, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
+    iget-object v11, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
+    iget v12, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
 
-    iget v12, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->flags:I
+    iget-object v13, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->customData:Ljava/lang/Object;
-
-    move-object v0, v14
-
-    move-object/from16 v1, p1
+    move-object v1, p1
 
     invoke-direct/range {v0 .. v13}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JI[BLjava/util/Map;JJLjava/lang/String;ILjava/lang/Object;)V
 
-    return-object v14
+    return-object v0
 .end method

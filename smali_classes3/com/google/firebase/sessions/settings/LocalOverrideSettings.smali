@@ -32,9 +32,9 @@
         "getSessionEnabled",
         "()Ljava/lang/Boolean;",
         "sessionEnabled",
-        "LRg/a;",
+        "LUg/a;",
         "getSessionRestartTimeout-FghU774",
-        "()LRg/a;",
+        "()LUg/a;",
         "sessionRestartTimeout",
         "",
         "getSamplingRate",
@@ -151,12 +151,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -183,16 +182,15 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
-.method public getSessionRestartTimeout-FghU774()LRg/a;
+.method public getSessionRestartTimeout-FghU774()LUg/a;
     .locals 2
 
     iget-object v0, p0, Lcom/google/firebase/sessions/settings/LocalOverrideSettings;->metadata:Landroid/os/Bundle;
@@ -211,22 +209,21 @@
 
     move-result p0
 
-    sget-object v0, LRg/c;->d:LRg/c;
+    sget-object v0, LUg/c;->d:LUg/c;
 
-    invoke-static {p0, v0}, LA/i4;->s(ILRg/c;)J
+    invoke-static {p0, v0}, LR7/b;->n(ILUg/c;)J
 
     move-result-wide v0
 
-    new-instance p0, LRg/a;
+    new-instance p0, LUg/a;
 
-    invoke-direct {p0, v0, v1}, LRg/a;-><init>(J)V
+    invoke-direct {p0, v0, v1}, LUg/a;-><init>(J)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -240,20 +237,20 @@
     return p0
 .end method
 
-.method public updateSettings(Lof/e;)Ljava/lang/Object;
+.method public updateSettings(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Lcom/google/firebase/sessions/settings/SettingsProvider$DefaultImpls;->updateSettings(Lcom/google/firebase/sessions/settings/SettingsProvider;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Lcom/google/firebase/sessions/settings/SettingsProvider$DefaultImpls;->updateSettings(Lcom/google/firebase/sessions/settings/SettingsProvider;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

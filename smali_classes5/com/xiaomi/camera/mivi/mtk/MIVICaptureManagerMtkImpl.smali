@@ -60,10 +60,10 @@
     return-void
 .end method
 
-.method public static synthetic b(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;Laa/o;)V
+.method public static synthetic b(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;Lca/n;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;->lambda$notifyFinish$3(Ljava/lang/String;Laa/o;)V
+    invoke-direct {p0, p1, p2}, Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;->lambda$notifyFinish$3(Ljava/lang/String;Lca/n;)V
 
     return-void
 .end method
@@ -115,12 +115,12 @@
 
     invoke-interface {p0, p1, p2, p3}, Lcom/xiaomi/camera/mivi/MIVICaptureManager$BgCallBackListener;->onCaptureCompleted(Ljava/lang/String;J)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p0, "notifyCaptureCompleted: with null callback, key is "
 
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -130,7 +130,6 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -165,12 +164,12 @@
 
     invoke-interface {p0, p1, p2, p3, p4}, Lcom/xiaomi/camera/mivi/MIVICaptureManager$BgCallBackListener;->onCaptureFailed(Ljava/lang/String;JLjava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p0, "notifyCaptureFailed: with null callback, key is "
 
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -180,7 +179,6 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -209,7 +207,7 @@
 
     invoke-interface {p0, p4, p5}, Lcom/xiaomi/camera/mivi/MIVICaptureManager$JpegListener;->onDataReady(J)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/StringBuilder;
@@ -226,11 +224,10 @@
 
     invoke-static {p2, p0}, Lcom/android/camera/log/LogK;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
-.method private lambda$notifyFinish$3(Ljava/lang/String;Laa/o;)V
+.method private lambda$notifyFinish$3(Ljava/lang/String;Lca/n;)V
     .locals 5
 
     const-string v0, "JPEG"
@@ -241,11 +238,11 @@
 
     if-eqz v1, :cond_0
 
-    iget-object v1, p2, Laa/o;->j:[B
+    iget-object v1, p2, Lca/n;->j:[B
 
     if-nez v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string v1, "RAW"
@@ -256,16 +253,17 @@
 
     if-eqz v1, :cond_1
 
-    iget-object v1, p2, Laa/o;->k:[B
+    iget-object v1, p2, Lca/n;->k:[B
 
     if-nez v1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
-    iget-object v1, p2, Laa/o;->W:Ljava/lang/String;
+    iget-object v1, p2, Lca/n;->W:Ljava/lang/String;
 
-    iget-wide v2, p2, Laa/o;->b0:J
+    iget-wide v2, p2, Lca/n;->b0:J
 
     invoke-virtual {p0, v1, v2, v3}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->createKey(Ljava/lang/String;J)Ljava/lang/String;
 
@@ -303,17 +301,17 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p2, Laa/o;->j:[B
-
-    goto :goto_0
-
-    :cond_2
-    iget-object v0, p2, Laa/o;->k:[B
-
-    :goto_0
-    invoke-interface {p0, p2, v0, p1}, Lcom/xiaomi/camera/mivi/MIVICaptureManager$JpegListener;->onImageReceived(Laa/o;[BLjava/lang/String;)V
+    iget-object v0, p2, Lca/n;->j:[B
 
     goto :goto_1
+
+    :cond_2
+    iget-object v0, p2, Lca/n;->k:[B
+
+    :goto_1
+    invoke-interface {p0, p2, v0, p1}, Lcom/xiaomi/camera/mivi/MIVICaptureManager$JpegListener;->onImageReceived(Lca/n;[BLjava/lang/String;)V
+
+    return-void
 
     :cond_3
     new-instance p0, Ljava/lang/StringBuilder;
@@ -330,7 +328,6 @@
 
     invoke-static {v2, p0}, Lcom/android/camera/log/LogK;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -437,7 +434,7 @@
 
     const-string v3, "}"
 
-    invoke-static {v0, p0, v1, v2, v3}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1, v2, v3}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -445,7 +442,7 @@
 .end method
 
 .method public notifyCaptureCompleted(Ljava/lang/String;J)V
-    .locals 8
+    .locals 2
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->getInstance()Lcom/xiaomi/camera/mivi/MIVISDKConfig;
 
@@ -455,27 +452,17 @@
 
     move-result-object v0
 
-    new-instance v7, Lcom/google/android/exoplayer2/video/b;
+    new-instance v1, Lcom/xiaomi/camera/mivi/mtk/a;
 
-    const/4 v6, 0x1
+    invoke-direct {v1, p0, p1, p2, p3}, Lcom/xiaomi/camera/mivi/mtk/a;-><init>(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;J)V
 
-    move-object v1, v7
-
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move-wide v4, p2
-
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/video/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;JI)V
-
-    invoke-static {v0, v7}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
 
 .method public notifyCaptureFailed(Ljava/lang/String;JLjava/lang/String;)V
-    .locals 8
+    .locals 7
 
     if-nez p1, :cond_0
 
@@ -500,9 +487,7 @@
 
     move-result-object v0
 
-    new-instance v7, Lcom/xiaomi/camera/mivi/mtk/a;
-
-    move-object v1, v7
+    new-instance v1, Lcom/xiaomi/camera/mivi/mtk/b;
 
     move-object v2, p0
 
@@ -512,15 +497,15 @@
 
     move-object v6, p4
 
-    invoke-direct/range {v1 .. v6}, Lcom/xiaomi/camera/mivi/mtk/a;-><init>(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;JLjava/lang/String;)V
+    invoke-direct/range {v1 .. v6}, Lcom/xiaomi/camera/mivi/mtk/b;-><init>(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;JLjava/lang/String;)V
 
-    invoke-static {v0, v7}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
 
 .method public notifyDataReady(JLjava/lang/String;J)V
-    .locals 9
+    .locals 8
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->getInstance()Lcom/xiaomi/camera/mivi/MIVISDKConfig;
 
@@ -530,26 +515,24 @@
 
     move-result-object v0
 
-    new-instance v8, Lcom/xiaomi/camera/mivi/mtk/b;
-
-    move-object v1, v8
+    new-instance v1, Lcom/xiaomi/camera/mivi/mtk/c;
 
     move-object v2, p0
 
-    move-object v3, p3
-
     move-wide v4, p1
+
+    move-object v3, p3
 
     move-wide v6, p4
 
-    invoke-direct/range {v1 .. v7}, Lcom/xiaomi/camera/mivi/mtk/b;-><init>(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;JJ)V
+    invoke-direct/range {v1 .. v7}, Lcom/xiaomi/camera/mivi/mtk/c;-><init>(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;JJ)V
 
-    invoke-static {v0, v8}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
 
-.method public notifyFinish(Laa/o;Ljava/lang/String;)V
+.method public notifyFinish(Lca/n;Ljava/lang/String;)V
     .locals 3
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->getInstance()Lcom/xiaomi/camera/mivi/MIVISDKConfig;
@@ -560,13 +543,13 @@
 
     move-result-object v0
 
-    new-instance v1, LZ0/a;
+    new-instance v1, LMj/h;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x3
 
-    invoke-direct {v1, v2, p0, p2, p1}, LZ0/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p2, p1}, LMj/h;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method

@@ -1,18 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr"
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/live_music_edit_content" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rotate_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="75.0px">
-        <LinearLayout android:orientation="vertical" android:id="@id/longitude_group" android:layout_width="@dimen/bab" android:layout_height="wrap_content">
-            <TextView android:textSize="@dimen/ba9" android:textColor="#ccffffff" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/fxh" android:fontFamily="mipro-regular" />
-            <TextView android:textSize="@dimen/baa" android:textColor="#ffffffff" android:gravity="center" android:id="@id/longitude" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ba_" android:singleLine="true" android:fontFamily="mipro-regular" />
-        </LinearLayout>
-        <LinearLayout android:orientation="vertical" android:id="@id/latitude_group" android:layout_width="@dimen/bab" android:layout_height="wrap_content">
-            <TextView android:textSize="@dimen/ba9" android:textColor="#ccffffff" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/fut" android:fontFamily="mipro-regular" />
-            <TextView android:textSize="@dimen/baa" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/latitude" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ba_" android:singleLine="true" android:fontFamily="mipro-regular" />
-        </LinearLayout>
-        <LinearLayout android:orientation="vertical" android:id="@id/altitude_group" android:layout_width="@dimen/bab" android:layout_height="wrap_content">
-            <TextView android:textSize="@dimen/ba9" android:textColor="#ccffffff" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/f5k" android:fontFamily="mipro-regular" />
-            <TextView android:textSize="@dimen/baa" android:textColor="#ffffffff" android:gravity="center" android:id="@id/altitude" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ba_" android:singleLine="true" android:fontFamily="mipro-regular" />
-        </LinearLayout>
-    </LinearLayout>
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/frame_panel" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/bal" android:layoutDirection="ltr">
+        <ImageView android:id="@id/left_frame_mask" android:background="@drawable/bg_music_frame_mask_rotate" android:layout_width="@dimen/c3u" android:layout_height="fill_parent" android:layout_alignParentStart="true" />
+        <ImageView android:id="@id/right_frame_mask" android:background="@drawable/bg_music_frame_mask_rotate" android:layout_width="@dimen/c3u" android:layout_height="fill_parent" android:layout_alignParentEnd="true" />
+        <View android:id="@id/bg_frame_mask" android:background="@drawable/bg_music_frame" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerVertical="true" android:layout_marginStart="@dimen/c3u" android:layout_marginEnd="@dimen/c3u" />
+        <miuix.recyclerview.widget.RecyclerView android:id="@id/live_recycler_view" android:paddingTop="@dimen/d6t" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <FrameLayout android:paddingTop="@dimen/c3p" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/c3u">
+        <ImageView android:layout_gravity="start" android:id="@id/music_cut_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/editor_cancel_action_button_selector" android:contentDescription="取消" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_music_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_selector_play_btn" />
+        <ImageView android:layout_gravity="end" android:id="@id/music_cut_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/editor_done_action_button_selector" android:contentDescription="保存" />
+    </FrameLayout>
 </LinearLayout>

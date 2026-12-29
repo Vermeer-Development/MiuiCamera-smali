@@ -32,19 +32,15 @@
 
 # virtual methods
 .method public addSubscription(Ljava/lang/String;Landroid/os/IBinder;Landroid/os/Bundle;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;)V
-    .locals 8
+    .locals 7
 
     iget-object v0, p0, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;->this$0:Landroidx/media/MediaBrowserServiceCompat;
 
     iget-object v0, v0, Landroidx/media/MediaBrowserServiceCompat;->mHandler:Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
 
-    new-instance v7, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$3;
-
-    move-object v1, v7
+    new-instance v1, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$3;
 
     move-object v2, p0
-
-    move-object v3, p4
 
     move-object v4, p1
 
@@ -52,15 +48,17 @@
 
     move-object v6, p3
 
+    move-object v3, p4
+
     invoke-direct/range {v1 .. v6}, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$3;-><init>(Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;Ljava/lang/String;Landroid/os/IBinder;Landroid/os/Bundle;)V
 
-    invoke-virtual {v0, v7}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
 .method public connect(Ljava/lang/String;IILandroid/os/Bundle;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;->this$0:Landroidx/media/MediaBrowserServiceCompat;
 
@@ -74,13 +72,9 @@
 
     iget-object v0, v0, Landroidx/media/MediaBrowserServiceCompat;->mHandler:Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
 
-    new-instance v8, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$1;
-
-    move-object v1, v8
+    new-instance v1, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$1;
 
     move-object v2, p0
-
-    move-object v3, p5
 
     move-object v4, p1
 
@@ -90,20 +84,26 @@
 
     move-object v7, p4
 
+    move-object v3, p5
+
     invoke-direct/range {v1 .. v7}, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$1;-><init>(Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;Ljava/lang/String;IILandroid/os/Bundle;)V
 
-    invoke-virtual {v0, v8}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
 
     return-void
 
     :cond_0
+    move-object v4, p1
+
+    move v6, p3
+
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p2, "Package/uid mismatch: uid="
+    const-string p1, "Package/uid mismatch: uid="
 
-    const-string p4, " package="
+    const-string p2, " package="
 
-    invoke-static {p3, p2, p4, p1}, LA/Q;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, p1, p2, v4}, LC/L;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -158,31 +158,29 @@
 .end method
 
 .method public registerCallbacks(Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;Ljava/lang/String;IILandroid/os/Bundle;)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;->this$0:Landroidx/media/MediaBrowserServiceCompat;
 
     iget-object v0, v0, Landroidx/media/MediaBrowserServiceCompat;->mHandler:Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
 
-    new-instance v8, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$6;
-
-    move-object v1, v8
+    new-instance v1, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$6;
 
     move-object v2, p0
 
     move-object v3, p1
 
-    move v4, p4
-
     move-object v5, p2
 
     move v6, p3
+
+    move v4, p4
 
     move-object v7, p5
 
     invoke-direct/range {v1 .. v7}, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$6;-><init>(Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;ILjava/lang/String;ILandroid/os/Bundle;)V
 
-    invoke-virtual {v0, v8}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
 
     return-void
 .end method
@@ -204,7 +202,7 @@
 .end method
 
 .method public search(Ljava/lang/String;Landroid/os/Bundle;Landroid/support/v4/os/ResultReceiver;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;)V
-    .locals 8
+    .locals 7
 
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -221,13 +219,9 @@
 
     iget-object v0, v0, Landroidx/media/MediaBrowserServiceCompat;->mHandler:Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
 
-    new-instance v7, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$8;
-
-    move-object v1, v7
+    new-instance v1, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$8;
 
     move-object v2, p0
-
-    move-object v3, p4
 
     move-object v4, p1
 
@@ -235,9 +229,11 @@
 
     move-object v6, p3
 
+    move-object v3, p4
+
     invoke-direct/range {v1 .. v6}, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$8;-><init>(Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;Ljava/lang/String;Landroid/os/Bundle;Landroid/support/v4/os/ResultReceiver;)V
 
-    invoke-virtual {v0, v7}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
 
     :cond_1
     :goto_0
@@ -245,7 +241,7 @@
 .end method
 
 .method public sendCustomAction(Ljava/lang/String;Landroid/os/Bundle;Landroid/support/v4/os/ResultReceiver;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;)V
-    .locals 8
+    .locals 7
 
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -262,13 +258,9 @@
 
     iget-object v0, v0, Landroidx/media/MediaBrowserServiceCompat;->mHandler:Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
 
-    new-instance v7, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$9;
-
-    move-object v1, v7
+    new-instance v1, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$9;
 
     move-object v2, p0
-
-    move-object v3, p4
 
     move-object v4, p1
 
@@ -276,9 +268,11 @@
 
     move-object v6, p3
 
+    move-object v3, p4
+
     invoke-direct/range {v1 .. v6}, Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl$9;-><init>(Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;Ljava/lang/String;Landroid/os/Bundle;Landroid/support/v4/os/ResultReceiver;)V
 
-    invoke-virtual {v0, v7}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;->postOrRun(Ljava/lang/Runnable;)V
 
     :cond_1
     :goto_0

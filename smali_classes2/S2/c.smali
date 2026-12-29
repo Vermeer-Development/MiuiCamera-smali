@@ -1,74 +1,126 @@
-.class public final LS2/c;
+.class public final synthetic LS2/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic a:I
 
-.field public final b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public final c:Ljava/lang/String;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+    .locals 0
+
+    iput p2, p0, LS2/c;->a:I
+
+    iput-object p1, p0, LS2/c;->b:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
-
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
-
-    iput-object v0, p0, LS2/c;->b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    const-string v0, "request-thread-pool"
-
-    iput-object v0, p0, LS2/c;->c:Ljava/lang/String;
-
-    const/16 v0, 0xa
-
-    iput v0, p0, LS2/c;->a:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 3
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
 
-    new-instance v0, LS2/c$a;
+    iget v0, p0, LS2/c;->a:I
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    packed-switch v0, :pswitch_data_0
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    iget-object p0, p0, LS2/c;->b:Ljava/lang/Object;
 
-    iget-object v2, p0, LS2/c;->c:Ljava/lang/String;
+    check-cast p0, Lm1/b;
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/16 v2, 0x2d
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    move-result-object p0
 
-    iget-object v2, p0, LS2/c;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    new-instance p1, Lcom/xiaomi/milive/mode/a;
 
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
+    const/16 v0, 0x8
 
-    move-result v2
+    invoke-direct {p1, v0}, Lcom/xiaomi/milive/mode/a;-><init>(I)V
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
-    move-result-object v1
+    const-string p1, "M_fastMotion_"
 
-    invoke-direct {v0, p0, p1, v1}, LS2/c$a;-><init>(LS2/c;Ljava/lang/Runnable;Ljava/lang/String;)V
+    const-string v0, "VALUE_FN_manual_adjust"
 
-    return-object v0
+    invoke-static {p1, v0, p0}, LI4/a;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    return-void
+
+    :pswitch_0
+    iget-object p0, p0, LS2/c;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentCosmeticMirror;
+
+    invoke-static {p0, p1}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentCosmeticMirror;->id(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentCosmeticMirror;Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_1
+    iget-object p0, p0, LS2/c;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/xiaomi/microfilm/milive/mode/a;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string p0, "mi_live_click_speed"
+
+    invoke-static {p0}, LV4/a;->b(Ljava/lang/String;)V
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, Lb2/e;
+
+    const/16 v0, 0x1a
+
+    invoke-direct {p1, v0}, Lb2/e;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+
+    :pswitch_2
+    iget-object p0, p0, LS2/c;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/camera/fragment/dialog/TopMenuNewbieDialogFragment;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismiss()V
+
+    return-void
+
+    :pswitch_3
+    iget-object p0, p0, LS2/c;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->V9()V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

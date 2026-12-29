@@ -20,7 +20,7 @@
 
 .field public mShown:Z
 
-.field public mTopConfigItem:Lr2/f;
+.field public mTopConfigItem:Lt2/e;
 
 .field public mTopExpendView:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
@@ -180,7 +180,7 @@
 
     if-eqz p2, :cond_0
 
-    return-void
+    goto :goto_4
 
     :cond_0
     const/4 p2, 0x1
@@ -203,7 +203,7 @@
     invoke-virtual {p2}, Ljava/util/ArrayList;->clear()V
 
     :goto_0
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lr2/f;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lt2/e;
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mIndex:I
 
@@ -230,14 +230,14 @@
 
     move-result-object v3
 
-    check-cast v3, Lr2/f;
+    check-cast v3, Lt2/e;
 
     if-nez v3, :cond_2
 
     goto :goto_1
 
     :cond_2
-    iget v4, v3, Lr2/f;->b:I
+    iget v4, v3, Lt2/e;->b:I
 
     if-le v0, v4, :cond_3
 
@@ -258,9 +258,9 @@
     const/4 v4, 0x0
 
     :goto_2
-    iget v5, p2, Lr2/f;->c:I
+    iget v5, p2, Lt2/e;->c:I
 
-    iget v3, v3, Lr2/f;->c:I
+    iget v3, v3, Lt2/e;->c:I
 
     if-ne v3, v5, :cond_5
 
@@ -286,6 +286,7 @@
     goto :goto_1
 
     :cond_7
+    :goto_4
     return-void
 .end method
 
@@ -310,7 +311,7 @@
 
     if-eqz p1, :cond_0
 
-    return-void
+    goto :goto_4
 
     :cond_0
     const/4 p1, 0x1
@@ -333,7 +334,7 @@
     invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
 
     :goto_0
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lr2/f;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lt2/e;
 
     iget p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mIndex:I
 
@@ -360,14 +361,14 @@
 
     move-result-object v2
 
-    check-cast v2, Lr2/f;
+    check-cast v2, Lt2/e;
 
     if-nez v2, :cond_2
 
     goto :goto_1
 
     :cond_2
-    iget v3, v2, Lr2/f;->b:I
+    iget v3, v2, Lt2/e;->b:I
 
     if-le p2, v3, :cond_3
 
@@ -388,9 +389,9 @@
     const/4 v3, 0x0
 
     :goto_2
-    iget v4, p1, Lr2/f;->c:I
+    iget v4, p1, Lt2/e;->c:I
 
-    iget v2, v2, Lr2/f;->c:I
+    iget v2, v2, Lt2/e;->c:I
 
     if-ne v2, v4, :cond_5
 
@@ -411,6 +412,7 @@
     goto :goto_1
 
     :cond_6
+    :goto_4
     return-void
 .end method
 
@@ -429,12 +431,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -453,7 +454,7 @@
 
     if-eqz v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopExpendView:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
@@ -466,6 +467,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return v1
 
     :cond_1
@@ -482,11 +484,11 @@
 
     if-eqz v0, :cond_3
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Loc/c;->p()V
+    invoke-virtual {v0}, Lqc/c;->n()V
 
     :cond_3
     iput-boolean v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mShown:Z
@@ -495,7 +497,7 @@
 
     if-eqz v0, :cond_c
 
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lr2/f;
+    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lt2/e;
 
     iget v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mIndex:I
 
@@ -504,7 +506,7 @@
     move-result-object v0
 
     :cond_4
-    :goto_0
+    :goto_1
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v5
@@ -521,9 +523,9 @@
 
     move-result-object v6
 
-    check-cast v6, Lr2/f;
+    check-cast v6, Lt2/e;
 
-    iget v7, v6, Lr2/f;->b:I
+    iget v7, v6, Lt2/e;->b:I
 
     if-eqz p3, :cond_6
 
@@ -533,19 +535,19 @@
 
     neg-int v7, v7
 
-    :goto_1
+    :goto_2
     mul-int/lit8 v7, v7, 0x4
 
     move v8, v2
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_5
     if-ge v4, v7, :cond_8
 
     iget v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->spacesItemHeight:I
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_6
     if-le v4, v7, :cond_7
@@ -554,37 +556,37 @@
 
     neg-int v7, v7
 
-    :goto_2
+    :goto_3
     move v8, v7
 
     move v7, v2
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_7
     if-ge v4, v7, :cond_8
 
     iget v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->spacesItemWidth:I
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_8
     move v7, v2
 
     move v8, v7
 
-    :goto_3
-    iget v9, v3, Lr2/f;->c:I
+    :goto_4
+    iget v9, v3, Lt2/e;->c:I
 
-    iget v6, v6, Lr2/f;->c:I
+    iget v6, v6, Lt2/e;->c:I
 
     if-ne v6, v9, :cond_9
 
     invoke-virtual {v5, v2}, Landroid/view/View;->setVisibility(I)V
 
-    sget-object v6, LA/t2;->f:LA/t2;
+    sget-object v6, LC/a2;->f:LC/a2;
 
-    iget-boolean v6, v6, LA/t2;->d:Z
+    iget-boolean v6, v6, LC/a2;->d:Z
 
     if-eqz v6, :cond_4
 
@@ -592,14 +594,14 @@
 
     invoke-virtual {v5, v6}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_9
     if-eqz p3, :cond_a
 
     invoke-virtual {p0, v7, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->addVerticalTopBarItemInAnimator(ILandroid/view/View;)V
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_a
     if-eqz p2, :cond_b
@@ -609,16 +611,16 @@
     :cond_b
     invoke-virtual {p0, v8, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->addHorizontalTopBarItemInAnimator(ILandroid/view/View;)V
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_c
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopExpendView:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    new-instance p3, LA/b4;
+    new-instance p3, LC/w1;
 
-    const/16 v0, 0x17
+    const/16 v0, 0x18
 
-    invoke-direct {p3, p0, v0}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p3, p0, v0}, LC/w1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, p1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;->revertExpendView(ZLjava/lang/Runnable;)V
 
@@ -632,11 +634,11 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Loc/c;->p()V
+    invoke-virtual {v0}, Lqc/c;->n()V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopExpendView:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 

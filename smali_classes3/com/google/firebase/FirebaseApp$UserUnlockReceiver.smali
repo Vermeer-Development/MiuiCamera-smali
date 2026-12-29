@@ -99,7 +99,7 @@
 
     invoke-virtual {p0, v0, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
@@ -109,7 +109,6 @@
     if-eqz v2, :cond_0
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

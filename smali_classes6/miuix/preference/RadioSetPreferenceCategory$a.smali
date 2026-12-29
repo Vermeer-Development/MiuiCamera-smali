@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/f;
+.implements LNi/f;
 
 
 # annotations

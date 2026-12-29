@@ -16,7 +16,7 @@
 
 
 # instance fields
-.field public a:LA/b0;
+.field public a:LC/O;
 
 .field public b:I
 
@@ -85,42 +85,42 @@
 .method public final a([F)V
     .locals 2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v0, Lb0/d;
+    const-class v0, Ld0/d;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lb0/d;
+    check-cast p0, Ld0/d;
 
-    invoke-virtual {p0}, Lb0/d;->m()Z
+    invoke-virtual {p0}, Ld0/d;->m()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LZ3/a;->h()Z
+    invoke-static {}, Lb4/a;->h()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/R1;
+    new-instance v0, LC3/C;
 
     const/16 v1, 0x13
 
-    invoke-direct {v0, p1, v1}, LA/R1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LC3/C;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -146,26 +146,27 @@
 
     if-lez p0, :cond_1
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA3/H;
+    new-instance v0, LE3/D;
 
-    const/16 v1, 0xd
+    const/16 v1, 0xc
 
-    invoke-direct {v0, p1, v1}, LA3/H;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LE3/D;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
 .method public final b()V
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/module/video/i;->a:LA/b0;
+    iget-object v0, p0, Lcom/android/camera/module/video/i;->a:LC/O;
 
     if-eqz v0, :cond_0
 
@@ -181,20 +182,20 @@
 
     sget-object v1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v2, LA/a0;
+    new-instance v2, LC/N;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, v0, v3}, LA/a0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LC/N;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v1, v2}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v1, v2}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/module/video/i;->a:LA/b0;
+    iput-object v0, p0, Lcom/android/camera/module/video/i;->a:LC/O;
 
     :cond_0
-    invoke-static {}, Lj4/a;->c()Z
+    invoke-static {}, Ll4/a;->c()Z
 
     move-result p0
 
@@ -202,7 +203,7 @@
 
     const-string p0, "50"
 
-    invoke-static {p0}, Lj4/a;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Ll4/a;->i(Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -213,13 +214,13 @@
 
     const/4 v0, 0x1
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v2, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v2, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->y3()Z
+    invoke-virtual {v2}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->A3()Z
 
     move-result v2
 
@@ -248,9 +249,9 @@
     move v2, v4
 
     :goto_0
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->V5()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->X5()Z
 
     move-result v1
 
@@ -285,7 +286,7 @@
     if-ne v1, v3, :cond_7
 
     :cond_5
-    iget-object v1, p0, Lcom/android/camera/module/video/i;->a:LA/b0;
+    iget-object v1, p0, Lcom/android/camera/module/video/i;->a:LC/O;
 
     if-nez v1, :cond_7
 
@@ -293,13 +294,13 @@
 
     if-eqz v1, :cond_7
 
-    new-instance v1, LA/b0;
+    new-instance v1, LC/O;
 
     iget-object v2, p0, Lcom/android/camera/module/video/i;->c:Landroid/content/Context;
 
-    invoke-direct {v1, v2}, LA/b0;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, v2}, LC/O;-><init>(Landroid/content/Context;)V
 
-    iput-object v1, p0, Lcom/android/camera/module/video/i;->a:LA/b0;
+    iput-object v1, p0, Lcom/android/camera/module/video/i;->a:LC/O;
 
     const-string v2, "AudioCalculateDecibels"
 
@@ -309,22 +310,22 @@
 
     invoke-static {v2, v6, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v2, v1, LA/b0;->k:Ljava/lang/Object;
+    iget-object v2, v1, LC/O;->k:Ljava/lang/Object;
 
     monitor-enter v2
 
     :try_start_0
-    iget-object v6, v1, LA/b0;->j:LA/b0$b;
+    iget-object v6, v1, LC/O;->j:LC/O$b;
 
     if-nez v6, :cond_6
 
-    iget-object v6, v1, LA/b0;->i:Landroid/os/HandlerThread;
+    iget-object v6, v1, LC/O;->i:Landroid/os/HandlerThread;
 
     invoke-virtual {v6}, Ljava/lang/Thread;->start()V
 
-    new-instance v6, LA/b0$b;
+    new-instance v6, LC/O$b;
 
-    iget-object v7, v1, LA/b0;->i:Landroid/os/HandlerThread;
+    iget-object v7, v1, LC/O;->i:Landroid/os/HandlerThread;
 
     invoke-virtual {v7}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
@@ -332,7 +333,7 @@
 
     invoke-direct {v6, v7}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    iput-object v6, v1, LA/b0;->j:LA/b0$b;
+    iput-object v6, v1, LC/O;->j:LC/O$b;
 
     goto :goto_2
 
@@ -347,9 +348,9 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    iget-object v1, p0, Lcom/android/camera/module/video/i;->a:LA/b0;
+    iget-object v1, p0, Lcom/android/camera/module/video/i;->a:LC/O;
 
-    iput-object p0, v1, LA/b0;->h:Lcom/android/camera/module/video/i;
+    iput-object p0, v1, LC/O;->h:Lcom/android/camera/module/video/i;
 
     goto :goto_4
 
@@ -363,7 +364,7 @@
 
     :cond_7
     :goto_4
-    iget-object v1, p0, Lcom/android/camera/module/video/i;->a:LA/b0;
+    iget-object v1, p0, Lcom/android/camera/module/video/i;->a:LC/O;
 
     if-eqz v1, :cond_9
 
@@ -388,30 +389,29 @@
 
     sget-object v2, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v3, LA/k;
+    new-instance v3, LC/h;
 
-    invoke-direct {v3, v1, v0}, LA/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v1, v0}, LC/h;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v2, v3}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v2, v3}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     iget p0, p0, Lcom/android/camera/module/video/i;->b:I
 
-    invoke-static {p0, v4}, LA/T3;->c(IZ)V
+    invoke-static {p0, v4}, LC/t3;->c(IZ)V
 
-    goto :goto_5
+    return-void
 
     :cond_9
     const-string p0, "50"
 
-    invoke-static {}, Lj4/a;->c()Z
+    invoke-static {}, Ll4/a;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_a
 
-    invoke-static {p0}, Lj4/a;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Ll4/a;->i(Ljava/lang/String;)V
 
     :cond_a
-    :goto_5
     return-void
 .end method

@@ -21,7 +21,7 @@
         "owner",
         "<init>",
         "(Landroidx/savedstate/SavedStateRegistryOwner;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "performAttach",
         "()V",
         "Landroid/os/Bundle;",
@@ -214,7 +214,7 @@
     :cond_1
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string p1, "performRestore cannot be called when owner is "
+    const-string/jumbo p1, "performRestore cannot be called when owner is "
 
     invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -244,7 +244,7 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    const-string v0, "outBundle"
+    const-string/jumbo v0, "outBundle"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

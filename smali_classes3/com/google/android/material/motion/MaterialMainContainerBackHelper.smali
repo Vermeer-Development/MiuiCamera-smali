@@ -118,9 +118,9 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/ui/E;
+    new-instance v0, LJa/b;
 
-    invoke-direct {v0, p1, v1}, Lcom/android/camera/ui/E;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LJa/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -288,22 +288,21 @@
         value = 0x1f
     .end annotation
 
-    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/analytics/O;->c(Landroid/view/WindowInsets;I)Landroid/view/RoundedCorner;
+    invoke-static {p1, p2}, Landroidx/appfunctions/l;->h(Landroid/view/WindowInsets;I)Landroid/view/RoundedCorner;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-static {p0}, LBh/b;->a(Landroid/view/RoundedCorner;)I
+    invoke-static {p0}, Landroidx/appsearch/platformstorage/converter/d;->b(Landroid/view/RoundedCorner;)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -324,12 +323,11 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

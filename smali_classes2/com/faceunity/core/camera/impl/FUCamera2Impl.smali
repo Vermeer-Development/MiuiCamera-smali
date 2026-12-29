@@ -23,7 +23,7 @@
         "Lcom/faceunity/core/camera/base/FUAbstractCamera;",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "initCameraInfo",
         "openCamera",
         "startPreview",
@@ -78,7 +78,7 @@
         "(Landroid/hardware/camera2/CameraCharacteristics;FF)Landroid/graphics/Rect;",
         "Landroid/hardware/camera2/CameraManager;",
         "mCameraManager$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMCameraManager",
         "()Landroid/hardware/camera2/CameraManager;",
         "mCameraManager",
@@ -155,7 +155,7 @@
 
 .field private mCameraHandlerThread:Landroid/os/HandlerThread;
 
-.field private final mCameraManager$delegate:Lkf/f;
+.field private final mCameraManager$delegate:Lnf/e;
 
 .field private final mCaptureCallback:Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
 
@@ -200,11 +200,11 @@
 
     sget-object v0, Lcom/faceunity/core/camera/impl/FUCamera2Impl$mCameraManager$2;->INSTANCE:Lcom/faceunity/core/camera/impl/FUCamera2Impl$mCameraManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraManager$delegate:Lnf/e;
 
     const/16 v0, 0x780
 
@@ -232,7 +232,7 @@
 
     iput-object v1, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraHandler:Landroid/os/Handler;
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
 
     iput-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraHandlerThread:Landroid/os/HandlerThread;
 
@@ -497,7 +497,7 @@
 
     check-cast p0, Landroid/util/Size;
 
-    goto :goto_2
+    return-object p0
 
     :cond_3
     invoke-interface {v0}, Ljava/util/List;->size()I
@@ -516,7 +516,7 @@
 
     check-cast p0, Landroid/util/Size;
 
-    goto :goto_2
+    return-object p0
 
     :cond_4
     const-string p0, "KIT_FUCamera2Impl"
@@ -527,7 +527,6 @@
 
     aget-object p0, p1, v3
 
-    :goto_2
     return-object p0
 .end method
 
@@ -844,9 +843,9 @@
 .method private final getMCameraManager()Landroid/hardware/camera2/CameraManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -955,13 +954,13 @@
 .end method
 
 .method private final handleFocusMetering(IIFFI)V
-    .locals 7
+    .locals 6
 
     iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     invoke-direct {p0}, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->isMeteringAreaAFSupported()Z
@@ -994,11 +993,6 @@
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
     goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto/16 :goto_4
 
     :cond_2
     iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mBackCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
@@ -1063,15 +1057,15 @@
 
     div-int/lit8 p5, p5, 0x2
 
-    new-instance p4, Landroid/hardware/camera2/params/MeteringRectangle;
+    new-instance v0, Landroid/hardware/camera2/params/MeteringRectangle;
 
     sub-int/2addr p2, p3
 
-    const/4 v6, 0x0
+    const/4 p4, 0x0
 
     if-gez p2, :cond_4
 
-    move v1, v6
+    move v1, p4
 
     goto :goto_2
 
@@ -1083,7 +1077,7 @@
 
     if-gez p1, :cond_5
 
-    move v2, v6
+    move v2, p4
 
     goto :goto_3
 
@@ -1096,8 +1090,6 @@
     mul-int/lit8 v4, p5, 0x2
 
     const/16 v5, 0x3e7
-
-    move-object v0, p4
 
     invoke-direct/range {v0 .. v5}, Landroid/hardware/camera2/params/MeteringRectangle;-><init>(IIIII)V
 
@@ -1113,7 +1105,7 @@
 
     sget-object p2, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AF_TRIGGER:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p3
 
@@ -1125,13 +1117,13 @@
 
     sget-object p3, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AF_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object p5
+    move-result-object p4
 
-    invoke-virtual {p1, p3, p5}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
+    invoke-virtual {p1, p3, p4}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
 
-    filled-new-array {p4}, [Landroid/hardware/camera2/params/MeteringRectangle;
+    filled-new-array {v0}, [Landroid/hardware/camera2/params/MeteringRectangle;
 
     move-result-object p1
 
@@ -1185,12 +1177,16 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_5
+    return-void
 
-    :goto_4
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_5
+    :goto_4
     return-void
 .end method
 
@@ -1241,7 +1237,7 @@
 
     if-lt p0, v1, :cond_2
 
-    move v0, v1
+    return v1
 
     :cond_2
     return v0
@@ -1340,11 +1336,6 @@
 
     goto :goto_1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_4
-
     :cond_0
     iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mBackCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
 
@@ -1439,7 +1430,9 @@
 
     return p0
 
-    :goto_4
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     const/4 p0, 0x0
@@ -1456,7 +1449,7 @@
 .end method
 
 .method public handleFocus(IIFFI)V
-    .locals 1
+    .locals 6
 
     iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
@@ -1471,7 +1464,19 @@
     return-void
 
     :cond_0
-    invoke-direct/range {p0 .. p5}, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->handleFocusMetering(IIFFI)V
+    move-object v0, p0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->handleFocusMetering(IIFFI)V
 
     return-void
 .end method
@@ -1736,37 +1741,42 @@
 
     invoke-direct/range {v4 .. v10}, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->chooseOptimalSize([Landroid/util/Size;IIIILandroid/util/Size;)Landroid/util/Size;
 
-    move-result-object v2
+    move-result-object p0
 
-    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
-
-    move-result v3
-
-    invoke-virtual {p0, v3}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->setMCameraWidth(I)V
-
-    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {p0}, Landroid/util/Size;->getWidth()I
 
     move-result v2
 
-    invoke-virtual {p0, v2}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->setMCameraHeight(I)V
+    invoke-virtual {v4, v2}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->setMCameraWidth(I)V
+
+    invoke-virtual {p0}, Landroid/util/Size;->getHeight()I
+
+    move-result p0
+
+    invoke-virtual {v4, p0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->setMCameraHeight(I)V
+
+    goto :goto_1
 
     :cond_2
-    const/4 v2, 0x3
-
-    new-array v3, v2, [[B
-
-    const/4 v4, 0x0
+    move-object v4, p0
 
     :goto_1
+    const/4 p0, 0x3
+
+    new-array v2, p0, [[B
+
+    const/4 v3, 0x0
+
+    :goto_2
     const/16 v5, 0x23
 
-    if-ge v4, v2, :cond_3
+    if-ge v3, p0, :cond_3
 
-    invoke-virtual {p0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
+    invoke-virtual {v4}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
 
     move-result v6
 
-    invoke-virtual {p0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraHeight()I
+    invoke-virtual {v4}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraHeight()I
 
     move-result v7
 
@@ -1782,51 +1792,51 @@
 
     new-array v5, v5, [B
 
-    aput-object v5, v3, v4
+    aput-object v5, v2, v3
 
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v3, v3, 0x1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
-    iput-object v3, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mYuvDataBufferArray:[[B
+    iput-object v2, v4, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mYuvDataBufferArray:[[B
 
-    invoke-virtual {p0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
+    invoke-virtual {v4}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
+
+    move-result v2
+
+    invoke-virtual {v4}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraHeight()I
 
     move-result v3
 
-    invoke-virtual {p0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraHeight()I
+    invoke-static {v2, v3, v5, p0}, Landroid/media/ImageReader;->newInstance(IIII)Landroid/media/ImageReader;
 
-    move-result v4
+    move-result-object p0
 
-    invoke-static {v3, v4, v5, v2}, Landroid/media/ImageReader;->newInstance(IIII)Landroid/media/ImageReader;
+    iput-object p0, v4, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mImageReader:Landroid/media/ImageReader;
 
-    move-result-object v2
+    iget-object p0, v4, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mImageReader:Landroid/media/ImageReader;
 
-    iput-object v2, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mImageReader:Landroid/media/ImageReader;
+    if-eqz p0, :cond_4
 
-    iget-object v2, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mImageReader:Landroid/media/ImageReader;
+    iget-object v2, v4, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mOnImageAvailableListener:Landroid/media/ImageReader$OnImageAvailableListener;
 
-    if-eqz v2, :cond_4
+    iget-object v3, v4, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraHandler:Landroid/os/Handler;
 
-    iget-object v3, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mOnImageAvailableListener:Landroid/media/ImageReader$OnImageAvailableListener;
-
-    iget-object v4, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraHandler:Landroid/os/Handler;
-
-    invoke-virtual {v2, v3, v4}, Landroid/media/ImageReader;->setOnImageAvailableListener(Landroid/media/ImageReader$OnImageAvailableListener;Landroid/os/Handler;)V
+    invoke-virtual {p0, v2, v3}, Landroid/media/ImageReader;->setOnImageAvailableListener(Landroid/media/ImageReader$OnImageAvailableListener;Landroid/os/Handler;)V
 
     :cond_4
     invoke-static {}, Lcom/faceunity/core/FURenderConstants;->getApplication()Landroid/app/Application;
 
-    move-result-object v2
+    move-result-object p0
 
-    const-string v3, "android.permission.CAMERA"
+    const-string v2, "android.permission.CAMERA"
 
-    invoke-static {v2, v3}, Landroidx/core/content/ContextCompat;->checkSelfPermission(Landroid/content/Context;Ljava/lang/String;)I
+    invoke-static {p0, v2}, Landroidx/core/content/ContextCompat;->checkSelfPermission(Landroid/content/Context;Ljava/lang/String;)I
 
-    move-result v2
+    move-result p0
 
-    if-eqz v2, :cond_5
+    if-eqz p0, :cond_5
 
     const-string p0, "openCamera failed , checkSelfPermission PERMISSION_GRANTED"
 
@@ -1835,19 +1845,19 @@
     return-void
 
     :cond_5
-    invoke-direct {p0}, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->getMCameraManager()Landroid/hardware/camera2/CameraManager;
+    invoke-direct {v4}, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->getMCameraManager()Landroid/hardware/camera2/CameraManager;
 
-    move-result-object v1
+    move-result-object p0
 
     invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object v0
 
-    iget-object v2, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mStateCallback:Lcom/faceunity/core/camera/impl/FUCamera2Impl$mStateCallback$1;
+    iget-object v1, v4, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mStateCallback:Lcom/faceunity/core/camera/impl/FUCamera2Impl$mStateCallback$1;
 
-    iget-object p0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraHandler:Landroid/os/Handler;
+    iget-object v2, v4, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mCameraHandler:Landroid/os/Handler;
 
-    invoke-virtual {v1, v0, v2, p0}, Landroid/hardware/camera2/CameraManager;->openCamera(Ljava/lang/String;Landroid/hardware/camera2/CameraDevice$StateCallback;Landroid/os/Handler;)V
+    invoke-virtual {p0, v0, v1, v2}, Landroid/hardware/camera2/CameraManager;->openCamera(Ljava/lang/String;Landroid/hardware/camera2/CameraDevice$StateCallback;Landroid/os/Handler;)V
 
     return-void
 .end method
@@ -1917,11 +1927,6 @@
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
     goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
 
     :cond_1
     iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl;->mBackCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
@@ -2011,13 +2016,14 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_2
-    :goto_3
     return-void
 .end method
 
@@ -2108,8 +2114,6 @@
 
     invoke-virtual {p1, v0, p0, v1}, Landroid/hardware/camera2/CameraCaptureSession;->setRepeatingRequest(Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;Landroid/os/Handler;)I
 
-    nop
-
     :cond_4
     return-void
 .end method
@@ -2133,7 +2137,7 @@
 
     if-eqz v0, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_0
 
     :cond_0
     :try_start_0
@@ -2163,15 +2167,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/graphics/SurfaceTexture;->setDefaultBufferSize(II)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto/16 :goto_1
-
     :cond_1
-    :goto_0
     invoke-virtual {p0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
     move-result-object v0
@@ -2277,7 +2273,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Llf/n;->s([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {v0}, Lof/o;->u([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -2293,19 +2289,20 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_2
     return-void
 
     :cond_3
-    :goto_3
+    :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "startPreview failed,  mCameraTexId:"
+    const-string v1, "startPreview failed,  mCameraTexId:"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

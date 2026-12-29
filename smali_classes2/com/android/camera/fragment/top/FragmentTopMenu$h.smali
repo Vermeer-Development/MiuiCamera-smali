@@ -1,11 +1,11 @@
 .class public final Lcom/android/camera/fragment/top/FragmentTopMenu$h;
-.super LF7/a;
+.super LH2/a;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->sh()V
+    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->Th()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -15,14 +15,14 @@
 
 
 # virtual methods
-.method public final c()V
+.method public final g()V
     .locals 0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->a()V
+    invoke-virtual {p0}, Lqc/c;->a()V
 
     return-void
 .end method

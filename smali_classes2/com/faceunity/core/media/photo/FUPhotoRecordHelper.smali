@@ -24,7 +24,7 @@
         "recordData",
         "Ljava/nio/ByteBuffer;",
         "buffer",
-        "Lkf/A;",
+        "Lnf/x;",
         "getBitmapFromBuffer",
         "(Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;Ljava/nio/ByteBuffer;)V",
         "Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$OnPhotoRecordingListener;",
@@ -85,9 +85,9 @@
 
     invoke-static {v0, v1, v2}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-virtual {v0, p2}, Landroid/graphics/Bitmap;->copyPixelsFromBuffer(Ljava/nio/Buffer;)V
+    invoke-virtual {v3, p2}, Landroid/graphics/Bitmap;->copyPixelsFromBuffer(Ljava/nio/Buffer;)V
 
     new-instance v8, Landroid/graphics/Matrix;
 
@@ -95,15 +95,15 @@
 
     const/high16 p2, 0x3f800000    # 1.0f
 
-    const/high16 v1, -0x40800000    # -1.0f
+    const/high16 v0, -0x40800000    # -1.0f
 
-    invoke-virtual {v8, p2, v1}, Landroid/graphics/Matrix;->preScale(FF)Z
+    invoke-virtual {v8, p2, v0}, Landroid/graphics/Matrix;->preScale(FF)Z
 
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v6
 
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v7
 
@@ -113,13 +113,11 @@
 
     const/4 v5, 0x0
 
-    move-object v3, v0
-
     invoke-static/range {v3 .. v9}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;IIIILandroid/graphics/Matrix;Z)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->recycle()V
 
     iget-object p0, p0, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;->mOnPhotoRecordingListener:Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$OnPhotoRecordingListener;
 
@@ -156,9 +154,7 @@
 .end method
 
 .method public final sendRecordingData(Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;)V
-    .locals 23
-
-    move-object/from16 v0, p0
+    .locals 21
 
     move-object/from16 v1, p1
 
@@ -166,192 +162,192 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexWidth()I
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexWidth()I
+
+    move-result v5
+
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexHeight()I
+
+    move-result v6
+
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexId()I
 
     move-result v2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexHeight()I
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexMatrix()[F
 
-    move-result v12
+    move-result-object v12
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexId()I
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getMvpMatrix()[F
 
-    move-result v13
+    move-result-object v13
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getTexMatrix()[F
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->isOES()Z
 
-    move-result-object v14
+    move-result v14
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->getMvpMatrix()[F
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->isAlpha()Z
 
-    move-result-object v15
+    move-result v15
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->isOES()Z
+    const/4 v3, 0x1
 
-    move-result v16
+    new-array v4, v3, [I
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->isAlpha()Z
+    const/4 v7, 0x0
 
-    move-result v17
+    invoke-static {v3, v4, v7}, Landroid/opengl/GLES20;->glGenTextures(I[II)V
 
-    const/4 v11, 0x1
+    aget v8, v4, v7
 
-    new-array v10, v11, [I
+    const/16 v9, 0xde1
 
-    const/4 v9, 0x0
+    invoke-static {v9, v8}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    invoke-static {v11, v10, v9}, Landroid/opengl/GLES20;->glGenTextures(I[II)V
+    const v8, 0x84c0
 
-    aget v3, v10, v9
+    invoke-static {v8}, Landroid/opengl/GLES20;->glActiveTexture(I)V
 
-    const/16 v8, 0xde1
-
-    invoke-static {v8, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
-
-    const v3, 0x84c0
-
-    invoke-static {v3}, Landroid/opengl/GLES20;->glActiveTexture(I)V
-
-    const/16 v18, 0x1401
-
-    const/16 v19, 0x0
-
-    const/16 v3, 0xde1
-
-    const/4 v4, 0x0
-
-    const/16 v5, 0x1908
-
-    const/16 v20, 0x0
-
-    const/16 v21, 0x1908
-
-    move v6, v2
-
-    move v7, v12
-
-    move/from16 v8, v20
-
-    move/from16 v9, v21
-
-    move-object/from16 v22, v10
-
-    move/from16 v10, v18
-
-    move v0, v11
-
-    move-object/from16 v11, v19
-
-    invoke-static/range {v3 .. v11}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
-
-    new-array v10, v0, [I
+    const/16 v10, 0x1401
 
     const/4 v11, 0x0
 
-    invoke-static {v0, v10, v11}, Landroid/opengl/GLES20;->glGenFramebuffers(I[II)V
+    move v8, v3
 
-    aget v3, v10, v11
+    const/16 v3, 0xde1
 
-    const v9, 0x8d40
-
-    invoke-static {v9, v3}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
-
-    const v3, 0x8ce0
-
-    move-object/from16 v8, v22
-
-    aget v4, v8, v11
-
-    const/16 v7, 0xde1
-
-    invoke-static {v9, v3, v7, v4, v11}, Landroid/opengl/GLES20;->glFramebufferTexture2D(IIIII)V
-
-    const/4 v3, 0x4
-
-    new-array v6, v3, [I
-
-    const/16 v4, 0xba2
-
-    invoke-static {v4, v6, v11}, Landroid/opengl/GLES20;->glGetIntegerv(I[II)V
-
-    invoke-static {v11, v11, v2, v12}, Landroid/opengl/GLES20;->glViewport(IIII)V
+    move-object/from16 v16, v4
 
     const/4 v4, 0x0
 
-    invoke-static {v4, v4, v4, v4}, Landroid/opengl/GLES20;->glClearColor(FFFF)V
+    move/from16 v17, v7
 
-    const/16 v4, 0x4000
+    move v7, v6
 
-    invoke-static {v4}, Landroid/opengl/GLES20;->glClear(I)V
+    move v6, v5
 
-    if-eqz v16, :cond_0
+    const/16 v5, 0x1908
 
-    new-instance v4, Lcom/faceunity/toolbox/program/FUProgramTextureOES;
+    move/from16 v18, v8
 
-    invoke-direct {v4}, Lcom/faceunity/toolbox/program/FUProgramTextureOES;-><init>()V
+    const/4 v8, 0x0
 
-    invoke-virtual {v4, v13, v14, v15}, Lcom/faceunity/toolbox/program/FUProgramTextureOES;->drawFrame(I[F[F)V
+    move/from16 v19, v9
+
+    const/16 v9, 0x1908
+
+    move-object/from16 v0, v16
+
+    move/from16 v16, v15
+
+    move-object v15, v0
+
+    move/from16 v20, v14
+
+    move/from16 v0, v17
+
+    move/from16 v14, v18
+
+    invoke-static/range {v3 .. v11}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
+
+    new-array v10, v14, [I
+
+    invoke-static {v14, v10, v0}, Landroid/opengl/GLES20;->glGenFramebuffers(I[II)V
+
+    aget v3, v10, v0
+
+    const v11, 0x8d40
+
+    invoke-static {v11, v3}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+
+    const v3, 0x8ce0
+
+    aget v4, v15, v0
+
+    const/16 v5, 0xde1
+
+    invoke-static {v11, v3, v5, v4, v0}, Landroid/opengl/GLES20;->glFramebufferTexture2D(IIIII)V
+
+    const/4 v3, 0x4
+
+    new-array v4, v3, [I
+
+    const/16 v8, 0xba2
+
+    invoke-static {v8, v4, v0}, Landroid/opengl/GLES20;->glGetIntegerv(I[II)V
+
+    invoke-static {v0, v0, v6, v7}, Landroid/opengl/GLES20;->glViewport(IIII)V
+
+    const/4 v8, 0x0
+
+    invoke-static {v8, v8, v8, v8}, Landroid/opengl/GLES20;->glClearColor(FFFF)V
+
+    const/16 v8, 0x4000
+
+    invoke-static {v8}, Landroid/opengl/GLES20;->glClear(I)V
+
+    if-eqz v20, :cond_0
+
+    new-instance v8, Lcom/faceunity/toolbox/program/FUProgramTextureOES;
+
+    invoke-direct {v8}, Lcom/faceunity/toolbox/program/FUProgramTextureOES;-><init>()V
+
+    invoke-virtual {v8, v2, v12, v13}, Lcom/faceunity/toolbox/program/FUProgramTextureOES;->drawFrame(I[F[F)V
 
     goto :goto_0
 
     :cond_0
-    if-eqz v17, :cond_1
+    if-eqz v16, :cond_1
 
-    new-instance v4, Lcom/faceunity/toolbox/program/FUProgramTexture2d;
+    new-instance v8, Lcom/faceunity/toolbox/program/FUProgramTexture2d;
 
-    invoke-direct {v4}, Lcom/faceunity/toolbox/program/FUProgramTexture2d;-><init>()V
+    invoke-direct {v8}, Lcom/faceunity/toolbox/program/FUProgramTexture2d;-><init>()V
 
-    invoke-virtual {v4, v13, v14, v15}, Lcom/faceunity/toolbox/program/FUProgramTexture2d;->drawFrame(I[F[F)V
+    invoke-virtual {v8, v2, v12, v13}, Lcom/faceunity/toolbox/program/FUProgramTexture2d;->drawFrame(I[F[F)V
 
     goto :goto_0
 
     :cond_1
-    new-instance v4, Lcom/faceunity/toolbox/program/FUProgramTexture2dWithAlpha;
+    new-instance v8, Lcom/faceunity/toolbox/program/FUProgramTexture2dWithAlpha;
 
-    invoke-direct {v4}, Lcom/faceunity/toolbox/program/FUProgramTexture2dWithAlpha;-><init>()V
+    invoke-direct {v8}, Lcom/faceunity/toolbox/program/FUProgramTexture2dWithAlpha;-><init>()V
 
-    invoke-virtual {v4, v13, v14, v15}, Lcom/faceunity/toolbox/program/FUProgramTexture2dWithAlpha;->drawFrame(I[F[F)V
+    invoke-virtual {v8, v2, v12, v13}, Lcom/faceunity/toolbox/program/FUProgramTexture2dWithAlpha;->drawFrame(I[F[F)V
 
     :goto_0
-    mul-int v4, v2, v12
+    mul-int v2, v6, v7
 
-    mul-int/2addr v4, v3
+    mul-int/2addr v2, v3
 
-    invoke-static {v4}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+    invoke-static {v2}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
-    move-result-object v13
+    move-result-object v9
 
-    sget-object v3, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+    sget-object v2, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
 
-    invoke-virtual {v13, v3}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+    invoke-virtual {v9, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
 
     invoke-static {}, Landroid/opengl/GLES20;->glFinish()V
 
-    const/16 v14, 0x1908
+    move/from16 v19, v5
 
-    const/16 v15, 0x1401
+    move v5, v6
+
+    move v6, v7
+
+    const/16 v7, 0x1908
+
+    const/16 v8, 0x1401
 
     const/4 v3, 0x0
 
+    move-object v2, v4
+
     const/4 v4, 0x0
 
-    move v5, v2
+    move-object v12, v2
 
-    move-object v2, v6
-
-    move v6, v12
-
-    move v12, v7
-
-    move v7, v14
-
-    move-object v14, v8
-
-    move v8, v15
-
-    move v15, v9
-
-    move-object v9, v13
+    move/from16 v2, v19
 
     invoke-static/range {v3 .. v9}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
 
@@ -359,31 +355,31 @@
 
     invoke-static {v3}, Lcom/faceunity/toolbox/utils/FUGLUtils;->checkGlError(Ljava/lang/String;)V
 
-    invoke-virtual {v13}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+    invoke-virtual {v9}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    aget v3, v2, v11
+    aget v3, v12, v0
 
-    aget v4, v2, v0
+    aget v4, v12, v14
 
     const/4 v5, 0x2
 
-    aget v5, v2, v5
+    aget v5, v12, v5
 
     const/4 v6, 0x3
 
-    aget v2, v2, v6
+    aget v6, v12, v6
 
-    invoke-static {v3, v4, v5, v2}, Landroid/opengl/GLES20;->glViewport(IIII)V
+    invoke-static {v3, v4, v5, v6}, Landroid/opengl/GLES20;->glViewport(IIII)V
 
-    invoke-static {v12, v11}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    invoke-static {v2, v0}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    invoke-static {v15, v11}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+    invoke-static {v11, v0}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
 
-    invoke-static {v0, v14, v11}, Landroid/opengl/GLES20;->glDeleteTextures(I[II)V
+    invoke-static {v14, v15, v0}, Landroid/opengl/GLES20;->glDeleteTextures(I[II)V
 
-    invoke-static {v0, v10, v11}, Landroid/opengl/GLES20;->glDeleteFramebuffers(I[II)V
+    invoke-static {v14, v10, v0}, Landroid/opengl/GLES20;->glDeleteFramebuffers(I[II)V
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->isSynchronize()Z
+    invoke-virtual {v1}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;->isSynchronize()Z
 
     move-result v0
 
@@ -391,9 +387,9 @@
 
     move-object/from16 v0, p0
 
-    invoke-direct {v0, v1, v13}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;->getBitmapFromBuffer(Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;Ljava/nio/ByteBuffer;)V
+    invoke-direct {v0, v1, v9}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;->getBitmapFromBuffer(Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;Ljava/nio/ByteBuffer;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     move-object/from16 v0, p0
@@ -404,10 +400,9 @@
 
     new-instance v3, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$sendRecordingData$1;
 
-    invoke-direct {v3, v0, v1, v13}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$sendRecordingData$1;-><init>(Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;Ljava/nio/ByteBuffer;)V
+    invoke-direct {v3, v0, v1, v9}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$sendRecordingData$1;-><init>(Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$RecordData;Ljava/nio/ByteBuffer;)V
 
     invoke-virtual {v2, v3}, Lcom/faceunity/toolbox/async/FUSerialScheduler;->execute(Ljava/lang/Runnable;)V
 
-    :goto_1
     return-void
 .end method

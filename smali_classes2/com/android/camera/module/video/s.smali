@@ -1,81 +1,42 @@
-.class public final Lcom/android/camera/module/video/s;
+.class public final synthetic Lcom/android/camera/module/video/s;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/util/concurrent/Callable;
+
 
 # instance fields
-.field public a:Z
+.field public final synthetic a:Lcom/android/camera/module/video/ProVideoModule;
 
-.field public b:J
-
-.field public c:J
-
-.field public d:Ljava/lang/String;
-
-.field public e:J
-
-.field public volatile f:Z
-
-.field public g:Z
-
-.field public h:Z
-
-.field public i:Z
-
-.field public j:Z
-
-.field public k:Z
-
-.field public l:I
-
-.field public m:J
-
-.field public n:Z
-
-.field public o:Z
+.field public final synthetic b:Landroid/net/Uri;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public synthetic constructor <init>(Lcom/android/camera/module/video/ProVideoModule;Landroid/net/Uri;)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-wide/16 v0, 0x0
+    iput-object p1, p0, Lcom/android/camera/module/video/s;->a:Lcom/android/camera/module/video/ProVideoModule;
 
-    iput-wide v0, p0, Lcom/android/camera/module/video/s;->e:J
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/android/camera/module/video/s;->h:Z
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lcom/android/camera/module/video/s;->i:Z
+    iput-object p2, p0, Lcom/android/camera/module/video/s;->b:Landroid/net/Uri;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Z
+.method public final call()Ljava/lang/Object;
     .locals 1
 
-    iget-boolean v0, p0, Lcom/android/camera/module/video/s;->f:Z
+    iget-object v0, p0, Lcom/android/camera/module/video/s;->a:Lcom/android/camera/module/video/ProVideoModule;
 
-    if-eqz v0, :cond_0
+    iget-object p0, p0, Lcom/android/camera/module/video/s;->b:Landroid/net/Uri;
 
-    iget-boolean p0, p0, Lcom/android/camera/module/video/s;->a:Z
+    invoke-static {v0, p0}, Lcom/android/camera/module/video/ProVideoModule;->Vj(Lcom/android/camera/module/video/ProVideoModule;Landroid/net/Uri;)Lcom/android/camera/ui/lut/b;
 
-    if-nez p0, :cond_0
+    move-result-object p0
 
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
+    return-object p0
 .end method

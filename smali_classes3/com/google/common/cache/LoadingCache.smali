@@ -53,6 +53,9 @@
 .end method
 
 .method public abstract get(Ljava/lang/Object;)Ljava/lang/Object;
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;)TV;"
@@ -67,6 +70,9 @@
 .end method
 
 .method public abstract getAll(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableMap;
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -85,6 +91,9 @@
 .end method
 
 .method public abstract getUnchecked(Ljava/lang/Object;)Ljava/lang/Object;
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;)TV;"

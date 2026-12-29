@@ -35,7 +35,7 @@
 
 # virtual methods
 .method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 8
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -46,62 +46,52 @@
         }
     .end annotation
 
-    iget-object v1, p0, Lmiuix/appcompat/widget/Spinner$g$a;->a:Lmiuix/appcompat/widget/Spinner$g;
+    iget-object v0, p0, Lmiuix/appcompat/widget/Spinner$g$a;->a:Lmiuix/appcompat/widget/Spinner$g;
 
-    iget-object v2, v1, Lmiuix/appcompat/widget/Spinner$g;->m0:Lmiuix/appcompat/widget/Spinner;
+    iget-object v1, v0, Lmiuix/appcompat/widget/Spinner$g;->l0:Lmiuix/appcompat/widget/Spinner;
 
-    invoke-virtual {v2, p3}, Lmiuix/appcompat/widget/Spinner;->setSelection(I)V
+    invoke-virtual {v1, p3}, Lmiuix/appcompat/widget/Spinner;->setSelection(I)V
 
-    iget-object v2, v1, Lmiuix/appcompat/widget/Spinner$g;->m0:Lmiuix/appcompat/widget/Spinner;
+    iget-object v1, v0, Lmiuix/appcompat/widget/Spinner$g;->l0:Lmiuix/appcompat/widget/Spinner;
 
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget v2, Lmiuix/view/g;->A:I
 
-    sget v4, Lmiuix/view/g;->A:I
+    sget v3, Lmiuix/view/g;->k:I
 
-    sget v5, Lmiuix/view/g;->k:I
+    invoke-static {v2, v1, v3}, Lmiuix/view/HapticCompat;->d(ILandroid/view/View;I)V
 
-    invoke-static {v4, v2, v5}, Lmiuix/view/HapticCompat;->d(ILandroid/view/View;I)V
+    invoke-virtual {v1}, Landroid/widget/AdapterView;->getOnItemClickListener()Landroid/widget/AdapterView$OnItemClickListener;
 
-    invoke-virtual {v2}, Landroid/widget/AdapterView;->getOnItemClickListener()Landroid/widget/AdapterView$OnItemClickListener;
+    move-result-object v2
 
-    move-result-object v4
+    if-eqz v2, :cond_0
 
-    if-eqz v4, :cond_0
+    iget-object v2, v0, Lmiuix/appcompat/widget/Spinner$g;->i0:Ljava/lang/Object;
 
-    iget-object v4, v1, Lmiuix/appcompat/widget/Spinner$g;->j0:Ljava/lang/Object;
+    invoke-interface {v2, p3}, Landroid/widget/Adapter;->getItemId(I)J
 
-    invoke-interface {v4, p3}, Landroid/widget/Adapter;->getItemId(I)J
+    move-result-wide v2
 
-    move-result-wide v4
-
-    invoke-virtual {v2, p2, p3, v4, v5}, Landroid/widget/AdapterView;->performItemClick(Landroid/view/View;IJ)Z
+    invoke-virtual {v1, p2, p3, v2, v3}, Landroid/widget/AdapterView;->performItemClick(Landroid/view/View;IJ)Z
 
     :cond_0
-    invoke-virtual {v1}, LIi/l;->h()V
+    invoke-virtual {v0}, LMi/k;->h()V
 
-    new-instance v4, LA/o1;
+    new-instance v2, LC/V;
 
-    const/4 v5, 0x4
+    const/16 v3, 0x8
 
-    invoke-direct {v4, p0, v5}, LA/o1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LC/V;-><init>(Ljava/lang/Object;I)V
 
-    const-wide/16 v6, 0x3c
+    const-wide/16 v3, 0x3c
 
-    invoke-virtual {v2, v4, v6, v7}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v1, v2, v3, v4}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    iget-object v0, v1, Lmiuix/appcompat/widget/Spinner$g;->l0:Landroid/widget/AdapterView$OnItemClickListener;
+    iget-object p0, v0, Lmiuix/appcompat/widget/Spinner$g;->k0:Landroid/widget/AdapterView$OnItemClickListener;
 
-    if-eqz v0, :cond_1
+    if-eqz p0, :cond_1
 
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move-wide v4, p4
-
-    invoke-interface/range {v0 .. v5}, Landroid/widget/AdapterView$OnItemClickListener;->onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    invoke-interface/range {p0 .. p5}, Landroid/widget/AdapterView$OnItemClickListener;->onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
 
     :cond_1
     return-void

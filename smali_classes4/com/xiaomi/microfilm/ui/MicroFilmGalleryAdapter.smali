@@ -22,7 +22,7 @@
 
 .field public b:Lcom/xiaomi/microfilm/ui/FragmentMicroFilm;
 
-.field public c:LSc/b;
+.field public c:LAc/x;
 
 .field public d:I
 
@@ -97,9 +97,9 @@
 
     check-cast v5, Landroid/widget/ProgressBar;
 
-    sget-object v6, LY/a;->f:LY/a;
+    sget-object v6, La0/a;->f:La0/a;
 
-    iget-boolean v6, v6, LY/a;->b:Z
+    iget-boolean v6, v6, La0/a;->b:Z
 
     if-eqz v6, :cond_0
 
@@ -111,7 +111,7 @@
     const v6, 0x7f15028c
 
     :goto_0
-    invoke-static {v3, v6}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {v3, v6}, La0/d;->e(Landroid/widget/TextView;I)V
 
     const-string v6, "sans-serif-medium"
 
@@ -123,7 +123,7 @@
 
     const/16 v8, 0x1f4
 
-    invoke-static {v3, v6, v8}, Lq6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
+    invoke-static {v3, v6, v8}, Ls6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
 
     iget-object v6, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -151,13 +151,13 @@
     move v6, v7
 
     :goto_1
-    invoke-static {v1, v6}, Lr5/c;->g(Landroid/view/View;Z)V
+    invoke-static {v1, v6}, Lt5/c;->g(Landroid/view/View;Z)V
 
     if-eqz v6, :cond_2
 
-    new-instance v3, LO/a;
+    new-instance v3, LQ/a;
 
-    invoke-direct {v3, v2}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v3, v2}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v3}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -168,7 +168,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-static {v2}, LO/b;->e(Landroid/view/View;)V
+    invoke-static {v2}, LQ/b;->e(Landroid/view/View;)V
 
     :goto_2
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -195,7 +195,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v2, v6}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -225,7 +225,7 @@
 
     move-result-object v3
 
-    const v6, 0x7f140102
+    const v6, 0x7f140105
 
     invoke-virtual {v3, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -239,17 +239,17 @@
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    sget-object v2, LA/t2;->f:LA/t2;
+    sget-object v2, LC/a2;->f:LC/a2;
 
-    iget-boolean v2, v2, LA/t2;->d:Z
+    iget-boolean v2, v2, LC/a2;->d:Z
 
     if-eqz v2, :cond_4
 
-    new-instance v2, LYc/d;
+    new-instance v2, Lad/f;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p1, v3}, LYc/d;-><init>(Landroid/view/View;I)V
+    invoke-direct {v2, p1, v3}, Lad/f;-><init>(Landroid/view/View;I)V
 
     const-wide/16 v9, 0x64
 
@@ -274,27 +274,27 @@
 
     move-result p1
 
-    const v1, 0x7f0806c1
+    const v1, 0x7f0806c2
 
     const/high16 v2, 0x3f800000    # 1.0f
 
     const/16 v3, 0x8
 
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_a
 
     const/4 v6, 0x2
 
-    if-eq p1, v6, :cond_8
+    if-eq p1, v6, :cond_9
 
-    if-eq p1, v8, :cond_7
+    if-eq p1, v8, :cond_8
 
     const/4 v6, 0x4
 
-    if-eq p1, v6, :cond_6
+    if-eq p1, v6, :cond_7
 
     const/4 v1, 0x5
 
-    if-ne p1, v1, :cond_5
+    if-ne p1, v1, :cond_6
 
     invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
 
@@ -302,23 +302,24 @@
 
     move-result p1
 
-    if-eqz p1, :cond_a
+    if-eqz p1, :cond_5
 
     invoke-virtual {v4, v3}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v0, v8}, Lcom/android/camera/resource/BaseResourceItem;->setState(I)V
 
-    new-instance p1, LHb/b;
+    new-instance p1, LC/l1;
 
-    const/4 v0, 0x2
+    const/4 v0, 0x3
 
-    invoke-direct {p1, p0, p2, v0}, LHb/b;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {p1, p0, p2, v0}, LC/l1;-><init>(Ljava/lang/Object;II)V
 
     invoke-virtual {v4, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_4
-
     :cond_5
+    return-void
+
+    :cond_6
     new-instance p0, Ljava/lang/RuntimeException;
 
     const-string p1, "unknown state"
@@ -327,7 +328,7 @@
 
     throw p0
 
-    :cond_6
+    :cond_7
     invoke-virtual {v4, v7}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v4, v2}, Landroid/view/View;->setAlpha(F)V
@@ -336,23 +337,23 @@
 
     invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_4
+    return-void
 
-    :cond_7
+    :cond_8
     invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v4, v3}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_4
+    return-void
 
-    :cond_8
+    :cond_9
     invoke-virtual {v4, v3}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v5, v7}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_4
+    return-void
 
-    :cond_9
+    :cond_a
     invoke-virtual {v4, v7}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v4, v2}, Landroid/view/View;->setAlpha(F)V
@@ -361,8 +362,6 @@
 
     invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_a
-    :goto_4
     return-void
 .end method
 
@@ -377,7 +376,7 @@
 
     const-string v1, "VlogProGalleryAdapter"
 
-    invoke-static {p1, v0, v1}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     iget v0, p0, Lcom/xiaomi/microfilm/ui/MicroFilmGalleryAdapter;->d:I
 
@@ -391,9 +390,9 @@
 
     check-cast v1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
-    iget-object v2, p0, Lcom/xiaomi/microfilm/ui/MicroFilmGalleryAdapter;->c:LSc/b;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/ui/MicroFilmGalleryAdapter;->c:LAc/x;
 
-    iget-object v2, v2, LSc/b;->a:Ljava/lang/Object;
+    iget-object v2, v2, LAc/x;->a:Ljava/lang/Object;
 
     check-cast v2, Lcom/xiaomi/microfilm/ui/FragmentMicroFilm;
 
@@ -529,12 +528,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -594,7 +592,7 @@
     .line 4
     invoke-virtual {p0, p1, p2}, Lcom/xiaomi/microfilm/ui/MicroFilmGalleryAdapter;->onBindViewHolder(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -612,7 +610,6 @@
     invoke-virtual {p0, p1, p2}, Lcom/xiaomi/microfilm/ui/MicroFilmGalleryAdapter;->e(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -643,7 +640,7 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 10
-    invoke-static {v0}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->i(Landroid/view/View;)V
 
     .line 11
     iget-object v0, p0, Lcom/xiaomi/microfilm/ui/MicroFilmGalleryAdapter;->a:Ljava/util/ArrayList;
@@ -893,7 +890,7 @@
 
     const p0, 0x7f0e0121
 
-    invoke-static {p1, p0, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
@@ -902,7 +899,7 @@
     :cond_0
     const p0, 0x7f0e0166
 
-    invoke-static {p1, p0, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

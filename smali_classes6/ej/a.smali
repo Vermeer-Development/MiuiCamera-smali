@@ -3,488 +3,542 @@
 .source "SourceFile"
 
 
+# static fields
+.field public static final ActionIconDrawable:[I
+
+.field public static final ActionIconDrawable_actionIconDisabledAlpha:I = 0x0
+
+.field public static final ActionIconDrawable_actionIconHeight:I = 0x1
+
+.field public static final ActionIconDrawable_actionIconNormalAlpha:I = 0x2
+
+.field public static final ActionIconDrawable_actionIconPressedAlpha:I = 0x3
+
+.field public static final ActionIconDrawable_actionIconWidth:I = 0x4
+
+.field public static final Capability:[I
+
+.field public static final Capability_queryPatterns:I = 0x0
+
+.field public static final Capability_shortcutMatchRequired:I = 0x1
+
+.field public static final ColorStateListItem:[I
+
+.field public static final ColorStateListItem_alpha:I = 0x3
+
+.field public static final ColorStateListItem_android_alpha:I = 0x1
+
+.field public static final ColorStateListItem_android_color:I = 0x0
+
+.field public static final ColorStateListItem_android_lStar:I = 0x2
+
+.field public static final ColorStateListItem_lStar:I = 0x4
+
+.field public static final FontFamily:[I
+
+.field public static final FontFamilyFont:[I
+
+.field public static final FontFamilyFont_android_font:I = 0x0
+
+.field public static final FontFamilyFont_android_fontStyle:I = 0x2
+
+.field public static final FontFamilyFont_android_fontVariationSettings:I = 0x4
+
+.field public static final FontFamilyFont_android_fontWeight:I = 0x1
+
+.field public static final FontFamilyFont_android_ttcIndex:I = 0x3
+
+.field public static final FontFamilyFont_font:I = 0x5
+
+.field public static final FontFamilyFont_fontStyle:I = 0x6
+
+.field public static final FontFamilyFont_fontVariationSettings:I = 0x7
+
+.field public static final FontFamilyFont_fontWeight:I = 0x8
+
+.field public static final FontFamilyFont_ttcIndex:I = 0x9
+
+.field public static final FontFamily_fontProviderAuthority:I = 0x0
+
+.field public static final FontFamily_fontProviderCerts:I = 0x1
+
+.field public static final FontFamily_fontProviderFetchStrategy:I = 0x2
+
+.field public static final FontFamily_fontProviderFetchTimeout:I = 0x3
+
+.field public static final FontFamily_fontProviderPackage:I = 0x4
+
+.field public static final FontFamily_fontProviderQuery:I = 0x5
+
+.field public static final FontFamily_fontProviderSystemFontFamily:I = 0x6
+
+.field public static final GradientColor:[I
+
+.field public static final GradientColorItem:[I
+
+.field public static final GradientColorItem_android_color:I = 0x0
+
+.field public static final GradientColorItem_android_offset:I = 0x1
+
+.field public static final GradientColor_android_centerColor:I = 0x7
+
+.field public static final GradientColor_android_centerX:I = 0x3
+
+.field public static final GradientColor_android_centerY:I = 0x4
+
+.field public static final GradientColor_android_endColor:I = 0x1
+
+.field public static final GradientColor_android_endX:I = 0xa
+
+.field public static final GradientColor_android_endY:I = 0xb
+
+.field public static final GradientColor_android_gradientRadius:I = 0x5
+
+.field public static final GradientColor_android_startColor:I = 0x0
+
+.field public static final GradientColor_android_startX:I = 0x8
+
+.field public static final GradientColor_android_startY:I = 0x9
+
+.field public static final GradientColor_android_tileMode:I = 0x6
+
+.field public static final GradientColor_android_type:I = 0x2
+
+.field public static final Level:[I
+
+.field public static final Level_maxLevel:I = 0x0
+
+.field public static final Level_minLevel:I = 0x1
+
+.field public static final Level_targetLevel:I = 0x2
+
+.field public static final MiuixInsets:[I
+
+.field public static final MiuixInsets_miuixMarginLeftSystemWindowInsets:I = 0x0
+
+.field public static final MiuixInsets_miuixMarginRightSystemWindowInsets:I = 0x1
+
+.field public static final MiuixInsets_miuixMarginTopSystemWindowInsets:I = 0x2
+
+.field public static final MiuixInsets_miuixPaddingBottomSystemWindowInsets:I = 0x3
+
+.field public static final MiuixInsets_miuixPaddingLeftSystemWindowInsets:I = 0x4
+
+.field public static final MiuixInsets_miuixPaddingRightSystemWindowInsets:I = 0x5
+
+.field public static final MiuixInsets_miuixPaddingTopSystemWindowInsets:I = 0x6
+
+.field public static final MiuixManifest:[I
+
+.field public static final MiuixManifestModule:[I
+
+.field public static final MiuixManifestModule_dependencyType:I = 0x0
+
+.field public static final MiuixManifestModule_maxLevel:I = 0x1
+
+.field public static final MiuixManifestModule_minLevel:I = 0x2
+
+.field public static final MiuixManifestModule_name:I = 0x3
+
+.field public static final MiuixManifestModule_targetLevel:I = 0x4
+
+.field public static final MiuixManifestUsesSdk:[I
+
+.field public static final MiuixManifestUsesSdk_maxLevel:I = 0x0
+
+.field public static final MiuixManifestUsesSdk_minLevel:I = 0x1
+
+.field public static final MiuixManifestUsesSdk_targetLevel:I = 0x2
+
+.field public static final MiuixManifest_level:I = 0x0
+
+.field public static final MiuixManifest_moduleContent:I = 0x1
+
+.field public static final MiuixManifest_name:I = 0x2
+
+.field public static final ResponsiveSpec:[I
+
+.field public static final ResponsiveSpec_android_id:I = 0x0
+
+.field public static final ResponsiveSpec_effectiveScreenOrientation:I = 0x1
+
+.field public static final ResponsiveSpec_hideInScreenMode:I = 0x2
+
+.field public static final SpringBackLayout:[I
+
+.field public static final SpringBackLayout_scrollOrientation:I = 0x0
+
+.field public static final SpringBackLayout_scrollableView:I = 0x1
+
+.field public static final SpringBackLayout_springBackMode:I = 0x2
+
+.field public static final SymbolDrawable:[I
+
+.field public static final SymbolDrawable_android_fontFamily:I = 0x0
+
+.field public static final SymbolDrawable_symbolAutoMirroredCompat:I = 0x1
+
+.field public static final SymbolDrawable_symbolDisabledAlpha:I = 0x2
+
+.field public static final SymbolDrawable_symbolIconHeight:I = 0x3
+
+.field public static final SymbolDrawable_symbolIconSize:I = 0x4
+
+.field public static final SymbolDrawable_symbolIconWidth:I = 0x5
+
+.field public static final SymbolDrawable_symbolNormalAlpha:I = 0x6
+
+.field public static final SymbolDrawable_symbolPressedAlpha:I = 0x7
+
+.field public static final SymbolDrawable_symbolRespectFont:I = 0x8
+
+.field public static final SymbolDrawable_symbolShadowColor:I = 0x9
+
+.field public static final SymbolDrawable_symbolShadowDx:I = 0xa
+
+.field public static final SymbolDrawable_symbolShadowDy:I = 0xb
+
+.field public static final SymbolDrawable_symbolShadowRadius:I = 0xc
+
+.field public static final SymbolDrawable_symbolText:I = 0xd
+
+.field public static final SymbolDrawable_symbolTintColor:I = 0xe
+
+.field public static final Theme:[I
+
+.field public static final Theme_colorCaution:I = 0x0
+
+.field public static final Theme_colorCautionContainer:I = 0x1
+
+.field public static final Theme_colorContainerList:I = 0x2
+
+.field public static final Theme_colorError:I = 0x3
+
+.field public static final Theme_colorErrorContainer:I = 0x4
+
+.field public static final Theme_colorMask:I = 0x5
+
+.field public static final Theme_colorMaskMenu:I = 0x6
+
+.field public static final Theme_colorOnCaution:I = 0x7
+
+.field public static final Theme_colorOnError:I = 0x8
+
+.field public static final Theme_colorOnPrimary:I = 0x9
+
+.field public static final Theme_colorOnSecondary:I = 0xa
+
+.field public static final Theme_colorOnSurface:I = 0xb
+
+.field public static final Theme_colorOnSurfaceOctonary:I = 0xc
+
+.field public static final Theme_colorOnSurfaceQuaternary:I = 0xd
+
+.field public static final Theme_colorOnSurfaceSecondary:I = 0xe
+
+.field public static final Theme_colorOnSurfaceTertiary:I = 0xf
+
+.field public static final Theme_colorOnTertiary:I = 0x10
+
+.field public static final Theme_colorOutline:I = 0x11
+
+.field public static final Theme_colorPrimary:I = 0x12
+
+.field public static final Theme_colorSecondary:I = 0x13
+
+.field public static final Theme_colorSurface:I = 0x14
+
+.field public static final Theme_colorSurfaceContainer:I = 0x15
+
+.field public static final Theme_colorSurfaceContainerHigh:I = 0x16
+
+.field public static final Theme_colorSurfaceContainerLow:I = 0x17
+
+.field public static final Theme_colorSurfaceContainerMedium:I = 0x18
+
+.field public static final Theme_colorSurfaceHigh:I = 0x19
+
+.field public static final Theme_colorSurfaceHighest:I = 0x1a
+
+.field public static final Theme_colorSurfaceLow:I = 0x1b
+
+.field public static final Theme_colorSurfaceMedium:I = 0x1c
+
+.field public static final Theme_colorSurfacePopWindow:I = 0x1d
+
+.field public static final Theme_colorTertiary:I = 0x1e
+
+.field public static final Theme_recyclerViewCardStyle:I = 0x1f
+
+
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public static constructor <clinit>()V
+    .locals 6
 
-    const/high16 v0, 0xf0000
+    const v0, 0x7f040058
 
-    const v1, 0xf0001
+    const v1, 0x7f040059
 
-    const v2, 0xf0002
+    const v2, 0x7f040055
 
-    const v3, 0xf0003
+    const v3, 0x7f040056
 
-    const v4, 0xf0004
+    const v4, 0x7f040057
 
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0005
-
-    const v1, 0xf0006
-
-    const v2, 0xf0007
-
-    const v3, 0xf0008
-
-    const v4, 0xf0009
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf000a
-
-    const v1, 0xf000b
-
-    const v2, 0xf000c
-
-    const v3, 0xf000d
-
-    const v4, 0xf000e
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf000f
-
-    const v1, 0xf0010
-
-    const v2, 0xf0011
-
-    const v3, 0xf0012
-
-    const v4, 0xf0013
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0014
-
-    const v1, 0xf0015
-
-    const v2, 0xf0016
-
-    const v3, 0xf0017
-
-    const v4, 0xf0018
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0019
-
-    const v1, 0xf001a
-
-    const v2, 0xf001b
-
-    const v3, 0xf001c
-
-    const v4, 0xf001d
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf001e
-
-    const v1, 0xf003b
-
-    const v2, 0xf001f
-
-    const v3, 0xf0020
-
-    const v4, 0xf0021
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0022
-
-    const v1, 0xf0023
-
-    const v2, 0xf0024
-
-    const v3, 0xf0025
-
-    const v4, 0xf0026
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0027
-
-    const v1, 0xf0028
-
-    const v2, 0xf0029
-
-    const v3, 0xf002a
-
-    const v4, 0xf002b
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf002c
-
-    const v1, 0xf002d
-
-    const v2, 0xf002e
-
-    const v3, 0xf0068
-
-    const v4, 0xf0069
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf006a
-
-    const v1, 0xf006b
-
-    const v2, 0xf006c
-
-    const v3, 0xf006d
-
-    const v4, 0xf006e
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf006f
-
-    const v1, 0xf0070
-
-    const v2, 0xf0071
-
-    const v3, 0xf0072
-
-    const v4, 0xf0073
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0074
-
-    const v1, 0xf0075
-
-    const v2, 0xf0076
-
-    const v3, 0xf0077
-
-    const v4, 0xf0078
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0079
-
-    const v1, 0xf007a
-
-    const v2, 0xf007b
-
-    const v3, 0xf007c
-
-    const v4, 0xf007d
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf007e
-
-    const v1, 0xf007f
-
-    const v2, 0xf0080
-
-    const v3, 0xf0081
-
-    const v4, 0xf0082
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0083
-
-    const v1, 0xf0084
-
-    const v2, 0xf0085
-
-    const v3, 0xf0086
-
-    const v4, 0xf0087
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0088
-
-    const v1, 0xf0089
-
-    const v2, 0xf008a
-
-    const v3, 0xf008b
-
-    const v4, 0xf008c
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf008d
-
-    const v1, 0xf008e
-
-    const v2, 0xf008f
-
-    const v3, 0xf0090
-
-    const v4, 0xf0091
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0092
-
-    const v1, 0xf0095
-
-    const v2, 0xf0096
-
-    const v3, 0xf002f
-
-    const v4, 0xf0030
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0031
-
-    const v1, 0xf0032
-
-    const v2, 0xf0033
-
-    const v3, 0xf0034
-
-    const v4, 0xf0035
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0036
-
-    const v1, 0xf0037
-
-    const v2, 0xf0038
-
-    const v3, 0xf0039
-
-    const v4, 0xf003a
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf003c
-
-    const v1, 0xf003d
-
-    const v2, 0xf003e
-
-    const v3, 0xf003f
-
-    const v4, 0xf0040
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0041
-
-    const v1, 0xf0042
-
-    const v2, 0xf0043
-
-    const v3, 0xf0044
-
-    const v4, 0xf0045
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0046
-
-    const v1, 0xf0047
-
-    const v2, 0xf0048
-
-    const v3, 0xf0093
-
-    const v4, 0xf0094
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0049
-
-    const v1, 0xf004a
-
-    const v2, 0xf004b
-
-    const v3, 0xf004c
-
-    const v4, 0xf004d
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf004e
-
-    const v1, 0xf004f
-
-    const v2, 0xf0050
-
-    const v3, 0xf0051
-
-    const v4, 0xf0052
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0053
-
-    const v1, 0xf0054
-
-    const v2, 0xf0055
-
-    const v3, 0xf0056
-
-    const v4, 0xf0057
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0058
-
-    const v1, 0xf0059
-
-    const v2, 0xf005a
-
-    const v3, 0xf005b
-
-    const v4, 0xf005c
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf005d
-
-    const v1, 0xf005e
-
-    const v2, 0xf005f
-
-    const v3, 0xf0060
-
-    const v4, 0xf0061
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0062
-
-    const v1, 0xf0063
-
-    const v2, 0xf0064
-
-    const v3, 0xf0065
-
-    const v4, 0xf0066
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf0067
-
-    const v1, 0xf0097
-
-    const v2, 0xf0098
-
-    const v3, 0xf0099
-
-    const v4, 0xf009a
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf009c
-
-    const v1, 0xf009d
-
-    const v2, 0xf009e
-
-    const v3, 0xf009f
-
-    const v4, 0xf00a0
-
-    invoke-static {v0, v1, v2, v3, v4}, LVa/a;->k(IIIII)V
-
-    const v0, 0xf00a1
-
-    invoke-static {v0}, Ljava/lang/Character;->toChars(I)[C
+    filled-new-array {v2, v3, v4, v0, v1}, [I
 
     move-result-object v0
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf([C)Ljava/lang/String;
+    sput-object v0, Lej/a;->ActionIconDrawable:[I
 
-    const v0, 0xf00a2
+    const v0, 0x7f0406b6
 
-    invoke-static {v0}, Ljava/lang/Character;->toChars(I)[C
+    const v1, 0x7f04072f
 
-    move-result-object v0
-
-    invoke-static {v0}, Ljava/lang/String;->valueOf([C)Ljava/lang/String;
-
-    const v0, 0xf00a3
-
-    invoke-static {v0}, Ljava/lang/Character;->toChars(I)[C
+    filled-new-array {v0, v1}, [I
 
     move-result-object v0
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf([C)Ljava/lang/String;
+    sput-object v0, Lej/a;->Capability:[I
+
+    const v0, 0x7f040098
+
+    const v1, 0x7f040461
+
+    const v2, 0x10101a5
+
+    const v3, 0x101031f
+
+    const v4, 0x1010647
+
+    filled-new-array {v2, v3, v4, v0, v1}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lej/a;->ColorStateListItem:[I
+
+    const/4 v0, 0x7
+
+    new-array v1, v0, [I
+
+    fill-array-data v1, :array_0
+
+    sput-object v1, Lej/a;->FontFamily:[I
+
+    const/16 v1, 0xa
+
+    new-array v1, v1, [I
+
+    fill-array-data v1, :array_1
+
+    sput-object v1, Lej/a;->FontFamilyFont:[I
+
+    const/16 v1, 0xc
+
+    new-array v1, v1, [I
+
+    fill-array-data v1, :array_2
+
+    sput-object v1, Lej/a;->GradientColor:[I
+
+    const v1, 0x1010514
+
+    filled-new-array {v2, v1}, [I
+
+    move-result-object v1
+
+    sput-object v1, Lej/a;->GradientColorItem:[I
+
+    const v1, 0x7f040542
+
+    const v2, 0x7f040564
+
+    const v3, 0x7f040845
+
+    filled-new-array {v1, v2, v3}, [I
+
+    move-result-object v4
+
+    sput-object v4, Lej/a;->Level:[I
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_3
+
+    sput-object v0, Lej/a;->MiuixInsets:[I
+
+    const v0, 0x7f0404c6
+
+    const v4, 0x7f0405b2
+
+    const v5, 0x7f0405e3
+
+    filled-new-array {v0, v4, v5}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lej/a;->MiuixManifest:[I
+
+    const v0, 0x7f04029e
+
+    filled-new-array {v0, v1, v2, v5, v3}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lej/a;->MiuixManifestModule:[I
+
+    filled-new-array {v1, v2, v3}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lej/a;->MiuixManifestUsesSdk:[I
+
+    const v0, 0x7f040304
+
+    const v1, 0x7f0403d6
+
+    const v2, 0x10100d0
+
+    filled-new-array {v2, v0, v1}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lej/a;->ResponsiveSpec:[I
+
+    const v0, 0x7f0406ea
+
+    const v1, 0x7f040786
+
+    const v2, 0x7f0406e6
+
+    filled-new-array {v2, v0, v1}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lej/a;->SpringBackLayout:[I
+
+    const/16 v0, 0xf
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_4
+
+    sput-object v0, Lej/a;->SymbolDrawable:[I
+
+    const/16 v0, 0x20
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_5
+
+    sput-object v0, Lej/a;->Theme:[I
 
     return-void
-.end method
 
-.method public static a(Landroid/content/res/Configuration;)I
-    .locals 4
-    .param p0    # Landroid/content/res/Configuration;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+    :array_0
+    .array-data 4
+        0x7f040397
+        0x7f040398
+        0x7f040399
+        0x7f04039a
+        0x7f04039b
+        0x7f04039c
+        0x7f04039d
+    .end array-data
 
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    :array_1
+    .array-data 4
+        0x1010532
+        0x1010533
+        0x101053f
+        0x101056f
+        0x1010570
+        0x7f040395
+        0x7f04039e
+        0x7f04039f
+        0x7f0403a0
+        0x7f040936
+    .end array-data
 
-    const/16 v1, 0x1f
+    :array_2
+    .array-data 4
+        0x101019d
+        0x101019e
+        0x10101a1
+        0x10101a2
+        0x10101a3
+        0x10101a4
+        0x1010201
+        0x101020b
+        0x1010510
+        0x1010511
+        0x1010512
+        0x1010513
+    .end array-data
 
-    if-lt v0, v1, :cond_0
+    :array_3
+    .array-data 4
+        0x7f040595
+        0x7f040596
+        0x7f040597
+        0x7f040598
+        0x7f040599
+        0x7f04059a
+        0x7f04059b
+    .end array-data
 
-    iget v0, p0, Landroid/content/res/Configuration;->fontWeightAdjustment:I
+    :array_4
+    .array-data 4
+        0x10103ac
+        0x7f040818
+        0x7f040819
+        0x7f04081a
+        0x7f04081b
+        0x7f04081c
+        0x7f04081d
+        0x7f04081e
+        0x7f04081f
+        0x7f040820
+        0x7f040821
+        0x7f040822
+        0x7f040823
+        0x7f040824
+        0x7f040825
+    .end array-data
 
-    if-lez v0, :cond_0
-
-    iget p0, p0, Landroid/content/res/Configuration;->fontWeightAdjustment:I
-
-    return p0
-
-    :cond_0
-    invoke-virtual {p0}, Landroid/content/res/Configuration;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v0, "key_var_font_scale="
-
-    invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
-
-    move-result v0
-
-    const/4 v1, -0x1
-
-    const/16 v2, 0x32
-
-    if-ne v0, v1, :cond_1
-
-    return v2
-
-    :cond_1
-    :try_start_0
-    const-string/jumbo v3, "}"
-
-    add-int/lit8 v0, v0, 0x13
-
-    invoke-virtual {p0, v3, v0}, Ljava/lang/String;->indexOf(Ljava/lang/String;I)I
-
-    move-result v3
-
-    if-ne v3, v1, :cond_2
-
-    return v2
-
-    :cond_2
-    invoke-virtual {p0, v0, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result p0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    return p0
-
-    :catch_0
-    return v2
+    :array_5
+    .array-data 4
+        0x7f0401ea
+        0x7f0401eb
+        0x7f0401ed
+        0x7f0401f2
+        0x7f0401f3
+        0x7f0401f4
+        0x7f0401f5
+        0x7f0401f7
+        0x7f0401fa
+        0x7f0401fc
+        0x7f040201
+        0x7f040205
+        0x7f040207
+        0x7f040208
+        0x7f040209
+        0x7f04020a
+        0x7f04020c
+        0x7f040210
+        0x7f040212
+        0x7f04021b
+        0x7f040220
+        0x7f040222
+        0x7f040223
+        0x7f040225
+        0x7f040227
+        0x7f040229
+        0x7f04022a
+        0x7f04022c
+        0x7f04022d
+        0x7f04022e
+        0x7f040231
+        0x7f0406ca
+    .end array-data
 .end method

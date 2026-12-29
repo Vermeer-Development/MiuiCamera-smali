@@ -41,7 +41,7 @@
 
     iput v0, p0, Lcom/android/camera2/compat/theme/custom/cv/EffectItemPaddingCV;->mLastRightPadding:I
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -114,7 +114,7 @@
     :cond_1
     invoke-virtual {p1, p3, v0, v1, v0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     if-nez p4, :cond_3
@@ -144,6 +144,5 @@
     :goto_1
     invoke-virtual {p1, v1, p2, p3, p2}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_2
     return-void
 .end method

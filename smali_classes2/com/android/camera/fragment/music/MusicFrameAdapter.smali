@@ -24,7 +24,7 @@
 # instance fields
 .field public a:Landroid/content/Context;
 
-.field public b:Ls2/a;
+.field public b:Lu2/a;
 
 .field public c:I
 
@@ -150,7 +150,7 @@
 
     iput p2, p0, Lcom/android/camera/fragment/music/MusicFrameAdapter$a;->a:I
 
-    goto :goto_2
+    return-void
 
     :cond_2
     const/4 p2, 0x1
@@ -168,7 +168,6 @@
     iput p0, p1, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
@@ -236,7 +235,7 @@
 
     move-result-object p1
 
-    const v0, 0x7f08089a
+    const v0, 0x7f08089e
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 

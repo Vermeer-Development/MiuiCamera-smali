@@ -1,49 +1,33 @@
 .class public final LS5/a;
-.super Ljava/lang/Object;
+.super LIg/k;
 .source "SourceFile"
 
 
 # instance fields
-.field public a:Landroid/util/Size;
+.field public a:I
 
-.field public b:Landroid/graphics/Rect;
+.field public b:I
 
-.field public c:Ljava/util/ArrayList;
+.field public c:I
 
+.field public d:I
 
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.field public e:I
 
-    new-instance v0, Ljava/lang/StringBuilder;
+.field public f:I
 
-    const-string v1, "WmDynamicParamsEffect outputSize="
+.field public g:I
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+.field public h:I
 
-    iget-object v1, p0, LS5/a;->a:Landroid/util/Size;
+.field public i:I
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+.field public j:I
 
-    const-string v1, " srcImageRect="
+.field public k:I
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.field public l:I
 
-    iget-object v1, p0, LS5/a;->b:Landroid/graphics/Rect;
+.field public m:Ljava/nio/FloatBuffer;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, " dynamicImages="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object p0, p0, LS5/a;->c:Ljava/util/ArrayList;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
+.field public n:Ljava/nio/FloatBuffer;

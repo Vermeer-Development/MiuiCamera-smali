@@ -43,7 +43,7 @@
 .end method
 
 .method public final zzb(Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;)Lcom/google/mlkit/vision/barcode/internal/zzh;
-    .locals 8
+    .locals 7
     .param p1    # Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -51,7 +51,7 @@
 
     iget-object v0, p0, Lcom/google/mlkit/vision/barcode/internal/zzg;->zza:Lcom/google/mlkit/vision/barcode/internal/zzi;
 
-    new-instance v7, Lcom/google/mlkit/vision/barcode/internal/zzh;
+    new-instance v1, Lcom/google/mlkit/vision/barcode/internal/zzh;
 
     invoke-virtual {v0, p1}, Lcom/google/mlkit/common/sdkinternal/LazyInstanceMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -65,9 +65,9 @@
 
     invoke-virtual {p1}, Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;->zzc()Ljava/util/concurrent/Executor;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v0, v1}, Lcom/google/mlkit/common/sdkinternal/ExecutorSelector;->getExecutorToUse(Ljava/util/concurrent/Executor;)Ljava/util/concurrent/Executor;
+    invoke-virtual {v0, v2}, Lcom/google/mlkit/common/sdkinternal/ExecutorSelector;->getExecutorToUse(Ljava/util/concurrent/Executor;)Ljava/util/concurrent/Executor;
 
     move-result-object v4
 
@@ -81,11 +81,9 @@
 
     iget-object v6, p0, Lcom/google/mlkit/vision/barcode/internal/zzg;->zzc:Lcom/google/mlkit/common/sdkinternal/MlKitContext;
 
-    move-object v1, v7
-
     move-object v2, p1
 
     invoke-direct/range {v1 .. v6}, Lcom/google/mlkit/vision/barcode/internal/zzh;-><init>(Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;Lcom/google/mlkit/vision/barcode/internal/zzl;Ljava/util/concurrent/Executor;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzwp;Lcom/google/mlkit/common/sdkinternal/MlKitContext;)V
 
-    return-object v7
+    return-object v1
 .end method

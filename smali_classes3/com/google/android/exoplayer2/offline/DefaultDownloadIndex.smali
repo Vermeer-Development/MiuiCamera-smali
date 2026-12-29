@@ -195,7 +195,7 @@
     const-string p1, "ExoPlayerDownloads"
 
     .line 6
-    invoke-static {p1, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -249,7 +249,7 @@
 
     if-eqz v1, :cond_0
 
-    return-object v0
+    goto :goto_2
 
     :cond_0
     const-string v1, ","
@@ -324,6 +324,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_2
     return-object v0
 .end method
 
@@ -643,7 +644,9 @@
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     new-instance p1, Lcom/google/android/exoplayer2/database/DatabaseIOException;
 
@@ -792,37 +795,35 @@
     :cond_1
     move v13, v2
 
-    new-instance v0, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v3, Lcom/google/android/exoplayer2/offline/Download;
 
-    const/4 v1, 0x7
+    const/4 v0, 0x7
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getLong(I)J
 
     move-result-wide v6
 
-    const/16 v1, 0x8
+    const/16 v0, 0x8
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getLong(I)J
 
     move-result-wide v8
 
-    const/16 v1, 0x9
+    const/16 v0, 0x9
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getLong(I)J
 
     move-result-wide v10
 
-    const/16 v1, 0xa
+    const/16 v0, 0xa
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v12
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v14}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJIILcom/google/android/exoplayer2/offline/DownloadProgress;)V
 
-    return-object v0
+    return-object v3
 .end method
 
 .method private static getDownloadForCurrentRowV2(Landroid/database/Cursor;)Lcom/google/android/exoplayer2/offline/Download;
@@ -949,37 +950,35 @@
     :cond_0
     move v13, v1
 
-    new-instance v0, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v3, Lcom/google/android/exoplayer2/offline/Download;
 
-    const/4 v1, 0x7
+    const/4 v0, 0x7
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getLong(I)J
 
     move-result-wide v6
 
-    const/16 v1, 0x8
+    const/16 v0, 0x8
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getLong(I)J
 
     move-result-wide v8
 
-    const/16 v1, 0x9
+    const/16 v0, 0x9
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getLong(I)J
 
     move-result-wide v10
 
-    const/16 v1, 0xa
+    const/16 v0, 0xa
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v12
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v14}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJIILcom/google/android/exoplayer2/offline/DownloadProgress;)V
 
-    return-object v0
+    return-object v3
 .end method
 
 .method private static varargs getStateQuery([I)Ljava/lang/String;
@@ -1161,8 +1160,6 @@
 
     const/4 v8, 0x0
 
-    move-object/from16 v3, p1
-
     invoke-virtual/range {v3 .. v10}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
     move-result-object v2
@@ -1210,9 +1207,7 @@
     :catchall_1
     move-exception v0
 
-    move-object v2, v0
-
-    invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_2
     :goto_2
@@ -1425,19 +1420,14 @@
 
     if-nez p1, :cond_0
 
+    const/4 p1, 0x0
+
     :try_start_2
     invoke-interface {p0}, Landroid/database/Cursor;->close()V
     :try_end_2
     .catch Landroid/database/sqlite/SQLiteException; {:try_start_2 .. :try_end_2} :catch_0
 
-    const/4 p0, 0x0
-
-    return-object p0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-object p1
 
     :cond_0
     :try_start_3
@@ -1480,7 +1470,9 @@
     :try_end_6
     .catch Landroid/database/sqlite/SQLiteException; {:try_start_6 .. :try_end_6} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/database/DatabaseIOException;
 
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/database/DatabaseIOException;-><init>(Landroid/database/SQLException;)V

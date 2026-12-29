@@ -4,20 +4,28 @@
 
 
 # instance fields
-.field public final a:Z
+.field public final a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-.field public final b:I
+.field public final b:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
 
 # direct methods
-.method public constructor <init>(ZI)V
-    .locals 0
+.method public constructor <init>(Lcom/xiaomi/fenshen/FenShenCam$Mode;Lcom/xiaomi/fenshen/FenShenCam$Message;)V
+    .locals 1
+
+    const-string v0, "mode"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "message"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean p1, p0, LH4/a;->a:Z
+    iput-object p1, p0, LH4/a;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    iput p2, p0, LH4/a;->b:I
+    iput-object p2, p0, LH4/a;->b:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
     return-void
 .end method
@@ -45,18 +53,18 @@
     :cond_1
     check-cast p1, LH4/a;
 
-    iget-boolean v1, p1, LH4/a;->a:Z
+    iget-object v1, p1, LH4/a;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    iget-boolean v3, p0, LH4/a;->a:Z
+    iget-object v3, p0, LH4/a;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     if-eq v3, v1, :cond_2
 
     return v2
 
     :cond_2
-    iget p0, p0, LH4/a;->b:I
+    iget-object p0, p0, LH4/a;->b:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    iget p1, p1, LH4/a;->b:I
+    iget-object p1, p1, LH4/a;->b:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
     if-eq p0, p1, :cond_3
 
@@ -69,17 +77,17 @@
 .method public final hashCode()I
     .locals 1
 
-    iget-boolean v0, p0, LH4/a;->a:Z
+    iget-object v0, p0, LH4/a;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     move-result v0
 
     mul-int/lit8 v0, v0, 0x1f
 
-    iget p0, p0, LH4/a;->b:I
+    iget-object p0, p0, LH4/a;->b:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
     move-result p0
 
@@ -93,21 +101,21 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "AiAudioNewClickTrackBean(isOpen="
+    const-string v1, "KeyCloneTrackBean(mode="
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v1, p0, LH4/a;->a:Z
+    iget-object v1, p0, LH4/a;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string v1, ", mode="
+    const-string v1, ", message="
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget p0, p0, LH4/a;->b:I
+    iget-object p0, p0, LH4/a;->b:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string p0, ")"
 

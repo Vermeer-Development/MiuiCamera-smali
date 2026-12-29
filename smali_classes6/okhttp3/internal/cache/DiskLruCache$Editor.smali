@@ -25,7 +25,7 @@
         "entry",
         "<init>",
         "(Lokhttp3/internal/cache/DiskLruCache;Lokhttp3/internal/cache/DiskLruCache$Entry;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "detach$okhttp",
         "()V",
         "detach",
@@ -83,7 +83,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -170,7 +170,7 @@
 
     iput-boolean v1, p0, Lokhttp3/internal/cache/DiskLruCache$Editor;->done:Z
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -242,7 +242,7 @@
     :goto_0
     iput-boolean v2, p0, Lokhttp3/internal/cache/DiskLruCache$Editor;->done:Z
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -297,7 +297,7 @@
 
     invoke-virtual {v0, p0, v1}, Lokhttp3/internal/cache/DiskLruCache;->completeEdit$okhttp(Lokhttp3/internal/cache/DiskLruCache$Editor;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lokhttp3/internal/cache/DiskLruCache$Editor;->entry:Lokhttp3/internal/cache/DiskLruCache$Entry;
@@ -307,7 +307,6 @@
     invoke-virtual {p0, v0}, Lokhttp3/internal/cache/DiskLruCache$Entry;->setZombie$okhttp(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -426,7 +425,7 @@
 
     invoke-direct {v2, v0, p0}, Lokhttp3/internal/cache/DiskLruCache$Editor$newSink$1$1;-><init>(Lokhttp3/internal/cache/DiskLruCache;Lokhttp3/internal/cache/DiskLruCache$Editor;)V
 
-    invoke-direct {v1, p1, v2}, Lokhttp3/internal/cache/FaultHidingSink;-><init>(Lokio/Sink;Lzf/l;)V
+    invoke-direct {v1, p1, v2}, Lokhttp3/internal/cache/FaultHidingSink;-><init>(Lokio/Sink;LCf/l;)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 

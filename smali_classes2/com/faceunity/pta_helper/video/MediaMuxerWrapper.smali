@@ -355,7 +355,7 @@
     :try_start_0
     sget-object v0, Lcom/faceunity/pta_helper/video/MediaMuxerWrapper;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "start:"
+    const-string v1, "start:"
 
     invoke-static {v0, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -441,7 +441,7 @@
 .method public declared-synchronized stop()V
     .locals 3
 
-    const-string/jumbo v0, "stop:mStatredCount="
+    const-string v0, "stop:mStatredCount="
 
     monitor-enter p0
 

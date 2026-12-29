@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements LQ1/d$d;
-.implements LS3/a;
+.implements LS1/d$d;
+.implements LU3/a;
 
 
 # annotations
@@ -156,24 +156,24 @@
 
     invoke-virtual {p0}, Lcom/android/camera/features/mode/polaroid/ui/ActivityInstantPhoto;->registerProtocol()V
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {v0}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result v0
 
@@ -232,7 +232,7 @@
 
     move-result-object v0
 
-    sget-object v1, LG7/c;->a:Ljava/lang/String;
+    sget-object v1, LI7/d;->a:Ljava/lang/String;
 
     invoke-virtual {p1, v0}, Lcom/android/camera/SensorStateManager;->c(Landroid/os/Looper;)V
 
@@ -250,14 +250,14 @@
 
     if-eqz p1, :cond_2
 
-    new-instance v0, LG1/a;
+    new-instance v0, LI1/a;
 
-    invoke-direct {v0, p0}, LG1/a;-><init>(Lcom/android/camera/features/mode/polaroid/ui/ActivityInstantPhoto;)V
+    invoke-direct {v0, p0}, LI1/a;-><init>(Lcom/android/camera/features/mode/polaroid/ui/ActivityInstantPhoto;)V
 
     monitor-enter p1
 
     :try_start_0
-    iget-object v1, p1, Lcom/android/camera/SensorStateManager;->e0:Ljava/util/HashSet;
+    iget-object v1, p1, Lcom/android/camera/SensorStateManager;->d0:Ljava/util/HashSet;
 
     invoke-virtual {v1, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
     :try_end_0
@@ -348,13 +348,13 @@
 
     const-string v2, " baseStateChange = "
 
-    invoke-static {p1, p2, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     const-string v1, " "
 
-    invoke-static {v0, p3, v1}, LA/H2;->e(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p3, v1}, LM4/w;->i(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -378,10 +378,10 @@
 
     invoke-virtual {p0}, Landroid/app/Activity;->finishAffinity()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-static {}, LF1/p;->a()Z
+    invoke-static {}, LH1/s;->a()Z
 
     move-result p0
 
@@ -397,22 +397,21 @@
 
     if-nez p3, :cond_1
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    const-class p2, LF1/w;
+    const-class p2, LH1/A;
 
-    invoke-virtual {p1, p2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, p2}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
-    check-cast p1, LF1/w;
+    check-cast p1, LH1/A;
 
-    iput-boolean p0, p1, LF1/w;->b:Z
+    iput-boolean p0, p1, LH1/A;->b:Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -491,25 +490,25 @@
 .method public final registerProtocol()V
     .locals 1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LQ1/e;->c()LQ1/e;
+    invoke-static {}, LS1/e;->c()LS1/e;
 
     move-result-object v0
 
-    iget-object v0, v0, LQ1/e;->a:LQ1/d;
+    iget-object v0, v0, LS1/e;->a:LS1/d;
 
-    invoke-virtual {v0, p0}, LQ1/d;->c(LQ1/d$d;)V
+    invoke-virtual {v0, p0}, LS1/d;->c(LS1/d$d;)V
 
     :cond_0
     return-void
@@ -518,25 +517,25 @@
 .method public final unRegisterProtocol()V
     .locals 1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LQ1/e;->c()LQ1/e;
+    invoke-static {}, LS1/e;->c()LS1/e;
 
     move-result-object v0
 
-    iget-object v0, v0, LQ1/e;->a:LQ1/d;
+    iget-object v0, v0, LS1/e;->a:LS1/d;
 
-    invoke-virtual {v0, p0}, LQ1/d;->d(LQ1/d$d;)V
+    invoke-virtual {v0, p0}, LS1/d;->d(LS1/d$d;)V
 
     :cond_0
     return-void

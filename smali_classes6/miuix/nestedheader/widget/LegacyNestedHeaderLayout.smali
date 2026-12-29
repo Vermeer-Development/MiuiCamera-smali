@@ -12,13 +12,15 @@
 
 
 # instance fields
+.field public h0:Landroid/view/View;
+
 .field public i0:Landroid/view/View;
 
 .field public j0:Landroid/view/View;
 
 .field public k0:Landroid/view/View;
 
-.field public l0:Landroid/view/View;
+.field public l0:I
 
 .field public m0:I
 
@@ -36,13 +38,11 @@
 
 .field public t0:I
 
-.field public u0:I
+.field public u0:Z
 
 .field public v0:Z
 
-.field public w0:Z
-
-.field public x0:Ljava/lang/String;
+.field public w0:Ljava/lang/String;
 
 
 # direct methods
@@ -51,7 +51,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/high16 v0, 0x3f800000    # 1.0f
@@ -88,6 +88,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -109,7 +110,7 @@
 
     instance-of p1, p0, Landroid/view/ViewGroup;
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     check-cast p0, Landroid/view/ViewGroup;
 
@@ -120,7 +121,7 @@
 
     move-result v1
 
-    if-ge p1, v1, :cond_2
+    if-ge p1, v1, :cond_1
 
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -133,9 +134,11 @@
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    return-object v0
 
     :cond_2
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     return-object v0
 
     :cond_3
@@ -216,7 +219,7 @@
 .method public final c(I)V
     .locals 13
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     const/16 v1, 0x8
 
@@ -266,9 +269,9 @@
 
     move-result v6
 
-    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
+    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
 
-    iget-object v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     if-eqz v8, :cond_0
 
@@ -278,9 +281,9 @@
 
     if-eq v8, v1, :cond_0
 
-    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
+    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->s0:I
 
-    iget v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
+    iget v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
 
     add-int/2addr v7, v8
 
@@ -289,47 +292,47 @@
     goto :goto_0
 
     :cond_0
-    iget v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
+    iget v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
 
-    iget v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
+    iget v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
 
     add-int/2addr v8, v9
 
-    iget v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->u0:I
+    iget v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
 
     add-int/2addr v8, v9
 
     add-int/2addr v6, v8
 
     :goto_0
-    iget-object v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:Landroid/view/View;
+    iget-object v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
 
     if-nez v9, :cond_1
 
-    iget-object v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v9, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     :cond_1
-    iget-object v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
-    iget v11, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
+    iget v11, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
 
     sub-int v11, v6, v11
 
-    iget v12, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
+    iget v12, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
 
     sub-int/2addr v11, v12
 
-    iget v12, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->u0:I
+    iget v12, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
 
     sub-int/2addr v11, v12
 
     invoke-static {v10, v9, v7, v11}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j(Landroid/view/View;Landroid/view/View;II)V
 
-    iget-object v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:Landroid/view/View;
+    iget-object v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
 
     if-nez v7, :cond_2
 
-    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
+    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
 
     :goto_1
     sub-int/2addr v6, v7
@@ -341,7 +344,7 @@
     goto :goto_2
 
     :cond_2
-    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->s0:I
+    iget v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->r0:I
 
     goto :goto_1
 
@@ -354,18 +357,18 @@
 
     move-result v7
 
-    iget-boolean v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->v0:Z
+    iget-boolean v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->u0:Z
 
     if-eqz v10, :cond_3
 
-    iget-object v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     invoke-virtual {v10, v7}, Landroid/view/View;->setAlpha(F)V
 
     goto :goto_4
 
     :cond_3
-    iget-object v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v10, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     instance-of v11, v10, Landroid/view/ViewGroup;
 
@@ -382,7 +385,7 @@
     move v10, v5
 
     :goto_3
-    iget-object v11, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v11, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     check-cast v11, Landroid/view/ViewGroup;
 
@@ -392,7 +395,7 @@
 
     if-ge v10, v11, :cond_4
 
-    iget-object v11, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v11, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     check-cast v11, Landroid/view/ViewGroup;
 
@@ -408,11 +411,11 @@
 
     :cond_4
     :goto_4
-    sget v7, Lui/b;->trigger_content_view:I
+    sget v7, Lyi/b;->trigger_content_view:I
 
     if-eqz v7, :cond_6
 
-    iget-object v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:Landroid/view/View;
+    iget-object v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
 
     if-eqz v7, :cond_5
 
@@ -444,7 +447,7 @@
     move v8, v5
 
     :goto_7
-    iget-object v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     if-eqz v6, :cond_e
 
@@ -454,28 +457,28 @@
 
     if-eq v6, v1, :cond_e
 
-    iget v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->q0:I
+    iget v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
 
-    iget v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
+    iget v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->m0:I
 
     add-int/2addr v1, v6
 
-    iget-object v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
+    iget-object v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
 
     if-nez v6, :cond_8
 
-    iget-object v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v6, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     :cond_8
-    iget-object v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v7, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     invoke-static {v7, v6, v1, v0}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j(Landroid/view/View;Landroid/view/View;II)V
 
-    iget-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
+    iget-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
 
     if-nez v1, :cond_9
 
-    iget v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->m0:I
+    iget v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:I
 
     :goto_8
     sub-int/2addr v0, v1
@@ -489,7 +492,7 @@
     goto :goto_9
 
     :cond_9
-    iget v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->r0:I
+    iget v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->q0:I
 
     goto :goto_8
 
@@ -504,18 +507,18 @@
 
     move-result v1
 
-    iget-boolean v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->w0:Z
+    iget-boolean v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->v0:Z
 
     if-eqz v2, :cond_a
 
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     invoke-virtual {v2, v1}, Landroid/view/View;->setAlpha(F)V
 
     goto :goto_b
 
     :cond_a
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     instance-of v4, v2, Landroid/view/ViewGroup;
 
@@ -532,7 +535,7 @@
     move v2, v5
 
     :goto_a
-    iget-object v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     check-cast v4, Landroid/view/ViewGroup;
 
@@ -542,7 +545,7 @@
 
     if-ge v2, v4, :cond_b
 
-    iget-object v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     check-cast v4, Landroid/view/ViewGroup;
 
@@ -558,11 +561,11 @@
 
     :cond_b
     :goto_b
-    sget v1, Lui/b;->header_content_view:I
+    sget v1, Lyi/b;->header_content_view:I
 
     if-eqz v1, :cond_d
 
-    iget-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
+    iget-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
 
     if-eqz v1, :cond_c
 
@@ -584,7 +587,7 @@
 
     invoke-static {v0, v1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->g(FLjava/util/ArrayList;)V
 
-    iget v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
+    iget v8, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->s0:I
 
     :cond_e
     iget-object v0, p0, Lmiuix/nestedheader/widget/NestedScrollingLayout;->g:Landroid/view/View;
@@ -660,7 +663,7 @@
 
     add-int/2addr v0, v1
 
-    iget p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
+    iget p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->s0:I
 
     add-int/2addr v0, p0
 
@@ -670,7 +673,7 @@
 .method public getHeaderView()Landroid/view/View;
     .locals 0
 
-    iget-object p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     return-object p0
 .end method
@@ -678,7 +681,7 @@
 .method public getHeaderViewVisible()Z
     .locals 1
 
-    iget-object p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     const/4 v0, 0x0
 
@@ -690,7 +693,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -707,7 +712,7 @@
 .method public getTriggerViewVisible()Z
     .locals 1
 
-    iget-object p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object p0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     const/4 v0, 0x0
 
@@ -719,7 +724,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -736,7 +743,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->x0:Ljava/lang/String;
+    iput-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->w0:Ljava/lang/String;
 
     const/4 v1, 0x0
 
@@ -770,9 +777,9 @@
 
     invoke-direct {v3}, Lmiuix/animation/base/AnimConfig;-><init>()V
 
-    new-instance v4, Lvi/a;
+    new-instance v4, Lzi/a;
 
-    invoke-direct {v4, p0, v0}, Lvi/a;-><init>(Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;Ljava/lang/String;)V
+    invoke-direct {v4, p0, v0}, Lzi/a;-><init>(Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;Ljava/lang/String;)V
 
     const/4 p0, 0x1
 
@@ -806,7 +813,7 @@
 .method public final m(ZZZ)V
     .locals 12
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     const/4 v1, 0x1
 
@@ -822,7 +829,7 @@
 
     if-eq v0, v2, :cond_1
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -832,29 +839,29 @@
 
     iget v4, v0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    iput v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->m0:I
+    iput v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:I
 
     iget v0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    iput v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
+    iput v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->m0:I
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v0
 
-    iget v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
+    iget v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->m0:I
 
     add-int/2addr v4, v0
 
-    iget v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->m0:I
+    iget v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:I
 
     add-int/2addr v4, v0
 
-    iput v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
+    iput v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->s0:I
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
 
     if-eqz v0, :cond_0
 
@@ -866,10 +873,10 @@
 
     iget v0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    iput v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->r0:I
+    iput v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->q0:I
 
     :cond_0
-    iget v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
+    iget v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->s0:I
 
     int-to-float v0, v0
 
@@ -889,7 +896,7 @@
     move v7, v0
 
     :goto_0
-    iget-object v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     if-eqz v4, :cond_4
 
@@ -899,7 +906,7 @@
 
     if-eq v4, v2, :cond_4
 
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -909,21 +916,21 @@
 
     iget v4, v2, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    iput v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
+    iput v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
 
     iget v2, v2, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    iput v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
+    iput v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
 
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v2
 
-    iput v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->u0:I
+    iput v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
 
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
 
     if-eqz v2, :cond_2
 
@@ -935,22 +942,30 @@
 
     iget v2, v2, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    iput v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->s0:I
+    iput v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->r0:I
 
     :cond_2
-    iget v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->u0:I
+    iget v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->t0:I
 
-    iget v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
+    iget v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
 
     add-int/2addr v2, v4
 
-    iget v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->o0:I
+    iget v4, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->n0:I
 
     add-int/2addr v2, v4
 
     if-nez v7, :cond_3
 
     neg-int v0, v2
+
+    move-object v4, p0
+
+    move v9, p1
+
+    move v10, p2
+
+    move v11, p3
 
     move v5, v0
 
@@ -961,6 +976,14 @@
     goto :goto_1
 
     :cond_3
+    move-object v4, p0
+
+    move v9, p1
+
+    move v10, p2
+
+    move v11, p3
+
     move v5, v0
 
     move v8, v1
@@ -970,13 +993,6 @@
     goto :goto_1
 
     :cond_4
-    move v5, v0
-
-    move v6, v3
-
-    move v8, v6
-
-    :goto_1
     move-object v4, p0
 
     move v9, p1
@@ -985,6 +1001,13 @@
 
     move v11, p3
 
+    move v5, v0
+
+    move v6, v3
+
+    move v8, v6
+
+    :goto_1
     invoke-virtual/range {v4 .. v11}, Lmiuix/nestedheader/widget/NestedScrollingLayout;->f(IIZZZZZ)V
 
     return-void
@@ -1004,15 +1027,15 @@
 
     move-result-object v1
 
-    iput-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iput-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v1
 
-    iput-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iput-object v1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     if-nez v2, :cond_1
 
@@ -1039,20 +1062,20 @@
 
     move-result-object v2
 
-    iput-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
+    iput-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
 
     if-nez v2, :cond_2
 
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     invoke-virtual {v2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v2
 
-    iput-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
+    iput-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
 
     :cond_2
-    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v2, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     if-eqz v2, :cond_3
 
@@ -1060,17 +1083,17 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:Landroid/view/View;
+    iput-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
 
     if-nez v0, :cond_3
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v0
 
-    iput-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->l0:Landroid/view/View;
+    iput-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k0:Landroid/view/View;
 
     :cond_3
     return-void
@@ -1081,7 +1104,7 @@
 
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onSizeChanged(IIII)V
 
-    iget-object p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     if-eqz p1, :cond_0
 
@@ -1089,7 +1112,7 @@
 
     move-result p1
 
-    iput p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->q0:I
+    iput p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->p0:I
 
     :cond_0
     return-void
@@ -1098,7 +1121,7 @@
 .method public setAcceptTriggerRootViewAlpha(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->v0:Z
+    iput-boolean p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->u0:Z
 
     return-void
 .end method
@@ -1124,7 +1147,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lmiuix/nestedheader/widget/NestedScrollingLayout;->getScrollingFrom()I
@@ -1133,7 +1156,6 @@
 
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1158,7 +1180,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lmiuix/nestedheader/widget/NestedScrollingLayout;->getScrollingTo()I
@@ -1167,7 +1189,6 @@
 
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1204,7 +1225,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->getHeaderViewVisible()Z
@@ -1220,7 +1241,6 @@
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1245,13 +1265,12 @@
 
     invoke-virtual {p0, v0}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, v0}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1321,7 +1340,7 @@
 
     invoke-virtual {p0, v0}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     if-eq v0, v1, :cond_3
@@ -1329,7 +1348,6 @@
     invoke-virtual {p0, v0}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k(I)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -1360,7 +1378,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lmiuix/nestedheader/widget/NestedScrollingLayout;->getScrollingTo()I
@@ -1370,14 +1388,13 @@
     invoke-virtual {p0, p1}, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->k(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
 .method public setHeaderRootViewAcceptAlpha(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->w0:Z
+    iput-boolean p1, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->v0:Z
 
     return-void
 .end method
@@ -1385,7 +1402,7 @@
 .method public setHeaderViewVisible(Z)V
     .locals 3
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->h0:Landroid/view/View;
 
     if-eqz v0, :cond_1
 
@@ -1418,7 +1435,7 @@
 .method public setTriggerViewVisible(Z)V
     .locals 3
 
-    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->j0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/nestedheader/widget/LegacyNestedHeaderLayout;->i0:Landroid/view/View;
 
     if-eqz v0, :cond_1
 

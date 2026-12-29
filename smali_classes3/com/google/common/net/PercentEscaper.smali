@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -225,8 +222,6 @@
 
 .method public escape(I)[C
     .locals 13
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 6
     iget-object v0, p0, Lcom/google/common/net/PercentEscaper;->safeOctets:[Z
@@ -540,12 +535,10 @@
     :cond_5
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const/16 v0, 0x2b
-
-    const-string v1, "Invalid unicode character value "
+    const-string v0, "Invalid unicode character value "
 
     .line 44
-    invoke-static {v0, p1, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

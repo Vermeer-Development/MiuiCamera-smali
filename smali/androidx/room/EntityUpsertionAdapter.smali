@@ -35,7 +35,7 @@
         "(Landroidx/room/EntityInsertionAdapter;Landroidx/room/EntityDeletionOrUpdateAdapter;)V",
         "Landroid/database/sqlite/SQLiteConstraintException;",
         "ex",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkUniquenessException",
         "(Landroid/database/sqlite/SQLiteConstraintException;)V",
         "entity",
@@ -138,7 +138,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p0, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, v0, v1}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -148,7 +148,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p0, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, v0, v1}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -156,7 +156,7 @@
 
     const-string v0, "1555"
 
-    invoke-static {p0, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, v0, v1}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -250,7 +250,7 @@
     :try_end_0
     .catch Landroid/database/sqlite/SQLiteConstraintException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -263,7 +263,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/room/EntityDeletionOrUpdateAdapter;->handle(Ljava/lang/Object;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -336,7 +335,7 @@
     :try_end_0
     .catch Landroid/database/sqlite/SQLiteConstraintException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-wide p0
 
     :catch_0
     move-exception v0
@@ -349,7 +348,6 @@
 
     const-wide/16 p0, -0x1
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -653,7 +651,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
-    invoke-static {}, LAe/b;->i()Lmf/b;
+    invoke-static {}, LA/b;->k()Lpf/b;
 
     move-result-object v0
 
@@ -688,7 +686,7 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v2}, Lpf/b;->add(Ljava/lang/Object;)Z
     :try_end_0
     .catch Landroid/database/sqlite/SQLiteConstraintException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -712,13 +710,13 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     .line 15
     :cond_0
-    invoke-static {v0}, LAe/b;->c(Lmf/b;)Lmf/b;
+    invoke-static {v0}, LA/b;->h(Ljava/util/List;)Lpf/b;
 
     move-result-object p0
 
@@ -741,7 +739,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-static {}, LAe/b;->i()Lmf/b;
+    invoke-static {}, LA/b;->k()Lpf/b;
 
     move-result-object v0
 
@@ -767,7 +765,7 @@
 
     move-result-object v4
 
-    invoke-virtual {v0, v4}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v4}, Lpf/b;->add(Ljava/lang/Object;)Z
     :try_end_0
     .catch Landroid/database/sqlite/SQLiteConstraintException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -791,7 +789,7 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v3}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     :goto_1
     add-int/lit8 v2, v2, 0x1
@@ -800,7 +798,7 @@
 
     .line 7
     :cond_0
-    invoke-static {v0}, LAe/b;->c(Lmf/b;)Lmf/b;
+    invoke-static {v0}, LA/b;->h(Ljava/util/List;)Lpf/b;
 
     move-result-object p0
 

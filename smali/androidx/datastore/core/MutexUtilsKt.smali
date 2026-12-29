@@ -10,14 +10,14 @@
     }
     d2 = {
         "R",
-        "Lbh/a;",
+        "Lfh/a;",
         "",
         "owner",
         "Lkotlin/Function1;",
         "",
         "block",
         "withTryLock",
-        "(Lbh/a;Ljava/lang/Object;Lzf/l;)Ljava/lang/Object;",
+        "(Lfh/a;Ljava/lang/Object;LCf/l;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x2
@@ -31,16 +31,16 @@
 
 
 # direct methods
-.method public static final withTryLock(Lbh/a;Ljava/lang/Object;Lzf/l;)Ljava/lang/Object;
+.method public static final withTryLock(Lfh/a;Ljava/lang/Object;LCf/l;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
             "Ljava/lang/Object;",
             ">(",
-            "Lbh/a;",
+            "Lfh/a;",
             "Ljava/lang/Object;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Boolean;",
             "+TR;>;)TR;"
@@ -55,7 +55,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, p1}, Lbh/a;->a(Ljava/lang/Object;)Z
+    invoke-interface {p0, p1}, Lfh/a;->a(Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -64,7 +64,7 @@
 
     move-result-object v1
 
-    invoke-interface {p2, v1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0
@@ -72,7 +72,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {p0, p1}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_0
     return-object p2
@@ -82,13 +82,13 @@
 
     if-eqz v0, :cond_1
 
-    invoke-interface {p0, p1}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_1
     throw p2
 .end method
 
-.method public static synthetic withTryLock$default(Lbh/a;Ljava/lang/Object;Lzf/l;ILjava/lang/Object;)Ljava/lang/Object;
+.method public static synthetic withTryLock$default(Lfh/a;Ljava/lang/Object;LCf/l;ILjava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     and-int/lit8 p3, p3, 0x1
@@ -106,7 +106,7 @@
 
     invoke-static {p2, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, p1}, Lbh/a;->a(Ljava/lang/Object;)Z
+    invoke-interface {p0, p1}, Lfh/a;->a(Ljava/lang/Object;)Z
 
     move-result p3
 
@@ -115,7 +115,7 @@
 
     move-result-object p4
 
-    invoke-interface {p2, p4}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p4}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0
@@ -123,7 +123,7 @@
 
     if-eqz p3, :cond_1
 
-    invoke-interface {p0, p1}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_1
     return-object p2
@@ -133,7 +133,7 @@
 
     if-eqz p3, :cond_2
 
-    invoke-interface {p0, p1}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_2
     throw p2

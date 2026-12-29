@@ -23,7 +23,7 @@
     d2 = {
         "androidx/lifecycle/ProcessLifecycleOwner$initializationListener$1",
         "Landroidx/lifecycle/ReportFragment$ActivityInitializationListener;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCreate",
         "()V",
         "onStart",

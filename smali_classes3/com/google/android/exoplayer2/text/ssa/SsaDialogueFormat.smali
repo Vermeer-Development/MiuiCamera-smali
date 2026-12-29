@@ -200,21 +200,20 @@
 
     if-eq v8, v1, :cond_5
 
-    new-instance v0, Lcom/google/android/exoplayer2/text/ssa/SsaDialogueFormat;
+    new-instance v4, Lcom/google/android/exoplayer2/text/ssa/SsaDialogueFormat;
 
     array-length v9, p0
 
-    move-object v4, v0
-
     invoke-direct/range {v4 .. v9}, Lcom/google/android/exoplayer2/text/ssa/SsaDialogueFormat;-><init>(IIIII)V
 
-    goto :goto_4
+    return-object v4
 
     :cond_5
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_4
-    return-object v0
+    return-object p0
+
+    nop
 
     :sswitch_data_0
     .sparse-switch

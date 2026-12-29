@@ -63,12 +63,11 @@
 
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->invalidateOutline()V
 
-    :goto_0
     return-void
 .end method
 

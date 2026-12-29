@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements Li2/l;
+.implements Lk2/p;
 .implements Landroid/view/View$OnClickListener;
-.implements LX3/d;
+.implements LZ3/d;
 
 
 # static fields
@@ -104,15 +104,15 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
+.method public static synthetic Ef(Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->lambda$onResetClick$0(Ljava/lang/String;Lcom/android/camera/data/data/c;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->lambda$resetPictureStyle$0(Ljava/lang/String;Lcom/android/camera/data/data/c;)V
 
     return-void
 .end method
 
-.method private synthetic lambda$onResetClick$0(Ljava/lang/String;Lcom/android/camera/data/data/c;)V
+.method private synthetic lambda$resetPictureStyle$0(Ljava/lang/String;Lcom/android/camera/data/data/c;)V
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -124,10 +124,10 @@
 
 
 # virtual methods
-.method public configFragmentData(LT/b;)V
+.method public configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -135,47 +135,47 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
 
-.method public constructConfigItem()LT/a;
+.method public constructConfigItem()LV/a;
     .locals 2
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LT/a$a;
+    new-instance p0, LV/a$a;
 
-    invoke-direct {p0}, LT/a$a;-><init>()V
+    invoke-direct {p0}, LV/a$a;-><init>()V
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, LT/a$a;->a:Z
+    iput-boolean v0, p0, LV/a$a;->a:Z
 
     const/4 v1, 0x0
 
-    iput-boolean v1, p0, LT/a$a;->b:Z
+    iput-boolean v1, p0, LV/a$a;->b:Z
 
-    iput-boolean v0, p0, LT/a$a;->c:Z
+    iput-boolean v0, p0, LV/a$a;->c:Z
 
     const/16 v0, 0xa
 
-    iput v0, p0, LT/a$a;->d:I
+    iput v0, p0, LV/a$a;->d:I
 
-    invoke-virtual {p0}, LT/a$a;->a()LT/a;
+    invoke-virtual {p0}, LV/a$a;->a()LV/a;
 
     move-result-object p0
 
@@ -206,13 +206,13 @@
 
     invoke-direct {p0}, Ljava/util/HashMap;-><init>()V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/N0;
+    const-class v1, Ld0/L0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -222,13 +222,13 @@
 
     invoke-virtual {p0, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/y0;
+    const-class v1, Ld0/x0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -238,13 +238,13 @@
 
     invoke-virtual {p0, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/O0;
+    const-class v1, Ld0/M0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -260,13 +260,13 @@
 .method public getComponentRunningPictureStyle()Lcom/android/camera/data/data/c;
     .locals 1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v0, Lf0/X;
+    const-class v0, Lh0/b0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -347,7 +347,7 @@
 
     move-result p0
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v0
 
@@ -424,7 +424,7 @@
 .method public initRecyclerView()V
     .locals 2
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -448,9 +448,9 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mSeekbarDecoration:Lcom/android/camera/ui/N;
 
-    sget-object v1, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
+    sget-object v1, Lcom/android/camera/ui/b$b;->a:Lcom/android/camera/ui/b$b;
 
-    invoke-interface {v0, v1}, Lcom/android/camera/ui/N;->h(Lcom/android/camera/ui/c$b;)V
+    invoke-interface {v0, v1}, Lcom/android/camera/ui/N;->h(Lcom/android/camera/ui/b$b;)V
 
     goto :goto_0
 
@@ -473,9 +473,9 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mSeekbarDecoration:Lcom/android/camera/ui/N;
 
-    sget-object v1, Lcom/android/camera/ui/c$b;->b:Lcom/android/camera/ui/c$b;
+    sget-object v1, Lcom/android/camera/ui/b$b;->b:Lcom/android/camera/ui/b$b;
 
-    invoke-interface {v0, v1}, Lcom/android/camera/ui/N;->h(Lcom/android/camera/ui/c$b;)V
+    invoke-interface {v0, v1}, Lcom/android/camera/ui/N;->h(Lcom/android/camera/ui/b$b;)V
 
     :goto_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
@@ -530,7 +530,7 @@
 
     const p0, 0x3f7ae148    # 0.98f
 
-    invoke-static {p0, p1}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {p0, p1}, LO/h;->j(F[Landroid/view/View;)V
 
     return-void
 .end method
@@ -578,25 +578,25 @@
 
     invoke-interface/range {v1 .. v7}, Lcom/android/camera2/compat/theme/common/MiThemeOperationManualInterface;->getPictureStyleTextAdapter(Landroid/content/Context;ILjava/util/List;Ljava/util/Map;Landroid/view/View$OnClickListener;Z)Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;
 
+    move-result-object p0
+
+    iput-object p0, v6, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mStyleAdapter:Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;
+
+    new-instance p0, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
+
+    invoke-virtual {v6}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mStyleAdapter:Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;
+    const-string v1, "picture_style_list"
 
-    new-instance v0, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
+    invoke-direct {p0, v0, v1}, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    iput-object p0, v6, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mLayoutManager:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
-    move-result-object v1
+    const/4 v0, 0x0
 
-    const-string v2, "picture_style_list"
-
-    invoke-direct {v0, v1, v2}, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;-><init>(Landroid/content/Context;Ljava/lang/String;)V
-
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mLayoutManager:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
-
-    const/4 p0, 0x0
-
-    invoke-virtual {v0, p0}, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;->setScrollEnabled(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;->setScrollEnabled(Z)V
 
     return-void
 .end method
@@ -716,7 +716,7 @@
 
     move-result-object v2
 
-    invoke-interface {v1, v2, v0, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+    invoke-interface {v1, v2, v0, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
 
     move-result-object v0
 
@@ -834,36 +834,36 @@
     move v3, v6
 
     :goto_1
-    new-instance v7, Ls5/d;
+    new-instance v7, Lu5/d;
 
     invoke-direct {v7}, Ljava/lang/Object;-><init>()V
 
     const/4 v8, 0x0
 
-    iput-object v8, v7, Ls5/d;->a:Ljava/lang/String;
+    iput-object v8, v7, Lu5/d;->a:Ljava/lang/String;
 
-    iput v6, v7, Ls5/d;->b:I
+    iput v6, v7, Lu5/d;->b:I
 
-    iput-object v8, v7, Ls5/d;->c:Ljava/lang/String;
+    iput-object v8, v7, Lu5/d;->c:Ljava/lang/String;
 
-    iput v3, v7, Ls5/d;->d:I
+    iput v3, v7, Lu5/d;->d:I
 
-    iput-object v8, v7, Ls5/d;->f:Lcom/android/camera/ui/c$a$b;
+    iput-object v8, v7, Lu5/d;->f:Lcom/android/camera/ui/b$a$b;
 
-    iput v6, v7, Ls5/d;->e:I
+    iput v6, v7, Lu5/d;->e:I
 
     const/4 v8, 0x2
 
     if-ne v3, v8, :cond_2
 
-    iput v8, v7, Ls5/d;->e:I
+    iput v8, v7, Lu5/d;->e:I
 
     goto :goto_2
 
     :cond_2
     if-ne v3, v4, :cond_3
 
-    iput v5, v7, Ls5/d;->e:I
+    iput v5, v7, Lu5/d;->e:I
 
     :cond_3
     :goto_2
@@ -879,7 +879,7 @@
 
     move-result-object v3
 
-    invoke-interface {v2, v7, v1, v3}, Lcom/android/camera/ui/M;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-interface {v2, v7, v1, v3}, Lcom/android/camera/ui/M;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mSeekbarDecoration:Lcom/android/camera/ui/N;
 
@@ -925,13 +925,13 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->notifyLayoutChange()V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
@@ -956,7 +956,7 @@
 .method public onClick(Landroid/view/View;)V
     .locals 1
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
@@ -1056,7 +1056,7 @@
 
     const-string v3, ", value = "
 
-    invoke-static {v0, v2, v3}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v2, v3}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1146,7 +1146,7 @@
     :goto_1
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mCurrentValue:Ljava/lang/String;
 
-    invoke-static {}, LV3/v0;->a()LV3/v0;
+    invoke-static {}, LX3/v0;->a()LX3/v0;
 
     move-result-object v1
 
@@ -1163,7 +1163,7 @@
 
     const-string v5, ",action="
 
-    invoke-static {v3, v0, v4, p1, v5}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v0, v4, p1, v5}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -1187,7 +1187,7 @@
 
     invoke-virtual {p1, p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
-    invoke-interface {v1}, LV3/v0;->nd()V
+    invoke-interface {v1}, LX3/v0;->pd()V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->updateResetView()V
 
@@ -1207,58 +1207,9 @@
 .end method
 
 .method public onResetClick()V
-    .locals 3
+    .locals 0
 
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v1, "onResetClick"
-
-    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    const-string v0, "none"
-
-    const/16 v1, 0xa7
-
-    const-string v2, "reset_picturestyle_click"
-
-    invoke-static {v1, v2, v0}, LG4/a;->e(ILjava/lang/String;Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    const v2, 0x7f140f8d
-
-    invoke-static {v0, v2, v1}, LA/g4;->c(Landroid/content/Context;IZ)V
-
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mMap:Ljava/util/HashMap;
-
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/cv/a;
-
-    invoke-direct {v1, p0}, Lcom/android/camera2/compat/theme/custom/cv/a;-><init>(Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;)V
-
-    invoke-virtual {v0, v1}, Ljava/util/HashMap;->forEach(Ljava/util/function/BiConsumer;)V
-
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->updateSlide()V
-
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->updateResetView()V
-
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mStyleAdapter:Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;
-
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    invoke-static {}, LV3/v0;->a()LV3/v0;
-
-    move-result-object p0
-
-    if-nez p0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-interface {p0}, LV3/v0;->nd()V
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->resetPictureStyle()V
 
     return-void
 .end method
@@ -1345,7 +1296,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mCurrentZoomIndex:I
 
-    invoke-static {}, LA/u3;->a()LA/u3;
+    invoke-static {}, LC/T2;->a()LC/T2;
 
     move-result-object p0
 
@@ -1353,13 +1304,13 @@
 
     const/high16 p2, 0x3f000000    # 0.5f
 
-    invoke-virtual {p0, p2, p1}, LA/u3;->i(FI)V
+    invoke-virtual {p0, p2, p1}, LC/T2;->i(FI)V
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->b()V
+    invoke-virtual {p0}, Lqc/c;->b()V
 
     :cond_0
     return-void
@@ -1384,7 +1335,7 @@
 
     if-ne p1, p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/16 p1, 0x100
@@ -1393,6 +1344,7 @@
 
     if-ne p2, p1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -1429,28 +1381,29 @@
 .method public reCheckManualParameterReset()V
     .locals 1
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    invoke-interface {p0}, LV3/B;->A3()V
+    invoke-interface {p0}, LX3/B;->A3()V
 
     const/4 v0, 0x1
 
-    invoke-interface {p0, v0}, LV3/B;->vi(Z)V
+    invoke-interface {p0, v0}, LX3/B;->wi(Z)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1485,30 +1438,87 @@
     return-object p0
 .end method
 
-.method public register(LS3/f;)V
+.method public register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LX3/d;
+    const-class v0, LZ3/d;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public unRegister(LS3/f;)V
+.method public resetPictureStyle()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v1, "onResetClick"
+
+    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "none"
+
+    const/16 v1, 0xa7
+
+    const-string v2, "reset_picturestyle_click"
+
+    invoke-static {v1, v0, v2}, LI4/a;->e(ILjava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    const v2, 0x7f141100
+
+    invoke-static {v0, v2, v1}, LC/E3;->c(Landroid/content/Context;IZ)V
+
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mMap:Ljava/util/HashMap;
+
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/cv/a;
+
+    invoke-direct {v1, p0}, Lcom/android/camera2/compat/theme/custom/cv/a;-><init>(Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;)V
+
+    invoke-virtual {v0, v1}, Ljava/util/HashMap;->forEach(Ljava/util/function/BiConsumer;)V
+
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->updateSlide()V
+
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->updateResetView()V
+
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mStyleAdapter:Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    invoke-static {}, LX3/v0;->a()LX3/v0;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {p0}, LX3/v0;->pd()V
+
+    return-void
+.end method
+
+.method public unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LX3/d;
+    const-class v0, LZ3/d;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1542,7 +1552,7 @@
 
     iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result v0
 
@@ -1744,7 +1754,7 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -1760,7 +1770,7 @@
 
     iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v1
 
@@ -1964,9 +1974,9 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->mComponentRunningPictureStyle:Lcom/android/camera/data/data/c;
 
-    check-cast v0, Lf0/X;
+    check-cast v0, Lh0/b0;
 
-    invoke-virtual {v0}, Lf0/X;->i()Z
+    invoke-virtual {v0}, Lh0/b0;->i()Z
 
     move-result v0
 
@@ -2020,7 +2030,7 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
@@ -2031,7 +2041,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result p3
 
@@ -2068,11 +2078,11 @@
 
     check-cast p2, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v1
 
@@ -2092,7 +2102,7 @@
 
     iput v0, p2, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -2213,7 +2223,7 @@
 
     invoke-virtual {v1, p2}, Landroid/view/View;->setVisibility(I)V
 
-    sget-boolean v1, Ls0/e;->n:Z
+    sget-boolean v1, Lu0/d;->n:Z
 
     const v2, 0x7f070fea
 
@@ -2221,7 +2231,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -2231,7 +2241,7 @@
 
     iput v1, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -2258,7 +2268,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -2282,7 +2292,7 @@
 
     iput v1, p1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -2307,7 +2317,7 @@
 
     const/4 v1, 0x4
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -2381,11 +2391,11 @@
 
     iput v3, p1, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    sget-boolean v4, Ls0/e;->n:Z
+    sget-boolean v4, Lu0/d;->n:Z
 
     if-eqz v4, :cond_1
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -2395,7 +2405,7 @@
     goto :goto_2
 
     :cond_1
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 

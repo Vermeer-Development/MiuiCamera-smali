@@ -117,11 +117,11 @@
 
     const/4 v0, 0x1
 
-    if-eq p0, p1, :cond_2
+    if-eq p0, p1, :cond_1
 
     const/4 v1, 0x0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
 
     invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -129,16 +129,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     return v1
 
     :cond_1
-    move v0, v1
-
-    :cond_2
-    :goto_0
     return v0
 .end method
 
@@ -158,14 +154,14 @@
     :cond_0
     instance-of v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
     move v2, v1
 
     :goto_0
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_1
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;->zze(I)I
 
@@ -184,10 +180,13 @@
     goto :goto_0
 
     :cond_1
+    return v2
+
+    :cond_2
     move v2, v1
 
     :goto_1
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_3
 
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -211,7 +210,7 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_3
     return v2
 .end method
 
@@ -309,14 +308,14 @@
     :cond_0
     instance-of v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
     move v2, v1
 
     :goto_0
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_1
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;->zze(I)I
 
@@ -335,10 +334,13 @@
     goto :goto_0
 
     :cond_1
+    return v2
+
+    :cond_2
     move v2, v1
 
     :goto_1
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_3
 
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -362,7 +364,7 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_3
     return v2
 .end method
 
@@ -382,14 +384,14 @@
     :cond_0
     instance-of v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;
 
     move v2, v1
 
     :goto_0
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_1
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;->zze(I)J
 
@@ -406,10 +408,13 @@
     goto :goto_0
 
     :cond_1
+    return v2
+
+    :cond_2
     move v2, v1
 
     :goto_1
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_3
 
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -431,7 +436,7 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_3
     return v2
 .end method
 
@@ -454,7 +459,7 @@
 
     move-result p1
 
-    invoke-static {p1, p1, p0}, LA/S;->b(III)I
+    invoke-static {p1, p1, p0}, LA2/l;->e(III)I
 
     move-result p0
 
@@ -492,14 +497,14 @@
     :cond_0
     instance-of v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
     move v2, v1
 
     :goto_0
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_1
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;->zze(I)I
 
@@ -522,10 +527,13 @@
     goto :goto_0
 
     :cond_1
+    return v2
+
+    :cond_2
     move v2, v1
 
     :goto_1
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_3
 
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -553,7 +561,7 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_3
     return v2
 .end method
 
@@ -575,14 +583,14 @@
 
     const/16 v3, 0x3f
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;
 
     move v2, v1
 
     :goto_0
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_1
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;->zze(I)J
 
@@ -605,10 +613,13 @@
     goto :goto_0
 
     :cond_1
+    return v2
+
+    :cond_2
     move v2, v1
 
     :goto_1
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_3
 
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -636,7 +647,7 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_3
     return v2
 .end method
 
@@ -656,14 +667,14 @@
     :cond_0
     instance-of v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;
 
     move v2, v1
 
     :goto_0
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_1
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzei;->zze(I)I
 
@@ -680,10 +691,13 @@
     goto :goto_0
 
     :cond_1
+    return v2
+
+    :cond_2
     move v2, v1
 
     :goto_1
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_3
 
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -705,7 +719,7 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_3
     return v2
 .end method
 
@@ -725,14 +739,14 @@
     :cond_0
     instance-of v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;
 
     move v2, v1
 
     :goto_0
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_1
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfb;->zze(I)J
 
@@ -749,10 +763,13 @@
     goto :goto_0
 
     :cond_1
+    return v2
+
+    :cond_2
     move v2, v1
 
     :goto_1
-    if-ge v1, v0, :cond_2
+    if-ge v1, v0, :cond_3
 
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -774,7 +791,7 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_3
     return v2
 .end method
 

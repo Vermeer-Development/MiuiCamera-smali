@@ -99,13 +99,13 @@
 
     const/4 p2, 0x0
 
-    :cond_0
-    const/4 p3, 0x0
-
     .line 2
-    const-string p4, "context"
+    :cond_0
+    const-string p3, "context"
 
-    invoke-static {p1, p4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p3, 0x0
 
     .line 3
     invoke-direct {p0, p1, p2, p3}, Landroidx/constraintlayout/widget/ConstraintLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
@@ -256,11 +256,11 @@
 .method public final setConfirmCallback(Ljava/lang/Runnable;)V
     .locals 2
 
-    new-instance v0, LH1/f;
+    new-instance v0, LM2/a;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x4
 
-    invoke-direct {v0, p1, v1}, LH1/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LM2/a;-><init>(Ljava/lang/Object;I)V
 
     iget-object p0, p0, Lcom/android/camera/ui/ConfirmBar;->a:Landroid/widget/ImageButton;
 

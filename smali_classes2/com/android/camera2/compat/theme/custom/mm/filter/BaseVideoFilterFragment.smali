@@ -12,9 +12,9 @@
 # instance fields
 .field private mChangingFilter:Z
 
-.field protected mDataItemConfig:Lb0/a1;
+.field protected mDataItemConfig:Ld0/X0;
 
-.field protected mDataItemRunning:Lf0/q0;
+.field protected mDataItemRunning:Lh0/w0;
 
 .field private mPendingFilterId:Ljava/lang/Integer;
 
@@ -28,15 +28,15 @@
     return-void
 .end method
 
-.method public static synthetic Ki(LV3/h1;)V
+.method public static synthetic Li(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->lambda$onFilterItemChange$0(LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->lambda$onFilterItemChange$0(LX3/h1;)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onFilterItemChange$0(LV3/h1;)V
+.method private static synthetic lambda$onFilterItemChange$0(LX3/h1;)V
     .locals 1
 
     const/16 v0, 0xd0
@@ -45,7 +45,7 @@
 
     move-result-object v0
 
-    invoke-interface {p0, v0}, LV3/h1;->updateConfigItem([I)V
+    invoke-interface {p0, v0}, LX3/h1;->updateConfigItem([I)V
 
     return-void
 .end method
@@ -57,7 +57,7 @@
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     if-eqz v1, :cond_0
 
@@ -94,7 +94,7 @@
 
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mPendingFilterId:Ljava/lang/Integer;
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object v1
 
@@ -107,7 +107,7 @@
     const/4 v2, 0x0
 
     :try_start_0
-    invoke-interface {v1, v0}, LV3/B;->J4(I)V
+    invoke-interface {v1, v0}, LX3/B;->K4(I)V
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
@@ -160,7 +160,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LA8/b;->g(II)I
+    invoke-static {p0, v0}, LBf/a;->h(II)I
 
     move-result p0
 
@@ -194,7 +194,7 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mRecyclerView:Lcom/android/camera2/compat/theme/custom/cv/FilterSelectViewCV;
 
-    const v0, 0x7f1402d8
+    const v0, 0x7f1402de
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -221,13 +221,13 @@
 .method public isSupportCloudFilter()Z
     .locals 0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->t8()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->v8()Z
 
     move-result p0
 
@@ -293,15 +293,15 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->onFilterItemChange(IZ)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/top/w;
+    new-instance p1, LXe/b;
 
-    const/16 p2, 0xb
+    const/16 p2, 0x13
 
-    invoke-direct {p1, p2}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    invoke-direct {p1, p2}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -338,22 +338,22 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/b0;
+    const-class v0, Lh0/g0;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/b0;
+    check-cast p1, Lh0/g0;
 
-    iget-boolean p1, p1, Lf0/b0;->d0:Z
+    iget-boolean p1, p1, Lh0/g0;->d0:Z
 
     if-nez p1, :cond_1
 
@@ -370,7 +370,7 @@
 
     if-eqz p1, :cond_5
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p1
 
@@ -396,13 +396,13 @@
     iput-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mChangingFilter:Z
 
     :try_start_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v2, v1, Le0/o;->s:I
+    iget v2, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v2}, Le0/o;->B(I)I
+    invoke-virtual {v1, v2}, Lg0/s;->B(I)I
 
     move-result v1
 
@@ -412,11 +412,11 @@
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentConfigFilter()Lb0/a;
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->getComponentConfigFilter()Ld0/a;
 
     move-result-object v2
 
-    iput-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iput-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     iget v3, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -424,17 +424,17 @@
 
     move-result-object v2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v3
 
-    iput-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemConfig:Lb0/a1;
+    iput-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemConfig:Ld0/X0;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v3
 
-    iput-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemRunning:Lf0/q0;
+    iput-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemRunning:Lh0/w0;
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 
@@ -454,7 +454,7 @@
 
     iget v3, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v3}, Lg0/b;->z(I)Ljava/lang/String;
+    invoke-static {v3}, Li0/b;->z(I)Ljava/lang/String;
 
     move-result-object v3
 
@@ -468,21 +468,21 @@
 
     if-eqz v1, :cond_3
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemConfig:Lb0/a1;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemConfig:Ld0/X0;
 
-    invoke-virtual {v1, v3, v4}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v3, v4}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemConfig:Lb0/a1;
+    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemConfig:Ld0/X0;
 
     iget v4, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v4}, Lg0/b;->z(I)Ljava/lang/String;
+    invoke-static {v4}, Li0/b;->z(I)Ljava/lang/String;
 
     move-result-object v4
 
-    invoke-virtual {v3, v4, v2}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v3, v4, v2}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
     :goto_0
     move-object v2, v1
@@ -495,21 +495,21 @@
     goto :goto_2
 
     :cond_3
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemRunning:Lf0/q0;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemRunning:Lh0/w0;
 
-    invoke-virtual {v1, v3, v4}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v3, v4}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemRunning:Lf0/q0;
+    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mDataItemRunning:Lh0/w0;
 
     iget v4, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v4}, Lg0/b;->z(I)Ljava/lang/String;
+    invoke-static {v4}, Li0/b;->z(I)Ljava/lang/String;
 
     move-result-object v4
 
-    invoke-virtual {v3, v4, v2}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v3, v4, v2}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
     goto :goto_0
 
@@ -519,7 +519,7 @@
 
     move-result v1
 
-    invoke-interface {p1, v1}, LV3/B;->J4(I)V
+    invoke-interface {p1, v1}, LX3/B;->K4(I)V
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
@@ -553,6 +553,7 @@
     iput-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mChangingFilter:Z
 
     :cond_5
+    :goto_4
     return-void
 .end method
 
@@ -561,7 +562,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/beauty/D;->c(Z)V
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/B;->c(Z)V
 
     return-void
 .end method
@@ -587,7 +588,7 @@
 
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mPendingFilterId:Ljava/lang/Integer;
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p2
 
@@ -595,7 +596,7 @@
 
     if-eqz p2, :cond_1
 
-    invoke-interface {p2}, LV3/B;->yd()Z
+    invoke-interface {p2}, LX3/B;->Bd()Z
 
     move-result v1
 
@@ -607,7 +608,7 @@
     iput-boolean p3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseVideoFilterFragment;->mChangingFilter:Z
 
     :try_start_0
-    invoke-interface {p2, p1}, LV3/B;->J4(I)V
+    invoke-interface {p2, p1}, LX3/B;->K4(I)V
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0

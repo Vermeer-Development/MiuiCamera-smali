@@ -301,7 +301,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object v1
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/BaseProgressIndicator;->getIndeterminateDrawable()Lcom/google/android/material/progressindicator/IndeterminateDrawable;
@@ -310,10 +310,9 @@
 
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/IndeterminateDrawable;->getDrawingDelegate()Lcom/google/android/material/progressindicator/DrawingDelegate;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_0
-    return-object v1
+    return-object p0
 
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/BaseProgressIndicator;->getProgressDrawable()Lcom/google/android/material/progressindicator/DeterminateDrawable;
@@ -322,7 +321,7 @@
 
     if-nez v0, :cond_2
 
-    goto :goto_1
+    return-object v1
 
     :cond_2
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/BaseProgressIndicator;->getProgressDrawable()Lcom/google/android/material/progressindicator/DeterminateDrawable;
@@ -331,10 +330,9 @@
 
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/DeterminateDrawable;->getDrawingDelegate()Lcom/google/android/material/progressindicator/DrawingDelegate;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_1
-    return-object v1
+    return-object p0
 .end method
 
 .method private internalHide()V
@@ -428,13 +426,12 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_2
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -608,14 +605,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/BaseProgressIndicator;->getProgressDrawable()Lcom/google/android/material/progressindicator/DeterminateDrawable;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -877,7 +873,7 @@
 
     if-nez p0, :cond_1
 
-    move v2, v1
+    return v1
 
     :cond_1
     return v2
@@ -1593,7 +1589,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/IndeterminateAnimatorDelegate;->requestCancelAnimatorAfterCurrentCycle()V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -1605,7 +1601,7 @@
 
     invoke-virtual {p1, p0}, Landroidx/vectordrawable/graphics/drawable/Animatable2Compat$AnimationCallback;->onAnimationEnd(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-super {p0, p1}, Landroid/widget/ProgressBar;->setProgress(I)V
@@ -1625,7 +1621,6 @@
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/DeterminateDrawable;->jumpToCurrentState()V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -1816,14 +1811,13 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/progressindicator/BaseProgressIndicator;->delayedShow:Ljava/lang/Runnable;
 
     invoke-interface {p0}, Ljava/lang/Runnable;->run()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1850,11 +1844,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

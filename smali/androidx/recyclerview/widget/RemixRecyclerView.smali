@@ -59,7 +59,7 @@
     .end param
 
     .line 2
-    sget v0, LLi/a;->recyclerViewStyle:I
+    sget v0, LPi/a;->recyclerViewStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Landroidx/recyclerview/widget/RemixRecyclerView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -200,7 +200,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     const/4 v3, 0x2
 
@@ -223,7 +223,7 @@
 
     invoke-direct {p0, p1, v1}, Landroidx/recyclerview/widget/RemixRecyclerView;->updateVelocity(Landroid/view/MotionEvent;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -231,7 +231,7 @@
 
     move-result v0
 
-    if-ge v2, v0, :cond_3
+    if-ge v2, v0, :cond_2
 
     invoke-direct {p0, p1, v2}, Landroidx/recyclerview/widget/RemixRecyclerView;->updateVelocity(Landroid/view/MotionEvent;I)V
 
@@ -240,6 +240,10 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
+    return-void
+
+    :cond_3
     invoke-virtual {p1, v2}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result v0
@@ -250,8 +254,6 @@
 
     invoke-direct {p0, p1, v1}, Landroidx/recyclerview/widget/RemixRecyclerView;->updateVelocity(Landroid/view/MotionEvent;I)V
 
-    :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -341,7 +343,7 @@
     if-eqz v0, :cond_2
 
     :cond_1
-    move v1, v2
+    return v2
 
     :cond_2
     return v1

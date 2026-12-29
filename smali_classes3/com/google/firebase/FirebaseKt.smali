@@ -26,7 +26,7 @@
         "",
         "T",
         "Lcom/google/firebase/components/Component;",
-        "LSg/B;",
+        "LVg/B;",
         "coroutineDispatcher",
         "()Lcom/google/firebase/components/Component;",
         "getApp",
@@ -76,7 +76,7 @@
             "Ljava/lang/annotation/Annotation;",
             ">()",
             "Lcom/google/firebase/components/Component<",
-            "LSg/B;",
+            "LVg/B;",
             ">;"
         }
     .end annotation

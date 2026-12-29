@@ -163,65 +163,64 @@
 
     const p1, 0x7f0e0305
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const p1, 0x7f0e0304
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const p1, 0x7f0e0303
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     const p1, 0x7f0e0308
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     const p1, 0x7f0e0306
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_4
     const p1, 0x7f0e0307
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_5
     const p1, 0x7f0e0309
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -256,48 +255,47 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;->createLiveVideoQualityImageViewHolder(Landroid/view/ViewGroup;I)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/LiveVideoQualityImageViewHolder;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;->createVideoQualityImageViewHolder(Landroid/view/ViewGroup;I)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/VideoQualityImageViewHolder;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;->createStrikethroughTextViewHolder(Landroid/view/ViewGroup;I)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/StrikethroughTextViewHolder;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;->createTimerBurstViewHolder(Landroid/view/ViewGroup;I)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TimerBurstViewHolder;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_4
     invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;->createVideoQualityTextViewHolder(Landroid/view/ViewGroup;I)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/VideoQualityTextViewHolder;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 
 # virtual methods
-.method public updateView(Lr2/g;)V
+.method public updateView(Lt2/f;)V
     .locals 0
 
     return-void

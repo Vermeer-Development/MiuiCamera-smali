@@ -117,7 +117,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -127,7 +127,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/SeekParameters;
@@ -148,16 +148,10 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -180,7 +174,7 @@
 .end method
 
 .method public resolveSeekPositionUs(JJJ)J
-    .locals 8
+    .locals 7
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/SeekParameters;->toleranceBeforeUs:J
 
@@ -205,19 +199,17 @@
 
     invoke-static/range {v0 .. v5}, Lcom/google/android/exoplayer2/util/Util;->subtractWithOverflowDefault(JJJ)J
 
-    move-result-wide v0
+    move-result-wide p1
 
-    iget-wide v4, p0, Lcom/google/android/exoplayer2/SeekParameters;->toleranceAfterUs:J
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/SeekParameters;->toleranceAfterUs:J
 
-    const-wide v6, 0x7fffffffffffffffL
+    const-wide v4, 0x7fffffffffffffffL
 
-    move-wide v2, p1
-
-    invoke-static/range {v2 .. v7}, Lcom/google/android/exoplayer2/util/Util;->addWithOverflowDefault(JJJ)J
+    invoke-static/range {v0 .. v5}, Lcom/google/android/exoplayer2/util/Util;->addWithOverflowDefault(JJJ)J
 
     move-result-wide v2
 
-    cmp-long p0, v0, p3
+    cmp-long p0, p1, p3
 
     const/4 v4, 0x0
 
@@ -237,7 +229,7 @@
     move p0, v4
 
     :goto_0
-    cmp-long v6, v0, p5
+    cmp-long v6, p1, p5
 
     if-gtz v6, :cond_2
 
@@ -248,41 +240,40 @@
     move v4, v5
 
     :cond_2
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_3
 
-    if-eqz v4, :cond_4
+    if-eqz v4, :cond_3
 
-    sub-long v0, p3, p1
-
-    invoke-static {v0, v1}, Ljava/lang/Math;->abs(J)J
-
-    move-result-wide v0
-
-    sub-long p0, p5, p1
+    sub-long p0, p3, v0
 
     invoke-static {p0, p1}, Ljava/lang/Math;->abs(J)J
 
     move-result-wide p0
 
-    cmp-long p0, v0, p0
+    sub-long v0, p5, v0
 
-    if-gtz p0, :cond_3
+    invoke-static {v0, v1}, Ljava/lang/Math;->abs(J)J
 
-    return-wide p3
+    move-result-wide v0
+
+    cmp-long p0, p0, v0
+
+    if-gtz p0, :cond_5
+
+    goto :goto_1
 
     :cond_3
-    return-wide p5
+    if-eqz p0, :cond_4
 
-    :cond_4
-    if-eqz p0, :cond_5
-
+    :goto_1
     return-wide p3
 
-    :cond_5
+    :cond_4
     if-eqz v4, :cond_6
 
+    :cond_5
     return-wide p5
 
     :cond_6
-    return-wide v0
+    return-wide p1
 .end method

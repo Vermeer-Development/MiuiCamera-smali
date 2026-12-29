@@ -38,7 +38,7 @@
         "minByteCount",
         "expandBuffer",
         "(I)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "Lokio/Buffer;",
         "buffer",
@@ -220,7 +220,7 @@
     :cond_2
     const-string p0, "minByteCount > Segment.SIZE: "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -237,7 +237,7 @@
     :cond_3
     const-string p0, "minByteCount <= 0: "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -292,7 +292,7 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     iget v2, p0, Lokio/Buffer$UnsafeCursor;->end:I
@@ -306,9 +306,6 @@
     add-long/2addr v0, v2
 
     goto :goto_0
-
-    :goto_1
-    return p0
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -411,7 +408,7 @@
     :cond_2
     const-string p0, "newSize < 0: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -731,7 +728,7 @@
 
     sub-int/2addr p1, v0
 
-    goto :goto_4
+    return p1
 
     :cond_8
     :goto_3
@@ -749,7 +746,6 @@
 
     iput p1, p0, Lokio/Buffer$UnsafeCursor;->end:I
 
-    :goto_4
     return p1
 
     :cond_9
@@ -759,7 +755,7 @@
 
     const-string v2, " > size="
 
-    invoke-static {p1, p2, v1, v2}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

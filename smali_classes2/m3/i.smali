@@ -1,102 +1,245 @@
-.class public final synthetic Lm3/i;
+.class public final Lm3/i;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/Consumer;
-
 
 # instance fields
-.field public final synthetic a:I
+.field public a:Lcom/android/camera/ActivityBase;
 
+.field public b:Landroid/graphics/Rect;
 
-# direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.field public c:Lm3/k;
 
-    iput p1, p0, Lm3/i;->a:I
+.field public d:I
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public e:Z
 
-    return-void
-.end method
+.field public f:I
+
+.field public g:I
+
+.field public h:LX3/a0;
+
+.field public i:Lu0/f;
+
+.field public j:LS3/a;
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 9
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
-    iget p0, p0, Lm3/i;->a:I
+    const/4 v0, 0x1
 
-    packed-switch p0, :pswitch_data_0
+    if-ne p0, p1, :cond_0
 
-    check-cast p1, LS3/j;
+    return v0
 
-    const/4 p0, 0x2
+    :cond_0
+    const/4 v1, 0x0
 
-    invoke-interface {p1, p0}, LS3/j;->k4(I)V
+    if-eqz p1, :cond_8
 
-    return-void
-
-    :pswitch_0
-    check-cast p1, LV3/d;
-
-    const/4 p0, 0x1
-
-    invoke-interface {p1, p0}, LV3/d;->X4(Z)V
-
-    return-void
-
-    :pswitch_1
-    move-object v0, p1
-
-    check-cast v0, Landroidx/fragment/app/FragmentActivity;
-
-    invoke-virtual {v0}, Landroid/view/ContextThemeWrapper;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p0
-
-    sget p1, LMa/c;->spaceIsLow_content_timerburst_infinity_storage_priority:I
-
-    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    sget p0, LMa/c;->dialog_ok:I
+    const-class v3, Lm3/i;
 
-    invoke-virtual {v0, p0}, Landroidx/fragment/app/FragmentActivity;->getText(I)Ljava/lang/CharSequence;
+    if-eq v3, v2, :cond_1
 
-    move-result-object v3
+    goto :goto_0
 
-    const/4 v7, 0x0
+    :cond_1
+    check-cast p1, Lm3/i;
 
-    const/4 v8, 0x0
+    iget v2, p0, Lm3/i;->d:I
 
-    const/4 v1, 0x0
+    iget v3, p1, Lm3/i;->d:I
 
-    const/4 v4, 0x0
+    if-eq v2, v3, :cond_3
 
-    const/4 v5, 0x0
+    sub-int/2addr v2, v3
 
-    const/4 v6, 0x0
+    invoke-static {v2}, Ljava/lang/Math;->abs(I)I
 
-    invoke-static/range {v0 .. v8}, Ljc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+    move-result v2
 
-    return-void
+    const/16 v3, 0xb4
 
-    :pswitch_2
-    check-cast p1, Lcom/android/camera/litegallery/a$a;
+    if-ne v2, v3, :cond_2
 
-    sget-object p0, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
+    sget-boolean v2, LI7/d;->c:Z
 
-    invoke-interface {p1}, Lcom/android/camera/litegallery/a$a;->a()V
+    if-nez v2, :cond_2
 
-    return-void
+    invoke-static {}, LI7/d;->c()Z
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    :cond_2
+    return v1
+
+    :cond_3
+    iget-boolean v2, p0, Lm3/i;->e:Z
+
+    iget-boolean v3, p1, Lm3/i;->e:Z
+
+    if-eq v2, v3, :cond_4
+
+    return v1
+
+    :cond_4
+    iget v2, p0, Lm3/i;->f:I
+
+    iget v3, p1, Lm3/i;->f:I
+
+    if-eq v2, v3, :cond_5
+
+    return v1
+
+    :cond_5
+    iget v2, p0, Lm3/i;->g:I
+
+    iget v3, p1, Lm3/i;->g:I
+
+    if-eq v2, v3, :cond_6
+
+    return v1
+
+    :cond_6
+    iget-object v2, p0, Lm3/i;->b:Landroid/graphics/Rect;
+
+    iget-object v3, p1, Lm3/i;->b:Landroid/graphics/Rect;
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_7
+
+    return v1
+
+    :cond_7
+    iget-object p0, p0, Lm3/i;->c:Lm3/k;
+
+    iget-object p1, p1, Lm3/i;->c:Lm3/k;
+
+    if-ne p0, p1, :cond_8
+
+    return v0
+
+    :cond_8
+    :goto_0
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    iget-object v0, p0, Lm3/i;->c:Lm3/k;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Lm3/i;->d:I
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v1, p0, Lm3/i;->e:Z
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Lm3/i;->f:I
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget p0, p0, Lm3/i;->g:I
+
+    add-int/2addr v0, p0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "LayoutBuilder{mLayoutMode="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lm3/i;->c:Lm3/k;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mScreenRotation="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lm3/i;->d:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mFacingFront="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Lm3/i;->e:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mUiStyle="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lm3/i;->f:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mModeId="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lm3/i;->g:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mWholeArea="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lm3/i;->b:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x7d
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

@@ -37,7 +37,7 @@
 
     iget-object p1, p0, Lmiuix/preference/GalleryPreference$e;->a:Lmiuix/preference/GalleryPreference;
 
-    iget-object p1, p1, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object p1, p1, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
     if-eqz p1, :cond_0
 
@@ -55,7 +55,7 @@
 
     invoke-virtual {p2, p1}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setClassName(Ljava/lang/CharSequence;)V
 
-    const-string/jumbo p1, "\u200b"
+    const-string p1, "\u200b"
 
     invoke-virtual {p2, p1}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setRoleDescription(Ljava/lang/CharSequence;)V
 

@@ -25,12 +25,12 @@
         "Lkotlin/Function0;",
         "block",
         "validate",
-        "(Lzf/a;)Z",
+        "(LCf/a;)Z",
         "Ljava/lang/reflect/Method;",
-        "LGf/d;",
+        "LJf/d;",
         "clazz",
         "doesReturn",
-        "(Ljava/lang/reflect/Method;LGf/d;)Z",
+        "(Ljava/lang/reflect/Method;LJf/d;)Z",
         "Ljava/lang/Class;",
         "(Ljava/lang/reflect/Method;Ljava/lang/Class;)Z",
         "kotlin.jvm.PlatformType",
@@ -41,7 +41,7 @@
         "windowLayoutComponentClass",
         "Landroidx/window/extensions/layout/WindowLayoutComponent;",
         "windowLayoutComponent$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getWindowLayoutComponent",
         "()Landroidx/window/extensions/layout/WindowLayoutComponent;",
         "windowLayoutComponent",
@@ -62,7 +62,7 @@
 # static fields
 .field public static final INSTANCE:Landroidx/window/layout/SafeWindowLayoutComponentProvider;
 
-.field private static final windowLayoutComponent$delegate:Lkf/f;
+.field private static final windowLayoutComponent$delegate:Lnf/e;
 
 
 # direct methods
@@ -77,11 +77,11 @@
 
     sget-object v0, Landroidx/window/layout/SafeWindowLayoutComponentProvider$windowLayoutComponent$2;->INSTANCE:Landroidx/window/layout/SafeWindowLayoutComponentProvider$windowLayoutComponent$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    sput-object v0, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->windowLayoutComponent$delegate:Lkf/f;
+    sput-object v0, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->windowLayoutComponent$delegate:Lnf/e;
 
     return-void
 .end method
@@ -104,11 +104,11 @@
     return p0
 .end method
 
-.method public static final synthetic access$doesReturn(Landroidx/window/layout/SafeWindowLayoutComponentProvider;Ljava/lang/reflect/Method;LGf/d;)Z
+.method public static final synthetic access$doesReturn(Landroidx/window/layout/SafeWindowLayoutComponentProvider;Ljava/lang/reflect/Method;LJf/d;)Z
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->doesReturn(Ljava/lang/reflect/Method;LGf/d;)Z
+    invoke-direct {p0, p1, p2}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->doesReturn(Ljava/lang/reflect/Method;LJf/d;)Z
 
     move-result p0
 
@@ -205,28 +205,27 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method private final doesReturn(Ljava/lang/reflect/Method;LGf/d;)Z
+.method private final doesReturn(Ljava/lang/reflect/Method;LJf/d;)Z
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/reflect/Method;",
-            "LGf/d<",
+            "LJf/d<",
             "*>;)Z"
         }
     .end annotation
 
     .line 1
-    invoke-static {p2}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p2}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p2
 
@@ -288,7 +287,7 @@
 
     invoke-direct {v0, p1}, Landroidx/window/layout/SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1;-><init>(Ljava/lang/ClassLoader;)V
 
-    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(Lzf/a;)Z
+    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(LCf/a;)Z
 
     move-result p0
 
@@ -316,7 +315,7 @@
 
     invoke-direct {v0, p1}, Landroidx/window/layout/SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1;-><init>(Ljava/lang/ClassLoader;)V
 
-    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(Lzf/a;)Z
+    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(LCf/a;)Z
 
     move-result p0
 
@@ -333,7 +332,7 @@
 
     invoke-direct {v0, p1}, Landroidx/window/layout/SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1;-><init>(Ljava/lang/ClassLoader;)V
 
-    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(Lzf/a;)Z
+    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(LCf/a;)Z
 
     move-result p0
 
@@ -347,41 +346,43 @@
 
     invoke-direct {v0, p1}, Landroidx/window/layout/SafeWindowLayoutComponentProvider$isWindowLayoutProviderValid$1;-><init>(Ljava/lang/ClassLoader;)V
 
-    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(Lzf/a;)Z
+    invoke-direct {p0, v0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->validate(LCf/a;)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method private final validate(Lzf/a;)Z
+.method private final validate(LCf/a;)Z
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/Boolean;",
             ">;)Z"
         }
     .end annotation
 
-    const/4 p0, 0x0
-
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    check-cast p1, Ljava/lang/Boolean;
+    check-cast p0, Ljava/lang/Boolean;
 
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result p0
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
 
+    return p0
+
     :catch_0
+    const/4 p0, 0x0
+
     return p0
 .end method
 
@@ -453,9 +454,9 @@
 .method public final getWindowLayoutComponent()Landroidx/window/extensions/layout/WindowLayoutComponent;
     .locals 0
 
-    sget-object p0, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->windowLayoutComponent$delegate:Lkf/f;
+    sget-object p0, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->windowLayoutComponent$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 

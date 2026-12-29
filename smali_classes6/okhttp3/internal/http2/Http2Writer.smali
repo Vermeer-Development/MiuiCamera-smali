@@ -30,7 +30,7 @@
         "streamId",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeContinuationFrames",
         "(IJ)V",
         "connectionPreface",
@@ -157,7 +157,7 @@
 .method public constructor <init>(Lokio/BufferedSink;Z)V
     .locals 7
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -177,7 +177,7 @@
 
     iput p1, p0, Lokhttp3/internal/http2/Http2Writer;->maxFrameSize:I
 
-    new-instance p1, Lokhttp3/internal/http2/Hpack$Writer;
+    new-instance v1, Lokhttp3/internal/http2/Hpack$Writer;
 
     const/4 v5, 0x3
 
@@ -187,11 +187,9 @@
 
     const/4 v3, 0x0
 
-    move-object v1, p1
-
     invoke-direct/range {v1 .. v6}, Lokhttp3/internal/http2/Hpack$Writer;-><init>(IZLokio/Buffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object p1, p0, Lokhttp3/internal/http2/Http2Writer;->hpackWriter:Lokhttp3/internal/http2/Hpack$Writer;
+    iput-object v1, p0, Lokhttp3/internal/http2/Http2Writer;->hpackWriter:Lokhttp3/internal/http2/Hpack$Writer;
 
     return-void
 .end method
@@ -631,49 +629,60 @@
 
     invoke-virtual/range {v2 .. v7}, Lokhttp3/internal/http2/Http2;->frameLog(ZIIII)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p1
 
-    invoke-virtual {v0, v1}, Ljava/util/logging/Logger;->fine(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Ljava/util/logging/Logger;->fine(Ljava/lang/String;)V
+
+    goto :goto_0
 
     :cond_0
-    iget v0, p0, Lokhttp3/internal/http2/Http2Writer;->maxFrameSize:I
+    move v4, p1
 
-    if-gt p2, v0, :cond_2
+    move v5, p2
 
-    const/high16 v0, -0x80000000
+    move v6, p3
 
-    and-int/2addr v0, p1
+    move v7, p4
 
-    if-nez v0, :cond_1
+    :goto_0
+    iget p1, p0, Lokhttp3/internal/http2/Http2Writer;->maxFrameSize:I
 
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Writer;->sink:Lokio/BufferedSink;
+    if-gt v5, p1, :cond_2
 
-    invoke-static {v0, p2}, Lokhttp3/internal/Util;->writeMedium(Lokio/BufferedSink;I)V
+    const/high16 p1, -0x80000000
 
-    iget-object p2, p0, Lokhttp3/internal/http2/Http2Writer;->sink:Lokio/BufferedSink;
+    and-int/2addr p1, v4
 
-    and-int/lit16 p3, p3, 0xff
+    if-nez p1, :cond_1
 
-    invoke-interface {p2, p3}, Lokio/BufferedSink;->writeByte(I)Lokio/BufferedSink;
+    iget-object p1, p0, Lokhttp3/internal/http2/Http2Writer;->sink:Lokio/BufferedSink;
 
-    iget-object p2, p0, Lokhttp3/internal/http2/Http2Writer;->sink:Lokio/BufferedSink;
+    invoke-static {p1, v5}, Lokhttp3/internal/Util;->writeMedium(Lokio/BufferedSink;I)V
 
-    and-int/lit16 p3, p4, 0xff
+    iget-object p1, p0, Lokhttp3/internal/http2/Http2Writer;->sink:Lokio/BufferedSink;
 
-    invoke-interface {p2, p3}, Lokio/BufferedSink;->writeByte(I)Lokio/BufferedSink;
+    and-int/lit16 p2, v6, 0xff
+
+    invoke-interface {p1, p2}, Lokio/BufferedSink;->writeByte(I)Lokio/BufferedSink;
+
+    iget-object p1, p0, Lokhttp3/internal/http2/Http2Writer;->sink:Lokio/BufferedSink;
+
+    and-int/lit16 p2, v7, 0xff
+
+    invoke-interface {p1, p2}, Lokio/BufferedSink;->writeByte(I)Lokio/BufferedSink;
 
     iget-object p0, p0, Lokhttp3/internal/http2/Http2Writer;->sink:Lokio/BufferedSink;
 
-    const p2, 0x7fffffff
+    const p1, 0x7fffffff
 
-    and-int/2addr p1, p2
+    and-int/2addr p1, v4
 
     invoke-interface {p0, p1}, Lokio/BufferedSink;->writeInt(I)Lokio/BufferedSink;
 
     return-void
 
     :cond_1
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p0
 
@@ -696,15 +705,15 @@
     :cond_2
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string p3, "FRAME_SIZE_ERROR length > "
+    const-string p2, "FRAME_SIZE_ERROR length > "
 
-    invoke-direct {p1, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     iget p0, p0, Lokhttp3/internal/http2/Http2Writer;->maxFrameSize:I
 
-    const-string p3, ": "
+    const-string p2, ": "
 
-    invoke-static {p1, p0, p2, p3}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v5, p2}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1246,7 +1255,7 @@
     monitor-enter p0
 
     :try_start_0
-    const-string/jumbo v0, "settings"
+    const-string v0, "settings"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1410,7 +1419,7 @@
 
     :cond_0
     :try_start_1
-    const-string/jumbo p1, "windowSizeIncrement == 0 || windowSizeIncrement > 0x7fffffffL: "
+    const-string p1, "windowSizeIncrement == 0 || windowSizeIncrement > 0x7fffffffL: "
 
     invoke-static {p2, p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 

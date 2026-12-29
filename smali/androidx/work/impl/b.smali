@@ -36,11 +36,11 @@
 
     iget-object v0, p0, Landroidx/work/impl/b;->b:Ljava/util/ArrayList;
 
-    iget-object v1, p0, Landroidx/work/impl/b;->c:Ljava/lang/String;
+    iget-object v1, p0, Landroidx/work/impl/b;->a:Landroidx/work/impl/Processor;
 
-    iget-object p0, p0, Landroidx/work/impl/b;->a:Landroidx/work/impl/Processor;
+    iget-object p0, p0, Landroidx/work/impl/b;->c:Ljava/lang/String;
 
-    invoke-static {p0, v0, v1}, Landroidx/work/impl/Processor;->a(Landroidx/work/impl/Processor;Ljava/util/ArrayList;Ljava/lang/String;)Landroidx/work/impl/model/WorkSpec;
+    invoke-static {v1, v0, p0}, Landroidx/work/impl/Processor;->a(Landroidx/work/impl/Processor;Ljava/util/ArrayList;Ljava/lang/String;)Landroidx/work/impl/model/WorkSpec;
 
     move-result-object p0
 

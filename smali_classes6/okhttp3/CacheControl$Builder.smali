@@ -98,39 +98,36 @@
 
     const p0, 0x7fffffff
 
-    goto :goto_0
+    return p0
 
     :cond_0
     long-to-int p0, p1
 
-    :goto_0
     return p0
 .end method
 
 
 # virtual methods
 .method public final build()Lokhttp3/CacheControl;
-    .locals 16
+    .locals 15
 
-    move-object/from16 v0, p0
+    new-instance v0, Lokhttp3/CacheControl;
 
-    new-instance v15, Lokhttp3/CacheControl;
+    iget-boolean v1, p0, Lokhttp3/CacheControl$Builder;->noCache:Z
 
-    iget-boolean v1, v0, Lokhttp3/CacheControl$Builder;->noCache:Z
+    iget-boolean v2, p0, Lokhttp3/CacheControl$Builder;->noStore:Z
 
-    iget-boolean v2, v0, Lokhttp3/CacheControl$Builder;->noStore:Z
+    iget v3, p0, Lokhttp3/CacheControl$Builder;->maxAgeSeconds:I
 
-    iget v3, v0, Lokhttp3/CacheControl$Builder;->maxAgeSeconds:I
+    iget v8, p0, Lokhttp3/CacheControl$Builder;->maxStaleSeconds:I
 
-    iget v8, v0, Lokhttp3/CacheControl$Builder;->maxStaleSeconds:I
+    iget v9, p0, Lokhttp3/CacheControl$Builder;->minFreshSeconds:I
 
-    iget v9, v0, Lokhttp3/CacheControl$Builder;->minFreshSeconds:I
+    iget-boolean v10, p0, Lokhttp3/CacheControl$Builder;->onlyIfCached:Z
 
-    iget-boolean v10, v0, Lokhttp3/CacheControl$Builder;->onlyIfCached:Z
+    iget-boolean v11, p0, Lokhttp3/CacheControl$Builder;->noTransform:Z
 
-    iget-boolean v11, v0, Lokhttp3/CacheControl$Builder;->noTransform:Z
-
-    iget-boolean v12, v0, Lokhttp3/CacheControl$Builder;->immutable:Z
+    iget-boolean v12, p0, Lokhttp3/CacheControl$Builder;->immutable:Z
 
     const/4 v13, 0x0
 
@@ -144,11 +141,9 @@
 
     const/4 v7, 0x0
 
-    move-object v0, v15
-
     invoke-direct/range {v0 .. v14}, Lokhttp3/CacheControl;-><init>(ZZIIZZZIIZZZLjava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v15
+    return-object v0
 .end method
 
 .method public final immutable()Lokhttp3/CacheControl$Builder;
@@ -164,7 +159,7 @@
 .method public final maxAge(ILjava/util/concurrent/TimeUnit;)Lokhttp3/CacheControl$Builder;
     .locals 2
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -209,7 +204,7 @@
 .method public final maxStale(ILjava/util/concurrent/TimeUnit;)Lokhttp3/CacheControl$Builder;
     .locals 2
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -254,7 +249,7 @@
 .method public final minFresh(ILjava/util/concurrent/TimeUnit;)Lokhttp3/CacheControl$Builder;
     .locals 2
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

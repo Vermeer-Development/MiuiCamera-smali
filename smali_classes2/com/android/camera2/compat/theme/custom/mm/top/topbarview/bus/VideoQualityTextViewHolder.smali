@@ -18,7 +18,7 @@
 
 
 # virtual methods
-.method public updateView(Lr2/g;)V
+.method public updateView(Lt2/f;)V
     .locals 3
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
@@ -29,19 +29,19 @@
 
     check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/top/VideoQualityTextView;
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
-    iget-boolean v1, p1, Lr2/g;->n:Z
+    iget-boolean v1, p1, Lt2/f;->n:Z
 
     const v2, 0x7f060ab5
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/VideoQualityTextView;->setTextColor(I)V
 
-    iget-object v0, p1, Lr2/g;->k:Ljava/lang/String;
+    iget-object v0, p1, Lt2/f;->k:Ljava/lang/String;
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -49,7 +49,7 @@
 
     if-nez v0, :cond_0
 
-    iget-object p1, p1, Lr2/g;->k:Ljava/lang/String;
+    iget-object p1, p1, Lt2/f;->k:Ljava/lang/String;
 
     const-string v0, ","
 

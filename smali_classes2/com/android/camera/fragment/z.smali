@@ -3,55 +3,119 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnDismissListener;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/FragmentMainContent;
+.field public final synthetic a:I
+
+.field public final synthetic b:I
+
+.field public final synthetic c:I
+
+.field public final synthetic d:Lcom/android/camera/fragment/BaseFragment;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/FragmentMainContent;)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/BaseFragment;III)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p4, p0, Lcom/android/camera/fragment/z;->a:I
 
-    iput-object p1, p0, Lcom/android/camera/fragment/z;->a:Lcom/android/camera/fragment/FragmentMainContent;
+    iput-object p1, p0, Lcom/android/camera/fragment/z;->d:Lcom/android/camera/fragment/BaseFragment;
+
+    iput p2, p0, Lcom/android/camera/fragment/z;->b:I
+
+    iput p3, p0, Lcom/android/camera/fragment/z;->c:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onDismiss(Landroid/content/DialogInterface;)V
-    .locals 1
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 5
 
-    iget-object p0, p0, Lcom/android/camera/fragment/z;->a:Lcom/android/camera/fragment/FragmentMainContent;
+    iget v0, p0, Lcom/android/camera/fragment/z;->a:I
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/FragmentMainContent;->M:Z
+    packed-switch v0, :pswitch_data_0
 
-    if-nez p1, :cond_0
+    iget-object v0, p0, Lcom/android/camera/fragment/z;->d:Lcom/android/camera/fragment/BaseFragment;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    check-cast v0, Lcom/android/camera/fragment/FragmentViewPagerContainer;
 
-    move-result-object p1
+    iget v1, p0, Lcom/android/camera/fragment/z;->b:I
 
-    const/4 v0, 0x1
+    iget p0, p0, Lcom/android/camera/fragment/z;->c:I
 
-    iput-boolean v0, p1, Lf0/q0;->i:Z
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p1
-
-    const/4 v0, 0x0
-
-    iput-object v0, p1, Lf0/q0;->r:[Ljava/lang/String;
-
-    :cond_0
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/FragmentMainContent;->M:Z
+    invoke-static {v0, v1, p0, p1}, Lcom/android/camera/fragment/FragmentViewPagerContainer;->Ef(Lcom/android/camera/fragment/FragmentViewPagerContainer;IILandroid/animation/ValueAnimator;)V
 
     return-void
+
+    :pswitch_0
+    iget-object v0, p0, Lcom/android/camera/fragment/z;->d:Lcom/android/camera/fragment/BaseFragment;
+
+    check-cast v0, Lcom/android/camera/fragment/FragmentMainContent;
+
+    iget-object v1, v0, Lcom/android/camera/fragment/FragmentMainContent;->b:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v1}, Lcom/android/camera/ui/ShapeBackGroundView;->getCurrentWidth()I
+
+    move-result v1
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Float;
+
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    move-result p1
+
+    iget-object v2, v0, Lcom/android/camera/fragment/FragmentMainContent;->b:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    int-to-float v3, v1
+
+    iget v4, p0, Lcom/android/camera/fragment/z;->b:I
+
+    sub-int/2addr v4, v1
+
+    int-to-float v4, v4
+
+    mul-float/2addr v4, p1
+
+    add-float/2addr v4, v3
+
+    float-to-int p1, v4
+
+    invoke-virtual {v2, p1}, Lcom/android/camera/ui/ShapeBackGroundView;->setCurrentWidth(I)V
+
+    iget-object p1, v0, Lcom/android/camera/fragment/FragmentMainContent;->b:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+
+    iget p0, p0, Lcom/android/camera/fragment/z;->c:I
+
+    if-ne v1, p0, :cond_0
+
+    invoke-static {}, LX3/X;->a()LX3/X;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0}, LX3/X;->Yd()V
+
+    :cond_0
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

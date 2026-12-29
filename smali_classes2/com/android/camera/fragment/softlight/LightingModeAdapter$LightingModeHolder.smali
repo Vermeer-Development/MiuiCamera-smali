@@ -64,7 +64,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/softlight/LightingModeAdapter$LightingModeHolder;->b:Lcom/android/camera/ui/TextureVideoView;
 
-    invoke-static {p1}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->i(Landroid/view/View;)V
 
     const v0, 0x7f0b0487
 
@@ -84,9 +84,9 @@
 .method public final c(I)V
     .locals 2
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     if-eqz v0, :cond_0
 
@@ -108,9 +108,9 @@
 
     if-nez p1, :cond_1
 
-    new-instance p1, LO/a;
+    new-instance p1, LQ/a;
 
-    invoke-direct {p1, p0}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {p1, p0}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {p1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -124,13 +124,12 @@
 
     invoke-virtual {p0}, Lcom/android/camera/ui/TextureVideoView;->i()V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Lcom/android/camera/ui/TextureVideoView;->j()V
 
-    invoke-static {p0}, LO/b;->d(Landroid/view/View;)V
+    invoke-static {p0}, LQ/b;->d(Landroid/view/View;)V
 
-    :goto_1
     return-void
 .end method

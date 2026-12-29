@@ -15,9 +15,9 @@
 .method public getView()Landroid/view/View;
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iget-object v0, v0, Ld3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
+    iget-object v0, v0, Lf3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
@@ -29,15 +29,15 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iget v0, v0, Ld3/j;->c:I
+    iget v0, v0, Lf3/j;->c:I
 
     const/4 v1, 0x1
 
     if-gt v0, v1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     const/4 v1, 0x0
@@ -49,25 +49,25 @@
 
     iget-object v3, p0, Lcom/android/camera/guide/BaseIndicator;->b:Landroid/graphics/Paint;
 
-    iget-object v4, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v4, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iget v5, v4, Ld3/j;->d:I
+    iget v5, v4, Lf3/j;->d:I
 
     if-ne v5, v2, :cond_1
 
-    iget v4, v4, Ld3/j;->g:I
+    iget v4, v4, Lf3/j;->g:I
 
     goto :goto_1
 
     :cond_1
-    iget v4, v4, Ld3/j;->f:I
+    iget v4, v4, Lf3/j;->f:I
 
     :goto_1
     invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object v3, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v3, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iget v3, v3, Ld3/j;->a:I
+    iget v3, v3, Lf3/j;->a:I
 
     int-to-float v4, v3
 
@@ -89,15 +89,15 @@
 
     invoke-virtual {p1, v4, v6, v3, v7}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    iget-object v3, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v3, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iget v4, v3, Ld3/j;->a:I
+    iget v4, v3, Lf3/j;->a:I
 
     int-to-float v4, v4
 
     div-float/2addr v4, v5
 
-    iget v3, v3, Ld3/j;->e:I
+    iget v3, v3, Lf3/j;->e:I
 
     int-to-float v3, v3
 
@@ -110,6 +110,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_2
     return-void
 .end method
 
@@ -118,9 +119,9 @@
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    iget-object p1, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object p1, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iget p2, p1, Ld3/j;->c:I
+    iget p2, p1, Lf3/j;->c:I
 
     const/4 v0, 0x1
 
@@ -131,11 +132,11 @@
     :cond_0
     add-int/lit8 v0, p2, -0x1
 
-    iget v1, p1, Ld3/j;->e:I
+    iget v1, p1, Lf3/j;->e:I
 
     mul-int/2addr v0, v1
 
-    iget p1, p1, Ld3/j;->a:I
+    iget p1, p1, Lf3/j;->a:I
 
     mul-int/2addr p2, p1
 

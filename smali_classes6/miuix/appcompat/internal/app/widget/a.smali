@@ -28,13 +28,13 @@
 
 .field public final c:Lmiuix/animation/base/AnimConfig;
 
+.field public c0:Z
+
 .field public final d:Lmiuix/animation/base/AnimConfig;
 
-.field public d0:Z
+.field public d0:Landroid/view/View$OnClickListener;
 
 .field public final e:Lmiuix/animation/base/AnimConfig;
-
-.field public e0:Landroid/view/View$OnClickListener;
 
 .field public final f:Lmiuix/animation/base/AnimConfig;
 
@@ -134,7 +134,7 @@
     iput v2, p0, Lmiuix/appcompat/internal/app/widget/a;->M:I
 
     .line 12
-    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/a;->d0:Z
+    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/a;->c0:Z
 
     .line 13
     new-instance v2, Lmiuix/appcompat/internal/app/widget/a$a;
@@ -144,7 +144,7 @@
     const/4 v3, 0x0
 
     .line 14
-    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/a;->e0:Landroid/view/View$OnClickListener;
+    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/a;->d0:Landroid/view/View$OnClickListener;
 
     .line 15
     iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/a;->y:Z
@@ -159,7 +159,7 @@
 
     move-result-object v3
 
-    sget v4, LCh/a$f;->miuix_appcompat_action_bar_title_collapse_padding_vertical:I
+    sget v4, LGh/a$f;->miuix_appcompat_action_bar_title_collapse_padding_vertical:I
 
     invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -168,7 +168,7 @@
 
     move-result-object v3
 
-    sget v4, LCh/a$f;->miuix_appcompat_action_bar_subtitle_collapse_padding_vertical:I
+    sget v4, LGh/a$f;->miuix_appcompat_action_bar_subtitle_collapse_padding_vertical:I
 
     invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -289,7 +289,7 @@
     iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/a;->f:Lmiuix/animation/base/AnimConfig;
 
     .line 33
-    sget-object v1, LCh/a$m;->ActionBar:[I
+    sget-object v1, LGh/a$m;->ActionBar:[I
 
     const v2, 0x10102ce
 
@@ -298,21 +298,21 @@
     move-result-object p1
 
     .line 34
-    sget p2, LCh/a$m;->ActionBar_expandState:I
+    sget p2, LGh/a$m;->ActionBar_expandState:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p2
 
     .line 35
-    sget v1, LCh/a$m;->ActionBar_resizable:I
+    sget v1, LGh/a$m;->ActionBar_resizable:I
 
     invoke-virtual {p1, v1, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v1
 
     .line 36
-    sget v2, LCh/a$m;->ActionBar_titleClickable:I
+    sget v2, LGh/a$m;->ActionBar_titleClickable:I
 
     invoke-virtual {p1, v2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -476,7 +476,7 @@
     return p0
 .end method
 
-.method public abstract getCollapseTitle()LKh/a;
+.method public abstract getCollapseTitle()LOh/a;
 .end method
 
 .method public getExpandState()I
@@ -487,7 +487,7 @@
     return p0
 .end method
 
-.method public abstract getExpandTitle()LKh/b;
+.method public abstract getExpandTitle()LOh/b;
 .end method
 
 .method public getMenuView()Lmiuix/appcompat/internal/view/menu/action/b;
@@ -517,7 +517,7 @@
 
     const/4 v2, 0x2
 
-    invoke-static {p4, v1, v2, p3}, LFa/b;->b(IIII)I
+    invoke-static {p4, v1, v2, p3}, LC/g2;->c(IIII)I
 
     move-result p3
 
@@ -542,7 +542,7 @@
 
     move v4, p2
 
-    invoke-static/range {v2 .. v7}, Lni/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
+    invoke-static/range {v2 .. v7}, Lri/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
 
     return v0
 .end method
@@ -570,11 +570,11 @@
 
     move-object v3, p0
 
-    move-object v4, p2
-
     move v7, p1
 
-    invoke-static/range {v3 .. v8}, Lni/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
+    move-object v4, p2
+
+    invoke-static/range {v3 .. v8}, Lri/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
 
     return-void
 .end method
@@ -643,7 +643,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lmiuix/appcompat/internal/view/menu/action/a;->s()Z
+    invoke-virtual {p0}, Lmiuix/appcompat/internal/view/menu/action/a;->r()Z
 
     move-result p0
 
@@ -651,12 +651,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -677,7 +676,7 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$d;->abc_split_action_bar_is_narrow:I
+    sget v0, LGh/a$d;->abc_split_action_bar_is_narrow:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getBoolean(I)Z
 
@@ -767,7 +766,7 @@
 
     iput p1, p0, Lmiuix/appcompat/internal/app/widget/a;->A:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -776,7 +775,6 @@
 
     iput v0, p0, Lmiuix/appcompat/internal/app/widget/a;->A:I
 
-    :goto_0
     return-void
 .end method
 
@@ -785,7 +783,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
@@ -831,6 +829,7 @@
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/a;->m()V
 
     :cond_4
+    :goto_1
     return-void
 .end method
 
@@ -869,7 +868,7 @@
 .method public setSubTitleClickListener(Landroid/view/View$OnClickListener;)V
     .locals 0
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/a;->e0:Landroid/view/View$OnClickListener;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/a;->d0:Landroid/view/View$OnClickListener;
 
     return-void
 .end method

@@ -1613,7 +1613,7 @@
 
 # virtual methods
 .method public final dynamicMethod(Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$MethodToInvoke;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 22
+    .locals 23
 
     move-object/from16 v0, p0
 
@@ -1694,7 +1694,7 @@
     :goto_1
     monitor-exit v1
 
-    goto :goto_3
+    return-object v0
 
     :goto_2
     monitor-exit v1
@@ -1704,7 +1704,6 @@
     throw v0
 
     :cond_2
-    :goto_3
     return-object v0
 
     :pswitch_3
@@ -1713,57 +1712,57 @@
     return-object v0
 
     :pswitch_4
-    const-string v1, "bitField0_"
+    const-string v2, "bitField0_"
 
-    const-string v2, "ctype_"
+    const-string v3, "ctype_"
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldOptions$CType;->internalGetVerifier()Landroidx/datastore/preferences/protobuf/Internal$EnumVerifier;
 
-    move-result-object v3
+    move-result-object v4
 
-    const-string v4, "packed_"
+    const-string/jumbo v5, "packed_"
 
-    const-string v5, "deprecated_"
+    const-string v6, "deprecated_"
 
-    const-string v6, "lazy_"
+    const-string v7, "lazy_"
 
-    const-string v7, "jstype_"
+    const-string v8, "jstype_"
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldOptions$JSType;->internalGetVerifier()Landroidx/datastore/preferences/protobuf/Internal$EnumVerifier;
 
-    move-result-object v8
+    move-result-object v9
 
-    const-string/jumbo v9, "weak_"
+    const-string/jumbo v10, "weak_"
 
-    const-string/jumbo v10, "unverifiedLazy_"
+    const-string/jumbo v11, "unverifiedLazy_"
 
-    const-string v11, "debugRedact_"
+    const-string v12, "debugRedact_"
 
-    const-string/jumbo v12, "retention_"
+    const-string/jumbo v13, "retention_"
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldOptions$OptionRetention;->internalGetVerifier()Landroidx/datastore/preferences/protobuf/Internal$EnumVerifier;
 
-    move-result-object v13
+    move-result-object v14
 
-    const-string/jumbo v14, "targets_"
+    const-string/jumbo v15, "targets_"
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldOptions$OptionTargetType;->internalGetVerifier()Landroidx/datastore/preferences/protobuf/Internal$EnumVerifier;
 
-    move-result-object v15
+    move-result-object v16
 
-    const-string v16, "editionDefaults_"
+    const-string v17, "editionDefaults_"
 
-    const-class v17, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldOptions$EditionDefault;
+    const-class v18, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldOptions$EditionDefault;
 
-    const-string v18, "features_"
+    const-string v19, "features_"
 
-    const-string v19, "featureSupport_"
+    const-string v20, "featureSupport_"
 
-    const-string/jumbo v20, "uninterpretedOption_"
+    const-string/jumbo v21, "uninterpretedOption_"
 
-    const-class v21, Landroidx/datastore/preferences/protobuf/DescriptorProtos$UninterpretedOption;
+    const-class v22, Landroidx/datastore/preferences/protobuf/DescriptorProtos$UninterpretedOption;
 
-    filled-new-array/range {v1 .. v21}, [Ljava/lang/Object;
+    filled-new-array/range {v2 .. v22}, [Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1790,8 +1789,6 @@
     invoke-direct {v0}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldOptions;-><init>()V
 
     return-object v0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -2146,13 +2143,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public hasDebugRedact()Z
@@ -2166,12 +2162,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2186,12 +2181,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2206,12 +2200,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2226,12 +2219,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2246,12 +2238,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2266,12 +2257,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2286,12 +2276,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2306,12 +2295,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2326,12 +2314,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2346,11 +2333,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

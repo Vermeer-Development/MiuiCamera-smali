@@ -65,7 +65,7 @@
 
     iput-object p0, p1, Landroid/widget/Filter$FilterResults;->values:Ljava/lang/Object;
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     const/4 p0, 0x0
@@ -76,7 +76,6 @@
 
     iput-object p0, p1, Landroid/widget/Filter$FilterResults;->values:Ljava/lang/Object;
 
-    :goto_0
     return-object p1
 .end method
 

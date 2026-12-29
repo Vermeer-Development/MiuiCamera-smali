@@ -22,7 +22,7 @@
         "Landroid/hardware/camera2/CameraCaptureSession$StateCallback;",
         "Landroid/hardware/camera2/CameraCaptureSession;",
         "session",
-        "Lkf/A;",
+        "Lnf/x;",
         "onConfigureFailed",
         "(Landroid/hardware/camera2/CameraCaptureSession;)V",
         "onConfigured",
@@ -90,7 +90,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -122,7 +122,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0

@@ -81,19 +81,15 @@
 .end method
 
 .method public final zze(Ljava/lang/Object;JD)V
-    .locals 6
+    .locals 0
 
     invoke-static {p4, p5}, Ljava/lang/Double;->doubleToLongBits(D)J
 
-    move-result-wide v4
+    move-result-wide p4
 
-    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;->zza:Lsun/misc/Unsafe;
+    iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;->zza:Lsun/misc/Unsafe;
 
-    move-object v1, p1
-
-    move-wide v2, p2
-
-    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->putLong(Ljava/lang/Object;JJ)V
+    invoke-virtual/range {p0 .. p5}, Lsun/misc/Unsafe;->putLong(Ljava/lang/Object;JJ)V
 
     return-void
 .end method

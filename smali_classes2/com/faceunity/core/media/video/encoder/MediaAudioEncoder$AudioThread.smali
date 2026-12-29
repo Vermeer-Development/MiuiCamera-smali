@@ -42,7 +42,7 @@
 
 # virtual methods
 .method public run()V
-    .locals 15
+    .locals 13
 
     const/16 v0, -0x13
 
@@ -76,7 +76,7 @@
     mul-int/lit16 v4, v0, 0x800
 
     :cond_0
-    move v0, v4
+    move v9, v4
 
     goto :goto_0
 
@@ -85,30 +85,30 @@
 
     move v1, v3
 
-    goto/16 :goto_8
+    goto/16 :goto_7
 
     :goto_0
     invoke-static {}, Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder;->access$100()[I
 
-    move-result-object v10
+    move-result-object v0
 
-    array-length v11, v10
+    array-length v10, v0
 
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
-    move v13, v3
+    move v12, v3
 
-    move-object v4, v12
+    move-object v4, v11
 
     :goto_1
-    if-ge v13, v11, :cond_3
+    if-ge v12, v10, :cond_3
 
-    aget v5, v10, v13
+    aget v5, v0, v12
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    new-instance v14, Landroid/media/AudioRecord;
+    new-instance v4, Landroid/media/AudioRecord;
 
     const/16 v7, 0x10
 
@@ -116,42 +116,31 @@
 
     const v6, 0xac44
 
-    move-object v4, v14
-
-    move v9, v0
-
     invoke-direct/range {v4 .. v9}, Landroid/media/AudioRecord;-><init>(IIIII)V
 
-    invoke-virtual {v14}, Landroid/media/AudioRecord;->getState()I
+    invoke-virtual {v4}, Landroid/media/AudioRecord;->getState()I
 
-    move-result v4
+    move-result v5
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
-    if-eq v4, v1, :cond_1
+    if-eq v5, v1, :cond_1
 
-    move-object v14, v12
+    :catch_1
+    move-object v4, v11
 
     :cond_1
-    move-object v4, v14
+    if-eqz v4, :cond_2
 
     goto :goto_2
 
-    :catch_1
-    move-object v4, v12
-
-    :goto_2
-    if-eqz v4, :cond_2
-
-    goto :goto_3
-
     :cond_2
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_1
 
     :cond_3
-    :goto_3
+    :goto_2
     if-eqz v4, :cond_7
 
     :try_start_2
@@ -172,7 +161,7 @@
     move v1, v3
 
     :cond_4
-    :goto_4
+    :goto_3
     :try_start_3
     iget-object v5, p0, Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder$AudioThread;->this$0:Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder;
 
@@ -218,12 +207,12 @@
 
     add-int/lit8 v1, v1, 0x1
 
-    goto :goto_4
+    goto :goto_3
 
     :catchall_0
     move-exception v0
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_5
     iget-object v0, p0, Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder$AudioThread;->this$0:Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder;
@@ -235,14 +224,14 @@
     :try_start_4
     invoke-virtual {v4}, Landroid/media/AudioRecord;->stop()V
 
-    goto :goto_6
+    goto :goto_5
 
     :catchall_1
     move-exception v0
 
-    goto :goto_7
+    goto :goto_6
 
-    :goto_5
+    :goto_4
     invoke-virtual {v4}, Landroid/media/AudioRecord;->stop()V
 
     throw v0
@@ -254,23 +243,23 @@
 
     move v1, v3
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_6
     move v1, v3
 
-    :goto_6
+    :goto_5
     :try_start_5
     invoke-virtual {v4}, Landroid/media/AudioRecord;->release()V
 
-    goto :goto_9
+    goto :goto_8
 
     :catch_2
     move-exception v0
 
-    goto :goto_8
+    goto :goto_7
 
-    :goto_7
+    :goto_6
     invoke-virtual {v4}, Landroid/media/AudioRecord;->release()V
 
     throw v0
@@ -291,9 +280,9 @@
 
     move v1, v3
 
-    goto :goto_9
+    goto :goto_8
 
-    :goto_8
+    :goto_7
     iget-object v4, p0, Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder$AudioThread;->this$0:Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder;
 
     iget-object v4, v4, Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder;->TAG:Ljava/lang/String;
@@ -302,14 +291,14 @@
 
     invoke-static {v4, v5, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_9
+    :goto_8
     if-nez v1, :cond_8
 
     invoke-static {v2}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
     move-result-object v0
 
-    :goto_a
+    :goto_9
     iget-object v1, p0, Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder$AudioThread;->this$0:Lcom/faceunity/core/media/video/encoder/MediaAudioEncoder;
 
     iget-boolean v1, v1, Lcom/faceunity/core/media/video/encoder/MediaEncoder;->mIsCapturing:Z
@@ -349,23 +338,23 @@
     .catch Ljava/lang/InterruptedException; {:try_start_8 .. :try_end_8} :catch_3
     .catchall {:try_start_8 .. :try_end_8} :catchall_3
 
-    goto :goto_b
+    goto :goto_a
 
     :catchall_3
     move-exception v0
 
-    goto :goto_c
+    goto :goto_b
 
     :catch_3
-    :goto_b
+    :goto_a
     :try_start_9
     monitor-exit p0
 
     add-int/lit8 v3, v3, 0x1
 
-    goto :goto_a
+    goto :goto_9
 
-    :goto_c
+    :goto_b
     monitor-exit p0
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_3

@@ -161,18 +161,17 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_2
 
     .line 3
     invoke-interface {p1}, Landroid/database/Cursor;->close()V
 
-    :cond_0
     return-void
 
     .line 4
-    :cond_1
+    :cond_0
     iget-object v0, p0, Landroidx/loader/content/CursorLoader;->mCursor:Landroid/database/Cursor;
 
     .line 5
@@ -183,27 +182,27 @@
 
     move-result v1
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     .line 7
     invoke-super {p0, p1}, Landroidx/loader/content/Loader;->deliverResult(Ljava/lang/Object;)V
 
-    :cond_2
-    if-eqz v0, :cond_3
+    :cond_1
+    if-eqz v0, :cond_2
 
-    if-eq v0, p1, :cond_3
+    if-eq v0, p1, :cond_2
 
     .line 8
     invoke-interface {v0}, Landroid/database/Cursor;->isClosed()Z
 
     move-result p0
 
-    if-nez p0, :cond_3
+    if-nez p0, :cond_2
 
     .line 9
     invoke-interface {v0}, Landroid/database/Cursor;->close()V
 
-    :cond_3
+    :cond_2
     return-void
 .end method
 
@@ -382,15 +381,15 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_3
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     .line 6
     :try_start_1
     invoke-virtual {p0}, Landroidx/loader/content/Loader;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+    invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
     move-result-object v2
 
@@ -408,20 +407,20 @@
 
     invoke-static/range {v2 .. v8}, Landroidx/core/content/ContentResolverCompat;->query(Landroid/content/ContentResolver;Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroidx/core/os/CancellationSignal;)Landroid/database/Cursor;
 
-    move-result-object v1
+    move-result-object v2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
     .line 7
     :try_start_2
-    invoke-interface {v1}, Landroid/database/Cursor;->getCount()I
+    invoke-interface {v2}, Landroid/database/Cursor;->getCount()I
 
     .line 8
-    iget-object v2, p0, Landroidx/loader/content/CursorLoader;->mObserver:Landroidx/loader/content/Loader$ForceLoadContentObserver;
+    iget-object v0, p0, Landroidx/loader/content/CursorLoader;->mObserver:Landroidx/loader/content/Loader$ForceLoadContentObserver;
 
-    invoke-interface {v1, v2}, Landroid/database/Cursor;->registerContentObserver(Landroid/database/ContentObserver;)V
+    invoke-interface {v2, v0}, Landroid/database/Cursor;->registerContentObserver(Landroid/database/ContentObserver;)V
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
@@ -429,19 +428,19 @@
     goto :goto_0
 
     :catchall_0
-    move-exception v1
+    move-exception v0
 
     goto :goto_1
 
     :catch_0
-    move-exception v2
+    move-exception v0
 
     .line 9
     :try_start_3
-    invoke-interface {v1}, Landroid/database/Cursor;->close()V
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
 
     .line 10
-    throw v2
+    throw v0
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
@@ -452,12 +451,12 @@
 
     .line 12
     :try_start_4
-    iput-object v0, p0, Landroidx/loader/content/CursorLoader;->mCancellationSignal:Landroidx/core/os/CancellationSignal;
+    iput-object v1, p0, Landroidx/loader/content/CursorLoader;->mCancellationSignal:Landroidx/core/os/CancellationSignal;
 
     .line 13
     monitor-exit p0
 
-    return-object v1
+    return-object v2
 
     :catchall_1
     move-exception v0
@@ -474,14 +473,14 @@
 
     .line 15
     :try_start_5
-    iput-object v0, p0, Landroidx/loader/content/CursorLoader;->mCancellationSignal:Landroidx/core/os/CancellationSignal;
+    iput-object v1, p0, Landroidx/loader/content/CursorLoader;->mCancellationSignal:Landroidx/core/os/CancellationSignal;
 
     .line 16
     monitor-exit p0
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
-    throw v1
+    throw v0
 
     :catchall_2
     move-exception v0
@@ -600,16 +599,21 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
     iget-object v0, p0, Landroidx/loader/content/CursorLoader;->mCursor:Landroid/database/Cursor;
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    invoke-virtual {p0}, Landroidx/loader/content/Loader;->forceLoad()V
+    return-void
 
     :cond_2
+    :goto_0
+    invoke-virtual {p0}, Landroidx/loader/content/Loader;->forceLoad()V
+
     return-void
 .end method
 

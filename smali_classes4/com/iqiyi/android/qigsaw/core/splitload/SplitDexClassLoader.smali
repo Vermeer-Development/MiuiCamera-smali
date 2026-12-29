@@ -81,7 +81,7 @@
 .end method
 
 .method public static create(Ljava/lang/String;Ljava/util/List;Ljava/io/File;Ljava/io/File;Ljava/util/List;)Lcom/iqiyi/android/qigsaw/core/splitload/SplitDexClassLoader;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -108,7 +108,7 @@
 
     move-result-wide v0
 
-    new-instance v9, Lcom/iqiyi/android/qigsaw/core/splitload/SplitDexClassLoader;
+    new-instance v2, Lcom/iqiyi/android/qigsaw/core/splitload/SplitDexClassLoader;
 
     if-nez p3, :cond_0
 
@@ -133,8 +133,6 @@
 
     move-result-object v8
 
-    move-object v2, v9
-
     move-object v3, p0
 
     move-object v4, p1
@@ -147,15 +145,15 @@
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    sub-long/2addr p1, v0
+    sub-long/2addr p0, v0
 
-    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object p1
+    move-result-object p0
 
-    filled-new-array {p1, p0}, [Ljava/lang/Object;
+    filled-new-array {p0, v3}, [Ljava/lang/Object;
 
     move-result-object p0
 
@@ -165,7 +163,7 @@
 
     invoke-static {p1, p2, p0}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    return-object v9
+    return-object v2
 .end method
 
 
@@ -308,7 +306,9 @@
 
     invoke-virtual {p0, p1}, Ldalvik/system/BaseDexClassLoader;->findLibrary(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_2
     return-object v0

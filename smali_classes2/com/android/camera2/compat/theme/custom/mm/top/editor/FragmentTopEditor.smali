@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Y;
-.implements LV3/j1;
+.implements LX3/Y;
+.implements LX3/j1;
 
 
 # annotations
@@ -86,37 +86,47 @@
     return-void
 .end method
 
-.method public static synthetic Ce(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Ljava/util/List;
+.method public static synthetic Df(LQ1/b;Ljava/lang/Object;)Ljava/util/List;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$9$lambda$5(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Ljava/util/List;
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$9$lambda$6(LCf/l;Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic Cf(LF9/b;Ljava/lang/Object;)Ljava/util/List;
+.method public static synthetic Ef(LX3/m1;)Lnf/x;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$9$lambda$6(Lzf/l;Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$13(LX3/m1;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic Df(LV3/m1;)Lkf/A;
+.method public static synthetic Ge(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Ljava/util/List;
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$13(LV3/m1;)Lkf/A;
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$9$lambda$5(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Ljava/util/List;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic Fe(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)Z
+.method public static synthetic Gf(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Ljava/util/List;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$0(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic Je(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)Z
     .locals 0
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$9(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)Z
@@ -126,27 +136,17 @@
     return p0
 .end method
 
-.method public static synthetic Ff(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Ljava/util/List;
+.method public static synthetic Lf(LMa/o;Ljava/lang/Object;)Ljava/util/List;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$0(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Ljava/util/List;
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$1(LCf/l;Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic Kf(Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;Ljava/lang/Object;)Ljava/util/List;
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$1(Lzf/l;Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static synthetic Pd()V
+.method public static synthetic Rd()V
     .locals 0
 
     invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$4()V
@@ -154,22 +154,12 @@
     return-void
 .end method
 
-.method public static synthetic Wc(LO1/k;Ljava/lang/Object;)V
+.method public static synthetic id(Lcom/android/camera2/compat/theme/custom/mm/top/s0;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$17(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$17(LCf/l;Ljava/lang/Object;)V
 
     return-void
-.end method
-
-.method public static synthetic fe(LV3/h1;)Lkf/A;
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$11(LV3/h1;)Lkf/A;
-
-    move-result-object p0
-
-    return-object p0
 .end method
 
 .method private final initConfirmBar(Landroid/view/View;)V
@@ -187,35 +177,35 @@
 
     if-eqz p1, :cond_0
 
-    const v0, 0x7f141139
+    const v0, 0x7f1412c8
 
     invoke-virtual {p1, v0}, Lcom/android/camera/ui/ConfirmBar;->setTitle(I)V
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/manually/w;
+    new-instance v0, LWc/a;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x3
 
-    invoke-direct {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/w;-><init>(I)V
+    invoke-direct {v0, v1}, LWc/a;-><init>(I)V
 
-    new-instance v1, LMd/c;
+    new-instance v1, LCd/c;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x3
 
-    invoke-direct {v1, p0, v2}, LMd/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LCd/c;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v2, Lcom/android/camera/ui/j;
+    new-instance v2, Lcom/android/camera/ui/i;
 
-    invoke-direct {v2, v1, v0, p1}, Lcom/android/camera/ui/j;-><init>(Lzf/a;Ljava/lang/Runnable;Lcom/android/camera/ui/ConfirmBar;)V
+    invoke-direct {v2, v1, v0, p1}, Lcom/android/camera/ui/i;-><init>(LCf/a;Ljava/lang/Runnable;Lcom/android/camera/ui/ConfirmBar;)V
 
     iget-object v0, p1, Lcom/android/camera/ui/ConfirmBar;->b:Landroid/widget/ImageButton;
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance v0, LJ1/c;
+    new-instance v0, LC3/u2;
 
-    const/16 v1, 0xb
+    const/16 v1, 0x11
 
-    invoke-direct {v0, p0, v1}, LJ1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Lcom/android/camera/ui/ConfirmBar;->setConfirmCallback(Ljava/lang/Runnable;)V
 
@@ -226,27 +216,27 @@
 .method private static final initConfirmBar$lambda$19$lambda$18(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)V
     .locals 3
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/x;
+    const-class v1, Ld0/w;
 
-    invoke-virtual {v0, v1}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LO1/k;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/s0;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LO1/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/s0;-><init>(Ljava/lang/Object;I)V
 
-    new-instance p0, LA3/D;
+    new-instance p0, LA2/g;
 
-    const/16 v2, 0x1b
+    const/16 v2, 0x17
 
-    invoke-direct {p0, v1, v2}, LA3/D;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, v1, v2}, LA2/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -255,7 +245,7 @@
     return-void
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Lkf/A;
+.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Lnf/x;
     .locals 3
 
     const-string v0, "component"
@@ -276,7 +266,7 @@
 
     const/16 v1, 0xa
 
-    invoke-static {p0, v1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p0, v1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v1
 
@@ -318,102 +308,102 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LW9/s;->c()Z
+    invoke-static {}, LY9/o;->c()Z
 
     move-result p0
 
-    invoke-virtual {p1, v0, p0}, Lb0/x;->F(Ljava/util/List;Z)V
+    invoke-virtual {p1, v0, p0}, Ld0/w;->F(Ljava/util/List;Z)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LKa/k;
+    new-instance p1, LMa/h;
 
-    const/4 v0, 0x3
+    const/4 v0, 0x1
 
-    invoke-direct {p1, v0}, LKa/k;-><init>(I)V
+    invoke-direct {p1, v0}, LMa/h;-><init>(I)V
 
-    new-instance v0, LA3/d1;
+    new-instance v0, LA2/c;
 
-    const/16 v1, 0x13
+    const/16 v1, 0x15
 
-    invoke-direct {v0, p1, v1}, LA3/d1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LA2/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/m1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/m1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LKa/m;
+    new-instance p1, LMa/j;
 
-    const/4 v0, 0x5
+    const/4 v0, 0x2
 
-    invoke-direct {p1, v0}, LKa/m;-><init>(I)V
+    invoke-direct {p1, v0}, LMa/j;-><init>(I)V
 
-    new-instance v0, LA/m0;
+    new-instance v0, LP0/f;
 
-    const/16 v1, 0x18
+    const/16 v1, 0x15
 
-    invoke-direct {v0, p1, v1}, LA/m0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LP0/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$11(LV3/h1;)Lkf/A;
+.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$11(LX3/h1;)Lnf/x;
     .locals 1
 
     const-string v0, "it"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0}, LV3/h1;->onConfigItemsUpdate()V
+    invoke-interface {p0}, LX3/h1;->onConfigItemsUpdate()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$12(Lzf/l;Ljava/lang/Object;)V
+.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$12(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$13(LV3/m1;)Lkf/A;
+.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$13(LX3/m1;)Lnf/x;
     .locals 1
 
     const-string v0, "it"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0}, LV3/m1;->onConfigItemsUpdate()V
+    invoke-interface {p0}, LX3/m1;->onConfigItemsUpdate()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$14(Lzf/l;Ljava/lang/Object;)V
+.method private static final initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$14(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$18$lambda$17(Lzf/l;Ljava/lang/Object;)V
+.method private static final initConfirmBar$lambda$19$lambda$18$lambda$17(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -429,33 +419,33 @@
 .method private static final initConfirmBar$lambda$19$lambda$9(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)Z
     .locals 5
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/x;
+    const-class v1, Ld0/w;
 
-    invoke-virtual {v0, v1}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LF9/b;
+    new-instance v1, LQ1/b;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LF9/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LQ1/b;-><init>(Lcom/android/camera/fragment/BaseFragment;I)V
 
-    new-instance v2, Lc0/a;
+    new-instance v2, LC3/k1;
 
     const/4 v3, 0x2
 
-    invoke-direct {v2, v1, v3}, Lc0/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v3}, LC3/k1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object v0
 
-    sget-object v1, Llf/v;->a:Llf/v;
+    sget-object v1, Lof/w;->a:Lof/w;
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -479,7 +469,7 @@
 
     const/16 v2, 0xa
 
-    invoke-static {p0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p0, v2}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v2
 
@@ -570,22 +560,22 @@
     return p0
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$9$lambda$5(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Ljava/util/List;
+.method private static final initConfirmBar$lambda$19$lambda$9$lambda$5(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Ljava/util/List;
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, p0}, Lb0/x;->D(I)Ljava/util/List;
+    invoke-virtual {p1, p0}, Ld0/w;->D(I)Ljava/util/List;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final initConfirmBar$lambda$19$lambda$9$lambda$6(Lzf/l;Ljava/lang/Object;)Ljava/util/List;
+.method private static final initConfirmBar$lambda$19$lambda$9$lambda$6(LCf/l;Ljava/lang/Object;)Ljava/util/List;
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -652,7 +642,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {v1}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -674,11 +664,11 @@
 
     invoke-virtual {p0, v2}, Lcom/android/camera/ui/BlurBackgroundView;->setBlurRadius(I)V
 
-    sget-object v2, Lfj/a;->a:[I
+    sget-object v2, Ljj/a;->a:[I
 
-    sget-object v3, Lfj/c;->a:[I
+    sget-object v3, Ljj/c;->a:[I
 
-    invoke-static {p0}, LWh/i;->b(Landroid/view/View;)V
+    invoke-static {p0}, Lai/i;->b(Landroid/view/View;)V
 
     :goto_0
     const/4 v4, 0x2
@@ -689,7 +679,7 @@
 
     aget v5, v3, v1
 
-    invoke-static {v4, p0, v5}, LWh/i;->a(ILandroid/view/View;I)Z
+    invoke-static {v4, p0, v5}, Lai/i;->a(ILandroid/view/View;I)Z
 
     add-int/lit8 v1, v1, 0x1
 
@@ -704,7 +694,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setBackgroundColor(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->topEditorBlurBg:Lcom/android/camera/ui/BlurBackgroundView;
@@ -725,44 +715,35 @@
     invoke-virtual {p1, p0}, Landroid/view/View;->setBackgroundColor(I)V
 
     :cond_4
-    :goto_1
     return-void
 .end method
 
-.method public static synthetic me(Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;Ljava/lang/Object;)V
+.method public static synthetic je(LX3/h1;)Lnf/x;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$3(Lzf/l;Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public static synthetic oe(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Lkf/A;
-    .locals 0
-
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$2(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Lkf/A;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$11(LX3/h1;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final provideAnimateElement$lambda$0(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Ljava/util/List;
+.method private static final provideAnimateElement$lambda$0(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Ljava/util/List;
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, p0}, Lb0/x;->D(I)Ljava/util/List;
+    invoke-virtual {p1, p0}, Ld0/w;->D(I)Ljava/util/List;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final provideAnimateElement$lambda$1(Lzf/l;Ljava/lang/Object;)Ljava/util/List;
+.method private static final provideAnimateElement$lambda$1(LCf/l;Ljava/lang/Object;)Ljava/util/List;
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -771,30 +752,30 @@
     return-object p0
 .end method
 
-.method private static final provideAnimateElement$lambda$2(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Lkf/A;
+.method private static final provideAnimateElement$lambda$2(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Lnf/x;
     .locals 1
 
     const-string v0, "it"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LW9/s;->c()Z
+    invoke-static {}, LY9/o;->c()Z
 
     move-result v0
 
-    invoke-virtual {p2, p0, v0}, Lb0/x;->F(Ljava/util/List;Z)V
+    invoke-virtual {p2, p0, v0}, Ld0/w;->F(Ljava/util/List;Z)V
 
     iget-object p0, p1, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->topEditor:Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p2}, Lb0/x;->getItems()Ljava/util/List;
+    invoke-virtual {p2}, Ld0/w;->getItems()Ljava/util/List;
 
     move-result-object v0
 
     check-cast v0, Ljava/util/Collection;
 
-    invoke-static {v0}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v0}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -811,7 +792,7 @@
 
     const-string p2, "data = "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -821,20 +802,46 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method private static final provideAnimateElement$lambda$3(Lzf/l;Ljava/lang/Object;)V
+.method private static final provideAnimateElement$lambda$3(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public static synthetic re(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)V
+.method public static synthetic qe(Landroidx/appfunctions/G;Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$3(LCf/l;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public static synthetic se(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Lnf/x;
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->provideAnimateElement$lambda$2(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Lnf/x;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic uf(LMa/h;Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$12(LCf/l;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public static synthetic ve(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)V
     .locals 0
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)V
@@ -842,28 +849,20 @@
     return-void
 .end method
 
-.method public static synthetic sf(LKa/k;Ljava/lang/Object;)V
+.method public static synthetic wf(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Lnf/x;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$12(Lzf/l;Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public static synthetic uf(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Lkf/A;
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Lkf/A;
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Ld0/w;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic vd(LKa/m;Ljava/lang/Object;)V
+.method public static synthetic yd(LMa/j;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$14(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->initConfirmBar$lambda$19$lambda$18$lambda$16$lambda$15$lambda$14(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -984,33 +983,33 @@
     invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->unLoadTopEditor()V
 
     :cond_1
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p1
 
-    const-class p2, Lb0/x;
+    const-class p2, Ld0/w;
 
-    invoke-virtual {p1, p2}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p1, p2}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p3, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;
+    new-instance p3, LMa/o;
 
-    const/4 v0, 0x0
+    const/4 v0, 0x2
 
-    invoke-direct {p3, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p3, p0, v0}, LMa/o;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v0, LA3/a1;
+    new-instance v0, LQ1/v;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p3, v1}, LA3/a1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p3, v1}, LQ1/v;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p1
 
-    sget-object p3, Llf/v;->a:Llf/v;
+    sget-object p3, Lof/w;->a:Lof/w;
 
     invoke-virtual {p1, p3}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1057,62 +1056,64 @@
 
     invoke-static {p3, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p3
 
-    invoke-virtual {p3, p2}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p3, p2}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance p3, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;
+    new-instance p3, Landroidx/appfunctions/G;
 
-    invoke-direct {p3, p1, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;-><init>(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)V
+    const/4 v0, 0x1
 
-    new-instance p0, LA3/H;
+    invoke-direct {p3, v0, p1, p0}, Landroidx/appfunctions/G;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    const/16 p1, 0x14
+    new-instance p0, LA2/B;
 
-    invoke-direct {p0, p3, p1}, LA3/H;-><init>(Ljava/lang/Object;I)V
+    const/16 p1, 0x16
+
+    invoke-direct {p0, p3, p1}, LA2/B;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, p0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method public register(LS3/f;)V
+.method public register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     if-eqz p1, :cond_0
 
-    const-class v0, LV3/j1;
+    const-class v0, LX3/j1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     :cond_0
     return-void
 .end method
 
-.method public unRegister(LS3/f;)V
+.method public unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     if-eqz p1, :cond_0
 
-    const-class v0, LV3/j1;
+    const-class v0, LX3/j1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     :cond_0
     return-void

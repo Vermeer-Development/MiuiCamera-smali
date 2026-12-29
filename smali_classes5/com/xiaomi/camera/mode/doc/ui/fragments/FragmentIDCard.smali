@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lwb/a;
-.implements Lwb/b;
-.implements LV3/Y;
+.implements Lyb/a;
+.implements Lyb/b;
+.implements LX3/Y;
 
 
 # instance fields
@@ -25,7 +25,7 @@
 
 .field public h:Z
 
-.field public i:LX0/f;
+.field public i:LZ0/d;
 
 .field public j:F
 
@@ -43,7 +43,7 @@
     return-void
 .end method
 
-.method public static bb(Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;Z)V
+.method public static hb(Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;Z)V
     .locals 3
 
     const/4 v0, 0x0
@@ -58,7 +58,7 @@
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -69,13 +69,13 @@
 
     invoke-static {p1, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->jb(Z)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Nb(Z)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p1}, LG7/b;->j0()Z
+    invoke-virtual {p1}, LI7/c;->i0()Z
 
     move-result p1
 
@@ -83,18 +83,18 @@
 
     if-eqz p1, :cond_2
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    iget p1, p1, Lf0/q0;->s:I
+    iget p1, p1, Lh0/w0;->s:I
 
     if-nez p1, :cond_1
 
     const/16 p1, 0xba
 
     :cond_1
-    sget v1, Leb/h;->pref_document_mode:I
+    sget v1, Lgb/h;->pref_document_mode:I
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -103,7 +103,7 @@
     goto :goto_0
 
     :cond_2
-    sget p1, Leb/h;->module_name_capture:I
+    sget p1, Lgb/h;->module_name_capture:I
 
     invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -112,196 +112,61 @@
     move p1, v0
 
     :goto_0
-    invoke-static {}, LZ/a;->i()Lha/a;
+    invoke-static {}, Lb0/a;->h()Lja/a;
 
     move-result-object v1
 
-    check-cast v1, Lj0/a$a;
+    check-cast v1, Ll0/a$a;
 
-    iget-object v1, v1, Lj0/a$a;->b:Le0/o;
+    iget-object v1, v1, Ll0/a$a;->b:Lg0/s;
 
-    invoke-virtual {v1, v0}, Le0/o;->Y(I)V
+    invoke-virtual {v1, v0}, Lg0/s;->Y(I)V
 
-    invoke-static {}, LV3/A0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/A0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/f;
+    new-instance v1, Lcom/android/camera/fragment/top/u;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p1, p0, v2}, LA3/f;-><init>(ILjava/lang/String;I)V
+    invoke-direct {v1, p1, p0, v2}, Lcom/android/camera/fragment/top/u;-><init>(ILjava/lang/String;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_1
     return-void
 .end method
 
 
 # virtual methods
-.method public final Oa()V
-    .locals 4
+.method public final A5()V
+    .locals 2
 
-    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->e:Ljava/lang/String;
-
-    const-string v1, "ID_CARD_PICTURE_2"
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->ib(Z)V
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->jb(Z)V
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
     move-result-object v0
 
-    iget v0, v0, Lf0/q0;->s:I
-
-    if-nez v0, :cond_1
-
-    const/16 v0, 0xba
-
-    :cond_1
-    invoke-static {}, LV3/A0;->impl()Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, LA/J0;
-
-    const/4 v3, 0x2
-
-    invoke-direct {v2, p0, v0, v3}, LA/J0;-><init>(Ljava/lang/Object;II)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final Q4(Z)V
-    .locals 4
-
-    if-eqz p1, :cond_0
-
-    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->c:Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    iget-object v1, v0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
-
-    invoke-static {v1}, Lkc/d;->b(Landroid/animation/Animator;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    invoke-static {v0}, Lkc/d;->a(Landroid/view/View;)Landroid/animation/ValueAnimator;
-
-    move-result-object v1
-
-    iput-object v1, v0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
-
-    goto :goto_0
-
-    :cond_0
-    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->c:Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;
-
-    iget-object v1, v0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
-
-    const/4 v2, 0x1
-
-    new-array v2, v2, [Landroid/animation/Animator;
-
-    const/4 v3, 0x0
-
-    aput-object v1, v2, v3
-
-    sget-object v1, Lkc/c;->a:Lkc/c;
-
-    invoke-static {v2, v1}, Ljc/c;->k([Ljava/lang/Object;Ljc/w;)V
-
-    const/4 v1, 0x4
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_1
-    :goto_0
-    invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->n1(Z)V
-
-    return-void
-.end method
-
-.method public final Y6()Ljava/lang/String;
-    .locals 0
-
-    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->e:Ljava/lang/String;
-
-    return-object p0
-.end method
-
-.method public final ca()V
-    .locals 1
-
-    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->e:Ljava/lang/String;
-
-    invoke-static {v0}, Ll4/A;->p(Ljava/lang/String;)Z
-
-    move-result v0
-
     if-eqz v0, :cond_0
 
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->ib(Z)V
+    move-result-object p0
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->d()LZ9/d;
+
+    move-result-object p0
+
+    sget-object v1, LZ9/c;->b:LZ9/c;
+
+    invoke-virtual {p0, v1}, LZ9/d;->a(LZ9/c;)V
+
+    invoke-static {v0}, Lqb/a;->a(Landroidx/fragment/app/FragmentActivity;)V
 
     :cond_0
     return-void
 .end method
 
-.method public final getFragmentId()I
-    .locals 0
-
-    const p0, 0xffff0
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    sget p0, Leb/f;->fragment_id_card:I
-
-    return p0
-.end method
-
-.method public final getLogTag()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    const-string p0, "FragmentIDCard"
-
-    return-object p0
-.end method
-
-.method public final ib(Z)V
+.method public final Jb(Z)V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;
@@ -322,7 +187,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
 
-    sget v1, Leb/h;->id_card_mode_hint_front:I
+    sget v1, Lgb/h;->id_card_mode_hint_front:I
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
@@ -335,7 +200,7 @@
     :cond_1
     iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
 
-    sget v1, Leb/h;->id_card_mode_hint_back:I
+    sget v1, Lgb/h;->id_card_mode_hint_back:I
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
@@ -348,7 +213,7 @@
 
     const-string v0, "changeIDCardView: id card page changed, isFirst="
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p1
 
@@ -361,6 +226,193 @@
     return-void
 .end method
 
+.method public final Ma()V
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->e:Ljava/lang/String;
+
+    const-string v1, "ID_CARD_PICTURE_2"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Jb(Z)V
+
+    return-void
+
+    :cond_0
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Nb(Z)V
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v0
+
+    iget v0, v0, Lh0/w0;->s:I
+
+    if-nez v0, :cond_1
+
+    const/16 v0, 0xba
+
+    :cond_1
+    invoke-static {}, LX3/A0;->impl()Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/filter/a;
+
+    const/4 v3, 0x2
+
+    invoke-direct {v2, p0, v0, v3}, Lcom/android/camera2/compat/theme/custom/mm/filter/a;-><init>(Ljava/lang/Object;II)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final Nb(Z)V
+    .locals 1
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;
+
+    invoke-static {p1}, Lmc/b;->b(Landroid/view/View;)Landroid/animation/ValueAnimator;
+
+    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
+
+    invoke-static {p0}, Lmc/b;->b(Landroid/view/View;)Landroid/animation/ValueAnimator;
+
+    return-void
+
+    :cond_0
+    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;
+
+    const/4 v0, 0x4
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+.end method
+
+.method public final Q4(Z)V
+    .locals 4
+
+    if-eqz p1, :cond_0
+
+    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->c:Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    iget-object v1, v0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
+
+    invoke-static {v1}, Lmc/b;->c(Landroid/animation/Animator;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    invoke-static {v0}, Lmc/b;->b(Landroid/view/View;)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->c:Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;
+
+    iget-object v1, v0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
+
+    const/4 v2, 0x1
+
+    new-array v2, v2, [Landroid/animation/Animator;
+
+    const/4 v3, 0x0
+
+    aput-object v1, v2, v3
+
+    invoke-static {v2}, Lmc/b;->a([Landroid/animation/Animator;)V
+
+    const/4 v1, 0x4
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1
+    :goto_0
+    invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->o1(Z)V
+
+    return-void
+.end method
+
+.method public final Z9()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->e:Ljava/lang/String;
+
+    invoke-static {v0}, Ln4/C;->p(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Jb(Z)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final a7()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->e:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final getFragmentId()I
+    .locals 0
+
+    const p0, 0xffff0
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    sget p0, Lgb/f;->fragment_id_card:I
+
+    return p0
+.end method
+
+.method public final getLogTag()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string p0, "FragmentIDCard"
+
+    return-object p0
+.end method
+
 .method public final initView(Landroid/view/View;)V
     .locals 3
     .param p1    # Landroid/view/View;
@@ -370,7 +422,7 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    sget v0, Leb/d;->id_card_view:I
+    sget v0, Lgb/d;->id_card_view:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -380,7 +432,7 @@
 
     iput-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;
 
-    sget v0, Leb/d;->hint:I
+    sget v0, Lgb/d;->hint:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -390,7 +442,7 @@
 
     iput-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
 
-    sget v0, Leb/d;->privacy_watermark_view:I
+    sget v0, Lgb/d;->privacy_watermark_view:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -404,7 +456,7 @@
 
     move-result-object v0
 
-    sget v1, Leb/b;->id_card_hint_margin_top:I
+    sget v1, Lgb/b;->id_card_hint_margin_top:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -412,7 +464,7 @@
 
     iput v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->j:F
 
-    sget v0, Leb/d;->popup_tip_privacy_watermark_edit:I
+    sget v0, Lgb/d;->popup_tip_privacy_watermark_edit:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -420,13 +472,13 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
 
-    sget v0, Leb/c;->btn_bottom_capsule_tip_bg_cv:I
+    sget v0, Lgb/c;->btn_bottom_capsule_tip_bg_cv:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setBackgroundResource(I)V
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
 
-    sget v0, Leb/d;->popup_tips_enter_button:I
+    sget v0, Lgb/d;->popup_tips_enter_button:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -434,13 +486,13 @@
 
     check-cast p1, Landroid/widget/ImageView;
 
-    sget v0, Leb/c;->ic_enter_popup_tip_cv:I
+    sget v0, Lgb/c;->ic_enter_popup_tip_cv:I
 
     invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
 
-    sget v0, Leb/d;->popup_tips_text:I
+    sget v0, Lgb/d;->popup_tips_text:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -448,7 +500,7 @@
 
     check-cast p1, Landroid/widget/TextView;
 
-    sget v0, Leb/a;->text_shadow_color_cv:I
+    sget v0, Lgb/a;->text_shadow_color_cv:I
 
     const/high16 v1, 0x3f800000    # 1.0f
 
@@ -458,11 +510,11 @@
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
 
-    new-instance v0, LV1/i;
+    new-instance v0, LM2/d;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x6
 
-    invoke-direct {v0, p0, v1}, LV1/i;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LM2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -475,113 +527,12 @@
     return-void
 .end method
 
-.method public final jb(Z)V
-    .locals 1
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;
-
-    invoke-static {p1}, Lkc/d;->a(Landroid/view/View;)Landroid/animation/ValueAnimator;
-
-    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
-
-    invoke-static {p0}, Lkc/d;->a(Landroid/view/View;)Landroid/animation/ValueAnimator;
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;
-
-    const/4 v0, 0x4
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final m7()Z
+.method public final n7()Z
     .locals 0
 
     iget-boolean p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->f:Z
 
     return p0
-.end method
-
-.method public final n1(Z)V
-    .locals 1
-
-    iget-boolean v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->g:Z
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object v0
-
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->c:Lkf/n;
-
-    invoke-virtual {v0}, Lkf/n;->getValue()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljc/f;
-
-    iget-object v0, v0, Ljc/f;->a:Landroid/content/Intent;
-
-    invoke-static {v0}, Ljc/f;->n(Landroid/content/Intent;)Z
-
-    move-result v0
-
-    if-eqz p1, :cond_2
-
-    if-eqz v0, :cond_1
-
-    invoke-static {}, Lt6/g;->e()Z
-
-    move-result p1
-
-    if-nez p1, :cond_2
-
-    :cond_1
-    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
-
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    move-result p1
-
-    if-eqz p1, :cond_3
-
-    new-instance p1, LO/a;
-
-    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
-
-    invoke-direct {p1, p0}, LO/a;-><init>(Landroid/view/View;)V
-
-    invoke-static {p1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
-
-    goto :goto_0
-
-    :cond_2
-    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
-
-    invoke-static {p0}, LO/b;->e(Landroid/view/View;)V
-
-    :cond_3
-    :goto_0
-    return-void
 .end method
 
 .method public final notifyAfterFrameAvailable(I)V
@@ -608,7 +559,7 @@
     goto/16 :goto_3
 
     :cond_0
-    invoke-static {}, Lcom/android/camera/data/data/A;->i()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->i()Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -616,9 +567,9 @@
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->b:Landroid/widget/TextView;
 
-    new-instance v2, Lhd/c;
+    new-instance v2, Lnb/c;
 
-    invoke-direct {v2, p0, v0}, Lhd/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v1}, Lnb/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -628,24 +579,24 @@
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->e:Ljava/lang/String;
 
-    invoke-static {p1}, Ll4/A;->p(Ljava/lang/String;)Z
+    invoke-static {p1}, Ln4/C;->p(Ljava/lang/String;)Z
 
     move-result p1
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->ib(Z)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Jb(Z)V
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->jb(Z)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Nb(Z)V
 
     iput-boolean v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->f:Z
 
     :cond_1
     iput-boolean v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->h:Z
 
-    invoke-static {}, LK3/a;->t()Z
+    invoke-static {}, LIg/y;->p()Z
 
     move-result p1
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->i()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->i()Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -671,7 +622,7 @@
 
     iget-object v3, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->c:Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v4
 
@@ -725,7 +676,7 @@
     :goto_1
     iget-object v2, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->c:Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;
 
-    invoke-static {}, LK3/a;->p()Ljava/lang/String;
+    invoke-static {}, LIg/y;->h()Ljava/lang/String;
 
     move-result-object v3
 
@@ -737,23 +688,23 @@
 
     invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_5
+    if-eqz v0, :cond_5
 
-    iget-object v1, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
+    iget-object v0, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
 
-    invoke-static {v1}, Lkc/d;->b(Landroid/animation/Animator;)Z
+    invoke-static {v0}, Lmc/b;->c(Landroid/animation/Animator;)Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_5
+    if-nez v0, :cond_5
 
-    invoke-static {p1}, Lkc/d;->a(Landroid/view/View;)Landroid/animation/ValueAnimator;
+    invoke-static {p1}, Lmc/b;->b(Landroid/view/View;)Landroid/animation/ValueAnimator;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
+    iput-object v0, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
 
     goto :goto_2
 
@@ -762,51 +713,124 @@
 
     iget-object v2, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->d:Landroid/animation/ValueAnimator;
 
-    new-array v3, v0, [Landroid/animation/Animator;
+    new-array v0, v0, [Landroid/animation/Animator;
 
-    aput-object v2, v3, v1
+    aput-object v2, v0, v1
 
-    sget-object v1, Lkc/c;->a:Lkc/c;
+    invoke-static {v0}, Lmc/b;->a([Landroid/animation/Animator;)V
 
-    invoke-static {v3, v1}, Ljc/c;->k([Ljava/lang/Object;Ljc/w;)V
+    const/4 v0, 0x4
 
-    const/4 v1, 0x4
-
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_5
     :goto_2
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
 
-    new-instance v1, Ll2/a;
+    new-instance v0, LC/t1;
 
-    invoke-direct {v1, p0, v0}, Ll2/a;-><init>(Ljava/lang/Object;I)V
+    const/16 v1, 0x17
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    invoke-direct {v0, p0, v1}, LC/t1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :goto_3
-    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LX0/f;
+    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LZ0/d;
 
     if-nez p1, :cond_6
 
-    new-instance p1, LX0/f;
+    new-instance p1, LZ0/d;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, LX0/f;-><init>(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-direct {p1, v0}, LZ0/d;-><init>(Landroidx/fragment/app/FragmentActivity;)V
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LX0/f;
+    iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LZ0/d;
 
     :cond_6
-    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LX0/f;
+    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LZ0/d;
 
-    new-instance v0, LJa/c;
+    new-instance v0, LAc/p;
 
-    invoke-direct {v0, p0}, LJa/c;-><init>(Ljava/lang/Object;)V
+    const/16 v1, 0xc
 
-    invoke-virtual {p1, v0}, LX0/f;->b(LX0/g;)V
+    invoke-direct {v0, p0, v1}, LAc/p;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, v0}, LZ0/d;->b(LZ0/e;)V
+
+    return-void
+.end method
+
+.method public final o1(Z)V
+    .locals 1
+
+    iget-boolean v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->g:Z
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->c:Lnf/l;
+
+    invoke-virtual {v0}, Lnf/l;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Llc/f;
+
+    iget-object v0, v0, Llc/f;->a:Landroid/content/Intent;
+
+    invoke-static {v0}, Llc/f;->n(Landroid/content/Intent;)Z
+
+    move-result v0
+
+    if-eqz p1, :cond_3
+
+    if-eqz v0, :cond_1
+
+    invoke-static {}, Lv6/g;->d()Z
+
+    move-result p1
+
+    if-nez p1, :cond_3
+
+    :cond_1
+    iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    new-instance p1, LQ/a;
+
+    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
+
+    invoke-direct {p1, p0}, LQ/a;-><init>(Landroid/view/View;)V
+
+    invoke-static {p1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
+
+    :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
+    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->d:Landroid/view/View;
+
+    invoke-static {p0}, LQ/b;->e(Landroid/view/View;)V
 
     return-void
 .end method
@@ -818,15 +842,15 @@
 
     if-ne p1, v0, :cond_1
 
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v1, Lq2/a;
+    new-instance v1, LC/e1;
 
-    const/4 v2, 0x0
+    const/16 v2, 0x1a
 
-    invoke-direct {v1, v2}, Lq2/a;-><init>(I)V
+    invoke-direct {v1, v2}, LC/e1;-><init>(I)V
 
     invoke-virtual {p1, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -849,7 +873,7 @@
     return v0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Oa()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Ma()V
 
     return v0
 
@@ -890,9 +914,9 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->n1(Z)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->o1(Z)V
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->jb(Z)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->Nb(Z)V
 
     const-string v1, "ID_CARD_PICTURE_1"
 
@@ -900,11 +924,11 @@
 
     iput-boolean v0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->f:Z
 
-    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LX0/f;
+    iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->i:LZ0/d;
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, LX0/f;->b:Lmiuix/appcompat/app/AlertDialog;
+    iget-object v0, p0, LZ0/d;->b:Lmiuix/appcompat/app/AlertDialog;
 
     if-eqz v0, :cond_0
 
@@ -912,7 +936,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LX0/f;->b:Lmiuix/appcompat/app/AlertDialog;
+    iput-object v0, p0, LZ0/d;->b:Lmiuix/appcompat/app/AlertDialog;
 
     :cond_0
     return-void
@@ -951,9 +975,7 @@
 
     aput-object p1, p3, p2
 
-    sget-object p1, Lkc/c;->a:Lkc/c;
-
-    invoke-static {p3, p1}, Ljc/c;->k([Ljava/lang/Object;Ljc/w;)V
+    invoke-static {p3}, Lmc/b;->a([Landroid/animation/Animator;)V
 
     const/4 p1, 0x4
 
@@ -962,69 +984,42 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, Lwb/a;
+    const-class v0, Lyb/a;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    const-class v0, Lwb/b;
+    const-class v0, Lyb/b;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, Lwb/a;
+    const-class v0, Lyb/a;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    const-class v0, Lwb/b;
+    const-class v0, Lyb/b;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
-    return-void
-.end method
-
-.method public final x5()V
-    .locals 2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->d()LX9/d;
-
-    move-result-object p0
-
-    sget-object v1, LX9/c;->b:LX9/c;
-
-    invoke-virtual {p0, v1}, LX9/d;->a(LX9/c;)V
-
-    invoke-static {v0}, Lob/a;->a(Landroidx/fragment/app/FragmentActivity;)V
-
-    :cond_0
     return-void
 .end method

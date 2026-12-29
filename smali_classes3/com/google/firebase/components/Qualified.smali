@@ -227,7 +227,7 @@
 
     const-string v2, " "
 
-    invoke-static {v1, v0, v2}, LA/P;->k(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v1, v0, v2}, LAc/u;->f(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/google/firebase/components/Qualified;->type:Ljava/lang/Class;
 

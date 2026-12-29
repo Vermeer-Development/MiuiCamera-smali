@@ -53,7 +53,7 @@
         "()Ljava/util/List;",
         "contentLength",
         "()J",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
         "(Lokio/BufferedSink;)V",
         "Lokio/ByteString;",
@@ -233,7 +233,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "type"
+    const-string v0, "type"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -504,9 +504,11 @@
 
     move-result-wide p0
 
-    add-long/2addr v3, p0
+    add-long/2addr p0, v3
 
     invoke-virtual {v0}, Lokio/Buffer;->clear()V
+
+    return-wide p0
 
     :cond_7
     return-wide v3
@@ -666,7 +668,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

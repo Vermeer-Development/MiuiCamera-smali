@@ -65,7 +65,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Lcom/xiaomi/continuity/netbus/P2pLinkAddress$P2p;
@@ -74,7 +74,6 @@
 
     iput-object v0, p0, Lcom/xiaomi/continuity/netbus/P2pLinkAddress;->mP2p:Lcom/xiaomi/continuity/netbus/P2pLinkAddress$P2p;
 
-    :goto_0
     return-void
 .end method
 
@@ -158,13 +157,12 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/continuity/netbus/P2pLinkAddress;->mP2p:Lcom/xiaomi/continuity/netbus/P2pLinkAddress$P2p;
 
     invoke-virtual {p0, p1, p2}, Lcom/xiaomi/continuity/netbus/P2pLinkAddress$P2p;->writeToParcel(Landroid/os/Parcel;I)V
 
-    :goto_0
     return-void
 .end method

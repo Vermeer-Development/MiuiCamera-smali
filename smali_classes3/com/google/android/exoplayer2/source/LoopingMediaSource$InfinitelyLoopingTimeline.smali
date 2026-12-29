@@ -40,7 +40,9 @@
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/source/ForwardingTimeline;->getFirstWindowIndex(Z)I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_0
     return p1
@@ -61,7 +63,9 @@
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/source/ForwardingTimeline;->getLastWindowIndex(Z)I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_0
     return p1

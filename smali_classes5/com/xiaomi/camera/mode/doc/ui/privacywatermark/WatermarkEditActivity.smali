@@ -75,142 +75,146 @@
     return-void
 .end method
 
-.method public abstract ej()Ljava/lang/String;
+.method public abstract fj()Ljava/lang/String;
 .end method
 
-.method public abstract fj()Landroid/text/InputFilter;
+.method public abstract gj()Landroid/text/InputFilter;
 .end method
 
-.method public abstract gj()I
+.method public abstract hj()I
 .end method
 
-.method public abstract hj()Ljava/lang/String;
+.method public abstract ij()Ljava/lang/String;
 .end method
 
-.method public abstract ij(Ljava/lang/String;)I
+.method public abstract jj(Ljava/lang/String;)I
 .end method
 
-.method public abstract jj()I
+.method public abstract kj()I
     .annotation build Landroidx/annotation/StringRes;
     .end annotation
 .end method
 
-.method public kj()V
-    .locals 7
+.method public lj()V
+    .locals 6
 
-    const/4 v0, 0x3
+    sget v0, Lgb/d;->title_name:I
 
-    sget v1, Leb/d;->title_name:I
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {p0, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    move-result-object v0
 
-    move-result-object v1
+    check-cast v0, Landroid/widget/TextView;
 
-    check-cast v1, Landroid/widget/TextView;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->kj()I
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->jj()I
+    move-result v1
 
-    move-result v2
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(I)V
+    const/4 v1, 0x1
 
-    const/4 v2, 0x1
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setSelected(Z)V
 
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setSelected(Z)V
+    sget v0, Lgb/d;->count_tip:I
 
-    sget v1, Leb/d;->count_tip:I
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {p0, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    move-result-object v0
 
-    move-result-object v1
+    check-cast v0, Landroid/widget/TextView;
 
-    check-cast v1, Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->h:Landroid/widget/TextView;
 
-    iput-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->h:Landroid/widget/TextView;
+    sget v0, Lgb/d;->history_label:I
 
-    sget v1, Leb/d;->history_label:I
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {p0, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    move-result-object v0
 
-    move-result-object v1
+    check-cast v0, Landroid/widget/TextView;
 
-    check-cast v1, Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->i:Landroid/widget/TextView;
 
-    iput-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->i:Landroid/widget/TextView;
+    sget v0, Lgb/d;->button_clear_history:I
 
-    sget v1, Leb/d;->button_clear_history:I
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {p0, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    move-result-object v0
 
-    move-result-object v1
+    check-cast v0, Landroid/widget/TextView;
 
-    check-cast v1, Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->j:Landroid/widget/TextView;
 
-    iput-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->j:Landroid/widget/TextView;
+    sget v0, Lgb/d;->button_save:I
 
-    sget v1, Leb/d;->button_save:I
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {p0, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    move-result-object v0
 
-    move-result-object v1
+    check-cast v0, Landroid/widget/ImageButton;
 
-    check-cast v1, Landroid/widget/ImageButton;
+    sget v2, Lgb/d;->button_close:I
 
-    sget v3, Leb/d;->button_close:I
+    invoke-virtual {p0, v2}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {p0, v3}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    move-result-object v2
+
+    check-cast v2, Landroid/widget/ImageButton;
+
+    new-instance v3, LM2/d;
+
+    const/4 v4, 0x7
+
+    invoke-direct {v3, p0, v4}, LM2/d;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    sget v2, Lgb/d;->edit_view:I
+
+    invoke-virtual {p0, v2}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/widget/EditText;
+
+    iput-object v2, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->gj()Landroid/text/InputFilter;
 
     move-result-object v3
 
-    check-cast v3, Landroid/widget/ImageButton;
+    new-array v1, v1, [Landroid/text/InputFilter;
 
-    new-instance v4, LK2/j;
+    const/4 v5, 0x0
 
-    const/4 v5, 0x5
+    aput-object v3, v1, v5
 
-    invoke-direct {v4, p0, v5}, LK2/j;-><init>(Ljava/lang/Object;I)V
+    invoke-virtual {v2, v1}, Landroid/widget/TextView;->setFilters([Landroid/text/InputFilter;)V
 
-    invoke-virtual {v3, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    new-instance v1, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity$a;
 
-    sget v3, Leb/d;->edit_view:I
+    invoke-direct {v1, p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity$a;-><init>(Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;)V
 
-    invoke-virtual {p0, v3}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/widget/EditText;
-
-    iput-object v3, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->fj()Landroid/text/InputFilter;
-
-    move-result-object v4
-
-    new-array v2, v2, [Landroid/text/InputFilter;
-
-    const/4 v6, 0x0
-
-    aput-object v4, v2, v6
-
-    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setFilters([Landroid/text/InputFilter;)V
-
-    new-instance v2, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity$a;
-
-    invoke-direct {v2, p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity$a;-><init>(Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;)V
-
-    iput-object v2, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->l:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity$a;
-
-    iget-object v3, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
-
-    invoke-virtual {v3, v2}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
+    iput-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->l:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity$a;
 
     iget-object v2, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->ej()Ljava/lang/String;
+    invoke-virtual {v2, v1}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
-    move-result-object v3
+    iget-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
 
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->fj()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
+
+    invoke-virtual {v1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object v1
 
     iget-object v2, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
 
@@ -218,65 +222,63 @@
 
     move-result-object v2
 
-    iget-object v3, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
-
-    invoke-virtual {v3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Ljava/lang/String;->length()I
-
-    move-result v3
-
-    invoke-static {v2, v3}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
-
-    iget-object v2, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
-
-    invoke-static {v2}, Lnc/d;->b(Landroid/widget/TextView;)Lnc/h;
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v1}, Lnc/d;->a(Landroid/view/View;)Lnc/i;
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    invoke-static {v1, v2}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
+
+    iget-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
+
+    invoke-static {v1}, Lpc/c;->b(Landroid/widget/TextView;)Lpc/g;
 
     move-result-object v1
 
-    invoke-static {v2, v1}, Lio/reactivex/Observable;->merge(Lio/reactivex/ObservableSource;Lio/reactivex/ObservableSource;)Lio/reactivex/Observable;
+    invoke-static {v0}, Lpc/c;->a(Landroid/view/View;)Lpc/h;
 
-    move-result-object v1
+    move-result-object v0
 
-    const-wide/16 v2, 0x1f4
+    invoke-static {v1, v0}, Lio/reactivex/Observable;->merge(Lio/reactivex/ObservableSource;Lio/reactivex/ObservableSource;)Lio/reactivex/Observable;
 
-    sget-object v4, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+    move-result-object v0
 
-    invoke-virtual {v1, v2, v3, v4}, Lio/reactivex/Observable;->throttleFirst(JLjava/util/concurrent/TimeUnit;)Lio/reactivex/Observable;
+    const-wide/16 v1, 0x1f4
 
-    move-result-object v1
+    sget-object v3, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
-    new-instance v2, LX2/j;
+    invoke-virtual {v0, v1, v2, v3}, Lio/reactivex/Observable;->throttleFirst(JLjava/util/concurrent/TimeUnit;)Lio/reactivex/Observable;
 
-    invoke-direct {v2, p0, v0}, LX2/j;-><init>(Ljava/lang/Object;I)V
+    move-result-object v0
 
-    invoke-virtual {v1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
+    new-instance v1, LL8/c;
 
-    move-result-object v1
+    const/4 v2, 0x2
+
+    invoke-direct {v1, p0, v2}, LL8/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
+
+    move-result-object v0
 
     invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
 
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Lio/reactivex/Observable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
-
     move-result-object v1
 
-    new-instance v2, LA/Y0;
+    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
 
-    invoke-direct {v2, p0, v0}, LA/Y0;-><init>(Ljava/lang/Object;I)V
+    move-result-object v0
 
-    invoke-virtual {v1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
+    new-instance v1, LZ2/f;
+
+    const/4 v2, 0x3
+
+    invoke-direct {v1, p0, v2}, LZ2/f;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
     move-result-object v0
 
@@ -286,9 +288,11 @@
 
     move-result-object v0
 
-    new-instance v1, LA/k2;
+    new-instance v1, LD3/c;
 
-    invoke-direct {v1, p0, v5}, LA/k2;-><init>(Ljava/lang/Object;I)V
+    const/16 v2, 0x8
+
+    invoke-direct {v1, p0, v2}, LD3/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -298,11 +302,11 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->e:Ljava/util/LinkedList;
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->hj()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->ij()Ljava/lang/String;
 
     move-result-object v1
 
-    new-instance v2, Lmb/b;
+    new-instance v2, Lob/c;
 
     invoke-direct {v2}, Lcom/google/gson/reflect/TypeToken;-><init>()V
 
@@ -322,15 +326,13 @@
 
     iget-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->j:Landroid/widget/TextView;
 
-    new-instance v2, Lcom/xiaomi/microfilm/vlog/vv/l;
+    new-instance v2, Lcom/android/camera/fragment/f;
 
-    const/4 v3, 0x2
-
-    invoke-direct {v2, p0, v3}, Lcom/xiaomi/microfilm/vlog/vv/l;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v4}, Lcom/android/camera/fragment/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->nj()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->oj()V
 
     new-instance v1, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;
 
@@ -342,7 +344,7 @@
 
     invoke-virtual {v1, v0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;->submitList(Ljava/util/List;)V
 
-    sget v0, Leb/d;->history_list_view:I
+    sget v0, Lgb/d;->history_list_view:I
 
     invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
@@ -367,13 +369,13 @@
     return-void
 .end method
 
-.method public abstract lj(Ljava/lang/String;)Ljava/lang/String;
+.method public abstract mj(Ljava/lang/String;)Ljava/lang/String;
 .end method
 
-.method public abstract mj(Ljava/lang/String;)V
+.method public abstract nj(Ljava/lang/String;)V
 .end method
 
-.method public final nj()V
+.method public final oj()V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->e:Ljava/util/LinkedList;
@@ -404,7 +406,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->i:Landroid/widget/TextView;
@@ -427,7 +429,6 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -440,26 +441,26 @@
 
     invoke-super {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->onCreate(Landroid/os/Bundle;)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {v0}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result v0
 
@@ -467,7 +468,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Lt6/g;->e()Z
+    invoke-static {}, Lv6/g;->d()Z
 
     move-result v0
 
@@ -480,15 +481,15 @@
 
     if-eqz v0, :cond_3
 
-    sget v0, Leb/f;->activity_watermark_edit:I
+    sget v0, Lgb/f;->activity_watermark_edit:I
 
-    sget-boolean v2, LG7/c;->m:Z
+    sget-boolean v2, LI7/d;->m:Z
 
     const/4 v3, 0x0
 
     if-nez v2, :cond_2
 
-    invoke-virtual {p1}, LG7/b;->v()V
+    invoke-virtual {p1}, LI7/c;->v()V
 
     move v1, v3
 
@@ -497,7 +498,7 @@
 
     move-result-object p1
 
-    sget v2, Lec/f;->layout_base_bottom_privacy_logo:I
+    sget v2, Lgc/f;->layout_base_bottom_privacy_logo:I
 
     const/4 v4, 0x0
 
@@ -509,7 +510,7 @@
 
     move-result-object p1
 
-    sget v0, Lec/e;->page_content:I
+    sget v0, Lgc/e;->page_content:I
 
     invoke-virtual {v2, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -517,7 +518,7 @@
 
     check-cast v0, Landroid/widget/FrameLayout;
 
-    sget v4, Lec/e;->bottom_privacy_logo:I
+    sget v4, Lgc/e;->bottom_privacy_logo:I
 
     invoke-virtual {v2, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -529,7 +530,7 @@
 
     move-result-object v5
 
-    sget v6, Lec/c;->bottom_privacy_logo_total_height:I
+    sget v6, Lgc/c;->bottom_privacy_logo_total_height:I
 
     invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -556,16 +557,16 @@
     goto :goto_0
 
     :cond_3
-    sget p1, Leb/f;->activity_watermark_edit:I
+    sget p1, Lgb/f;->activity_watermark_edit:I
 
     invoke-virtual {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->setContentView(I)V
 
     :goto_0
-    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->kj()V
+    invoke-virtual {p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->lj()V
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->g:Landroid/widget/EditText;
 
-    invoke-static {p1}, Ljc/N;->f(Landroid/widget/EditText;)V
+    invoke-static {p1}, Llc/N;->f(Landroid/widget/EditText;)V
 
     invoke-static {p0}, Lmiuix/appcompat/app/u;->a(Landroid/app/Activity;)V
 
@@ -602,13 +603,13 @@
     iput-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/WatermarkEditActivity;->m:Lio/reactivex/disposables/Disposable;
 
     :cond_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
@@ -616,7 +617,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     :cond_1
     return-void
@@ -625,7 +626,7 @@
 .method public final setRequestedOrientation(I)V
     .locals 1
 
-    sget v0, LQ1/a;->a:I
+    sget v0, LS1/a;->a:I
 
     if-ne p1, v0, :cond_0
 
@@ -637,7 +638,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     invoke-super {p0, p1}, Landroid/app/Activity;->setRequestedOrientation(I)V
 

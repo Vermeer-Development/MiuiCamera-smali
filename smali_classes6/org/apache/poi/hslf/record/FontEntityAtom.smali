@@ -165,19 +165,16 @@
     :try_end_0
     .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-object p0
 
     :cond_0
     add-int/lit8 v1, v1, 0x2
 
     goto :goto_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/RuntimeException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -191,7 +188,6 @@
     :cond_1
     const/4 p0, 0x0
 
-    :goto_2
     return-object p0
 .end method
 

@@ -23,12 +23,12 @@
     return-void
 .end method
 
-.method public static Df(Lcom/android/camera/fragment/smartComposition/FragmentSmartCompositionList;Lf0/a;)V
+.method public static Ef(Lcom/android/camera/fragment/smartComposition/FragmentSmartCompositionList;Lh0/a;)V
     .locals 2
 
     iget-object v0, p0, Lcom/android/camera/fragment/smartComposition/FragmentSmartCompositionList;->b:Lcom/android/camera/fragment/smartComposition/SmartCompositionAdapter;
 
-    invoke-virtual {p1}, Lf0/a;->getItems()Ljava/util/List;
+    invoke-virtual {p1}, Lh0/a;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -38,7 +38,7 @@
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, v1}, Lf0/a;->k(I)I
+    invoke-virtual {p1, v1}, Lh0/a;->k(I)I
 
     move-result p1
 
@@ -55,7 +55,7 @@
 
 
 # virtual methods
-.method public final Ff(I)V
+.method public final Gf(I)V
     .locals 3
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -73,7 +73,7 @@
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -107,7 +107,7 @@
     return-void
 .end method
 
-.method public final T6(IZLandroid/view/View;)V
+.method public final c7(IZLandroid/view/View;)V
     .locals 3
 
     invoke-virtual {p3}, Landroid/view/View;->getTag()Ljava/lang/Object;
@@ -151,15 +151,15 @@
 
     invoke-static {v0, v1, p3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p3
 
-    new-instance v0, Lmd/e;
+    new-instance v0, LA2/k;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x0
 
-    invoke-direct {v0, p2, v1}, Lmd/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p2, v1}, LA2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p3, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -179,15 +179,15 @@
 .method public final getHeight()I
     .locals 3
 
-    invoke-static {}, LV3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/j;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/v0;
+    new-instance v1, LA2/j;
 
-    const/16 v2, 0x1b
+    const/4 v2, 0x0
 
-    invoke-direct {v1, v2}, LA3/v0;-><init>(I)V
+    invoke-direct {v1, v2}, LA2/j;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -209,7 +209,7 @@
 
     const p0, 0x7f0711b5
 
-    invoke-static {p0}, LA3/E2;->a(I)I
+    invoke-static {p0}, LB2/m;->d(I)I
 
     move-result p0
 
@@ -308,17 +308,17 @@
 
     invoke-virtual {v0, p1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/a;
+    const-class v0, Lh0/a;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/a;
+    check-cast p1, Lh0/a;
 
     new-instance v0, Lcom/android/camera/fragment/smartComposition/SmartCompositionAdapter;
 
@@ -326,7 +326,7 @@
 
     move-result-object v1
 
-    invoke-virtual {p1}, Lf0/a;->getItems()Ljava/util/List;
+    invoke-virtual {p1}, Lh0/a;->getItems()Ljava/util/List;
 
     move-result-object v2
 
@@ -352,17 +352,17 @@
 
     invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
-    invoke-virtual {p1}, Lf0/a;->l()Z
+    invoke-virtual {p1}, Lh0/a;->l()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    new-instance v0, LA3/E2;
+    new-instance v0, LA2/l;
 
-    const/16 v1, 0x13
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, LA3/E2;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/l;-><init>(I)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -380,18 +380,18 @@
 
     move-result-object v0
 
-    new-instance v1, Ly2/a;
+    new-instance v1, LA2/m;
 
-    invoke-direct {v1, p0, p1}, Ly2/a;-><init>(Lcom/android/camera/fragment/smartComposition/FragmentSmartCompositionList;Lf0/a;)V
+    invoke-direct {v1, p0, p1}, LA2/m;-><init>(Lcom/android/camera/fragment/smartComposition/FragmentSmartCompositionList;Lh0/a;)V
 
     invoke-virtual {v0, v1}, Lio/reactivex/Completable;->subscribe(Lio/reactivex/functions/Action;)Lio/reactivex/disposables/Disposable;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, v0}, Lf0/a;->k(I)I
+    invoke-virtual {p1, v0}, Lh0/a;->k(I)I
 
     move-result p1
 
@@ -405,9 +405,8 @@
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/smartComposition/FragmentSmartCompositionList;->Ff(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/smartComposition/FragmentSmartCompositionList;->Gf(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -478,7 +477,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p1
 

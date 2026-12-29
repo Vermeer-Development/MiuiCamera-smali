@@ -20,7 +20,7 @@
         "",
         "Lcom/google/firebase/sessions/api/SessionSubscriber$SessionDetails;",
         "sessionDetails",
-        "Lkf/A;",
+        "Lnf/x;",
         "onSessionChanged",
         "(Lcom/google/firebase/sessions/api/SessionSubscriber$SessionDetails;)V",
         "",

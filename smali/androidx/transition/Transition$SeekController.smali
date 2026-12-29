@@ -274,9 +274,9 @@
 
     iget-object v0, p0, Landroidx/transition/Transition$SeekController;->mSpringAnimation:Landroidx/dynamicanimation/animation/SpringAnimation;
 
-    new-instance v1, Landroidx/transition/b;
+    new-instance v1, Landroidx/transition/a;
 
-    invoke-direct {v1, p0}, Landroidx/transition/b;-><init>(Landroidx/transition/Transition$SeekController;)V
+    invoke-direct {v1, p0}, Landroidx/transition/a;-><init>(Landroidx/transition/Transition$SeekController;)V
 
     invoke-virtual {v0, v1}, Landroidx/dynamicanimation/animation/DynamicAnimation;->addEndListener(Landroidx/dynamicanimation/animation/DynamicAnimation$OnAnimationEndListener;)Landroidx/dynamicanimation/animation/DynamicAnimation;
 
@@ -351,7 +351,7 @@
 
     invoke-virtual {p2, p0, p1}, Landroidx/transition/Transition;->notifyListeners(Landroidx/transition/Transition$TransitionNotification;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/transition/Transition$SeekController;->this$0:Landroidx/transition/Transition;
@@ -361,7 +361,6 @@
     invoke-virtual {p0, p1, p2}, Landroidx/transition/Transition;->notifyListeners(Landroidx/transition/Transition$TransitionNotification;Z)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

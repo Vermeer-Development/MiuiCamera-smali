@@ -185,13 +185,11 @@
     move-result-object v10
 
     .line 17
-    new-instance p0, Lcom/google/zxing/client/result/WifiParsedResult;
-
-    move-object v3, p0
+    new-instance v3, Lcom/google/zxing/client/result/WifiParsedResult;
 
     invoke-direct/range {v3 .. v11}, Lcom/google/zxing/client/result/WifiParsedResult;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return-object p0
+    return-object v3
 
     :cond_6
     :goto_3

@@ -20,11 +20,11 @@
         "create",
         "Lkotlin/Function4;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onEntryRemoved",
         "Landroid/util/LruCache;",
         "lruCache",
-        "(ILzf/p;Lzf/l;Lzf/r;)Landroid/util/LruCache;",
+        "(ILCf/p;LCf/l;LCf/r;)Landroid/util/LruCache;",
         "core-ktx_release"
     }
     k = 0x2
@@ -38,7 +38,7 @@
 
 
 # direct methods
-.method public static final lruCache(ILzf/p;Lzf/l;Lzf/r;)Landroid/util/LruCache;
+.method public static final lruCache(ILCf/p;LCf/l;LCf/r;)Landroid/util/LruCache;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -47,17 +47,17 @@
             "V:",
             "Ljava/lang/Object;",
             ">(I",
-            "Lzf/p<",
+            "LCf/p<",
             "-TK;-TV;",
             "Ljava/lang/Integer;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TK;+TV;>;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/Boolean;",
             "-TK;-TV;-TV;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/util/LruCache<",
             "TK;TV;>;"
@@ -66,12 +66,12 @@
 
     new-instance v0, Landroidx/core/util/LruCacheKt$lruCache$4;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/core/util/LruCacheKt$lruCache$4;-><init>(ILzf/p;Lzf/l;Lzf/r;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/core/util/LruCacheKt$lruCache$4;-><init>(ILCf/p;LCf/l;LCf/r;)V
 
     return-object v0
 .end method
 
-.method public static synthetic lruCache$default(ILzf/p;Lzf/l;Lzf/r;ILjava/lang/Object;)Landroid/util/LruCache;
+.method public static synthetic lruCache$default(ILCf/p;LCf/l;LCf/r;ILjava/lang/Object;)Landroid/util/LruCache;
     .locals 0
 
     and-int/lit8 p5, p4, 0x2
@@ -97,7 +97,7 @@
     :cond_2
     new-instance p4, Landroidx/core/util/LruCacheKt$lruCache$4;
 
-    invoke-direct {p4, p0, p1, p2, p3}, Landroidx/core/util/LruCacheKt$lruCache$4;-><init>(ILzf/p;Lzf/l;Lzf/r;)V
+    invoke-direct {p4, p0, p1, p2, p3}, Landroidx/core/util/LruCacheKt$lruCache$4;-><init>(ILCf/p;LCf/l;LCf/r;)V
 
     return-object p4
 .end method

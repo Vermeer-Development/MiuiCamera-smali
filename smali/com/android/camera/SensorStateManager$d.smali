@@ -43,7 +43,7 @@
 .method public final onSensorChanged(Landroid/hardware/SensorEvent;)V
     .locals 8
 
-    sget-boolean v0, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean v0, Lcom/android/camera/SensorStateManager;->r0:Z
 
     iget-object p0, p0, Lcom/android/camera/SensorStateManager$d;->a:Lcom/android/camera/SensorStateManager;
 
@@ -51,7 +51,7 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_7
 
     invoke-interface {v0}, Lcom/android/camera/SensorStateManager$p;->g()Z
 
@@ -72,7 +72,7 @@
 
     move-result-wide v1
 
-    iget-boolean v3, p0, Lcom/android/camera/SensorStateManager;->d0:Z
+    iget-boolean v3, p0, Lcom/android/camera/SensorStateManager;->c0:Z
 
     if-nez v3, :cond_1
 
@@ -82,7 +82,7 @@
 
     if-gez v3, :cond_1
 
-    return-void
+    goto/16 :goto_1
 
     :cond_1
     iget-wide v3, p0, Lcom/android/camera/SensorStateManager;->t:J
@@ -91,7 +91,7 @@
 
     cmp-long v3, v3, v5
 
-    if-eqz v3, :cond_7
+    if-eqz v3, :cond_6
 
     const-wide/32 v3, 0x3b9aca00
 
@@ -142,7 +142,7 @@
 
     iput-wide v5, p0, Lcom/android/camera/SensorStateManager;->t:J
 
-    sget-wide v5, Lcom/android/camera/SensorStateManager;->u0:D
+    sget-wide v5, Lcom/android/camera/SensorStateManager;->t0:D
 
     cmpg-double v5, v5, v2
 
@@ -167,7 +167,7 @@
 
     aput-wide v2, v4, v5
 
-    iget-boolean v4, p0, Lcom/android/camera/SensorStateManager;->d0:Z
+    iget-boolean v4, p0, Lcom/android/camera/SensorStateManager;->c0:Z
 
     if-nez v4, :cond_4
 
@@ -177,7 +177,7 @@
 
     if-gez v4, :cond_4
 
-    return-void
+    goto :goto_1
 
     :cond_4
     iget-wide v4, p0, Lcom/android/camera/SensorStateManager;->p:D
@@ -219,20 +219,19 @@
 
     move-result p0
 
-    if-eqz p0, :cond_6
+    if-eqz p0, :cond_7
 
     invoke-interface {v0, p1}, Lcom/android/camera/SensorStateManager$p;->onSensorChanged(Landroid/hardware/SensorEvent;)V
 
-    :cond_6
     return-void
 
-    :cond_7
+    :cond_6
     :goto_0
     iget-wide v0, p1, Landroid/hardware/SensorEvent;->timestamp:J
 
     iput-wide v0, p0, Lcom/android/camera/SensorStateManager;->t:J
 
-    :cond_8
+    :cond_7
     :goto_1
     return-void
 .end method

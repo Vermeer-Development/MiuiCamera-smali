@@ -68,7 +68,7 @@
 
     const-string v4, "antiquewhite"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xff0001
 
@@ -98,7 +98,7 @@
 
     const-string v5, "beige"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v2, -0x1b3c
 
@@ -108,7 +108,7 @@
 
     const-string v5, "black"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v2, -0x1433
 
@@ -118,7 +118,7 @@
 
     const-string v5, "blue"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x75d41e
 
@@ -128,7 +128,7 @@
 
     const-string v5, "brown"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x214779
 
@@ -138,7 +138,7 @@
 
     const-string v5, "cadetblue"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x800100
 
@@ -148,7 +148,7 @@
 
     const-string v5, "chocolate"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x80b0
 
@@ -158,7 +158,7 @@
 
     const-string v5, "cornflowerblue"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v2, -0x724
 
@@ -168,7 +168,7 @@
 
     const-string v5, "crimson"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const-string v2, "cyan"
 
@@ -192,7 +192,7 @@
 
     const-string v4, "darkgoldenrod"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x565657
 
@@ -236,7 +236,7 @@
 
     const-string v4, "darkolivegreen"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v1, -0x7400
 
@@ -246,7 +246,7 @@
 
     const-string v4, "darkorchid"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/high16 v1, -0x750000
 
@@ -256,7 +256,7 @@
 
     const-string v4, "darksalmon"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x704371
 
@@ -266,7 +266,7 @@
 
     const-string v4, "darkslateblue"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xd0b0b1
 
@@ -310,7 +310,7 @@
 
     const-string v4, "deepskyblue"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x969697
 
@@ -354,7 +354,7 @@
 
     const-string v4, "forestgreen"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xff01
 
@@ -384,7 +384,7 @@
 
     const-string v5, "gold"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x255ae0
 
@@ -414,7 +414,7 @@
 
     const-string v6, "greenyellow"
 
-    invoke-static {v3, v0, v4, v5, v6}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v5, v6}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const-string v3, "grey"
 
@@ -438,7 +438,7 @@
 
     const-string v5, "indianred"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0xb4ff7e
 
@@ -448,7 +448,7 @@
 
     const-string v5, "ivory"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0xf1974
 
@@ -458,7 +458,7 @@
 
     const-string v5, "lavender"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v2, -0xf0b
 
@@ -468,7 +468,7 @@
 
     const-string v5, "lawngreen"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v2, -0x533
 
@@ -478,7 +478,7 @@
 
     const-string v5, "lightblue"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0xf7f80
 
@@ -488,7 +488,7 @@
 
     const-string v5, "lightcyan"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x5052e
 
@@ -532,7 +532,7 @@
 
     const-string v5, "lightsalmon"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0xdf4d56
 
@@ -542,7 +542,7 @@
 
     const-string v5, "lightskyblue"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x887767
 
@@ -586,7 +586,7 @@
 
     const-string v5, "limegreen"
 
-    invoke-static {v2, v0, v3, v4, v5}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v0, v3, v4, v5}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v2, -0x50f1a
 
@@ -610,7 +610,7 @@
 
     const-string v4, "mediumaquamarine"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xffff33
 
@@ -620,7 +620,7 @@
 
     const-string v4, "mediumorchid"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x6c8f25
 
@@ -630,7 +630,7 @@
 
     const-string v4, "mediumseagreen"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x849712
 
@@ -640,7 +640,7 @@
 
     const-string v4, "mediumspringgreen"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xb72e34
 
@@ -650,7 +650,7 @@
 
     const-string v4, "mediumvioletred"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xe6e690
 
@@ -660,7 +660,7 @@
 
     const-string v4, "mintcream"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v1, -0x1b1f
 
@@ -670,7 +670,7 @@
 
     const-string v4, "moccasin"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v1, -0x2153
 
@@ -680,7 +680,7 @@
 
     const-string v4, "navy"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x20a1a
 
@@ -690,7 +690,7 @@
 
     const-string v4, "olive"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x9471dd
 
@@ -700,7 +700,7 @@
 
     const-string v4, "orange"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xbb00
 
@@ -710,7 +710,7 @@
 
     const-string v4, "orchid"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x111756
 
@@ -720,7 +720,7 @@
 
     const-string v4, "palegreen"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x501112
 
@@ -730,7 +730,7 @@
 
     const-string v4, "palevioletred"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v1, -0x102b
 
@@ -740,7 +740,7 @@
 
     const-string v4, "peachpuff"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x327ac1
 
@@ -750,7 +750,7 @@
 
     const-string v4, "pink"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x225f23
 
@@ -760,7 +760,7 @@
 
     const-string v4, "powderblue"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x7fff80
 
@@ -770,7 +770,7 @@
 
     const-string v4, "rebeccapurple"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/high16 v1, -0x10000
 
@@ -778,39 +778,39 @@
 
     const v3, -0x437071
 
-    const-string/jumbo v4, "rosybrown"
+    const-string v4, "rosybrown"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xbe961f
 
-    const-string/jumbo v2, "royalblue"
+    const-string v2, "royalblue"
 
     const v3, -0x74baed
 
-    const-string/jumbo v4, "saddlebrown"
+    const-string v4, "saddlebrown"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x57f8e
 
-    const-string/jumbo v2, "salmon"
+    const-string v2, "salmon"
 
     const v3, -0xb5ba0
 
-    const-string/jumbo v4, "sandybrown"
+    const-string v4, "sandybrown"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xd174a9
 
-    const-string/jumbo v2, "seagreen"
+    const-string v2, "seagreen"
 
     const/16 v3, -0xa12
 
-    const-string/jumbo v4, "seashell"
+    const-string v4, "seashell"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x5fadd3
 
@@ -820,7 +820,7 @@
 
     const-string/jumbo v4, "silver"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x783115
 
@@ -830,7 +830,7 @@
 
     const-string/jumbo v4, "slateblue"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x8f7f70
 
@@ -874,7 +874,7 @@
 
     const-string/jumbo v4, "tan"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xff7f80
 
@@ -884,7 +884,7 @@
 
     const-string/jumbo v4, "thistle"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x9cb9
 
@@ -894,7 +894,7 @@
 
     const-string/jumbo v4, "transparent"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xbf1f30
 
@@ -904,7 +904,7 @@
 
     const-string/jumbo v4, "violet"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xa214d
 
@@ -914,7 +914,7 @@
 
     const-string/jumbo v4, "white"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0xa0a0b
 
@@ -924,7 +924,7 @@
 
     const-string/jumbo v4, "yellow"
 
-    invoke-static {v1, v0, v2, v3, v4}, LE5/a;->j(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LM4/w;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const v1, -0x6532ce
 
@@ -1004,7 +1004,7 @@
 
     or-int/2addr p0, p1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->length()I
@@ -1023,7 +1023,6 @@
 
     or-int/2addr p0, p1
 
-    :goto_0
     return p0
 
     :cond_1
@@ -1034,7 +1033,7 @@
     throw p0
 
     :cond_2
-    const-string/jumbo v0, "rgba"
+    const-string v0, "rgba"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
@@ -1052,12 +1051,12 @@
 
     sget-object v0, Lcom/google/android/exoplayer2/util/ColorParser;->RGBA_PATTERN_FLOAT_ALPHA:Ljava/util/regex/Pattern;
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_3
     sget-object v0, Lcom/google/android/exoplayer2/util/ColorParser;->RGBA_PATTERN_INT_ALPHA:Ljava/util/regex/Pattern;
 
-    :goto_1
+    :goto_0
     invoke-virtual {v0, p0}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
     move-result-object p0
@@ -1092,7 +1091,7 @@
 
     float-to-int p1, p1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_4
     invoke-virtual {p0, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
@@ -1109,7 +1108,7 @@
 
     move-result p1
 
-    :goto_2
+    :goto_1
     invoke-virtual {p0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v0
@@ -1159,7 +1158,7 @@
     return p0
 
     :cond_5
-    const-string/jumbo p1, "rgb"
+    const-string p1, "rgb"
 
     invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 

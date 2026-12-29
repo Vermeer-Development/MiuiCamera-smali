@@ -48,7 +48,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LA/T;->c(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
+    invoke-static {v1, v0}, LIg/v0;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
 
     move-result-object v0
 
@@ -62,7 +62,7 @@
 
     const/4 v1, 0x2
 
-    invoke-static {v1, v0}, LA/T;->c(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
+    invoke-static {v1, v0}, LIg/v0;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
 
     move-result-object v0
 
@@ -916,7 +916,7 @@
 
     if-nez p2, :cond_0
 
-    return-object p0
+    goto/16 :goto_2
 
     :cond_0
     instance-of v0, p2, Ljava/lang/CharSequence;
@@ -933,7 +933,7 @@
 
     if-nez p3, :cond_1
 
-    return-object p0
+    goto/16 :goto_2
 
     :cond_1
     invoke-static {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzh(Lcom/google/firebase/encoders/FieldDescriptor;)I
@@ -971,7 +971,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_3
 
     check-cast p2, Ljava/util/Collection;
 
@@ -984,7 +984,7 @@
 
     move-result p3
 
-    if-eqz p3, :cond_3
+    if-eqz p3, :cond_9
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -995,12 +995,9 @@
     goto :goto_0
 
     :cond_3
-    return-object p0
-
-    :cond_4
     instance-of v0, p2, Ljava/util/Map;
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_4
 
     check-cast p2, Ljava/util/Map;
 
@@ -1017,7 +1014,7 @@
 
     move-result p3
 
-    if-eqz p3, :cond_5
+    if-eqz p3, :cond_9
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -1031,13 +1028,10 @@
 
     goto :goto_1
 
-    :cond_5
-    return-object p0
-
-    :cond_6
+    :cond_4
     instance-of v0, p2, Ljava/lang/Double;
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_5
 
     check-cast p2, Ljava/lang/Double;
 
@@ -1049,10 +1043,10 @@
 
     return-object p0
 
-    :cond_7
+    :cond_5
     instance-of v0, p2, Ljava/lang/Float;
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_6
 
     check-cast p2, Ljava/lang/Float;
 
@@ -1064,10 +1058,10 @@
 
     return-object p0
 
-    :cond_8
+    :cond_6
     instance-of v0, p2, Ljava/lang/Number;
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_7
 
     check-cast p2, Ljava/lang/Number;
 
@@ -1079,10 +1073,10 @@
 
     return-object p0
 
-    :cond_9
+    :cond_7
     instance-of v0, p2, Ljava/lang/Boolean;
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_8
 
     check-cast p2, Ljava/lang/Boolean;
 
@@ -1094,22 +1088,24 @@
 
     return-object p0
 
-    :cond_a
+    :cond_8
     instance-of v0, p2, [B
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_b
 
     check-cast p2, [B
 
-    if-eqz p3, :cond_b
+    if-eqz p3, :cond_a
 
     array-length p3, p2
 
-    if-nez p3, :cond_b
+    if-nez p3, :cond_a
 
+    :cond_9
+    :goto_2
     return-object p0
 
-    :cond_b
+    :cond_a
     invoke-static {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzh(Lcom/google/firebase/encoders/FieldDescriptor;)I
 
     move-result p1
@@ -1130,7 +1126,7 @@
 
     return-object p0
 
-    :cond_c
+    :cond_b
     iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzf:Ljava/util/Map;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -1143,13 +1139,13 @@
 
     check-cast v0, Lcom/google/firebase/encoders/ObjectEncoder;
 
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_c
 
     invoke-direct {p0, v0, p1, p2, p3}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzk(Lcom/google/firebase/encoders/ObjectEncoder;Lcom/google/firebase/encoders/FieldDescriptor;Ljava/lang/Object;Z)Lcom/google/android/gms/internal/mlkit_vision_common/zzak;
 
     return-object p0
 
-    :cond_d
+    :cond_c
     iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzg:Ljava/util/Map;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -1162,18 +1158,18 @@
 
     check-cast v0, Lcom/google/firebase/encoders/ValueEncoder;
 
-    if-eqz v0, :cond_e
+    if-eqz v0, :cond_d
 
     invoke-direct {p0, v0, p1, p2, p3}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzl(Lcom/google/firebase/encoders/ValueEncoder;Lcom/google/firebase/encoders/FieldDescriptor;Ljava/lang/Object;Z)Lcom/google/android/gms/internal/mlkit_vision_common/zzak;
 
     return-object p0
 
-    :cond_e
+    :cond_d
     instance-of v0, p2, Lcom/google/android/gms/internal/mlkit_vision_common/zzag;
 
     const/4 v1, 0x1
 
-    if-eqz v0, :cond_f
+    if-eqz v0, :cond_e
 
     check-cast p2, Lcom/google/android/gms/internal/mlkit_vision_common/zzag;
 
@@ -1185,10 +1181,10 @@
 
     return-object p0
 
-    :cond_f
+    :cond_e
     instance-of v0, p2, Ljava/lang/Enum;
 
-    if-eqz v0, :cond_10
+    if-eqz v0, :cond_f
 
     check-cast p2, Ljava/lang/Enum;
 
@@ -1200,7 +1196,7 @@
 
     return-object p0
 
-    :cond_10
+    :cond_f
     iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzh:Lcom/google/firebase/encoders/ObjectEncoder;
 
     invoke-direct {p0, v0, p1, p2, p3}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzk(Lcom/google/firebase/encoders/ObjectEncoder;Lcom/google/firebase/encoders/FieldDescriptor;Ljava/lang/Object;Z)Lcom/google/android/gms/internal/mlkit_vision_common/zzak;
@@ -1220,17 +1216,11 @@
         }
     .end annotation
 
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_0
 
-    if-eqz p2, :cond_0
-
-    goto :goto_0
+    if-eqz p2, :cond_1
 
     :cond_0
-    return-object p0
-
-    :cond_1
-    :goto_0
     invoke-static {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzj(Lcom/google/firebase/encoders/FieldDescriptor;)Lcom/google/android/gms/internal/mlkit_vision_common/zzai;
 
     move-result-object p1
@@ -1255,7 +1245,8 @@
 
     if-eq p3, v0, :cond_2
 
-    goto :goto_1
+    :cond_1
+    return-object p0
 
     :cond_2
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzai;->zza()I
@@ -1286,7 +1277,7 @@
 
     invoke-virtual {p1, p2}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzai;->zza()I
@@ -1305,7 +1296,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzn(I)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_4
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzai;->zza()I
@@ -1318,7 +1309,6 @@
 
     invoke-direct {p0, p2}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzn(I)V
 
-    :goto_1
     return-object p0
 .end method
 
@@ -1334,21 +1324,15 @@
         }
     .end annotation
 
-    if-eqz p4, :cond_1
+    if-eqz p4, :cond_0
 
     const-wide/16 v0, 0x0
 
     cmp-long p4, p2, v0
 
-    if-eqz p4, :cond_0
-
-    goto :goto_0
+    if-eqz p4, :cond_1
 
     :cond_0
-    return-object p0
-
-    :cond_1
-    :goto_0
     invoke-static {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzj(Lcom/google/firebase/encoders/FieldDescriptor;)Lcom/google/android/gms/internal/mlkit_vision_common/zzai;
 
     move-result-object p1
@@ -1373,7 +1357,8 @@
 
     if-eq p4, v1, :cond_2
 
-    goto :goto_1
+    :cond_1
+    return-object p0
 
     :cond_2
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzai;->zza()I
@@ -1404,7 +1389,7 @@
 
     invoke-virtual {p1, p2}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzai;->zza()I
@@ -1425,7 +1410,7 @@
 
     invoke-direct {p0, p1, p2}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzo(J)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_4
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_common/zzai;->zza()I
@@ -1438,7 +1423,6 @@
 
     invoke-direct {p0, p2, p3}, Lcom/google/android/gms/internal/mlkit_vision_common/zzak;->zzo(J)V
 
-    :goto_1
     return-object p0
 .end method
 

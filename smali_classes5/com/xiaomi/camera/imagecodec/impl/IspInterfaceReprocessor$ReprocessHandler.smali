@@ -54,7 +54,7 @@
 
     invoke-super {p0, p1}, Landroid/os/Handler;->handleMessage(Landroid/os/Message;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -65,14 +65,14 @@
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->onEarlyMetadataCallback(Lcom/xiaomi/camera/isp/ISPResult;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$ReprocessHandler;->this$0:Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;
 
     invoke-static {p0, v0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->access$1800(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p1, p0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor$ReprocessHandler;->this$0:Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;
@@ -112,7 +112,7 @@
 
     invoke-static {p0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->access$1700(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;)V
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -148,6 +148,5 @@
     invoke-static {p0}, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;->access$1500(Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessor;)V
 
     :cond_4
-    :goto_0
     return-void
 .end method

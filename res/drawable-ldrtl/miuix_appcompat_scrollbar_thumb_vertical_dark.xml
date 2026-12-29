@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:left="@dimen/ct6">
+    <item android:left="@dimen/ct_">
         <shape>
-            <corners android:radius="@dimen/ct7" />
-            <size android:width="@dimen/ct8" />
+            <corners android:radius="@dimen/cta" />
+            <size android:width="@dimen/ctb" />
             <solid android:color="@color/miuix_appcompat_scrollbar_thumb_vertical_bg_dark" />
         </shape>
     </item>

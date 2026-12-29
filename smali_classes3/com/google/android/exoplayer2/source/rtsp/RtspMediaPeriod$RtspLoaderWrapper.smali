@@ -46,7 +46,7 @@
 
     const-string p4, "ExoPlayer:RtspMediaPeriod:RtspLoaderWrapper "
 
-    invoke-static {p3, p4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p4, p3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p3
 

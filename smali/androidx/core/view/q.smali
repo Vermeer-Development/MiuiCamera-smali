@@ -2,33 +2,42 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic a:Landroid/view/View;
-
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View;)V
-    .locals 0
+.method public static bridge synthetic a(Landroid/view/WindowInsetsAnimation;)J
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Landroid/view/WindowInsetsAnimation;->getDurationMillis()J
 
-    iput-object p1, p0, Landroidx/core/view/q;->a:Landroid/view/View;
+    move-result-wide v0
 
-    return-void
+    return-wide v0
 .end method
 
-
-# virtual methods
-.method public final run()V
+.method public static bridge synthetic b(Landroid/view/WindowInsetsAnimationController;)Landroid/graphics/Insets;
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/view/q;->a:Landroid/view/View;
+    invoke-interface {p0}, Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets;
 
-    invoke-static {p0}, Landroidx/core/view/SoftwareKeyboardControllerCompat$Impl20;->a(Landroid/view/View;)V
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic c(Lcom/android/camera/Camera;)Landroid/view/Display;
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/app/Activity;->getDisplay()Landroid/view/Display;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic d(Landroid/view/WindowInsetsController;IJLandroid/view/animation/Interpolator;Landroid/os/CancellationSignal;Landroid/view/WindowInsetsAnimationControlListener;)V
+    .locals 0
+
+    invoke-interface/range {p0 .. p6}, Landroid/view/WindowInsetsController;->controlWindowInsetsAnimation(IJLandroid/view/animation/Interpolator;Landroid/os/CancellationSignal;Landroid/view/WindowInsetsAnimationControlListener;)V
 
     return-void
 .end method

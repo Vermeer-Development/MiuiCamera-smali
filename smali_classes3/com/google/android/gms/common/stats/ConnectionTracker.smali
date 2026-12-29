@@ -12,9 +12,6 @@
 .field private static final zzb:Ljava/lang/Object;
 
 .field private static volatile zzc:Lcom/google/android/gms/common/stats/ConnectionTracker;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 
 # instance fields
@@ -126,10 +123,6 @@
 
 .method private final zzc(Landroid/content/Context;Ljava/lang/String;Landroid/content/Intent;Landroid/content/ServiceConnection;IZLjava/util/concurrent/Executor;)Z
     .locals 3
-    .param p7    # Ljava/util/concurrent/Executor;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     invoke-virtual {p3}, Landroid/content/Intent;->getComponent()Landroid/content/ComponentName;
 
@@ -270,10 +263,6 @@
 
 .method private static final zze(Landroid/content/Context;Landroid/content/Intent;Landroid/content/ServiceConnection;ILjava/util/concurrent/Executor;)Z
     .locals 1
-    .param p4    # Ljava/util/concurrent/Executor;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     if-nez p4, :cond_0
 
@@ -452,10 +441,6 @@
     .end param
     .param p4    # Landroid/content/ServiceConnection;
         .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p6    # Ljava/util/concurrent/Executor;
-        .annotation runtime Ljavax/annotation/Nullable;
         .end annotation
     .end param
     .annotation runtime Lcom/google/errorprone/annotations/ResultIgnorabilityUnspecified;

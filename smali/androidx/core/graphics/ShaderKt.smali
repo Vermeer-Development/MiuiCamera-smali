@@ -12,10 +12,10 @@
         "Landroid/graphics/Shader;",
         "Lkotlin/Function1;",
         "Landroid/graphics/Matrix;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "transform",
-        "(Landroid/graphics/Shader;Lzf/l;)V",
+        "(Landroid/graphics/Shader;LCf/l;)V",
         "core-ktx_release"
     }
     k = 0x2
@@ -29,16 +29,16 @@
 
 
 # direct methods
-.method public static final transform(Landroid/graphics/Shader;Lzf/l;)V
+.method public static final transform(Landroid/graphics/Shader;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Shader;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Matrix;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -49,7 +49,7 @@
 
     invoke-virtual {p0, v0}, Landroid/graphics/Shader;->getLocalMatrix(Landroid/graphics/Matrix;)Z
 
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0, v0}, Landroid/graphics/Shader;->setLocalMatrix(Landroid/graphics/Matrix;)V
 

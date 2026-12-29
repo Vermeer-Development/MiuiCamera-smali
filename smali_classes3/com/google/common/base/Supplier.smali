@@ -25,9 +25,6 @@
     .annotation runtime Lcom/google/common/base/ParametricNullness;
     .end annotation
 
-    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()TT;"

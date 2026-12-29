@@ -178,11 +178,11 @@
     if-gez v1, :cond_2
 
     .line 8
-    new-instance p0, LA/u2;
+    new-instance p0, LN2/i;
 
     const/4 p1, 0x4
 
-    invoke-direct {p0, p1, p4, v0}, LA/u2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p0, p1, p4, v0}, LN2/i;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {p3, p0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -190,9 +190,9 @@
 
     .line 9
     :cond_2
-    new-instance v0, Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;
+    new-instance v6, Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;
 
-    invoke-direct {v0, p0, p3, p4}, Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;-><init>(Landroid/location/LocationManager;Ljava/util/concurrent/Executor;Landroidx/core/util/Consumer;)V
+    invoke-direct {v6, p0, p3, p4}, Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;-><init>(Landroid/location/LocationManager;Ljava/util/concurrent/Executor;Landroidx/core/util/Consumer;)V
 
     .line 10
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
@@ -207,8 +207,6 @@
 
     move-object v2, p1
 
-    move-object v6, v0
-
     .line 11
     invoke-virtual/range {v1 .. v7}, Landroid/location/LocationManager;->requestLocationUpdates(Ljava/lang/String;JFLandroid/location/LocationListener;Landroid/os/Looper;)V
 
@@ -217,7 +215,7 @@
     .line 12
     new-instance p0, Landroidx/core/location/a;
 
-    invoke-direct {p0, v0}, Landroidx/core/location/a;-><init>(Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;)V
+    invoke-direct {p0, v6}, Landroidx/core/location/a;-><init>(Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;)V
 
     invoke-virtual {p2, p0}, Landroid/os/CancellationSignal;->setOnCancelListener(Landroid/os/CancellationSignal$OnCancelListener;)V
 
@@ -225,7 +223,7 @@
     const-wide/16 p0, 0x7530
 
     .line 13
-    invoke-virtual {v0, p0, p1}, Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;->startTimeout(J)V
+    invoke-virtual {v6, p0, p1}, Landroidx/core/location/LocationManagerCompat$CancellableLocationListener;->startTimeout(J)V
 
     return-void
 .end method
@@ -376,15 +374,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v1, v0
-
-    :goto_0
     return v1
 
     :catch_0
+    :cond_2
     return v0
 .end method
 
@@ -500,10 +493,10 @@
     .line 8
     invoke-virtual {v0, p1, p1}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    const/4 p0, 0x1
+
     .line 9
     monitor-exit v0
-
-    const/4 p0, 0x1
 
     return p0
 
@@ -512,11 +505,11 @@
 
     goto :goto_0
 
-    .line 10
     :cond_2
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    .line 10
+    monitor-exit v0
 
     return p0
 
@@ -600,10 +593,10 @@
     .line 19
     invoke-virtual {v0, p2, v1}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    const/4 p0, 0x1
+
     .line 20
     monitor-exit v0
-
-    const/4 p0, 0x1
 
     return p0
 
@@ -612,11 +605,11 @@
 
     goto :goto_0
 
-    .line 21
     :cond_2
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    .line 21
+    monitor-exit v0
 
     return p0
 
@@ -630,7 +623,7 @@
 .end method
 
 .method private static registerGnssMeasurementsCallbackOnR(Landroid/location/LocationManager;Ljava/util/concurrent/Executor;Landroid/location/GnssMeasurementsEvent$Callback;)Z
-    .locals 8
+    .locals 7
     .param p0    # Landroid/location/LocationManager;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -673,15 +666,15 @@
 
     const/4 v2, 0x1
 
-    const/4 v3, 0x0
-
     if-nez v1, :cond_1
 
     sget-object v1, Landroidx/core/location/LocationManagerCompat;->sGnssRequestBuilderClass:Ljava/lang/Class;
 
-    const-string v4, "build"
+    const-string v3, "build"
 
-    invoke-virtual {v1, v4, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v4, v0, [Ljava/lang/Class;
+
+    invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v1
 
@@ -696,23 +689,23 @@
 
     const-class v1, Landroid/location/LocationManager;
 
-    const-string/jumbo v4, "registerGnssMeasurementsCallback"
+    const-string/jumbo v3, "registerGnssMeasurementsCallback"
 
-    const-string v5, "android.location.GnssRequest"
+    const-string v4, "android.location.GnssRequest"
 
-    invoke-static {v5}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {v4}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v5
+    move-result-object v4
 
-    const-class v6, Ljava/util/concurrent/Executor;
+    const-class v5, Ljava/util/concurrent/Executor;
 
-    const-class v7, Landroid/location/GnssMeasurementsEvent$Callback;
+    const-class v6, Landroid/location/GnssMeasurementsEvent$Callback;
 
-    filled-new-array {v5, v6, v7}, [Ljava/lang/Class;
+    filled-new-array {v4, v5, v6}, [Ljava/lang/Class;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v1, v4, v5}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v1
 
@@ -723,19 +716,25 @@
     :cond_2
     sget-object v1, Landroidx/core/location/LocationManagerCompat;->sRegisterGnssMeasurementsCallbackMethod:Ljava/lang/reflect/Method;
 
-    sget-object v4, Landroidx/core/location/LocationManagerCompat;->sGnssRequestBuilderBuildMethod:Ljava/lang/reflect/Method;
+    sget-object v3, Landroidx/core/location/LocationManagerCompat;->sGnssRequestBuilderBuildMethod:Ljava/lang/reflect/Method;
 
-    sget-object v5, Landroidx/core/location/LocationManagerCompat;->sGnssRequestBuilderClass:Ljava/lang/Class;
+    sget-object v4, Landroidx/core/location/LocationManagerCompat;->sGnssRequestBuilderClass:Ljava/lang/Class;
 
-    invoke-virtual {v5, v3}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v5, v0, [Ljava/lang/Class;
 
-    move-result-object v5
+    invoke-virtual {v4, v5}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
-    invoke-virtual {v5, v3}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v4
 
-    move-result-object v5
+    new-array v5, v0, [Ljava/lang/Object;
 
-    invoke-virtual {v4, v5, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v5}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    new-array v5, v0, [Ljava/lang/Object;
+
+    invoke-virtual {v3, v4, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -763,7 +762,7 @@
 
     if-eqz p0, :cond_3
 
-    move v0, v2
+    return v2
 
     :catch_0
     :cond_3
@@ -1248,25 +1247,26 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     .line 5
     :cond_1
-    new-instance v0, Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;
+    new-instance v6, Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;
 
-    new-instance v1, Landroidx/core/location/LocationManagerCompat$LocationListenerKey;
+    new-instance v0, Landroidx/core/location/LocationManagerCompat$LocationListenerKey;
 
-    invoke-direct {v1, p1, p4}, Landroidx/core/location/LocationManagerCompat$LocationListenerKey;-><init>(Ljava/lang/String;Landroidx/core/location/LocationListenerCompat;)V
+    invoke-direct {v0, p1, p4}, Landroidx/core/location/LocationManagerCompat$LocationListenerKey;-><init>(Ljava/lang/String;Landroidx/core/location/LocationListenerCompat;)V
 
-    invoke-direct {v0, v1, p3}, Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;-><init>(Landroidx/core/location/LocationManagerCompat$LocationListenerKey;Ljava/util/concurrent/Executor;)V
+    invoke-direct {v6, v0, p3}, Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;-><init>(Landroidx/core/location/LocationManagerCompat$LocationListenerKey;Ljava/util/concurrent/Executor;)V
 
     .line 6
-    invoke-static {p0, p1, p2, v0}, Landroidx/core/location/LocationManagerCompat$Api19Impl;->tryRequestLocationUpdates(Landroid/location/LocationManager;Ljava/lang/String;Landroidx/core/location/LocationRequestCompat;Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;)Z
+    invoke-static {p0, p1, p2, v6}, Landroidx/core/location/LocationManagerCompat$Api19Impl;->tryRequestLocationUpdates(Landroid/location/LocationManager;Ljava/lang/String;Landroidx/core/location/LocationRequestCompat;Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;)Z
 
     move-result p3
 
     if-eqz p3, :cond_2
 
+    :goto_0
     return-void
 
     .line 7
@@ -1295,13 +1295,11 @@
 
     move-object v2, p1
 
-    move-object v6, v0
-
     .line 11
     invoke-virtual/range {v1 .. v7}, Landroid/location/LocationManager;->requestLocationUpdates(Ljava/lang/String;JFLandroid/location/LocationListener;Landroid/os/Looper;)V
 
     .line 12
-    invoke-static {p0, v0}, Landroidx/core/location/LocationManagerCompat;->registerLocationListenerTransport(Landroid/location/LocationManager;Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;)V
+    invoke-static {v1, v6}, Landroidx/core/location/LocationManagerCompat;->registerLocationListenerTransport(Landroid/location/LocationManager;Landroidx/core/location/LocationManagerCompat$LocationListenerTransport;)V
 
     .line 13
     monitor-exit p3
@@ -1309,7 +1307,9 @@
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     monitor-exit p3
     :try_end_0
@@ -1340,7 +1340,7 @@
 
     invoke-static {p0, p1}, Landroidx/core/location/LocationManagerCompat$Api24Impl;->unregisterGnssMeasurementsCallback(Landroid/location/LocationManager;Landroid/location/GnssMeasurementsEvent$Callback;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     sget-object v0, Landroidx/core/location/LocationManagerCompat$GnssListenersHolder;->sGnssMeasurementListeners:Landroidx/collection/SimpleArrayMap;
@@ -1371,7 +1371,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
     :goto_0
@@ -1380,10 +1380,9 @@
     :cond_2
     monitor-exit v0
 
-    :goto_1
     return-void
 
-    :goto_2
+    :goto_1
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0

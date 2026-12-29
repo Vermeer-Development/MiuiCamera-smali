@@ -13,7 +13,7 @@
 .end method
 
 .method public static query(Landroid/content/ContentResolver;Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroid/os/CancellationSignal;)Landroid/database/Cursor;
-    .locals 0
+    .locals 1
     .param p0    # Landroid/content/ContentResolver;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -56,7 +56,9 @@
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 4
     instance-of p1, p0, Landroid/os/OperationCanceledException;
@@ -121,16 +123,6 @@
     check-cast p6, Landroid/os/CancellationSignal;
 
     :goto_0
-    move-object v6, p6
-
-    goto :goto_1
-
-    :cond_0
-    const/4 p6, 0x0
-
-    goto :goto_0
-
-    :goto_1
     move-object v0, p0
 
     move-object v1, p1
@@ -143,7 +135,17 @@
 
     move-object v5, p5
 
+    move-object v6, p6
+
+    goto :goto_1
+
+    :cond_0
+    const/4 p6, 0x0
+
+    goto :goto_0
+
     .line 2
+    :goto_1
     invoke-static/range {v0 .. v6}, Landroidx/core/content/ContentResolverCompat;->query(Landroid/content/ContentResolver;Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroid/os/CancellationSignal;)Landroid/database/Cursor;
 
     move-result-object p0

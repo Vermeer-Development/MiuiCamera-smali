@@ -33,7 +33,7 @@
 
 .field public d:I
 
-.field public e:Lf0/d0;
+.field public e:Lh0/i0;
 
 
 # direct methods
@@ -128,9 +128,9 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->e:Lf0/d0;
+    iget-object v0, p0, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->e:Lh0/i0;
 
-    iget v0, v0, Lf0/d0;->f:I
+    iget v0, v0, Lh0/i0;->f:I
 
     const/4 v2, 0x0
 
@@ -255,13 +255,12 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
     :cond_6
-    :goto_2
     return-void
 .end method
 
@@ -300,7 +299,7 @@
     goto :goto_0
 
     :cond_1
-    const p0, 0x7f1407a2
+    const p0, 0x7f14086c
 
     :goto_0
     invoke-virtual {p1, p0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
@@ -311,7 +310,7 @@
 
     const-string p1, ", "
 
-    invoke-static {p0, p1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -319,7 +318,7 @@
 
     move-result-object p1
 
-    const p2, 0x7f140102
+    const p2, 0x7f140105
 
     invoke-virtual {p1, p2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -333,23 +332,23 @@
 
     invoke-virtual {p3, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
     if-eqz p0, :cond_3
 
-    new-instance p0, LYc/d;
+    new-instance p0, LB2/o;
 
-    const/4 p1, 0x2
+    const/4 p1, 0x0
 
-    invoke-direct {p0, p3, p1}, LYc/d;-><init>(Landroid/view/View;I)V
+    invoke-direct {p0, p3, p1}, LB2/o;-><init>(Landroid/view/View;I)V
 
     const-wide/16 p1, 0x64
 
     invoke-virtual {p3, p0, p1, p2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p3, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
@@ -370,12 +369,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -418,7 +416,7 @@
     .line 4
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->e(Lcom/android/camera/fragment/softlight/LightingModeAdapter$LightingModeHolder;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -435,7 +433,7 @@
     const/4 v1, 0x1
 
     .line 6
-    invoke-static {v1, p3}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, p3}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object p3
 
@@ -457,12 +455,12 @@
     if-eqz v1, :cond_2
 
     .line 10
-    invoke-static {v1, p3}, Lr5/c;->o(Landroid/view/View;Z)V
+    invoke-static {v1, p3}, Lt5/c;->o(Landroid/view/View;Z)V
 
     .line 11
     iget-object v1, p1, Lcom/android/camera/fragment/softlight/LightingModeAdapter$LightingModeHolder;->a:Landroid/widget/ImageView;
 
-    invoke-static {v1, p3}, Lr5/c;->g(Landroid/view/View;Z)V
+    invoke-static {v1, p3}, Lt5/c;->g(Landroid/view/View;Z)V
 
     if-eqz p3, :cond_1
 
@@ -482,16 +480,15 @@
     invoke-virtual {p0, p2, p3, p1}, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->g(IZLandroid/view/View;)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
 .method public final onClick(Landroid/view/View;)V
     .locals 5
 
-    const-string v0, "LightingModeAdapter"
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    const-string v1, "LightingModeAdapter"
 
     :try_start_0
     invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
@@ -513,11 +510,11 @@
     :catch_0
     const-string p1, "Object can not cast to Integer"
 
-    new-array v2, v1, [Ljava/lang/Object;
+    new-array v2, v0, [Ljava/lang/Object;
 
-    invoke-static {v0, p1, v2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p1, v2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move p1, v1
+    move p1, v0
 
     :goto_0
     iget-object v2, p0, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->b:Ljava/util/ArrayList;
@@ -530,38 +527,38 @@
 
     iget-object v2, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->e:Lf0/d0;
+    iget-object v3, p0, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->e:Lh0/i0;
 
-    iget v4, v3, Lf0/d0;->f:I
+    iget v4, v3, Lh0/i0;->f:I
 
     if-ne p1, v4, :cond_0
 
     const-string/jumbo p0, "user touch the same item. do nothing."
 
-    new-array p1, v1, [Ljava/lang/Object;
+    new-array p1, v0, [Ljava/lang/Object;
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 
     :cond_0
-    iput p1, v3, Lf0/d0;->f:I
+    iput p1, v3, Lh0/i0;->f:I
 
-    const/4 v1, 0x1
+    const/4 v3, 0x1
 
-    invoke-virtual {p0, p1, v1}, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->f(IZ)V
+    invoke-virtual {p0, p1, v3}, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->f(IZ)V
 
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string v3, "onClick: index="
+    const-string v4, "onClick: index="
 
-    invoke-direct {p0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v3, " key="
+    const-string v4, " key="
 
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -569,15 +566,15 @@
 
     move-result-object p0
 
-    invoke-static {v0, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget-object p0, Lc5/a;->a:Ljava/lang/String;
+    sget-object p0, Le5/a;->a:Ljava/lang/String;
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v1, 0x0
 
     int-to-double p0, p1
 
-    invoke-static {v2, v3, p0, p1}, Ljava/lang/Math;->max(DD)D
+    invoke-static {v1, v2, p0, p1}, Ljava/lang/Math;->max(DD)D
 
     move-result-wide p0
 
@@ -585,37 +582,35 @@
 
     int-to-double p0, p0
 
-    sget-object v0, Lc5/a;->e:[Ljava/lang/String;
+    sget-object v1, Le5/a;->e:[Ljava/lang/String;
 
-    array-length v2, v0
+    array-length v2, v1
 
-    sub-int/2addr v2, v1
+    sub-int/2addr v2, v3
 
-    int-to-double v1, v2
+    int-to-double v2, v2
 
-    invoke-static {p0, p1, v1, v2}, Ljava/lang/Math;->min(DD)D
+    invoke-static {p0, p1, v2, v3}, Ljava/lang/Math;->min(DD)D
 
     move-result-wide p0
 
     double-to-int p0, p0
 
-    aget-object p0, v0, p0
+    aget-object p0, v1, p0
 
     const/4 p1, 0x0
 
-    const-string v0, "click_loop"
+    const-string v1, "click_loop"
 
-    invoke-static {v0, p1, p0}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v1, p1, p0}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lm3/n;
+    new-instance p1, LB2/p;
 
-    const/16 v0, 0xb
-
-    invoke-direct {p1, v0}, Lm3/n;-><init>(I)V
+    invoke-direct {p1, v0}, LB2/p;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -633,7 +628,7 @@
 
     const-string v0, "onCreateViewHolder i = "
 
-    invoke-static {p2, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p2
 
@@ -663,7 +658,7 @@
 
     const p2, 0x3f7ae148    # 0.98f
 
-    invoke-static {p2, p0}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {p2, p0}, LO/h;->j(F[Landroid/view/View;)V
 
     return-object p1
 .end method

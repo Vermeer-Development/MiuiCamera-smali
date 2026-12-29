@@ -40,7 +40,7 @@
 
     sget-object p0, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy$SampleSizeRounding;->QUALITY:Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy$SampleSizeRounding;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;->FIT_CENTER:Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;
@@ -49,7 +49,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

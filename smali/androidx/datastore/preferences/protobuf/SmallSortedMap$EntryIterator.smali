@@ -155,7 +155,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -278,7 +280,7 @@
 
     invoke-static {v0, v1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->access$800(Landroidx/datastore/preferences/protobuf/SmallSortedMap;I)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/SmallSortedMap$EntryIterator;->getOverflowIterator()Ljava/util/Iterator;
@@ -287,7 +289,6 @@
 
     invoke-interface {p0}, Ljava/util/Iterator;->remove()V
 
-    :goto_0
     return-void
 
     :cond_1

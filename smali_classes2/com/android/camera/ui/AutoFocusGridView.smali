@@ -22,7 +22,7 @@
 
 .field public i:Landroid/graphics/Rect;
 
-.field public final j:LA/L2;
+.field public final j:LC/o2;
 
 .field public k:Landroid/graphics/Rect;
 
@@ -145,11 +145,11 @@
 
     check-cast p1, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->R()LA/L2;
+    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->S()LC/o2;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/ui/AutoFocusGridView;->j:LA/L2;
+    iput-object p1, p0, Lcom/android/camera/ui/AutoFocusGridView;->j:LC/o2;
 
     new-instance p1, Landroid/graphics/Paint;
 

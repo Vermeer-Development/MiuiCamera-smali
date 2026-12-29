@@ -269,7 +269,7 @@
 
     invoke-direct {v2, v0, v8, v6, v1}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V
 
-    goto :goto_9
+    return-object v2
 
     :cond_a
     add-int/lit8 v12, v12, 0x1
@@ -290,10 +290,9 @@
     goto :goto_3
 
     :cond_c
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    :goto_9
-    return-object v2
+    return-object v0
 .end method
 
 

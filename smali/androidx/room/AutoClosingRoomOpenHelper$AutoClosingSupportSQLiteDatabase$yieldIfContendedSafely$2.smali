@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/k;",
-        "Lzf/l<",
+        "LCf/l<",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "Ljava/lang/Boolean;",
         ">;"
@@ -79,7 +79,7 @@
 .method public final invoke(Landroidx/sqlite/db/SupportSQLiteDatabase;)Ljava/lang/Boolean;
     .locals 0
 
-    const-string p0, "p0"
+    const-string/jumbo p0, "p0"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

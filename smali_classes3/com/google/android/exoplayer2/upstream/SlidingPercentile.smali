@@ -378,14 +378,14 @@
 
     const/high16 p0, 0x7fc00000    # Float.NaN
 
-    goto :goto_1
+    return p0
 
     :cond_2
     iget-object p0, p0, Lcom/google/android/exoplayer2/upstream/SlidingPercentile;->samples:Ljava/util/ArrayList;
 
     const/4 p1, 0x1
 
-    invoke-static {p1, p0}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {p1, p0}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -393,7 +393,6 @@
 
     iget p0, p0, Lcom/google/android/exoplayer2/upstream/SlidingPercentile$Sample;->value:F
 
-    :goto_1
     return p0
 .end method
 

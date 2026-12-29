@@ -215,13 +215,12 @@
     :goto_2
     if-nez p0, :cond_6
 
-    goto :goto_3
+    return p2
 
     :cond_6
-    const/4 p2, -0x2
+    const/4 p0, -0x2
 
-    :goto_3
-    return p2
+    return p0
 .end method
 
 .method public static checkSelfPermission(Landroid/content/Context;Ljava/lang/String;)I

@@ -193,12 +193,11 @@
 
     const-wide/high16 p0, 0x3ff0000000000000L    # 1.0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     const-wide/high16 p0, -0x4010000000000000L    # -1.0
 
-    :goto_0
     return-wide p0
 .end method
 

@@ -77,11 +77,11 @@
 
     iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/ScrollingTabContainerView;->a:Landroid/view/LayoutInflater;
 
-    invoke-static {p1}, LMh/a;->a(Landroid/content/Context;)LMh/a;
+    invoke-static {p1}, LQh/a;->a(Landroid/content/Context;)LQh/a;
 
     move-result-object v3
 
-    sget-object v4, LCh/a$m;->ActionBar:[I
+    sget-object v4, LGh/a$m;->ActionBar:[I
 
     const/4 v5, 0x0
 
@@ -91,13 +91,13 @@
 
     move-result-object v4
 
-    sget v6, LCh/a$m;->ActionBar_tabIndicator:I
+    sget v6, LGh/a$m;->ActionBar_tabIndicator:I
 
     invoke-virtual {v4, v6}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v6
 
-    sget v7, LCh/a$m;->ActionBar_translucentTabIndicator:I
+    sget v7, LGh/a$m;->ActionBar_translucentTabIndicator:I
 
     const/4 v8, 0x1
 
@@ -178,13 +178,13 @@
     :cond_2
     invoke-virtual {p0, v1}, Landroid/view/View;->setHorizontalScrollBarEnabled(Z)V
 
-    iget-object v0, v3, LMh/a;->a:Landroid/content/Context;
+    iget-object v0, v3, LQh/a;->a:Landroid/content/Context;
 
     invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    sget v3, LCh/a$f;->miuix_appcompat_action_bar_stacked_tab_max_width:I
+    sget v3, LGh/a$f;->miuix_appcompat_action_bar_stacked_tab_max_width:I
 
     invoke-virtual {v0, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -679,7 +679,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, LMh/a;->a(Landroid/content/Context;)LMh/a;
+    invoke-static {p1}, LQh/a;->a(Landroid/content/Context;)LQh/a;
 
     move-result-object p1
 
@@ -689,13 +689,13 @@
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ScrollingTabContainerView;->setContentHeight(I)V
 
-    iget-object p1, p1, LMh/a;->a:Landroid/content/Context;
+    iget-object p1, p1, LQh/a;->a:Landroid/content/Context;
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_bar_stacked_tab_max_width:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_bar_stacked_tab_max_width:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 

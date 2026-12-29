@@ -179,7 +179,7 @@
 
     if-lez p0, :cond_1
 
-    move v1, v2
+    return v2
 
     :cond_1
     return v1
@@ -227,11 +227,6 @@
 
     return-object p0
 
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     :try_start_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -244,7 +239,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    :goto_0
+    :catchall_0
+    move-exception p0
+
     invoke-static {}, Landroidx/core/os/TraceCompat;->endSection()V
 
     throw p0

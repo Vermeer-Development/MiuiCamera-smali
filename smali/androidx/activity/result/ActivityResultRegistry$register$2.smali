@@ -30,7 +30,7 @@
         "input",
         "Landroidx/core/app/ActivityOptionsCompat;",
         "options",
-        "Lkf/A;",
+        "Lnf/x;",
         "launch",
         "(Ljava/lang/Object;Landroidx/core/app/ActivityOptionsCompat;)V",
         "unregister",

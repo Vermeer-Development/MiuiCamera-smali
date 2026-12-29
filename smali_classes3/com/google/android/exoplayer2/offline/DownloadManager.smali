@@ -127,7 +127,7 @@
     .end annotation
 
     .line 1
-    new-instance v5, Landroidx/profileinstaller/b;
+    new-instance v5, Landroidx/appfunctions/internal/b;
 
     invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
@@ -210,9 +210,7 @@
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->downloadsPaused:Z
 
     .line 12
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v1
+    sget-object v1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v1, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->downloads:Ljava/util/List;
 
@@ -246,7 +244,7 @@
     invoke-virtual {v3}, Ljava/lang/Thread;->start()V
 
     .line 18
-    new-instance v1, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;
+    new-instance v2, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;
 
     iget v7, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->maxParallelDownloads:I
 
@@ -254,20 +252,18 @@
 
     iget-boolean v9, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->downloadsPaused:Z
 
-    move-object v2, v1
-
     move-object v4, p2
 
     move-object v5, p3
 
     invoke-direct/range {v2 .. v9}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;-><init>(Landroid/os/HandlerThread;Lcom/google/android/exoplayer2/offline/WritableDownloadIndex;Lcom/google/android/exoplayer2/offline/DownloaderFactory;Landroid/os/Handler;IIZ)V
 
-    iput-object v1, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->internalHandler:Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;
+    iput-object v2, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->internalHandler:Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;
 
     .line 19
-    new-instance p2, LJa/c;
+    new-instance p2, LAc/x;
 
-    invoke-direct {p2, p0}, LJa/c;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p2, p0}, LAc/x;-><init>(Ljava/lang/Object;)V
 
     .line 20
     iput-object p2, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->requirementsListener:Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$Listener;
@@ -275,9 +271,9 @@
     .line 21
     new-instance p3, Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher;
 
-    sget-object v2, Lcom/google/android/exoplayer2/offline/DownloadManager;->DEFAULT_REQUIREMENTS:Lcom/google/android/exoplayer2/scheduler/Requirements;
+    sget-object v1, Lcom/google/android/exoplayer2/offline/DownloadManager;->DEFAULT_REQUIREMENTS:Lcom/google/android/exoplayer2/scheduler/Requirements;
 
-    invoke-direct {p3, p1, p2, v2}, Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher;-><init>(Landroid/content/Context;Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$Listener;Lcom/google/android/exoplayer2/scheduler/Requirements;)V
+    invoke-direct {p3, p1, p2, v1}, Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher;-><init>(Landroid/content/Context;Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$Listener;Lcom/google/android/exoplayer2/scheduler/Requirements;)V
 
     iput-object p3, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->requirementsWatcher:Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher;
 
@@ -294,7 +290,7 @@
     const/4 p0, 0x0
 
     .line 24
-    invoke-virtual {v1, p0, p1, p0}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
+    invoke-virtual {v2, p0, p1, p0}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
 
     move-result-object p0
 
@@ -383,7 +379,7 @@
 
     if-eq v1, v2, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/offline/Download;->isTerminalState()Z
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/offline/Download;->isTerminalState()Z
 
     move-result v3
 
@@ -405,39 +401,36 @@
     :goto_1
     const/4 v3, 0x7
 
-    if-eq v1, v2, :cond_4
+    if-eq v1, v2, :cond_3
 
     if-ne v1, v3, :cond_2
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_2
-    if-eqz p2, :cond_3
+    if-eqz p2, :cond_4
 
-    const/4 v1, 0x1
-
-    :goto_2
-    move v7, v1
-
-    goto :goto_4
+    const/4 v3, 0x1
 
     :cond_3
-    const/4 v1, 0x0
+    :goto_2
+    move v7, v3
+
+    goto :goto_3
+
+    :cond_4
+    const/4 v3, 0x0
 
     goto :goto_2
 
-    :cond_4
     :goto_3
-    move v7, v3
-
-    :goto_4
-    new-instance v1, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v5, Lcom/google/android/exoplayer2/offline/Download;
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
-    move-object/from16 v2, p1
+    move-object/from16 v1, p1
 
-    invoke-virtual {v0, v2}, Lcom/google/android/exoplayer2/offline/DownloadRequest;->copyWithMergedRequest(Lcom/google/android/exoplayer2/offline/DownloadRequest;)Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/offline/DownloadRequest;->copyWithMergedRequest(Lcom/google/android/exoplayer2/offline/DownloadRequest;)Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
     move-result-object v6
 
@@ -445,15 +438,13 @@
 
     const/4 v15, 0x0
 
-    move-object v5, v1
+    move/from16 v14, p2
 
     move-wide/from16 v10, p3
 
-    move/from16 v14, p2
-
     invoke-direct/range {v5 .. v15}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJII)V
 
-    return-object v1
+    return-object v5
 .end method
 
 .method private notifyWaitingForRequirementsChanged()V
@@ -743,7 +734,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iput-boolean p1, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->downloadsPaused:Z
@@ -799,6 +790,7 @@
     invoke-direct {p0}, Lcom/google/android/exoplayer2/offline/DownloadManager;->notifyWaitingForRequirementsChanged()V
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -1014,12 +1006,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1120,9 +1111,7 @@
 
     invoke-virtual {v2, v3}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v2
+    sget-object v2, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v2, p0, Lcom/google/android/exoplayer2/offline/DownloadManager;->downloads:Ljava/util/List;
 

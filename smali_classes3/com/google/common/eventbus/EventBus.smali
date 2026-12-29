@@ -178,7 +178,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -201,7 +201,6 @@
 
     invoke-virtual {p2, v0, p1, p0}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -232,7 +231,7 @@
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/eventbus/Dispatcher;->dispatch(Ljava/lang/Object;Ljava/util/Iterator;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p1, Lcom/google/common/eventbus/DeadEvent;
@@ -246,7 +245,6 @@
     invoke-virtual {p0, v0}, Lcom/google/common/eventbus/EventBus;->post(Ljava/lang/Object;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

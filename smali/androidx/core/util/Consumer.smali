@@ -22,7 +22,7 @@
         "T",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "accept",
         "(Ljava/lang/Object;)V",
         "core_release"

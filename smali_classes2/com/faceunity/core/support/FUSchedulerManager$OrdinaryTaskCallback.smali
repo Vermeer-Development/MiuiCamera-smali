@@ -20,7 +20,7 @@
     d2 = {
         "Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onFinish",
         "()V",
         "lib_core_release"

@@ -40,7 +40,7 @@
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
 
-    invoke-static {p0, p1}, LF0/i;->d(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+    invoke-static {p0, p1}, Lcom/google/android/material/drawable/a;->a(Landroid/graphics/Outline;Landroid/graphics/Path;)V
 
     return-void
 .end method

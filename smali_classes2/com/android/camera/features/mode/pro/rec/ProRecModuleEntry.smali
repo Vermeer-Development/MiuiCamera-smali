@@ -26,70 +26,70 @@
     return-object p0
 .end method
 
-.method public getModeItem()Lo2/a;
+.method public getModeItem()Lq2/a;
     .locals 4
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v0, LG7/c;->c:Z
+    sget-boolean v0, LI7/d;->c:Z
 
     if-eqz v0, :cond_0
 
-    const v0, 0x7f080c85
+    const v0, 0x7f080c89
 
     const/4 v1, -0x1
 
-    const v2, 0x7f080555
+    const v2, 0x7f080556
 
-    const v3, 0x7f080c96
+    const v3, 0x7f080c9a
 
     filled-new-array {v2, v3, v0, v1}, [I
 
     move-result-object v0
 
-    const v1, 0x7f1409e0
+    const v1, 0x7f140aad
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/module/entry/BaseModuleEntry;->createComponentDataItem([II)Lcom/android/camera/data/data/d;
 
     move-result-object p0
 
-    new-instance v0, Lo2/a$a;
+    new-instance v0, Lq2/a$a;
 
-    invoke-direct {v0}, Lo2/a$a;-><init>()V
+    invoke-direct {v0}, Lq2/a$a;-><init>()V
 
-    iput-object p0, v0, Lo2/a$a;->a:Lcom/android/camera/data/data/d;
+    iput-object p0, v0, Lq2/a$a;->a:Lcom/android/camera/data/data/d;
 
-    invoke-virtual {v0}, Lo2/a$a;->a()Lo2/a;
+    invoke-virtual {v0}, Lq2/a$a;->a()Lq2/a;
 
     move-result-object p0
 
     return-object p0
 
     :cond_0
-    invoke-super {p0}, Lcom/android/camera/module/entry/BaseModuleEntry;->getModeItem()Lo2/a;
+    invoke-super {p0}, Lcom/android/camera/module/entry/BaseModuleEntry;->getModeItem()Lq2/a;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public getModeUI()Lc1/n;
+.method public getModeUI()Le1/l;
     .locals 1
 
     new-instance v0, Lcom/android/camera/features/mode/pro/rec/a;
 
     iget-object p0, p0, Lcom/android/camera/module/entry/BaseModuleEntry;->mContext:Landroid/content/Context;
 
-    invoke-direct {v0, p0}, Lc1/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Le1/c;-><init>(Landroid/content/Context;)V
 
     return-object v0
 .end method
 
-.method public getModule()Lcom/android/camera/module/M;
+.method public getModule()Lcom/android/camera/module/H;
     .locals 0
 
     new-instance p0, Lcom/android/camera/features/mode/pro/rec/ProRecModule;
@@ -99,14 +99,14 @@
     return-object p0
 .end method
 
-.method public getModuleDevice()Lc1/o;
+.method public getModuleDevice()Le1/m;
     .locals 1
 
-    new-instance p0, Lcom/android/camera/features/mode/pro/rec/d;
+    new-instance p0, Lcom/android/camera/features/mode/pro/rec/b;
 
     const/4 v0, 0x1
 
-    invoke-direct {p0, v0}, Lc1/a;-><init>(I)V
+    invoke-direct {p0, v0}, Le1/a;-><init>(I)V
 
     return-object p0
 .end method
@@ -122,11 +122,11 @@
 .method public support()Z
     .locals 0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->A1()Z
+    invoke-virtual {p0}, LI7/c;->z1()Z
 
     move-result p0
 

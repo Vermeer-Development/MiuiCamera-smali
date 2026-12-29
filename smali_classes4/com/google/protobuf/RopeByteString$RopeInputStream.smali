@@ -88,7 +88,7 @@
 
     iput v0, p0, Lcom/google/protobuf/RopeByteString$RopeInputStream;->currentPieceSize:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v1, 0x0
@@ -98,7 +98,6 @@
     iput v0, p0, Lcom/google/protobuf/RopeByteString$RopeInputStream;->currentPieceSize:I
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

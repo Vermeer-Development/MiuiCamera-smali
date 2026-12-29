@@ -450,7 +450,7 @@
     const-string v4, "."
 
     .line 7
-    invoke-static {v2, p0, v3, v0, v4}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v3, v0, v4}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -553,12 +553,6 @@
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
     .line 1
     invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -596,12 +590,6 @@
     .end annotation
 
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
     .end annotation
 
     .line 3
@@ -755,12 +743,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
     if-eqz p0, :cond_0
 
     return-object p0
@@ -802,12 +784,6 @@
             ">(TT;",
             "Ljava/lang/Object;",
             ")TT;"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
         }
     .end annotation
 

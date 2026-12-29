@@ -423,7 +423,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 15
+    .locals 10
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -433,304 +433,296 @@
         .end annotation
     .end param
 
-    move-object v7, p0
-
-    move-object/from16 v8, p1
-
-    move-object/from16 v9, p2
-
-    move/from16 v10, p3
-
     .line 3
     invoke-direct/range {p0 .. p3}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 4
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerView$RecyclerViewDataObserver;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerView$RecyclerViewDataObserver;
 
-    invoke-direct {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$RecyclerViewDataObserver;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v2, p0}, Landroidx/recyclerview/widget/RecyclerView$RecyclerViewDataObserver;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mObserver:Landroidx/recyclerview/widget/RecyclerView$RecyclerViewDataObserver;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mObserver:Landroidx/recyclerview/widget/RecyclerView$RecyclerViewDataObserver;
 
     .line 5
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerView$Recycler;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerView$Recycler;
 
-    invoke-direct {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$Recycler;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v2, p0}, Landroidx/recyclerview/widget/RecyclerView$Recycler;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
 
     .line 6
-    new-instance v0, Landroidx/recyclerview/widget/ViewInfoStore;
+    new-instance v2, Landroidx/recyclerview/widget/ViewInfoStore;
 
-    invoke-direct {v0}, Landroidx/recyclerview/widget/ViewInfoStore;-><init>()V
+    invoke-direct {v2}, Landroidx/recyclerview/widget/ViewInfoStore;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
 
     .line 7
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerView$1;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerView$1;
 
-    invoke-direct {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$1;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v2, p0}, Landroidx/recyclerview/widget/RecyclerView$1;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mUpdateChildViewsRunnable:Ljava/lang/Runnable;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mUpdateChildViewsRunnable:Ljava/lang/Runnable;
 
     .line 8
-    new-instance v0, Landroid/graphics/Rect;
+    new-instance v2, Landroid/graphics/Rect;
 
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mTempRect:Landroid/graphics/Rect;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mTempRect:Landroid/graphics/Rect;
 
     .line 9
-    new-instance v0, Landroid/graphics/Rect;
+    new-instance v2, Landroid/graphics/Rect;
 
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mTempRect2:Landroid/graphics/Rect;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mTempRect2:Landroid/graphics/Rect;
 
     .line 10
-    new-instance v0, Landroid/graphics/RectF;
+    new-instance v2, Landroid/graphics/RectF;
 
-    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+    invoke-direct {v2}, Landroid/graphics/RectF;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mTempRectF:Landroid/graphics/RectF;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mTempRectF:Landroid/graphics/RectF;
 
     .line 11
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mRecyclerListeners:Ljava/util/List;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mRecyclerListeners:Ljava/util/List;
 
     .line 12
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemDecorations:Ljava/util/ArrayList;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemDecorations:Ljava/util/ArrayList;
 
     .line 13
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mOnItemTouchListeners:Ljava/util/ArrayList;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mOnItemTouchListeners:Ljava/util/ArrayList;
 
-    const/4 v11, 0x0
+    const/4 v7, 0x0
 
     .line 14
-    iput v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mInterceptRequestLayoutDepth:I
+    iput v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mInterceptRequestLayoutDepth:I
 
     .line 15
-    iput-boolean v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mDataSetHasChangedAfterLayout:Z
+    iput-boolean v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mDataSetHasChangedAfterLayout:Z
 
     .line 16
-    iput-boolean v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mDispatchItemsChangedEvent:Z
+    iput-boolean v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mDispatchItemsChangedEvent:Z
 
     .line 17
-    iput v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mLayoutOrScrollCounter:I
+    iput v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayoutOrScrollCounter:I
 
     .line 18
-    iput v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mDispatchScrollCounter:I
+    iput v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mDispatchScrollCounter:I
 
     .line 19
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerView$EdgeEffectFactory;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerView$EdgeEffectFactory;
 
-    invoke-direct {v0}, Landroidx/recyclerview/widget/RecyclerView$EdgeEffectFactory;-><init>()V
+    invoke-direct {v2}, Landroidx/recyclerview/widget/RecyclerView$EdgeEffectFactory;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mEdgeEffectFactory:Landroidx/recyclerview/widget/RecyclerView$EdgeEffectFactory;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mEdgeEffectFactory:Landroidx/recyclerview/widget/RecyclerView$EdgeEffectFactory;
 
     .line 20
-    new-instance v0, Landroidx/recyclerview/widget/DefaultItemAnimator;
+    new-instance v2, Landroidx/recyclerview/widget/DefaultItemAnimator;
 
-    invoke-direct {v0}, Landroidx/recyclerview/widget/DefaultItemAnimator;-><init>()V
+    invoke-direct {v2}, Landroidx/recyclerview/widget/DefaultItemAnimator;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimator:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimator:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
 
     .line 21
-    iput v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mScrollState:I
+    iput v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mScrollState:I
 
-    const/4 v12, -0x1
+    const/4 v8, -0x1
 
     .line 22
-    iput v12, v7, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
+    iput v8, p0, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
 
-    const/4 v0, 0x1
+    const/4 v2, 0x1
 
     .line 23
-    iput v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mScaledHorizontalScrollFactor:F
+    iput v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mScaledHorizontalScrollFactor:F
 
     .line 24
-    iput v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mScaledVerticalScrollFactor:F
+    iput v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mScaledVerticalScrollFactor:F
 
-    const/4 v13, 0x1
+    const/4 v9, 0x1
 
     .line 25
-    iput-boolean v13, v7, Landroidx/recyclerview/widget/RecyclerView;->mPreserveFocusAfterLayout:Z
+    iput-boolean v9, p0, Landroidx/recyclerview/widget/RecyclerView;->mPreserveFocusAfterLayout:Z
 
     .line 26
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;
 
-    invoke-direct {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v2, p0}, Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mViewFlinger:Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewFlinger:Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;
 
     .line 27
-    sget-boolean v0, Landroidx/recyclerview/widget/RecyclerView;->ALLOW_THREAD_GAP_WORK:Z
+    sget-boolean v2, Landroidx/recyclerview/widget/RecyclerView;->ALLOW_THREAD_GAP_WORK:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v2, :cond_0
 
-    new-instance v0, Landroidx/recyclerview/widget/GapWorker$LayoutPrefetchRegistryImpl;
+    new-instance v2, Landroidx/recyclerview/widget/GapWorker$LayoutPrefetchRegistryImpl;
 
-    invoke-direct {v0}, Landroidx/recyclerview/widget/GapWorker$LayoutPrefetchRegistryImpl;-><init>()V
+    invoke-direct {v2}, Landroidx/recyclerview/widget/GapWorker$LayoutPrefetchRegistryImpl;-><init>()V
 
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
     :goto_0
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mPrefetchRegistry:Landroidx/recyclerview/widget/GapWorker$LayoutPrefetchRegistryImpl;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mPrefetchRegistry:Landroidx/recyclerview/widget/GapWorker$LayoutPrefetchRegistryImpl;
 
     .line 28
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerView$State;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerView$State;
 
-    invoke-direct {v0}, Landroidx/recyclerview/widget/RecyclerView$State;-><init>()V
+    invoke-direct {v2}, Landroidx/recyclerview/widget/RecyclerView$State;-><init>()V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
 
     .line 29
-    iput-boolean v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemsAddedOrRemoved:Z
+    iput-boolean v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemsAddedOrRemoved:Z
 
     .line 30
-    iput-boolean v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemsChanged:Z
+    iput-boolean v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemsChanged:Z
 
     .line 31
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerView$ItemAnimatorRestoreListener;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerView$ItemAnimatorRestoreListener;
 
-    invoke-direct {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimatorRestoreListener;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v2, p0}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimatorRestoreListener;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimatorListener:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemAnimatorListener;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimatorListener:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemAnimatorListener;
 
     .line 32
-    iput-boolean v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mPostedAnimatorRunner:Z
+    iput-boolean v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mPostedAnimatorRunner:Z
 
-    const/4 v0, 0x2
+    const/4 v2, 0x2
 
     .line 33
-    new-array v1, v0, [I
+    new-array v4, v2, [I
 
-    iput-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mMinMaxLayoutPositions:[I
+    iput-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mMinMaxLayoutPositions:[I
 
     .line 34
-    new-array v1, v0, [I
+    new-array v4, v2, [I
 
-    iput-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
+    iput-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
 
     .line 35
-    new-array v1, v0, [I
+    new-array v4, v2, [I
 
-    iput-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
+    iput-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
 
     .line 36
-    new-array v1, v0, [I
+    new-array v4, v2, [I
 
-    iput-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iput-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
     .line 37
-    new-instance v1, Ljava/util/ArrayList;
+    new-instance v4, Ljava/util/ArrayList;
 
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mPendingAccessibilityImportanceChange:Ljava/util/List;
+    iput-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mPendingAccessibilityImportanceChange:Ljava/util/List;
 
     .line 38
-    new-instance v1, Landroidx/recyclerview/widget/RecyclerView$2;
+    new-instance v4, Landroidx/recyclerview/widget/RecyclerView$2;
 
-    invoke-direct {v1, p0}, Landroidx/recyclerview/widget/RecyclerView$2;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v4, p0}, Landroidx/recyclerview/widget/RecyclerView$2;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iput-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimatorRunner:Ljava/lang/Runnable;
+    iput-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimatorRunner:Ljava/lang/Runnable;
 
     .line 39
-    iput v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mLastAutoMeasureNonExactMeasuredWidth:I
+    iput v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mLastAutoMeasureNonExactMeasuredWidth:I
 
     .line 40
-    iput v11, v7, Landroidx/recyclerview/widget/RecyclerView;->mLastAutoMeasureNonExactMeasuredHeight:I
+    iput v7, p0, Landroidx/recyclerview/widget/RecyclerView;->mLastAutoMeasureNonExactMeasuredHeight:I
 
     .line 41
-    new-instance v1, Landroidx/recyclerview/widget/RecyclerView$4;
+    new-instance v4, Landroidx/recyclerview/widget/RecyclerView$4;
 
-    invoke-direct {v1, p0}, Landroidx/recyclerview/widget/RecyclerView$4;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v4, p0}, Landroidx/recyclerview/widget/RecyclerView$4;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iput-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoProcessCallback:Landroidx/recyclerview/widget/ViewInfoStore$ProcessCallback;
+    iput-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoProcessCallback:Landroidx/recyclerview/widget/ViewInfoStore$ProcessCallback;
 
     .line 42
-    invoke-virtual {p0, v13}, Landroid/view/View;->setScrollContainer(Z)V
+    invoke-virtual {p0, v9}, Landroid/view/View;->setScrollContainer(Z)V
 
     .line 43
-    invoke-virtual {p0, v13}, Landroid/view/View;->setFocusableInTouchMode(Z)V
+    invoke-virtual {p0, v9}, Landroid/view/View;->setFocusableInTouchMode(Z)V
 
     .line 44
-    invoke-static/range {p1 .. p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
+    invoke-static {p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
 
-    move-result-object v1
+    move-result-object v4
 
     .line 45
-    invoke-virtual {v1}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
+    invoke-virtual {v4}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
 
-    move-result v2
+    move-result v6
 
-    iput v2, v7, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
+    iput v6, p0, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
 
     .line 46
-    invoke-static {v1, v8}, Landroidx/core/view/ViewConfigurationCompat;->getScaledHorizontalScrollFactor(Landroid/view/ViewConfiguration;Landroid/content/Context;)F
+    invoke-static {v4, p1}, Landroidx/core/view/ViewConfigurationCompat;->getScaledHorizontalScrollFactor(Landroid/view/ViewConfiguration;Landroid/content/Context;)F
 
-    move-result v2
+    move-result v6
 
-    iput v2, v7, Landroidx/recyclerview/widget/RecyclerView;->mScaledHorizontalScrollFactor:F
+    iput v6, p0, Landroidx/recyclerview/widget/RecyclerView;->mScaledHorizontalScrollFactor:F
 
     .line 47
-    invoke-static {v1, v8}, Landroidx/core/view/ViewConfigurationCompat;->getScaledVerticalScrollFactor(Landroid/view/ViewConfiguration;Landroid/content/Context;)F
+    invoke-static {v4, p1}, Landroidx/core/view/ViewConfigurationCompat;->getScaledVerticalScrollFactor(Landroid/view/ViewConfiguration;Landroid/content/Context;)F
 
-    move-result v2
+    move-result v6
 
-    iput v2, v7, Landroidx/recyclerview/widget/RecyclerView;->mScaledVerticalScrollFactor:F
+    iput v6, p0, Landroidx/recyclerview/widget/RecyclerView;->mScaledVerticalScrollFactor:F
 
     .line 48
-    invoke-virtual {v1}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
+    invoke-virtual {v4}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
 
-    move-result v2
+    move-result v6
 
-    iput v2, v7, Landroidx/recyclerview/widget/RecyclerView;->mMinFlingVelocity:I
+    iput v6, p0, Landroidx/recyclerview/widget/RecyclerView;->mMinFlingVelocity:I
 
     .line 49
-    invoke-virtual {v1}, Landroid/view/ViewConfiguration;->getScaledMaximumFlingVelocity()I
+    invoke-virtual {v4}, Landroid/view/ViewConfiguration;->getScaledMaximumFlingVelocity()I
 
-    move-result v1
+    move-result v4
 
-    iput v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mMaxFlingVelocity:I
+    iput v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mMaxFlingVelocity:I
 
     .line 50
     invoke-virtual {p0}, Landroid/view/View;->getOverScrollMode()I
 
-    move-result v1
+    move-result v4
 
-    if-ne v1, v0, :cond_1
+    if-ne v4, v2, :cond_1
 
-    move v0, v13
+    move v2, v9
 
     goto :goto_1
 
     :cond_1
-    move v0, v11
+    move v2, v7
 
     :goto_1
-    invoke-virtual {p0, v0}, Landroid/view/View;->setWillNotDraw(Z)V
+    invoke-virtual {p0, v2}, Landroid/view/View;->setWillNotDraw(Z)V
 
     .line 51
-    iget-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimator:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
+    iget-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimator:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
 
-    iget-object v1, v7, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimatorListener:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemAnimatorListener;
+    iget-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimatorListener:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemAnimatorListener;
 
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setListener(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemAnimatorListener;)V
+    invoke-virtual {v2, v4}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setListener(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemAnimatorListener;)V
 
     .line 52
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->initAdapterManager()V
@@ -744,153 +736,151 @@
     .line 55
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->getImportantForAccessibility(Landroid/view/View;)I
 
-    move-result v0
+    move-result v2
 
-    if-nez v0, :cond_2
+    if-nez v2, :cond_2
 
     .line 56
-    invoke-static {p0, v13}, Landroidx/core/view/ViewCompat;->setImportantForAccessibility(Landroid/view/View;I)V
+    invoke-static {p0, v9}, Landroidx/core/view/ViewCompat;->setImportantForAccessibility(Landroid/view/View;I)V
 
     .line 57
     :cond_2
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v0
+    move-result-object v2
 
-    const-string v1, "accessibility"
+    const-string v4, "accessibility"
 
     .line 58
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {v2, v4}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    check-cast v0, Landroid/view/accessibility/AccessibilityManager;
+    check-cast v2, Landroid/view/accessibility/AccessibilityManager;
 
-    iput-object v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mAccessibilityManager:Landroid/view/accessibility/AccessibilityManager;
+    iput-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mAccessibilityManager:Landroid/view/accessibility/AccessibilityManager;
 
     .line 59
-    new-instance v0, Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;
+    new-instance v2, Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;
 
-    invoke-direct {v0, p0}, Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {v2, p0}, Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAccessibilityDelegateCompat(Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;)V
+    invoke-virtual {p0, v2}, Landroidx/recyclerview/widget/RecyclerView;->setAccessibilityDelegateCompat(Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;)V
 
     .line 60
     sget-object v2, Landroidx/recyclerview/R$styleable;->RecyclerView:[I
 
-    invoke-virtual {v8, v9, v2, v10, v11}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+    invoke-virtual {p1, p2, v2, p3, v7}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
-    move-result-object v14
+    move-result-object v4
 
     const/4 v6, 0x0
 
     move-object v0, p0
 
-    move-object/from16 v1, p1
+    move-object v1, p1
 
-    move-object/from16 v3, p2
+    move-object v3, p2
 
-    move-object v4, v14
-
-    move/from16 v5, p3
+    move v5, p3
 
     .line 61
     invoke-static/range {v0 .. v6}, Landroidx/core/view/ViewCompat;->saveAttributeDataForStyleable(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 62
-    sget v0, Landroidx/recyclerview/R$styleable;->RecyclerView_layoutManager:I
+    sget v1, Landroidx/recyclerview/R$styleable;->RecyclerView_layoutManager:I
 
-    invoke-virtual {v14, v0}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+    invoke-virtual {v4, v1}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
     .line 63
-    sget v0, Landroidx/recyclerview/R$styleable;->RecyclerView_android_descendantFocusability:I
+    sget v1, Landroidx/recyclerview/R$styleable;->RecyclerView_android_descendantFocusability:I
 
-    invoke-virtual {v14, v0, v12}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {v4, v1, v8}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    move-result v0
+    move-result v1
 
-    if-ne v0, v12, :cond_3
+    if-ne v1, v8, :cond_3
 
-    const/high16 v0, 0x40000
+    const/high16 v1, 0x40000
 
     .line 64
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
 
     .line 65
     :cond_3
-    sget v0, Landroidx/recyclerview/R$styleable;->RecyclerView_android_clipToPadding:I
+    sget v1, Landroidx/recyclerview/R$styleable;->RecyclerView_android_clipToPadding:I
 
-    invoke-virtual {v14, v0, v13}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v4, v1, v9}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v0
+    move-result v1
 
-    iput-boolean v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mClipToPadding:Z
+    iput-boolean v1, p0, Landroidx/recyclerview/widget/RecyclerView;->mClipToPadding:Z
 
     .line 66
-    sget v0, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollEnabled:I
+    sget v1, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollEnabled:I
 
-    invoke-virtual {v14, v0, v11}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v4, v1, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v0
+    move-result v1
 
-    iput-boolean v0, v7, Landroidx/recyclerview/widget/RecyclerView;->mEnableFastScroller:Z
+    iput-boolean v1, p0, Landroidx/recyclerview/widget/RecyclerView;->mEnableFastScroller:Z
 
-    if-eqz v0, :cond_4
+    if-eqz v1, :cond_4
 
     .line 67
-    sget v0, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollVerticalThumbDrawable:I
+    sget v1, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollVerticalThumbDrawable:I
 
     .line 68
-    invoke-virtual {v14, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/graphics/drawable/StateListDrawable;
-
-    .line 69
-    sget v1, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollVerticalTrackDrawable:I
-
-    .line 70
-    invoke-virtual {v14, v1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v4, v1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v1
 
-    .line 71
-    sget v3, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollHorizontalThumbDrawable:I
+    check-cast v1, Landroid/graphics/drawable/StateListDrawable;
 
-    .line 72
-    invoke-virtual {v14, v3}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    .line 69
+    sget v3, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollVerticalTrackDrawable:I
+
+    .line 70
+    invoke-virtual {v4, v3}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v3
 
-    check-cast v3, Landroid/graphics/drawable/StateListDrawable;
+    .line 71
+    sget v5, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollHorizontalThumbDrawable:I
+
+    .line 72
+    invoke-virtual {v4, v5}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/graphics/drawable/StateListDrawable;
 
     .line 73
-    sget v4, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollHorizontalTrackDrawable:I
+    sget v6, Landroidx/recyclerview/R$styleable;->RecyclerView_fastScrollHorizontalTrackDrawable:I
 
     .line 74
-    invoke-virtual {v14, v4}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v4, v6}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v4
+    move-result-object v6
 
     .line 75
-    invoke-virtual {p0, v0, v1, v3, v4}, Landroidx/recyclerview/widget/RecyclerView;->initFastScroller(Landroid/graphics/drawable/StateListDrawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/StateListDrawable;Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, v1, v3, v5, v6}, Landroidx/recyclerview/widget/RecyclerView;->initFastScroller(Landroid/graphics/drawable/StateListDrawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/StateListDrawable;Landroid/graphics/drawable/Drawable;)V
 
     .line 76
     :cond_4
-    invoke-virtual {v14}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v4}, Landroid/content/res/TypedArray;->recycle()V
 
     const/4 v5, 0x0
 
     move-object v0, p0
 
-    move-object/from16 v1, p1
+    move-object v1, p1
 
-    move-object/from16 v3, p2
+    move-object v3, p2
 
-    move/from16 v4, p3
+    move v4, p3
 
     .line 77
     invoke-direct/range {v0 .. v5}, Landroidx/recyclerview/widget/RecyclerView;->createLayoutManager(Landroid/content/Context;Ljava/lang/String;Landroid/util/AttributeSet;II)V
@@ -898,35 +888,33 @@
     .line 78
     sget-object v2, Landroidx/recyclerview/widget/RecyclerView;->NESTED_SCROLLING_ATTRS:[I
 
-    invoke-virtual {v8, v9, v2, v10, v11}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+    invoke-virtual {p1, p2, v2, p3, v7}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
-    move-result-object v12
+    move-result-object v4
 
     const/4 v6, 0x0
 
     move-object v0, p0
 
-    move-object/from16 v1, p1
+    move-object v1, p1
 
-    move-object/from16 v3, p2
+    move-object v3, p2
 
-    move-object v4, v12
-
-    move/from16 v5, p3
+    move v5, p3
 
     .line 79
     invoke-static/range {v0 .. v6}, Landroidx/core/view/ViewCompat;->saveAttributeDataForStyleable(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 80
-    invoke-virtual {v12, v11, v13}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v4, v7, v9}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v0
+    move-result v1
 
     .line 81
-    invoke-virtual {v12}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v4}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 82
-    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView;->setNestedScrollingEnabled(Z)V
+    invoke-virtual {p0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setNestedScrollingEnabled(Z)V
 
     return-void
 .end method
@@ -1010,7 +998,7 @@
 
     invoke-virtual {p0, v0, p1, v1, v2}, Landroidx/recyclerview/widget/ChildHelper;->attachViewToParent(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     if-nez v1, :cond_2
@@ -1019,14 +1007,13 @@
 
     invoke-virtual {p0, v0, v2}, Landroidx/recyclerview/widget/ChildHelper;->addView(Landroid/view/View;Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView;->mChildHelper:Landroidx/recyclerview/widget/ChildHelper;
 
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/ChildHelper;->hide(Landroid/view/View;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1130,7 +1117,7 @@
 
     if-ne v0, v2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
@@ -1154,6 +1141,7 @@
     iput-object v1, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->mNestedRecyclerView:Ljava/lang/ref/WeakReference;
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -1289,10 +1277,10 @@
     :catch_5
     move-exception p1
 
-    const/4 v5, 0x0
-
     :try_start_2
-    invoke-virtual {v1, v5}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array p4, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v1, p4}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v4
     :try_end_2
@@ -1302,6 +1290,8 @@
     .catch Ljava/lang/InstantiationException; {:try_start_2 .. :try_end_2} :catch_2
     .catch Ljava/lang/IllegalAccessException; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/ClassCastException; {:try_start_2 .. :try_end_2} :catch_0
+
+    const/4 v5, 0x0
 
     :goto_1
     :try_start_3
@@ -1505,17 +1495,20 @@
 
     const/4 v2, 0x1
 
-    if-ne v1, p1, :cond_0
+    if-ne v1, p1, :cond_1
 
     aget p0, p0, v2
 
-    if-eq p0, p2, :cond_1
+    if-eq p0, p2, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    move v0, v2
+    return v0
 
     :cond_1
-    return v0
+    :goto_0
+    return v2
 .end method
 
 .method private dispatchContentChangedIfNecessary()V
@@ -2017,7 +2010,10 @@
 
     if-eqz v2, :cond_0
 
-    goto :goto_1
+    :goto_1
+    move-object v3, p0
+
+    goto :goto_2
 
     :cond_0
     invoke-virtual {p0, v5}, Landroidx/recyclerview/widget/RecyclerView;->getChangedHolderKey(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)J
@@ -2083,7 +2079,7 @@
 
     invoke-virtual {v4, v5}, Landroidx/recyclerview/widget/ViewInfoStore;->popFromPostLayout(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemHolderInfo;
 
-    move-result-object v10
+    move-result-object v4
 
     if-nez v7, :cond_2
 
@@ -2092,118 +2088,131 @@
     goto :goto_1
 
     :cond_2
-    move-object v3, p0
+    move-object v3, v7
+
+    move-object v7, v4
 
     move-object v4, v6
 
-    move-object v6, v7
+    move-object v6, v3
 
-    move-object v7, v10
+    move-object v3, p0
 
     invoke-direct/range {v3 .. v9}, Landroidx/recyclerview/widget/RecyclerView;->animateChange(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemHolderInfo;Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemHolderInfo;ZZ)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
-    iget-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
+    move-object v3, p0
 
-    invoke-virtual {v2, v5, v4}, Landroidx/recyclerview/widget/ViewInfoStore;->addToPostLayout(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemHolderInfo;)V
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
 
-    :goto_1
+    invoke-virtual {p0, v5, v4}, Landroidx/recyclerview/widget/ViewInfoStore;->addToPostLayout(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemHolderInfo;)V
+
+    :goto_2
     add-int/lit8 v0, v0, -0x1
+
+    move-object p0, v3
 
     goto :goto_0
 
     :cond_4
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
+    move-object v3, p0
 
-    iget-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoProcessCallback:Landroidx/recyclerview/widget/ViewInfoStore$ProcessCallback;
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
 
-    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/ViewInfoStore;->process(Landroidx/recyclerview/widget/ViewInfoStore$ProcessCallback;)V
+    iget-object v0, v3, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoProcessCallback:Landroidx/recyclerview/widget/ViewInfoStore$ProcessCallback;
+
+    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/ViewInfoStore;->process(Landroidx/recyclerview/widget/ViewInfoStore$ProcessCallback;)V
+
+    goto :goto_3
 
     :cond_5
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+    move-object v3, p0
 
-    iget-object v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
+    :goto_3
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->removeAndRecycleScrapInt(Landroidx/recyclerview/widget/RecyclerView$Recycler;)V
+    iget-object v0, v3, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
+    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->removeAndRecycleScrapInt(Landroidx/recyclerview/widget/RecyclerView$Recycler;)V
 
-    iget v2, v0, Landroidx/recyclerview/widget/RecyclerView$State;->mItemCount:I
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
 
-    iput v2, v0, Landroidx/recyclerview/widget/RecyclerView$State;->mPreviousLayoutItemCount:I
+    iget v0, p0, Landroidx/recyclerview/widget/RecyclerView$State;->mItemCount:I
 
-    const/4 v2, 0x0
+    iput v0, p0, Landroidx/recyclerview/widget/RecyclerView$State;->mPreviousLayoutItemCount:I
 
-    iput-boolean v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mDataSetHasChangedAfterLayout:Z
+    const/4 v0, 0x0
 
-    iput-boolean v2, p0, Landroidx/recyclerview/widget/RecyclerView;->mDispatchItemsChangedEvent:Z
+    iput-boolean v0, v3, Landroidx/recyclerview/widget/RecyclerView;->mDataSetHasChangedAfterLayout:Z
 
-    iput-boolean v2, v0, Landroidx/recyclerview/widget/RecyclerView$State;->mRunSimpleAnimations:Z
+    iput-boolean v0, v3, Landroidx/recyclerview/widget/RecyclerView;->mDispatchItemsChangedEvent:Z
 
-    iput-boolean v2, v0, Landroidx/recyclerview/widget/RecyclerView$State;->mRunPredictiveAnimations:Z
+    iput-boolean v0, p0, Landroidx/recyclerview/widget/RecyclerView$State;->mRunSimpleAnimations:Z
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+    iput-boolean v0, p0, Landroidx/recyclerview/widget/RecyclerView$State;->mRunPredictiveAnimations:Z
 
-    iput-boolean v2, v0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mRequestedSimpleAnimations:Z
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
+    iput-boolean v0, p0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mRequestedSimpleAnimations:Z
 
-    iget-object v0, v0, Landroidx/recyclerview/widget/RecyclerView$Recycler;->mChangedScrap:Ljava/util/ArrayList;
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
 
-    if-eqz v0, :cond_6
+    iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView$Recycler;->mChangedScrap:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+    if-eqz p0, :cond_6
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
 
     :cond_6
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    iget-boolean v3, v0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mPrefetchMaxObservedInInitialPrefetch:Z
+    iget-boolean v2, p0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mPrefetchMaxObservedInInitialPrefetch:Z
 
-    if-eqz v3, :cond_7
+    if-eqz v2, :cond_7
 
-    iput v2, v0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mPrefetchMaxCountObserved:I
+    iput v0, p0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mPrefetchMaxCountObserved:I
 
-    iput-boolean v2, v0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mPrefetchMaxObservedInInitialPrefetch:Z
+    iput-boolean v0, p0, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mPrefetchMaxObservedInInitialPrefetch:Z
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mRecycler:Landroidx/recyclerview/widget/RecyclerView$Recycler;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Recycler;->updateViewCacheSize()V
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Recycler;->updateViewCacheSize()V
 
     :cond_7
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    iget-object v3, p0, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
+    iget-object v2, v3, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
 
-    invoke-virtual {v0, v3}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->onLayoutCompleted(Landroidx/recyclerview/widget/RecyclerView$State;)V
+    invoke-virtual {p0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->onLayoutCompleted(Landroidx/recyclerview/widget/RecyclerView$State;)V
 
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->onExitLayoutOrScroll()V
+    invoke-virtual {v3}, Landroidx/recyclerview/widget/RecyclerView;->onExitLayoutOrScroll()V
 
-    invoke-virtual {p0, v2}, Landroidx/recyclerview/widget/RecyclerView;->stopInterceptRequestLayout(Z)V
+    invoke-virtual {v3, v0}, Landroidx/recyclerview/widget/RecyclerView;->stopInterceptRequestLayout(Z)V
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mViewInfoStore:Landroidx/recyclerview/widget/ViewInfoStore;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/ViewInfoStore;->clear()V
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/ViewInfoStore;->clear()V
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mMinMaxLayoutPositions:[I
+    iget-object p0, v3, Landroidx/recyclerview/widget/RecyclerView;->mMinMaxLayoutPositions:[I
 
-    aget v3, v0, v2
+    aget v2, p0, v0
 
-    aget v0, v0, v1
+    aget p0, p0, v1
 
-    invoke-direct {p0, v3, v0}, Landroidx/recyclerview/widget/RecyclerView;->didChildRangeChange(II)Z
+    invoke-direct {v3, v2, p0}, Landroidx/recyclerview/widget/RecyclerView;->didChildRangeChange(II)Z
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_8
+    if-eqz p0, :cond_8
 
-    invoke-virtual {p0, v2, v2}, Landroidx/recyclerview/widget/RecyclerView;->dispatchOnScrolled(II)V
+    invoke-virtual {v3, v0, v0}, Landroidx/recyclerview/widget/RecyclerView;->dispatchOnScrolled(II)V
 
     :cond_8
-    invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView;->recoverFocusFromState()V
+    invoke-direct {v3}, Landroidx/recyclerview/widget/RecyclerView;->recoverFocusFromState()V
 
-    invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView;->resetFocusInfo()V
+    invoke-direct {v3}, Landroidx/recyclerview/widget/RecyclerView;->resetFocusInfo()V
 
     return-void
 .end method
@@ -2830,7 +2839,7 @@
 
     invoke-virtual {p4, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-static {p0, p4}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p4}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2853,7 +2862,7 @@
 
     invoke-virtual {p4, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-static {p0, p4}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p4}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2999,13 +3008,13 @@
 
     const/4 v0, 0x0
 
-    if-eqz p2, :cond_1a
+    if-eqz p2, :cond_1b
 
-    if-eq p2, p0, :cond_1a
+    if-eq p2, p0, :cond_1b
 
     if-ne p2, p1, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_5
 
     :cond_0
     invoke-virtual {p0, p2}, Landroidx/recyclerview/widget/RecyclerView;->findContainingItemView(Landroid/view/View;)Landroid/view/View;
@@ -3191,7 +3200,7 @@
 
     if-lez p2, :cond_d
 
-    move v0, v1
+    return v1
 
     :cond_d
     return v0
@@ -3207,7 +3216,7 @@
 
     invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-static {p0, p2}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p2}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3218,7 +3227,7 @@
     :cond_f
     if-lez v3, :cond_10
 
-    move v0, v1
+    return v1
 
     :cond_10
     return v0
@@ -3226,7 +3235,7 @@
     :cond_11
     if-gez p2, :cond_12
 
-    move v0, v1
+    return v1
 
     :cond_12
     return v0
@@ -3234,40 +3243,49 @@
     :cond_13
     if-gez v3, :cond_14
 
-    move v0, v1
+    return v1
 
     :cond_14
     return v0
 
     :cond_15
-    if-gtz p2, :cond_16
+    if-gtz p2, :cond_17
 
-    if-nez p2, :cond_17
+    if-nez p2, :cond_16
 
     mul-int/2addr v3, p1
 
-    if-lez v3, :cond_17
+    if-lez v3, :cond_16
+
+    goto :goto_3
 
     :cond_16
-    move v0, v1
-
-    :cond_17
     return v0
 
-    :cond_18
-    if-ltz p2, :cond_19
+    :cond_17
+    :goto_3
+    return v1
 
-    if-nez p2, :cond_1a
+    :cond_18
+    if-ltz p2, :cond_1a
+
+    if-nez p2, :cond_19
 
     mul-int/2addr v3, p1
 
-    if-gez v3, :cond_1a
+    if-gez v3, :cond_19
+
+    goto :goto_4
 
     :cond_19
-    move v0, v1
+    return v0
 
     :cond_1a
-    :goto_3
+    :goto_4
+    return v1
+
+    :cond_1b
+    :goto_5
     return v0
 .end method
 
@@ -3360,29 +3378,29 @@
 
     invoke-virtual/range {v5 .. v10}, Landroidx/recyclerview/widget/RecyclerView;->dispatchNestedPreScroll(II[I[II)Z
 
-    move-result v4
+    move-result p0
 
-    if-eqz v4, :cond_5
+    if-eqz p0, :cond_5
 
-    iget-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iget-object p0, v5, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
-    aget v5, v4, v2
+    aget p4, p0, v2
 
-    sub-int/2addr p1, v5
+    sub-int/2addr p1, p4
 
-    aget v3, v4, v3
+    aget p0, p0, v3
 
-    sub-int/2addr p2, v3
+    sub-int/2addr p2, p0
 
     :cond_5
     if-eqz v0, :cond_6
 
-    move v0, p1
+    move p0, p1
 
     goto :goto_3
 
     :cond_6
-    move v0, v2
+    move p0, v2
 
     :goto_3
     if-eqz v1, :cond_7
@@ -3390,21 +3408,21 @@
     move v2, p2
 
     :cond_7
-    invoke-virtual {p0, v0, v2, p3, p4}, Landroidx/recyclerview/widget/RecyclerView;->scrollByInternal(IILandroid/view/MotionEvent;I)Z
+    invoke-virtual {v5, p0, v2, p3, v10}, Landroidx/recyclerview/widget/RecyclerView;->scrollByInternal(IILandroid/view/MotionEvent;I)Z
 
-    iget-object p3, p0, Landroidx/recyclerview/widget/RecyclerView;->mGapWorker:Landroidx/recyclerview/widget/GapWorker;
+    iget-object p0, v5, Landroidx/recyclerview/widget/RecyclerView;->mGapWorker:Landroidx/recyclerview/widget/GapWorker;
 
-    if-eqz p3, :cond_9
+    if-eqz p0, :cond_9
 
     if-nez p1, :cond_8
 
     if-eqz p2, :cond_9
 
     :cond_8
-    invoke-virtual {p3, p0, p1, p2}, Landroidx/recyclerview/widget/GapWorker;->postFromTraversal(Landroidx/recyclerview/widget/RecyclerView;II)V
+    invoke-virtual {p0, v5, p1, p2}, Landroidx/recyclerview/widget/GapWorker;->postFromTraversal(Landroidx/recyclerview/widget/RecyclerView;II)V
 
     :cond_9
-    invoke-virtual {p0, p4}, Landroidx/recyclerview/widget/RecyclerView;->stopNestedScroll(I)V
+    invoke-virtual {v5, v10}, Landroidx/recyclerview/widget/RecyclerView;->stopNestedScroll(I)V
 
     return-void
 .end method
@@ -3487,12 +3505,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3773,20 +3790,25 @@
     move v3, p3
 
     :goto_2
-    if-nez v3, :cond_4
+    if-nez v3, :cond_5
 
     cmpl-float p1, p2, v0
 
-    if-nez p1, :cond_4
+    if-nez p1, :cond_5
 
     cmpl-float p1, p4, v0
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
+
+    goto :goto_3
 
     :cond_4
-    invoke-static {p0}, Landroidx/core/view/ViewCompat;->postInvalidateOnAnimation(Landroid/view/View;)V
+    return-void
 
     :cond_5
+    :goto_3
+    invoke-static {p0}, Landroidx/core/view/ViewCompat;->postInvalidateOnAnimation(Landroid/view/View;)V
+
     return-void
 .end method
 
@@ -3880,7 +3902,7 @@
 
     if-nez v0, :cond_3
 
-    return-void
+    goto :goto_3
 
     :cond_3
     iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
@@ -4179,16 +4201,19 @@
 
     move v10, v1
 
-    goto :goto_1
-
-    :cond_3
-    move v10, v4
-
     :goto_1
     move-object v6, p0
 
     move-object v7, p1
 
+    goto :goto_2
+
+    :cond_3
+    move v10, v4
+
+    goto :goto_1
+
+    :goto_2
     invoke-virtual/range {v5 .. v10}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->requestChildRectangleOnScreen(Landroidx/recyclerview/widget/RecyclerView;Landroid/view/View;Landroid/graphics/Rect;ZZ)Z
 
     return-void
@@ -4274,7 +4299,7 @@
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView;->resetFocusInfo()V
 
-    goto :goto_4
+    return-void
 
     :cond_2
     iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mState:Landroidx/recyclerview/widget/RecyclerView$State;
@@ -4338,7 +4363,6 @@
 
     iput p0, v0, Landroidx/recyclerview/widget/RecyclerView$State;->mFocusedSubChildId:I
 
-    :goto_4
     return-void
 .end method
 
@@ -4511,14 +4535,19 @@
 
     :cond_3
     :goto_1
-    if-nez p1, :cond_4
+    if-nez p1, :cond_5
 
-    if-eqz p2, :cond_5
+    if-eqz p2, :cond_4
+
+    goto :goto_2
 
     :cond_4
-    invoke-static {p0}, Landroidx/core/view/ViewCompat;->postInvalidateOnAnimation(Landroid/view/View;)V
+    return-void
 
     :cond_5
+    :goto_2
+    invoke-static {p0}, Landroidx/core/view/ViewCompat;->postInvalidateOnAnimation(Landroid/view/View;)V
+
     return-void
 .end method
 
@@ -4535,18 +4564,23 @@
 
     iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {v0, p0, p1, p2, p3}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->onAddFocusables(Landroidx/recyclerview/widget/RecyclerView;Ljava/util/ArrayList;II)Z
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-super {p0, p1, p2, p3}, Landroid/view/ViewGroup;->addFocusables(Ljava/util/ArrayList;II)V
+    return-void
 
     :cond_1
+    :goto_0
+    invoke-super {p0, p1, p2, p3}, Landroid/view/ViewGroup;->addFocusables(Ljava/util/ArrayList;II)V
+
     return-void
 .end method
 
@@ -4802,7 +4836,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4813,11 +4847,11 @@
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
-    invoke-static {p0, p1}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4848,7 +4882,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4876,7 +4910,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4914,13 +4948,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -4943,12 +4976,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -5047,7 +5079,9 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->computeHorizontalScrollExtent(Landroidx/recyclerview/widget/RecyclerView$State;)I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1
@@ -5077,7 +5111,9 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->computeHorizontalScrollOffset(Landroidx/recyclerview/widget/RecyclerView$State;)I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1
@@ -5107,7 +5143,9 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->computeHorizontalScrollRange(Landroidx/recyclerview/widget/RecyclerView$State;)I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1
@@ -5137,7 +5175,9 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->computeVerticalScrollExtent(Landroidx/recyclerview/widget/RecyclerView$State;)I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1
@@ -5167,7 +5207,9 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->computeVerticalScrollOffset(Landroidx/recyclerview/widget/RecyclerView$State;)I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1
@@ -5197,7 +5239,9 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->computeVerticalScrollRange(Landroidx/recyclerview/widget/RecyclerView$State;)I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1
@@ -5341,7 +5385,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mAdapterHelper:Landroidx/recyclerview/widget/AdapterHelper;
@@ -5405,7 +5449,7 @@
 
     invoke-static {}, Landroidx/core/os/TraceCompat;->endSection()V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mAdapterHelper:Landroidx/recyclerview/widget/AdapterHelper;
@@ -5767,24 +5811,14 @@
 .end method
 
 .method public dispatchNestedPreScroll(II[I[II)Z
-    .locals 6
+    .locals 0
 
     .line 2
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView;->getScrollingChildHelper()Landroidx/core/view/NestedScrollingChildHelper;
 
-    move-result-object v0
+    move-result-object p0
 
-    move v1, p1
-
-    move v2, p2
-
-    move-object v3, p3
-
-    move-object v4, p4
-
-    move v5, p5
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedPreScroll(II[I[II)Z
+    invoke-virtual/range {p0 .. p5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedPreScroll(II[I[II)Z
 
     move-result p0
 
@@ -5792,7 +5826,7 @@
 .end method
 
 .method public final dispatchNestedScroll(IIII[II[I)V
-    .locals 8
+    .locals 0
     .param p7    # [I
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -5801,46 +5835,22 @@
     .line 3
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView;->getScrollingChildHelper()Landroidx/core/view/NestedScrollingChildHelper;
 
-    move-result-object v0
+    move-result-object p0
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
-    move v6, p6
-
-    move-object v7, p7
-
-    invoke-virtual/range {v0 .. v7}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II[I)V
+    invoke-virtual/range {p0 .. p7}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II[I)V
 
     return-void
 .end method
 
 .method public dispatchNestedScroll(IIII[I)Z
-    .locals 6
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView;->getScrollingChildHelper()Landroidx/core/view/NestedScrollingChildHelper;
 
-    move-result-object v0
+    move-result-object p0
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[I)Z
+    invoke-virtual/range {p0 .. p5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[I)Z
 
     move-result p0
 
@@ -5848,26 +5858,14 @@
 .end method
 
 .method public dispatchNestedScroll(IIII[II)Z
-    .locals 7
+    .locals 0
 
     .line 2
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView;->getScrollingChildHelper()Landroidx/core/view/NestedScrollingChildHelper;
 
-    move-result-object v0
+    move-result-object p0
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
-    move v6, p6
-
-    invoke-virtual/range {v0 .. v6}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II)Z
+    invoke-virtual/range {p0 .. p6}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II)Z
 
     move-result p0
 
@@ -6528,7 +6526,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
@@ -6541,7 +6539,6 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -6603,7 +6600,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
@@ -6616,7 +6613,6 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -6678,7 +6674,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
@@ -6691,7 +6687,6 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -6753,7 +6748,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
@@ -6766,7 +6761,6 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/widget/EdgeEffect;->setSize(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -6857,7 +6851,7 @@
 
     iput v0, p1, Landroidx/recyclerview/widget/RecyclerView$State;->mRemainingScrollVertical:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
@@ -6866,7 +6860,6 @@
 
     iput p0, p1, Landroidx/recyclerview/widget/RecyclerView$State;->mRemainingScrollVertical:I
 
-    :goto_0
     return-void
 .end method
 
@@ -6996,13 +6989,12 @@
     :cond_0
     if-ne v0, p0, :cond_1
 
-    goto :goto_1
+    return-object p1
 
     :cond_1
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public findContainingViewHolder(Landroid/view/View;)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
@@ -7022,14 +7014,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->getChildViewHolder(Landroid/view/View;)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -7745,15 +7736,14 @@
 
     if-eqz v1, :cond_14
 
-    goto :goto_9
+    return-object v0
 
     :cond_14
     invoke-super {p0, p1, p2}, Landroid/view/ViewGroup;->focusSearch(Landroid/view/View;I)Landroid/view/View;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_9
-    return-object v0
+    return-object p0
 .end method
 
 .method public generateDefaultLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -7778,7 +7768,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v1}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v1}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -7817,7 +7807,7 @@
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 4
-    invoke-static {p0, v0}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -7853,7 +7843,7 @@
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 12
-    invoke-static {p0, v0}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -7954,14 +7944,13 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     iget p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->mPosition:I
 
     int-to-long p0, p0
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -7982,12 +7971,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -8042,7 +8030,9 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->getItemId()J
 
-    move-result-wide v0
+    move-result-wide p0
+
+    return-wide p0
 
     :cond_1
     :goto_0
@@ -8066,12 +8056,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -8347,7 +8336,7 @@
 
     const-string v1, " is an invalid index for size "
 
-    invoke-static {p1, v0, v1}, LA/y3;->c(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LA2/l;->h(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -8515,13 +8504,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -8597,21 +8585,23 @@
     return-void
 
     :cond_0
-    new-instance p1, Ljava/lang/IllegalArgumentException;
+    move-object v2, p0
 
-    new-instance p2, Ljava/lang/StringBuilder;
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p3, "Trying to set fast scroller without both required drawables."
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string p2, "Trying to set fast scroller without both required drawables."
 
-    invoke-static {p0, p2}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-result-object p0
+    invoke-static {v2, p1}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    move-result-object p1
 
-    throw p1
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method
 
 .method public invalidateGlows()V
@@ -8675,12 +8665,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -8699,12 +8688,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -8725,12 +8713,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -9951,7 +9938,7 @@
 
     if-ne p0, v2, :cond_11
 
-    move v1, v2
+    return v2
 
     :cond_11
     return v1
@@ -10107,8 +10094,6 @@
 
     iput p1, p0, Landroidx/recyclerview/widget/RecyclerView;->mLastAutoMeasureNonExactMeasuredHeight:I
 
-    goto :goto_4
-
     :cond_5
     :goto_0
     return-void
@@ -10224,7 +10209,6 @@
 
     iput-boolean v2, p0, Landroidx/recyclerview/widget/RecyclerView$State;->mInPreLayout:Z
 
-    :goto_4
     return-void
 .end method
 
@@ -10293,7 +10277,7 @@
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView$SavedState;->copyFrom(Landroidx/recyclerview/widget/RecyclerView$SavedState;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
@@ -10306,14 +10290,13 @@
 
     iput-object p0, v0, Landroidx/recyclerview/widget/RecyclerView$SavedState;->mLayoutState:Landroid/os/Parcelable;
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     const/4 p0, 0x0
 
     iput-object p0, v0, Landroidx/recyclerview/widget/RecyclerView$SavedState;->mLayoutState:Landroid/os/Parcelable;
 
-    :goto_0
     return-object v0
 .end method
 
@@ -10342,132 +10325,137 @@
 
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onSizeChanged(IIII)V
 
-    if-ne p1, p3, :cond_0
+    if-ne p1, p3, :cond_1
 
-    if-eq p2, p4, :cond_1
+    if-eq p2, p4, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->invalidateGlows()V
+    return-void
 
     :cond_1
+    :goto_0
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->invalidateGlows()V
+
     return-void
 .end method
 
 .method public onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 17
+    .locals 16
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v6, p1
 
-    iget-boolean v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLayoutSuppressed:Z
+    iget-boolean v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLayoutSuppressed:Z
 
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
-    if-nez v0, :cond_1f
+    if-nez v1, :cond_1f
 
-    iget-boolean v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mIgnoreMotionEventTillDown:Z
+    iget-boolean v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mIgnoreMotionEventTillDown:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     goto/16 :goto_b
 
     :cond_0
     invoke-direct/range {p0 .. p1}, Landroidx/recyclerview/widget/RecyclerView;->dispatchToOnItemTouchListeners(Landroid/view/MotionEvent;)Z
 
-    move-result v0
+    move-result v1
 
-    const/4 v9, 0x1
+    const/4 v8, 0x1
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
-    invoke-direct/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView;->cancelScroll()V
-
-    return v9
-
-    :cond_1
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
-
-    if-nez v0, :cond_2
+    invoke-direct {v0}, Landroidx/recyclerview/widget/RecyclerView;->cancelScroll()V
 
     return v8
 
+    :cond_1
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+
+    if-nez v1, :cond_2
+
+    return v7
+
     :cond_2
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollHorizontally()Z
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollHorizontally()Z
+
+    move-result v9
+
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollVertically()Z
 
     move-result v10
 
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLayout:Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollVertically()Z
-
-    move-result v11
-
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
-
-    if-nez v0, :cond_3
+    if-nez v1, :cond_3
 
     invoke-static {}, Landroid/view/VelocityTracker;->obtain()Landroid/view/VelocityTracker;
 
-    move-result-object v0
+    move-result-object v1
 
-    iput-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
+    iput-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
     :cond_3
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getActionMasked()I
-
-    move-result v0
-
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getActionIndex()I
+    invoke-virtual {v6}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v1
 
-    if-nez v0, :cond_4
+    invoke-virtual {v6}, Landroid/view/MotionEvent;->getActionIndex()I
 
-    iget-object v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
+    move-result v2
 
-    aput v8, v2, v9
+    if-nez v1, :cond_4
 
-    aput v8, v2, v8
+    iget-object v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
+
+    aput v7, v3, v8
+
+    aput v7, v3, v7
 
     :cond_4
-    invoke-static/range {p1 .. p1}, Landroid/view/MotionEvent;->obtain(Landroid/view/MotionEvent;)Landroid/view/MotionEvent;
+    invoke-static {v6}, Landroid/view/MotionEvent;->obtain(Landroid/view/MotionEvent;)Landroid/view/MotionEvent;
 
-    move-result-object v12
+    move-result-object v11
 
-    iget-object v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
+    iget-object v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
 
-    aget v3, v2, v8
+    aget v4, v3, v7
+
+    int-to-float v4, v4
+
+    aget v3, v3, v8
 
     int-to-float v3, v3
 
-    aget v2, v2, v9
+    invoke-virtual {v11, v4, v3}, Landroid/view/MotionEvent;->offsetLocation(FF)V
 
-    int-to-float v2, v2
+    const/high16 v3, 0x3f000000    # 0.5f
 
-    invoke-virtual {v12, v3, v2}, Landroid/view/MotionEvent;->offsetLocation(FF)V
+    if-eqz v1, :cond_1c
 
-    const/high16 v2, 0x3f000000    # 0.5f
+    if-eq v1, v8, :cond_16
 
-    if-eqz v0, :cond_1c
+    const/4 v4, 0x2
 
-    if-eq v0, v9, :cond_16
+    if-eq v1, v4, :cond_8
 
-    const/4 v3, 0x2
+    const/4 v4, 0x3
 
-    if-eq v0, v3, :cond_8
+    if-eq v1, v4, :cond_7
 
-    const/4 v3, 0x3
+    const/4 v4, 0x5
 
-    if-eq v0, v3, :cond_7
+    if-eq v1, v4, :cond_6
 
-    const/4 v3, 0x5
+    const/4 v2, 0x6
 
-    if-eq v0, v3, :cond_6
-
-    const/4 v1, 0x6
-
-    if-eq v0, v1, :cond_5
+    if-eq v1, v2, :cond_5
 
     goto/16 :goto_9
 
@@ -10477,67 +10465,67 @@
     goto/16 :goto_9
 
     :cond_6
-    invoke-virtual {v7, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
+    invoke-virtual {v6, v2}, Landroid/view/MotionEvent;->getPointerId(I)I
 
-    move-result v0
+    move-result v1
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
 
-    invoke-virtual {v7, v1}, Landroid/view/MotionEvent;->getX(I)F
+    invoke-virtual {v6, v2}, Landroid/view/MotionEvent;->getX(I)F
 
-    move-result v0
+    move-result v1
 
-    add-float/2addr v0, v2
+    add-float/2addr v1, v3
 
-    float-to-int v0, v0
+    float-to-int v1, v1
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchX:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchX:I
 
-    invoke-virtual {v7, v1}, Landroid/view/MotionEvent;->getY(I)F
+    invoke-virtual {v6, v2}, Landroid/view/MotionEvent;->getY(I)F
 
-    move-result v0
+    move-result v1
 
-    add-float/2addr v0, v2
+    add-float/2addr v1, v3
 
-    float-to-int v0, v0
+    float-to-int v1, v1
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchY:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchY:I
 
     goto/16 :goto_9
 
     :cond_7
-    invoke-direct/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView;->cancelScroll()V
+    invoke-direct {v0}, Landroidx/recyclerview/widget/RecyclerView;->cancelScroll()V
 
     goto/16 :goto_9
 
     :cond_8
-    iget v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
+    iget v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
 
-    invoke-virtual {v7, v0}, Landroid/view/MotionEvent;->findPointerIndex(I)I
+    invoke-virtual {v6, v1}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
-    move-result v0
+    move-result v1
 
-    if-gez v0, :cond_9
+    if-gez v1, :cond_9
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v1, "Error processing scroll; pointer index for id "
+    const-string v2, "Error processing scroll; pointer index for id "
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
+    iget v0, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v1, " not found. Did any MotionEvents get skipped?"
+    const-string v0, " not found. Did any MotionEvents get skipped?"
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -10545,382 +10533,378 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    return v8
+    return v7
 
     :cond_9
-    invoke-virtual {v7, v0}, Landroid/view/MotionEvent;->getX(I)F
+    invoke-virtual {v6, v1}, Landroid/view/MotionEvent;->getX(I)F
+
+    move-result v2
+
+    add-float/2addr v2, v3
+
+    float-to-int v12, v2
+
+    invoke-virtual {v6, v1}, Landroid/view/MotionEvent;->getY(I)F
 
     move-result v1
 
-    add-float/2addr v1, v2
+    add-float/2addr v1, v3
 
     float-to-int v13, v1
 
-    invoke-virtual {v7, v0}, Landroid/view/MotionEvent;->getY(I)F
+    iget v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
 
-    move-result v0
+    sub-int/2addr v1, v12
 
-    add-float/2addr v0, v2
+    iget v2, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
 
-    float-to-int v14, v0
+    sub-int/2addr v2, v13
 
-    iget v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
+    iget v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollState:I
 
-    sub-int/2addr v0, v13
+    if-eq v3, v8, :cond_e
 
-    iget v1, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
+    if-eqz v9, :cond_b
 
-    sub-int/2addr v1, v14
+    if-lez v1, :cond_a
 
-    iget v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollState:I
+    iget v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
 
-    if-eq v2, v9, :cond_e
+    sub-int/2addr v1, v3
 
-    if-eqz v10, :cond_b
+    invoke-static {v7, v1}, Ljava/lang/Math;->max(II)I
 
-    if-lez v0, :cond_a
-
-    iget v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
-
-    sub-int/2addr v0, v2
-
-    invoke-static {v8, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
+    move-result v1
 
     goto :goto_0
 
     :cond_a
-    iget v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
+    iget v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
 
-    add-int/2addr v0, v2
+    add-int/2addr v1, v3
 
-    invoke-static {v8, v0}, Ljava/lang/Math;->min(II)I
+    invoke-static {v7, v1}, Ljava/lang/Math;->min(II)I
 
-    move-result v0
+    move-result v1
 
     :goto_0
-    if-eqz v0, :cond_b
+    if-eqz v1, :cond_b
 
-    move v2, v9
+    move v3, v8
 
     goto :goto_1
 
     :cond_b
-    move v2, v8
+    move v3, v7
 
     :goto_1
-    if-eqz v11, :cond_d
+    if-eqz v10, :cond_d
 
-    if-lez v1, :cond_c
+    if-lez v2, :cond_c
 
-    iget v3, v6, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
+    iget v4, v0, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
 
-    sub-int/2addr v1, v3
+    sub-int/2addr v2, v4
 
-    invoke-static {v8, v1}, Ljava/lang/Math;->max(II)I
+    invoke-static {v7, v2}, Ljava/lang/Math;->max(II)I
 
-    move-result v1
+    move-result v2
 
     goto :goto_2
 
     :cond_c
-    iget v3, v6, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
+    iget v4, v0, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
 
-    add-int/2addr v1, v3
+    add-int/2addr v2, v4
 
-    invoke-static {v8, v1}, Ljava/lang/Math;->min(II)I
+    invoke-static {v7, v2}, Ljava/lang/Math;->min(II)I
 
-    move-result v1
+    move-result v2
 
     :goto_2
-    if-eqz v1, :cond_d
+    if-eqz v2, :cond_d
 
-    move v2, v9
+    move v3, v8
 
     :cond_d
-    if-eqz v2, :cond_e
+    if-eqz v3, :cond_e
 
-    invoke-virtual {v6, v9}, Landroidx/recyclerview/widget/RecyclerView;->setScrollState(I)V
+    invoke-virtual {v0, v8}, Landroidx/recyclerview/widget/RecyclerView;->setScrollState(I)V
 
     :cond_e
-    move v15, v0
+    move v14, v1
 
-    move/from16 v16, v1
+    move v15, v2
 
-    iget v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollState:I
+    iget v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollState:I
 
-    if-ne v0, v9, :cond_1e
+    if-ne v1, v8, :cond_1e
 
-    iget-object v3, v6, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iget-object v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
-    aput v8, v3, v8
+    aput v7, v3, v7
 
-    aput v8, v3, v9
+    aput v7, v3, v8
 
-    if-eqz v10, :cond_f
+    if-eqz v9, :cond_f
 
-    move v1, v15
+    move v1, v14
 
     goto :goto_3
 
     :cond_f
-    move v1, v8
+    move v1, v7
 
     :goto_3
-    if-eqz v11, :cond_10
+    if-eqz v10, :cond_10
 
-    move/from16 v2, v16
+    move v2, v15
 
     goto :goto_4
 
     :cond_10
-    move v2, v8
+    move v2, v7
 
     :goto_4
-    iget-object v4, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
+    iget-object v4, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
 
     const/4 v5, 0x0
 
-    move-object/from16 v0, p0
-
     invoke-virtual/range {v0 .. v5}, Landroidx/recyclerview/widget/RecyclerView;->dispatchNestedPreScroll(II[I[II)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_11
+    if-eqz v1, :cond_11
 
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
-    aget v1, v0, v8
+    aget v2, v1, v7
+
+    sub-int/2addr v14, v2
+
+    aget v1, v1, v8
 
     sub-int/2addr v15, v1
 
-    aget v0, v0, v9
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
 
-    sub-int v16, v16, v0
+    aget v2, v1, v7
 
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
+    iget-object v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
 
-    aget v1, v0, v8
+    aget v4, v3, v7
 
-    iget-object v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
+    add-int/2addr v2, v4
 
-    aget v3, v2, v8
-
-    add-int/2addr v1, v3
-
-    aput v1, v0, v8
-
-    aget v1, v0, v9
-
-    aget v2, v2, v9
-
-    add-int/2addr v1, v2
-
-    aput v1, v0, v9
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v0
-
-    invoke-interface {v0, v9}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
-
-    :cond_11
-    move/from16 v0, v16
-
-    iget-object v1, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
+    aput v2, v1, v7
 
     aget v2, v1, v8
 
-    sub-int/2addr v13, v2
+    aget v3, v3, v8
 
-    iput v13, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
+    add-int/2addr v2, v3
 
-    aget v1, v1, v9
+    aput v2, v1, v8
 
-    sub-int/2addr v14, v1
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    iput v14, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
+    move-result-object v1
 
-    if-eqz v10, :cond_12
+    invoke-interface {v1, v8}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
 
-    move v1, v15
+    :cond_11
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
+
+    aget v2, v1, v7
+
+    sub-int/2addr v12, v2
+
+    iput v12, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
+
+    aget v1, v1, v8
+
+    sub-int/2addr v13, v1
+
+    iput v13, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
+
+    if-eqz v9, :cond_12
+
+    move v1, v14
 
     goto :goto_5
 
     :cond_12
-    move v1, v8
+    move v1, v7
 
     :goto_5
-    if-eqz v11, :cond_13
+    if-eqz v10, :cond_13
 
-    move v2, v0
+    move v2, v15
 
     goto :goto_6
 
     :cond_13
-    move v2, v8
+    move v2, v7
 
     :goto_6
-    invoke-virtual {v6, v1, v2, v7, v8}, Landroidx/recyclerview/widget/RecyclerView;->scrollByInternal(IILandroid/view/MotionEvent;I)Z
+    invoke-virtual {v0, v1, v2, v6, v7}, Landroidx/recyclerview/widget/RecyclerView;->scrollByInternal(IILandroid/view/MotionEvent;I)Z
 
     move-result v1
 
     if-eqz v1, :cond_14
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v1
 
-    invoke-interface {v1, v9}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+    invoke-interface {v1, v8}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
 
     :cond_14
-    iget-object v1, v6, Landroidx/recyclerview/widget/RecyclerView;->mGapWorker:Landroidx/recyclerview/widget/GapWorker;
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mGapWorker:Landroidx/recyclerview/widget/GapWorker;
 
     if-eqz v1, :cond_1e
 
-    if-nez v15, :cond_15
+    if-nez v14, :cond_15
 
-    if-eqz v0, :cond_1e
+    if-eqz v15, :cond_1e
 
     :cond_15
-    invoke-virtual {v1, v6, v15, v0}, Landroidx/recyclerview/widget/GapWorker;->postFromTraversal(Landroidx/recyclerview/widget/RecyclerView;II)V
+    invoke-virtual {v1, v0, v14, v15}, Landroidx/recyclerview/widget/GapWorker;->postFromTraversal(Landroidx/recyclerview/widget/RecyclerView;II)V
 
     goto :goto_9
 
     :cond_16
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    invoke-virtual {v0, v12}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
+    invoke-virtual {v1, v11}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    iget v1, v6, Landroidx/recyclerview/widget/RecyclerView;->mMaxFlingVelocity:I
+    iget v2, v0, Landroidx/recyclerview/widget/RecyclerView;->mMaxFlingVelocity:I
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    const/16 v2, 0x3e8
+    const/16 v3, 0x3e8
 
-    invoke-virtual {v0, v2, v1}, Landroid/view/VelocityTracker;->computeCurrentVelocity(IF)V
+    invoke-virtual {v1, v3, v2}, Landroid/view/VelocityTracker;->computeCurrentVelocity(IF)V
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    if-eqz v10, :cond_17
+    if-eqz v9, :cond_17
 
-    iget-object v1, v6, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
+    iget-object v2, v0, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    iget v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
+    iget v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
 
-    invoke-virtual {v1, v2}, Landroid/view/VelocityTracker;->getXVelocity(I)F
-
-    move-result v1
-
-    neg-float v1, v1
-
-    goto :goto_7
-
-    :cond_17
-    move v1, v0
-
-    :goto_7
-    if-eqz v11, :cond_18
-
-    iget-object v2, v6, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
-
-    iget v3, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
-
-    invoke-virtual {v2, v3}, Landroid/view/VelocityTracker;->getYVelocity(I)F
+    invoke-virtual {v2, v3}, Landroid/view/VelocityTracker;->getXVelocity(I)F
 
     move-result v2
 
     neg-float v2, v2
 
+    goto :goto_7
+
+    :cond_17
+    move v2, v1
+
+    :goto_7
+    if-eqz v10, :cond_18
+
+    iget-object v3, v0, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
+
+    iget v4, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
+
+    invoke-virtual {v3, v4}, Landroid/view/VelocityTracker;->getYVelocity(I)F
+
+    move-result v3
+
+    neg-float v3, v3
+
     goto :goto_8
 
     :cond_18
-    move v2, v0
+    move v3, v1
 
     :goto_8
-    cmpl-float v3, v1, v0
+    cmpl-float v4, v2, v1
 
-    if-nez v3, :cond_19
+    if-nez v4, :cond_19
 
-    cmpl-float v0, v2, v0
+    cmpl-float v1, v3, v1
 
-    if-eqz v0, :cond_1a
+    if-eqz v1, :cond_1a
 
     :cond_19
-    float-to-int v0, v1
-
     float-to-int v1, v2
 
-    invoke-virtual {v6, v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->fling(II)Z
+    float-to-int v2, v3
 
-    move-result v0
+    invoke-virtual {v0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->fling(II)Z
 
-    if-nez v0, :cond_1b
+    move-result v1
+
+    if-nez v1, :cond_1b
 
     :cond_1a
-    invoke-virtual {v6, v8}, Landroidx/recyclerview/widget/RecyclerView;->setScrollState(I)V
+    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/RecyclerView;->setScrollState(I)V
 
     :cond_1b
-    invoke-direct/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView;->resetScroll()V
+    invoke-direct {v0}, Landroidx/recyclerview/widget/RecyclerView;->resetScroll()V
 
     goto :goto_a
 
     :cond_1c
-    invoke-virtual {v7, v8}, Landroid/view/MotionEvent;->getPointerId(I)I
+    invoke-virtual {v6, v7}, Landroid/view/MotionEvent;->getPointerId(I)I
 
-    move-result v0
+    move-result v1
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollPointerId:I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v6}, Landroid/view/MotionEvent;->getX()F
 
-    move-result v0
+    move-result v1
 
-    add-float/2addr v0, v2
+    add-float/2addr v1, v3
 
-    float-to-int v0, v0
+    float-to-int v1, v1
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchX:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchX:I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v6}, Landroid/view/MotionEvent;->getY()F
 
-    move-result v0
+    move-result v1
 
-    add-float/2addr v0, v2
+    add-float/2addr v1, v3
 
-    float-to-int v0, v0
+    float-to-int v1, v1
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
 
-    iput v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchY:I
+    iput v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mInitialTouchY:I
 
-    if-eqz v11, :cond_1d
+    if-eqz v10, :cond_1d
 
-    or-int/lit8 v10, v10, 0x2
+    or-int/lit8 v9, v9, 0x2
 
     :cond_1d
-    invoke-virtual {v6, v10, v8}, Landroidx/recyclerview/widget/RecyclerView;->startNestedScroll(II)Z
+    invoke-virtual {v0, v9, v7}, Landroidx/recyclerview/widget/RecyclerView;->startNestedScroll(II)Z
 
     :cond_1e
     :goto_9
-    iget-object v0, v6, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
+    iget-object v0, v0, Landroidx/recyclerview/widget/RecyclerView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    invoke-virtual {v0, v12}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
+    invoke-virtual {v0, v11}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
     :goto_a
-    invoke-virtual {v12}, Landroid/view/MotionEvent;->recycle()V
+    invoke-virtual {v11}, Landroid/view/MotionEvent;->recycle()V
 
-    return v9
+    return v8
 
     :cond_1f
     :goto_b
-    return v8
+    return v7
 .end method
 
 .method public postAnimationRunner()V
@@ -11117,7 +11101,7 @@
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-static {p0, p2}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p2}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -11214,7 +11198,7 @@
 
     const-string v1, " is an invalid index for size "
 
-    invoke-static {p1, v0, v1}, LA/y3;->c(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LA2/l;->h(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -11454,14 +11438,13 @@
 
     invoke-super {p0}, Landroid/view/View;->requestLayout()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayoutWasDefered:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -11526,7 +11509,7 @@
 
     if-eqz v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollHorizontally()Z
@@ -11539,254 +11522,248 @@
 
     move-result v1
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_3
 
-    if-eqz v1, :cond_5
-
-    :cond_2
-    const/4 v2, 0x0
-
-    if-eqz v0, :cond_3
-
-    goto :goto_0
-
-    :cond_3
-    move p1, v2
-
-    :goto_0
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_2
 
     goto :goto_1
 
+    :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
+    :goto_1
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_4
+
+    goto :goto_2
+
     :cond_4
+    move p1, v2
+
+    :goto_2
+    if-eqz v1, :cond_5
+
+    goto :goto_3
+
+    :cond_5
     move p2, v2
 
-    :goto_1
+    :goto_3
     const/4 v0, 0x0
 
     invoke-virtual {p0, p1, p2, v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->scrollByInternal(IILandroid/view/MotionEvent;I)Z
 
-    :cond_5
     return-void
 .end method
 
 .method public scrollByInternal(IILandroid/view/MotionEvent;I)Z
-    .locals 18
+    .locals 16
 
-    move-object/from16 v8, p0
+    move-object/from16 v0, p0
 
-    move/from16 v9, p1
+    move/from16 v8, p1
 
-    move/from16 v10, p2
+    move/from16 v9, p2
 
-    move-object/from16 v11, p3
+    move-object/from16 v10, p3
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView;->consumePendingUpdateOperations()V
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->consumePendingUpdateOperations()V
 
-    iget-object v0, v8, Landroidx/recyclerview/widget/RecyclerView;->mAdapter:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mAdapter:Landroidx/recyclerview/widget/RecyclerView$Adapter;
 
-    const/4 v12, 0x1
+    const/4 v11, 0x1
 
-    const/4 v13, 0x0
+    const/4 v12, 0x0
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget-object v0, v8, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
-    aput v13, v0, v13
+    aput v12, v1, v12
 
-    aput v13, v0, v12
+    aput v12, v1, v11
 
-    invoke-virtual {v8, v9, v10, v0}, Landroidx/recyclerview/widget/RecyclerView;->scrollStep(II[I)V
+    invoke-virtual {v0, v8, v9, v1}, Landroidx/recyclerview/widget/RecyclerView;->scrollStep(II[I)V
 
-    iget-object v0, v8, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
-    aget v1, v0, v13
+    aget v2, v1, v12
 
-    aget v0, v0, v12
+    aget v1, v1, v11
 
-    sub-int v2, v9, v1
+    sub-int v3, v8, v2
 
-    sub-int v3, v10, v0
+    sub-int v4, v9, v1
 
-    move v14, v0
+    move v15, v2
 
-    move v15, v1
+    move v2, v1
 
-    move/from16 v16, v2
-
-    move/from16 v17, v3
+    move v1, v15
 
     goto :goto_0
 
     :cond_0
-    move v14, v13
+    move v1, v12
 
-    move v15, v14
+    move v2, v1
 
-    move/from16 v16, v15
+    move v3, v2
 
-    move/from16 v17, v16
+    move v4, v3
 
     :goto_0
-    iget-object v0, v8, Landroidx/recyclerview/widget/RecyclerView;->mItemDecorations:Ljava/util/ArrayList;
+    iget-object v5, v0, Landroidx/recyclerview/widget/RecyclerView;->mItemDecorations:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+    invoke-virtual {v5}, Ljava/util/ArrayList;->isEmpty()Z
 
-    move-result v0
+    move-result v5
 
-    if-nez v0, :cond_1
+    if-nez v5, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     :cond_1
-    iget-object v7, v8, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iget-object v7, v0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
-    aput v13, v7, v13
+    aput v12, v7, v12
 
-    aput v13, v7, v12
+    aput v12, v7, v11
 
-    iget-object v5, v8, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
-
-    move-object/from16 v0, p0
-
-    move v1, v15
-
-    move v2, v14
-
-    move/from16 v3, v16
-
-    move/from16 v4, v17
+    iget-object v5, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
 
     move/from16 v6, p4
 
     invoke-virtual/range {v0 .. v7}, Landroidx/recyclerview/widget/RecyclerView;->dispatchNestedScroll(IIII[II[I)V
 
-    iget-object v0, v8, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
+    iget-object v5, v0, Landroidx/recyclerview/widget/RecyclerView;->mReusableIntPair:[I
 
-    aget v1, v0, v13
+    aget v6, v5, v12
 
-    sub-int v2, v16, v1
+    sub-int/2addr v3, v6
 
-    aget v0, v0, v12
+    aget v5, v5, v11
 
-    sub-int v3, v17, v0
+    sub-int/2addr v4, v5
 
-    if-nez v1, :cond_3
+    if-nez v6, :cond_3
 
-    if-eqz v0, :cond_2
+    if-eqz v5, :cond_2
 
     goto :goto_1
 
     :cond_2
-    move v0, v13
+    move v5, v12
 
     goto :goto_2
 
     :cond_3
     :goto_1
-    move v0, v12
+    move v5, v11
 
     :goto_2
-    iget v1, v8, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
+    iget v6, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
 
-    iget-object v4, v8, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
+    iget-object v7, v0, Landroidx/recyclerview/widget/RecyclerView;->mScrollOffset:[I
 
-    aget v5, v4, v13
+    aget v13, v7, v12
 
-    sub-int/2addr v1, v5
+    sub-int/2addr v6, v13
 
-    iput v1, v8, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
+    iput v6, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchX:I
 
-    iget v1, v8, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
+    iget v6, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
 
-    aget v4, v4, v12
+    aget v7, v7, v11
 
-    sub-int/2addr v1, v4
+    sub-int/2addr v6, v7
 
-    iput v1, v8, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
+    iput v6, v0, Landroidx/recyclerview/widget/RecyclerView;->mLastTouchY:I
 
-    iget-object v1, v8, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
+    iget-object v6, v0, Landroidx/recyclerview/widget/RecyclerView;->mNestedOffsets:[I
 
-    aget v6, v1, v13
+    aget v14, v6, v12
 
-    add-int/2addr v6, v5
+    add-int/2addr v14, v13
 
-    aput v6, v1, v13
+    aput v14, v6, v12
 
-    aget v5, v1, v12
+    aget v13, v6, v11
 
-    add-int/2addr v5, v4
+    add-int/2addr v13, v7
 
-    aput v5, v1, v12
+    aput v13, v6, v11
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getOverScrollMode()I
+    invoke-virtual {v0}, Landroid/view/View;->getOverScrollMode()I
 
-    move-result v1
+    move-result v6
 
-    const/4 v4, 0x2
+    const/4 v7, 0x2
 
-    if-eq v1, v4, :cond_5
+    if-eq v6, v7, :cond_5
 
-    if-eqz v11, :cond_4
+    if-eqz v10, :cond_4
 
-    const/16 v1, 0x2002
+    const/16 v6, 0x2002
 
-    invoke-static {v11, v1}, Landroidx/core/view/MotionEventCompat;->isFromSource(Landroid/view/MotionEvent;I)Z
+    invoke-static {v10, v6}, Landroidx/core/view/MotionEventCompat;->isFromSource(Landroid/view/MotionEvent;I)Z
 
-    move-result v1
+    move-result v6
 
-    if-nez v1, :cond_4
+    if-nez v6, :cond_4
 
-    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v10}, Landroid/view/MotionEvent;->getX()F
 
-    move-result v1
-
-    int-to-float v2, v2
-
-    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getY()F
-
-    move-result v4
+    move-result v6
 
     int-to-float v3, v3
 
-    invoke-direct {v8, v1, v2, v4, v3}, Landroidx/recyclerview/widget/RecyclerView;->pullGlows(FFFF)V
+    invoke-virtual {v10}, Landroid/view/MotionEvent;->getY()F
+
+    move-result v7
+
+    int-to-float v4, v4
+
+    invoke-direct {v0, v6, v3, v7, v4}, Landroidx/recyclerview/widget/RecyclerView;->pullGlows(FFFF)V
 
     :cond_4
     invoke-virtual/range {p0 .. p2}, Landroidx/recyclerview/widget/RecyclerView;->considerReleasingGlowsOnScroll(II)V
 
     :cond_5
-    if-nez v15, :cond_6
+    if-nez v1, :cond_6
 
-    if-eqz v14, :cond_7
+    if-eqz v2, :cond_7
 
     :cond_6
-    invoke-virtual {v8, v15, v14}, Landroidx/recyclerview/widget/RecyclerView;->dispatchOnScrolled(II)V
+    invoke-virtual {v0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->dispatchOnScrolled(II)V
 
     :cond_7
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->awakenScrollBars()Z
+    invoke-virtual {v0}, Landroid/view/View;->awakenScrollBars()Z
 
-    move-result v1
+    move-result v3
 
-    if-nez v1, :cond_8
+    if-nez v3, :cond_8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     :cond_8
-    if-nez v0, :cond_a
+    if-nez v5, :cond_a
 
-    if-nez v15, :cond_a
+    if-nez v1, :cond_a
 
-    if-eqz v14, :cond_9
+    if-eqz v2, :cond_9
 
     goto :goto_3
 
     :cond_9
-    move v12, v13
+    return v12
 
     :cond_a
     :goto_3
-    return v12
+    return v11
 .end method
 
 .method public scrollStep(II[I)V
@@ -12236,7 +12213,7 @@
 
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-static {p1, v0}, LE5/a;->g(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LIg/v0;->j(Landroidx/recyclerview/widget/RecyclerView;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -12422,7 +12399,7 @@
 
     iput p1, p0, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -12432,7 +12409,6 @@
 
     iput p1, p0, Landroidx/recyclerview/widget/RecyclerView;->mTouchSlop:I
 
-    :goto_1
     return-void
 .end method
 
@@ -12605,7 +12581,7 @@
 
     if-eqz v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     .line 7
     :cond_1
@@ -12632,52 +12608,57 @@
     move p2, v1
 
     :cond_3
-    if-nez p1, :cond_4
+    if-nez p1, :cond_5
 
-    if-eqz p2, :cond_a
-
-    :cond_4
-    const/high16 v0, -0x80000000
-
-    if-eq p4, v0, :cond_6
-
-    if-lez p4, :cond_5
-
-    goto :goto_0
-
-    .line 9
-    :cond_5
-    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
+    if-eqz p2, :cond_4
 
     goto :goto_1
 
-    :cond_6
+    :cond_4
     :goto_0
-    if-eqz p5, :cond_9
+    return-void
+
+    :cond_5
+    :goto_1
+    const/high16 v0, -0x80000000
+
+    if-eq p4, v0, :cond_7
+
+    if-lez p4, :cond_6
+
+    goto :goto_2
+
+    .line 9
+    :cond_6
+    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->scrollBy(II)V
+
+    return-void
+
+    :cond_7
+    :goto_2
+    if-eqz p5, :cond_a
 
     const/4 p5, 0x1
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_8
 
     move v1, p5
 
-    :cond_7
-    if-eqz p2, :cond_8
+    :cond_8
+    if-eqz p2, :cond_9
 
     or-int/lit8 v1, v1, 0x2
 
     .line 10
-    :cond_8
+    :cond_9
     invoke-virtual {p0, v1, p5}, Landroidx/recyclerview/widget/RecyclerView;->startNestedScroll(II)Z
 
     .line 11
-    :cond_9
+    :cond_a
     iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView;->mViewFlinger:Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;
 
     invoke-virtual {p0, p1, p2, p4, p3}, Landroidx/recyclerview/widget/RecyclerView$ViewFlinger;->smoothScrollBy(IIILandroid/view/animation/Interpolator;)V
 
-    :cond_a
-    :goto_1
     return-void
 .end method
 
@@ -12902,12 +12883,12 @@
     :cond_0
     iput-boolean p1, p0, Landroidx/recyclerview/widget/RecyclerView;->mLayoutWasDefered:Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v3
+    move-result-wide v1
 
     const/4 v7, 0x0
 
@@ -12917,7 +12898,7 @@
 
     const/4 v6, 0x0
 
-    move-wide v1, v3
+    move-wide v3, v1
 
     invoke-static/range {v1 .. v8}, Landroid/view/MotionEvent;->obtain(JJIFFI)Landroid/view/MotionEvent;
 
@@ -12934,7 +12915,6 @@
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->stopScroll()V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

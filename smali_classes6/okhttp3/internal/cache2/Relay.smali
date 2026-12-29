@@ -32,7 +32,7 @@
         "prefix",
         "upstreamSize",
         "metadataSize",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeHeader",
         "(Lokio/ByteString;JJ)V",
         "writeMetadata",
@@ -239,58 +239,56 @@
 .end method
 
 .method private final writeHeader(Lokio/ByteString;JJ)V
-    .locals 1
+    .locals 2
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    new-instance v0, Lokio/Buffer;
+    move-wide v0, p2
 
-    invoke-direct {v0}, Lokio/Buffer;-><init>()V
+    new-instance p3, Lokio/Buffer;
 
-    invoke-virtual {v0, p1}, Lokio/Buffer;->write(Lokio/ByteString;)Lokio/Buffer;
+    invoke-direct {p3}, Lokio/Buffer;-><init>()V
 
-    invoke-virtual {v0, p2, p3}, Lokio/Buffer;->writeLong(J)Lokio/Buffer;
+    invoke-virtual {p3, p1}, Lokio/Buffer;->write(Lokio/ByteString;)Lokio/Buffer;
 
-    invoke-virtual {v0, p4, p5}, Lokio/Buffer;->writeLong(J)Lokio/Buffer;
+    invoke-virtual {p3, v0, v1}, Lokio/Buffer;->writeLong(J)Lokio/Buffer;
 
-    invoke-virtual {v0}, Lokio/Buffer;->size()J
+    invoke-virtual {p3, p4, p5}, Lokio/Buffer;->writeLong(J)Lokio/Buffer;
+
+    invoke-virtual {p3}, Lokio/Buffer;->size()J
 
     move-result-wide p1
 
-    const-wide/16 p3, 0x20
+    const-wide/16 p4, 0x20
 
-    cmp-long p1, p1, p3
+    cmp-long p1, p1, p4
 
     if-nez p1, :cond_0
 
-    new-instance p1, Lokhttp3/internal/cache2/FileOperator;
+    move-object p1, p0
 
-    iget-object p0, p0, Lokhttp3/internal/cache2/Relay;->file:Ljava/io/RandomAccessFile;
+    new-instance p0, Lokhttp3/internal/cache2/FileOperator;
 
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    iget-object p1, p1, Lokhttp3/internal/cache2/Relay;->file:Ljava/io/RandomAccessFile;
 
-    invoke-virtual {p0}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
+    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    move-result-object p0
+    invoke-virtual {p1}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
+
+    move-result-object p1
 
     const-string p2, "file!!.channel"
 
-    invoke-static {p0, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {p1, p0}, Lokhttp3/internal/cache2/FileOperator;-><init>(Ljava/nio/channels/FileChannel;)V
+    invoke-direct {p0, p1}, Lokhttp3/internal/cache2/FileOperator;-><init>(Ljava/nio/channels/FileChannel;)V
 
-    const-wide/16 p2, 0x0
+    const-wide/16 p1, 0x0
 
     const-wide/16 p4, 0x20
-
-    move-object p0, p1
-
-    move-wide p1, p2
-
-    move-object p3, v0
 
     invoke-virtual/range {p0 .. p5}, Lokhttp3/internal/cache2/FileOperator;->write(JLokio/Buffer;J)V
 
@@ -395,51 +393,53 @@
 
     invoke-direct/range {v2 .. v7}, Lokhttp3/internal/cache2/Relay;->writeHeader(Lokio/ByteString;JJ)V
 
-    iget-object p1, p0, Lokhttp3/internal/cache2/Relay;->file:Ljava/io/RandomAccessFile;
+    iget-object p0, v2, Lokhttp3/internal/cache2/Relay;->file:Ljava/io/RandomAccessFile;
 
-    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
+    invoke-virtual {p0}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1, v1}, Ljava/nio/channels/FileChannel;->force(Z)V
+    invoke-virtual {p0, v1}, Ljava/nio/channels/FileChannel;->force(Z)V
 
-    monitor-enter p0
+    monitor-enter v2
 
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
     :try_start_0
-    invoke-virtual {p0, p1}, Lokhttp3/internal/cache2/Relay;->setComplete(Z)V
+    invoke-virtual {v2, p0}, Lokhttp3/internal/cache2/Relay;->setComplete(Z)V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v2
 
-    iget-object p1, p0, Lokhttp3/internal/cache2/Relay;->upstream:Lokio/Source;
+    iget-object p0, v2, Lokhttp3/internal/cache2/Relay;->upstream:Lokio/Source;
 
-    if-nez p1, :cond_0
+    if-nez p0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    invoke-static {p1}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
+    invoke-static {p0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
     :goto_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    iput-object p1, p0, Lokhttp3/internal/cache2/Relay;->upstream:Lokio/Source;
+    iput-object p0, v2, Lokhttp3/internal/cache2/Relay;->upstream:Lokio/Source;
 
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    monitor-exit p0
+    move-object p0, v0
 
-    throw p1
+    monitor-exit v2
+
+    throw p0
 .end method
 
 .method public final getBuffer()Lokio/Buffer;
@@ -523,12 +523,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

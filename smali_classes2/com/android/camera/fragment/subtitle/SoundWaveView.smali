@@ -91,14 +91,14 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/subtitle/SoundWaveView;->l:Lcom/android/camera/fragment/subtitle/SoundWaveView$a;
 
-    sget-object v0, Lza/f;->SoundWaveView:[I
+    sget-object v0, LBa/f;->SoundWaveView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     :try_start_0
-    sget p2, Lza/f;->SoundWaveView_degree:I
+    sget p2, LBa/f;->SoundWaveView_degree:I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
@@ -112,7 +112,7 @@
 
     const p1, 0x400b851f    # 2.18f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -122,7 +122,7 @@
 
     const p1, 0x406851ec    # 3.63f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -277,7 +277,7 @@
 
     if-ge v1, v2, :cond_0
 
-    sget v2, Ls0/e;->l:F
+    sget v2, Lu0/d;->l:F
 
     aget v3, p0, v1
 
@@ -306,18 +306,18 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
-    invoke-static {}, LT3/a;->impl()Ljava/util/Optional;
+    invoke-static {}, LV3/a;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/I0;
+    new-instance v1, LC/y0;
 
-    const/16 v2, 0x9
+    const/16 v2, 0xf
 
-    invoke-direct {v1, v2}, LA3/I0;-><init>(I)V
+    invoke-direct {v1, v2}, LC/y0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -384,6 +384,7 @@
     invoke-virtual {p0, v0}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -545,13 +546,13 @@
 
     iput v4, v3, Landroid/graphics/RectF;->bottom:F
 
-    invoke-static {v5}, Ls0/e;->b(F)I
+    invoke-static {v5}, Lu0/d;->b(F)I
 
     move-result v4
 
     int-to-float v4, v4
 
-    invoke-static {v5}, Ls0/e;->b(F)I
+    invoke-static {v5}, Lu0/d;->b(F)I
 
     move-result v5
 
@@ -617,13 +618,13 @@
 
     iput v6, v3, Landroid/graphics/RectF;->bottom:F
 
-    invoke-static {v5}, Ls0/e;->b(F)I
+    invoke-static {v5}, Lu0/d;->b(F)I
 
     move-result v4
 
     int-to-float v4, v4
 
-    invoke-static {v5}, Ls0/e;->b(F)I
+    invoke-static {v5}, Lu0/d;->b(F)I
 
     move-result v5
 

@@ -44,7 +44,7 @@
 
     iget p1, p0, Lcom/android/camera/ui/lut/FragmentLut;->i:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/lut/FragmentLut;->Ug(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/lut/FragmentLut;->fh(I)V
 
     return-void
 .end method

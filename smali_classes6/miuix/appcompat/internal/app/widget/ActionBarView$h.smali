@@ -47,7 +47,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$h;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->y0:Landroid/widget/FrameLayout;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->x0:Landroid/widget/FrameLayout;
 
     if-eqz p1, :cond_0
 
@@ -57,7 +57,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->S1:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->R1:Lmiuix/appcompat/internal/app/widget/a$b;
 
     const/4 p1, 0x0
 
@@ -74,7 +74,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$h;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->E1:Z
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->D1:Z
 
     if-eqz p1, :cond_0
 
@@ -83,7 +83,7 @@
     :cond_0
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->E1:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->D1:Z
 
     return-void
 .end method
@@ -104,7 +104,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$h;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->E1:Z
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->D1:Z
 
     if-eqz p1, :cond_0
 

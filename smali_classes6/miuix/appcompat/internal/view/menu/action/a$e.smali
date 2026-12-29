@@ -41,40 +41,40 @@
 
     invoke-direct/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/g;-><init>(Landroid/content/Context;Lmiuix/appcompat/internal/view/menu/d;Landroid/view/View;Landroid/view/View;Z)V
 
-    sget p3, LCh/a$c;->overflowMenuMaxHeight:I
+    sget p0, LGh/a$c;->overflowMenuMaxHeight:I
 
-    invoke-static {p2, p3}, Lni/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
+    invoke-static {v1, p0}, Lri/d;->j(Landroid/content/Context;I)Landroid/util/TypedValue;
 
-    move-result-object p3
+    move-result-object p0
 
-    if-eqz p3, :cond_1
+    if-eqz p0, :cond_1
 
-    iget p5, p3, Landroid/util/TypedValue;->type:I
+    iget p2, p0, Landroid/util/TypedValue;->type:I
 
-    const/4 v0, 0x5
+    const/4 p3, 0x5
 
-    if-ne p5, v0, :cond_1
+    if-ne p2, p3, :cond_1
 
-    iget p5, p3, Landroid/util/TypedValue;->resourceId:I
+    iget p2, p0, Landroid/util/TypedValue;->resourceId:I
 
-    if-lez p5, :cond_0
+    if-lez p2, :cond_0
 
-    invoke-virtual {p2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p2
 
-    iget p3, p3, Landroid/util/TypedValue;->resourceId:I
+    iget p0, p0, Landroid/util/TypedValue;->resourceId:I
 
-    invoke-virtual {p2, p3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {p2, p0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result p2
+    move-result p0
 
     goto :goto_0
 
     :cond_0
-    iget p3, p3, Landroid/util/TypedValue;->data:I
+    iget p0, p0, Landroid/util/TypedValue;->data:I
 
-    invoke-virtual {p2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p2
 
@@ -82,30 +82,30 @@
 
     move-result-object p2
 
-    invoke-static {p3, p2}, Landroid/util/TypedValue;->complexToDimensionPixelSize(ILandroid/util/DisplayMetrics;)I
+    invoke-static {p0, p2}, Landroid/util/TypedValue;->complexToDimensionPixelSize(ILandroid/util/DisplayMetrics;)I
 
-    move-result p2
+    move-result p0
 
     goto :goto_0
 
     :cond_1
-    const/4 p2, 0x0
+    const/4 p0, 0x0
 
     :goto_0
-    if-lez p2, :cond_2
+    if-lez p0, :cond_2
 
-    iput p2, p0, Lmiuix/appcompat/internal/view/menu/g;->l:I
+    iput p0, v0, Lmiuix/appcompat/internal/view/menu/g;->l:I
 
     :cond_2
-    iget-object p2, p1, Lmiuix/appcompat/internal/view/menu/action/a;->x:Lmiuix/appcompat/internal/view/menu/action/a$f;
+    iget-object p0, p1, Lmiuix/appcompat/internal/view/menu/action/a;->x:Lmiuix/appcompat/internal/view/menu/action/a$f;
 
-    iput-object p2, p0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
+    iput-object p0, v0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
 
-    sget p2, LCh/a$j;->miuix_appcompat_overflow_popup_menu_item_layout:I
+    sget p0, LGh/a$j;->miuix_appcompat_overflow_popup_menu_item_layout:I
 
-    iput p2, p0, Lmiuix/appcompat/internal/view/menu/g;->k:I
+    iput p0, v0, Lmiuix/appcompat/internal/view/menu/g;->k:I
 
-    invoke-virtual {p1, p4}, Lmiuix/appcompat/internal/view/menu/action/a;->l(Landroid/view/View;)V
+    invoke-virtual {p1, v3}, Lmiuix/appcompat/internal/view/menu/action/a;->l(Landroid/view/View;)V
 
     return-void
 .end method

@@ -38,7 +38,7 @@
 .end method
 
 .method private static createOvalRipple(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-    .locals 7
+    .locals 6
     .param p0    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -62,11 +62,7 @@
 
     invoke-virtual {v1, v0}, Landroid/graphics/drawable/GradientDrawable;->setShape(I)V
 
-    new-instance v6, Landroid/graphics/drawable/InsetDrawable;
-
-    move-object v0, v6
-
-    move v2, p1
+    new-instance v0, Landroid/graphics/drawable/InsetDrawable;
 
     move v3, p1
 
@@ -74,25 +70,27 @@
 
     move v5, p1
 
+    move v2, p1
+
     invoke-direct/range {v0 .. v5}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
 
     new-instance p1, Landroid/graphics/drawable/RippleDrawable;
 
-    sget v0, Lcom/google/android/material/R$attr;->colorControlHighlight:I
+    sget v1, Lcom/google/android/material/R$attr;->colorControlHighlight:I
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    invoke-static {v1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+    invoke-static {v2}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-static {p0, v0, v1}, Lcom/google/android/material/color/MaterialColors;->getColorStateList(Landroid/content/Context;ILandroid/content/res/ColorStateList;)Landroid/content/res/ColorStateList;
+    invoke-static {p0, v1, v2}, Lcom/google/android/material/color/MaterialColors;->getColorStateList(Landroid/content/Context;ILandroid/content/res/ColorStateList;)Landroid/content/res/ColorStateList;
 
     move-result-object p0
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    invoke-direct {p1, p0, v0, v6}, Landroid/graphics/drawable/RippleDrawable;-><init>(Landroid/content/res/ColorStateList;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    invoke-direct {p1, p0, v1, v0}, Landroid/graphics/drawable/RippleDrawable;-><init>(Landroid/content/res/ColorStateList;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     return-object p1
 .end method

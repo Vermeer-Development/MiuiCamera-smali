@@ -9,12 +9,12 @@
 # annotations
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
+        Landroidx/collection/ArrayMap$EntrySet;,
+        Landroidx/collection/ArrayMap$KeySet;,
+        Landroidx/collection/ArrayMap$ValueCollection;,
         Landroidx/collection/ArrayMap$MapIterator;,
         Landroidx/collection/ArrayMap$ValueIterator;,
-        Landroidx/collection/ArrayMap$KeyIterator;,
-        Landroidx/collection/ArrayMap$ValueCollection;,
-        Landroidx/collection/ArrayMap$KeySet;,
-        Landroidx/collection/ArrayMap$EntrySet;
+        Landroidx/collection/ArrayMap$KeyIterator;
     }
 .end annotation
 
@@ -92,6 +92,10 @@
 
 .method public constructor <init>(Landroidx/collection/SimpleArrayMap;)V
     .locals 0
+    .param p1    # Landroidx/collection/SimpleArrayMap;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
 
     .line 3
     invoke-direct {p0, p1}, Landroidx/collection/SimpleArrayMap;-><init>(Landroidx/collection/SimpleArrayMap;)V
@@ -124,7 +128,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast p1, Ljava/util/Set;
 
@@ -148,16 +152,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v2
-
-    :goto_0
     return v0
 
     :catch_0
-    :cond_2
+    :cond_1
     return v2
 .end method
 
@@ -192,7 +190,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Landroidx/collection/SimpleArrayMap;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v0}, Landroidx/collection/ArrayMap;->containsKey(Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -204,6 +202,34 @@
 
     :cond_1
     const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public containsKey(Ljava/lang/Object;)Z
+    .locals 0
+    .param p1    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1}, Landroidx/collection/SimpleArrayMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public containsValue(Ljava/lang/Object;)Z
+    .locals 0
+    .param p1    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1}, Landroidx/collection/SimpleArrayMap;->containsValue(Ljava/lang/Object;)Z
+
+    move-result p0
 
     return p0
 .end method
@@ -234,6 +260,27 @@
 
     :cond_0
     return-object v0
+.end method
+
+.method public get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .param p1    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            ")TV;"
+        }
+    .end annotation
+
+    invoke-super {p0, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method public keySet()Ljava/util/Set;
@@ -277,7 +324,9 @@
         }
     .end annotation
 
-    iget v0, p0, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result v0
 
     invoke-interface {p1}, Ljava/util/Map;->size()I
 
@@ -324,6 +373,27 @@
     return-void
 .end method
 
+.method public remove(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .param p1    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            ")TV;"
+        }
+    .end annotation
+
+    invoke-super {p0, p1}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public removeAll(Ljava/util/Collection;)Z
     .locals 2
     .param p1    # Ljava/util/Collection;
@@ -338,7 +408,9 @@
         }
     .end annotation
 
-    iget v0, p0, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result v0
 
     invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -355,28 +427,29 @@
 
     move-result-object v1
 
-    invoke-virtual {p0, v1}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 
     :cond_0
-    iget p0, p0, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result p0
 
     if-eq v0, p0, :cond_1
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
 .method public retainAll(Ljava/util/Collection;)Z
-    .locals 3
+    .locals 4
     .param p1    # Ljava/util/Collection;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -389,22 +462,30 @@
         }
     .end annotation
 
-    iget v0, p0, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/SimpleArrayMap;->size()I
 
-    add-int/lit8 v1, v0, -0x1
+    move-result v0
+
+    invoke-virtual {p0}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    sub-int/2addr v1, v2
 
     :goto_0
     if-ltz v1, :cond_1
 
     invoke-virtual {p0, v1}, Landroidx/collection/SimpleArrayMap;->keyAt(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-interface {p1, v2}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
+    invoke-interface {p1, v3}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
 
-    move-result v2
+    move-result v3
 
-    if-nez v2, :cond_0
+    if-nez v3, :cond_0
 
     invoke-virtual {p0, v1}, Landroidx/collection/SimpleArrayMap;->removeAt(I)Ljava/lang/Object;
 
@@ -414,82 +495,18 @@
     goto :goto_0
 
     :cond_1
-    iget p0, p0, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result p0
 
     if-eq v0, p0, :cond_2
 
-    const/4 p0, 0x1
-
-    goto :goto_1
+    return v2
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_1
     return p0
-.end method
-
-.method public toArrayHelper([Ljava/lang/Object;I)[Ljava/lang/Object;
-    .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">([TT;I)[TT;"
-        }
-    .end annotation
-
-    iget v0, p0, Landroidx/collection/SimpleArrayMap;->mSize:I
-
-    array-length v1, p1
-
-    if-ge v1, v0, :cond_0
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
-
-    move-result-object p1
-
-    invoke-static {p1, v0}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, [Ljava/lang/Object;
-
-    :cond_0
-    const/4 v1, 0x0
-
-    :goto_0
-    if-ge v1, v0, :cond_1
-
-    iget-object v2, p0, Landroidx/collection/SimpleArrayMap;->mArray:[Ljava/lang/Object;
-
-    shl-int/lit8 v3, v1, 0x1
-
-    add-int/2addr v3, p2
-
-    aget-object v2, v2, v3
-
-    aput-object v2, p1, v1
-
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_1
-    array-length p0, p1
-
-    if-le p0, v0, :cond_2
-
-    const/4 p0, 0x0
-
-    aput-object p0, p1, v0
-
-    :cond_2
-    return-object p1
 .end method
 
 .method public values()Ljava/util/Collection;

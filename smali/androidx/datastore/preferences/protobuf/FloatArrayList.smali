@@ -117,7 +117,7 @@
     const/4 v4, 0x2
 
     .line 12
-    invoke-static {v0, v2, v4, v3}, LA/A2;->c(IIII)I
+    invoke-static {v0, v2, v4, v3}, LQ1/w;->a(IIII)I
 
     move-result v0
 
@@ -216,7 +216,7 @@
 
     const-string v1, ", Size:"
 
-    invoke-static {p1, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -398,7 +398,7 @@
     const/4 v4, 0x1
 
     .line 3
-    invoke-static {v0, v2, v3, v4}, LA/A2;->c(IIII)I
+    invoke-static {v0, v2, v3, v4}, LQ1/w;->a(IIII)I
 
     move-result v2
 
@@ -441,12 +441,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LK2/m$a;
+.implements LM2/k$a;
 
 
 # annotations
@@ -39,25 +39,23 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment$b;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->j0:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmSignaturePreference;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->i0:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmSignaturePreference;
 
-    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmSignaturePreference;->i(Landroid/net/Uri;)V
+    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmSignaturePreference;->h(Landroid/net/Uri;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->q0:Lcom/xiaomi/cam/watermark/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->p0:Lcom/xiaomi/cam/watermark/b;
 
-    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
-
-    move-result-object p0
-
-    iget-object p0, p0, LHc/a;->c:LKc/a;
-
-    invoke-virtual {p0}, LKc/a;->a()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->C()LMc/a;
 
     move-result-object p0
 
-    const-string/jumbo p1, "signature_photo_save"
+    invoke-virtual {p0}, LMc/a;->a()Ljava/lang/String;
 
-    invoke-static {p1, p0}, LG4/a;->j(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result-object p0
+
+    const-string p1, "signature_photo_save"
+
+    invoke-static {p1, p0}, LI4/a;->j(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method

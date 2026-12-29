@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Q0;
+.implements LX3/Q0;
 
 
 # annotations
@@ -59,72 +59,14 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/FragmentReferenceLine;->Wc(Landroid/graphics/Rect;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/FragmentReferenceLine;->id(Landroid/graphics/Rect;)V
 
     :cond_1
     :goto_0
-    return-void
-.end method
-
-.method public final Wc(Landroid/graphics/Rect;)V
-    .locals 3
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentReferenceLine;->c:Lcom/android/camera/ui/GradienterDrawer;
-
-    invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
-
-    move-result v1
-
-    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
-
-    move-result v2
-
-    iput v1, v0, Lcom/android/camera/ui/GradienterDrawer;->h:I
-
-    iput v2, v0, Lcom/android/camera/ui/GradienterDrawer;->i:I
-
-    sget-object v1, Lcom/android/camera/ui/GradienterDrawer$a;->a:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    iput-object v1, v0, Lcom/android/camera/ui/GradienterDrawer;->x:Lcom/android/camera/ui/GradienterDrawer$a;
-
-    invoke-virtual {v0}, Lcom/android/camera/ui/GradienterDrawer;->b()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentReferenceLine;->a:Landroid/view/View;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget v1, p1, Landroid/graphics/Rect;->top:I
-
-    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
-
-    move-result v1
-
-    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
-
-    invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
-
-    move-result v1
-
-    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
-    iget p1, p1, Landroid/graphics/Rect;->left:I
-
-    invoke-virtual {v0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/FragmentReferenceLine;->a:Landroid/view/View;
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
     return-void
 .end method
 
@@ -204,7 +146,7 @@
     return-void
 .end method
 
-.method public final db()V
+.method public final cb()V
     .locals 2
 
     invoke-static {}, Lcom/android/camera/data/data/s;->F()Z
@@ -235,7 +177,33 @@
     return-void
 .end method
 
-.method public final ec()V
+.method public final getFragmentId()I
+    .locals 0
+
+    const p0, 0xffffff2
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    const p0, 0x7f0e0147
+
+    return p0
+.end method
+
+.method public final getLogTag()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string p0, "FragmentReferenceLine"
+
+    return-object p0
+.end method
+
+.method public final hc()V
     .locals 7
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -251,7 +219,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -283,11 +251,11 @@
 
     if-nez v2, :cond_1
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->Cf()Ljc/f;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->Df()Llc/f;
 
     move-result-object v0
 
-    iget-object v0, v0, Ljc/f;->a:Landroid/content/Intent;
+    iget-object v0, v0, Llc/f;->a:Landroid/content/Intent;
 
     if-nez v0, :cond_3
 
@@ -318,31 +286,31 @@
 
     :cond_4
     :goto_1
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->N()Z
+    invoke-virtual {v0}, Lg0/s;->N()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    const-class v2, Ld0/b;
+    const-class v2, Lf0/b;
 
-    invoke-virtual {v0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Ld0/b;
+    check-cast v0, Lf0/b;
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v0, v2}, Ld0/b;->isSupportMode(I)Z
+    invoke-virtual {v0, v2}, Lf0/b;->isSupportMode(I)Z
 
     move-result v0
 
@@ -355,7 +323,7 @@
 
     move-result v2
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->W()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
 
     move-result v3
 
@@ -408,7 +376,7 @@
 
     iget v0, p0, Lcom/android/camera/fragment/FragmentReferenceLine;->f:I
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -460,30 +428,62 @@
     return-void
 .end method
 
-.method public final getFragmentId()I
-    .locals 0
+.method public final id(Landroid/graphics/Rect;)V
+    .locals 3
 
-    const p0, 0xffffff2
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentReferenceLine;->c:Lcom/android/camera/ui/GradienterDrawer;
 
-    return p0
-.end method
+    invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
 
-.method public final getLayoutResourceId()I
-    .locals 0
+    move-result v1
 
-    const p0, 0x7f0e0147
+    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
 
-    return p0
-.end method
+    move-result v2
 
-.method public final getLogTag()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+    iput v1, v0, Lcom/android/camera/ui/GradienterDrawer;->h:I
 
-    const-string p0, "FragmentReferenceLine"
+    iput v2, v0, Lcom/android/camera/ui/GradienterDrawer;->i:I
 
-    return-object p0
+    sget-object v1, Lcom/android/camera/ui/GradienterDrawer$a;->a:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    iput-object v1, v0, Lcom/android/camera/ui/GradienterDrawer;->x:Lcom/android/camera/ui/GradienterDrawer$a;
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/GradienterDrawer;->b()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentReferenceLine;->a:Landroid/view/View;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget v1, p1, Landroid/graphics/Rect;->top:I
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
+
+    move-result v1
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
+
+    invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
+
+    move-result v1
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
+
+    iget p1, p1, Landroid/graphics/Rect;->left:I
+
+    invoke-virtual {v0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentReferenceLine;->a:Landroid/view/View;
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    return-void
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -817,11 +817,11 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->notifyAfterFrameAvailable(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->ec()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->hc()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->db()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->cb()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->u2()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->t2()V
 
     return-void
 .end method
@@ -849,10 +849,10 @@
     return-void
 .end method
 
-.method public final notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public final notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 0
 
-    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -860,7 +860,7 @@
 
     if-eq p1, p3, :cond_0
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/FragmentReferenceLine;->Wc(Landroid/graphics/Rect;)V
+    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/FragmentReferenceLine;->id(Landroid/graphics/Rect;)V
 
     :cond_0
     return-void
@@ -969,21 +969,21 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/Q0;
+    const-class v0, LX3/Q0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final u2()V
+.method public final t2()V
     .locals 1
 
     invoke-static {}, Lcom/android/camera/data/data/j;->M0()Z
@@ -1010,16 +1010,16 @@
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/Q0;
+    const-class v0, LX3/Q0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1039,19 +1039,19 @@
 
     if-eq p1, p2, :cond_0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class p2, Lf0/s0;
+    const-class p2, Lh0/y0;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/s0;
+    check-cast p1, Lh0/y0;
 
-    invoke-virtual {p1}, Lf0/s0;->b()I
+    invoke-virtual {p1}, Lh0/y0;->b()I
 
     move-result p1
 
@@ -1060,24 +1060,24 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LS3/d;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/d;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LA/A1;
+    new-instance p2, LA2/k;
 
-    const/16 v0, 0xd
+    const/16 v0, 0xb
 
-    invoke-direct {p2, p0, v0}, LA/A1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LA2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :goto_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->ec()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->hc()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->db()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->cb()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->u2()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentReferenceLine;->t2()V
 
     return-void
 .end method

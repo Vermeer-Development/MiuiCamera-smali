@@ -117,13 +117,12 @@
 
     invoke-direct {p0, p1}, Landroidx/core/provider/CallbackWithHandler;->onTypefaceRetrieved(Landroid/graphics/Typeface;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p1, p1, Landroidx/core/provider/FontRequestWorker$TypefaceResult;->mResult:I
 
     invoke-direct {p0, p1}, Landroidx/core/provider/CallbackWithHandler;->onTypefaceRequestFailed(I)V
 
-    :goto_0
     return-void
 .end method

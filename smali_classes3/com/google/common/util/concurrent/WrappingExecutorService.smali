@@ -10,10 +10,10 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
 
@@ -36,6 +36,38 @@
     iput-object p1, p0, Lcom/google/common/util/concurrent/WrappingExecutorService;->delegate:Ljava/util/concurrent/ExecutorService;
 
     return-void
+.end method
+
+.method public static synthetic a(Ljava/util/concurrent/Callable;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/WrappingExecutorService;->lambda$wrapTask$0(Ljava/util/concurrent/Callable;)V
+
+    return-void
+.end method
+
+.method private static synthetic lambda$wrapTask$0(Ljava/util/concurrent/Callable;)V
+    .locals 1
+
+    :try_start_0
+    invoke-interface {p0}, Ljava/util/concurrent/Callable;->call()Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/Platform;->restoreInterruptIfIsInterruptedException(Ljava/lang/Throwable;)V
+
+    invoke-static {p0}, Lcom/google/common/base/Throwables;->throwIfUnchecked(Ljava/lang/Throwable;)V
+
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
 .end method
 
 .method private wrapTasks(Ljava/util/Collection;)Lcom/google/common/collect/ImmutableList;
@@ -310,6 +342,9 @@
 
 .method public final shutdownNow()Ljava/util/List;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -432,14 +467,16 @@
 
     invoke-virtual {p0, p1}, Lcom/google/common/util/concurrent/WrappingExecutorService;->wrapTask(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Callable;
 
-    move-result-object p1
+    move-result-object p0
 
     .line 2
-    new-instance v0, Lcom/google/common/util/concurrent/WrappingExecutorService$1;
+    new-instance p1, Lcom/google/common/util/concurrent/i;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/common/util/concurrent/WrappingExecutorService$1;-><init>(Lcom/google/common/util/concurrent/WrappingExecutorService;Ljava/util/concurrent/Callable;)V
+    const/4 v0, 0x1
 
-    return-object v0
+    invoke-direct {p1, p0, v0}, Lcom/google/common/util/concurrent/i;-><init>(Ljava/lang/Object;I)V
+
+    return-object p1
 .end method
 
 .method public abstract wrapTask(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Callable;

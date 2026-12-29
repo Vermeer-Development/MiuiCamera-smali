@@ -39,18 +39,18 @@
 
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$d;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v0
 
     :try_start_0
     iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$d;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     const/4 v1, 0x0
 
-    iput-boolean v1, p0, Ly5/b;->b:Z
+    iput-boolean v1, p0, LA5/b;->b:Z
 
     invoke-virtual {p0}, Ljava/lang/Object;->notifyAll()V
 

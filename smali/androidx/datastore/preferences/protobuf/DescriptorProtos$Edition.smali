@@ -148,7 +148,9 @@
 
     sput-object v3, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_PROTO3:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v5, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    move v5, v4
+
+    new-instance v4, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
     const/4 v7, 0x4
 
@@ -156,11 +158,13 @@
 
     const-string v9, "EDITION_2023"
 
-    invoke-direct {v5, v9, v7, v8}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v9, v7, v8}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v5, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_2023:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    sput-object v4, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_2023:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v7, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    move v7, v5
+
+    new-instance v5, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
     const/4 v8, 0x5
 
@@ -168,93 +172,79 @@
 
     const-string v10, "EDITION_2024"
 
-    invoke-direct {v7, v10, v8, v9}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v5, v10, v8, v9}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v7, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_2024:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    sput-object v5, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_2024:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v8, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    move v8, v6
+
+    new-instance v6, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
     const-string v9, "EDITION_1_TEST_ONLY"
 
     const/4 v10, 0x6
 
-    invoke-direct {v8, v9, v10, v4}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v9, v10, v7}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v8, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_1_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    sput-object v6, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_1_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v9, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    new-instance v7, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    const-string v4, "EDITION_2_TEST_ONLY"
+    const-string v9, "EDITION_2_TEST_ONLY"
 
     const/4 v10, 0x7
 
-    invoke-direct {v9, v4, v10, v6}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v9, v10, v8}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v9, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_2_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    sput-object v7, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_2_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v10, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    new-instance v8, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    const/16 v4, 0x8
+    const/16 v9, 0x8
 
-    const v6, 0x1869d
+    const v10, 0x1869d
 
     const-string v11, "EDITION_99997_TEST_ONLY"
 
-    invoke-direct {v10, v11, v4, v6}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v8, v11, v9, v10}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v10, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_99997_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    sput-object v8, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_99997_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v11, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    new-instance v9, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    const/16 v4, 0x9
+    const/16 v10, 0x9
 
-    const v6, 0x1869e
+    const v11, 0x1869e
 
     const-string v12, "EDITION_99998_TEST_ONLY"
 
-    invoke-direct {v11, v12, v4, v6}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v9, v12, v10, v11}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v11, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_99998_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    sput-object v9, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_99998_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v12, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    new-instance v10, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    const/16 v4, 0xa
+    const/16 v11, 0xa
 
-    const v6, 0x1869f
+    const v12, 0x1869f
 
     const-string v13, "EDITION_99999_TEST_ONLY"
 
-    invoke-direct {v12, v13, v4, v6}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v10, v13, v11, v12}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v12, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_99999_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    sput-object v10, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_99999_TEST_ONLY:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    new-instance v13, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
+    new-instance v11, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
-    const/16 v4, 0xb
+    const/16 v12, 0xb
 
-    const v6, 0x7fffffff
+    const v13, 0x7fffffff
 
     const-string v14, "EDITION_MAX"
 
-    invoke-direct {v13, v14, v4, v6}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v14, v12, v13}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;-><init>(Ljava/lang/String;II)V
 
-    sput-object v13, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_MAX:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
-
-    move-object v4, v5
-
-    move-object v5, v7
-
-    move-object v6, v8
-
-    move-object v7, v9
-
-    move-object v8, v10
-
-    move-object v9, v11
-
-    move-object v10, v12
-
-    move-object v11, v13
+    sput-object v11, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->EDITION_MAX:Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 
     filled-new-array/range {v0 .. v11}, [Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;
 

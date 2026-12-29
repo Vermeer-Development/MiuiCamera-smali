@@ -31,7 +31,9 @@
 
     iput-object p1, p0, Landroidx/collection/ArrayMap$ValueIterator;->this$0:Landroidx/collection/ArrayMap;
 
-    iget p1, p1, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p1}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result p1
 
     invoke-direct {p0, p1}, Landroidx/collection/IndexBasedArrayIterator;-><init>(I)V
 

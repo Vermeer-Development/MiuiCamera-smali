@@ -14,10 +14,10 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 2
 
-    invoke-super {p0}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Ug()V
+    invoke-super {p0}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->fh()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
@@ -35,76 +35,76 @@
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 9
 
     const-string v0, "category_advance_setting"
 
     const/4 v1, -0x1
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
-    move-result-object v0
+    move-result-object v3
 
-    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    invoke-virtual {v1, v0}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
+    invoke-virtual {v0, v3}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
 
-    const-string v1, "pref_video_capture_repeating"
+    const-string v0, "pref_video_capture_repeating"
 
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
-    const v3, 0x7f140e92
+    const v2, 0x7f140ff1
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v1, v2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    const-string v1, "pref_video_dump_ndd"
+    const-string v0, "pref_video_dump_ndd"
 
-    const v3, 0x7f140e98
+    const v2, 0x7f140ff7
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v1, v2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    const-string v1, "pref_camera_facedetection_key"
+    const-string v0, "pref_camera_facedetection_key"
 
-    const/4 v3, 0x1
+    const/4 v2, 0x1
 
-    const v4, 0x7f140c20
+    const v4, 0x7f140cff
 
-    invoke-virtual {p0, v0, v1, v3, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    const-string v1, "pref_camera_facedetection_auto_hidden_key"
+    const-string v0, "pref_camera_facedetection_auto_hidden_key"
 
-    const v4, 0x7f140c1f
+    const v4, 0x7f140cfe
 
-    invoke-virtual {p0, v0, v1, v3, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    const-string v1, "pref_camera_video_show_faceview"
+    const-string v0, "pref_camera_video_show_faceview"
 
-    const v4, 0x7f140d60
+    const v4, 0x7f140e5d
 
-    invoke-virtual {p0, v0, v1, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v1, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    const-string v1, "pref_camera_track_eye_preferred_key"
+    const-string v0, "pref_camera_track_eye_preferred_key"
 
-    const v4, 0x7f140d4a
+    const v4, 0x7f140e47
 
-    invoke-virtual {p0, v0, v1, v3, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v4, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v4, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v4}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->a6()Z
+    invoke-virtual {v4}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->c6()Z
 
     move-result v4
 
     if-nez v4, :cond_0
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->l()Z
+    invoke-static {}, Lcom/android/camera/data/data/p;->l()Z
 
     move-result v4
 
@@ -113,22 +113,22 @@
     :cond_0
     const-string v4, "pref_camera_portrait_with_facebeauty_key"
 
-    const v5, 0x7f140cce
+    const v5, 0x7f140db4
 
-    invoke-virtual {p0, v0, v4, v3, v5}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v4, v2, v5}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     :cond_1
-    invoke-virtual {v1}, LG7/b;->V0()Z
+    invoke-virtual {v0}, LI7/c;->U0()Z
 
     move-result v4
 
-    iget-object v5, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v5, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     if-nez v4, :cond_2
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v5}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->a6()Z
+    invoke-virtual {v5}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->c6()Z
 
     move-result v4
 
@@ -137,12 +137,12 @@
     :cond_2
     const-string v4, "pref_camera_dual_enable_key"
 
-    const v6, 0x7f140bca
+    const v6, 0x7f140ca8
 
-    invoke-virtual {p0, v0, v4, v3, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v4, v2, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     :cond_3
-    invoke-virtual {v1}, LG7/b;->V0()Z
+    invoke-virtual {v0}, LI7/c;->U0()Z
 
     move-result v4
 
@@ -150,24 +150,24 @@
 
     const-string v4, "pref_camera_dual_sat_enable_key"
 
-    const v6, 0x7f140bcb
+    const v6, 0x7f140ca9
 
-    invoke-virtual {p0, v0, v4, v3, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v4, v2, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     :cond_4
     const-string v4, "pref_camera_mfnr_sat_enable_key"
 
-    const v6, 0x7f140ca6
+    const v6, 0x7f140d8b
 
-    invoke-virtual {p0, v0, v4, v3, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v4, v2, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     const-string v4, "pref_camera_sr_enable_key"
 
-    const v6, 0x7f140d2f
+    const v6, 0x7f140e21
 
-    invoke-virtual {p0, v0, v4, v3, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v4, v2, v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    invoke-virtual {v5}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->Z6()Z
+    invoke-virtual {v5}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->b7()Z
 
     move-result v4
 
@@ -175,47 +175,47 @@
 
     const-string v4, "pref_camera_parallel_process_enable_key"
 
-    const v5, 0x7f140cb6
+    const v5, 0x7f140d9b
 
-    invoke-virtual {p0, v0, v4, v3, v5}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v4, v2, v5}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     :cond_5
     const-string v4, "pref_camera_quick_shot_anim_enable_key"
 
-    const v5, 0x7f140ce5
+    const v5, 0x7f140dcb
 
-    invoke-virtual {p0, v0, v4, v3, v5}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v4, v2, v5}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    invoke-virtual {v1}, LG7/b;->J1()Z
+    invoke-virtual {v0}, LI7/c;->I1()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_6
+    if-eqz v0, :cond_6
 
-    const-string v1, "pref_camera_video_sat_enable_key"
+    const-string v0, "pref_camera_video_sat_enable_key"
 
-    const v4, 0x7f140d5f
+    const v4, 0x7f140e5c
 
-    invoke-virtual {p0, v0, v1, v3, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     :cond_6
-    const-string v1, "pref_camera_touch_focus_delay_key"
+    const-string v0, "pref_camera_touch_focus_delay_key"
 
-    const v4, 0x7f140d45
+    const v4, 0x7f140e42
 
-    invoke-virtual {p0, v0, v1, v2, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v1, v4}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    invoke-static {}, LG7/b;->D()Z
+    invoke-static {}, LI7/c;->D()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_7
+    if-eqz v0, :cond_7
 
-    const-string v1, "pref_camera_quick_shot_enable_key"
+    const-string v0, "pref_camera_quick_shot_enable_key"
 
-    const v2, 0x7f140ce6
+    const v1, 0x7f140dcc
 
-    invoke-virtual {p0, v0, v1, v3, v2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v3, v0, v2, v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     :cond_7
     const v7, 0x7f03002c
@@ -224,19 +224,17 @@
 
     const-string v4, "pref_camera_autoexposure_key"
 
-    const v5, 0x7f140b93
+    const v5, 0x7f140c71
 
-    const v6, 0x7f140b97
+    const v6, 0x7f140c75
 
     move-object v2, p0
 
-    move-object v3, v0
-
-    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->fe(Landroidx/preference/PreferenceCategory;Ljava/lang/String;IIII)V
+    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->je(Landroidx/preference/PreferenceCategory;Ljava/lang/String;IIII)V
 
     const-string v4, "pref_video_autoexposure_key"
 
-    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->fe(Landroidx/preference/PreferenceCategory;Ljava/lang/String;IIII)V
+    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->je(Landroidx/preference/PreferenceCategory;Ljava/lang/String;IIII)V
 
     return-void
 .end method

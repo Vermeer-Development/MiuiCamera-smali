@@ -73,7 +73,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
@@ -82,7 +82,6 @@
 
     check-cast p0, Landroidx/emoji2/text/MetadataRepo$Node;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -130,11 +129,10 @@
 
     invoke-virtual {v0, p1, p2, p3}, Landroidx/emoji2/text/MetadataRepo$Node;->put(Landroidx/emoji2/text/TypefaceEmojiRasterizer;II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput-object p1, v0, Landroidx/emoji2/text/MetadataRepo$Node;->mData:Landroidx/emoji2/text/TypefaceEmojiRasterizer;
 
-    :goto_0
     return-void
 .end method

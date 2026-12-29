@@ -169,7 +169,7 @@
 
     if-eq v5, v3, :cond_1
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_1
     invoke-virtual {p1}, Ljava/nio/Buffer;->remaining()I
@@ -282,7 +282,7 @@
 
     invoke-virtual {p0, v5}, Lnet/majorkernelpanic/streaming/rtp/RtpSocket;->commitBuffer(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iget-object v0, p0, Lnet/majorkernelpanic/streaming/rtp/H264Packetizer;->header:[B
@@ -390,11 +390,10 @@
     goto :goto_1
 
     :cond_6
-    :goto_2
     return-void
 
     :cond_7
-    :goto_3
+    :goto_2
     const-string p0, "NAL units are not preceded by 0x00000001"
 
     new-array p1, v4, [Ljava/lang/Object;

@@ -37,7 +37,7 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    sput-object p1, LA9/c;->a:Landroid/content/Context;
+    sput-object p1, LB9/c;->a:Landroid/content/Context;
 
     const/4 p0, 0x0
 
@@ -60,9 +60,7 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method

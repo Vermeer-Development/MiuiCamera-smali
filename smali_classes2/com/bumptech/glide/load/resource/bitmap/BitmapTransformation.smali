@@ -118,16 +118,15 @@
 
     if-eqz p3, :cond_2
 
-    goto :goto_0
+    return-object p2
 
     .line 8
     :cond_2
     invoke-static {p0, p1}, Lcom/bumptech/glide/load/resource/bitmap/BitmapResource;->obtain(Landroid/graphics/Bitmap;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/resource/bitmap/BitmapResource;
 
-    move-result-object p2
+    move-result-object p0
 
-    :goto_0
-    return-object p2
+    return-object p0
 
     .line 9
     :cond_3
@@ -140,7 +139,7 @@
     const-string v0, " less than or equal to zero and not Target.SIZE_ORIGINAL"
 
     .line 10
-    invoke-static {p3, p4, p1, p2, v0}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p4, p1, p2, v0}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

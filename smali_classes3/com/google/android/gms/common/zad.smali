@@ -67,7 +67,7 @@
 
     const-string v0, "GoogleApiAvailability"
 
-    invoke-static {p1, p0, v0}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0, v0}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     return-void
 

@@ -73,14 +73,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -126,10 +125,10 @@
     iget-object p0, p1, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView$MyViewHolder;->itemIv:Landroid/widget/ImageView;
 
     .line 5
-    sget-object v0, Lc4/h;->a:Lc4/i;
+    sget-object v0, Le4/h;->a:Le4/i;
 
     .line 6
-    invoke-interface {v0}, Lc4/i;->C()I
+    invoke-interface {v0}, Le4/i;->C()I
 
     move-result v0
 
@@ -144,17 +143,17 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
     iget-object p0, p1, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView$MyViewHolder;->itemIv:Landroid/widget/ImageView;
 
     .line 9
-    sget-object v0, Lc4/h;->a:Lc4/i;
+    sget-object v0, Le4/h;->a:Le4/i;
 
     .line 10
-    invoke-interface {v0}, Lc4/i;->a()I
+    invoke-interface {v0}, Le4/i;->a()I
 
     move-result v0
 
@@ -169,7 +168,6 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -204,7 +202,7 @@
     const/4 p2, 0x0
 
     .line 1
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

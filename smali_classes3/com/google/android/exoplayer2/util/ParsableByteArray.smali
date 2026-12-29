@@ -515,7 +515,7 @@
 
     if-ne v0, v2, :cond_3
 
-    return-object v1
+    goto :goto_1
 
     :cond_3
     iget-object v3, p0, Lcom/google/android/exoplayer2/util/ParsableByteArray;->data:[B
@@ -532,7 +532,7 @@
 
     if-ne v0, v2, :cond_4
 
-    return-object v1
+    goto :goto_1
 
     :cond_4
     iget v0, p0, Lcom/google/android/exoplayer2/util/ParsableByteArray;->position:I
@@ -548,6 +548,7 @@
     iput v0, p0, Lcom/google/android/exoplayer2/util/ParsableByteArray;->position:I
 
     :cond_5
+    :goto_1
     return-object v1
 .end method
 
@@ -941,7 +942,7 @@
 
     const-string v1, "Top bit not zero: "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1464,7 +1465,7 @@
 
     const-string v1, "Top bit not zero: "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1493,7 +1494,7 @@
 
     const-string v2, "Top bit not zero: "
 
-    invoke-static {v0, v1, v2}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1630,7 +1631,7 @@
 
     const-string v2, "Invalid UTF-8 sequence continuation byte: "
 
-    invoke-static {v0, v1, v2}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1652,7 +1653,7 @@
 
     const-string v2, "Invalid UTF-8 sequence first byte: "
 
-    invoke-static {v0, v1, v2}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

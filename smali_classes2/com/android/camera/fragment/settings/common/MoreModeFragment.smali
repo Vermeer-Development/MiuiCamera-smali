@@ -18,13 +18,13 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 0
 
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 3
 
     new-instance v0, Lcom/android/camera/preferences/MoreModeTypePreference;
@@ -47,9 +47,9 @@
 
     const-string v1, ""
 
-    const v2, 0x7f140a19
+    const v2, 0x7f140ae7
 
-    invoke-virtual {p0, v2, v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v2, v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
     move-result-object v1
 
@@ -67,19 +67,19 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->onCreate(Landroid/os/Bundle;)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result p1
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p1
 
@@ -204,7 +204,7 @@
 
     invoke-virtual {p0}, Landroid/widget/VideoView;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v1, 0x1
@@ -220,10 +220,10 @@
     return-void
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140e1b
+    const p0, 0x7f140f31
 
     return p0
 .end method

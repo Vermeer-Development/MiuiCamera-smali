@@ -74,7 +74,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -87,9 +87,8 @@
 
     const-string p2, "OTAdEvent"
 
-    invoke-static {p0, p1, p2}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -98,7 +97,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object p0, Lcom/xiaomi/onetrack/f/b$b;->F:Ljava/lang/String;
@@ -114,6 +113,7 @@
     invoke-virtual {p1, p0}, Lorg/json/JSONObject;->remove(Ljava/lang/String;)Ljava/lang/Object;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -141,7 +141,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     .line 2
     :cond_0
@@ -244,11 +244,6 @@
 
     goto :goto_1
 
-    :catchall_0
-    move-exception p0
-
-    goto :goto_3
-
     .line 11
     :cond_2
     new-instance v3, Ljava/lang/StringBuilder;
@@ -327,10 +322,12 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_4
+    return-void
+
+    :catchall_0
+    move-exception p0
 
     .line 20
-    :goto_3
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string v0, "parseAdMonitor Throwable:"
@@ -352,6 +349,6 @@
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_5
-    :goto_4
+    :goto_3
     return-void
 .end method

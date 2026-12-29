@@ -146,7 +146,7 @@
 
     move-result-object v1
 
-    const-string/jumbo v2, "supports"
+    const-string v2, "supports"
 
     invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -167,7 +167,7 @@
     return-object p0
 
     :cond_1
-    const-string/jumbo v2, "unsupported"
+    const-string v2, "unsupported"
 
     invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 

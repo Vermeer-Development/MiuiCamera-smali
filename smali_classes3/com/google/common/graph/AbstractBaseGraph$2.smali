@@ -30,6 +30,72 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/graph/AbstractBaseGraph$2;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/google/common/graph/AbstractBaseGraph$2;->lambda$iterator$1(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic b(Lcom/google/common/graph/AbstractBaseGraph$2;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/google/common/graph/AbstractBaseGraph$2;->lambda$iterator$2(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic c(Lcom/google/common/graph/AbstractBaseGraph$2;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/google/common/graph/AbstractBaseGraph$2;->lambda$iterator$0(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private synthetic lambda$iterator$0(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/graph/IncidentEdgeSet;->node:Ljava/lang/Object;
+
+    invoke-static {p1, p0}, Lcom/google/common/graph/EndpointPair;->ordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private synthetic lambda$iterator$1(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/graph/IncidentEdgeSet;->node:Ljava/lang/Object;
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/EndpointPair;->ordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private synthetic lambda$iterator$2(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/graph/IncidentEdgeSet;->node:Ljava/lang/Object;
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/EndpointPair;->unordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 
 # virtual methods
 .method public iterator()Lcom/google/common/collect/UnmodifiableIterator;
@@ -66,9 +132,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/graph/AbstractBaseGraph$2$1;
+    new-instance v1, Lcom/google/common/graph/a;
 
-    invoke-direct {v1, p0}, Lcom/google/common/graph/AbstractBaseGraph$2$1;-><init>(Lcom/google/common/graph/AbstractBaseGraph$2;)V
+    invoke-direct {v1, p0}, Lcom/google/common/graph/a;-><init>(Lcom/google/common/graph/AbstractBaseGraph$2;)V
 
     .line 5
     invoke-static {v0, v1}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
@@ -98,9 +164,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/google/common/graph/AbstractBaseGraph$2$2;
+    new-instance v2, Lcom/google/common/graph/b;
 
-    invoke-direct {v2, p0}, Lcom/google/common/graph/AbstractBaseGraph$2$2;-><init>(Lcom/google/common/graph/AbstractBaseGraph$2;)V
+    invoke-direct {v2, p0}, Lcom/google/common/graph/b;-><init>(Lcom/google/common/graph/AbstractBaseGraph$2;)V
 
     .line 7
     invoke-static {v1, v2}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
@@ -134,9 +200,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/graph/AbstractBaseGraph$2$3;
+    new-instance v1, Lcom/google/common/graph/c;
 
-    invoke-direct {v1, p0}, Lcom/google/common/graph/AbstractBaseGraph$2$3;-><init>(Lcom/google/common/graph/AbstractBaseGraph$2;)V
+    invoke-direct {v1, p0}, Lcom/google/common/graph/c;-><init>(Lcom/google/common/graph/AbstractBaseGraph$2;)V
 
     .line 12
     invoke-static {v0, v1}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;

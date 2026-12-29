@@ -153,7 +153,7 @@
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
-    sget-object v0, Llf/x;->a:Llf/x;
+    sget-object v0, Lof/y;->a:Lof/y;
 
     invoke-direct {p0, p1, p2, p3, v0}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
@@ -312,7 +312,9 @@
     :cond_5
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_6
     :goto_0

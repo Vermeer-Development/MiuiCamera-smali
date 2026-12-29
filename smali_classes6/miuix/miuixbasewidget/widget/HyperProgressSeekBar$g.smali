@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public a:Lhj/a;
+.field public a:Llj/a;
 
 .field public final synthetic b:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;
 
@@ -45,17 +45,17 @@
 
     if-eqz v0, :cond_8
 
-    iget-boolean v1, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:Z
+    iget-boolean v1, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Z
 
     const/4 v2, 0x0
 
     if-eqz v1, :cond_0
 
-    iput-boolean v2, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:Z
+    iput-boolean v2, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Z
 
     invoke-interface {v0, p1, p2, v2}, Landroid/widget/SeekBar$OnSeekBarChangeListener;->onProgressChanged(Landroid/widget/SeekBar;IZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     invoke-static {p3}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->a(Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;)I
@@ -78,7 +78,7 @@
     :cond_2
     if-eqz v2, :cond_7
 
-    iget-boolean v0, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f0:Z
+    iget-boolean v0, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->e0:Z
 
     if-nez v0, :cond_7
 
@@ -98,50 +98,50 @@
 
     if-ne p2, v0, :cond_4
 
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Lhj/a;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Llj/a;
 
     if-nez v0, :cond_3
 
-    new-instance v0, Lhj/a;
+    new-instance v0, Llj/a;
 
     invoke-virtual {p3}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v3
 
-    invoke-direct {v0, v3}, Lhj/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v3}, Llj/a;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Lhj/a;
+    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Llj/a;
 
     :cond_3
-    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Lhj/a;
+    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Llj/a;
 
     const/16 v0, 0xcb
 
-    invoke-virtual {p0, v0}, Lhj/a;->a(I)V
+    invoke-virtual {p0, v0}, Llj/a;->a(I)V
 
     goto :goto_0
 
     :cond_4
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Lhj/a;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Llj/a;
 
     if-nez v0, :cond_5
 
-    new-instance v0, Lhj/a;
+    new-instance v0, Llj/a;
 
     invoke-virtual {p3}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v3
 
-    invoke-direct {v0, v3}, Lhj/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v3}, Llj/a;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Lhj/a;
+    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Llj/a;
 
     :cond_5
-    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Lhj/a;
+    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->a:Llj/a;
 
     const/16 v0, 0xca
 
-    invoke-virtual {p0, v0}, Lhj/a;->a(I)V
+    invoke-virtual {p0, v0}, Llj/a;->a(I)V
 
     goto :goto_0
 
@@ -152,14 +152,13 @@
 
     :cond_7
     :goto_0
-    iput-boolean v2, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f0:Z
+    iput-boolean v2, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->e0:Z
 
     iget-object p0, p3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n:Landroid/widget/SeekBar$OnSeekBarChangeListener;
 
     invoke-interface {p0, p1, p2, v1}, Landroid/widget/SeekBar$OnSeekBarChangeListener;->onProgressChanged(Landroid/widget/SeekBar;IZ)V
 
     :cond_8
-    :goto_1
     return-void
 .end method
 

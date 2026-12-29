@@ -57,9 +57,7 @@
 
     iget-object p0, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView$b;->b:Lmiuix/popupwidget/internal/widget/GuidePopupView;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget-object p1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->e:LIi/c;
+    iget-object p1, p0, Lmiuix/popupwidget/internal/widget/GuidePopupView;->e:LMi/c;
 
     invoke-virtual {p1}, Landroid/widget/PopupWindow;->dismiss()V
 

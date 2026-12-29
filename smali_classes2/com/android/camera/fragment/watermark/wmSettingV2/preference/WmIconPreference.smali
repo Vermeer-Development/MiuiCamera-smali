@@ -101,7 +101,7 @@
 
 .field public i:Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;
 
-.field public j:LI2/a;
+.field public j:LK2/a;
 
 .field public k:Z
 
@@ -124,7 +124,7 @@
 
     const/4 v1, 0x0
 
-    const v2, 0x7f04068e
+    const v2, 0x7f040690
 
     invoke-direct {p0, p1, v0, v1, v2}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
@@ -149,7 +149,7 @@
 
 
 # virtual methods
-.method public final h(Landroid/net/Uri;)Lmiuix/visual/check/VisualCheckBox;
+.method public final g(Landroid/net/Uri;)Lmiuix/visual/check/VisualCheckBox;
     .locals 5
 
     invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
@@ -210,7 +210,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f140f03
+    const v4, 0x7f14106b
 
     invoke-virtual {v1, v4, v3}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -236,9 +236,11 @@
 
     check-cast p1, Landroid/widget/ImageView;
 
-    new-instance v1, LL2/c;
+    new-instance v1, LN2/d;
 
-    invoke-direct {v1, p0, v0}, LL2/c;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;Lmiuix/visual/check/VisualCheckBox;)V
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v3, p0, v0}, LN2/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p1, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -260,7 +262,7 @@
 
     move-result-object v1
 
-    const v3, 0x7f140f02
+    const v3, 0x7f14106a
 
     invoke-virtual {p0, v3, v1}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -362,9 +364,9 @@
 
     iput-object v4, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->d:Lmiuix/visual/check/VisualCheckBox;
 
-    sget-object v4, Lx9/H;->a:Lx9/H;
+    sget-object v4, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v4}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v5
 
@@ -372,7 +374,7 @@
 
     if-eqz v5, :cond_2
 
-    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->v()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->y()Ljava/lang/String;
 
     move-result-object v5
 
@@ -502,17 +504,19 @@
     invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
 
     :cond_6
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v4}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
     if-eqz p1, :cond_7
 
-    iget-object p1, p1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object p1
 
     if-eqz p1, :cond_7
 
-    invoke-virtual {p1}, Lx9/M;->a()Ljava/lang/String;
+    invoke-virtual {p1}, Ly9/M;->a()Ljava/lang/String;
 
     move-result-object p1
 
@@ -522,17 +526,19 @@
     move-object p1, v6
 
     :goto_4
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v4}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v3
 
     if-eqz v3, :cond_8
 
-    iget-object v3, v3, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v3
 
     if-eqz v3, :cond_8
 
-    invoke-virtual {v3}, Lx9/M;->e()Ljava/lang/Boolean;
+    invoke-virtual {v3}, Ly9/M;->d()Ljava/lang/Boolean;
 
     move-result-object v3
 
@@ -549,17 +555,19 @@
     goto/16 :goto_9
 
     :cond_9
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v4}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v3
 
     if-eqz v3, :cond_a
 
-    iget-object v3, v3, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v3
 
     if-eqz v3, :cond_a
 
-    invoke-virtual {v3}, Lx9/M;->e()Ljava/lang/Boolean;
+    invoke-virtual {v3}, Ly9/M;->d()Ljava/lang/Boolean;
 
     move-result-object v3
 
@@ -590,7 +598,7 @@
     :cond_b
     const-string/jumbo v3, "userData/current/icon"
 
-    invoke-static {p1, v3, v5}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p1, v3, v5}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p1
 
@@ -619,17 +627,19 @@
 
     :cond_d
     :goto_7
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v4}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
     if-eqz p1, :cond_e
 
-    iget-object p1, p1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object p1
 
     if-eqz p1, :cond_e
 
-    invoke-virtual {p1}, Lx9/M;->e()Ljava/lang/Boolean;
+    invoke-virtual {p1}, Ly9/M;->d()Ljava/lang/Boolean;
 
     move-result-object p1
 
@@ -670,7 +680,7 @@
 
     :cond_10
     :goto_9
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v4}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
@@ -703,7 +713,7 @@
     goto/16 :goto_f
 
     :cond_12
-    new-instance p1, LL2/b;
+    new-instance p1, LN2/c;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -713,11 +723,13 @@
 
     if-eqz p1, :cond_19
 
-    new-instance v1, LL2/f;
+    new-instance v1, LN2/g;
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
 
-    invoke-static {v1, p1}, Llf/k;->P(Ljava/util/Comparator;[Ljava/lang/Object;)Ljava/util/List;
+    invoke-direct {v1, v2}, LN2/g;-><init>(I)V
+
+    invoke-static {v1, p1}, Lof/l;->X(Ljava/util/Comparator;[Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p1
 
@@ -749,7 +761,7 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->h(Landroid/net/Uri;)Lmiuix/visual/check/VisualCheckBox;
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->g(Landroid/net/Uri;)Lmiuix/visual/check/VisualCheckBox;
 
     move-result-object v1
 
@@ -791,7 +803,7 @@
 
     const/4 v4, 0x6
 
-    invoke-static {v2, v3, v5, v4}, LQg/p;->T(Ljava/lang/String;CII)I
+    invoke-static {v2, v3, v5, v4}, LTg/p;->I(Ljava/lang/String;CII)I
 
     move-result v3
 
@@ -801,7 +813,7 @@
 
     move-result-object v2
 
-    const-string/jumbo v3, "substring(...)"
+    const-string v3, "substring(...)"
 
     invoke-static {v2, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -811,19 +823,21 @@
     move-object v2, v6
 
     :goto_d
-    sget-object v3, Lx9/H;->a:Lx9/H;
+    sget-object v3, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v3}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v3}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v3
 
     if-eqz v3, :cond_16
 
-    iget-object v3, v3, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v3
 
     if-eqz v3, :cond_16
 
-    invoke-virtual {v3}, Lx9/M;->a()Ljava/lang/String;
+    invoke-virtual {v3}, Ly9/M;->a()Ljava/lang/String;
 
     move-result-object v3
 
@@ -837,7 +851,7 @@
 
     const-string v8, "  saveCustomIconPath: "
 
-    invoke-static {v4, v2, v8, v3}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v2, v8, v3}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -904,9 +918,9 @@
 
     move-result-object v0
 
-    new-instance v1, LL2/g;
+    new-instance v1, LN2/h;
 
-    invoke-direct {v1, p0, p1}, LL2/g;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;Lmiuix/visual/check/VisualCheckBox;)V
+    invoke-direct {v1, p0, p1}, LN2/h;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;Lmiuix/visual/check/VisualCheckBox;)V
 
     invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
@@ -923,11 +937,11 @@
 
     if-eqz p1, :cond_1d
 
-    new-instance v0, LL2/a;
+    new-instance v0, LN2/b;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LL2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LN2/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -935,11 +949,11 @@
 
     if-eqz p1, :cond_1c
 
-    new-instance v0, LA3/g2;
+    new-instance v0, LJ1/e;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, LA3/g2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LJ1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 

@@ -132,19 +132,19 @@
 
     sput-object v1, Lmiuix/popupwidget/widget/PressEffectDrawable;->y:[I
 
-    invoke-static {}, LZh/a;->k()Z
+    invoke-static {}, Ldi/a;->k()Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    invoke-static {}, LZh/a;->i()Z
+    invoke-static {}, Ldi/a;->i()Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    invoke-static {}, LZh/a;->l()Z
+    invoke-static {}, Ldi/a;->l()Z
 
     move-result v1
 
@@ -240,7 +240,7 @@
 
     sput-object v0, Lmiuix/popupwidget/widget/PressEffectDrawable;->Z:Lmiuix/animation/base/AnimConfig;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const/4 v0, 0x0
@@ -257,7 +257,6 @@
 
     sput-object v0, Lmiuix/popupwidget/widget/PressEffectDrawable;->Z:Lmiuix/animation/base/AnimConfig;
 
-    :goto_1
     return-void
 
     nop
@@ -495,14 +494,13 @@
 
     iput-object v0, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->q:Lmiuix/animation/controller/AnimState;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->h:F
 
     invoke-virtual {p0, v0}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -519,12 +517,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -623,7 +620,7 @@
 
     if-eqz p4, :cond_0
 
-    sget-object p1, LEi/h;->StateTransitionDrawable:[I
+    sget-object p1, LIi/h;->StateTransitionDrawable:[I
 
     const/4 p2, 0x0
 
@@ -634,14 +631,14 @@
     goto :goto_0
 
     :cond_0
-    sget-object p2, LEi/h;->StateTransitionDrawable:[I
+    sget-object p2, LIi/h;->StateTransitionDrawable:[I
 
     invoke-virtual {p1, p3, p2}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     :goto_0
-    sget p2, LEi/h;->StateTransitionDrawable_miuixDrawableTintColor:I
+    sget p2, LIi/h;->StateTransitionDrawable_miuixDrawableTintColor:I
 
     const/high16 p3, -0x1000000
 
@@ -651,7 +648,7 @@
 
     iput p2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->b:I
 
-    sget p2, LEi/h;->StateTransitionDrawable_normalAlpha:I
+    sget p2, LIi/h;->StateTransitionDrawable_normalAlpha:I
 
     const/4 p3, 0x0
 
@@ -661,7 +658,7 @@
 
     iput p2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->h:F
 
-    sget p2, LEi/h;->StateTransitionDrawable_pressedAlpha:I
+    sget p2, LIi/h;->StateTransitionDrawable_pressedAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -669,7 +666,7 @@
 
     iput p2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->i:F
 
-    sget p2, LEi/h;->StateTransitionDrawable_hoveredAlpha:I
+    sget p2, LIi/h;->StateTransitionDrawable_hoveredAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -677,7 +674,7 @@
 
     iput p2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->j:F
 
-    sget p2, LEi/h;->StateTransitionDrawable_activatedAlpha:I
+    sget p2, LIi/h;->StateTransitionDrawable_activatedAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -685,7 +682,7 @@
 
     iput p2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->k:F
 
-    sget p2, LEi/h;->StateTransitionDrawable_hoveredActivatedAlpha:I
+    sget p2, LIi/h;->StateTransitionDrawable_hoveredActivatedAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -818,7 +815,7 @@
 
     const/4 v2, 0x0
 
-    if-nez v0, :cond_1e
+    if-nez v0, :cond_1c
 
     sget-object v0, Lmiuix/popupwidget/widget/PressEffectDrawable;->t:[I
 
@@ -826,7 +823,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_1e
+    if-nez v0, :cond_1c
 
     sget-object v0, Lmiuix/popupwidget/widget/PressEffectDrawable;->u:[I
 
@@ -836,7 +833,7 @@
 
     if-eqz v0, :cond_0
 
-    goto/16 :goto_4
+    goto/16 :goto_0
 
     :cond_0
     sget-object v0, Lmiuix/popupwidget/widget/PressEffectDrawable;->w:[I
@@ -879,14 +876,14 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return v1
 
     :cond_1
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->l:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_0
+    return v1
 
     :cond_2
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
@@ -897,9 +894,7 @@
 
     if-eqz v0, :cond_3
 
-    move v1, v2
-
-    goto :goto_0
+    goto/16 :goto_1
 
     :cond_3
     if-eqz p1, :cond_5
@@ -922,14 +917,14 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return v1
 
     :cond_4
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->l:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_0
+    return v1
 
     :cond_5
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
@@ -954,14 +949,14 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return v1
 
     :cond_6
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->l:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_0
+    return v1
 
     :cond_7
     iput-boolean v1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
@@ -984,14 +979,13 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return v1
 
     :cond_8
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->l:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    :goto_0
     return v1
 
     :cond_9
@@ -1003,7 +997,7 @@
 
     sget-object v6, Lmiuix/popupwidget/widget/PressEffectDrawable;->H:Lmiuix/animation/base/AnimConfig;
 
-    if-eqz v0, :cond_10
+    if-eqz v0, :cond_f
 
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->e:Z
 
@@ -1031,23 +1025,23 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_1
+    return v1
 
     :cond_a
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->j:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_1
+    return v1
 
     :cond_b
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
 
-    if-eqz p1, :cond_e
+    if-eqz p1, :cond_d
 
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
 
-    if-eqz p1, :cond_d
+    if-eqz p1, :cond_1d
 
     invoke-virtual {p0}, Lmiuix/popupwidget/widget/PressEffectDrawable;->b()Z
 
@@ -1065,21 +1059,16 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_1
+    return v1
 
     :cond_c
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->j:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_1
+    return v1
 
     :cond_d
-    move v1, v2
-
-    goto :goto_1
-
-    :cond_e
     iput-boolean v1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
 
     iput-boolean v2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
@@ -1088,7 +1077,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_f
+    if-eqz p1, :cond_e
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1100,28 +1089,27 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_1
+    return v1
 
-    :cond_f
+    :cond_e
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->j:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    :goto_1
     return v1
 
-    :cond_10
+    :cond_f
     sget-object v0, Lmiuix/popupwidget/widget/PressEffectDrawable;->y:[I
 
     invoke-static {v0, p1}, Landroid/util/StateSet;->stateSetMatches([I[I)Z
 
     move-result p1
 
-    if-eqz p1, :cond_17
+    if-eqz p1, :cond_16
 
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->e:Z
 
-    if-eqz p1, :cond_12
+    if-eqz p1, :cond_11
 
     iput-boolean v2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->e:Z
 
@@ -1133,7 +1121,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_11
+    if-eqz p1, :cond_10
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1145,19 +1133,19 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_2
+    return v1
 
-    :cond_11
+    :cond_10
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->k:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_2
+    return v1
 
-    :cond_12
+    :cond_11
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
 
-    if-eqz p1, :cond_14
+    if-eqz p1, :cond_13
 
     iput-boolean v2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
 
@@ -1167,7 +1155,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_13
+    if-eqz p1, :cond_12
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1179,32 +1167,30 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_2
+    return v1
 
-    :cond_13
+    :cond_12
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->k:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_2
+    return v1
 
-    :cond_14
+    :cond_13
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
 
-    if-eqz p1, :cond_15
+    if-eqz p1, :cond_14
 
-    move v1, v2
+    goto/16 :goto_1
 
-    goto :goto_2
-
-    :cond_15
+    :cond_14
     iput-boolean v1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
 
     invoke-virtual {p0}, Lmiuix/popupwidget/widget/PressEffectDrawable;->b()Z
 
     move-result p1
 
-    if-eqz p1, :cond_16
+    if-eqz p1, :cond_15
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1216,20 +1202,19 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_2
+    return v1
 
-    :cond_16
+    :cond_15
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->k:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    :goto_2
     return v1
 
-    :cond_17
+    :cond_16
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->e:Z
 
-    if-eqz p1, :cond_19
+    if-eqz p1, :cond_18
 
     iput-boolean v2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->e:Z
 
@@ -1241,7 +1226,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_18
+    if-eqz p1, :cond_17
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1253,19 +1238,19 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_3
+    return v1
 
-    :cond_18
+    :cond_17
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->h:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_3
+    return v1
 
-    :cond_19
+    :cond_18
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
 
-    if-eqz p1, :cond_1b
+    if-eqz p1, :cond_1a
 
     iput-boolean v2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
 
@@ -1275,7 +1260,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_1a
+    if-eqz p1, :cond_19
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1287,16 +1272,16 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_3
+    return v1
 
-    :cond_1a
+    :cond_19
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->h:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_3
+    return v1
 
-    :cond_1b
+    :cond_1a
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
 
     if-eqz p1, :cond_1d
@@ -1307,7 +1292,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_1c
+    if-eqz p1, :cond_1b
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1321,37 +1306,31 @@
 
     invoke-virtual {p1, p0, v0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_3
+    return v1
 
-    :cond_1c
+    :cond_1b
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->h:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    goto :goto_3
-
-    :cond_1d
-    move v1, v2
-
-    :goto_3
     return v1
 
-    :cond_1e
-    :goto_4
+    :cond_1c
+    :goto_0
     iget-boolean p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->e:Z
 
-    if-eqz p1, :cond_1f
+    if-eqz p1, :cond_1e
 
-    move v1, v2
+    :cond_1d
+    :goto_1
+    return v2
 
-    goto :goto_6
-
-    :cond_1f
+    :cond_1e
     invoke-virtual {p0}, Lmiuix/popupwidget/widget/PressEffectDrawable;->b()Z
 
     move-result p1
 
-    if-eqz p1, :cond_20
+    if-eqz p1, :cond_1f
 
     iget-object p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->r:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
@@ -1365,21 +1344,20 @@
 
     invoke-virtual {p1, v0, v3}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_5
+    goto :goto_2
 
-    :cond_20
+    :cond_1f
     iget p1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->i:F
 
     invoke-virtual {p0, p1}, Lmiuix/popupwidget/widget/PressEffectDrawable;->setAlphaF(F)V
 
-    :goto_5
+    :goto_2
     iput-boolean v1, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->e:Z
 
     iput-boolean v2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->f:Z
 
     iput-boolean v2, p0, Lmiuix/popupwidget/widget/PressEffectDrawable;->g:Z
 
-    :goto_6
     return v1
 .end method
 

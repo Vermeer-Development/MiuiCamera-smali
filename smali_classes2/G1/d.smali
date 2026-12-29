@@ -1,88 +1,37 @@
-.class public final synthetic LG1/d;
+.class public final LG1/d;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/content/DialogInterface$OnDismissListener;
-
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:[B
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:LTe/c;
+
+.field public final e:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public constructor <init>([BIILTe/c;Z)V
     .locals 0
-
-    iput p2, p0, LG1/d;->a:I
-
-    iput-object p1, p0, LG1/d;->b:Ljava/lang/Object;
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    return-void
-.end method
+    iput-object p1, p0, LG1/d;->a:[B
 
+    iput p2, p0, LG1/d;->b:I
 
-# virtual methods
-.method public final onDismiss(Landroid/content/DialogInterface;)V
-    .locals 0
+    iput p3, p0, LG1/d;->c:I
 
-    iget p1, p0, LG1/d;->a:I
+    iput-object p4, p0, LG1/d;->d:LTe/c;
 
-    packed-switch p1, :pswitch_data_0
-
-    const/4 p1, 0x0
-
-    iget-object p0, p0, LG1/d;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;
-
-    iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;->C:Lmiuix/appcompat/app/AlertDialog;
+    iput-boolean p5, p0, LG1/d;->e:Z
 
     return-void
-
-    :pswitch_0
-    const/4 p1, 0x0
-
-    iget-object p0, p0, LG1/d;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;
-
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->j:Lmiuix/appcompat/app/AlertDialog;
-
-    return-void
-
-    :pswitch_1
-    const/4 p1, 0x0
-
-    iget-object p0, p0, LG1/d;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->l0:Z
-
-    return-void
-
-    :pswitch_2
-    const/4 p1, 0x0
-
-    iget-object p0, p0, LG1/d;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;
-
-    iput-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->k:Lmiuix/appcompat/app/AlertDialog;
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

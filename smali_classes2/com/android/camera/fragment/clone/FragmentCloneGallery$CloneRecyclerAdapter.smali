@@ -107,14 +107,13 @@
 
     if-ne p1, p0, :cond_1
 
-    invoke-static {p3}, LO/a;->d(Landroid/view/View;)V
+    invoke-static {p3}, LQ/a;->d(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-static {p3}, LO/b;->e(Landroid/view/View;)V
+    invoke-static {p3}, LQ/b;->e(Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -219,7 +218,7 @@
     .line 5
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/clone/FragmentCloneGallery$CloneRecyclerAdapter;->onBindViewHolder(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -265,7 +264,7 @@
 
     move-result-object v4
 
-    const v5, 0x7f140102
+    const v5, 0x7f140105
 
     invoke-virtual {v4, v5}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -446,11 +445,11 @@
     move-result-object v7
 
     :goto_0
-    const p1, 0x7f140453
+    const p1, 0x7f14049a
 
-    const v1, 0x7f140458
+    const v1, 0x7f14049f
 
-    const v5, 0x7f14043b
+    const v5, 0x7f140482
 
     .line 32
     filled-new-array {p1, v1, v5}, [I
@@ -460,9 +459,9 @@
     if-eqz v7, :cond_7
 
     .line 33
-    sget-object v1, LA/t2;->f:LA/t2;
+    sget-object v1, LC/a2;->f:LC/a2;
 
-    iget-boolean v1, v1, LA/t2;->d:Z
+    iget-boolean v1, v1, LC/a2;->d:Z
 
     if-eqz v1, :cond_7
 
@@ -508,11 +507,11 @@
     if-eqz p3, :cond_7
 
     .line 37
-    new-instance p1, LAb/y;
+    new-instance p1, LCb/p;
 
-    const/4 p2, 0x2
+    const/4 p2, 0x5
 
-    invoke-direct {p1, p2, p0, v7}, LAb/y;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, p2, p0, v7}, LCb/p;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const-wide/16 v5, 0x64
 
@@ -616,7 +615,7 @@
 
     check-cast v2, Landroid/widget/TextView;
 
-    const v4, 0x7f14043b
+    const v4, 0x7f140482
 
     .line 44
     invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(I)V
@@ -641,7 +640,7 @@
 
     check-cast v2, Landroid/widget/TextView;
 
-    const v3, 0x7f140458
+    const v3, 0x7f14049f
 
     .line 48
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(I)V
@@ -660,7 +659,7 @@
     if-eqz v0, :cond_3
 
     .line 50
-    invoke-static {v0}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->i(Landroid/view/View;)V
 
     .line 51
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -768,7 +767,7 @@
     :cond_0
     const p2, 0x7f0e00bd
 
-    invoke-static {p1, p2, p1, v2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -779,7 +778,7 @@
     :cond_1
     const p2, 0x7f0e00bc
 
-    invoke-static {p1, p2, p1, v2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -800,7 +799,7 @@
 
     invoke-direct {p0, v3}, Lcom/android/camera/fragment/CommonRecyclerViewHolder;-><init>(Landroid/view/View;)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -823,6 +822,5 @@
 
     invoke-direct {p0, p1}, Lcom/android/camera/fragment/CommonRecyclerViewHolder;-><init>(Landroid/view/View;)V
 
-    :goto_1
     return-object p0
 .end method

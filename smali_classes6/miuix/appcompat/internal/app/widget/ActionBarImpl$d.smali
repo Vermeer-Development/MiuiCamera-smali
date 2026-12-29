@@ -49,13 +49,19 @@
 
     iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarImpl$d;->b:Lmiuix/appcompat/internal/app/widget/ActionBarImpl;
 
-    if-ne p1, p4, :cond_0
+    if-ne p1, p4, :cond_1
 
     iget-boolean p1, p2, Lmiuix/appcompat/internal/app/widget/ActionBarImpl;->z:Z
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     const/4 p1, 0x0
 
     iput-boolean p1, p2, Lmiuix/appcompat/internal/app/widget/ActionBarImpl;->z:Z
@@ -64,14 +70,13 @@
 
     iget-object p1, p2, Lmiuix/appcompat/internal/app/widget/ActionBarImpl;->g:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    new-instance p2, LA2/b;
+    new-instance p2, Ljd/b;
 
-    const/16 p3, 0x18
+    const/4 p3, 0x2
 
-    invoke-direct {p2, p0, p3}, LA2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, p3}, Ljd/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    :cond_1
     return-void
 .end method

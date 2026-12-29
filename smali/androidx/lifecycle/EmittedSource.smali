@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LSg/X;
+.implements LVg/V;
 
 
 # annotations
@@ -13,18 +13,18 @@
     }
     d2 = {
         "Landroidx/lifecycle/EmittedSource;",
-        "LSg/X;",
+        "LVg/V;",
         "Landroidx/lifecycle/LiveData;",
         "source",
         "Landroidx/lifecycle/MediatorLiveData;",
         "mediator",
         "<init>",
         "(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/MediatorLiveData;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "removeSource",
         "()V",
         "disposeNow",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "dispose",
         "Landroidx/lifecycle/LiveData;",
         "Landroidx/lifecycle/MediatorLiveData;",
@@ -131,15 +131,15 @@
 .method public dispose()V
     .locals 3
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
-    invoke-static {v0}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {v0}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v0
 
@@ -147,33 +147,33 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/lifecycle/EmittedSource$dispose$1;-><init>(Landroidx/lifecycle/EmittedSource;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Landroidx/lifecycle/EmittedSource$dispose$1;-><init>(Landroidx/lifecycle/EmittedSource;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {v0, v2, v2, v1, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v2, v2, v1, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method
 
-.method public final disposeNow(Lof/e;)Ljava/lang/Object;
+.method public final disposeNow(Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
@@ -181,20 +181,20 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/lifecycle/EmittedSource$disposeNow$2;-><init>(Landroidx/lifecycle/EmittedSource;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Landroidx/lifecycle/EmittedSource$disposeNow$2;-><init>(Landroidx/lifecycle/EmittedSource;Lrf/e;)V
 
-    invoke-static {v1, v0, p1}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v1, v0, p1}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

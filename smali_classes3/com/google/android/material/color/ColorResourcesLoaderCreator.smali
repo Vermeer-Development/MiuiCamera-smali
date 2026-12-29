@@ -78,11 +78,11 @@
 
     if-nez p1, :cond_0
 
-    return-object v2
+    goto :goto_0
 
     :cond_0
     :try_start_1
-    invoke-static {}, Landroidx/core/view/A;->e()Ljava/io/FileDescriptor;
+    invoke-static {}, Landroidx/core/view/w;->d()Ljava/io/FileDescriptor;
 
     move-result-object p1
     :try_end_1
@@ -104,7 +104,7 @@
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
 
-    goto :goto_0
+    return-object v2
 
     :catch_0
     move-exception p0

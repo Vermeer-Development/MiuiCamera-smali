@@ -27,10 +27,10 @@
     return-void
 .end method
 
-.method public static synthetic a(Ljava/lang/Runnable;J)V
+.method public static synthetic a(JLjava/lang/Runnable;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Landroidx/profileinstaller/ProfileInstallerInitializer$Choreographer16Impl;->lambda$postFrameCallback$0(Ljava/lang/Runnable;J)V
+    invoke-static {p2, p0, p1}, Landroidx/profileinstaller/ProfileInstallerInitializer$Choreographer16Impl;->lambda$postFrameCallback$0(Ljava/lang/Runnable;J)V
 
     return-void
 .end method

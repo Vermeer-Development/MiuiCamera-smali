@@ -43,28 +43,13 @@
     .end annotation
 .end field
 
-.field final next:Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "TE;"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-.end field
-
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$InternalEntry;)V
+.method public constructor <init>(Ljava/lang/Object;I)V
     .locals 0
-    .param p3    # Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "(TK;ITE;)V"
+            "(TK;I)V"
         }
     .end annotation
 
@@ -74,14 +59,12 @@
 
     iput p2, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;->hash:I
 
-    iput-object p3, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;->next:Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-
     return-void
 .end method
 
 
 # virtual methods
-.method public getHash()I
+.method public final getHash()I
     .locals 0
 
     iget p0, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;->hash:I
@@ -89,7 +72,7 @@
     return p0
 .end method
 
-.method public getKey()Ljava/lang/Object;
+.method public final getKey()Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -110,7 +93,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractStrongKeyEntry;->next:Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
+    const/4 p0, 0x0
 
     return-object p0
 .end method

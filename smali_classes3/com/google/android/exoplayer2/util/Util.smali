@@ -89,7 +89,7 @@
 
     invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v4, v1, v0}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v4, v1, v0}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -207,11 +207,11 @@
 
     const-string v34, "fa"
 
-    const-string/jumbo v35, "rum"
+    const-string v35, "rum"
 
-    const-string/jumbo v36, "ro"
+    const-string v36, "ro"
 
-    const-string/jumbo v37, "scc"
+    const-string v37, "scc"
 
     const-string v38, "hbs-srp"
 
@@ -375,6 +375,8 @@
 
     return-void
 
+    nop
+
     :array_0
     .array-data 4
         0x0
@@ -469,7 +471,7 @@
         0x5a5e5b08
         0x571d7dd1
         0x53dc6066
-        0x4d9b3063    # 3.25454944E8f
+        0x4d9b3063    # 3.2545494E8f
         0x495a2dd4    # 893661.25f
         0x44190b0d
         0x40d816ba
@@ -954,19 +956,18 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -1045,7 +1046,9 @@
 
     invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_3
     return p1
@@ -1102,7 +1105,9 @@
 
     invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_3
     return p1
@@ -1161,7 +1166,9 @@
 
     invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_3
     return p1
@@ -1228,9 +1235,7 @@
 
     if-nez p0, :cond_2
 
-    move v1, p3
-
-    goto :goto_1
+    return p3
 
     :cond_2
     if-eqz p4, :cond_3
@@ -1239,13 +1244,10 @@
 
     if-ne v0, p0, :cond_3
 
-    goto :goto_1
+    return v1
 
     :cond_3
-    move v1, v0
-
-    :goto_1
-    return v1
+    return v0
 .end method
 
 .method public static binarySearchFloor(Ljava/util/List;Ljava/lang/Comparable;ZZ)I
@@ -1448,12 +1450,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
     return-object p0
 .end method
 
@@ -1464,12 +1460,6 @@
             "<T:",
             "Ljava/lang/Object;",
             ">([TT;)[TT;"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
         }
     .end annotation
 
@@ -1623,19 +1613,18 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     if-nez p0, :cond_1
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -2101,7 +2090,7 @@
 
     if-nez v0, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     sget-object v1, Lcom/google/android/exoplayer2/util/Util;->ISM_PATH_PATTERN:Ljava/util/regex/Pattern;
@@ -2131,6 +2120,7 @@
     move-result-object p0
 
     :cond_1
+    :goto_0
     return-object p0
 .end method
 
@@ -2190,14 +2180,13 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/media/AudioManager;->generateAudioSessionId()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -2344,10 +2333,14 @@
 
     if-lt p0, v0, :cond_3
 
-    const v1, 0xb58fc
+    const p0, 0xb58fc
+
+    return p0
 
     :cond_3
     return v1
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -2631,15 +2624,14 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
     invoke-static {p1}, Ljava/lang/Integer;->reverseBytes(I)I
 
-    move-result p1
+    move-result p0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public static getBytesFromHexString(Ljava/lang/String;)[B
@@ -2803,7 +2795,9 @@
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_4
     return-object v1
@@ -3185,14 +3179,13 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     move-result-object v0
 
-    :goto_0
     return-object v0
 .end method
 
@@ -3203,7 +3196,7 @@
 
     const-string v1, ";base64,"
 
-    invoke-static {v0, p0, v1}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p0, v1}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -3245,14 +3238,13 @@
 
     move-result-object v0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
 
     move-result-object v0
 
-    :goto_0
     return-object v0
 .end method
 
@@ -3562,7 +3554,9 @@
 
     if-eqz p0, :cond_3
 
-    neg-int v0, v0
+    neg-int p0, v0
+
+    return p0
 
     :catch_0
     :cond_3
@@ -3679,14 +3673,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/Locale;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -3741,17 +3734,16 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     move-result-wide v0
 
-    add-long/2addr p0, v0
+    add-long/2addr v0, p0
 
-    :goto_0
-    return-wide p0
+    return-wide v0
 .end method
 
 .method public static getPcmEncoding(I)I
@@ -4050,7 +4042,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
@@ -4075,7 +4067,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -4130,7 +4121,7 @@
 
     move-result-object v0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     const/4 v1, 0x1
@@ -4147,10 +4138,7 @@
 
     aput-object v0, v1, v2
 
-    move-object v0, v1
-
-    :goto_0
-    return-object v0
+    return-object v1
 .end method
 
 .method private static getSystemLocalesV24(Landroid/content/res/Configuration;)[Ljava/lang/String;
@@ -4251,16 +4239,15 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, p0, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "?"
 
-    :goto_0
     return-object p0
 
     :pswitch_0
@@ -4372,7 +4359,7 @@
 
     const-string p1, ") ExoPlayerLib/2.18.0"
 
-    invoke-static {v0, p0, p1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4421,11 +4408,6 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :catchall_0
     move-exception p0
 
@@ -4447,7 +4429,9 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/IllegalStateException;
 
     invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/Throwable;)V
@@ -4466,7 +4450,7 @@
     if-eqz v0, :cond_0
 
     .line 5
-    const-string/jumbo v1, "rtsp"
+    const-string v1, "rtsp"
 
     invoke-static {v1, v0}, Lcom/google/common/base/Ascii;->equalsIgnoreCase(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -4604,7 +4588,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     .line 3
     :cond_0
@@ -4612,7 +4596,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -5074,12 +5057,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -5103,13 +5085,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -5145,13 +5126,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -5171,13 +5151,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -5207,13 +5186,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -5257,12 +5235,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -5293,12 +5270,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -5753,9 +5729,9 @@
 .method public static newSingleThreadExecutor(Ljava/lang/String;)Ljava/util/concurrent/ExecutorService;
     .locals 1
 
-    new-instance v0, Lcom/google/android/exoplayer2/util/c;
+    new-instance v0, Lcom/google/android/exoplayer2/util/b;
 
-    invoke-direct {v0, p0}, Lcom/google/android/exoplayer2/util/c;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p0}, Lcom/google/android/exoplayer2/util/b;-><init>(Ljava/lang/String;)V
 
     invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
 
@@ -5838,7 +5814,7 @@
 
     if-eqz v1, :cond_4
 
-    invoke-static {v1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -5865,7 +5841,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_5
+    if-nez v1, :cond_6
 
     const-string v1, "i"
 
@@ -5873,7 +5849,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_5
+    if-nez v1, :cond_6
 
     const-string/jumbo v1, "zh"
 
@@ -5881,14 +5857,19 @@
 
     move-result v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
+
+    goto :goto_1
 
     :cond_5
+    return-object p0
+
+    :cond_6
+    :goto_1
     invoke-static {p0}, Lcom/google/android/exoplayer2/util/Util;->maybeReplaceLegacyLanguageTags(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :cond_6
     return-object p0
 .end method
 
@@ -6150,87 +6131,85 @@
 
     :cond_2
     :goto_0
-    new-instance p0, Ljava/util/GregorianCalendar;
+    new-instance v3, Ljava/util/GregorianCalendar;
 
-    const-string v1, "GMT"
+    const-string p0, "GMT"
 
-    invoke-static {v1}, Ljava/util/TimeZone;->getTimeZone(Ljava/lang/String;)Ljava/util/TimeZone;
+    invoke-static {p0}, Ljava/util/TimeZone;->getTimeZone(Ljava/lang/String;)Ljava/util/TimeZone;
+
+    move-result-object p0
+
+    invoke-direct {v3, p0}, Ljava/util/GregorianCalendar;-><init>(Ljava/util/TimeZone;)V
+
+    invoke-virtual {v3}, Ljava/util/Calendar;->clear()V
+
+    const/4 p0, 0x1
+
+    invoke-virtual {v0, p0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-direct {p0, v1}, Ljava/util/GregorianCalendar;-><init>(Ljava/util/TimeZone;)V
-
-    invoke-virtual {p0}, Ljava/util/Calendar;->clear()V
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v4
 
-    const/4 v3, 0x2
-
-    invoke-virtual {v0, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result v3
-
-    add-int/lit8 v5, v3, -0x1
-
-    const/4 v1, 0x3
+    const/4 v1, 0x2
 
     invoke-virtual {v0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    add-int/lit8 v5, v1, -0x1
+
+    const/4 p0, 0x3
+
+    invoke-virtual {v0, p0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v6
 
-    const/4 v3, 0x4
+    const/4 v1, 0x4
 
-    invoke-virtual {v0, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v7
 
-    const/4 v3, 0x5
+    const/4 v1, 0x5
 
-    invoke-virtual {v0, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v8
 
-    const/4 v3, 0x6
+    const/4 v1, 0x6
 
-    invoke-virtual {v0, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v9
 
-    move-object v3, p0
-
     invoke-virtual/range {v3 .. v9}, Ljava/util/Calendar;->set(IIIIII)V
 
-    const/16 v3, 0x8
+    const/16 v1, 0x8
 
-    invoke-virtual {v0, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -6248,7 +6227,7 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -6260,20 +6239,20 @@
 
     invoke-direct {v4, v0}, Ljava/math/BigDecimal;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v4, v1}, Ljava/math/BigDecimal;->movePointRight(I)Ljava/math/BigDecimal;
+    invoke-virtual {v4, p0}, Ljava/math/BigDecimal;->movePointRight(I)Ljava/math/BigDecimal;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v0}, Ljava/math/BigDecimal;->intValue()I
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->intValue()I
 
-    move-result v0
+    move-result p0
 
-    const/16 v1, 0xe
+    const/16 v0, 0xe
 
-    invoke-virtual {p0, v1, v0}, Ljava/util/Calendar;->set(II)V
+    invoke-virtual {v3, v0, p0}, Ljava/util/Calendar;->set(II)V
 
     :cond_3
-    invoke-virtual {p0}, Ljava/util/Calendar;->getTimeInMillis()J
+    invoke-virtual {v3}, Ljava/util/Calendar;->getTimeInMillis()J
 
     move-result-wide v0
 
@@ -6556,12 +6535,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -7164,12 +7142,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -7307,7 +7284,7 @@
 
     if-gt v0, p1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 v0, 0x0
@@ -7316,7 +7293,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

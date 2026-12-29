@@ -123,13 +123,12 @@
 
     const/4 p0, 0x6
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x3
 
     :cond_1
-    :goto_0
     return p0
 .end method
 
@@ -177,13 +176,12 @@
 
     int-to-long p0, p0
 
-    goto :goto_1
+    return-wide p0
 
     :cond_1
     :goto_0
     const-wide p0, -0x7fffffffffffffffL    # -4.9E-324
 
-    :goto_1
     return-wide p0
 .end method
 
@@ -205,31 +203,36 @@
 
     const/16 p1, 0x193
 
-    if-eq p0, p1, :cond_1
+    if-eq p0, p1, :cond_2
 
     const/16 p1, 0x194
 
-    if-eq p0, p1, :cond_1
+    if-eq p0, p1, :cond_2
 
     const/16 p1, 0x19a
 
-    if-eq p0, p1, :cond_1
+    if-eq p0, p1, :cond_2
 
     const/16 p1, 0x1a0
 
-    if-eq p0, p1, :cond_1
+    if-eq p0, p1, :cond_2
 
     const/16 p1, 0x1f4
 
-    if-eq p0, p1, :cond_1
+    if-eq p0, p1, :cond_2
 
     const/16 p1, 0x1f7
 
-    if-ne p0, p1, :cond_2
+    if-ne p0, p1, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    const/4 v0, 0x1
+    return v0
 
     :cond_2
-    return v0
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 .end method

@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract o(Landroid/support/v4/media/session/MediaControllerCompat$MediaControllerImplApi21$a;)V
+.method public abstract m(Landroid/support/v4/media/session/MediaControllerCompat$MediaControllerImplApi21$a;)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;

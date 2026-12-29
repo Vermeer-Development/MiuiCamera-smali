@@ -325,7 +325,7 @@
 
     move-result-object p7
 
-    sget v0, LMi/h;->cardGroupRadius:I
+    sget v0, LQi/g;->cardGroupRadius:I
 
     new-instance v1, Landroid/util/TypedValue;
 
@@ -415,11 +415,11 @@
 
     iget p3, p0, Lmiuix/recyclerview/card/CardTouchHelperCallback;->i:I
 
-    int-to-float v6, p3
+    int-to-float v5, p3
+
+    move v6, v5
 
     move-object v0, p1
-
-    move v5, v6
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
@@ -455,9 +455,9 @@
 
     move-result-object p1
 
-    sget p3, LMi/h;->cardGroupItemDragShadowBackground:I
+    sget p3, LQi/g;->cardGroupItemDragShadowBackground:I
 
-    invoke-static {p1, p3}, LMi/g;->a(Landroid/content/Context;I)I
+    invoke-static {p1, p3}, LQi/f;->a(Landroid/content/Context;I)I
 
     move-result p1
 
@@ -472,7 +472,7 @@
 
     move-result-object p1
 
-    sget p3, LMi/i;->miuix_color_transparent:I
+    sget p3, LQi/h;->miuix_color_transparent:I
 
     invoke-virtual {p1, p3}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -491,7 +491,7 @@
 
     move-result-object p3
 
-    sget p5, LMi/i;->miuix_color_transparent:I
+    sget p5, LQi/h;->miuix_color_transparent:I
 
     invoke-virtual {p3, p5}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -504,9 +504,9 @@
 
     move-result-object p3
 
-    sget p5, LMi/h;->cardGroupItemDragShadowBackground:I
+    sget p5, LQi/g;->cardGroupItemDragShadowBackground:I
 
-    invoke-static {p3, p5}, LMi/g;->a(Landroid/content/Context;I)I
+    invoke-static {p3, p5}, LQi/f;->a(Landroid/content/Context;I)I
 
     move-result p3
 
@@ -539,17 +539,17 @@
 
     iget-object p1, p0, Lmiuix/recyclerview/card/CardTouchHelperCallback;->n:Landroid/animation/ValueAnimator;
 
-    new-instance p3, LMi/e;
+    new-instance p3, LQi/d;
 
-    invoke-direct {p3, p0, p4, p2}, LMi/e;-><init>(Lmiuix/recyclerview/card/CardTouchHelperCallback;Landroid/view/View;Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {p3, p0, p4, p2}, LQi/d;-><init>(Lmiuix/recyclerview/card/CardTouchHelperCallback;Landroid/view/View;Landroidx/recyclerview/widget/RecyclerView;)V
 
     invoke-virtual {p1, p3}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     iget-object p1, p0, Lmiuix/recyclerview/card/CardTouchHelperCallback;->n:Landroid/animation/ValueAnimator;
 
-    new-instance p3, LMi/f;
+    new-instance p3, LQi/e;
 
-    invoke-direct {p3, p0, p2}, LMi/f;-><init>(Lmiuix/recyclerview/card/CardTouchHelperCallback;Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-direct {p3, p0, p2}, LQi/e;-><init>(Lmiuix/recyclerview/card/CardTouchHelperCallback;Landroidx/recyclerview/widget/RecyclerView;)V
 
     invoke-virtual {p1, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -714,7 +714,7 @@
 
     move-result-object p1
 
-    sget v2, LMi/h;->cardGroupItemDragBackground:I
+    sget v2, LQi/g;->cardGroupItemDragBackground:I
 
     filled-new-array {v2}, [I
 
@@ -751,7 +751,7 @@
 
     move-result-object v2
 
-    sget v3, LMi/h;->cardGroupRadius:I
+    sget v3, LQi/g;->cardGroupRadius:I
 
     new-instance v4, Landroid/util/TypedValue;
 
@@ -804,19 +804,19 @@
 
     int-to-float p0, p0
 
-    new-instance p1, LNi/b$a;
+    new-instance p1, LRi/b$a;
 
     invoke-direct {p1}, Landroid/view/ViewOutlineProvider;-><init>()V
 
-    iput v0, p1, LNi/b$a;->b:I
+    iput v0, p1, LRi/b$a;->b:I
 
-    iput p0, p1, LNi/b$a;->a:F
+    iput p0, p1, LRi/b$a;->a:F
 
     invoke-virtual {p2, p1}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setClipToOutline(Z)V
 
-    goto :goto_4
+    return-void
 
     :cond_8
     iget-object p1, p0, Lmiuix/recyclerview/card/CardTouchHelperCallback;->h:Lcom/miui/support/drawable/CardDrawable;
@@ -856,9 +856,9 @@
 
     move-result-object p1
 
-    sget v1, LMi/h;->cardGroupItemDragBackground:I
+    sget v1, LQi/g;->cardGroupItemDragBackground:I
 
-    invoke-static {p1, v1}, LMi/g;->a(Landroid/content/Context;I)I
+    invoke-static {p1, v1}, LQi/f;->a(Landroid/content/Context;I)I
 
     move-result p1
 
@@ -889,8 +889,6 @@
     iget-object p0, p0, Lmiuix/recyclerview/card/CardTouchHelperCallback;->h:Lcom/miui/support/drawable/CardDrawable;
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    nop
 
     :cond_b
     :goto_4

@@ -5,15 +5,13 @@
 
 # direct methods
 .method public static b(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Z
-    .locals 3
+    .locals 2
 
     instance-of v0, p0, Landroidx/recyclerview/widget/GridLayoutManager;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
-    const/4 v2, 0x1
-
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     check-cast p0, Landroidx/recyclerview/widget/GridLayoutManager;
 
@@ -21,17 +19,14 @@
 
     move-result p0
 
-    if-ne p0, v2, :cond_0
+    if-ne p0, v1, :cond_2
 
-    move v1, v2
+    goto :goto_0
 
     :cond_0
-    return v1
-
-    :cond_1
     instance-of v0, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_1
 
     check-cast p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;
 
@@ -39,22 +34,22 @@
 
     move-result p0
 
-    if-ne p0, v2, :cond_2
+    if-ne p0, v1, :cond_2
 
-    move v1, v2
-
-    :cond_2
+    :goto_0
     return v1
 
-    :cond_3
+    :cond_1
     instance-of p0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_2
 
-    return v2
-
-    :cond_4
     return v1
+
+    :cond_2
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public static c(Lmiuix/recyclerview/card/CardGroupAdapter;I)Landroid/graphics/Rect;
@@ -80,7 +75,7 @@
 
     iput v1, v0, Landroid/graphics/Rect;->top:I
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     const/4 p1, 0x4
@@ -89,7 +84,7 @@
 
     iput v1, v0, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     const/4 p1, 0x1
@@ -100,7 +95,7 @@
 
     iput v1, v0, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_0
+    return-object v0
 
     :cond_2
     if-nez p0, :cond_3
@@ -110,7 +105,6 @@
     iput v1, v0, Landroid/graphics/Rect;->bottom:I
 
     :cond_3
-    :goto_0
     return-object v0
 .end method
 
@@ -168,7 +162,7 @@
 
     if-nez p4, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p3}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Landroidx/recyclerview/widget/RecyclerView$Adapter;
@@ -235,5 +229,6 @@
     iput p0, p1, Landroid/graphics/Rect;->bottom:I
 
     :cond_3
+    :goto_1
     return-void
 .end method

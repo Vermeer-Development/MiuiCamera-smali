@@ -67,13 +67,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -157,7 +156,7 @@
     .line 3
     invoke-virtual/range {v1 .. v6}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public final setHeaderIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/SubMenu;
@@ -178,7 +177,7 @@
     .line 4
     invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final setHeaderTitle(I)Landroid/view/SubMenu;
@@ -209,7 +208,7 @@
     .line 3
     invoke-virtual/range {v1 .. v6}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public final setHeaderTitle(Ljava/lang/CharSequence;)Landroid/view/SubMenu;
@@ -230,7 +229,7 @@
     .line 4
     invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final setHeaderView(Landroid/view/View;)Landroid/view/SubMenu;
@@ -250,7 +249,7 @@
 
     invoke-virtual/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/d;->u(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final setIcon(I)Landroid/view/SubMenu;

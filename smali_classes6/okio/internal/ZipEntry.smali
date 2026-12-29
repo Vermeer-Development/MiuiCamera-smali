@@ -235,10 +235,7 @@
 
     if-eqz v0, :cond_7
 
-    goto :goto_7
-
-    :cond_7
-    move-wide/from16 v4, p12
+    move-wide/from16 p14, v4
 
     :goto_7
     move-object p2, p0
@@ -249,19 +246,25 @@
 
     move-object/from16 p5, v2
 
+    move/from16 p12, v3
+
     move-wide/from16 p6, v6
 
     move-wide/from16 p8, v8
 
     move-wide/from16 p10, v10
 
-    move/from16 p12, v3
-
     move-object/from16 p13, v12
 
-    move-wide/from16 p14, v4
+    goto :goto_8
+
+    :cond_7
+    move-wide/from16 p14, p12
+
+    goto :goto_7
 
     .line 13
+    :goto_8
     invoke-direct/range {p2 .. p15}, Lokio/internal/ZipEntry;-><init>(Lokio/Path;ZLjava/lang/String;JJJILjava/lang/Long;J)V
 
     return-void

@@ -201,13 +201,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -900,7 +899,7 @@
     const-string p2, " cannot be encoded inline"
 
     .line 53
-    invoke-static {p1, p2}, LA/Q;->h(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LA2/l;->k(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1318,7 +1317,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/encoders/json/JsonValueObjectEncoderContext;->add(I)Lcom/google/firebase/encoders/json/JsonValueObjectEncoderContext;
 
-    goto :goto_9
+    return-object p0
 
     .line 103
     :cond_12
@@ -1330,7 +1329,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/encoders/json/JsonValueObjectEncoderContext;->add(Ljava/lang/String;)Lcom/google/firebase/encoders/json/JsonValueObjectEncoderContext;
 
-    :goto_9
     return-object p0
 
     .line 104
@@ -1581,7 +1579,7 @@
 
     invoke-virtual {p1}, Landroid/util/JsonWriter;->nullValue()Landroid/util/JsonWriter;
 
-    goto :goto_0
+    return-object p0
 
     .line 48
     :cond_0
@@ -1595,7 +1593,6 @@
 
     invoke-virtual {v0, p1}, Landroid/util/JsonWriter;->value(Ljava/lang/String;)Landroid/util/JsonWriter;
 
-    :goto_0
     return-object p0
 .end method
 

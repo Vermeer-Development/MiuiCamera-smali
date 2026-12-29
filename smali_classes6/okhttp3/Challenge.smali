@@ -78,7 +78,7 @@
 
     move-result-object p2
 
-    const-string/jumbo v0, "singletonMap(\"realm\", realm)"
+    const-string v0, "singletonMap(\"realm\", realm)"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -171,7 +171,7 @@
 
     move-result-object v1
 
-    const-string/jumbo v2, "this as java.lang.String).toLowerCase(locale)"
+    const-string v2, "this as java.lang.String).toLowerCase(locale)"
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -187,7 +187,7 @@
 
     move-result-object p1
 
-    const-string/jumbo p2, "unmodifiableMap<String?, String>(newAuthParams)"
+    const-string p2, "unmodifiableMap<String?, String>(newAuthParams)"
 
     invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -330,12 +330,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -348,7 +347,7 @@
 
     const/16 v2, 0x1f
 
-    invoke-static {v1, v2, v0}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v1, v2, v0}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
@@ -422,7 +421,7 @@
 
     iget-object v1, p0, Lokhttp3/Challenge;->authParams:Ljava/util/Map;
 
-    invoke-static {v1}, Llf/E;->z(Ljava/util/Map;)Ljava/util/LinkedHashMap;
+    invoke-static {v1}, Lof/G;->L(Ljava/util/Map;)Ljava/util/LinkedHashMap;
 
     move-result-object v1
 

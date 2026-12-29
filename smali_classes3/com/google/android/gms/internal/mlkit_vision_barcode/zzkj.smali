@@ -20,7 +20,7 @@
 
     sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzkj;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzkj;
 
-    const-string/jumbo v0, "scoreType"
+    const-string v0, "scoreType"
 
     invoke-static {v0}, Lcom/google/firebase/encoders/FieldDescriptor;->builder(Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
@@ -28,15 +28,15 @@
 
     const/4 v1, 0x1
 
-    const-string/jumbo v2, "score"
+    const-string v2, "score"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x2
 
-    invoke-static {v1, v0}, LA/Q;->n(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LAc/d0;->l(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

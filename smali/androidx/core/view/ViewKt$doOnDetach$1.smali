@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/view/ViewKt;->doOnDetach(Landroid/view/View;Lzf/l;)V
+    value = Landroidx/core/view/ViewKt;->doOnDetach(Landroid/view/View;LCf/l;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroid/view/View$OnAttachStateChangeListener;",
         "Landroid/view/View;",
         "view",
-        "Lkf/A;",
+        "Lnf/x;",
         "onViewAttachedToWindow",
         "(Landroid/view/View;)V",
         "onViewDetachedFromWindow",
@@ -42,12 +42,12 @@
 
 
 # instance fields
-.field final synthetic $action:Lzf/l;
+.field final synthetic $action:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -57,23 +57,23 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;Lzf/l;)V
+.method public constructor <init>(Landroid/view/View;LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
     iput-object p1, p0, Landroidx/core/view/ViewKt$doOnDetach$1;->$this_doOnDetach:Landroid/view/View;
 
-    iput-object p2, p0, Landroidx/core/view/ViewKt$doOnDetach$1;->$action:Lzf/l;
+    iput-object p2, p0, Landroidx/core/view/ViewKt$doOnDetach$1;->$action:LCf/l;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -95,9 +95,9 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
-    iget-object p0, p0, Landroidx/core/view/ViewKt$doOnDetach$1;->$action:Lzf/l;
+    iget-object p0, p0, Landroidx/core/view/ViewKt$doOnDetach$1;->$action:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

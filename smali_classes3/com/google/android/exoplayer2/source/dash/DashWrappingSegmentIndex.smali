@@ -108,17 +108,17 @@
 .end method
 
 .method public getSegmentUrl(J)Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/DashWrappingSegmentIndex;->chunkIndex:Lcom/google/android/exoplayer2/extractor/ChunkIndex;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ChunkIndex;->offsets:[J
+    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/ChunkIndex;->offsets:[J
 
     long-to-int p1, p1
 
-    aget-wide v2, v0, p1
+    aget-wide v2, v1, p1
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/ChunkIndex;->sizes:[I
 
@@ -128,11 +128,9 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;-><init>(Ljava/lang/String;JJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public getTimeUs(J)J

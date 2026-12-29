@@ -648,7 +648,7 @@
     :goto_1
     monitor-exit p1
 
-    goto :goto_3
+    return-object p0
 
     :goto_2
     monitor-exit p1
@@ -658,7 +658,6 @@
     throw p0
 
     :cond_2
-    :goto_3
     return-object p0
 
     :pswitch_3

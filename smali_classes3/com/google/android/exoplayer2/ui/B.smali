@@ -30,11 +30,11 @@
 .method public final onClick(Landroid/content/DialogInterface;I)V
     .locals 1
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ui/B;->b:Lcom/google/android/exoplayer2/ui/TrackSelectionView;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ui/B;->a:Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/ui/B;->a:Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/ui/B;->b:Lcom/google/android/exoplayer2/ui/TrackSelectionView;
 
-    invoke-static {p0, v0, p1, p2}, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->b(Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;Lcom/google/android/exoplayer2/ui/TrackSelectionView;Landroid/content/DialogInterface;I)V
+    invoke-static {v0, p0, p1, p2}, Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;->b(Lcom/google/android/exoplayer2/ui/TrackSelectionDialogBuilder;Lcom/google/android/exoplayer2/ui/TrackSelectionView;Landroid/content/DialogInterface;I)V
 
     return-void
 .end method

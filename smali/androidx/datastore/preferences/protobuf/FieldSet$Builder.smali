@@ -268,7 +268,7 @@
     const/4 p0, 0x0
 
     :goto_0
-    if-ge p0, v2, :cond_7
+    if-ge p0, v2, :cond_3
 
     invoke-interface {p1, p0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -300,13 +300,13 @@
 
     sget-object v3, Landroidx/datastore/preferences/protobuf/WireFormat$JavaType;->MESSAGE:Landroidx/datastore/preferences/protobuf/WireFormat$JavaType;
 
-    if-ne v2, v3, :cond_6
+    if-ne v2, v3, :cond_7
 
     invoke-virtual {p0, v0}, Landroidx/datastore/preferences/protobuf/FieldSet$Builder;->getFieldAllowBuilders(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;)Ljava/lang/Object;
 
     move-result-object v2
 
-    if-nez v2, :cond_3
+    if-nez v2, :cond_4
 
     iget-object v2, p0, Landroidx/datastore/preferences/protobuf/FieldSet$Builder;->fields:Landroidx/datastore/preferences/protobuf/SmallSortedMap;
 
@@ -316,16 +316,17 @@
 
     invoke-virtual {v2, v0, p1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz v1, :cond_7
+    if-eqz v1, :cond_3
 
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Landroidx/datastore/preferences/protobuf/FieldSet$Builder;->hasLazyField:Z
 
-    goto :goto_1
-
     :cond_3
-    if-eqz v1, :cond_4
+    return-void
+
+    :cond_4
+    if-eqz v1, :cond_5
 
     check-cast p1, Landroidx/datastore/preferences/protobuf/LazyField;
 
@@ -333,10 +334,10 @@
 
     move-result-object p1
 
-    :cond_4
+    :cond_5
     instance-of v1, v2, Landroidx/datastore/preferences/protobuf/MessageLite$Builder;
 
-    if-eqz v1, :cond_5
+    if-eqz v1, :cond_6
 
     check-cast v2, Landroidx/datastore/preferences/protobuf/MessageLite$Builder;
 
@@ -344,9 +345,9 @@
 
     invoke-interface {v0, v2, p1}, Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;->internalMergeFrom(Landroidx/datastore/preferences/protobuf/MessageLite$Builder;Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/MessageLite$Builder;
 
-    goto :goto_1
+    return-void
 
-    :cond_5
+    :cond_6
     check-cast v2, Landroidx/datastore/preferences/protobuf/MessageLite;
 
     invoke-interface {v2}, Landroidx/datastore/preferences/protobuf/MessageLite;->toBuilder()Landroidx/datastore/preferences/protobuf/MessageLite$Builder;
@@ -367,9 +368,9 @@
 
     invoke-virtual {p0, v0, p1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
-    :cond_6
+    :cond_7
     if-nez v1, :cond_8
 
     iget-object p0, p0, Landroidx/datastore/preferences/protobuf/FieldSet$Builder;->fields:Landroidx/datastore/preferences/protobuf/SmallSortedMap;
@@ -380,8 +381,6 @@
 
     invoke-virtual {p0, v0, p1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :cond_7
-    :goto_1
     return-void
 
     :cond_8
@@ -912,12 +911,11 @@
 
     invoke-virtual {v0}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->makeImmutable()V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-static {v0, v2}, Landroidx/datastore/preferences/protobuf/FieldSet$Builder;->replaceBuilders(Landroidx/datastore/preferences/protobuf/SmallSortedMap;Z)V
 
-    :goto_0
     return-object v0
 
     :cond_1
@@ -931,14 +929,13 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     invoke-static {p0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -1135,12 +1132,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :cond_1

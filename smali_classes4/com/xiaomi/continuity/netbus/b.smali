@@ -15,5 +15,5 @@
 
 
 # virtual methods
-.method public abstract J(Ljava/lang/String;ILjava/lang/String;Landroid/os/ResultReceiver;)V
+.method public abstract F(Ljava/lang/String;ILjava/lang/String;Landroid/os/ResultReceiver;)V
 .end method

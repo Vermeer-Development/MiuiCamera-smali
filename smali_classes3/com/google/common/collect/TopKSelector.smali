@@ -48,9 +48,6 @@
             "TT;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
@@ -450,7 +447,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v1, p0, Lcom/google/common/collect/TopKSelector;->bufferSize:I
@@ -469,7 +466,7 @@
 
     iput p1, p0, Lcom/google/common/collect/TopKSelector;->bufferSize:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-ge v1, v0, :cond_2
@@ -498,7 +495,7 @@
 
     iput-object p1, p0, Lcom/google/common/collect/TopKSelector;->threshold:Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/google/common/collect/TopKSelector;->comparator:Ljava/util/Comparator;
@@ -590,7 +587,7 @@
 .end method
 
 .method public topK()Ljava/util/List;
-    .locals 4
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -609,35 +606,33 @@
 
     invoke-static {v0, v3, v1, v2}, Ljava/util/Arrays;->sort([Ljava/lang/Object;IILjava/util/Comparator;)V
 
-    iget v0, p0, Lcom/google/common/collect/TopKSelector;->bufferSize:I
+    iget v1, p0, Lcom/google/common/collect/TopKSelector;->bufferSize:I
 
-    iget v1, p0, Lcom/google/common/collect/TopKSelector;->k:I
+    iget v2, p0, Lcom/google/common/collect/TopKSelector;->k:I
 
-    if-le v0, v1, :cond_0
-
-    iget-object v0, p0, Lcom/google/common/collect/TopKSelector;->buffer:[Ljava/lang/Object;
-
-    array-length v2, v0
-
-    const/4 v3, 0x0
-
-    invoke-static {v0, v1, v2, v3}, Ljava/util/Arrays;->fill([Ljava/lang/Object;IILjava/lang/Object;)V
-
-    iget v0, p0, Lcom/google/common/collect/TopKSelector;->k:I
-
-    iput v0, p0, Lcom/google/common/collect/TopKSelector;->bufferSize:I
+    if-le v1, v2, :cond_0
 
     iget-object v1, p0, Lcom/google/common/collect/TopKSelector;->buffer:[Ljava/lang/Object;
 
-    add-int/lit8 v0, v0, -0x1
+    array-length v3, v1
 
-    aget-object v0, v1, v0
+    const/4 v4, 0x0
 
-    iput-object v0, p0, Lcom/google/common/collect/TopKSelector;->threshold:Ljava/lang/Object;
+    invoke-static {v1, v2, v3, v4}, Ljava/util/Arrays;->fill([Ljava/lang/Object;IILjava/lang/Object;)V
+
+    iget v1, p0, Lcom/google/common/collect/TopKSelector;->k:I
+
+    iput v1, p0, Lcom/google/common/collect/TopKSelector;->bufferSize:I
+
+    iget-object v2, p0, Lcom/google/common/collect/TopKSelector;->buffer:[Ljava/lang/Object;
+
+    add-int/lit8 v1, v1, -0x1
+
+    aget-object v1, v2, v1
+
+    iput-object v1, p0, Lcom/google/common/collect/TopKSelector;->threshold:Ljava/lang/Object;
 
     :cond_0
-    iget-object v0, p0, Lcom/google/common/collect/TopKSelector;->buffer:[Ljava/lang/Object;
-
     iget p0, p0, Lcom/google/common/collect/TopKSelector;->bufferSize:I
 
     invoke-static {v0, p0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;

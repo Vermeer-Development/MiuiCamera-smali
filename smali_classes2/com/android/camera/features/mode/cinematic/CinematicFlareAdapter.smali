@@ -13,7 +13,7 @@
 .method public final getLayoutResourceId(I)I
     .locals 0
 
-    invoke-static {}, Lcom/android/camera/module/O;->m()Z
+    invoke-static {}, Lcom/android/camera/module/J;->m()Z
 
     move-result p0
 

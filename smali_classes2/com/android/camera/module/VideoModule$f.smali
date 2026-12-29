@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lzf/p<",
+        "LCf/p<",
         "Ljava/lang/Integer;",
-        "Lcom/android/camera/module/Q;",
+        "Lcom/android/camera/module/L;",
         "Ljava/lang/Integer;",
         ">;"
     }
@@ -59,7 +59,7 @@
 
     check-cast p1, Ljava/lang/Integer;
 
-    check-cast p2, Lcom/android/camera/module/Q;
+    check-cast p2, Lcom/android/camera/module/L;
 
     iget-object v0, p0, Lcom/android/camera/module/VideoModule$f;->b:Lcom/android/camera/module/VideoModule;
 
@@ -93,7 +93,7 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v5, "snapShotLiveshot: previewShot  livephotoOrientation = "
+    const-string v5, "snapShotLiveshot: previewShot  livephotoOrientation = "
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -139,7 +139,7 @@
 
     iget-object p0, p0, Lcom/android/camera/module/VideoModule$f;->a:Ljava/lang/String;
 
-    invoke-virtual {p1, p0, v3, p2}, Lcom/android/camera/module/video/v;->s(Ljava/lang/String;ILWa/v;)V
+    invoke-virtual {p1, p0, v3, p2}, Lcom/android/camera/module/video/v;->s(Ljava/lang/String;ILYa/x;)V
 
     :cond_0
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;

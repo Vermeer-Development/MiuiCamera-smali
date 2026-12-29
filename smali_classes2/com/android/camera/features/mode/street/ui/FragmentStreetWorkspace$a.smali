@@ -16,8 +16,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment<",
-        "LO1/F;",
-        "LO1/E;",
+        "LQ1/F;",
+        "LQ1/E;",
         ">.WorkspaceItemPadding;"
     }
 .end annotation
@@ -49,7 +49,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$WorkspaceItemPadding;->padding:I
 
-    invoke-static {p2}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p2}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -132,7 +132,7 @@
     :goto_2
     invoke-virtual {p1, v1, p3, v1, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_6
+    return-void
 
     :cond_3
     iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$WorkspaceItemPadding;->mIsRTL:Z
@@ -169,7 +169,7 @@
     :goto_4
     invoke-virtual {p1, p3, v1, p2, v1}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_6
+    return-void
 
     :cond_6
     if-nez p2, :cond_7
@@ -197,6 +197,5 @@
     :cond_8
     invoke-virtual {p1, v0, v1, p0, v1}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_6
     return-void
 .end method

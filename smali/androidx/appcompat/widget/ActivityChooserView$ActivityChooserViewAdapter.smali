@@ -246,15 +246,21 @@
 
     if-ne v0, v2, :cond_2
 
-    if-eqz p2, :cond_0
+    if-eqz p2, :cond_1
 
     invoke-virtual {p2}, Landroid/view/View;->getId()I
 
     move-result p1
 
-    if-eq p1, v2, :cond_1
+    if-eq p1, v2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-object p2
+
+    :cond_1
+    :goto_0
     iget-object p1, p0, Landroidx/appcompat/widget/ActivityChooserView$ActivityChooserViewAdapter;->this$0:Landroidx/appcompat/widget/ActivityChooserView;
 
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -269,17 +275,17 @@
 
     invoke-virtual {p1, p2, p3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    move-result-object p2
-
-    invoke-virtual {p2, v2}, Landroid/view/View;->setId(I)V
-
-    sget p1, Landroidx/appcompat/R$id;->title:I
-
-    invoke-virtual {p2, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
     move-result-object p1
 
-    check-cast p1, Landroid/widget/TextView;
+    invoke-virtual {p1, v2}, Landroid/view/View;->setId(I)V
+
+    sget p2, Landroidx/appcompat/R$id;->title:I
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Landroid/widget/TextView;
 
     iget-object p0, p0, Landroidx/appcompat/widget/ActivityChooserView$ActivityChooserViewAdapter;->this$0:Landroidx/appcompat/widget/ActivityChooserView;
 
@@ -293,10 +299,9 @@
 
     move-result-object p0
 
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p2, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :cond_1
-    return-object p2
+    return-object p1
 
     :cond_2
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -390,12 +395,11 @@
 
     invoke-virtual {p2, v2}, Landroid/view/View;->setActivated(Z)V
 
-    goto :goto_0
+    return-object p2
 
     :cond_6
     invoke-virtual {p2, v1}, Landroid/view/View;->setActivated(Z)V
 
-    :goto_0
     return-object p2
 .end method
 
@@ -535,20 +539,25 @@
 
     iget-boolean v0, p0, Landroidx/appcompat/widget/ActivityChooserView$ActivityChooserViewAdapter;->mShowDefaultActivity:Z
 
-    if-ne v0, p1, :cond_0
+    if-ne v0, p1, :cond_1
 
     iget-boolean v0, p0, Landroidx/appcompat/widget/ActivityChooserView$ActivityChooserViewAdapter;->mHighlightDefaultActivity:Z
 
-    if-eq v0, p2, :cond_1
+    if-eq v0, p2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput-boolean p1, p0, Landroidx/appcompat/widget/ActivityChooserView$ActivityChooserViewAdapter;->mShowDefaultActivity:Z
 
     iput-boolean p2, p0, Landroidx/appcompat/widget/ActivityChooserView$ActivityChooserViewAdapter;->mHighlightDefaultActivity:Z
 
     invoke-virtual {p0}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
 
-    :cond_1
     return-void
 .end method
 

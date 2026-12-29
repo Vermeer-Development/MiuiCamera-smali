@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/features/mode/street/ui/FragmentEquipStreetNew;->r0(LA/a4;ZIZ)V
+    value = Lcom/android/camera/features/mode/street/ui/FragmentEquipStreetNew;->O(LC/A3;ZIZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

@@ -144,7 +144,7 @@
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo v0, "reset not supported"
+    const-string v0, "reset not supported"
 
     invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 

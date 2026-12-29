@@ -145,7 +145,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string v1, "data_options"
@@ -174,12 +174,12 @@
 
     invoke-interface {v3, p0, v2, v1}, Landroid/support/v4/media/MediaBrowserCompat$g;->c(Landroid/os/Messenger;Ljava/lang/String;Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-interface {v3, p0}, Landroid/support/v4/media/MediaBrowserCompat$g;->b(Landroid/os/Messenger;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const-string v1, "data_root_hints"
@@ -206,7 +206,7 @@
     :try_end_1
     .catch Landroid/os/BadParcelableException; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     const-string v1, "Could not unparcel the data."

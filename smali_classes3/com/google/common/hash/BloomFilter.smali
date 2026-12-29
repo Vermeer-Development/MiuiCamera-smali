@@ -190,7 +190,7 @@
 
     int-to-long v0, p1
 
-    .line 12
+    .line 19
     invoke-static {p0, v0, v1}, Lcom/google/common/hash/BloomFilter;->create(Lcom/google/common/hash/Funnel;J)Lcom/google/common/hash/BloomFilter;
 
     move-result-object p0
@@ -238,7 +238,7 @@
 
     const-wide v0, 0x3f9eb851eb851eb8L    # 0.03
 
-    .line 13
+    .line 20
     invoke-static {p0, p1, p2, v0, v1}, Lcom/google/common/hash/BloomFilter;->create(Lcom/google/common/hash/Funnel;JD)Lcom/google/common/hash/BloomFilter;
 
     move-result-object p0
@@ -400,26 +400,16 @@
     .line 11
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
-    new-instance p2, Ljava/lang/StringBuilder;
+    const-string p2, "Could not create BloomFilter of "
 
-    const/16 p5, 0x39
+    const-string p5, " bits"
 
-    invoke-direct {p2, p5}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    const-string p5, "Could not create BloomFilter of "
-
-    invoke-virtual {p2, p5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2, p3, p4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string p3, " bits"
-
-    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 12
+    invoke-static {p3, p4, p2, p5}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
+    .line 13
     invoke-direct {p1, p2, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     throw p1
@@ -503,7 +493,7 @@
 .end method
 
 .method public static readFrom(Ljava/io/InputStream;Lcom/google/common/hash/Funnel;)Lcom/google/common/hash/BloomFilter;
-    .locals 9
+    .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -566,7 +556,17 @@
 
     aget-object v3, v3, p0
 
-    new-array v4, v0, [J
+    new-instance v4, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;
+
+    int-to-long v5, v0
+
+    const-wide/16 v7, 0x40
+
+    invoke-static {v5, v6, v7, v8}, Lcom/google/common/math/LongMath;->checkedMultiply(JJ)J
+
+    move-result-wide v5
+
+    invoke-direct {v4, v5, v6}, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;-><init>(J)V
 
     const/4 v5, 0x0
 
@@ -577,7 +577,7 @@
 
     move-result-wide v6
 
-    aput-wide v6, v4, v5
+    invoke-virtual {v4, v5, v6, v7}, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->putData(IJ)V
 
     add-int/lit8 v5, v5, 0x1
 
@@ -586,22 +586,18 @@
     :catch_0
     move-exception p1
 
-    move v8, v0
+    move v9, v0
 
     move v0, p0
 
-    move p0, v8
+    move p0, v9
 
     goto :goto_1
 
     :cond_0
     new-instance v1, Lcom/google/common/hash/BloomFilter;
 
-    new-instance v5, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;
-
-    invoke-direct {v5, v4}, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;-><init>([J)V
-
-    invoke-direct {v1, v5, v2, p1, v3}, Lcom/google/common/hash/BloomFilter;-><init>(Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;ILcom/google/common/hash/Funnel;Lcom/google/common/hash/BloomFilter$Strategy;)V
+    invoke-direct {v1, v4, v2, p1, v3}, Lcom/google/common/hash/BloomFilter;-><init>(Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;ILcom/google/common/hash/Funnel;Lcom/google/common/hash/BloomFilter$Strategy;)V
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
 
@@ -626,27 +622,19 @@
     move v2, p0
 
     :goto_1
-    new-instance v1, Ljava/lang/StringBuilder;
+    const-string v1, "Unable to deserialize BloomFilter from InputStream. strategyOrdinal: "
 
-    const/16 v3, 0x86
+    const-string v3, " numHashFunctions: "
 
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(I)V
+    const-string v4, " dataLength: "
 
-    const-string v3, "Unable to deserialize BloomFilter from InputStream. strategyOrdinal: "
+    invoke-static {v0, v2, v1, v3, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v0
 
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v0, " numHashFunctions: "
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, " dataLength: "
-
-    invoke-static {v1, v0, p0}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -655,6 +643,23 @@
     invoke-direct {v0, p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     throw v0
+.end method
+
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/InvalidObjectException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/io/InvalidObjectException;
+
+    const-string p1, "Use SerializedForm"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method
 
 .method private writeReplace()Ljava/lang/Object;
@@ -782,10 +787,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x1
 
@@ -798,7 +799,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast p1, Lcom/google/common/hash/BloomFilter;
 
@@ -838,15 +839,9 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v2
-
-    :goto_0
     return v0
 
-    :cond_2
+    :cond_1
     return v2
 .end method
 
@@ -960,12 +955,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

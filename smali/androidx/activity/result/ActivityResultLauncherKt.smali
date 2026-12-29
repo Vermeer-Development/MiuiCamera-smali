@@ -13,7 +13,7 @@
         "Ljava/lang/Void;",
         "Landroidx/core/app/ActivityOptionsCompat;",
         "options",
-        "Lkf/A;",
+        "Lnf/x;",
         "launch",
         "(Landroidx/activity/result/ActivityResultLauncher;Landroidx/core/app/ActivityOptionsCompat;)V",
         "launchUnit",
@@ -75,7 +75,7 @@
         value = {
             "(",
             "Landroidx/activity/result/ActivityResultLauncher<",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
             "Landroidx/core/app/ActivityOptionsCompat;",
             ")V"
@@ -86,7 +86,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, v0, p1}, Landroidx/activity/result/ActivityResultLauncher;->launch(Ljava/lang/Object;Landroidx/core/app/ActivityOptionsCompat;)V
 

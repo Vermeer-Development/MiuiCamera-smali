@@ -195,7 +195,7 @@
 
     move-result-object v3
 
-    const-string/jumbo v4, "this as java.lang.String).toLowerCase(locale)"
+    const-string v4, "this as java.lang.String).toLowerCase(locale)"
 
     invoke-static {v3, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -209,7 +209,7 @@
 
     if-eqz v4, :cond_1
 
-    const-string/jumbo v4, "te"
+    const-string v4, "te"
 
     invoke-virtual {v3, v4}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -221,7 +221,7 @@
 
     move-result-object v4
 
-    const-string/jumbo v5, "trailers"
+    const-string v5, "trailers"
 
     invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 

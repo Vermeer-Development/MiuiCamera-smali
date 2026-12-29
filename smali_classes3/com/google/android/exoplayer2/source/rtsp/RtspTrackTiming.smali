@@ -27,7 +27,7 @@
 .end method
 
 .method public static parseTrackTiming(Ljava/lang/String;Landroid/net/Uri;)Lcom/google/common/collect/ImmutableList;
-    .locals 18
+    .locals 20
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -60,9 +60,7 @@
 
     array-length v2, v1
 
-    const/4 v3, 0x0
-
-    move v4, v3
+    const/4 v4, 0x0
 
     :goto_0
     if-ge v4, v2, :cond_a
@@ -77,16 +75,22 @@
 
     array-length v7, v6
 
-    move v12, v3
+    move v15, v4
+
+    const/16 p0, 0x0
+
+    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
+
+    const/4 v12, 0x0
 
     const/4 v13, 0x0
 
     const/4 v14, -0x1
 
-    const-wide v15, -0x7fffffffffffffffL    # -4.9E-324
-
     :goto_1
     if-ge v12, v7, :cond_7
+
+    const-wide v16, -0x7fffffffffffffffL    # -4.9E-324
 
     aget-object v8, v6, v12
 
@@ -97,44 +101,46 @@
 
     move-result-object v9
 
-    aget-object v11, v9, v3
+    aget-object v11, v9, p0
 
-    const/4 v3, 0x1
+    const/4 v10, 0x1
 
-    aget-object v9, v9, v3
+    aget-object v9, v9, v10
 
     invoke-virtual {v11}, Ljava/lang/String;->hashCode()I
 
     move-result v10
 
-    const v3, 0x1bc5f
+    move-object/from16 v18, v1
 
-    move-object/from16 v17, v1
+    const v1, 0x1bc5f
 
-    const/4 v1, 0x2
+    move/from16 v19, v2
 
-    if-eq v10, v3, :cond_2
+    const/4 v2, 0x2
 
-    const v3, 0x1c56f
+    if-eq v10, v1, :cond_2
 
-    if-eq v10, v3, :cond_1
+    const v1, 0x1c56f
 
-    const v3, 0x5ad9263b
+    if-eq v10, v1, :cond_1
 
-    if-eq v10, v3, :cond_0
+    const v1, 0x5ad9263b
+
+    if-eq v10, v1, :cond_0
 
     goto :goto_2
 
     :cond_0
-    const-string/jumbo v3, "rtptime"
+    const-string v1, "rtptime"
 
-    invoke-virtual {v11, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v11, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v1
 
-    if-eqz v3, :cond_3
+    if-eqz v1, :cond_3
 
-    move v3, v1
+    move v1, v2
 
     goto :goto_3
 
@@ -144,47 +150,47 @@
     goto :goto_6
 
     :cond_1
-    const-string/jumbo v3, "url"
+    const-string/jumbo v1, "url"
 
-    invoke-virtual {v11, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v11, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v1
 
-    if-eqz v3, :cond_3
+    if-eqz v1, :cond_3
 
-    const/4 v3, 0x0
+    move/from16 v1, p0
 
     goto :goto_3
 
     :cond_2
-    const-string/jumbo v3, "seq"
+    const-string v1, "seq"
 
-    invoke-virtual {v11, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v11, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v1
 
-    if-eqz v3, :cond_3
+    if-eqz v1, :cond_3
 
-    const/4 v3, 0x1
+    const/4 v1, 0x1
 
     goto :goto_3
 
     :cond_3
     :goto_2
-    const/4 v3, -0x1
+    const/4 v1, -0x1
 
     :goto_3
-    if-eqz v3, :cond_6
+    if-eqz v1, :cond_6
 
     const/4 v10, 0x1
 
-    if-eq v3, v10, :cond_5
+    if-eq v1, v10, :cond_5
 
-    if-ne v3, v1, :cond_4
+    if-ne v1, v2, :cond_4
 
     invoke-static {v9}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    move-result-wide v15
+    move-result-wide v3
 
     :goto_4
     move-object/from16 v1, p1
@@ -219,9 +225,9 @@
     :goto_5
     add-int/lit8 v12, v12, 0x1
 
-    move-object/from16 v1, v17
+    move-object/from16 v1, v18
 
-    const/4 v3, 0x0
+    move/from16 v2, v19
 
     goto :goto_1
 
@@ -233,7 +239,11 @@
     throw v0
 
     :cond_7
-    move-object/from16 v17, v1
+    move-object/from16 v18, v1
+
+    move/from16 v19, v2
+
+    const-wide v16, -0x7fffffffffffffffL    # -4.9E-324
 
     move-object/from16 v1, p1
 
@@ -241,21 +251,17 @@
 
     invoke-virtual {v13}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    if-eqz v3, :cond_8
+    if-eqz v2, :cond_8
 
-    const/4 v3, -0x1
+    const/4 v2, -0x1
 
-    move-wide v8, v15
+    if-ne v14, v2, :cond_9
 
-    if-ne v14, v3, :cond_9
+    cmp-long v2, v3, v16
 
-    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
-
-    cmp-long v3, v8, v6
-
-    if-eqz v3, :cond_8
+    if-eqz v2, :cond_8
 
     goto :goto_7
 
@@ -266,17 +272,17 @@
 
     :cond_9
     :goto_7
-    new-instance v3, Lcom/google/android/exoplayer2/source/rtsp/RtspTrackTiming;
+    new-instance v2, Lcom/google/android/exoplayer2/source/rtsp/RtspTrackTiming;
 
-    invoke-direct {v3, v8, v9, v14, v13}, Lcom/google/android/exoplayer2/source/rtsp/RtspTrackTiming;-><init>(JILandroid/net/Uri;)V
+    invoke-direct {v2, v3, v4, v14, v13}, Lcom/google/android/exoplayer2/source/rtsp/RtspTrackTiming;-><init>(JILandroid/net/Uri;)V
 
-    invoke-virtual {v0, v3}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+    invoke-virtual {v0, v2}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
 
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v4, v15, 0x1
 
-    move-object/from16 v1, v17
+    move-object/from16 v1, v18
 
-    const/4 v3, 0x0
+    move/from16 v2, v19
 
     goto/16 :goto_0
 
@@ -310,7 +316,7 @@
 
     check-cast v0, Ljava/lang/String;
 
-    const-string/jumbo v1, "rtsp"
+    const-string v1, "rtsp"
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -333,7 +339,7 @@
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "rtsp://"
+    const-string v1, "rtsp://"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -386,7 +392,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-virtual {v1, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
@@ -397,6 +403,5 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

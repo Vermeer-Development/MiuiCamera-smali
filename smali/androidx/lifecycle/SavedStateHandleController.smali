@@ -24,7 +24,7 @@
         "registry",
         "Landroidx/lifecycle/Lifecycle;",
         "lifecycle",
-        "Lkf/A;",
+        "Lnf/x;",
         "attachToLifecycle",
         "(Landroidx/savedstate/SavedStateRegistry;Landroidx/lifecycle/Lifecycle;)V",
         "Landroidx/lifecycle/LifecycleOwner;",

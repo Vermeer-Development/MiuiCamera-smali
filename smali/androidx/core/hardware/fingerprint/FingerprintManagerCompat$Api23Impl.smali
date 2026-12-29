@@ -28,7 +28,7 @@
 .end method
 
 .method public static authenticate(Ljava/lang/Object;Ljava/lang/Object;Landroid/os/CancellationSignal;ILjava/lang/Object;Landroid/os/Handler;)V
-    .locals 6
+    .locals 0
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
 
@@ -36,25 +36,13 @@
         value = "android.permission.USE_FINGERPRINT"
     .end annotation
 
-    move-object v0, p0
+    check-cast p0, Landroid/hardware/fingerprint/FingerprintManager;
 
-    check-cast v0, Landroid/hardware/fingerprint/FingerprintManager;
+    check-cast p1, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;
 
-    move-object v1, p1
+    check-cast p4, Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;
 
-    check-cast v1, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;
-
-    move-object v4, p4
-
-    check-cast v4, Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move-object v5, p5
-
-    invoke-virtual/range {v0 .. v5}, Landroid/hardware/fingerprint/FingerprintManager;->authenticate(Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;Landroid/os/CancellationSignal;ILandroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;Landroid/os/Handler;)V
+    invoke-virtual/range {p0 .. p5}, Landroid/hardware/fingerprint/FingerprintManager;->authenticate(Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;Landroid/os/CancellationSignal;ILandroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;Landroid/os/Handler;)V
 
     return-void
 .end method

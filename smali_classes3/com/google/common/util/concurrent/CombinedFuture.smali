@@ -38,9 +38,6 @@
             "TV;>.CombinedFutureInterruptibleTask<*>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
@@ -123,10 +120,6 @@
 # virtual methods
 .method public collectOneValue(ILjava/lang/Object;)V
     .locals 0
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     return-void
 .end method

@@ -1,56 +1,24 @@
 .class public final LX6/h;
-.super LY6/B;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LY6/B<",
-        "Ljava/lang/Object;",
-        ">;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/io/Serializable;
 
 
-# instance fields
-.field public final d:Ljava/lang/String;
+# static fields
+.field public static final a:LX6/h;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 1
 
-    const-class v0, Ljava/lang/Object;
+    new-instance v0, LX6/h;
 
-    invoke-direct {p0, v0}, LY6/B;-><init>(Ljava/lang/Class;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    const-string v0, "No _valueDeserializer assigned"
-
-    iput-object v0, p0, LX6/h;->d:Ljava/lang/String;
+    sput-object v0, LX6/h;->a:LX6/h;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final e(LJ6/i;LT6/g;)Ljava/lang/Object;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    const/4 p1, 0x0
-
-    new-array p1, p1, [Ljava/lang/Object;
-
-    iget-object v0, p0, LX6/h;->d:Ljava/lang/String;
-
-    invoke-virtual {p2, p0, v0, p1}, LT6/g;->T(LT6/j;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/4 p0, 0x0
-
-    throw p0
 .end method

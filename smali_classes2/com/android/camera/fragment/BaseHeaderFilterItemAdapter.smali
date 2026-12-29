@@ -59,13 +59,13 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 
@@ -73,7 +73,7 @@
 
     if-ne v0, v1, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -126,20 +126,20 @@
 
     const v1, 0x7f0711bf
 
-    invoke-static {v1, p0, v0}, LA/T;->b(ILandroid/content/Context;I)I
+    invoke-static {v1, p0, v0}, LM4/w;->d(ILandroid/content/Context;I)I
 
     move-result p0
 
     return p0
 
     :cond_1
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, Ls0/b;->k()I
+    invoke-static {}, Lu0/b;->k()I
 
     move-result v0
 
@@ -154,13 +154,13 @@
     return v0
 
     :cond_2
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 
@@ -168,21 +168,21 @@
 
     if-ne v0, v1, :cond_3
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/s0;
+    const-class v1, Lh0/y0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/s0;
+    check-cast v0, Lh0/y0;
 
-    iget-object v0, v0, Lf0/s0;->b:Lf0/t0;
+    iget-object v0, v0, Lh0/y0;->b:Lh0/z0;
 
-    invoke-virtual {v0}, Lf0/t0;->e()Landroid/graphics/Rect;
+    invoke-virtual {v0}, Lh0/z0;->d()Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -193,7 +193,7 @@
     goto :goto_0
 
     :cond_3
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -265,14 +265,14 @@
 
     const v1, 0x7f0711bf
 
-    invoke-static {v1, p0, v0}, LA/T;->b(ILandroid/content/Context;I)I
+    invoke-static {v1, p0, v0}, LM4/w;->d(ILandroid/content/Context;I)I
 
     move-result p0
 
     return p0
 
     :cond_0
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
@@ -364,7 +364,7 @@
 .method public isVerType()Z
     .locals 0
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
@@ -426,7 +426,7 @@
 
     if-eq v1, v5, :cond_0
 
-    goto/16 :goto_3
+    return-void
 
     :cond_0
     const-string v1, "onBindViewHolder TYPE_FOOTER"
@@ -477,7 +477,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     const-string v1, "onBindViewHolder TYPE_HEADER"
@@ -524,7 +524,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     const-string v0, "onBindViewHolder TYPE_HEADER_FOOTER"
@@ -537,7 +537,7 @@
 
     invoke-direct {v0, v4, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;-><init>(II)V
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v1
 
@@ -567,7 +567,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_3
+    return-void
 
     :cond_6
     const-string v0, "onBindViewHolder TYPE_NORMAL"
@@ -578,7 +578,6 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/BaseHeaderFilterItemAdapter;->onBindViewNormalHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
 
-    :goto_3
     return-void
 .end method
 
@@ -616,7 +615,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p2
 

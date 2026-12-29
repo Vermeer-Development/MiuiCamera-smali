@@ -52,7 +52,7 @@
 
     invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result p0
 
@@ -85,7 +85,7 @@
 
     const/16 v1, 0x10e
 
-    if-eq p0, v1, :cond_1
+    if-eq p0, v1, :cond_2
 
     invoke-virtual {v0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -93,9 +93,16 @@
 
     const/16 v1, 0x5a
 
-    if-ne p0, v1, :cond_2
+    if-ne p0, v1, :cond_1
+
+    goto :goto_1
 
     :cond_1
+    :goto_0
+    return-void
+
+    :cond_2
+    :goto_1
     iget-object p0, v0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->H:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
     const/4 v1, 0x0
@@ -104,7 +111,5 @@
 
     invoke-virtual {p0, v1, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPositionWithOffset(II)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method

@@ -1,5 +1,5 @@
 .class public Lmiuix/util/Log$Facade$PrintLogRunnable;
-.super Lli/a;
+.super Lpi/a;
 .source "SourceFile"
 
 # interfaces
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public b:Lhi/a;
+.field public b:Lli/a;
 
 .field public c:Ljava/lang/String;
 
@@ -26,14 +26,14 @@
 
 .field public e:Ljava/lang/Throwable;
 
-.field public f:LT0/b;
+.field public f:LU5/a;
 
 
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lli/a;-><init>()V
+    invoke-direct {p0}, Lpi/a;-><init>()V
 
     return-void
 .end method
@@ -45,9 +45,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->f:LT0/b;
+    iput-object v0, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->f:LU5/a;
 
-    iput-object v0, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->b:Lhi/a;
+    iput-object v0, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->b:Lli/a;
 
     iput-object v0, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->c:Ljava/lang/String;
 
@@ -61,7 +61,7 @@
 .method public final run()V
     .locals 7
 
-    iget-object v0, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->f:LT0/b;
+    iget-object v0, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->f:LU5/a;
 
     if-nez v0, :cond_0
 
@@ -74,7 +74,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v1, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->b:Lhi/a;
+    iget-object v1, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->b:Lli/a;
 
     const-wide/16 v2, 0x0
 
@@ -84,10 +84,10 @@
 
     iget-object v6, p0, Lmiuix/util/Log$Facade$PrintLogRunnable;->e:Ljava/lang/Throwable;
 
-    invoke-virtual/range {v0 .. v6}, LT0/b;->c(Lhi/a;JLjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual/range {v0 .. v6}, LU5/a;->a(Lli/a;JLjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :goto_0
-    iget-boolean v0, p0, Lli/a;->a:Z
+    iget-boolean v0, p0, Lpi/a;->a:Z
 
     if-eqz v0, :cond_1
 
@@ -100,13 +100,13 @@
     goto :goto_1
 
     :cond_1
-    invoke-virtual {p0}, Lli/a;->a()V
+    invoke-virtual {p0}, Lpi/a;->a()V
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lli/a;->a:Z
+    iput-boolean v0, p0, Lpi/a;->a:Z
 
-    sget-object v0, Lli/b;->a:Ljava/util/HashMap;
+    sget-object v0, Lpi/b;->a:Ljava/util/HashMap;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -116,7 +116,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lli/b$a;
+    check-cast p0, Lpi/b$a;
 
     if-nez p0, :cond_2
 

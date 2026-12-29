@@ -114,7 +114,7 @@
 
     new-instance v3, Lmiuix/animation/controller/AnimState;
 
-    const-string/jumbo v4, "target"
+    const-string v4, "target"
 
     invoke-direct {v3, v4}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
 
@@ -184,8 +184,6 @@
     iget-object v0, v2, Lmiuix/miuixbasewidget/widget/FilterSortView$a;->b:Lmiuix/miuixbasewidget/widget/FilterSortView;
 
     iput p0, v0, Lmiuix/miuixbasewidget/widget/FilterSortView;->b:I
-
-    nop
 
     :cond_4
     :goto_2

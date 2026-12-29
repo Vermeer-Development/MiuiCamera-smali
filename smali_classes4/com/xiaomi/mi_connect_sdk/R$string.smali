@@ -15,7 +15,7 @@
 
 
 # static fields
-.field public static final app_name:I = 0x7f14023f
+.field public static final app_name:I = 0x7f140245
 
 
 # direct methods

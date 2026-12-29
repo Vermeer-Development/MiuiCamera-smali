@@ -31,7 +31,7 @@
         "(Landroidx/sqlite/db/SupportSQLiteOpenHelper;Landroidx/room/AutoCloser;)V",
         "",
         "enabled",
-        "Lkf/A;",
+        "Lnf/x;",
         "setWriteAheadLoggingEnabled",
         "(Z)V",
         "close",

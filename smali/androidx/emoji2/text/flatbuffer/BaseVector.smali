@@ -57,7 +57,7 @@
 
     iput p2, p0, Landroidx/emoji2/text/flatbuffer/BaseVector;->element_size:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -68,7 +68,6 @@
 
     iput p1, p0, Landroidx/emoji2/text/flatbuffer/BaseVector;->element_size:I
 
-    :goto_0
     return-void
 .end method
 

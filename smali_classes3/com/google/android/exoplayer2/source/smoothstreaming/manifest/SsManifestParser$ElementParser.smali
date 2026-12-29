@@ -176,14 +176,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$ElementParser;->getNormalizedAttribute(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 

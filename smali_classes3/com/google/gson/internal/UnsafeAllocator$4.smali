@@ -41,7 +41,7 @@
 
     const-string v0, "Cannot allocate "
 
-    invoke-static {p1, v0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

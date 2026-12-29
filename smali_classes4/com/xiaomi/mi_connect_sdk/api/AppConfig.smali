@@ -89,14 +89,13 @@
 
     iput-object p1, p0, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->discAppIds:[I
 
-    goto :goto_2
+    return-void
 
     :cond_2
     new-array p1, p1, [I
 
     iput-object p1, p0, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->discAppIds:[I
 
-    :goto_2
     return-void
 .end method
 

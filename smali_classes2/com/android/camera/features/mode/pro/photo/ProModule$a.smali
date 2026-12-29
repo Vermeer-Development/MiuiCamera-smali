@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/features/mode/pro/photo/ProModule$a;
-.super Lv3/C;
+.super Lx3/I;
 .source "SourceFile"
 
 
@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/pro/photo/ProModule$a;->d:Lcom/android/camera/features/mode/pro/photo/ProModule;
 
-    invoke-direct {p0, p2}, Lv3/C;-><init>(Lcom/android/camera/module/Camera2Module;)V
+    invoke-direct {p0, p2}, Lx3/I;-><init>(Lcom/android/camera/module/Camera2Module;)V
 
     return-void
 .end method
@@ -36,7 +36,7 @@
 
     iget-object v0, p0, Lcom/android/camera/features/mode/pro/photo/ProModule$a;->d:Lcom/android/camera/features/mode/pro/photo/ProModule;
 
-    invoke-static {v0}, Lcom/android/camera/features/mode/pro/photo/ProModule;->lj(Lcom/android/camera/features/mode/pro/photo/ProModule;)Z
+    invoke-static {v0}, Lcom/android/camera/features/mode/pro/photo/ProModule;->mj(Lcom/android/camera/features/mode/pro/photo/ProModule;)Z
 
     move-result v0
 
@@ -47,7 +47,7 @@
     return p0
 
     :cond_0
-    invoke-virtual {p0}, Lv3/C;->e()Z
+    invoke-virtual {p0}, Lx3/I;->e()Z
 
     move-result p0
 

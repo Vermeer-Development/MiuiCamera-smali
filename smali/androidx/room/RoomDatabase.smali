@@ -36,7 +36,7 @@
         "(Ljava/lang/Class;)Ljava/lang/Object;",
         "Landroidx/room/DatabaseConfiguration;",
         "configuration",
-        "Lkf/A;",
+        "Lnf/x;",
         "init",
         "(Landroidx/room/DatabaseConfiguration;)V",
         "",
@@ -389,12 +389,11 @@
 
     invoke-interface {v0}, Landroidx/sqlite/db/SupportSQLiteDatabase;->beginTransactionNonExclusive()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {v0}, Landroidx/sqlite/db/SupportSQLiteDatabase;->beginTransaction()V
 
-    :goto_0
     return-void
 .end method
 
@@ -504,12 +503,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -527,7 +525,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/room/RoomDatabase;->isMainThread$room_runtime_release()Z
@@ -536,6 +534,7 @@
 
     if-nez p0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -597,16 +596,15 @@
 
     invoke-direct {p0}, Landroidx/room/RoomDatabase;->internalBeginTransaction()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v1, Landroidx/room/RoomDatabase$beginTransaction$1;
 
     invoke-direct {v1, p0}, Landroidx/room/RoomDatabase$beginTransaction$1;-><init>(Landroidx/room/RoomDatabase;)V
 
-    invoke-virtual {v0, v1}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -653,7 +651,7 @@
 
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -663,7 +661,6 @@
     throw p0
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -708,16 +705,15 @@
 
     invoke-direct {p0}, Landroidx/room/RoomDatabase;->internalEndTransaction()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v1, Landroidx/room/RoomDatabase$endTransaction$1;
 
     invoke-direct {v1, p0}, Landroidx/room/RoomDatabase$endTransaction$1;-><init>(Landroidx/room/RoomDatabase;)V
 
-    invoke-virtual {v0, v1}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -775,7 +771,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 .end method
@@ -884,7 +880,7 @@
         }
     .end annotation
 
-    sget-object p0, Llf/x;->a:Llf/x;
+    sget-object p0, Lof/y;->a:Lof/y;
 
     return-object p0
 .end method
@@ -909,7 +905,7 @@
         }
     .end annotation
 
-    sget-object p0, Llf/w;->a:Llf/w;
+    sget-object p0, Lof/x;->a:Lof/x;
 
     return-object p0
 .end method
@@ -1593,12 +1589,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1666,7 +1661,7 @@
 
     if-ne p0, v1, :cond_0
 
-    move v0, v1
+    return v1
 
     :cond_0
     return v0
@@ -1719,7 +1714,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 6
     :cond_0
@@ -1735,7 +1730,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

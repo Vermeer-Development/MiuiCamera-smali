@@ -28,7 +28,7 @@
 
     new-instance v0, Lmiuix/appcompat/widget/TextView$a;
 
-    const-string/jumbo v1, "textColorInAnim"
+    const-string v1, "textColorInAnim"
 
     invoke-direct {v0, v1}, Lmiuix/animation/property/ColorProperty;-><init>(Ljava/lang/String;)V
 

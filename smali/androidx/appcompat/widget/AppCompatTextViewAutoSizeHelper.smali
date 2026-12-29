@@ -146,7 +146,7 @@
 
     if-nez p0, :cond_0
 
-    return-object p1
+    goto :goto_1
 
     :cond_0
     invoke-static {p1}, Ljava/util/Arrays;->sort([I)V
@@ -194,6 +194,7 @@
 
     if-ne p0, v2, :cond_3
 
+    :goto_1
     return-object p1
 
     :cond_3
@@ -203,7 +204,7 @@
 
     new-array p1, p0, [I
 
-    :goto_1
+    :goto_2
     if-ge v1, p0, :cond_4
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -220,7 +221,7 @@
 
     add-int/lit8 v1, v1, 0x1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     return-object p1
@@ -317,7 +318,7 @@
 .end method
 
 .method private static getTextViewMethod(Ljava/lang/String;)Ljava/lang/reflect/Method;
-    .locals 4
+    .locals 3
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -325,70 +326,73 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    const/4 v0, 0x0
-
     :try_start_0
+    sget-object v0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->sTextViewMethodByNameCache:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v0, p0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/reflect/Method;
+
+    if-nez v0, :cond_0
+
+    const-class v0, Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Class;
+
+    invoke-virtual {v0, p0, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
     sget-object v1, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->sTextViewMethodByNameCache:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/reflect/Method;
-
-    if-nez v1, :cond_0
-
-    const-class v1, Landroid/widget/TextView;
-
-    invoke-virtual {v1, p0, v0}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
-    const/4 v2, 0x1
-
-    invoke-virtual {v1, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    sget-object v2, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->sTextViewMethodByNameCache:Ljava/util/concurrent/ConcurrentHashMap;
-
-    invoke-virtual {v2, p0, v1}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, p0, v0}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object v0
 
     :catch_0
-    move-exception v1
+    move-exception v0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
+    return-object v0
+
     :goto_0
-    return-object v1
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    :goto_1
-    new-instance v2, Ljava/lang/StringBuilder;
+    const-string v2, "Failed to retrieve TextView#"
 
-    const-string v3, "Failed to retrieve TextView#"
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string p0, "() method"
 
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    const-string v2, "ACTVAutoSizeHelper"
+    const-string v1, "ACTVAutoSizeHelper"
 
-    invoke-static {v2, p0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v1, p0, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    return-object v0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 .method public static invokeAndReturnWithDefault(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;
@@ -431,29 +435,28 @@
 
     const/4 v2, 0x0
 
+    new-array v2, v2, [Ljava/lang/Object;
+
     invoke-virtual {v1, p0, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p2
+    move-result-object p0
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_2
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
-    :goto_0
+    :catchall_0
+    move-exception p0
+
     throw p0
 
-    :goto_1
+    :goto_0
     const-string v1, "ACTVAutoSizeHelper"
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -472,7 +475,6 @@
 
     invoke-static {v1, p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_2
     return-object p2
 .end method
 
@@ -525,19 +527,19 @@
     iput-boolean v0, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mNeedsAutoSizeText:Z
 
     :try_start_0
-    const-string v0, "nullLayouts"
+    const-string v1, "nullLayouts"
 
-    invoke-static {v0}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->getTextViewMethod(Ljava/lang/String;)Ljava/lang/reflect/Method;
+    invoke-static {v1}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->getTextViewMethod(Ljava/lang/String;)Ljava/lang/reflect/Method;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget-object v1, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mTextView:Landroid/widget/TextView;
+    iget-object v2, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mTextView:Landroid/widget/TextView;
 
-    const/4 v2, 0x0
+    new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v2, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1010,7 +1012,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     iget-boolean v0, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mNeedsAutoSizeText:Z
@@ -1345,12 +1347,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1369,7 +1370,7 @@
 
     invoke-virtual {v0, p1, v3, p2, v8}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
-    move-result-object v0
+    move-result-object v5
 
     iget-object v1, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mTextView:Landroid/widget/TextView;
 
@@ -1381,21 +1382,19 @@
 
     move-object v4, p1
 
-    move-object v5, v0
-
     move v6, p2
 
     invoke-static/range {v1 .. v7}, Landroidx/core/view/ViewCompat;->saveAttributeDataForStyleable(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     sget p1, Landroidx/appcompat/R$styleable;->AppCompatTextView_autoSizeTextType:I
 
-    invoke-virtual {v0, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {v5, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result p2
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {v0, p1, v8}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {v5, p1, v8}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p1
 
@@ -1404,116 +1403,116 @@
     :cond_0
     sget p1, Landroidx/appcompat/R$styleable;->AppCompatTextView_autoSizeStepGranularity:I
 
-    invoke-virtual {v0, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {v5, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result p2
 
-    const/high16 v1, -0x40800000    # -1.0f
+    const/high16 v0, -0x40800000    # -1.0f
 
     if-eqz p2, :cond_1
 
-    invoke-virtual {v0, p1, v1}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {v5, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
     move-result p1
 
     goto :goto_0
 
     :cond_1
-    move p1, v1
+    move p1, v0
 
     :goto_0
     sget p2, Landroidx/appcompat/R$styleable;->AppCompatTextView_autoSizeMinTextSize:I
 
-    invoke-virtual {v0, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {v5, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v2
+    move-result v1
 
-    if-eqz v2, :cond_2
+    if-eqz v1, :cond_2
 
-    invoke-virtual {v0, p2, v1}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {v5, p2, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
     move-result p2
 
     goto :goto_1
 
     :cond_2
-    move p2, v1
+    move p2, v0
 
     :goto_1
-    sget v2, Landroidx/appcompat/R$styleable;->AppCompatTextView_autoSizeMaxTextSize:I
+    sget v1, Landroidx/appcompat/R$styleable;->AppCompatTextView_autoSizeMaxTextSize:I
 
-    invoke-virtual {v0, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_3
-
-    invoke-virtual {v0, v2, v1}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {v5, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v2
+
+    if-eqz v2, :cond_3
+
+    invoke-virtual {v5, v1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+
+    move-result v1
 
     goto :goto_2
 
     :cond_3
-    move v2, v1
+    move v1, v0
 
     :goto_2
-    sget v3, Landroidx/appcompat/R$styleable;->AppCompatTextView_autoSizePresetSizes:I
+    sget v2, Landroidx/appcompat/R$styleable;->AppCompatTextView_autoSizePresetSizes:I
 
-    invoke-virtual {v0, v3}, Landroid/content/res/TypedArray;->hasValue(I)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_4
-
-    invoke-virtual {v0, v3, v8}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {v5, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v3
 
-    if-lez v3, :cond_4
+    if-eqz v3, :cond_4
 
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v5, v2, v8}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
-    move-result-object v4
+    move-result v2
 
-    invoke-virtual {v4, v3}, Landroid/content/res/Resources;->obtainTypedArray(I)Landroid/content/res/TypedArray;
+    if-lez v2, :cond_4
+
+    invoke-virtual {v5}, Landroid/content/res/TypedArray;->getResources()Landroid/content/res/Resources;
 
     move-result-object v3
 
-    invoke-direct {p0, v3}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->setupAutoSizeUniformPresetSizes(Landroid/content/res/TypedArray;)V
+    invoke-virtual {v3, v2}, Landroid/content/res/Resources;->obtainTypedArray(I)Landroid/content/res/TypedArray;
 
-    invoke-virtual {v3}, Landroid/content/res/TypedArray;->recycle()V
+    move-result-object v2
+
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->setupAutoSizeUniformPresetSizes(Landroid/content/res/TypedArray;)V
+
+    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
 
     :cond_4
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v5}, Landroid/content/res/TypedArray;->recycle()V
 
     invoke-direct {p0}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->supportsAutoSizeText()Z
 
-    move-result v0
+    move-result v2
 
-    if-eqz v0, :cond_9
+    if-eqz v2, :cond_a
 
-    iget v0, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mAutoSizeTextType:I
+    iget v2, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mAutoSizeTextType:I
 
     const/4 v3, 0x1
 
-    if-ne v0, v3, :cond_a
+    if-ne v2, v3, :cond_9
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mHasPresetAutoSizeValues:Z
+    iget-boolean v2, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mHasPresetAutoSizeValues:Z
 
-    if-nez v0, :cond_8
+    if-nez v2, :cond_8
 
-    iget-object v0, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mContext:Landroid/content/Context;
+    iget-object v2, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mContext:Landroid/content/Context;
 
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object v2
 
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object v0
+    move-result-object v2
 
-    cmpl-float v3, p2, v1
+    cmpl-float v3, p2, v0
 
     const/4 v4, 0x2
 
@@ -1521,41 +1520,40 @@
 
     const/high16 p2, 0x41400000    # 12.0f
 
-    invoke-static {v4, p2, v0}, Landroid/util/TypedValue;->applyDimension(IFLandroid/util/DisplayMetrics;)F
+    invoke-static {v4, p2, v2}, Landroid/util/TypedValue;->applyDimension(IFLandroid/util/DisplayMetrics;)F
 
     move-result p2
 
     :cond_5
-    cmpl-float v3, v2, v1
+    cmpl-float v3, v1, v0
 
     if-nez v3, :cond_6
 
-    const/high16 v2, 0x42e00000    # 112.0f
+    const/high16 v1, 0x42e00000    # 112.0f
 
-    invoke-static {v4, v2, v0}, Landroid/util/TypedValue;->applyDimension(IFLandroid/util/DisplayMetrics;)F
+    invoke-static {v4, v1, v2}, Landroid/util/TypedValue;->applyDimension(IFLandroid/util/DisplayMetrics;)F
 
-    move-result v2
+    move-result v1
 
     :cond_6
-    cmpl-float v0, p1, v1
+    cmpl-float v0, p1, v0
 
     if-nez v0, :cond_7
 
     const/high16 p1, 0x3f800000    # 1.0f
 
     :cond_7
-    invoke-direct {p0, p2, v2, p1}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->validateAndSetAutoSizeTextTypeUniformConfiguration(FFF)V
+    invoke-direct {p0, p2, v1, p1}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->validateAndSetAutoSizeTextTypeUniformConfiguration(FFF)V
 
     :cond_8
     invoke-direct {p0}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->setupAutoSizeText()Z
 
-    goto :goto_3
-
     :cond_9
-    iput v8, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mAutoSizeTextType:I
+    return-void
 
     :cond_a
-    :goto_3
+    iput v8, p0, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->mAutoSizeTextType:I
+
     return-void
 .end method
 
@@ -1718,7 +1716,7 @@
 
     invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p2, p1}, LVa/a;->j(Ljava/lang/StringBuilder;[I)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/F;->g(Ljava/lang/StringBuilder;[I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1798,14 +1796,14 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->autoSizeText()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
     const-string v0, "Unknown auto-size text type: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1817,7 +1815,6 @@
     invoke-direct {p0}, Landroidx/appcompat/widget/AppCompatTextViewAutoSizeHelper;->clearAutoSizeConfiguration()V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

@@ -200,7 +200,7 @@
 
     const-string v1, ", gradientsColor=0}"
 
-    invoke-static {v0, v1, p0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 
@@ -246,7 +246,7 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     array-length v0, p0
@@ -277,6 +277,5 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method

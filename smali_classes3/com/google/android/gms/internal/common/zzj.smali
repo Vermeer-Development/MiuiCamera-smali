@@ -13,9 +13,6 @@
 
 # instance fields
 .field private zza:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private zzb:I
 
@@ -135,16 +132,11 @@
 .end method
 
 .method public abstract zza()Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public final zzb()Ljava/lang/Object;
     .locals 1
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     const/4 v0, 0x3

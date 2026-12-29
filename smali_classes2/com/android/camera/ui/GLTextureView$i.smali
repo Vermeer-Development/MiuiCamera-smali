@@ -42,7 +42,7 @@
 
     const-string v0, " failed"
 
-    invoke-static {p0, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -54,7 +54,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -221,7 +221,9 @@
     :goto_1
     invoke-static {v1, v0, p0}, Landroid/opengl/GLDebugHelper;->wrap(Ljavax/microedition/khronos/opengles/GL;ILjava/io/Writer;)Ljavax/microedition/khronos/opengles/GL;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_2
     return-object v1
@@ -366,7 +368,7 @@
 
     invoke-static {v3, p0, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    return v1
+    goto :goto_3
 
     :cond_2
     const/4 p0, 0x1
@@ -392,6 +394,7 @@
     invoke-static {v3, p0, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_4
+    :goto_3
     return v1
 
     :cond_5
@@ -600,13 +603,13 @@
 .end method
 
 .method public final f()V
-    .locals 17
+    .locals 16
 
     move-object/from16 v0, p0
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "start() tid="
+    const-string v2, "start() tid="
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -672,174 +675,162 @@
 
     check-cast v1, Lcom/android/camera/ui/GLTextureView;
 
-    const/4 v3, 0x0
+    sget-object v3, Ljavax/microedition/khronos/egl/EGL10;->EGL_NO_CONTEXT:Ljavax/microedition/khronos/egl/EGLContext;
+
+    const/4 v5, 0x0
 
     if-nez v1, :cond_0
 
-    iput-object v3, v0, Lcom/android/camera/ui/GLTextureView$i;->e:Ljavax/microedition/khronos/egl/EGLConfig;
+    iput-object v5, v0, Lcom/android/camera/ui/GLTextureView$i;->e:Ljavax/microedition/khronos/egl/EGLConfig;
 
-    iput-object v3, v0, Lcom/android/camera/ui/GLTextureView$i;->f:Ljavax/microedition/khronos/egl/EGLContext;
+    iput-object v5, v0, Lcom/android/camera/ui/GLTextureView$i;->f:Ljavax/microedition/khronos/egl/EGLContext;
 
     goto/16 :goto_4
 
     :cond_0
-    iget-object v5, v1, Lcom/android/camera/ui/GLTextureView;->h:Lcom/android/camera/ui/GLTextureView$e;
+    iget-object v6, v1, Lcom/android/camera/ui/GLTextureView;->h:Lcom/android/camera/ui/GLTextureView$e;
 
-    iget-object v12, v0, Lcom/android/camera/ui/GLTextureView$i;->b:Ljavax/microedition/khronos/egl/EGL10;
+    iget-object v7, v0, Lcom/android/camera/ui/GLTextureView$i;->b:Ljavax/microedition/khronos/egl/EGL10;
 
-    iget-object v13, v0, Lcom/android/camera/ui/GLTextureView$i;->c:Ljavax/microedition/khronos/egl/EGLDisplay;
+    iget-object v8, v0, Lcom/android/camera/ui/GLTextureView$i;->c:Ljavax/microedition/khronos/egl/EGLDisplay;
 
-    check-cast v5, Lcom/android/camera/ui/GLTextureView$a;
+    check-cast v6, Lcom/android/camera/ui/GLTextureView$a;
 
-    const/4 v6, 0x1
+    const/4 v9, 0x1
 
-    new-array v14, v6, [I
+    new-array v12, v9, [I
 
-    iget-object v8, v5, Lcom/android/camera/ui/GLTextureView$a;->a:[I
-
-    const/4 v9, 0x0
+    iget-object v9, v6, Lcom/android/camera/ui/GLTextureView$a;->a:[I
 
     const/4 v10, 0x0
 
-    move-object v6, v12
+    const/4 v11, 0x0
 
-    move-object v7, v13
+    invoke-interface/range {v7 .. v12}, Ljavax/microedition/khronos/egl/EGL10;->eglChooseConfig(Ljavax/microedition/khronos/egl/EGLDisplay;[I[Ljavax/microedition/khronos/egl/EGLConfig;I[I)Z
 
-    move-object v11, v14
+    move-result v9
 
-    invoke-interface/range {v6 .. v11}, Ljavax/microedition/khronos/egl/EGL10;->eglChooseConfig(Ljavax/microedition/khronos/egl/EGLDisplay;[I[Ljavax/microedition/khronos/egl/EGLConfig;I[I)Z
+    if-eqz v9, :cond_a
 
-    move-result v6
+    aget v11, v12, v2
 
-    if-eqz v6, :cond_a
+    if-lez v11, :cond_9
 
-    aget v15, v14, v2
+    new-array v10, v11, [Ljavax/microedition/khronos/egl/EGLConfig;
 
-    if-lez v15, :cond_9
+    iget-object v9, v6, Lcom/android/camera/ui/GLTextureView$a;->a:[I
 
-    new-array v11, v15, [Ljavax/microedition/khronos/egl/EGLConfig;
+    invoke-interface/range {v7 .. v12}, Ljavax/microedition/khronos/egl/EGL10;->eglChooseConfig(Ljavax/microedition/khronos/egl/EGLDisplay;[I[Ljavax/microedition/khronos/egl/EGLConfig;I[I)Z
 
-    iget-object v8, v5, Lcom/android/camera/ui/GLTextureView$a;->a:[I
+    move-result v9
 
-    move-object v6, v12
+    if-eqz v9, :cond_8
 
-    move-object v7, v13
+    check-cast v6, Lcom/android/camera/ui/GLTextureView$b;
 
-    move-object v9, v11
-
-    move v10, v15
-
-    move-object/from16 v16, v11
-
-    move-object v11, v14
-
-    invoke-interface/range {v6 .. v11}, Ljavax/microedition/khronos/egl/EGL10;->eglChooseConfig(Ljavax/microedition/khronos/egl/EGLDisplay;[I[Ljavax/microedition/khronos/egl/EGLConfig;I[I)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_8
-
-    check-cast v5, Lcom/android/camera/ui/GLTextureView$b;
-
-    move v6, v2
+    move v9, v2
 
     :goto_0
-    if-ge v6, v15, :cond_2
+    if-ge v9, v11, :cond_2
 
-    aget-object v7, v16, v6
+    aget-object v12, v10, v9
 
-    const/16 v8, 0x3025
+    const/16 v13, 0x3025
 
-    invoke-virtual {v5, v12, v13, v7, v8}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
+    invoke-virtual {v6, v7, v8, v12, v13}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
 
-    move-result v8
+    move-result v13
 
-    const/16 v9, 0x3026
+    const/16 v14, 0x3026
 
-    invoke-virtual {v5, v12, v13, v7, v9}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
+    invoke-virtual {v6, v7, v8, v12, v14}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
 
-    move-result v9
+    move-result v14
 
-    iget v10, v5, Lcom/android/camera/ui/GLTextureView$b;->g:I
+    iget v15, v6, Lcom/android/camera/ui/GLTextureView$b;->g:I
 
-    if-lt v8, v10, :cond_1
+    if-lt v13, v15, :cond_1
 
-    if-ltz v9, :cond_1
+    if-ltz v14, :cond_1
 
-    const/16 v8, 0x3024
+    const/16 v13, 0x3024
 
-    invoke-virtual {v5, v12, v13, v7, v8}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
+    invoke-virtual {v6, v7, v8, v12, v13}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
 
-    move-result v8
+    move-result v13
 
-    const/16 v9, 0x3023
+    const/16 v14, 0x3023
 
-    invoke-virtual {v5, v12, v13, v7, v9}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
+    invoke-virtual {v6, v7, v8, v12, v14}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
 
-    move-result v9
+    move-result v14
 
-    const/16 v10, 0x3022
+    const/16 v15, 0x3022
 
-    invoke-virtual {v5, v12, v13, v7, v10}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
+    invoke-virtual {v6, v7, v8, v12, v15}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
 
-    move-result v10
+    move-result v15
 
-    const/16 v11, 0x3021
+    const/16 v5, 0x3021
 
-    invoke-virtual {v5, v12, v13, v7, v11}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
+    invoke-virtual {v6, v7, v8, v12, v5}, Lcom/android/camera/ui/GLTextureView$b;->a(Ljavax/microedition/khronos/egl/EGL10;Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;I)I
 
-    move-result v11
+    move-result v5
 
-    iget v14, v5, Lcom/android/camera/ui/GLTextureView$b;->d:I
+    iget v2, v6, Lcom/android/camera/ui/GLTextureView$b;->d:I
 
-    if-ne v8, v14, :cond_1
+    if-ne v13, v2, :cond_1
 
-    iget v8, v5, Lcom/android/camera/ui/GLTextureView$b;->e:I
+    iget v2, v6, Lcom/android/camera/ui/GLTextureView$b;->e:I
 
-    if-ne v9, v8, :cond_1
+    if-ne v14, v2, :cond_1
 
-    iget v8, v5, Lcom/android/camera/ui/GLTextureView$b;->f:I
+    iget v2, v6, Lcom/android/camera/ui/GLTextureView$b;->f:I
 
-    if-ne v10, v8, :cond_1
+    if-ne v15, v2, :cond_1
 
-    if-nez v11, :cond_1
+    if-nez v5, :cond_1
 
     goto :goto_1
 
     :cond_1
-    add-int/lit8 v6, v6, 0x1
+    add-int/lit8 v9, v9, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v5, 0x0
 
     goto :goto_0
 
     :cond_2
-    move-object v7, v3
+    const/4 v12, 0x0
 
     :goto_1
-    if-eqz v7, :cond_7
+    if-eqz v12, :cond_7
 
-    iput-object v7, v0, Lcom/android/camera/ui/GLTextureView$i;->e:Ljavax/microedition/khronos/egl/EGLConfig;
+    iput-object v12, v0, Lcom/android/camera/ui/GLTextureView$i;->e:Ljavax/microedition/khronos/egl/EGLConfig;
 
-    iget-object v5, v1, Lcom/android/camera/ui/GLTextureView;->e:Lcom/android/camera/ui/GLTextureView$g;
+    iget-object v2, v1, Lcom/android/camera/ui/GLTextureView;->e:Lcom/android/camera/ui/GLTextureView$g;
 
-    if-nez v5, :cond_3
+    if-nez v2, :cond_3
 
-    move-object v5, v3
+    const/4 v2, 0x0
 
     goto :goto_2
 
     :cond_3
-    invoke-interface {v5}, Lcom/android/camera/ui/GLTextureView$g;->b()Ljavax/microedition/khronos/egl/EGLContext;
+    invoke-interface {v2}, Lcom/android/camera/ui/GLTextureView$g;->d()Ljavax/microedition/khronos/egl/EGLContext;
 
-    move-result-object v5
+    move-result-object v2
 
     :goto_2
     iget-object v1, v1, Lcom/android/camera/ui/GLTextureView;->i:Lcom/android/camera/ui/GLTextureView$f;
 
-    iget-object v6, v0, Lcom/android/camera/ui/GLTextureView$i;->b:Ljavax/microedition/khronos/egl/EGL10;
+    iget-object v5, v0, Lcom/android/camera/ui/GLTextureView$i;->b:Ljavax/microedition/khronos/egl/EGL10;
 
-    iget-object v7, v0, Lcom/android/camera/ui/GLTextureView$i;->c:Ljavax/microedition/khronos/egl/EGLDisplay;
+    iget-object v6, v0, Lcom/android/camera/ui/GLTextureView$i;->c:Ljavax/microedition/khronos/egl/EGLDisplay;
 
-    iget-object v8, v0, Lcom/android/camera/ui/GLTextureView$i;->e:Ljavax/microedition/khronos/egl/EGLConfig;
+    iget-object v7, v0, Lcom/android/camera/ui/GLTextureView$i;->e:Ljavax/microedition/khronos/egl/EGLConfig;
 
     check-cast v1, Lcom/android/camera/ui/GLTextureView$c;
 
@@ -847,17 +838,17 @@
 
     iget v1, v1, Lcom/android/camera/ui/GLTextureView;->l:I
 
-    const/16 v9, 0x3038
+    const/16 v8, 0x3038
 
-    const/16 v10, 0x3098
+    const/16 v9, 0x3098
 
-    filled-new-array {v10, v1, v9}, [I
+    filled-new-array {v9, v1, v8}, [I
 
-    move-result-object v9
+    move-result-object v8
 
-    if-nez v5, :cond_4
+    if-nez v2, :cond_4
 
-    sget-object v5, Ljavax/microedition/khronos/egl/EGL10;->EGL_NO_CONTEXT:Ljavax/microedition/khronos/egl/EGLContext;
+    move-object v2, v3
 
     :cond_4
     if-eqz v1, :cond_5
@@ -865,10 +856,10 @@
     goto :goto_3
 
     :cond_5
-    move-object v9, v3
+    const/4 v8, 0x0
 
     :goto_3
-    invoke-interface {v6, v7, v8, v5, v9}, Ljavax/microedition/khronos/egl/EGL10;->eglCreateContext(Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;Ljavax/microedition/khronos/egl/EGLContext;[I)Ljavax/microedition/khronos/egl/EGLContext;
+    invoke-interface {v5, v6, v7, v2, v8}, Ljavax/microedition/khronos/egl/EGL10;->eglCreateContext(Ljavax/microedition/khronos/egl/EGLDisplay;Ljavax/microedition/khronos/egl/EGLConfig;Ljavax/microedition/khronos/egl/EGLContext;[I)Ljavax/microedition/khronos/egl/EGLContext;
 
     move-result-object v1
 
@@ -879,48 +870,52 @@
 
     if-eqz v1, :cond_6
 
-    sget-object v5, Ljavax/microedition/khronos/egl/EGL10;->EGL_NO_CONTEXT:Ljavax/microedition/khronos/egl/EGLContext;
-
-    if-eq v1, v5, :cond_6
+    if-eq v1, v3, :cond_6
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v5, "createContext "
+    const-string v2, "createContext "
 
-    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v5, v0, Lcom/android/camera/ui/GLTextureView$i;->f:Ljavax/microedition/khronos/egl/EGLContext;
+    iget-object v2, v0, Lcom/android/camera/ui/GLTextureView$i;->f:Ljavax/microedition/khronos/egl/EGLContext;
 
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string v5, " tid="
+    const-string v2, " tid="
 
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v5
+    move-result-object v2
 
-    invoke-virtual {v5}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {v2}, Ljava/lang/Thread;->getId()J
 
-    move-result-wide v5
+    move-result-wide v2
 
-    invoke-virtual {v1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
+    const/4 v2, 0x0
+
     new-array v2, v2, [Ljava/lang/Object;
 
     invoke-static {v4, v1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-object v3, v0, Lcom/android/camera/ui/GLTextureView$i;->d:Ljavax/microedition/khronos/egl/EGLSurface;
+    const/4 v1, 0x0
+
+    iput-object v1, v0, Lcom/android/camera/ui/GLTextureView$i;->d:Ljavax/microedition/khronos/egl/EGLSurface;
 
     return-void
 
     :cond_6
-    iput-object v3, v0, Lcom/android/camera/ui/GLTextureView$i;->f:Ljavax/microedition/khronos/egl/EGLContext;
+    const/4 v1, 0x0
+
+    iput-object v1, v0, Lcom/android/camera/ui/GLTextureView$i;->f:Ljavax/microedition/khronos/egl/EGLContext;
 
     iget-object v0, v0, Lcom/android/camera/ui/GLTextureView$i;->b:Ljavax/microedition/khronos/egl/EGL10;
 

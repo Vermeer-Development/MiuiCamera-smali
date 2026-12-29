@@ -84,38 +84,14 @@
     return-void
 .end method
 
-.method public static a()Z
-    .locals 2
-
-    sget-object v0, Lcom/android/camera/ThermalDetector$b;->a:Lcom/android/camera/ThermalDetector;
-
-    iget v0, v0, Lcom/android/camera/ThermalDetector;->a:I
-
-    div-int/lit16 v0, v0, 0x3e8
-
-    const/16 v1, 0x2e
-
-    if-lt v0, v1, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    return v0
-.end method
-
 
 # virtual methods
-.method public final b(I)V
+.method public final a(I)V
     .locals 3
 
-    const-string v0, "onThermalNotification stage="
+    const-string/jumbo v0, "onThermalNotification stage="
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -140,21 +116,21 @@
 
     move-result-object p0
 
-    new-instance v0, LA/l;
+    new-instance v0, LC/k;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x3
 
-    invoke-direct {v0, v1}, LA/l;-><init>(I)V
+    invoke-direct {v0, v1}, LC/k;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/Y3;
+    new-instance v0, LC/y3;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, v1}, LA/Y3;-><init>(II)V
+    invoke-direct {v0, p1, v1}, LC/y3;-><init>(II)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -188,13 +164,13 @@
 
     sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sSDKScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v0, LA/k;
+    new-instance v0, LC/V;
 
     const/4 v1, 0x2
 
-    invoke-direct {v0, p0, v1}, LA/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/V;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_0
     return-void

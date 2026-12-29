@@ -44,7 +44,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -60,7 +60,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -120,10 +120,10 @@
     return-void
 .end method
 
-.method public static synthetic a(Lr2/f;ILf0/k0;)Ljava/lang/Boolean;
+.method public static synthetic a(Lt2/e;ILh0/p0;)Ljava/lang/Boolean;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateView$3(Lr2/f;ILf0/k0;)Ljava/lang/Boolean;
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateView$3(Lt2/e;ILh0/p0;)Ljava/lang/Boolean;
 
     move-result-object p0
 
@@ -139,7 +139,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lr2/f;
+    check-cast v0, Lt2/e;
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->TAG:Ljava/lang/String;
 
@@ -149,7 +149,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v0, v0, Lr2/f;->c:I
+    iget v0, v0, Lt2/e;->c:I
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -177,7 +177,7 @@
 
     const-string v1, "applyInsert: configItem,"
 
-    invoke-static {p1, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -206,7 +206,7 @@
 
     const-string v1, "applyInsert: activeIndex,"
 
-    invoke-static {p1, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -246,33 +246,33 @@
     return p0
 .end method
 
-.method public static synthetic b(Lr2/f;Lf0/k0;)V
+.method public static synthetic b(Lt2/e;Lh0/p0;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$setData$1(Lr2/f;Lf0/k0;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$setData$1(Lt2/e;Lh0/p0;)V
 
     return-void
 .end method
 
-.method public static synthetic c(Lz/b;)Landroid/graphics/ColorFilter;
+.method public static synthetic c(LB/b;)Landroid/graphics/ColorFilter;
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateThemeColor$6(Lz/b;)Landroid/graphics/ColorFilter;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateThemeColor$6(LB/b;)Landroid/graphics/ColorFilter;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private contains(Ljava/util/List;Lr2/f;)Z
+.method private contains(Ljava/util/List;Lt2/e;)Z
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;",
-            "Lr2/f;",
+            "Lt2/e;",
             ")Z"
         }
     .end annotation
@@ -307,9 +307,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lr2/f;
+    check-cast v0, Lt2/e;
 
-    invoke-virtual {p2, v0}, Lr2/f;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p2, v0}, Lt2/e;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -322,44 +322,42 @@
     return p0
 .end method
 
-.method public static synthetic d(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lr2/f;)Z
+.method public static synthetic d(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lt2/e;)Z
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateActiveTopItems$2(Lr2/f;)Z
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateActiveTopItems$2(Lt2/e;)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method public static synthetic e(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lr2/f;)Z
+.method public static synthetic e(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lt2/e;)Z
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$setData$0(Lr2/f;)Z
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$setData$0(Lt2/e;)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method public static synthetic f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lr2/f;II)V
+.method public static synthetic f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lt2/e;II)V
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$showJsonAnimation$4(Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lr2/f;II)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$showJsonAnimation$4(Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lt2/e;II)V
 
     return-void
 .end method
 
 .method private findViewByConfigItem(I)Landroid/view/View;
-    .locals 4
+    .locals 3
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTopBarView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
 
-    const/4 v1, 0x0
-
     if-nez v0, :cond_0
 
-    return-object v1
+    goto :goto_1
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
@@ -368,41 +366,39 @@
 
     if-gtz v0, :cond_1
 
-    return-object v1
+    goto :goto_1
 
     :cond_1
     const/4 v0, 0x0
 
     :goto_0
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTopBarView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTopBarView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
 
-    invoke-virtual {v2}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v2
+    move-result v1
 
-    if-ge v0, v2, :cond_3
+    if-ge v0, v1, :cond_3
 
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTopBarView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTopBarView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
 
-    invoke-virtual {v2, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    check-cast v2, Lt2/e;
 
-    move-result-object v3
+    if-eqz v2, :cond_2
 
-    check-cast v3, Lr2/f;
+    iget v2, v2, Lt2/e;->c:I
 
-    if-eqz v3, :cond_2
+    if-ne v2, p1, :cond_2
 
-    iget v3, v3, Lr2/f;->c:I
-
-    if-ne v3, p1, :cond_2
-
-    move-object v1, v2
-
-    goto :goto_1
+    return-object v1
 
     :cond_2
     add-int/lit8 v0, v0, 0x1
@@ -411,13 +407,15 @@
 
     :cond_3
     :goto_1
-    return-object v1
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
-.method public static synthetic g(ILz/b;)Ljava/lang/Integer;
+.method public static synthetic g(ILB/b;)Ljava/lang/Integer;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateThemeColor$5(ILz/b;)Ljava/lang/Integer;
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->lambda$updateThemeColor$5(ILB/b;)Ljava/lang/Integer;
 
     move-result-object p0
 
@@ -425,57 +423,57 @@
 .end method
 
 .method private getArrayIndex(Ljava/util/List;I)I
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;I)I"
         }
     .end annotation
-
-    const/4 p0, -0x1
 
     if-eqz p1, :cond_2
 
     invoke-interface {p1}, Ljava/util/List;->size()I
 
-    move-result v0
+    move-result p0
 
-    if-gtz v0, :cond_0
+    if-gtz p0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
     :goto_0
     invoke-interface {p1}, Ljava/util/List;->size()I
 
-    move-result v1
+    move-result v0
 
-    if-ge v0, v1, :cond_2
+    if-ge p0, v0, :cond_2
 
-    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {p1, p0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Lr2/f;
+    check-cast v0, Lt2/e;
 
-    iget v1, v1, Lr2/f;->c:I
+    iget v0, v0, Lt2/e;->c:I
 
-    if-ne p2, v1, :cond_1
+    if-ne p2, v0, :cond_1
 
-    return v0
+    return p0
 
     :cond_1
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 p0, p0, 0x1
 
     goto :goto_0
 
     :cond_2
     :goto_1
+    const/4 p0, -0x1
+
     return p0
 .end method
 
@@ -516,37 +514,36 @@
 
     const/16 p0, -0x100
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/high16 p0, -0x10000
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const p0, -0xbbbbbc
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const p0, -0x333334
 
-    goto :goto_0
+    return p0
 
     :cond_3
     const p0, -0xff0100
 
-    goto :goto_0
+    return p0
 
     :cond_4
     const p0, -0xffff01
 
-    goto :goto_0
+    return p0
 
     :cond_5
     const p0, -0xff0001
 
-    :goto_0
     return p0
 .end method
 
@@ -558,33 +555,31 @@
     return-object p0
 .end method
 
-.method private isConfigItemInvisible(Lr2/f;)Z
-    .locals 2
+.method private isConfigItemInvisible(Lt2/e;)Z
+    .locals 1
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    const/4 v0, 0x0
-
     if-eqz p1, :cond_2
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTempDisableItems:Ljava/util/List;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTempDisableItems:Ljava/util/List;
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mActiveTopItems:Ljava/util/List;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mActiveTopItems:Ljava/util/List;
 
-    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     goto :goto_0
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTempDisableItems:Ljava/util/List;
 
-    iget p1, p1, Lr2/f;->c:I
+    iget p1, p1, Lt2/e;->c:I
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -596,7 +591,7 @@
 
     if-nez p0, :cond_1
 
-    return v0
+    goto :goto_0
 
     :cond_1
     const/4 p0, 0x1
@@ -605,7 +600,9 @@
 
     :cond_2
     :goto_0
-    return v0
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method private static isListEmpty(Ljava/util/List;)Z
@@ -633,20 +630,19 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
-.method private lambda$setData$0(Lr2/f;)Z
+.method private lambda$setData$0(Lt2/e;)Z
     .locals 1
 
-    iget-object p1, p1, Lr2/f;->g:Lr2/f$c;
+    iget-object p1, p1, Lt2/e;->g:Lt2/e$c;
 
     const/4 v0, 0x0
 
@@ -657,7 +653,7 @@
     :cond_0
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {p1, p0}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {p1, p0}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p0
 
@@ -666,22 +662,24 @@
     return v0
 
     :cond_1
-    iget p0, p0, Lr2/g;->j:I
+    iget p0, p0, Lt2/f;->j:I
 
     if-nez p0, :cond_2
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     return v0
 .end method
 
-.method private static lambda$setData$1(Lr2/f;Lf0/k0;)V
+.method private static lambda$setData$1(Lt2/e;Lh0/p0;)V
     .locals 1
 
-    iget p0, p0, Lr2/f;->c:I
+    iget p0, p0, Lt2/e;->c:I
 
-    iget-object v0, p1, Lf0/k0;->a:Landroid/util/SparseIntArray;
+    iget-object v0, p1, Lh0/p0;->a:Landroid/util/SparseIntArray;
 
     invoke-virtual {v0, p0}, Landroid/util/SparseIntArray;->get(I)I
 
@@ -691,13 +689,13 @@
 
     const/4 v0, -0x1
 
-    invoke-virtual {p1, p0, v0}, Lf0/k0;->i(II)V
+    invoke-virtual {p1, p0, v0}, Lh0/p0;->i(II)V
 
     :cond_0
     return-void
 .end method
 
-.method private lambda$showJsonAnimation$4(Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lr2/f;II)V
+.method private lambda$showJsonAnimation$4(Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lt2/e;II)V
     .locals 4
 
     invoke-virtual {p1}, Lcom/airbnb/lottie/LottieAnimationView;->isAnimating()Z
@@ -709,11 +707,11 @@
     invoke-virtual {p1}, Lcom/airbnb/lottie/LottieAnimationView;->cancelAnimation()V
 
     :cond_0
-    iget-object v0, p2, Lr2/f;->g:Lr2/f$c;
+    iget-object v0, p2, Lt2/e;->g:Lt2/e$c;
 
     iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {v0, v1}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {v0, v1}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object v0
 
@@ -732,7 +730,7 @@
 
     const-string v2, "set animation is "
 
-    invoke-static {p3, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -752,21 +750,21 @@
 
     new-instance p4, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter$1;
 
-    invoke-direct {p4, p0, p2, p3, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter$1;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lr2/f;ILcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
+    invoke-direct {p4, p0, p2, p3, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter$1;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lt2/e;ILcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
 
     invoke-virtual {p1, p4}, Lcom/airbnb/lottie/LottieAnimationView;->addAnimatorListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    invoke-direct {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateThemeColor(Lr2/g;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
+    invoke-direct {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateThemeColor(Lt2/f;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
 
     invoke-virtual {p1}, Lcom/airbnb/lottie/LottieAnimationView;->playAnimation()V
 
     return-void
 .end method
 
-.method private lambda$updateActiveTopItems$2(Lr2/f;)Z
+.method private lambda$updateActiveTopItems$2(Lt2/e;)Z
     .locals 0
 
-    iget-object p1, p1, Lr2/f;->g:Lr2/f$c;
+    iget-object p1, p1, Lt2/e;->g:Lt2/e$c;
 
     if-nez p1, :cond_0
 
@@ -777,29 +775,28 @@
     :cond_0
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {p1, p0}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {p1, p0}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p0
 
     :goto_0
     if-eqz p0, :cond_1
 
-    iget p0, p0, Lr2/g;->j:I
+    iget p0, p0, Lt2/f;->j:I
 
     if-nez p0, :cond_1
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
-.method private static synthetic lambda$updateThemeColor$5(ILz/b;)Ljava/lang/Integer;
+.method private static synthetic lambda$updateThemeColor$5(ILB/b;)Ljava/lang/Integer;
     .locals 0
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -809,36 +806,36 @@
     return-object p0
 .end method
 
-.method private static lambda$updateThemeColor$6(Lz/b;)Landroid/graphics/ColorFilter;
+.method private static lambda$updateThemeColor$6(LB/b;)Landroid/graphics/ColorFilter;
     .locals 1
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
     const v0, 0x7f060b0e
 
-    invoke-virtual {p0, v0}, LY/a;->f(I)I
+    invoke-virtual {p0, v0}, La0/a;->f(I)I
 
     move-result v0
 
-    invoke-virtual {p0}, LY/a;->m()Z
+    invoke-virtual {p0}, La0/a;->m()Z
 
     move-result p0
 
     xor-int/lit8 p0, p0, 0x1
 
-    invoke-static {v0, p0}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v0, p0}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static lambda$updateView$3(Lr2/f;ILf0/k0;)Ljava/lang/Boolean;
+.method private static lambda$updateView$3(Lt2/e;ILh0/p0;)Ljava/lang/Boolean;
     .locals 5
 
-    iget p0, p0, Lr2/f;->c:I
+    iget p0, p0, Lt2/e;->c:I
 
-    iget-boolean v0, p2, Lf0/k0;->c:Z
+    iget-boolean v0, p2, Lh0/p0;->c:Z
 
     const/4 v1, 0x0
 
@@ -847,7 +844,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p2, p0}, Lf0/k0;->h(I)I
+    invoke-virtual {p2, p0}, Lh0/p0;->h(I)I
 
     move-result v0
 
@@ -859,7 +856,7 @@
 
     const-string v4, " newAnimId = "
 
-    invoke-static {p0, v0, v2, v3, v4}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v0, v2, v3, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -890,16 +887,16 @@
     return-object p0
 .end method
 
-.method private showJsonAnimation(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lr2/f;I)V
-    .locals 7
+.method private showJsonAnimation(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lt2/e;I)V
+    .locals 6
 
-    iget v4, p2, Lr2/f;->c:I
+    iget v4, p2, Lt2/e;->c:I
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->TAG:Ljava/lang/String;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "showJsonAnimation: holder = "
+    const-string v2, "showJsonAnimation: holder = "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -917,35 +914,33 @@
 
     iget-object p1, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
 
-    check-cast p1, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;
+    move-object v2, p1
 
-    new-instance v6, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/c;
+    check-cast v2, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;
 
-    move-object v0, v6
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;
 
     move-object v1, p0
-
-    move-object v2, p1
 
     move-object v3, p2
 
     move v5, p3
 
-    invoke-direct/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/c;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lr2/f;II)V
+    invoke-direct/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lt2/e;II)V
 
-    invoke-virtual {p1, v6}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v2, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
 
-.method private showJsonLastFrame(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lr2/f;I)V
+.method private showJsonLastFrame(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lt2/e;I)V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->TAG:Ljava/lang/String;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "showJsonLastFrame: "
+    const-string v2, "showJsonLastFrame: "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -967,7 +962,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTopItemAnimIds:Landroid/util/SparseIntArray;
 
-    iget v1, p2, Lr2/f;->c:I
+    iget v1, p2, Lt2/e;->c:I
 
     invoke-virtual {v0, v1}, Landroid/util/SparseIntArray;->get(I)I
 
@@ -981,17 +976,17 @@
 
     invoke-virtual {p1, p3}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object p2, p2, Lr2/f;->g:Lr2/f$c;
+    iget-object p2, p2, Lt2/e;->g:Lt2/e$c;
 
     if-eqz p2, :cond_0
 
     iget p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {p2, p3}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {p2, p3}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p2
 
-    invoke-direct {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateThemeColor(Lr2/g;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
+    invoke-direct {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateThemeColor(Lt2/f;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
 
     :cond_0
     return-void
@@ -1011,11 +1006,11 @@
 
     move-result-object v0
 
-    new-instance v1, LO1/g;
+    new-instance v1, LN0/P;
 
-    const/4 v2, 0x4
+    const/4 v2, 0x3
 
-    invoke-direct {v1, p0, v2}, LO1/g;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LN0/P;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
@@ -1036,7 +1031,7 @@
     return-void
 .end method
 
-.method private updateThemeColor(Lr2/g;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
+.method private updateThemeColor(Lt2/f;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
     .locals 5
 
     if-nez p1, :cond_0
@@ -1044,7 +1039,7 @@
     return-void
 
     :cond_0
-    iget-boolean p0, p1, Lr2/g;->h:Z
+    iget-boolean p0, p1, Lt2/f;->h:Z
 
     const/4 p1, 0x1
 
@@ -1057,11 +1052,11 @@
     goto :goto_0
 
     :cond_1
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const v0, 0x7f060ab5
 
-    invoke-virtual {p0, v0, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v0, p1}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -1070,7 +1065,7 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v1, Lr/e;
+    new-instance v1, Lt/e;
 
     const-string v2, "fill1"
 
@@ -1080,11 +1075,11 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lt/e;-><init>([Ljava/lang/String;)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v1, Lr/e;
+    new-instance v1, Lt/e;
 
     const-string v2, "fill2"
 
@@ -1092,11 +1087,11 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lt/e;-><init>([Ljava/lang/String;)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v1, Lr/e;
+    new-instance v1, Lt/e;
 
     const-string v2, "fill3"
 
@@ -1104,11 +1099,11 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lt/e;-><init>([Ljava/lang/String;)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v1, Lr/e;
+    new-instance v1, Lt/e;
 
     const-string v2, "fill4"
 
@@ -1116,11 +1111,11 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lt/e;-><init>([Ljava/lang/String;)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v1, Lr/e;
+    new-instance v1, Lt/e;
 
     const-string v2, "fill5"
 
@@ -1128,7 +1123,7 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lt/e;-><init>([Ljava/lang/String;)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -1147,9 +1142,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lr/e;
+    check-cast v1, Lt/e;
 
-    sget-object v2, Lm/p;->a:Landroid/graphics/PointF;
+    sget-object v2, Lo/p;->a:Landroid/graphics/PointF;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -1159,33 +1154,33 @@
 
     invoke-direct {v4, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/a;-><init>(I)V
 
-    invoke-virtual {p2, v1, v2, v4}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lr/e;Ljava/lang/Object;Lz/e;)V
+    invoke-virtual {p2, v1, v2, v4}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lt/e;Ljava/lang/Object;LB/e;)V
 
     goto :goto_1
 
     :cond_2
-    new-instance p0, Lr/e;
+    new-instance p0, Lt/e;
 
     filled-new-array {v3}, [Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lt/e;-><init>([Ljava/lang/String;)V
 
-    sget-object p1, Lm/p;->y:Landroid/graphics/ColorFilter;
+    sget-object p1, Lo/p;->y:Landroid/graphics/ColorFilter;
 
-    new-instance v0, LA3/E2;
+    new-instance v0, LC/H;
 
     const/16 v1, 0xc
 
-    invoke-direct {v0, v1}, LA3/E2;-><init>(I)V
+    invoke-direct {v0, v1}, LC/H;-><init>(I)V
 
-    invoke-virtual {p2, p0, p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lr/e;Ljava/lang/Object;Lz/e;)V
+    invoke-virtual {p2, p0, p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lt/e;Ljava/lang/Object;LB/e;)V
 
     return-void
 .end method
 
-.method private updateView(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lr2/f;)V
+.method private updateView(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lt2/e;)V
     .locals 6
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->TAG:Ljava/lang/String;
@@ -1208,41 +1203,41 @@
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p2, Lr2/f;->g:Lr2/f$c;
+    iget-object v0, p2, Lt2/e;->g:Lt2/e$c;
 
     iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {v0, v1}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {v0, v1}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v3, Lf0/k0;
+    const-class v3, Lh0/p0;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/k0;
+    check-cast v1, Lh0/p0;
 
-    iget v4, v0, Lr2/g;->e:I
+    iget v4, v0, Lt2/f;->e:I
 
     if-gtz v4, :cond_1
 
-    invoke-virtual {p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;->updateView(Lr2/g;)V
+    invoke-virtual {p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;->updateView(Lt2/f;)V
 
     return-void
 
     :cond_1
-    invoke-direct {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->isConfigItemInvisible(Lr2/f;)Z
+    invoke-direct {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->isConfigItemInvisible(Lt2/e;)Z
 
     move-result v0
 
@@ -1256,23 +1251,23 @@
     move v0, v2
 
     :goto_0
-    sget-boolean v5, LG7/b;->i:Z
+    sget-boolean v5, LI7/c;->i:Z
 
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    sget-object v5, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v5}, LG7/b;->R0()V
+    invoke-virtual {v5}, LI7/c;->Q0()V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v5
 
-    invoke-virtual {v5, v3}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v5, v3}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v3
 
-    new-instance v5, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;
+    new-instance v5, LC/f1;
 
-    invoke-direct {v5, p2, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;-><init>(Lr2/f;I)V
+    invoke-direct {v5, p2, v4}, LC/f1;-><init>(Lt2/e;I)V
 
     invoke-virtual {v3, v5}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1316,13 +1311,13 @@
 
     invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p2, p2, Lr2/f;->g:Lr2/f$c;
+    iget-object p2, p2, Lt2/e;->g:Lt2/e$c;
 
     if-eqz p2, :cond_3
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {p2, v0}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {p2, v0}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p2
 
@@ -1330,15 +1325,16 @@
 
     check-cast p1, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;
 
-    invoke-direct {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateThemeColor(Lr2/g;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
+    invoke-direct {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateThemeColor(Lt2/f;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;)V
 
     :cond_3
+    :goto_1
     return-void
 
     :cond_4
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mTopItemAnimIds:Landroid/util/SparseIntArray;
 
-    iget v5, p2, Lr2/f;->c:I
+    iget v5, p2, Lt2/e;->c:I
 
     invoke-virtual {v3, v5, v4}, Landroid/util/SparseIntArray;->put(II)V
 
@@ -1350,14 +1346,14 @@
 
     if-nez v3, :cond_5
 
-    invoke-virtual {v1, v5, v4}, Lf0/k0;->j(II)Z
+    invoke-virtual {v1, v5, v4}, Lh0/p0;->j(II)Z
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->showJsonLastFrame(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lr2/f;I)V
+    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->showJsonLastFrame(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lt2/e;I)V
 
     return-void
 
     :cond_5
-    invoke-virtual {v1, v5, v4}, Lf0/k0;->j(II)Z
+    invoke-virtual {v1, v5, v4}, Lh0/p0;->j(II)Z
 
     move-result v1
 
@@ -1387,14 +1383,13 @@
 
     if-eqz v1, :cond_6
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->showJsonAnimation(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lr2/f;I)V
+    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->showJsonAnimation(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lt2/e;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_6
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->showJsonLastFrame(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lr2/f;I)V
+    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->showJsonLastFrame(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lt2/e;I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1481,12 +1476,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1503,7 +1497,7 @@
 
     if-gtz v0, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mActiveTopItems:Ljava/util/List;
@@ -1512,34 +1506,33 @@
 
     move-result-object p1
 
-    check-cast p1, Lr2/f;
+    check-cast p1, Lt2/e;
 
-    iget-object p1, p1, Lr2/f;->g:Lr2/f$c;
+    iget-object p1, p1, Lt2/e;->g:Lt2/e$c;
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {p1, p0}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {p1, p0}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    iget-boolean p0, p0, Lr2/g;->l:Z
+    iget-boolean p0, p0, Lt2/f;->l:Z
 
     if-eqz p0, :cond_1
 
     const p0, 0x3ecccccd    # 0.4f
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/high16 p0, 0x3f800000    # 1.0f
 
-    :goto_0
     return p0
 
     :cond_2
-    :goto_1
+    :goto_0
     invoke-super {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$Adapter;->getItemViewType(I)I
 
     move-result p0
@@ -1571,9 +1564,9 @@
 
     move-result-object p0
 
-    check-cast p0, Lr2/f;
+    check-cast p0, Lt2/e;
 
-    iget p0, p0, Lr2/f;->a:I
+    iget p0, p0, Lt2/e;->a:I
 
     return p0
 
@@ -1610,9 +1603,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lr2/f;
+    check-cast p1, Lt2/e;
 
-    iget v0, p1, Lr2/f;->c:I
+    iget v0, p1, Lt2/e;->c:I
 
     const/16 v2, 0xaa
 
@@ -1655,22 +1648,22 @@
     goto :goto_0
 
     :cond_3
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->R0()V
+    invoke-virtual {v0}, LI7/c;->Q0()V
 
     goto :goto_0
 
     :cond_4
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->M4()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->O4()Z
 
     move-result v0
 
@@ -1681,11 +1674,11 @@
     goto :goto_0
 
     :cond_5
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->R0()V
+    invoke-virtual {v0}, LI7/c;->Q0()V
 
     const/4 v3, 0x2
 
@@ -1769,9 +1762,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lr2/f;
+    check-cast v0, Lt2/e;
 
-    invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->isConfigItemInvisible(Lr2/f;)Z
+    invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->isConfigItemInvisible(Lt2/e;)Z
 
     move-result v0
 
@@ -1826,12 +1819,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1864,7 +1856,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->TAG:Ljava/lang/String;
 
-    const-string/jumbo p1, "support config item is null or empty!"
+    const-string p1, "support config item is null or empty!"
 
     new-array v0, v1, [Ljava/lang/Object;
 
@@ -1890,7 +1882,7 @@
 
     const-string v4, "notifyTopBarItemChanged: "
 
-    invoke-static {p1, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1922,13 +1914,13 @@
 
     move-result-object v0
 
-    check-cast v0, Lr2/f;
+    check-cast v0, Lt2/e;
 
-    iget-object v0, v0, Lr2/f;->g:Lr2/f$c;
+    iget-object v0, v0, Lt2/e;->g:Lt2/e$c;
 
     iget v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {v0, v5}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {v0, v5}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object v0
 
@@ -1937,7 +1929,7 @@
     return v1
 
     :cond_3
-    iget v0, v0, Lr2/g;->j:I
+    iget v0, v0, Lt2/f;->j:I
 
     if-eqz v2, :cond_5
 
@@ -2040,7 +2032,7 @@
 
     if-eqz v0, :cond_0
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     .line 4
     :cond_0
@@ -2097,7 +2089,7 @@
 
     move-result-object p2
 
-    check-cast p2, Lr2/f;
+    check-cast p2, Lt2/e;
 
     .line 10
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->TAG:Ljava/lang/String;
@@ -2119,12 +2111,12 @@
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 11
-    iget-object v0, p2, Lr2/f;->g:Lr2/f$c;
+    iget-object v0, p2, Lt2/e;->g:Lt2/e$c;
 
     .line 12
     iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mCurrentMode:I
 
-    invoke-interface {v0, v1}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {v0, v1}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object v0
 
@@ -2169,7 +2161,7 @@
     move-result-object v1
 
     .line 16
-    iget v3, v0, Lr2/g;->f:I
+    iget v3, v0, Lt2/f;->f:I
 
     if-lez v3, :cond_4
 
@@ -2186,7 +2178,7 @@
 
     .line 18
     :cond_4
-    iget-object v1, v0, Lr2/g;->g:Ljava/lang/String;
+    iget-object v1, v0, Lt2/f;->g:Ljava/lang/String;
 
     .line 19
     invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -2199,7 +2191,7 @@
     iget-object v1, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
 
     .line 21
-    iget-object v3, v0, Lr2/g;->g:Ljava/lang/String;
+    iget-object v3, v0, Lt2/f;->g:Ljava/lang/String;
 
     .line 22
     invoke-virtual {v1, v3}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
@@ -2218,15 +2210,15 @@
     iput-object v1, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->text:Ljava/lang/String;
 
     .line 24
-    iget v1, p2, Lr2/f;->c:I
+    iget v1, p2, Lt2/e;->c:I
 
     iput v1, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->configItem:I
 
     .line 25
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateView(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lr2/f;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->updateView(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarViewHolder;Lt2/e;)V
 
     .line 26
-    iget v0, v0, Lr2/g;->j:I
+    iget v0, v0, Lt2/f;->j:I
 
     if-eqz v0, :cond_6
 
@@ -2243,20 +2235,20 @@
     invoke-virtual {p0, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 29
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
     .line 30
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     .line 31
-    invoke-virtual {p0}, LG7/b;->R0()V
+    invoke-virtual {p0}, LI7/c;->Q0()V
 
     .line 32
     iget-object p0, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
 
     invoke-virtual {p0, v2}, Landroid/view/View;->setEnabled(Z)V
 
-    goto :goto_1
+    return-void
 
     .line 33
     :cond_6
@@ -2279,13 +2271,13 @@
     invoke-virtual {p2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 36
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
     .line 37
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     .line 38
-    invoke-virtual {p0}, LG7/b;->R0()V
+    invoke-virtual {p0}, LI7/c;->Q0()V
 
     .line 39
     iget-object p0, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
@@ -2297,17 +2289,16 @@
     const p1, 0x3f4ccccd    # 0.8f
 
     .line 40
-    invoke-static {p1, p0}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {p1, p0}, LO/h;->j(F[Landroid/view/View;)V
 
-    :goto_1
     return-void
 
     .line 41
     :cond_7
-    :goto_2
+    :goto_1
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->TAG:Ljava/lang/String;
 
-    const-string/jumbo p1, "support config is null!"
+    const-string p1, "support config is null!"
 
     new-array p2, v2, [Ljava/lang/Object;
 
@@ -2348,7 +2339,7 @@
     const-string v0, "onCreateViewHolder: viewType="
 
     .line 3
-    invoke-static {p2, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2388,7 +2379,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;Z)V"
         }
     .end annotation
@@ -2433,11 +2424,11 @@
 
     move-result-object p1
 
-    new-instance p2, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
+    new-instance p2, LN0/t;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x2
 
-    invoke-direct {p2, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LN0/t;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p1, p2}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
@@ -2463,7 +2454,7 @@
 
     move-result p2
 
-    const-class v0, Lf0/k0;
+    const-class v0, Lh0/p0;
 
     if-nez p2, :cond_f
 
@@ -2512,11 +2503,11 @@
 
     move-result-object v3
 
-    check-cast v3, Lr2/f;
+    check-cast v3, Lt2/e;
 
     iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->mActiveTopItems:Ljava/util/List;
 
-    invoke-direct {p0, v4, v3}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->contains(Ljava/util/List;Lr2/f;)Z
+    invoke-direct {p0, v4, v3}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->contains(Ljava/util/List;Lt2/e;)Z
 
     move-result v4
 
@@ -2582,9 +2573,9 @@
 
     move-result-object v4
 
-    check-cast v4, Lr2/f;
+    check-cast v4, Lt2/e;
 
-    invoke-direct {p0, p2, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->contains(Ljava/util/List;Lr2/f;)Z
+    invoke-direct {p0, p2, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->contains(Ljava/util/List;Lt2/e;)Z
 
     move-result v5
 
@@ -2639,9 +2630,9 @@
 
     move-result-object v5
 
-    check-cast v5, Lr2/f;
+    check-cast v5, Lt2/e;
 
-    invoke-direct {p0, p2, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->contains(Ljava/util/List;Lr2/f;)Z
+    invoke-direct {p0, p2, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->contains(Ljava/util/List;Lt2/e;)Z
 
     move-result v6
 
@@ -2696,7 +2687,7 @@
 
     move-result-object v5
 
-    check-cast v5, Lr2/f;
+    check-cast v5, Lt2/e;
 
     move v6, v1
 
@@ -2715,9 +2706,9 @@
 
     move-result-object v7
 
-    check-cast v7, Lr2/f;
+    check-cast v7, Lt2/e;
 
-    invoke-virtual {v7, v5}, Lr2/f;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v5}, Lt2/e;->equals(Ljava/lang/Object;)Z
 
     move-result v7
 
@@ -2734,19 +2725,19 @@
 
     :cond_9
     :goto_6
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v6
 
-    invoke-virtual {v6, v0}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v6, v0}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v6
 
-    new-instance v7, LA3/H;
+    new-instance v7, LA2/B;
 
-    const/16 v8, 0x15
+    const/16 v8, 0x17
 
-    invoke-direct {v7, v5, v8}, LA3/H;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v7, v5, v8}, LA2/B;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v6, v7}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2786,7 +2777,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lr2/f;
+    check-cast v0, Lt2/e;
 
     invoke-virtual {p2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -2803,9 +2794,9 @@
 
     move-result-object v4
 
-    check-cast v4, Lr2/f;
+    check-cast v4, Lt2/e;
 
-    invoke-virtual {v4, v0}, Lr2/f;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v0}, Lt2/e;->equals(Ljava/lang/Object;)Z
 
     move-result v5
 
@@ -2848,7 +2839,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lr2/f;
+    check-cast v2, Lt2/e;
 
     invoke-interface {v0, p2, v2}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
@@ -2891,19 +2882,19 @@
 
     :cond_f
     :goto_9
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p2
 
-    invoke-virtual {p2, v0}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p2, v0}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, LV1/A;
+    new-instance v0, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1}, LV1/A;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

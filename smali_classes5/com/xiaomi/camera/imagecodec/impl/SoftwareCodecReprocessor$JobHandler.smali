@@ -52,7 +52,7 @@
 
     invoke-super {p0, p1}, Landroid/os/Handler;->handleMessage(Landroid/os/Message;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->access$100()Ljava/lang/String;
@@ -67,7 +67,7 @@
 
     invoke-static {p0}, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->access$400(Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->access$100()Ljava/lang/String;
@@ -91,6 +91,5 @@
     invoke-static {p0}, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->access$300(Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

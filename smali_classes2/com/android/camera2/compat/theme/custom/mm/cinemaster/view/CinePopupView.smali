@@ -131,7 +131,7 @@
 .method public static getPreviewWidth()I
     .locals 1
 
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -139,7 +139,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -150,7 +150,7 @@
     return v0
 
     :cond_0
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     return v0
 .end method
@@ -160,11 +160,11 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->popupConnectView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;
 
-    new-instance v1, LU1/a;
+    new-instance v1, LAc/h;
 
-    const/4 v2, 0x1
+    const/16 v2, 0x8
 
-    invoke-direct {v1, p0, v2}, LU1/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LAc/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->setStartBntClickEventListener(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView$ClickEventListener;)V
 
@@ -200,7 +200,7 @@
 
     const v1, 0x3ecccccd    # 0.4f
 
-    invoke-static {p1, v0, v1, v0}, LA/y3;->a(FFFF)F
+    invoke-static {p1, v0, v1, v0}, LA2/l;->c(FFFF)F
 
     move-result p1
 
@@ -274,7 +274,7 @@
     const/16 v7, 0x8
 
     .line 5
-    const-string/jumbo v8, "showAnim"
+    const-string v8, "showAnim"
 
     const-string v9, "oldAnim"
 
@@ -283,7 +283,7 @@
     if-ne p1, v4, :cond_0
 
     .line 6
-    invoke-static {v7}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v7}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -333,7 +333,7 @@
     move-result-object v5
 
     .line 14
-    invoke-static {v8, v6, v10, v11}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v8, v6, v10, v11}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v6
 
@@ -384,7 +384,7 @@
     iput p1, v2, Landroid/widget/RelativeLayout$LayoutParams;->height:I
 
     .line 18
-    sget p1, Ls0/e;->g:I
+    sget p1, Lu0/d;->g:I
 
     .line 19
     iput p1, v2, Landroid/widget/RelativeLayout$LayoutParams;->width:I
@@ -414,7 +414,7 @@
     sget-object v5, Lmiuix/animation/property/ViewProperty;->Y:Lmiuix/animation/property/ViewProperty;
 
     .line 25
-    sget v6, Ls0/e;->f:I
+    sget v6, Lu0/d;->f:I
 
     int-to-double v12, v6
 
@@ -436,7 +436,7 @@
     invoke-direct {v9, v8}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
 
     .line 29
-    sget v8, Ls0/e;->f:I
+    sget v8, Lu0/d;->f:I
 
     .line 30
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -488,7 +488,7 @@
 
     .line 33
     :cond_2
-    sget p1, Ls0/e;->f:I
+    sget p1, Lu0/d;->f:I
 
     .line 34
     iput p1, v2, Landroid/widget/RelativeLayout$LayoutParams;->height:I
@@ -734,6 +734,8 @@
 
     return-void
 
+    nop
+
     :array_0
     .array-data 4
         0x3f666666    # 0.9f
@@ -841,7 +843,7 @@
 
     sget-object v3, Lmiuix/animation/property/ViewProperty;->Y:Lmiuix/animation/property/ViewProperty;
 
-    sget v4, Ls0/e;->f:I
+    sget v4, Lu0/d;->f:I
 
     int-to-double v4, v4
 
@@ -935,7 +937,7 @@
         value = {
             "(",
             "Ljava/util/Set<",
-            "LI0/c;",
+            "LK0/c;",
             ">;)V"
         }
     .end annotation
@@ -963,9 +965,9 @@
 
     move-result-object v1
 
-    check-cast v1, LI0/c;
+    check-cast v1, LK0/c;
 
-    iget-object v1, v1, LI0/c;->d:Ljava/lang/String;
+    iget-object v1, v1, LK0/c;->d:Ljava/lang/String;
 
     new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView$ItemData;
 
@@ -1024,7 +1026,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f140520
+    const v4, 0x7f140569
 
     invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1124,7 +1126,7 @@
 
     const-string v0, "setShowDirection: showDirection = "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1154,7 +1156,7 @@
 
     const/16 p1, 0x8
 
-    invoke-static {p1}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -1194,7 +1196,7 @@
 
     invoke-virtual {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->setRootParam(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v1, -0x1
@@ -1215,7 +1217,7 @@
 
     iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
 
-    sget p1, Ls0/e;->g:I
+    sget p1, Lu0/d;->g:I
 
     iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->width:I
 
@@ -1248,10 +1250,10 @@
 
     invoke-virtual {p1, p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->setRootParam(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    sget p1, Ls0/e;->f:I
+    sget p1, Lu0/d;->f:I
 
     iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
 
@@ -1294,7 +1296,6 @@
     invoke-virtual {p1, v1, p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->setRootParam(II)V
 
     :cond_3
-    :goto_0
     return-void
 .end method
 

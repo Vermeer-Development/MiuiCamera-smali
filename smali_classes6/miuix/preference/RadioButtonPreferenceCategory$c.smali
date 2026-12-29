@@ -32,7 +32,7 @@
 
     iget-object p0, p0, Lmiuix/preference/RadioButtonPreferenceCategory$c;->b:Lmiuix/preference/RadioButtonPreference;
 
-    iput-object p1, p0, Lmiuix/preference/RadioButtonPreference;->i:LJi/f;
+    iput-object p1, p0, Lmiuix/preference/RadioButtonPreference;->i:LNi/f;
 
     return-void
 .end method

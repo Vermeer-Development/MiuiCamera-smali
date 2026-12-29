@@ -247,7 +247,7 @@
 
 # virtual methods
 .method public getCropMatrix(IIIIII)[F
-    .locals 7
+    .locals 6
 
     sub-int p0, p2, p6
 
@@ -255,7 +255,7 @@
 
     const/16 p6, 0x10
 
-    new-array v6, p6, [F
+    new-array v0, p6, [F
 
     sub-int/2addr p4, p3
 
@@ -291,7 +291,7 @@
 
     invoke-static {v2, p1}, Landroid/opengl/Matrix;->setIdentityM([FI)V
 
-    invoke-static {v6, p1}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+    invoke-static {v0, p1}, Landroid/opengl/Matrix;->setIdentityM([FI)V
 
     const/high16 p2, 0x3f800000    # 1.0f
 
@@ -307,11 +307,9 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     invoke-static/range {v0 .. v5}, Landroid/opengl/Matrix;->multiplyMM([FI[FI[FI)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public init(II)Z

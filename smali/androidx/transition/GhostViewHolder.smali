@@ -220,7 +220,7 @@
 
     if-lez p0, :cond_0
 
-    move v3, v4
+    return v4
 
     :cond_0
     return v3
@@ -229,7 +229,7 @@
     move v2, v3
 
     :goto_0
-    if-ge v2, v1, :cond_3
+    if-ge v2, v1, :cond_4
 
     .line 12
     invoke-static {v0, v2}, Landroidx/transition/ViewGroupUtils;->getChildDrawingOrder(Landroid/view/ViewGroup;I)I
@@ -243,23 +243,20 @@
 
     if-ne v5, p0, :cond_2
 
-    goto :goto_1
+    return v3
 
     :cond_2
-    if-ne v5, p1, :cond_4
+    if-ne v5, p1, :cond_3
+
+    return v4
 
     :cond_3
-    move v3, v4
-
-    goto :goto_1
-
-    :cond_4
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    :goto_1
-    return v3
+    :cond_4
+    return v4
 .end method
 
 .method private static isOnTop(Ljava/util/ArrayList;Ljava/util/ArrayList;)Z
@@ -361,10 +358,10 @@
 
     if-ne p0, v2, :cond_3
 
-    goto :goto_1
+    return v1
 
     :cond_3
-    move v1, v0
+    return v0
 
     :cond_4
     :goto_1
@@ -401,13 +398,12 @@
     :cond_0
     invoke-virtual {p0, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    :goto_1
     return-void
 .end method
 

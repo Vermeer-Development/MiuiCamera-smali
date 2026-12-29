@@ -54,7 +54,7 @@
 
     if-eq p1, p0, :cond_0
 
-    goto :goto_1
+    return-void
 
     :cond_0
     const-string p0, "msg move"
@@ -63,11 +63,11 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->p:Ll5/F;
+    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->p:Ln5/E;
 
-    invoke-virtual {p0, v3, v2}, Ll5/F;->A(ZZ)V
+    invoke-virtual {p0, v3, v2}, Ln5/E;->A(ZZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const-string p1, "msg touch timeOut"
@@ -76,28 +76,28 @@
 
     invoke-static {v1, p1, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p1, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->p:Ll5/F;
+    iget-object p1, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->p:Ln5/E;
 
-    invoke-virtual {p1}, Ll5/b;->isRunning()Z
+    invoke-virtual {p1}, Ln5/b;->isRunning()Z
 
     move-result p1
 
     if-nez p1, :cond_3
 
-    iget-object p1, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->p:Ll5/F;
+    iget-object p1, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->p:Ln5/E;
 
-    iget-object v0, p1, Ll5/b;->d:Ll5/v;
+    iget-object v0, p1, Ln5/b;->d:Ln5/u;
 
-    iget-boolean v0, v0, Ll5/v;->R:Z
+    iget-boolean v0, v0, Ln5/u;->R:Z
 
     if-eqz v0, :cond_2
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual {p1, v2, v3}, Ll5/F;->A(ZZ)V
+    invoke-virtual {p1, v2, v3}, Ln5/E;->A(ZZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     :goto_0
@@ -111,6 +111,5 @@
 
     invoke-virtual {p0, v2, v0, v1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    :goto_1
     return-void
 .end method

@@ -440,7 +440,7 @@
 
     invoke-virtual {v9, v12, v3, v8}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
-    new-instance v3, Landroid/graphics/YuvImage;
+    new-instance v11, Landroid/graphics/YuvImage;
 
     invoke-virtual {v5}, Landroid/media/Image;->getWidth()I
 
@@ -452,32 +452,30 @@
 
     const/16 v13, 0x11
 
-    move-object v11, v3
-
     invoke-direct/range {v11 .. v16}, Landroid/graphics/YuvImage;-><init>([BIII[I)V
 
-    new-instance v4, Ljava/io/ByteArrayOutputStream;
+    new-instance v3, Ljava/io/ByteArrayOutputStream;
 
-    invoke-direct {v4}, Ljava/io/ByteArrayOutputStream;-><init>()V
+    invoke-direct {v3}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
     :try_start_1
-    new-instance v8, Landroid/graphics/Rect;
+    new-instance v4, Landroid/graphics/Rect;
 
     invoke-virtual {v5}, Landroid/media/Image;->getWidth()I
 
-    move-result v9
+    move-result v8
 
     invoke-virtual {v5}, Landroid/media/Image;->getHeight()I
 
-    move-result v10
+    move-result v9
 
-    invoke-direct {v8, v6, v6, v9, v10}, Landroid/graphics/Rect;-><init>(IIII)V
+    invoke-direct {v4, v6, v6, v8, v9}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    invoke-virtual {v3, v8, v0, v4}, Landroid/graphics/YuvImage;->compressToJpeg(Landroid/graphics/Rect;ILjava/io/OutputStream;)Z
+    invoke-virtual {v11, v4, v0, v3}, Landroid/graphics/YuvImage;->compressToJpeg(Landroid/graphics/Rect;ILjava/io/OutputStream;)Z
 
-    iget-object v3, v1, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->mDataLock:Ljava/lang/Object;
+    iget-object v4, v1, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->mDataLock:Ljava/lang/Object;
 
-    monitor-enter v3
+    monitor-enter v4
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -488,9 +486,9 @@
 
     move-result-object v6
 
-    invoke-virtual {v4}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+    invoke-virtual {v3}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
-    move-result-object v4
+    move-result-object v3
 
     iget-object v8, v1, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->mCurrentProcessingData:Lcom/xiaomi/camera/imagecodec/ReprocessData;
 
@@ -498,9 +496,9 @@
 
     move-result-object v8
 
-    invoke-interface {v6, v4, v8}, Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;->onJpegAvailable([BLjava/lang/String;)V
+    invoke-interface {v6, v3, v8}, Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;->onJpegAvailable([BLjava/lang/String;)V
 
-    const-string v4, "jpeg quality %d return for %s. cost=%d"
+    const-string v3, "jpeg quality %d return for %s. cost=%d"
 
     invoke-static {v0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
@@ -528,7 +526,7 @@
 
     move-result-object v0
 
-    invoke-static {v4, v0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -536,14 +534,14 @@
 
     iput-object v7, v1, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->mCurrentProcessingData:Lcom/xiaomi/camera/imagecodec/ReprocessData;
 
-    monitor-exit v3
+    monitor-exit v4
 
     goto :goto_0
 
     :catchall_1
     move-exception v0
 
-    monitor-exit v3
+    monitor-exit v4
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -607,7 +605,7 @@
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
     :goto_1
-    invoke-direct/range {p0 .. p0}, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->doNextJob()V
+    invoke-direct {v1}, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->doNextJob()V
 
     sget-object v0, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->TAG:Ljava/lang/String;
 
@@ -688,7 +686,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     iget-object v2, p0, Lcom/xiaomi/camera/imagecodec/impl/SoftwareCodecReprocessor;->mRequestDispatchHandler:Landroid/os/Handler;
@@ -722,7 +720,7 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const-string v1, "doNextJob: send MSG_DO_NEXT_JOB"
@@ -735,10 +733,9 @@
 
     invoke-virtual {p0, v2, v0, v1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    :goto_0
     return-void
 
-    :goto_1
+    :goto_0
     :try_start_1
     monitor-exit v1
     :try_end_1
@@ -1001,7 +998,7 @@
 
     const-string v3, "@"
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 

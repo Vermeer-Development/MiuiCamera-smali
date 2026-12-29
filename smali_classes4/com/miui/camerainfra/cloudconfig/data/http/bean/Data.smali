@@ -4,7 +4,7 @@
 
 
 # annotations
-.annotation runtime LZ8/m;
+.annotation runtime Lb9/m;
     generateAdapter = true
 .end annotation
 
@@ -54,12 +54,12 @@
 .method public constructor <init>(JLjava/util/List;)V
     .locals 1
     .param p1    # J
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "maxVersion"
         .end annotation
     .end param
     .param p3    # Ljava/util/List;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "rules"
         .end annotation
     .end param
@@ -90,12 +90,12 @@
 .method public final copy(JLjava/util/List;)Lcom/miui/camerainfra/cloudconfig/data/http/bean/Data;
     .locals 0
     .param p1    # J
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "maxVersion"
         .end annotation
     .end param
     .param p3    # Ljava/util/List;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "rules"
         .end annotation
     .end param

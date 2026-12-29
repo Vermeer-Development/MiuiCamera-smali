@@ -150,15 +150,13 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 65
+    .locals 86
 
-    new-instance v7, Lcom/google/protobuf/FieldType;
+    new-instance v0, Lcom/google/protobuf/FieldType;
 
-    move-object v6, v7
+    sget-object v5, Lcom/google/protobuf/FieldType$Collection;->SCALAR:Lcom/google/protobuf/FieldType$Collection;
 
-    sget-object v24, Lcom/google/protobuf/FieldType$Collection;->SCALAR:Lcom/google/protobuf/FieldType$Collection;
-
-    sget-object v42, Lcom/google/protobuf/JavaType;->DOUBLE:Lcom/google/protobuf/JavaType;
+    sget-object v11, Lcom/google/protobuf/JavaType;->DOUBLE:Lcom/google/protobuf/JavaType;
 
     const-string v1, "DOUBLE"
 
@@ -166,939 +164,889 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v7
+    move-object v4, v5
 
-    move-object/from16 v4, v24
-
-    move-object/from16 v5, v42
+    move-object v5, v11
 
     invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v7, Lcom/google/protobuf/FieldType;->DOUBLE:Lcom/google/protobuf/FieldType;
+    move-object v5, v4
 
-    new-instance v8, Lcom/google/protobuf/FieldType;
+    sput-object v0, Lcom/google/protobuf/FieldType;->DOUBLE:Lcom/google/protobuf/FieldType;
 
-    move-object v7, v8
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v43, Lcom/google/protobuf/JavaType;->FLOAT:Lcom/google/protobuf/JavaType;
+    sget-object v17, Lcom/google/protobuf/JavaType;->FLOAT:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "FLOAT"
-
-    const/4 v2, 0x1
+    const-string v2, "FLOAT"
 
     const/4 v3, 0x1
 
-    move-object v0, v8
+    const/4 v4, 0x1
 
-    move-object/from16 v5, v43
+    move-object/from16 v6, v17
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v8, Lcom/google/protobuf/FieldType;->FLOAT:Lcom/google/protobuf/FieldType;
+    move-object/from16 v18, v1
 
-    new-instance v9, Lcom/google/protobuf/FieldType;
+    sput-object v18, Lcom/google/protobuf/FieldType;->FLOAT:Lcom/google/protobuf/FieldType;
 
-    move-object v8, v9
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v55, Lcom/google/protobuf/JavaType;->LONG:Lcom/google/protobuf/JavaType;
+    sget-object v24, Lcom/google/protobuf/JavaType;->LONG:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "INT64"
-
-    const/4 v2, 0x2
+    const-string v2, "INT64"
 
     const/4 v3, 0x2
 
-    move-object v0, v9
+    const/4 v4, 0x2
 
-    move-object/from16 v5, v55
+    move-object/from16 v6, v24
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v9, Lcom/google/protobuf/FieldType;->INT64:Lcom/google/protobuf/FieldType;
+    move-object/from16 v25, v1
 
-    new-instance v10, Lcom/google/protobuf/FieldType;
+    sput-object v25, Lcom/google/protobuf/FieldType;->INT64:Lcom/google/protobuf/FieldType;
 
-    move-object v9, v10
-
-    const/4 v2, 0x3
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/4 v3, 0x3
 
-    const-string v1, "UINT64"
+    const/4 v4, 0x3
 
-    move-object v0, v10
+    const-string v2, "UINT64"
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v10, Lcom/google/protobuf/FieldType;->UINT64:Lcom/google/protobuf/FieldType;
+    move-object/from16 v26, v1
 
-    new-instance v11, Lcom/google/protobuf/FieldType;
+    sput-object v26, Lcom/google/protobuf/FieldType;->UINT64:Lcom/google/protobuf/FieldType;
 
-    move-object v10, v11
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v54, Lcom/google/protobuf/JavaType;->INT:Lcom/google/protobuf/JavaType;
+    sget-object v32, Lcom/google/protobuf/JavaType;->INT:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "INT32"
-
-    const/4 v2, 0x4
+    const-string v2, "INT32"
 
     const/4 v3, 0x4
 
-    move-object v0, v11
+    const/4 v4, 0x4
 
-    move-object/from16 v5, v54
+    move-object/from16 v6, v32
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v11, Lcom/google/protobuf/FieldType;->INT32:Lcom/google/protobuf/FieldType;
+    move-object/from16 v33, v1
 
-    new-instance v12, Lcom/google/protobuf/FieldType;
+    sput-object v33, Lcom/google/protobuf/FieldType;->INT32:Lcom/google/protobuf/FieldType;
 
-    move-object v11, v12
-
-    const/4 v2, 0x5
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/4 v3, 0x5
 
-    const-string v1, "FIXED64"
+    const/4 v4, 0x5
 
-    move-object v0, v12
+    const-string v2, "FIXED64"
 
-    move-object/from16 v5, v55
+    move-object/from16 v6, v24
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v12, Lcom/google/protobuf/FieldType;->FIXED64:Lcom/google/protobuf/FieldType;
+    move-object/from16 v34, v1
 
-    new-instance v13, Lcom/google/protobuf/FieldType;
+    sput-object v34, Lcom/google/protobuf/FieldType;->FIXED64:Lcom/google/protobuf/FieldType;
 
-    move-object v12, v13
-
-    const/4 v2, 0x6
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/4 v3, 0x6
 
-    const-string v1, "FIXED32"
+    const/4 v4, 0x6
 
-    move-object v0, v13
+    const-string v2, "FIXED32"
 
-    move-object/from16 v5, v54
+    move-object/from16 v6, v32
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v13, Lcom/google/protobuf/FieldType;->FIXED32:Lcom/google/protobuf/FieldType;
+    move-object/from16 v35, v1
 
-    new-instance v14, Lcom/google/protobuf/FieldType;
+    sput-object v35, Lcom/google/protobuf/FieldType;->FIXED32:Lcom/google/protobuf/FieldType;
 
-    move-object v13, v14
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v49, Lcom/google/protobuf/JavaType;->BOOLEAN:Lcom/google/protobuf/JavaType;
+    sget-object v41, Lcom/google/protobuf/JavaType;->BOOLEAN:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "BOOL"
-
-    const/4 v2, 0x7
+    const-string v2, "BOOL"
 
     const/4 v3, 0x7
 
-    move-object v0, v14
+    const/4 v4, 0x7
 
-    move-object/from16 v5, v49
+    move-object/from16 v6, v41
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v14, Lcom/google/protobuf/FieldType;->BOOL:Lcom/google/protobuf/FieldType;
+    move-object/from16 v42, v1
 
-    new-instance v15, Lcom/google/protobuf/FieldType;
+    sput-object v42, Lcom/google/protobuf/FieldType;->BOOL:Lcom/google/protobuf/FieldType;
 
-    move-object v14, v15
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v33, Lcom/google/protobuf/JavaType;->STRING:Lcom/google/protobuf/JavaType;
+    sget-object v48, Lcom/google/protobuf/JavaType;->STRING:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "STRING"
-
-    const/16 v2, 0x8
+    const-string v2, "STRING"
 
     const/16 v3, 0x8
 
-    move-object v0, v15
+    const/16 v4, 0x8
 
-    move-object/from16 v5, v33
+    move-object/from16 v6, v48
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v15, Lcom/google/protobuf/FieldType;->STRING:Lcom/google/protobuf/FieldType;
+    move-object/from16 v49, v1
 
-    new-instance v16, Lcom/google/protobuf/FieldType;
+    sput-object v49, Lcom/google/protobuf/FieldType;->STRING:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v15, v16
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v56, Lcom/google/protobuf/JavaType;->MESSAGE:Lcom/google/protobuf/JavaType;
+    sget-object v6, Lcom/google/protobuf/JavaType;->MESSAGE:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "MESSAGE"
-
-    const/16 v2, 0x9
+    const-string v2, "MESSAGE"
 
     const/16 v3, 0x9
 
-    move-object/from16 v0, v16
+    const/16 v4, 0x9
 
-    move-object/from16 v5, v56
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v56, v1
 
-    sput-object v16, Lcom/google/protobuf/FieldType;->MESSAGE:Lcom/google/protobuf/FieldType;
+    move-object/from16 v55, v6
 
-    new-instance v17, Lcom/google/protobuf/FieldType;
+    sput-object v56, Lcom/google/protobuf/FieldType;->MESSAGE:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v16, v17
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v35, Lcom/google/protobuf/JavaType;->BYTE_STRING:Lcom/google/protobuf/JavaType;
+    sget-object v6, Lcom/google/protobuf/JavaType;->BYTE_STRING:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "BYTES"
-
-    const/16 v2, 0xa
+    const-string v2, "BYTES"
 
     const/16 v3, 0xa
 
-    move-object/from16 v0, v17
+    const/16 v4, 0xa
 
-    move-object/from16 v5, v35
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v63, v1
 
-    sput-object v17, Lcom/google/protobuf/FieldType;->BYTES:Lcom/google/protobuf/FieldType;
+    move-object/from16 v62, v6
 
-    new-instance v18, Lcom/google/protobuf/FieldType;
+    sput-object v63, Lcom/google/protobuf/FieldType;->BYTES:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v17, v18
-
-    const/16 v2, 0xb
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/16 v3, 0xb
 
-    const-string v1, "UINT32"
+    const/16 v4, 0xb
 
-    move-object/from16 v0, v18
+    const-string v2, "UINT32"
 
-    move-object/from16 v5, v54
+    move-object/from16 v6, v32
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v18, Lcom/google/protobuf/FieldType;->UINT32:Lcom/google/protobuf/FieldType;
+    move-object/from16 v64, v1
 
-    new-instance v19, Lcom/google/protobuf/FieldType;
+    sput-object v64, Lcom/google/protobuf/FieldType;->UINT32:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v18, v19
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
-    sget-object v51, Lcom/google/protobuf/JavaType;->ENUM:Lcom/google/protobuf/JavaType;
+    sget-object v70, Lcom/google/protobuf/JavaType;->ENUM:Lcom/google/protobuf/JavaType;
 
-    const-string v1, "ENUM"
-
-    const/16 v2, 0xc
+    const-string v2, "ENUM"
 
     const/16 v3, 0xc
 
-    move-object/from16 v0, v19
+    const/16 v4, 0xc
 
-    move-object/from16 v5, v51
+    move-object/from16 v6, v70
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v19, Lcom/google/protobuf/FieldType;->ENUM:Lcom/google/protobuf/FieldType;
+    move-object/from16 v71, v1
 
-    new-instance v20, Lcom/google/protobuf/FieldType;
+    sput-object v71, Lcom/google/protobuf/FieldType;->ENUM:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v19, v20
-
-    const/16 v2, 0xd
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/16 v3, 0xd
 
-    const-string v1, "SFIXED32"
+    const/16 v4, 0xd
 
-    move-object/from16 v0, v20
+    const-string v2, "SFIXED32"
 
-    move-object/from16 v5, v54
+    move-object/from16 v6, v32
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v20, Lcom/google/protobuf/FieldType;->SFIXED32:Lcom/google/protobuf/FieldType;
+    move-object/from16 v72, v1
 
-    new-instance v21, Lcom/google/protobuf/FieldType;
+    sput-object v72, Lcom/google/protobuf/FieldType;->SFIXED32:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v20, v21
-
-    const/16 v2, 0xe
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/16 v3, 0xe
 
-    const-string v1, "SFIXED64"
+    const/16 v4, 0xe
 
-    move-object/from16 v0, v21
+    const-string v2, "SFIXED64"
 
-    move-object/from16 v5, v55
+    move-object/from16 v6, v24
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v21, Lcom/google/protobuf/FieldType;->SFIXED64:Lcom/google/protobuf/FieldType;
+    move-object/from16 v73, v1
 
-    new-instance v22, Lcom/google/protobuf/FieldType;
+    sput-object v73, Lcom/google/protobuf/FieldType;->SFIXED64:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v21, v22
-
-    const/16 v2, 0xf
+    new-instance v16, Lcom/google/protobuf/FieldType;
 
     const/16 v3, 0xf
 
-    const-string v1, "SINT32"
+    const/16 v4, 0xf
 
-    move-object/from16 v0, v22
+    const-string v2, "SINT32"
 
-    move-object/from16 v5, v54
+    move-object/from16 v1, v16
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v6, v32
 
-    sput-object v22, Lcom/google/protobuf/FieldType;->SINT32:Lcom/google/protobuf/FieldType;
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    new-instance v23, Lcom/google/protobuf/FieldType;
+    move-object/from16 v74, v1
 
-    move-object/from16 v22, v23
+    sput-object v74, Lcom/google/protobuf/FieldType;->SINT32:Lcom/google/protobuf/FieldType;
 
-    const/16 v2, 0x10
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/16 v3, 0x10
 
-    const-string v1, "SINT64"
+    const/16 v4, 0x10
 
-    move-object/from16 v0, v23
+    const-string v2, "SINT64"
 
-    move-object/from16 v5, v55
+    move-object/from16 v6, v24
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v23, Lcom/google/protobuf/FieldType;->SINT64:Lcom/google/protobuf/FieldType;
+    move-object/from16 v75, v1
 
-    new-instance v25, Lcom/google/protobuf/FieldType;
+    sput-object v75, Lcom/google/protobuf/FieldType;->SINT64:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v23, v25
-
-    const/16 v2, 0x11
+    new-instance v1, Lcom/google/protobuf/FieldType;
 
     const/16 v3, 0x11
 
-    const-string v1, "GROUP"
+    const/16 v4, 0x11
 
-    move-object/from16 v0, v25
+    const-string v2, "GROUP"
 
-    move-object/from16 v5, v56
+    move-object/from16 v6, v55
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v25, Lcom/google/protobuf/FieldType;->GROUP:Lcom/google/protobuf/FieldType;
+    sput-object v1, Lcom/google/protobuf/FieldType;->GROUP:Lcom/google/protobuf/FieldType;
 
-    new-instance v25, Lcom/google/protobuf/FieldType;
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v24, v25
+    sget-object v23, Lcom/google/protobuf/FieldType$Collection;->VECTOR:Lcom/google/protobuf/FieldType$Collection;
 
-    sget-object v57, Lcom/google/protobuf/FieldType$Collection;->VECTOR:Lcom/google/protobuf/FieldType$Collection;
+    const-string v7, "DOUBLE_LIST"
 
-    const-string v1, "DOUBLE_LIST"
+    const/16 v8, 0x12
 
-    const/16 v2, 0x12
+    const/16 v9, 0x12
 
-    const/16 v3, 0x12
+    move-object/from16 v6, v19
 
-    move-object/from16 v0, v25
+    move-object/from16 v10, v23
 
-    move-object/from16 v4, v57
+    invoke-direct/range {v6 .. v11}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v5, v42
+    move-object v2, v6
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sput-object v2, Lcom/google/protobuf/FieldType;->DOUBLE_LIST:Lcom/google/protobuf/FieldType;
 
-    sput-object v25, Lcom/google/protobuf/FieldType;->DOUBLE_LIST:Lcom/google/protobuf/FieldType;
+    new-instance v20, Lcom/google/protobuf/FieldType;
 
-    new-instance v26, Lcom/google/protobuf/FieldType;
+    const/16 v14, 0x13
 
-    move-object/from16 v25, v26
+    const/16 v15, 0x13
 
-    const/16 v2, 0x13
+    const-string v13, "FLOAT_LIST"
 
-    const/16 v3, 0x13
+    move-object/from16 v12, v20
 
-    const-string v1, "FLOAT_LIST"
+    move-object/from16 v16, v23
 
-    move-object/from16 v0, v26
+    invoke-direct/range {v12 .. v17}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v5, v43
+    move-object v3, v12
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sput-object v3, Lcom/google/protobuf/FieldType;->FLOAT_LIST:Lcom/google/protobuf/FieldType;
 
-    sput-object v26, Lcom/google/protobuf/FieldType;->FLOAT_LIST:Lcom/google/protobuf/FieldType;
+    new-instance v19, Lcom/google/protobuf/FieldType;
+
+    const/16 v21, 0x14
+
+    const/16 v22, 0x14
+
+    const-string v20, "INT64_LIST"
+
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+
+    move-object/from16 v4, v19
+
+    sput-object v4, Lcom/google/protobuf/FieldType;->INT64_LIST:Lcom/google/protobuf/FieldType;
+
+    new-instance v19, Lcom/google/protobuf/FieldType;
+
+    const/16 v21, 0x15
+
+    const/16 v22, 0x15
+
+    const-string v20, "UINT64_LIST"
+
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+
+    move-object/from16 v5, v19
+
+    sput-object v5, Lcom/google/protobuf/FieldType;->UINT64_LIST:Lcom/google/protobuf/FieldType;
 
     new-instance v27, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v26, v27
+    const/16 v29, 0x16
 
-    const/16 v2, 0x14
+    const/16 v30, 0x16
 
-    const/16 v3, 0x14
+    const-string v28, "INT32_LIST"
 
-    const-string v1, "INT64_LIST"
+    move-object/from16 v31, v23
 
-    move-object/from16 v0, v27
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v5, v55
+    move-object/from16 v76, v27
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sput-object v76, Lcom/google/protobuf/FieldType;->INT32_LIST:Lcom/google/protobuf/FieldType;
 
-    sput-object v27, Lcom/google/protobuf/FieldType;->INT64_LIST:Lcom/google/protobuf/FieldType;
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    new-instance v28, Lcom/google/protobuf/FieldType;
+    const/16 v21, 0x17
 
-    move-object/from16 v27, v28
+    const/16 v22, 0x17
 
-    const/16 v2, 0x15
+    const-string v20, "FIXED64_LIST"
 
-    const/16 v3, 0x15
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const-string v1, "UINT64_LIST"
+    move-object/from16 v77, v19
 
-    move-object/from16 v0, v28
+    sput-object v77, Lcom/google/protobuf/FieldType;->FIXED64_LIST:Lcom/google/protobuf/FieldType;
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    new-instance v27, Lcom/google/protobuf/FieldType;
 
-    sput-object v28, Lcom/google/protobuf/FieldType;->UINT64_LIST:Lcom/google/protobuf/FieldType;
+    const/16 v29, 0x18
 
-    new-instance v29, Lcom/google/protobuf/FieldType;
+    const/16 v30, 0x18
 
-    move-object/from16 v28, v29
+    const-string v28, "FIXED32_LIST"
 
-    const/16 v2, 0x16
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const/16 v3, 0x16
+    move-object/from16 v78, v3
 
-    const-string v1, "INT32_LIST"
+    move-object/from16 v3, v25
 
-    move-object/from16 v0, v29
+    move-object/from16 v25, v27
 
-    move-object/from16 v5, v54
+    sput-object v25, Lcom/google/protobuf/FieldType;->FIXED32_LIST:Lcom/google/protobuf/FieldType;
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    new-instance v36, Lcom/google/protobuf/FieldType;
 
-    sput-object v29, Lcom/google/protobuf/FieldType;->INT32_LIST:Lcom/google/protobuf/FieldType;
+    const/16 v38, 0x19
 
-    new-instance v30, Lcom/google/protobuf/FieldType;
+    const/16 v39, 0x19
 
-    move-object/from16 v29, v30
+    const-string v37, "BOOL_LIST"
 
-    const/16 v2, 0x17
+    move-object/from16 v40, v23
 
-    const/16 v3, 0x17
+    invoke-direct/range {v36 .. v41}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const-string v1, "FIXED64_LIST"
+    move-object/from16 v79, v4
 
-    move-object/from16 v0, v30
+    move-object/from16 v4, v26
 
-    move-object/from16 v5, v55
+    move-object/from16 v26, v36
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sput-object v26, Lcom/google/protobuf/FieldType;->BOOL_LIST:Lcom/google/protobuf/FieldType;
 
-    sput-object v30, Lcom/google/protobuf/FieldType;->FIXED64_LIST:Lcom/google/protobuf/FieldType;
+    new-instance v43, Lcom/google/protobuf/FieldType;
 
-    new-instance v31, Lcom/google/protobuf/FieldType;
+    const/16 v45, 0x1a
 
-    move-object/from16 v30, v31
+    const/16 v46, 0x1a
 
-    const/16 v2, 0x18
+    const-string v44, "STRING_LIST"
 
-    const/16 v3, 0x18
+    move-object/from16 v47, v23
 
-    const-string v1, "FIXED32_LIST"
+    invoke-direct/range {v43 .. v48}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v0, v31
+    sput-object v43, Lcom/google/protobuf/FieldType;->STRING_LIST:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v5, v54
+    new-instance v50, Lcom/google/protobuf/FieldType;
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    const/16 v52, 0x1b
 
-    sput-object v31, Lcom/google/protobuf/FieldType;->FIXED32_LIST:Lcom/google/protobuf/FieldType;
+    const/16 v53, 0x1b
 
-    new-instance v32, Lcom/google/protobuf/FieldType;
+    const-string v51, "MESSAGE_LIST"
 
-    move-object/from16 v31, v32
+    move-object/from16 v54, v23
 
-    const/16 v2, 0x19
+    invoke-direct/range {v50 .. v55}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const/16 v3, 0x19
+    move-object/from16 v44, v50
 
-    const-string v1, "BOOL_LIST"
+    sput-object v44, Lcom/google/protobuf/FieldType;->MESSAGE_LIST:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v0, v32
+    new-instance v57, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v5, v49
+    const/16 v59, 0x1c
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    const/16 v60, 0x1c
 
-    sput-object v32, Lcom/google/protobuf/FieldType;->BOOL_LIST:Lcom/google/protobuf/FieldType;
+    const-string v58, "BYTES_LIST"
 
-    new-instance v34, Lcom/google/protobuf/FieldType;
+    move-object/from16 v61, v23
 
-    move-object/from16 v32, v34
+    invoke-direct/range {v57 .. v62}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const/16 v2, 0x1a
+    sput-object v57, Lcom/google/protobuf/FieldType;->BYTES_LIST:Lcom/google/protobuf/FieldType;
 
-    const/16 v3, 0x1a
+    new-instance v27, Lcom/google/protobuf/FieldType;
 
-    const-string v1, "STRING_LIST"
+    const/16 v29, 0x1d
 
-    move-object/from16 v0, v34
+    const/16 v30, 0x1d
+
+    const-string v28, "UINT32_LIST"
+
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+
+    move-object/from16 v45, v27
+
+    sput-object v45, Lcom/google/protobuf/FieldType;->UINT32_LIST:Lcom/google/protobuf/FieldType;
+
+    new-instance v65, Lcom/google/protobuf/FieldType;
+
+    const/16 v67, 0x1e
+
+    const/16 v68, 0x1e
+
+    const-string v66, "ENUM_LIST"
+
+    move-object/from16 v69, v23
+
+    invoke-direct/range {v65 .. v70}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+
+    move-object/from16 v46, v65
+
+    sput-object v46, Lcom/google/protobuf/FieldType;->ENUM_LIST:Lcom/google/protobuf/FieldType;
+
+    new-instance v27, Lcom/google/protobuf/FieldType;
+
+    const/16 v29, 0x1f
+
+    const/16 v30, 0x1f
+
+    const-string v28, "SFIXED32_LIST"
+
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+
+    move-object/from16 v47, v27
+
+    sput-object v47, Lcom/google/protobuf/FieldType;->SFIXED32_LIST:Lcom/google/protobuf/FieldType;
+
+    new-instance v19, Lcom/google/protobuf/FieldType;
+
+    const/16 v21, 0x20
+
+    const/16 v22, 0x20
+
+    const-string v20, "SFIXED64_LIST"
+
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+
+    move-object/from16 v48, v5
 
     move-object/from16 v5, v33
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v33, v19
 
-    sput-object v34, Lcom/google/protobuf/FieldType;->STRING_LIST:Lcom/google/protobuf/FieldType;
+    sput-object v33, Lcom/google/protobuf/FieldType;->SFIXED64_LIST:Lcom/google/protobuf/FieldType;
 
-    new-instance v34, Lcom/google/protobuf/FieldType;
+    new-instance v27, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v33, v34
+    const/16 v29, 0x21
 
-    const/16 v2, 0x1b
+    const/16 v30, 0x21
 
-    const/16 v3, 0x1b
+    const-string v28, "SINT32_LIST"
 
-    const-string v1, "MESSAGE_LIST"
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v0, v34
+    move-object/from16 v58, v34
 
-    move-object/from16 v5, v56
+    move-object/from16 v34, v27
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sput-object v34, Lcom/google/protobuf/FieldType;->SINT32_LIST:Lcom/google/protobuf/FieldType;
 
-    sput-object v34, Lcom/google/protobuf/FieldType;->MESSAGE_LIST:Lcom/google/protobuf/FieldType;
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    new-instance v36, Lcom/google/protobuf/FieldType;
+    const/16 v21, 0x22
 
-    move-object/from16 v34, v36
+    const/16 v22, 0x22
 
-    const/16 v2, 0x1c
+    const-string v20, "SINT64_LIST"
 
-    const/16 v3, 0x1c
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const-string v1, "BYTES_LIST"
+    move-object/from16 v59, v35
 
-    move-object/from16 v0, v36
+    move-object/from16 v35, v19
 
-    move-object/from16 v5, v35
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
-
-    sput-object v36, Lcom/google/protobuf/FieldType;->BYTES_LIST:Lcom/google/protobuf/FieldType;
+    sput-object v35, Lcom/google/protobuf/FieldType;->SINT64_LIST:Lcom/google/protobuf/FieldType;
 
     new-instance v36, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v35, v36
+    sget-object v23, Lcom/google/protobuf/FieldType$Collection;->PACKED_VECTOR:Lcom/google/protobuf/FieldType$Collection;
 
-    const/16 v2, 0x1d
+    const-string v7, "DOUBLE_LIST_PACKED"
 
-    const/16 v3, 0x1d
+    const/16 v8, 0x23
 
-    const-string v1, "UINT32_LIST"
+    const/16 v9, 0x23
 
-    move-object/from16 v0, v36
+    move-object/from16 v10, v23
 
-    move-object/from16 v5, v54
+    move-object/from16 v6, v36
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v6 .. v11}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v36, Lcom/google/protobuf/FieldType;->UINT32_LIST:Lcom/google/protobuf/FieldType;
+    sput-object v6, Lcom/google/protobuf/FieldType;->DOUBLE_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
     new-instance v37, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v36, v37
+    const/16 v14, 0x24
 
-    const/16 v2, 0x1e
+    const/16 v15, 0x24
 
-    const/16 v3, 0x1e
+    const-string v13, "FLOAT_LIST_PACKED"
 
-    const-string v1, "ENUM_LIST"
+    move-object/from16 v16, v23
 
-    move-object/from16 v0, v37
+    move-object/from16 v12, v37
 
-    move-object/from16 v5, v51
+    invoke-direct/range {v12 .. v17}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sput-object v12, Lcom/google/protobuf/FieldType;->FLOAT_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    sput-object v37, Lcom/google/protobuf/FieldType;->ENUM_LIST:Lcom/google/protobuf/FieldType;
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    new-instance v38, Lcom/google/protobuf/FieldType;
+    const/16 v21, 0x25
 
-    move-object/from16 v37, v38
+    const/16 v22, 0x25
 
-    const/16 v2, 0x1f
+    const-string v20, "INT64_LIST_PACKED"
 
-    const/16 v3, 0x1f
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const-string v1, "SFIXED32_LIST"
+    move-object/from16 v7, v19
 
-    move-object/from16 v0, v38
+    sput-object v7, Lcom/google/protobuf/FieldType;->INT64_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v5, v54
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    const/16 v21, 0x26
 
-    sput-object v38, Lcom/google/protobuf/FieldType;->SFIXED32_LIST:Lcom/google/protobuf/FieldType;
+    const/16 v22, 0x26
 
-    new-instance v39, Lcom/google/protobuf/FieldType;
+    const-string v20, "UINT64_LIST_PACKED"
 
-    move-object/from16 v38, v39
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const/16 v2, 0x20
+    move-object/from16 v8, v19
 
-    const/16 v3, 0x20
-
-    const-string v1, "SFIXED64_LIST"
-
-    move-object/from16 v0, v39
-
-    move-object/from16 v5, v55
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
-
-    sput-object v39, Lcom/google/protobuf/FieldType;->SFIXED64_LIST:Lcom/google/protobuf/FieldType;
+    sput-object v8, Lcom/google/protobuf/FieldType;->UINT64_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
     new-instance v40, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v39, v40
+    const/16 v29, 0x27
 
-    const/16 v2, 0x21
+    const/16 v30, 0x27
 
-    const/16 v3, 0x21
+    const-string v28, "INT32_LIST_PACKED"
 
-    const-string v1, "SINT32_LIST"
+    move-object/from16 v31, v23
 
-    move-object/from16 v0, v40
+    move-object/from16 v27, v40
 
-    move-object/from16 v5, v54
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v9, v27
 
-    sput-object v40, Lcom/google/protobuf/FieldType;->SINT32_LIST:Lcom/google/protobuf/FieldType;
+    sput-object v9, Lcom/google/protobuf/FieldType;->INT32_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    new-instance v41, Lcom/google/protobuf/FieldType;
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v40, v41
+    const/16 v21, 0x28
 
-    const/16 v2, 0x22
+    const/16 v22, 0x28
 
-    const/16 v3, 0x22
+    const-string v20, "FIXED64_LIST_PACKED"
 
-    const-string v1, "SINT64_LIST"
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v0, v41
+    move-object/from16 v10, v19
 
-    move-object/from16 v5, v55
+    sput-object v10, Lcom/google/protobuf/FieldType;->FIXED64_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    new-instance v27, Lcom/google/protobuf/FieldType;
 
-    sput-object v41, Lcom/google/protobuf/FieldType;->SINT64_LIST:Lcom/google/protobuf/FieldType;
+    const/16 v29, 0x29
 
-    new-instance v44, Lcom/google/protobuf/FieldType;
+    const/16 v30, 0x29
 
-    move-object/from16 v41, v44
+    const-string v28, "FIXED32_LIST_PACKED"
 
-    sget-object v58, Lcom/google/protobuf/FieldType$Collection;->PACKED_VECTOR:Lcom/google/protobuf/FieldType$Collection;
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const-string v1, "DOUBLE_LIST_PACKED"
+    move-object v11, v8
 
-    const/16 v2, 0x23
+    move-object/from16 v8, v42
 
-    const/16 v3, 0x23
+    move-object/from16 v42, v27
 
-    move-object/from16 v0, v44
+    sput-object v42, Lcom/google/protobuf/FieldType;->FIXED32_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v4, v58
+    new-instance v36, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v5, v42
+    const/16 v38, 0x2a
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    const/16 v39, 0x2a
 
-    sput-object v44, Lcom/google/protobuf/FieldType;->DOUBLE_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    const-string v37, "BOOL_LIST_PACKED"
 
-    new-instance v44, Lcom/google/protobuf/FieldType;
+    move-object/from16 v40, v23
 
-    move-object/from16 v42, v44
+    invoke-direct/range {v36 .. v41}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const/16 v2, 0x24
+    sput-object v36, Lcom/google/protobuf/FieldType;->BOOL_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    const/16 v3, 0x24
+    new-instance v27, Lcom/google/protobuf/FieldType;
 
-    const-string v1, "FLOAT_LIST_PACKED"
+    const/16 v29, 0x2b
 
-    move-object/from16 v0, v44
+    const/16 v30, 0x2b
 
-    move-object/from16 v5, v43
+    const-string v28, "UINT32_LIST_PACKED"
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v44, Lcom/google/protobuf/FieldType;->FLOAT_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    move-object/from16 v13, v44
 
-    new-instance v44, Lcom/google/protobuf/FieldType;
+    move-object/from16 v44, v27
 
-    move-object/from16 v43, v44
+    sput-object v44, Lcom/google/protobuf/FieldType;->UINT32_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    const/16 v2, 0x25
+    new-instance v65, Lcom/google/protobuf/FieldType;
 
-    const/16 v3, 0x25
+    const/16 v67, 0x2c
 
-    const-string v1, "INT64_LIST_PACKED"
+    const/16 v68, 0x2c
 
-    move-object/from16 v0, v44
+    const-string v66, "ENUM_LIST_PACKED"
 
-    move-object/from16 v5, v55
+    move-object/from16 v69, v23
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    invoke-direct/range {v65 .. v70}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    sput-object v44, Lcom/google/protobuf/FieldType;->INT64_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    sput-object v65, Lcom/google/protobuf/FieldType;->ENUM_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    new-instance v45, Lcom/google/protobuf/FieldType;
+    new-instance v27, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v44, v45
+    const/16 v29, 0x2d
 
-    const/16 v2, 0x26
+    const/16 v30, 0x2d
 
-    const/16 v3, 0x26
+    const-string v28, "SFIXED32_LIST_PACKED"
 
-    const-string v1, "UINT64_LIST_PACKED"
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v0, v45
+    move-object/from16 v14, v46
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v46, v27
 
-    sput-object v45, Lcom/google/protobuf/FieldType;->UINT64_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    sput-object v46, Lcom/google/protobuf/FieldType;->SFIXED32_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    new-instance v46, Lcom/google/protobuf/FieldType;
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v45, v46
+    const/16 v21, 0x2e
 
-    const/16 v2, 0x27
+    const/16 v22, 0x2e
 
-    const/16 v3, 0x27
+    const-string v20, "SFIXED64_LIST_PACKED"
 
-    const-string v1, "INT32_LIST_PACKED"
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v0, v46
+    move-object/from16 v15, v47
 
-    move-object/from16 v5, v54
+    move-object/from16 v47, v19
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sput-object v47, Lcom/google/protobuf/FieldType;->SFIXED64_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    sput-object v46, Lcom/google/protobuf/FieldType;->INT32_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    new-instance v27, Lcom/google/protobuf/FieldType;
 
-    new-instance v47, Lcom/google/protobuf/FieldType;
+    const/16 v29, 0x2f
 
-    move-object/from16 v46, v47
+    const/16 v30, 0x2f
 
-    const/16 v2, 0x28
+    const-string v28, "SINT32_LIST_PACKED"
 
-    const/16 v3, 0x28
+    invoke-direct/range {v27 .. v32}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const-string v1, "FIXED64_LIST_PACKED"
+    sput-object v27, Lcom/google/protobuf/FieldType;->SINT32_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v0, v47
+    new-instance v19, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v5, v55
+    const/16 v21, 0x30
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    const/16 v22, 0x30
 
-    sput-object v47, Lcom/google/protobuf/FieldType;->FIXED64_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    const-string v20, "SINT64_LIST_PACKED"
 
-    new-instance v48, Lcom/google/protobuf/FieldType;
+    invoke-direct/range {v19 .. v24}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v47, v48
-
-    const/16 v2, 0x29
-
-    const/16 v3, 0x29
-
-    const-string v1, "FIXED32_LIST_PACKED"
-
-    move-object/from16 v0, v48
-
-    move-object/from16 v5, v54
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
-
-    sput-object v48, Lcom/google/protobuf/FieldType;->FIXED32_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    sput-object v19, Lcom/google/protobuf/FieldType;->SINT64_LIST_PACKED:Lcom/google/protobuf/FieldType;
 
     new-instance v50, Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v48, v50
+    const/16 v52, 0x31
 
-    const/16 v2, 0x2a
+    const/16 v53, 0x31
 
-    const/16 v3, 0x2a
+    const-string v51, "GROUP_LIST"
 
-    const-string v1, "BOOL_LIST_PACKED"
+    invoke-direct/range {v50 .. v55}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    move-object/from16 v0, v50
+    sput-object v50, Lcom/google/protobuf/FieldType;->GROUP_LIST:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v5, v49
+    new-instance v80, Lcom/google/protobuf/FieldType;
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    sget-object v84, Lcom/google/protobuf/FieldType$Collection;->MAP:Lcom/google/protobuf/FieldType$Collection;
 
-    sput-object v50, Lcom/google/protobuf/FieldType;->BOOL_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    sget-object v85, Lcom/google/protobuf/JavaType;->VOID:Lcom/google/protobuf/JavaType;
 
-    new-instance v50, Lcom/google/protobuf/FieldType;
+    const-string v81, "MAP"
 
-    move-object/from16 v49, v50
+    const/16 v82, 0x32
 
-    const/16 v2, 0x2b
+    const/16 v83, 0x32
 
-    const/16 v3, 0x2b
+    invoke-direct/range {v80 .. v85}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
 
-    const-string v1, "UINT32_LIST_PACKED"
+    sput-object v80, Lcom/google/protobuf/FieldType;->MAP:Lcom/google/protobuf/FieldType;
 
-    move-object/from16 v0, v50
+    move-object/from16 v38, v7
 
-    move-object/from16 v5, v54
+    move-object/from16 v40, v9
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v41, v10
 
-    sput-object v50, Lcom/google/protobuf/FieldType;->UINT32_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    move-object/from16 v39, v11
 
-    new-instance v52, Lcom/google/protobuf/FieldType;
+    move-object/from16 v37, v12
 
-    move-object/from16 v50, v52
+    move-object/from16 v28, v13
 
-    const/16 v2, 0x2c
+    move-object/from16 v31, v14
 
-    const/16 v3, 0x2c
+    move-object/from16 v32, v15
 
-    const-string v1, "ENUM_LIST_PACKED"
+    move-object/from16 v30, v45
 
-    move-object/from16 v0, v52
+    move-object/from16 v22, v48
 
-    move-object/from16 v5, v51
+    move-object/from16 v9, v49
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v10, v56
 
-    sput-object v52, Lcom/google/protobuf/FieldType;->ENUM_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    move-object/from16 v29, v57
 
-    new-instance v52, Lcom/google/protobuf/FieldType;
+    move-object/from16 v7, v59
 
-    move-object/from16 v51, v52
+    move-object/from16 v11, v63
 
-    const/16 v2, 0x2d
+    move-object/from16 v12, v64
 
-    const/16 v3, 0x2d
+    move-object/from16 v45, v65
 
-    const-string v1, "SFIXED32_LIST_PACKED"
+    move-object/from16 v13, v71
 
-    move-object/from16 v0, v52
+    move-object/from16 v14, v72
 
-    move-object/from16 v5, v54
+    move-object/from16 v15, v73
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v16, v74
 
-    sput-object v52, Lcom/google/protobuf/FieldType;->SFIXED32_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    move-object/from16 v17, v75
 
-    new-instance v53, Lcom/google/protobuf/FieldType;
+    move-object/from16 v23, v76
 
-    move-object/from16 v52, v53
+    move-object/from16 v24, v77
 
-    const/16 v2, 0x2e
+    move-object/from16 v20, v78
 
-    const/16 v3, 0x2e
+    move-object/from16 v21, v79
 
-    const-string v1, "SFIXED64_LIST_PACKED"
+    move-object/from16 v51, v80
 
-    move-object/from16 v0, v53
+    move-object/from16 v49, v19
 
-    move-object/from16 v5, v55
+    move-object/from16 v48, v27
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
+    move-object/from16 v27, v43
 
-    sput-object v53, Lcom/google/protobuf/FieldType;->SFIXED64_LIST_PACKED:Lcom/google/protobuf/FieldType;
+    move-object/from16 v19, v2
 
-    new-instance v59, Lcom/google/protobuf/FieldType;
+    move-object/from16 v2, v18
 
-    move-object/from16 v53, v59
+    move-object/from16 v43, v36
 
-    const/16 v2, 0x2f
+    move-object/from16 v18, v1
 
-    const/16 v3, 0x2f
+    move-object/from16 v36, v6
 
-    const-string v1, "SINT32_LIST_PACKED"
+    move-object/from16 v6, v58
 
-    move-object/from16 v0, v59
+    move-object v1, v0
 
-    move-object/from16 v5, v54
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
-
-    sput-object v59, Lcom/google/protobuf/FieldType;->SINT32_LIST_PACKED:Lcom/google/protobuf/FieldType;
-
-    new-instance v59, Lcom/google/protobuf/FieldType;
-
-    move-object/from16 v54, v59
-
-    const/16 v2, 0x30
-
-    const/16 v3, 0x30
-
-    const-string v1, "SINT64_LIST_PACKED"
-
-    move-object/from16 v0, v59
-
-    move-object/from16 v5, v55
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
-
-    sput-object v59, Lcom/google/protobuf/FieldType;->SINT64_LIST_PACKED:Lcom/google/protobuf/FieldType;
-
-    new-instance v58, Lcom/google/protobuf/FieldType;
-
-    move-object/from16 v55, v58
-
-    const/16 v2, 0x31
-
-    const/16 v3, 0x31
-
-    const-string v1, "GROUP_LIST"
-
-    move-object/from16 v0, v58
-
-    move-object/from16 v4, v57
-
-    move-object/from16 v5, v56
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
-
-    sput-object v58, Lcom/google/protobuf/FieldType;->GROUP_LIST:Lcom/google/protobuf/FieldType;
-
-    new-instance v0, Lcom/google/protobuf/FieldType;
-
-    move-object/from16 v56, v0
-
-    sget-object v63, Lcom/google/protobuf/FieldType$Collection;->MAP:Lcom/google/protobuf/FieldType$Collection;
-
-    sget-object v64, Lcom/google/protobuf/JavaType;->VOID:Lcom/google/protobuf/JavaType;
-
-    const-string v60, "MAP"
-
-    const/16 v61, 0x32
-
-    const/16 v62, 0x32
-
-    move-object/from16 v59, v0
-
-    invoke-direct/range {v59 .. v64}, Lcom/google/protobuf/FieldType;-><init>(Ljava/lang/String;IILcom/google/protobuf/FieldType$Collection;Lcom/google/protobuf/JavaType;)V
-
-    sput-object v0, Lcom/google/protobuf/FieldType;->MAP:Lcom/google/protobuf/FieldType;
-
-    filled-new-array/range {v6 .. v56}, [Lcom/google/protobuf/FieldType;
+    filled-new-array/range {v1 .. v51}, [Lcom/google/protobuf/FieldType;
 
     move-result-object v0
 
@@ -1660,12 +1608,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1702,12 +1649,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -99,8 +96,6 @@
 .end method
 
 .method public abstract escape(C)[C
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public final escapeSlow(Ljava/lang/String;I)Ljava/lang/String;
@@ -150,7 +145,7 @@
 
     const/4 v2, 0x2
 
-    invoke-static {v0, p2, v2, v10}, LA/c0;->a(IIII)I
+    invoke-static {v0, p2, v2, v10}, LA2/l;->f(IIII)I
 
     move-result v2
 

@@ -39,7 +39,7 @@
         "",
         "Landroid/net/Uri;",
         "uris",
-        "Lkf/A;",
+        "Lnf/x;",
         "setNotificationUris",
         "(Landroid/database/Cursor;Landroid/content/ContentResolver;Ljava/util/List;)V",
         "getNotificationUris",

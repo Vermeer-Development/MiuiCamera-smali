@@ -22,7 +22,7 @@
         "Ljava/io/OutputStream;",
         "",
         "b",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(I)V",
         "",

@@ -19,9 +19,7 @@
 
     check-cast p4, Lcom/google/android/gms/common/api/Api$ApiOptions$NoOptions;
 
-    new-instance p0, Lcom/google/android/gms/common/moduleinstall/internal/zaz;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/gms/common/moduleinstall/internal/zaz;
 
     move-object v1, p1
 
@@ -35,5 +33,5 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/moduleinstall/internal/zaz;-><init>(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Lcom/google/android/gms/common/api/internal/ConnectionCallbacks;Lcom/google/android/gms/common/api/internal/OnConnectionFailedListener;)V
 
-    return-object p0
+    return-object v0
 .end method

@@ -18,7 +18,7 @@
         "logicJson",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setAnimationGraphAndLogic",
         "(Ljava/lang/String;Ljava/lang/String;Z)V",
         "clearAnimationGraphAndLogic",
@@ -423,27 +423,26 @@
 
     sget-object p0, Lcom/faceunity/core/entity/FULogicNodeEnum;->DEFAULT:Lcom/faceunity/core/entity/FULogicNodeEnum;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/faceunity/core/entity/FULogicNodeEnum;->LISTEN:Lcom/faceunity/core/entity/FULogicNodeEnum;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     sget-object p0, Lcom/faceunity/core/entity/FULogicNodeEnum;->TALK:Lcom/faceunity/core/entity/FULogicNodeEnum;
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     sget-object p0, Lcom/faceunity/core/entity/FULogicNodeEnum;->IDLE:Lcom/faceunity/core/entity/FULogicNodeEnum;
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     sget-object p0, Lcom/faceunity/core/entity/FULogicNodeEnum;->DEFAULT:Lcom/faceunity/core/entity/FULogicNodeEnum;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -495,13 +494,13 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation
@@ -997,7 +996,7 @@
 
     .line 3
     :cond_0
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     .line 4
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V

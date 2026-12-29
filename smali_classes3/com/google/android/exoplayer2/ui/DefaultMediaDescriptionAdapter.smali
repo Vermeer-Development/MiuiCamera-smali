@@ -95,12 +95,11 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const-string p0, ""
 
-    :goto_0
     return-object p0
 .end method
 

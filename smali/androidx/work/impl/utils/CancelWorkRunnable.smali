@@ -13,7 +13,7 @@
         "workManagerImpl",
         "",
         "workSpecId",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "(Landroidx/work/impl/WorkManagerImpl;Ljava/lang/String;)V",
         "reschedulePendingWorkers",
@@ -160,7 +160,7 @@
 
     const-string p0, "CancelAllWork"
 
-    invoke-static {v0, p0, v1, v2}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;
+    invoke-static {v0, p0, v1, v2}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;
 
     move-result-object p0
 
@@ -204,7 +204,7 @@
 
     const-string p0, "CancelWorkById"
 
-    invoke-static {v0, p0, v1, v2}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;
+    invoke-static {v0, p0, v1, v2}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;
 
     move-result-object p0
 
@@ -252,7 +252,7 @@
 
     invoke-direct {v3, p0, p1}, Landroidx/work/impl/utils/CancelWorkRunnable$forName$1;-><init>(Ljava/lang/String;Landroidx/work/impl/WorkManagerImpl;)V
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;
+    invoke-static {v0, v1, v2, v3}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;
 
     move-result-object p0
 
@@ -278,11 +278,11 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v1, Landroidx/work/impl/utils/a;
+    new-instance v1, LCb/r;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2, p0, v0, p1}, Landroidx/work/impl/utils/a;-><init>(ILjava/io/Serializable;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p0, p1}, LCb/r;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroidx/room/RoomDatabase;->runInTransaction(Ljava/lang/Runnable;)V
 
@@ -366,7 +366,7 @@
 
     invoke-direct {v3, p1, p0}, Landroidx/work/impl/utils/CancelWorkRunnable$forTag$1;-><init>(Landroidx/work/impl/WorkManagerImpl;Ljava/lang/String;)V
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;
+    invoke-static {v0, v1, v2, v3}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;
 
     move-result-object p0
 
@@ -388,18 +388,18 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/n;->x([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/o;->z([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object p1
 
     :goto_0
-    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v1
 
     if-nez v1, :cond_1
 
-    invoke-static {p1}, Llf/r;->F(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p1}, Lof/s;->H(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -426,7 +426,7 @@
 
     check-cast v1, Ljava/util/Collection;
 
-    invoke-interface {p1, v1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
     goto :goto_0
 

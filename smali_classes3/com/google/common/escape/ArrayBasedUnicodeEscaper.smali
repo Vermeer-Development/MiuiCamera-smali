@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -77,7 +74,7 @@
     .line 9
     iput-char p1, p0, Lcom/google/common/escape/ArrayBasedUnicodeEscaper;->safeMaxChar:C
 
-    goto :goto_0
+    return-void
 
     :cond_1
     int-to-char p1, p2
@@ -96,7 +93,6 @@
 
     iput-char p1, p0, Lcom/google/common/escape/ArrayBasedUnicodeEscaper;->safeMaxChar:C
 
-    :goto_0
     return-void
 .end method
 
@@ -189,8 +185,6 @@
 
 .method public final escape(I)[C
     .locals 1
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 6
     iget v0, p0, Lcom/google/common/escape/ArrayBasedUnicodeEscaper;->replacementsLength:I
@@ -230,8 +224,6 @@
 .end method
 
 .method public abstract escapeUnsafe(I)[C
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public final nextEscapeIndex(Ljava/lang/CharSequence;II)I

@@ -108,15 +108,13 @@
     move-result v6
 
     .line 7
-    new-instance p0, Lcom/google/android/material/datepicker/CalendarConstraints;
+    new-instance v1, Lcom/google/android/material/datepicker/CalendarConstraints;
 
     const/4 v7, 0x0
 
-    move-object v1, p0
-
     invoke-direct/range {v1 .. v7}, Lcom/google/android/material/datepicker/CalendarConstraints;-><init>(Lcom/google/android/material/datepicker/Month;Lcom/google/android/material/datepicker/Month;Lcom/google/android/material/datepicker/CalendarConstraints$DateValidator;Lcom/google/android/material/datepicker/Month;ILcom/google/android/material/datepicker/CalendarConstraints$1;)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public bridge synthetic createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;

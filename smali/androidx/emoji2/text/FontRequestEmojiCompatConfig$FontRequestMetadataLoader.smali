@@ -412,7 +412,7 @@
     :catchall_0
     move-exception p0
 
-    goto/16 :goto_9
+    goto/16 :goto_8
 
     :cond_0
     monitor-exit v1
@@ -561,7 +561,7 @@
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_2
 
-    goto :goto_7
+    return-void
 
     :goto_3
     :try_start_8
@@ -637,7 +637,7 @@
     :catchall_5
     move-exception p0
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_6
     :goto_6
@@ -647,10 +647,9 @@
 
     invoke-direct {p0}, Landroidx/emoji2/text/FontRequestEmojiCompatConfig$FontRequestMetadataLoader;->cleanUp()V
 
-    :goto_7
     return-void
 
-    :goto_8
+    :goto_7
     :try_start_d
     monitor-exit v2
     :try_end_d
@@ -658,7 +657,7 @@
 
     throw p0
 
-    :goto_9
+    :goto_8
     :try_start_e
     monitor-exit v1
     :try_end_e

@@ -3,26 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Function;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Ljava/lang/Object;
+.field public final synthetic b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
+.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;I)V
     .locals 0
 
-    iput p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->a:I
+    iput p2, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->a:I
 
-    iput-object p2, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->b:Ljava/lang/Object;
-
-    iput-object p3, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->c:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -31,56 +27,40 @@
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final accept(Ljava/lang/Object;)V
     .locals 1
 
     iget v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->a:I
 
+    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+
     packed-switch v0, :pswitch_data_0
 
-    check-cast p1, LT/c;
+    check-cast p1, LX3/d;
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->b:Ljava/lang/Object;
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Df(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LX3/d;)V
 
-    check-cast v0, Lp3/g;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->c:Ljava/lang/Object;
-
-    check-cast p0, Landroidx/fragment/app/FragmentActivity;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getSupportFragmentManager()Landroidx/fragment/app/FragmentManager;
-
-    move-result-object p0
-
-    iget p1, p1, LT/c;->a:I
-
-    invoke-virtual {v0, p0, p1}, Lp3/d;->b(Landroidx/fragment/app/FragmentManager;I)Landroidx/fragment/app/Fragment;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 
     :pswitch_0
-    check-cast p1, LL0/Q;
+    check-cast p1, LX3/C0;
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->b:Ljava/lang/Object;
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->kj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LX3/C0;)V
 
-    check-cast v0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+    return-void
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/g;->c:Ljava/lang/Object;
+    :pswitch_1
+    check-cast p1, Lb6/a;
 
-    check-cast p0, Landroid/view/MotionEvent;
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Bj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Lb6/a;)V
 
-    invoke-static {v0, p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->uf(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Landroid/view/MotionEvent;LL0/Q;)Ljava/lang/Boolean;
+    return-void
 
-    move-result-object p0
-
-    return-object p0
+    nop
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

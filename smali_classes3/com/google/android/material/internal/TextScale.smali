@@ -84,7 +84,7 @@
 .end method
 
 .method public createAnimator(Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
-    .locals 4
+    .locals 3
     .param p1    # Landroid/view/ViewGroup;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -98,44 +98,42 @@
         .end annotation
     .end param
 
-    const/4 p1, 0x0
-
     if-eqz p2, :cond_4
 
     if-eqz p3, :cond_4
 
-    iget-object v0, p2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    iget-object p1, p2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    instance-of v0, v0, Landroid/widget/TextView;
+    instance-of p1, p1, Landroid/widget/TextView;
 
-    if-eqz v0, :cond_4
+    if-eqz p1, :cond_4
 
-    iget-object v0, p3, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    iget-object p1, p3, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    instance-of v1, v0, Landroid/widget/TextView;
+    instance-of v0, p1, Landroid/widget/TextView;
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    check-cast v0, Landroid/widget/TextView;
+    check-cast p1, Landroid/widget/TextView;
 
     iget-object p2, p2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
     iget-object p3, p3, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    const-string v1, "android:textscale:scale"
+    const-string v0, "android:textscale:scale"
 
-    invoke-interface {p2, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    const/high16 v3, 0x3f800000    # 1.0f
+    const/high16 v2, 0x3f800000    # 1.0f
 
-    if-eqz v2, :cond_1
+    if-eqz v1, :cond_1
 
-    invoke-interface {p2, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
 
@@ -148,16 +146,16 @@
     goto :goto_0
 
     :cond_1
-    move p2, v3
+    move p2, v2
 
     :goto_0
-    invoke-interface {p3, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    if-eqz v2, :cond_2
+    if-eqz v1, :cond_2
 
-    invoke-interface {p3, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p3
 
@@ -165,39 +163,43 @@
 
     invoke-virtual {p3}, Ljava/lang/Float;->floatValue()F
 
-    move-result v3
+    move-result v2
 
     :cond_2
-    cmpl-float p3, p2, v3
+    cmpl-float p3, p2, v2
 
     if-nez p3, :cond_3
 
-    return-object p1
+    goto :goto_1
 
     :cond_3
-    const/4 p1, 0x2
+    const/4 p3, 0x2
 
-    new-array p1, p1, [F
+    new-array p3, p3, [F
 
-    const/4 p3, 0x0
+    const/4 v0, 0x0
 
-    aput p2, p1, p3
+    aput p2, p3, v0
 
     const/4 p2, 0x1
 
-    aput v3, p1, p2
+    aput v2, p3, p2
 
-    invoke-static {p1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    invoke-static {p3}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    move-result-object p1
+    move-result-object p2
 
-    new-instance p2, Lcom/google/android/material/internal/TextScale$1;
+    new-instance p3, Lcom/google/android/material/internal/TextScale$1;
 
-    invoke-direct {p2, p0, v0}, Lcom/google/android/material/internal/TextScale$1;-><init>(Lcom/google/android/material/internal/TextScale;Landroid/widget/TextView;)V
+    invoke-direct {p3, p0, p1}, Lcom/google/android/material/internal/TextScale$1;-><init>(Lcom/google/android/material/internal/TextScale;Landroid/widget/TextView;)V
 
-    invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    return-object p2
 
     :cond_4
     :goto_1
-    return-object p1
+    const/4 p0, 0x0
+
+    return-object p0
 .end method

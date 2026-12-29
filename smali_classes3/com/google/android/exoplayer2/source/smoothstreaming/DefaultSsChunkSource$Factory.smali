@@ -52,9 +52,7 @@
     invoke-interface {v5, p5}, Lcom/google/android/exoplayer2/upstream/DataSource;->addTransferListener(Lcom/google/android/exoplayer2/upstream/TransferListener;)V
 
     :cond_0
-    new-instance p0, Lcom/google/android/exoplayer2/source/smoothstreaming/DefaultSsChunkSource;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/source/smoothstreaming/DefaultSsChunkSource;
 
     move-object v1, p1
 
@@ -66,5 +64,5 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/smoothstreaming/DefaultSsChunkSource;-><init>(Lcom/google/android/exoplayer2/upstream/LoaderErrorThrower;Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;ILcom/google/android/exoplayer2/trackselection/ExoTrackSelection;Lcom/google/android/exoplayer2/upstream/DataSource;)V
 
-    return-object p0
+    return-object v0
 .end method

@@ -3,56 +3,70 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Lcom/android/camera/module/VideoBase$e;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera/module/VideoModule;
 
-.field public final synthetic b:Lcom/android/camera/module/VideoModule;
+.field public final synthetic b:Landroid/net/Uri;
+
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:Landroid/content/ContentValues;
+
+.field public final synthetic e:Z
+
+.field public final synthetic f:Z
+
+.field public final synthetic g:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;I)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;Landroid/net/Uri;Ljava/lang/String;Landroid/content/ContentValues;ZZLjava/lang/String;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/module/V;->a:I
-
-    iput-object p1, p0, Lcom/android/camera/module/V;->b:Lcom/android/camera/module/VideoModule;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/module/V;->a:Lcom/android/camera/module/VideoModule;
+
+    iput-object p2, p0, Lcom/android/camera/module/V;->b:Landroid/net/Uri;
+
+    iput-object p3, p0, Lcom/android/camera/module/V;->c:Ljava/lang/String;
+
+    iput-object p4, p0, Lcom/android/camera/module/V;->d:Landroid/content/ContentValues;
+
+    iput-boolean p5, p0, Lcom/android/camera/module/V;->e:Z
+
+    iput-boolean p6, p0, Lcom/android/camera/module/V;->f:Z
+
+    iput-object p7, p0, Lcom/android/camera/module/V;->g:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 1
+.method public final b(Ljava/util/List;)V
+    .locals 8
 
-    iget v0, p0, Lcom/android/camera/module/V;->a:I
+    iget-object v0, p0, Lcom/android/camera/module/V;->a:Lcom/android/camera/module/VideoModule;
 
-    iget-object p0, p0, Lcom/android/camera/module/V;->b:Lcom/android/camera/module/VideoModule;
+    iget-object v3, p0, Lcom/android/camera/module/V;->d:Landroid/content/ContentValues;
 
-    packed-switch v0, :pswitch_data_0
+    iget-boolean v4, p0, Lcom/android/camera/module/V;->e:Z
 
-    check-cast p1, LV3/J;
+    iget-object v1, p0, Lcom/android/camera/module/V;->b:Landroid/net/Uri;
 
-    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->Cg(Lcom/android/camera/module/VideoModule;LV3/J;)V
+    iget-object v2, p0, Lcom/android/camera/module/V;->c:Ljava/lang/String;
+
+    iget-boolean v5, p0, Lcom/android/camera/module/V;->f:Z
+
+    iget-object v6, p0, Lcom/android/camera/module/V;->g:Ljava/lang/String;
+
+    move-object v7, p1
+
+    invoke-static/range {v0 .. v7}, Lcom/android/camera/module/VideoModule;->Si(Lcom/android/camera/module/VideoModule;Landroid/net/Uri;Ljava/lang/String;Landroid/content/ContentValues;ZZLjava/lang/String;Ljava/util/List;)V
 
     return-void
-
-    :pswitch_0
-    check-cast p1, Landroidx/fragment/app/FragmentActivity;
-
-    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->Fe(Lcom/android/camera/module/VideoModule;Landroidx/fragment/app/FragmentActivity;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

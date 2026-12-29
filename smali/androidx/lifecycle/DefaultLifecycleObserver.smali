@@ -16,7 +16,7 @@
         "Landroidx/lifecycle/LifecycleObserver;",
         "Landroidx/lifecycle/LifecycleOwner;",
         "owner",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCreate",
         "(Landroidx/lifecycle/LifecycleOwner;)V",
         "onStart",
@@ -40,7 +40,7 @@
 .method public onCreate(Landroidx/lifecycle/LifecycleOwner;)V
     .locals 0
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -50,7 +50,7 @@
 .method public onDestroy(Landroidx/lifecycle/LifecycleOwner;)V
     .locals 0
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -60,7 +60,7 @@
 .method public onPause(Landroidx/lifecycle/LifecycleOwner;)V
     .locals 0
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -70,7 +70,7 @@
 .method public onResume(Landroidx/lifecycle/LifecycleOwner;)V
     .locals 0
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -80,7 +80,7 @@
 .method public onStart(Landroidx/lifecycle/LifecycleOwner;)V
     .locals 0
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -90,7 +90,7 @@
 .method public onStop(Landroidx/lifecycle/LifecycleOwner;)V
     .locals 0
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

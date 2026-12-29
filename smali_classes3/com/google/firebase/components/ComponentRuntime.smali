@@ -908,9 +908,7 @@
 
     move-result-object v3
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v5
+    sget-object v5, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     invoke-static {v5}, Lcom/google/firebase/components/LazySet;->fromCollection(Ljava/util/Collection;)Lcom/google/firebase/components/LazySet;
 

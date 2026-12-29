@@ -24,7 +24,7 @@
         "Landroid/media/ImageReader;",
         "kotlin.jvm.PlatformType",
         "reader",
-        "Lkf/A;",
+        "Lnf/x;",
         "onImageAvailable",
         "(Landroid/media/ImageReader;)V",
         "<anonymous>"
@@ -75,7 +75,7 @@
 
     if-eqz v0, :cond_0
 
-    goto/16 :goto_1
+    goto/16 :goto_0
 
     :cond_0
     if-eqz p1, :cond_2
@@ -156,23 +156,23 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v1, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
+    new-instance v2, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
 
-    iget-object v2, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl$mOnImageAvailableListener$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera2Impl;
+    iget-object v1, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl$mOnImageAvailableListener$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera2Impl;
 
-    invoke-virtual {v2}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
+    invoke-virtual {v1}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
     move-result-object v4
 
-    iget-object v2, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl$mOnImageAvailableListener$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera2Impl;
+    iget-object v1, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl$mOnImageAvailableListener$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera2Impl;
 
-    invoke-virtual {v2}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraOrientation()I
+    invoke-virtual {v1}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraOrientation()I
 
     move-result v5
 
-    iget-object v2, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl$mOnImageAvailableListener$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera2Impl;
+    iget-object v1, p0, Lcom/faceunity/core/camera/impl/FUCamera2Impl$mOnImageAvailableListener$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera2Impl;
 
-    invoke-virtual {v2}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
+    invoke-virtual {v1}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
 
     move-result v6
 
@@ -182,34 +182,25 @@
 
     move-result v7
 
-    move-object v2, v1
-
     invoke-direct/range {v2 .. v7}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;-><init>([BLcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;III)V
 
-    invoke-interface {v0, v1}, Lcom/faceunity/core/camera/listener/OnFUCameraListener;->onPreviewFrame(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
+    invoke-interface {v0, v2}, Lcom/faceunity/core/camera/listener/OnFUCameraListener;->onPreviewFrame(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V
 
     :cond_1
-    :goto_0
     invoke-virtual {p1}, Landroid/media/Image;->close()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
-
-    :cond_2
-    :goto_1
     return-void
 
-    :goto_2
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_3
+    :cond_2
+    :goto_0
     return-void
 .end method

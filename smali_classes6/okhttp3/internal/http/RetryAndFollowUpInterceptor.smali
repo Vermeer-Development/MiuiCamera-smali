@@ -612,7 +612,7 @@
 
     if-nez p2, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -716,12 +716,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -767,7 +766,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "valueOf(header)"
+    const-string p1, "valueOf(header)"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -807,7 +806,7 @@
 
     move-result-object v1
 
-    sget-object v2, Llf/v;->a:Llf/v;
+    sget-object v2, Lof/w;->a:Lof/w;
 
     const/4 v3, 0x0
 
@@ -989,7 +988,7 @@
 
     check-cast v2, Ljava/util/Collection;
 
-    invoke-static {v6, v2}, Llf/t;->b0(Ljava/lang/Object;Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v6, v2}, Lof/u;->d0(Ljava/lang/Object;Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v2
     :try_end_5
@@ -1029,7 +1028,7 @@
 
     move-result-object v6
 
-    invoke-static {v6, v2}, Llf/t;->b0(Ljava/lang/Object;Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v6, v2}, Lof/u;->d0(Ljava/lang/Object;Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v2
 

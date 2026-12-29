@@ -14,11 +14,11 @@
         "Landroidx/lifecycle/LifecycleOwner;",
         "owner",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onChanged",
         "Landroidx/lifecycle/Observer;",
         "observe",
-        "(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/LifecycleOwner;Lzf/l;)Landroidx/lifecycle/Observer;",
+        "(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/LifecycleOwner;LCf/l;)Landroidx/lifecycle/Observer;",
         "lifecycle-livedata-core-ktx_release"
     }
     k = 0x2
@@ -32,7 +32,7 @@
 
 
 # direct methods
-.method public static final observe(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/LifecycleOwner;Lzf/l;)Landroidx/lifecycle/Observer;
+.method public static final observe(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/LifecycleOwner;LCf/l;)Landroidx/lifecycle/Observer;
     .locals 1
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -45,9 +45,9 @@
             "Landroidx/lifecycle/LiveData<",
             "TT;>;",
             "Landroidx/lifecycle/LifecycleOwner;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroidx/lifecycle/Observer<",
             "TT;>;"
@@ -56,7 +56,7 @@
 
     new-instance v0, Landroidx/lifecycle/LiveDataKt$observe$wrappedObserver$1;
 
-    invoke-direct {v0, p2}, Landroidx/lifecycle/LiveDataKt$observe$wrappedObserver$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p2}, Landroidx/lifecycle/LiveDataKt$observe$wrappedObserver$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, p1, v0}, Landroidx/lifecycle/LiveData;->observe(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Observer;)V
 

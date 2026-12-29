@@ -52,9 +52,6 @@
 .field transient entries:[I
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private transient entrySetView:Ljava/util/Set;
@@ -65,9 +62,6 @@
             "TK;TV;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private transient keySetView:Ljava/util/Set;
@@ -77,16 +71,10 @@
             "TK;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field transient keys:[Ljava/lang/Object;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -95,15 +83,9 @@
 .field private transient size:I
 
 .field private transient table:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field transient values:[Ljava/lang/Object;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -113,9 +95,6 @@
             "Ljava/util/Collection<",
             "TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -357,10 +336,6 @@
 
 .method private indexOf(Ljava/lang/Object;)I
     .locals 6
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->needsAllocArrays()Z
 
@@ -454,6 +429,9 @@
 
 .method private readObject(Ljava/io/ObjectInputStream;)V
     .locals 4
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;,
@@ -496,11 +474,9 @@
     :cond_1
     new-instance p0, Ljava/io/InvalidObjectException;
 
-    const/16 p1, 0x19
+    const-string p1, "Invalid size: "
 
-    const-string v1, "Invalid size: "
-
-    invoke-static {p1, v0, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -510,11 +486,7 @@
 .end method
 
 .method private removeHelper(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
+    .locals 7
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->needsAllocArrays()Z
 
@@ -529,7 +501,7 @@
     :cond_0
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashMap;->hashTableMask()I
 
-    move-result v7
+    move-result v2
 
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashMap;->requireTable()Ljava/lang/Object;
 
@@ -549,8 +521,6 @@
 
     move-object v0, p1
 
-    move v2, v7
-
     invoke-static/range {v0 .. v6}, Lcom/google/common/collect/CompactHashing;->remove(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;[I[Ljava/lang/Object;[Ljava/lang/Object;)I
 
     move-result p1
@@ -568,7 +538,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, p1, v7}, Lcom/google/common/collect/CompactHashMap;->moveLastEntry(II)V
+    invoke-virtual {p0, p1, v2}, Lcom/google/common/collect/CompactHashMap;->moveLastEntry(II)V
 
     iget p1, p0, Lcom/google/common/collect/CompactHashMap;->size:I
 
@@ -834,6 +804,9 @@
 
 .method private writeObject(Ljava/io/ObjectOutputStream;)V
     .locals 2
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -987,7 +960,7 @@
 
     iput v2, p0, Lcom/google/common/collect/CompactHashMap;->size:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashMap;->requireKeys()[Ljava/lang/Object;
@@ -1022,16 +995,11 @@
 
     iput v2, p0, Lcom/google/common/collect/CompactHashMap;->size:I
 
-    :goto_0
     return-void
 .end method
 
 .method public containsKey(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->delegateOrNull()Ljava/util/Map;
 
@@ -1043,7 +1011,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/common/collect/CompactHashMap;->indexOf(Ljava/lang/Object;)I
@@ -1056,21 +1024,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public containsValue(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->delegateOrNull()Ljava/util/Map;
 
@@ -1266,9 +1229,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object p0, p0, Lcom/google/common/collect/CompactHashMap;->table:Ljava/lang/Object;
 
     instance-of v0, p0, Ljava/util/Map;
@@ -1356,30 +1316,22 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public get(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
             ")TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->delegateOrNull()Ljava/util/Map;
@@ -1426,13 +1378,12 @@
 
     if-ge p1, p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, -0x1
+    const/4 p0, -0x1
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public incrementModCount()V
@@ -1519,12 +1470,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1651,7 +1601,7 @@
 
     invoke-static {v0, v2, p1}, Lcom/google/common/collect/CompactHashing;->tableSet(Ljava/lang/Object;II)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     :goto_0
@@ -1673,7 +1623,7 @@
 
     aput p0, v1, v3
 
-    goto :goto_1
+    return-void
 
     :cond_1
     move v3, v2
@@ -1687,7 +1637,6 @@
 
     aput v5, v1, p1
 
-    :goto_1
     return-void
 .end method
 
@@ -1702,12 +1651,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1728,9 +1676,6 @@
         value = {
             "(TK;TV;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->needsAllocArrays()Z
@@ -1799,12 +1744,12 @@
 
     invoke-direct {p0, v3, v0, v7, v4}, Lcom/google/common/collect/CompactHashMap;->resizeTable(IIII)I
 
-    move-result v0
+    move-result v3
 
     :goto_0
-    move v8, v0
+    move v8, v3
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_2
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashMap;->requireTable()Ljava/lang/Object;
@@ -1813,7 +1758,7 @@
 
     invoke-static {v0, v5, v9}, Lcom/google/common/collect/CompactHashing;->tableSet(Ljava/lang/Object;II)V
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_3
     invoke-static {v7, v3}, Lcom/google/common/collect/CompactHashing;->getHashPrefix(II)I
@@ -1881,7 +1826,7 @@
 
     invoke-direct {p0, v3, v0, v7, v4}, Lcom/google/common/collect/CompactHashMap;->resizeTable(IIII)I
 
-    move-result v0
+    move-result v3
 
     goto :goto_0
 
@@ -1892,10 +1837,9 @@
 
     aput v1, v0, v6
 
-    :goto_2
-    move v8, v3
+    goto :goto_0
 
-    :goto_3
+    :goto_2
     invoke-direct {p0, v9}, Lcom/google/common/collect/CompactHashMap;->resizeMeMaybe(I)V
 
     move-object v3, p0
@@ -1922,10 +1866,6 @@
 
 .method public remove(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -1935,9 +1875,6 @@
             "Ljava/lang/Object;",
             ")TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->delegateOrNull()Ljava/util/Map;
@@ -2016,12 +1953,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/google/common/collect/CompactHashMap;->size:I
 
-    :goto_0
     return p0
 .end method
 
@@ -2034,7 +1970,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashMap;->delegateOrNull()Ljava/util/Map;
@@ -2086,6 +2022,7 @@
     invoke-direct {p0, v1, v0, v2, v2}, Lcom/google/common/collect/CompactHashMap;->resizeTable(IIII)I
 
     :cond_3
+    :goto_0
     return-void
 .end method
 

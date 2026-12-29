@@ -31,11 +31,11 @@
 
     invoke-direct {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
 
-    const v0, 0x7f1411a6
+    const v0, 0x7f141336
 
     invoke-virtual {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
 
-    const v0, 0x7f1411a7
+    const v0, 0x7f141337
 
     invoke-virtual {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->p(I)V
 
@@ -43,7 +43,7 @@
 
     invoke-direct {v0, p0}, Lcom/android/camera/fragment/dialog/VideoCastExitDialogFragment$b;-><init>(Lcom/android/camera/fragment/dialog/VideoCastExitDialogFragment;)V
 
-    const v1, 0x7f14059c
+    const v1, 0x7f1405e5
 
     invoke-virtual {p1, v1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -51,7 +51,7 @@
 
     invoke-direct {v0, p0}, Lcom/android/camera/fragment/dialog/VideoCastExitDialogFragment$a;-><init>(Lcom/android/camera/fragment/dialog/VideoCastExitDialogFragment;)V
 
-    const p0, 0x7f140599
+    const p0, 0x7f1405e2
 
     invoke-virtual {p1, p0, v0}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 

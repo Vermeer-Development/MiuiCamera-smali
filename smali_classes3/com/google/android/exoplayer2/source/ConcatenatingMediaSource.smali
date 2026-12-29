@@ -394,12 +394,11 @@
 
     invoke-interface {p0, p2}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-virtual {p0, p2}, Lcom/google/android/exoplayer2/source/CompositeMediaSource;->disableChildSource(Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -589,7 +588,7 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    goto :goto_5
+    return-void
 
     :cond_5
     if-eqz p4, :cond_6
@@ -599,7 +598,6 @@
     invoke-virtual {p3, p4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_6
-    :goto_5
     return-void
 .end method
 
@@ -1258,7 +1256,7 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     if-eqz p4, :cond_4
@@ -1268,7 +1266,6 @@
     invoke-virtual {p3, p4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_4
-    :goto_2
     return-void
 .end method
 
@@ -1385,7 +1382,7 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     if-eqz p4, :cond_4
@@ -1395,7 +1392,6 @@
     invoke-virtual {p3, p4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_4
-    :goto_2
     return-void
 .end method
 
@@ -1539,7 +1535,7 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     invoke-interface {p1}, Lcom/google/android/exoplayer2/source/ShuffleOrder;->getLength()I
@@ -1562,7 +1558,6 @@
     invoke-virtual {p2, p3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_6
-    :goto_3
     return-void
 .end method
 

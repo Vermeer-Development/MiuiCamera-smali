@@ -93,7 +93,7 @@
 
     move-result-object v1
 
-    sget-object v2, LA/H3;->SlideSwitchButton:[I
+    sget-object v2, LC/g3;->SlideSwitchButton:[I
 
     invoke-virtual {v1, p2, v2, v0, v0}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
@@ -127,7 +127,7 @@
 
     iput v1, p0, Lcom/android/camera/ui/SlideSwitchButton;->c:I
 
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
     const/4 v2, 0x6
 
@@ -219,7 +219,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -253,7 +253,7 @@
 
     invoke-virtual {p1, p0}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p1, Landroid/widget/TextView;
@@ -271,7 +271,6 @@
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -440,7 +439,7 @@
 
     invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setFakeBoldText(Z)V
 
-    invoke-static {v0}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->n(Landroid/view/View;)V
 
     iget-object v1, p3, Lcom/android/camera/ui/SlideSwitchButton$a;->b:Ljava/lang/String;
 
@@ -511,15 +510,15 @@
 
     iget-object v0, p0, Lcom/android/camera/ui/SlideSwitchButton;->n:Ljava/util/ArrayList;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    if-le v0, p1, :cond_0
+    if-le v0, p1, :cond_1
 
-    if-ltz p1, :cond_0
+    if-ltz p1, :cond_1
 
     iget-object v0, p0, Lcom/android/camera/ui/SlideSwitchButton;->n:Ljava/util/ArrayList;
 
@@ -531,18 +530,19 @@
 
     iget p1, p1, Lcom/android/camera/ui/SlideSwitchButton$a;->h:I
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_0
 
-    iget p1, p0, Lcom/android/camera/ui/SlideSwitchButton;->d:I
+    iget p0, p0, Lcom/android/camera/ui/SlideSwitchButton;->d:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    const/4 p1, 0x0
+    return p1
 
     :cond_1
-    :goto_0
-    return p1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public final d(IZ)V
@@ -673,7 +673,7 @@
 
     move-result-object p0
 
-    const p2, 0x7f140102
+    const p2, 0x7f140105
 
     invoke-virtual {p0, p2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -710,7 +710,7 @@
 
     invoke-virtual {p0, p2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/SlideSwitchButton;->c(I)I
@@ -730,7 +730,6 @@
     invoke-virtual {p0, p2}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -882,13 +881,13 @@
     invoke-static {v1}, Ljava/util/Collections;->reverse(Ljava/util/List;)V
 
     :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v3, v0, Le0/o;->s:I
+    iget v3, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v3}, Le0/o;->B(I)I
+    invoke-virtual {v0, v3}, Lg0/s;->B(I)I
 
     move-result v0
 
@@ -900,7 +899,7 @@
 
     const/4 v3, 0x1
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_9
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
@@ -910,23 +909,23 @@
 
     move-result v5
 
-    if-ne v4, v5, :cond_a
+    if-ne v4, v5, :cond_9
 
     invoke-interface {v1, v0}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
 
     move-result v4
 
-    if-eqz v4, :cond_a
+    if-eqz v4, :cond_9
 
     invoke-interface {v0, v1}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_9
 
     iget-boolean v0, p0, Lcom/android/camera/ui/SlideSwitchButton;->q:Z
 
-    if-nez v0, :cond_a
+    if-nez v0, :cond_9
 
     if-eqz p1, :cond_3
 
@@ -972,7 +971,7 @@
 
     move-result p1
 
-    if-nez p1, :cond_9
+    if-nez p1, :cond_10
 
     :cond_4
     iget p1, p0, Lcom/android/camera/ui/SlideSwitchButton;->k:I
@@ -989,7 +988,7 @@
 
     move-result p2
 
-    if-ge p1, p2, :cond_9
+    if-ge p1, p2, :cond_10
 
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -1068,9 +1067,6 @@
     goto :goto_3
 
     :cond_9
-    return-void
-
-    :cond_a
     iput-object v1, p0, Lcom/android/camera/ui/SlideSwitchButton;->n:Ljava/util/ArrayList;
 
     iput-boolean v2, p0, Lcom/android/camera/ui/SlideSwitchButton;->q:Z
@@ -1096,7 +1092,7 @@
 
     move-result v0
 
-    if-ge p2, v0, :cond_11
+    if-ge p2, v0, :cond_10
 
     iget-object v0, p0, Lcom/android/camera/ui/SlideSwitchButton;->n:Ljava/util/ArrayList;
 
@@ -1108,6 +1104,15 @@
 
     iget-boolean v1, p0, Lcom/android/camera/ui/SlideSwitchButton;->q:Z
 
+    if-eqz v1, :cond_a
+
+    invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/ui/SlideSwitchButton;->b(Ljava/lang/String;ILcom/android/camera/ui/SlideSwitchButton$a;)V
+
+    goto/16 :goto_8
+
+    :cond_a
+    iget-boolean v1, v0, Lcom/android/camera/ui/SlideSwitchButton$a;->j:Z
+
     if-eqz v1, :cond_b
 
     invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/ui/SlideSwitchButton;->b(Ljava/lang/String;ILcom/android/camera/ui/SlideSwitchButton$a;)V
@@ -1115,15 +1120,6 @@
     goto/16 :goto_8
 
     :cond_b
-    iget-boolean v1, v0, Lcom/android/camera/ui/SlideSwitchButton$a;->j:Z
-
-    if-eqz v1, :cond_c
-
-    invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/ui/SlideSwitchButton;->b(Ljava/lang/String;ILcom/android/camera/ui/SlideSwitchButton$a;)V
-
-    goto/16 :goto_8
-
-    :cond_c
     new-instance v1, Lcom/android/camera/ui/ColorImageView;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -1146,7 +1142,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setFocusable(Z)V
 
-    invoke-static {v1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v1}, LO/h;->n(Landroid/view/View;)V
 
     iget-object v4, v0, Lcom/android/camera/ui/SlideSwitchButton$a;->b:Ljava/lang/String;
 
@@ -1154,13 +1150,13 @@
 
     move-result v4
 
-    if-eqz v4, :cond_f
+    if-eqz v4, :cond_e
 
     iput p2, p0, Lcom/android/camera/ui/SlideSwitchButton;->k:I
 
     iget-boolean v4, v0, Lcom/android/camera/ui/SlideSwitchButton$a;->i:Z
 
-    if-eqz v4, :cond_d
+    if-eqz v4, :cond_c
 
     iget-object v4, p0, Lcom/android/camera/ui/SlideSwitchButton;->b:Landroid/graphics/Paint;
 
@@ -1174,14 +1170,14 @@
 
     goto :goto_6
 
-    :cond_d
+    :cond_c
     invoke-virtual {p0, p2}, Lcom/android/camera/ui/SlideSwitchButton;->c(I)I
 
     move-result v4
 
     iget v5, p0, Lcom/android/camera/ui/SlideSwitchButton;->d:I
 
-    if-eq v4, v5, :cond_e
+    if-eq v4, v5, :cond_d
 
     iget-object v4, p0, Lcom/android/camera/ui/SlideSwitchButton;->b:Landroid/graphics/Paint;
 
@@ -1197,7 +1193,7 @@
 
     goto :goto_6
 
-    :cond_e
+    :cond_d
     iget-object v4, p0, Lcom/android/camera/ui/SlideSwitchButton;->b:Landroid/graphics/Paint;
 
     invoke-virtual {p0, p2}, Lcom/android/camera/ui/SlideSwitchButton;->c(I)I
@@ -1215,10 +1211,10 @@
 
     goto :goto_7
 
-    :cond_f
+    :cond_e
     iget-boolean v4, v0, Lcom/android/camera/ui/SlideSwitchButton$a;->i:Z
 
-    if-eqz v4, :cond_10
+    if-eqz v4, :cond_f
 
     iget v4, p0, Lcom/android/camera/ui/SlideSwitchButton;->g:I
 
@@ -1228,7 +1224,7 @@
 
     goto :goto_7
 
-    :cond_10
+    :cond_f
     iget v4, p0, Lcom/android/camera/ui/SlideSwitchButton;->f:I
 
     invoke-virtual {v1, v4}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
@@ -1253,7 +1249,7 @@
 
     goto/16 :goto_5
 
-    :cond_11
+    :cond_10
     return-void
 .end method
 
@@ -1276,13 +1272,13 @@
 
     iput v0, p0, Lcom/android/camera/ui/SlideSwitchButton;->f:I
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f060a2a
 
     iget-boolean v2, p0, Lcom/android/camera/ui/SlideSwitchButton;->x:Z
 
-    invoke-virtual {v0, v1, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, v2}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -1353,7 +1349,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     iget-object v1, p0, Lcom/android/camera/ui/SlideSwitchButton;->t:Lcom/android/camera/ui/SlideSwitchButton$b;
@@ -1366,7 +1362,7 @@
 
     if-nez v1, :cond_1
 
-    return-void
+    goto/16 :goto_2
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->isShown()Z
@@ -1375,20 +1371,20 @@
 
     if-nez v1, :cond_2
 
-    return-void
+    goto/16 :goto_2
 
     :cond_2
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v1
 
-    const-class v2, Ld0/b;
+    const-class v2, Lf0/b;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Ld0/b;
+    check-cast v1, Lf0/b;
 
     invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
@@ -1398,13 +1394,13 @@
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v3, v1, Le0/o;->s:I
+    iget v3, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v3}, Le0/o;->B(I)I
+    invoke-virtual {v1, v3}, Lg0/s;->B(I)I
 
     move-result v1
 
@@ -1412,19 +1408,19 @@
 
     if-ne v1, v3, :cond_3
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v3, Lf0/s0;
+    const-class v3, Lh0/y0;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/s0;
+    check-cast v1, Lh0/y0;
 
-    invoke-virtual {v1}, Lf0/s0;->b()I
+    invoke-virtual {v1}, Lh0/y0;->b()I
 
     move-result v1
 
@@ -1442,7 +1438,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f141059
+    const p1, 0x7f1411e1
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1460,15 +1456,15 @@
 
     move-result-object p0
 
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LO1/t;
+    new-instance v0, LC3/z0;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x5
 
-    invoke-direct {v0, p0, v1}, LO1/t;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, p0, v1}, LC3/z0;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1484,7 +1480,7 @@
 
     move-result v3
 
-    if-ge v2, v3, :cond_7
+    if-ge v2, v3, :cond_6
 
     invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
@@ -1502,55 +1498,54 @@
 
     move-result v3
 
-    if-eqz v3, :cond_6
+    if-eqz v3, :cond_5
 
     iget v0, p0, Lcom/android/camera/ui/SlideSwitchButton;->k:I
 
-    if-ne v2, v0, :cond_5
+    if-ne v2, v0, :cond_4
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_8
 
     const p0, 0x8000
 
     invoke-virtual {p1, p0}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
-    :cond_4
     return-void
 
-    :cond_5
+    :cond_4
     move v1, v2
 
     goto :goto_1
 
-    :cond_6
+    :cond_5
     add-int/2addr v2, v0
 
     goto :goto_0
 
-    :cond_7
+    :cond_6
     :goto_1
     iget-object p1, p0, Lcom/android/camera/ui/SlideSwitchButton;->m:Landroid/animation/ValueAnimator;
 
-    if-eqz p1, :cond_8
+    if-eqz p1, :cond_7
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->isRunning()Z
 
     move-result p1
 
-    if-eqz p1, :cond_8
+    if-eqz p1, :cond_7
 
     iget-object p1, p0, Lcom/android/camera/ui/SlideSwitchButton;->m:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->cancel()V
 
-    :cond_8
+    :cond_7
     iget p1, p0, Lcom/android/camera/ui/SlideSwitchButton;->k:I
 
-    if-eq p1, v1, :cond_9
+    if-eq p1, v1, :cond_8
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
@@ -1660,7 +1655,7 @@
 
     move-result-object p0
 
-    const v1, 0x7f140102
+    const v1, 0x7f140105
 
     invoke-virtual {p0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1672,10 +1667,13 @@
 
     move-result-object p0
 
-    invoke-interface {p1, v0, v2, p0}, Lcom/android/camera/ui/SlideSwitchButton$b;->Z5(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface {p1, v0, v2, p0}, Lcom/android/camera/ui/SlideSwitchButton$b;->g6(ILjava/lang/String;Ljava/lang/String;)V
 
-    :cond_9
+    :cond_8
+    :goto_2
     return-void
+
+    nop
 
     :array_0
     .array-data 4
@@ -1699,7 +1697,7 @@
 
     if-nez v1, :cond_0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v1
 
@@ -1730,23 +1728,23 @@
     iput v1, v0, Lcom/android/camera/ui/SlideSwitchButton;->l:F
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    const/high16 v5, 0x40400000    # 3.0f
+    const/high16 v4, 0x40400000    # 3.0f
 
-    sub-float v6, v1, v5
+    sub-float v6, v1, v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    sub-float v7, v1, v5
+    sub-float v7, v1, v4
 
     iget v1, v0, Lcom/android/camera/ui/SlideSwitchButton;->y:I
 
@@ -1756,15 +1754,15 @@
 
     iget-object v10, v0, Lcom/android/camera/ui/SlideSwitchButton;->a:Landroid/graphics/Paint;
 
-    move-object/from16 v3, p1
+    move v5, v4
 
-    move v4, v5
+    move-object/from16 v3, p1
 
     invoke-virtual/range {v3 .. v10}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
     iget v12, v0, Lcom/android/camera/ui/SlideSwitchButton;->l:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v1
 
@@ -1778,7 +1776,7 @@
 
     add-float v14, v1, v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v1
 
@@ -1800,9 +1798,9 @@
 
     move-object/from16 v11, p1
 
-    move/from16 v16, v2
-
     move/from16 v17, v1
+
+    move/from16 v16, v2
 
     move-object/from16 v18, v3
 

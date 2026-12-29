@@ -58,7 +58,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Lcom/bumptech/glide/gifdecoder/GifDecoder;Lcom/bumptech/glide/load/Transformation;IILandroid/graphics/Bitmap;)V
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -75,28 +75,26 @@
     .line 2
     new-instance v0, Lcom/bumptech/glide/load/resource/gif/GifDrawable$GifState;
 
-    new-instance v8, Lcom/bumptech/glide/load/resource/gif/GifFrameLoader;
+    new-instance v1, Lcom/bumptech/glide/load/resource/gif/GifFrameLoader;
 
     .line 3
     invoke-static {p1}, Lcom/bumptech/glide/Glide;->get(Landroid/content/Context;)Lcom/bumptech/glide/Glide;
 
     move-result-object v2
 
-    move-object v1, v8
-
     move-object v3, p2
+
+    move-object v6, p3
 
     move v4, p4
 
     move v5, p5
 
-    move-object v6, p3
-
     move-object v7, p6
 
     invoke-direct/range {v1 .. v7}, Lcom/bumptech/glide/load/resource/gif/GifFrameLoader;-><init>(Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/gifdecoder/GifDecoder;IILcom/bumptech/glide/load/Transformation;Landroid/graphics/Bitmap;)V
 
-    invoke-direct {v0, v8}, Lcom/bumptech/glide/load/resource/gif/GifDrawable$GifState;-><init>(Lcom/bumptech/glide/load/resource/gif/GifFrameLoader;)V
+    invoke-direct {v0, v1}, Lcom/bumptech/glide/load/resource/gif/GifDrawable$GifState;-><init>(Lcom/bumptech/glide/load/resource/gif/GifFrameLoader;)V
 
     .line 4
     invoke-direct {p0, v0}, Lcom/bumptech/glide/load/resource/gif/GifDrawable;-><init>(Lcom/bumptech/glide/load/resource/gif/GifDrawable$GifState;)V
@@ -105,7 +103,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Lcom/bumptech/glide/gifdecoder/GifDecoder;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/Transformation;IILandroid/graphics/Bitmap;)V
-    .locals 7
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -123,22 +121,16 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
-    move-object v0, p0
+    move-object p3, p4
 
-    move-object v1, p1
+    move p4, p5
 
-    move-object v2, p2
+    move p5, p6
 
-    move-object v3, p4
-
-    move v4, p5
-
-    move v5, p6
-
-    move-object v6, p7
+    move-object p6, p7
 
     .line 1
-    invoke-direct/range {v0 .. v6}, Lcom/bumptech/glide/load/resource/gif/GifDrawable;-><init>(Landroid/content/Context;Lcom/bumptech/glide/gifdecoder/GifDecoder;Lcom/bumptech/glide/load/Transformation;IILandroid/graphics/Bitmap;)V
+    invoke-direct/range {p0 .. p6}, Lcom/bumptech/glide/load/resource/gif/GifDrawable;-><init>(Landroid/content/Context;Lcom/bumptech/glide/gifdecoder/GifDecoder;Lcom/bumptech/glide/load/Transformation;IILandroid/graphics/Bitmap;)V
 
     return-void
 .end method
@@ -322,7 +314,7 @@
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-boolean v0, p0, Lcom/bumptech/glide/load/resource/gif/GifDrawable;->isRunning:Z
@@ -340,7 +332,6 @@
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -804,12 +795,11 @@
     :goto_1
     iput v0, p0, Lcom/bumptech/glide/load/resource/gif/GifDrawable;->maxLoopCount:I
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iput p1, p0, Lcom/bumptech/glide/load/resource/gif/GifDrawable;->maxLoopCount:I
 
-    :goto_2
     return-void
 .end method
 

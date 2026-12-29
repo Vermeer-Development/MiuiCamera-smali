@@ -19,7 +19,7 @@
 
 .field public m:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
 
-.field public final n:LRh/a;
+.field public final n:LVh/a;
 
 .field public o:Z
 
@@ -40,37 +40,37 @@
 
     iput-boolean p2, p0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->p:Z
 
-    new-instance p2, LRh/a;
+    new-instance p2, LVh/a;
 
-    sget-object v0, LRh/a$a;->a:LRh/a$a;
+    sget-object v0, LVh/a$a;->a:LVh/a$a;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
     const/4 v1, 0x2
 
-    iput v1, p2, LRh/a;->c:I
+    iput v1, p2, LVh/a;->c:I
 
-    iput-object p1, p2, LRh/a;->b:Landroid/content/Context;
+    iput-object p1, p2, LVh/a;->b:Landroid/content/Context;
 
-    iput-object v0, p2, LRh/a;->e:LRh/a$a;
+    iput-object v0, p2, LVh/a;->e:LVh/a$a;
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    sget v1, LCh/a$e;->miuix_appcompat_badge_drawable_color:I
+    sget v1, LGh/a$e;->miuix_appcompat_badge_drawable_color:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getColor(I)I
 
-    sget v0, LCh/a$c;->actionBarTabBadgeIcon:I
+    sget v0, LGh/a$c;->actionBarTabBadgeIcon:I
 
-    invoke-static {p1, v0}, Lni/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p1, v0}, Lri/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
-    iput-object p1, p2, LRh/a;->a:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p2, LVh/a;->a:Landroid/graphics/drawable/Drawable;
 
-    iput-object p2, p0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->n:LRh/a;
+    iput-object p2, p0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->n:LVh/a;
 
     return-void
 .end method
@@ -102,13 +102,13 @@
 
     iput-boolean v1, v0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->o:Z
 
-    iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->n:LRh/a;
+    iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->n:LVh/a;
 
     if-eqz v1, :cond_18
 
     if-eqz v2, :cond_19
 
-    iget v1, v2, LRh/a;->c:I
+    iget v1, v2, LVh/a;->c:I
 
     const/4 v3, 0x2
 
@@ -120,7 +120,7 @@
 
     if-gt v1, v5, :cond_0
 
-    iput v1, v2, LRh/a;->c:I
+    iput v1, v2, LVh/a;->c:I
 
     goto :goto_0
 
@@ -129,10 +129,10 @@
 
     invoke-static {v4, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    iput v3, v2, LRh/a;->c:I
+    iput v3, v2, LVh/a;->c:I
 
     :goto_0
-    iget-object v1, v2, LRh/a;->a:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v2, LVh/a;->a:Landroid/graphics/drawable/Drawable;
 
     const/4 v6, 0x0
 
@@ -169,7 +169,7 @@
 
     invoke-virtual {v0, v7}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLayoutDirection()I
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
 
     move-result v10
 
@@ -185,15 +185,15 @@
     move v10, v6
 
     :goto_1
-    sget-object v12, LRh/a$a;->b:LRh/a$a;
+    sget-object v12, LVh/a$a;->b:LVh/a$a;
 
-    iget-object v13, v2, LRh/a;->e:LRh/a$a;
+    iget-object v13, v2, LVh/a;->e:LVh/a$a;
 
-    iget-object v14, v2, LRh/a;->b:Landroid/content/Context;
+    iget-object v14, v2, LVh/a;->b:Landroid/content/Context;
 
     if-eq v13, v12, :cond_4
 
-    sget-object v12, LRh/a$a;->c:LRh/a$a;
+    sget-object v12, LVh/a$a;->c:LVh/a$a;
 
     if-ne v13, v12, :cond_3
 
@@ -202,7 +202,7 @@
     :cond_3
     const/high16 v12, 0x40000000    # 2.0f
 
-    invoke-static {v14, v12}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v14, v12}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v12
 
@@ -212,16 +212,16 @@
     :goto_2
     const/high16 v12, 0x41200000    # 10.0f
 
-    invoke-static {v14, v12}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v14, v12}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v12
 
     :goto_3
     const/high16 v15, 0x40c00000    # 6.0f
 
-    invoke-static {v14, v15}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v14, v15}, Lai/k;->c(Landroid/content/Context;F)I
 
-    iget v14, v2, LRh/a;->c:I
+    iget v14, v2, LVh/a;->c:I
 
     if-eqz v14, :cond_9
 
@@ -473,10 +473,10 @@
 
     invoke-static {v4, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_d
+    return-void
 
     :cond_16
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v4
 
@@ -509,20 +509,20 @@
     :cond_17
     invoke-virtual {v1, v3}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getOverlay()Landroid/view/ViewOverlay;
+    invoke-virtual {v0}, Landroid/view/View;->getOverlay()Landroid/view/ViewOverlay;
 
     move-result-object v3
 
     invoke-virtual {v3, v1}, Landroid/view/ViewOverlay;->add(Landroid/graphics/drawable/Drawable;)V
 
-    iput-object v0, v2, LRh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
+    iput-object v0, v2, LVh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
 
-    goto :goto_d
+    return-void
 
     :cond_18
     if-eqz v2, :cond_19
 
-    iget-object v0, v2, LRh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
+    iget-object v0, v2, LVh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
 
     if-eqz v0, :cond_19
 
@@ -533,7 +533,6 @@
     invoke-virtual {v0}, Landroid/view/ViewOverlay;->clear()V
 
     :cond_19
-    :goto_d
     return-void
 .end method
 
@@ -562,7 +561,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -676,7 +675,6 @@
     invoke-virtual {v2, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_7
-    :goto_2
     return-void
 .end method
 
@@ -720,13 +718,13 @@
 
     iget-boolean v1, v0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->o:Z
 
-    iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->n:LRh/a;
+    iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->n:LVh/a;
 
     if-eqz v1, :cond_18
 
     if-eqz v2, :cond_19
 
-    iget v1, v2, LRh/a;->c:I
+    iget v1, v2, LVh/a;->c:I
 
     const/4 v3, 0x2
 
@@ -738,7 +736,7 @@
 
     if-gt v1, v5, :cond_0
 
-    iput v1, v2, LRh/a;->c:I
+    iput v1, v2, LVh/a;->c:I
 
     goto :goto_0
 
@@ -747,10 +745,10 @@
 
     invoke-static {v4, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    iput v3, v2, LRh/a;->c:I
+    iput v3, v2, LVh/a;->c:I
 
     :goto_0
-    iget-object v1, v2, LRh/a;->a:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v2, LVh/a;->a:Landroid/graphics/drawable/Drawable;
 
     const/4 v6, 0x0
 
@@ -787,7 +785,7 @@
 
     invoke-virtual {v0, v7}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLayoutDirection()I
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
 
     move-result v10
 
@@ -803,15 +801,15 @@
     move v10, v6
 
     :goto_1
-    sget-object v12, LRh/a$a;->b:LRh/a$a;
+    sget-object v12, LVh/a$a;->b:LVh/a$a;
 
-    iget-object v13, v2, LRh/a;->e:LRh/a$a;
+    iget-object v13, v2, LVh/a;->e:LVh/a$a;
 
-    iget-object v14, v2, LRh/a;->b:Landroid/content/Context;
+    iget-object v14, v2, LVh/a;->b:Landroid/content/Context;
 
     if-eq v13, v12, :cond_4
 
-    sget-object v12, LRh/a$a;->c:LRh/a$a;
+    sget-object v12, LVh/a$a;->c:LVh/a$a;
 
     if-ne v13, v12, :cond_3
 
@@ -820,7 +818,7 @@
     :cond_3
     const/high16 v12, 0x40000000    # 2.0f
 
-    invoke-static {v14, v12}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v14, v12}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v12
 
@@ -830,16 +828,16 @@
     :goto_2
     const/high16 v12, 0x41200000    # 10.0f
 
-    invoke-static {v14, v12}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v14, v12}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v12
 
     :goto_3
     const/high16 v15, 0x40c00000    # 6.0f
 
-    invoke-static {v14, v15}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v14, v15}, Lai/k;->c(Landroid/content/Context;F)I
 
-    iget v14, v2, LRh/a;->c:I
+    iget v14, v2, LVh/a;->c:I
 
     if-eqz v14, :cond_9
 
@@ -1091,10 +1089,10 @@
 
     invoke-static {v4, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_d
+    return-void
 
     :cond_16
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v4
 
@@ -1127,20 +1125,20 @@
     :cond_17
     invoke-virtual {v1, v3}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getOverlay()Landroid/view/ViewOverlay;
+    invoke-virtual {v0}, Landroid/view/View;->getOverlay()Landroid/view/ViewOverlay;
 
     move-result-object v3
 
     invoke-virtual {v3, v1}, Landroid/view/ViewOverlay;->add(Landroid/graphics/drawable/Drawable;)V
 
-    iput-object v0, v2, LRh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
+    iput-object v0, v2, LVh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
 
-    goto :goto_d
+    return-void
 
     :cond_18
     if-eqz v2, :cond_19
 
-    iget-object v0, v2, LRh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
+    iget-object v0, v2, LVh/a;->d:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;
 
     if-eqz v0, :cond_19
 
@@ -1151,7 +1149,6 @@
     invoke-virtual {v0}, Landroid/view/ViewOverlay;->clear()V
 
     :cond_19
-    :goto_d
     return-void
 .end method
 
@@ -1191,7 +1188,7 @@
 
     move-result-object p0
 
-    sget v1, LCh/a$k;->miuix_appcompat_accessibility_new_message:I
+    sget v1, LGh/a$k;->miuix_appcompat_accessibility_new_message:I
 
     invoke-virtual {p0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 

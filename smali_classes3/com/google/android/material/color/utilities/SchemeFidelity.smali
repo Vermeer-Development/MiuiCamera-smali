@@ -75,11 +75,11 @@
 
     move-result-object v8
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/Hct;->getHue()D
+    invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getHue()D
 
     move-result-wide v3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
     move-result-wide v9
 
@@ -91,11 +91,11 @@
 
     move-result-object v9
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/Hct;->getHue()D
+    invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getHue()D
 
     move-result-wide v3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
     move-result-wide v13
 

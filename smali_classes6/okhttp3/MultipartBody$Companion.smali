@@ -26,7 +26,7 @@
         "Lkotlin/text/StringBuilder;",
         "",
         "key",
-        "Lkf/A;",
+        "Lnf/x;",
         "appendQuotedString$okhttp",
         "(Ljava/lang/StringBuilder;Ljava/lang/String;)V",
         "appendQuotedString",

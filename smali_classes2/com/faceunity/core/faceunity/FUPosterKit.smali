@@ -22,7 +22,7 @@
         "",
         "width",
         "height",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindSurfaceSize",
         "(II)V",
         "Landroid/graphics/Bitmap;",
@@ -70,7 +70,7 @@
         "Lcom/faceunity/core/model/poster/Poster;",
         "Lcom/faceunity/core/controller/poster/PosterController;",
         "mPosterController$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMPosterController",
         "()Lcom/faceunity/core/controller/poster/PosterController;",
         "mPosterController",
@@ -144,13 +144,13 @@
 
 .field private isNeedPhotoDraw:Z
 
-.field private final mFUAIKit$delegate:Lkf/f;
+.field private final mFUAIKit$delegate:Lnf/e;
 
-.field private final mFURenderKit$delegate:Lkf/f;
+.field private final mFURenderKit$delegate:Lnf/e;
 
 .field private mPoster:Lcom/faceunity/core/model/poster/Poster;
 
-.field private final mPosterController$delegate:Lkf/f;
+.field private final mPosterController$delegate:Lnf/e;
 
 .field private mViewPortScale:F
 
@@ -211,29 +211,29 @@
     .line 2
     sget-object v0, Lcom/faceunity/core/faceunity/FUPosterKit$mPosterController$2;->INSTANCE:Lcom/faceunity/core/faceunity/FUPosterKit$mPosterController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mPosterController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mPosterController$delegate:Lnf/e;
 
     .line 3
     sget-object v0, Lcom/faceunity/core/faceunity/FUPosterKit$mFURenderKit$2;->INSTANCE:Lcom/faceunity/core/faceunity/FUPosterKit$mFURenderKit$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFURenderKit$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFURenderKit$delegate:Lnf/e;
 
     .line 4
     sget-object v0, Lcom/faceunity/core/faceunity/FUPosterKit$mFUAIKit$2;->INSTANCE:Lcom/faceunity/core/faceunity/FUPosterKit$mFUAIKit$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFUAIKit$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFUAIKit$delegate:Lnf/e;
 
     const/16 v0, 0x2d0
 
@@ -457,7 +457,7 @@
 .end method
 
 .method private final doMerge()V
-    .locals 24
+    .locals 18
 
     move-object/from16 v0, p0
 
@@ -494,7 +494,7 @@
 
     if-eqz v7, :cond_1
 
-    new-instance v2, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
+    new-instance v5, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
 
     sget-object v6, Lcom/faceunity/core/enumeration/FUInputBufferEnum;->FU_FORMAT_NV21_BUFFER:Lcom/faceunity/core/enumeration/FUInputBufferEnum;
 
@@ -506,42 +506,38 @@
 
     const/4 v9, 0x0
 
-    move-object v5, v2
-
     invoke-direct/range {v5 .. v11}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;-><init>(Lcom/faceunity/core/enumeration/FUInputBufferEnum;[B[B[BILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setImageBuffer(Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;)V
+    invoke-virtual {v1, v5}, Lcom/faceunity/core/entity/FURenderInputData;->setImageBuffer(Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;)V
 
     :cond_1
-    new-instance v2, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
+    new-instance v6, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
-    sget-object v13, Lcom/faceunity/core/enumeration/FUExternalInputEnum;->EXTERNAL_INPUT_TYPE_IMAGE:Lcom/faceunity/core/enumeration/FUExternalInputEnum;
+    sget-object v7, Lcom/faceunity/core/enumeration/FUExternalInputEnum;->EXTERNAL_INPUT_TYPE_IMAGE:Lcom/faceunity/core/enumeration/FUExternalInputEnum;
 
-    sget-object v16, Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;->CAMERA_FRONT:Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
+    sget-object v10, Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;->CAMERA_FRONT:Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
-    sget-object v18, Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;->CCROT0_FLIPVERTICAL:Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;
+    sget-object v11, Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;->CCROT0_FLIPVERTICAL:Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;
 
-    const/16 v22, 0x1c0
+    const/16 v16, 0x1c0
 
-    const/16 v23, 0x0
+    const/16 v17, 0x0
+
+    const/4 v8, 0x0
+
+    const/16 v9, 0x5a
+
+    const/4 v13, 0x0
 
     const/4 v14, 0x0
 
-    const/16 v15, 0x5a
+    const/4 v15, 0x0
 
-    const/16 v19, 0x0
+    move-object v12, v11
 
-    const/16 v20, 0x0
+    invoke-direct/range {v6 .. v17}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;-><init>(Lcom/faceunity/core/enumeration/FUExternalInputEnum;IILcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    const/16 v21, 0x0
-
-    move-object v12, v2
-
-    move-object/from16 v17, v18
-
-    invoke-direct/range {v12 .. v23}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;-><init>(Lcom/faceunity/core/enumeration/FUExternalInputEnum;IILcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setRenderConfig(Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;)V
+    invoke-virtual {v1, v6}, Lcom/faceunity/core/entity/FURenderInputData;->setRenderConfig(Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;)V
 
     const/4 v2, 0x0
 
@@ -580,7 +576,7 @@
     :goto_1
     iput v4, v0, Lcom/faceunity/core/faceunity/FUPosterKit;->mergeTexId:I
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/faceunity/FUPosterKit;->getMFUAIKit()Lcom/faceunity/core/faceunity/FUAIKit;
+    invoke-direct {v0}, Lcom/faceunity/core/faceunity/FUPosterKit;->getMFUAIKit()Lcom/faceunity/core/faceunity/FUAIKit;
 
     move-result-object v4
 
@@ -629,9 +625,9 @@
 .method private final getMFUAIKit()Lcom/faceunity/core/faceunity/FUAIKit;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFUAIKit$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFUAIKit$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -643,9 +639,9 @@
 .method private final getMFURenderKit()Lcom/faceunity/core/faceunity/FURenderKit;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFURenderKit$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mFURenderKit$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -657,9 +653,9 @@
 .method private final getMPosterController()Lcom/faceunity/core/controller/poster/PosterController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mPosterController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mPosterController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -807,11 +803,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
     :cond_1
     :goto_1
     const/4 p1, 0x2
@@ -838,7 +829,7 @@
 
     invoke-interface {p1, p2, p0}, Lcom/faceunity/core/callback/OnPosterRenderCallback;->onPhotoLoaded(ILjava/util/ArrayList;)V
 
-    goto :goto_3
+    return-void
 
     .line 15
     :cond_2
@@ -865,7 +856,7 @@
     :cond_3
     iput-boolean v2, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->isNeedPhotoDraw:Z
 
-    goto :goto_3
+    return-void
 
     :cond_4
     const/16 p1, 0x96
@@ -906,7 +897,7 @@
     .line 21
     iput-boolean v1, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->hasPhotoDraw:Z
 
-    goto :goto_3
+    return-void
 
     .line 22
     :cond_5
@@ -930,14 +921,17 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 25
-    :goto_2
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_8
-    :goto_3
     return-void
 .end method
 
@@ -999,11 +993,6 @@
     invoke-static {p0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->e(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
-
-    :catch_0
-    move-exception p0
-
-    goto/16 :goto_3
 
     :cond_0
     invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
@@ -1168,15 +1157,16 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_4
-
-    :cond_7
     return-void
 
-    :goto_3
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_4
+    :cond_7
     return-void
 .end method
 
@@ -1235,7 +1225,7 @@
 
     iput p1, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mViewPortX:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     cmpg-float v1, v1, v3
@@ -1264,7 +1254,7 @@
 
     iput p1, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mViewPortY:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput v6, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mViewPortX:I
@@ -1277,7 +1267,6 @@
 
     iput p2, p0, Lcom/faceunity/core/faceunity/FUPosterKit;->mViewPortScale:F
 
-    :goto_0
     return-void
 .end method
 
@@ -1290,7 +1279,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/16 v0, 0x96
@@ -1334,7 +1323,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
@@ -1349,12 +1338,7 @@
 
     invoke-direct {p0}, Lcom/faceunity/core/faceunity/FUPosterKit;->doMerge()V
 
-    goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string p0, "mPoster"
@@ -1367,11 +1351,15 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_3
-    :goto_1
+    :goto_0
     return-void
 .end method
 
@@ -1520,7 +1508,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 5
     :cond_0
@@ -1535,6 +1523,7 @@
     invoke-direct {p0}, Lcom/faceunity/core/faceunity/FUPosterKit;->doMerge()V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1563,7 +1552,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 12
     :cond_0
@@ -1578,6 +1567,7 @@
     invoke-direct {p0}, Lcom/faceunity/core/faceunity/FUPosterKit;->doMerge()V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

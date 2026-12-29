@@ -153,7 +153,7 @@
 
     iput p3, p0, Landroidx/appcompat/graphics/drawable/DrawableContainerCompat$DrawableContainerState;->mDensity:I
 
-    if-eqz p1, :cond_b
+    if-eqz p1, :cond_c
 
     iget v2, p1, Landroidx/appcompat/graphics/drawable/DrawableContainerCompat$DrawableContainerState;->mChangingConfigurations:I
 
@@ -329,7 +329,7 @@
     iget p1, p0, Landroidx/appcompat/graphics/drawable/DrawableContainerCompat$DrawableContainerState;->mNumChildren:I
 
     :goto_3
-    if-ge v0, p1, :cond_c
+    if-ge v0, p1, :cond_b
 
     aget-object p3, p2, v0
 
@@ -361,6 +361,9 @@
     goto :goto_3
 
     :cond_b
+    return-void
+
+    :cond_c
     const/16 p1, 0xa
 
     new-array p1, p1, [Landroid/graphics/drawable/Drawable;
@@ -369,7 +372,6 @@
 
     iput v0, p0, Landroidx/appcompat/graphics/drawable/DrawableContainerCompat$DrawableContainerState;->mNumChildren:I
 
-    :cond_c
     return-void
 .end method
 

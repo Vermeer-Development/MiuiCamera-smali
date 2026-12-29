@@ -4,10 +4,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
@@ -109,7 +109,7 @@
     move-result-object p0
 
     .line 7
-    const-string/jumbo v2, "resource %s relative to %s not found."
+    const-string v2, "resource %s relative to %s not found."
 
     invoke-static {v1, v2, p1, p0}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
 
@@ -159,7 +159,7 @@
 
     .line 4
     :goto_0
-    const-string/jumbo v2, "resource %s not found."
+    const-string v2, "resource %s not found."
 
     invoke-static {v1, v2, p0}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;Ljava/lang/Object;)V
 

@@ -40,13 +40,13 @@
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v1, "standard"
+    const-string v1, "standard"
 
     const-class v2, Lmiuix/flexible/template/StandardTemplate;
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v1, "standard_button"
+    const-string v1, "standard_button"
 
     const-class v2, Lmiuix/flexible/template/StandardButtonTemplate;
 
@@ -70,25 +70,25 @@
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v1, "summary"
+    const-string v1, "summary"
 
     const-class v2, Lmiuix/flexible/template/SummaryMarkTemplate;
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v1, "simpleItem"
+    const-string v1, "simpleItem"
 
     const-class v2, Lmiuix/flexible/template/SimpleItemMarkTemplate;
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v1, "settingInfo"
+    const-string v1, "settingInfo"
 
     const-class v2, Lmiuix/flexible/template/SettingInfoMarkTemplate;
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v1, "ternary"
+    const-string v1, "ternary"
 
     const-class v2, Lmiuix/flexible/template/TernaryLayoutTemplate;
 
@@ -119,7 +119,7 @@
 
     const-string v1, "\' has been registered! Please do not register repeatedly."
 
-    invoke-static {v0, p1, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

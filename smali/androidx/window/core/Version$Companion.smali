@@ -115,7 +115,7 @@
 
     if-eqz p1, :cond_9
 
-    invoke-static {p1}, LQg/p;->R(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LTg/p;->G(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
@@ -259,17 +259,17 @@
     goto :goto_3
 
     :goto_4
-    new-instance p0, Landroidx/window/core/Version;
+    new-instance v1, Landroidx/window/core/Version;
 
-    const-string p1, "description"
+    const-string p0, "description"
 
-    invoke-static {v5, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v6, 0x0
 
-    move-object v1, p0
-
     invoke-direct/range {v1 .. v6}, Landroidx/window/core/Version;-><init>(IIILjava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-object v1
 
     :cond_9
     :goto_5

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextureView android:id="@id/ttv_steam_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <com.android.camera.ui.VerticalLabelView android:textSize="@dimen/d0c" android:textColor="@color/miuix_appcompat_white" android:id="@id/tv_camera_sign" android:padding="@dimen/d0d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
-    <TextView android:textColor="@color/miuix_appcompat_white" android:id="@id/tv_debug" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
-</RelativeLayout>
+    <FrameLayout android:orientation="vertical" android:id="@id/zoom_toggle_button_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:layout_gravity="center" android:id="@id/zoom_toggle_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/e5t" layout="@layout/eth" />
+    </FrameLayout>
+</FrameLayout>

@@ -23,7 +23,7 @@
 
 .field static final EDGE_NOT_IN_GRAPH:Ljava/lang/String; = "Edge %s is not an element of this graph."
 
-.field static final ENDPOINTS_MISMATCH:Ljava/lang/String; = "Mismatch: unordered endpoints cannot be used with directed graphs"
+.field static final ENDPOINTS_MISMATCH:Ljava/lang/String; = "Mismatch: endpoints\' ordering is not compatible with directionality of the graph"
 
 .field static final EXPECTED_DEGREE:I = 0x2
 

@@ -39,11 +39,11 @@
 
     move-result p0
 
-    new-instance p1, Ljava/awt/geom/RoundRectangle2D$Float;
+    new-instance v0, Ljava/awt/geom/RoundRectangle2D$Float;
 
     const v4, 0x46a8c000    # 21600.0f
 
-    int-to-float v6, p0
+    int-to-float v5, p0
 
     const/4 v1, 0x0
 
@@ -51,11 +51,9 @@
 
     const v3, 0x46a8c000    # 21600.0f
 
-    move-object v0, p1
-
-    move v5, v6
+    move v6, v5
 
     invoke-direct/range {v0 .. v6}, Ljava/awt/geom/RoundRectangle2D$Float;-><init>(FFFFFF)V
 
-    return-object p1
+    return-object v0
 .end method

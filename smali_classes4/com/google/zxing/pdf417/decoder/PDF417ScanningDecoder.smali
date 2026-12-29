@@ -219,7 +219,7 @@
 
     invoke-virtual {p1, v3}, Lcom/google/zxing/pdf417/decoder/BarcodeValue;->setValue(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/google/zxing/NotFoundException;->getNotFoundInstance()Lcom/google/zxing/NotFoundException;
@@ -240,7 +240,6 @@
     invoke-virtual {p1, v3}, Lcom/google/zxing/pdf417/decoder/BarcodeValue;->setValue(I)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -324,12 +323,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -790,7 +788,7 @@
 .end method
 
 .method public static decode(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;II)Lcom/google/zxing/common/DecoderResult;
-    .locals 21
+    .locals 17
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;,
@@ -799,9 +797,7 @@
         }
     .end annotation
 
-    new-instance v6, Lcom/google/zxing/pdf417/decoder/BoundingBox;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/zxing/pdf417/decoder/BoundingBox;
 
     move-object/from16 v1, p0
 
@@ -815,323 +811,319 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/pdf417/decoder/BoundingBox;-><init>(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)V
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    const/4 v1, 0x1
+    const/4 v9, 0x1
 
     move-object v2, v0
 
-    move v10, v1
+    move-object v0, v1
+
+    move v7, v9
 
     :goto_0
-    move-object v9, v6
-
     if-eqz p1, :cond_0
 
-    const/4 v6, 0x1
+    const/4 v4, 0x1
 
-    move-object/from16 v3, p0
+    move-object/from16 v1, p0
 
-    move-object v4, v9
+    move-object/from16 v3, p1
 
-    move-object/from16 v5, p1
+    move/from16 v5, p5
 
-    move/from16 v7, p5
+    move/from16 v6, p6
 
-    move/from16 v8, p6
+    invoke-static/range {v1 .. v6}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getRowIndicatorColumn(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/pdf417/decoder/BoundingBox;Lcom/google/zxing/ResultPoint;ZII)Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
 
-    invoke-static/range {v3 .. v8}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getRowIndicatorColumn(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/pdf417/decoder/BoundingBox;Lcom/google/zxing/ResultPoint;ZII)Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
+    move-result-object v4
 
-    move-result-object v0
+    move-object v8, v4
+
+    goto :goto_1
 
     :cond_0
+    move-object v8, v1
+
+    :goto_1
     if-eqz p3, :cond_1
-
-    const/4 v6, 0x0
-
-    move-object/from16 v3, p0
-
-    move-object v4, v9
-
-    move-object/from16 v5, p3
-
-    move/from16 v7, p5
-
-    move/from16 v8, p6
-
-    invoke-static/range {v3 .. v8}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getRowIndicatorColumn(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/pdf417/decoder/BoundingBox;Lcom/google/zxing/ResultPoint;ZII)Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
-
-    move-result-object v2
-
-    :cond_1
-    invoke-static {v0, v2}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->merge(Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;)Lcom/google/zxing/pdf417/decoder/DetectionResult;
-
-    move-result-object v3
-
-    if-eqz v3, :cond_10
-
-    invoke-virtual {v3}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->getBoundingBox()Lcom/google/zxing/pdf417/decoder/BoundingBox;
-
-    move-result-object v6
 
     const/4 v4, 0x0
 
-    if-eqz v10, :cond_3
+    move-object/from16 v1, p0
 
-    if-eqz v6, :cond_3
+    move-object/from16 v3, p3
 
-    invoke-virtual {v6}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
+    move/from16 v5, p5
 
-    move-result v5
+    move/from16 v6, p6
 
-    invoke-virtual {v9}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
+    invoke-static/range {v1 .. v6}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getRowIndicatorColumn(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/pdf417/decoder/BoundingBox;Lcom/google/zxing/ResultPoint;ZII)Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
 
-    move-result v7
+    move-result-object v0
 
-    if-lt v5, v7, :cond_2
+    :cond_1
+    move-object v10, v2
 
-    invoke-virtual {v6}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
+    invoke-static {v8, v0}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->merge(Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;)Lcom/google/zxing/pdf417/decoder/DetectionResult;
 
-    move-result v5
+    move-result-object v11
 
-    invoke-virtual {v9}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
+    if-eqz v11, :cond_10
 
-    move-result v7
+    invoke-virtual {v11}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->getBoundingBox()Lcom/google/zxing/pdf417/decoder/BoundingBox;
 
-    if-le v5, v7, :cond_3
+    move-result-object v2
+
+    const/4 v12, 0x0
+
+    if-eqz v7, :cond_3
+
+    if-eqz v2, :cond_3
+
+    invoke-virtual {v2}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
+
+    move-result v1
+
+    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
+
+    move-result v3
+
+    if-lt v1, v3, :cond_2
+
+    invoke-virtual {v2}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
+
+    move-result v1
+
+    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
+
+    move-result v3
+
+    if-le v1, v3, :cond_3
 
     :cond_2
-    move v10, v4
+    move-object v1, v8
+
+    move v7, v12
 
     goto :goto_0
 
     :cond_3
-    invoke-virtual {v3, v9}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setBoundingBox(Lcom/google/zxing/pdf417/decoder/BoundingBox;)V
+    invoke-virtual {v11, v10}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setBoundingBox(Lcom/google/zxing/pdf417/decoder/BoundingBox;)V
 
-    invoke-virtual {v3}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->getBarcodeColumnCount()I
+    invoke-virtual {v11}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->getBarcodeColumnCount()I
 
-    move-result v5
+    move-result v1
 
-    add-int/2addr v5, v1
+    add-int/lit8 v13, v1, 0x1
 
-    invoke-virtual {v3, v4, v0}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setDetectionResultColumn(ILcom/google/zxing/pdf417/decoder/DetectionResultColumn;)V
+    invoke-virtual {v11, v12, v8}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setDetectionResultColumn(ILcom/google/zxing/pdf417/decoder/DetectionResultColumn;)V
 
-    invoke-virtual {v3, v5, v2}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setDetectionResultColumn(ILcom/google/zxing/pdf417/decoder/DetectionResultColumn;)V
+    invoke-virtual {v11, v13, v0}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setDetectionResultColumn(ILcom/google/zxing/pdf417/decoder/DetectionResultColumn;)V
 
-    if-eqz v0, :cond_4
+    if-eqz v8, :cond_4
 
-    move v0, v1
+    move v4, v9
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
-    move v0, v4
-
-    :goto_1
-    move/from16 v2, p5
-
-    move/from16 v6, p6
-
-    move v7, v1
+    move v4, v12
 
     :goto_2
-    if-gt v7, v5, :cond_f
+    move/from16 v0, p5
 
-    if-eqz v0, :cond_5
+    move/from16 v1, p6
 
-    move v8, v7
-
-    goto :goto_3
-
-    :cond_5
-    sub-int v8, v5, v7
+    move v14, v9
 
     :goto_3
-    invoke-virtual {v3, v8}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->getDetectionResultColumn(I)Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;
+    if-gt v14, v13, :cond_f
 
-    move-result-object v10
+    if-eqz v4, :cond_5
 
-    if-eqz v10, :cond_6
+    move v15, v14
+
+    goto :goto_4
+
+    :cond_5
+    sub-int v2, v13, v14
+
+    move v15, v2
+
+    :goto_4
+    invoke-virtual {v11, v15}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->getDetectionResultColumn(I)Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_6
 
     goto/16 :goto_d
 
     :cond_6
-    if-eqz v8, :cond_8
+    if-eqz v15, :cond_8
 
-    if-ne v8, v5, :cond_7
+    if-ne v15, v13, :cond_7
 
     goto :goto_5
 
     :cond_7
-    new-instance v10, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;
+    new-instance v2, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;
 
-    invoke-direct {v10, v9}, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;-><init>(Lcom/google/zxing/pdf417/decoder/BoundingBox;)V
-
-    :goto_4
-    move-object v15, v10
+    invoke-direct {v2, v10}, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;-><init>(Lcom/google/zxing/pdf417/decoder/BoundingBox;)V
 
     goto :goto_7
 
     :cond_8
     :goto_5
-    new-instance v10, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
+    new-instance v2, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
 
-    if-nez v8, :cond_9
+    if-nez v15, :cond_9
 
-    move v11, v1
+    move v3, v9
 
     goto :goto_6
 
     :cond_9
-    move v11, v4
+    move v3, v12
 
     :goto_6
-    invoke-direct {v10, v9, v11}, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;-><init>(Lcom/google/zxing/pdf417/decoder/BoundingBox;Z)V
-
-    goto :goto_4
+    invoke-direct {v2, v10, v3}, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;-><init>(Lcom/google/zxing/pdf417/decoder/BoundingBox;Z)V
 
     :goto_7
-    invoke-virtual {v3, v8, v15}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setDetectionResultColumn(ILcom/google/zxing/pdf417/decoder/DetectionResultColumn;)V
+    invoke-virtual {v11, v15, v2}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->setDetectionResultColumn(ILcom/google/zxing/pdf417/decoder/DetectionResultColumn;)V
 
-    invoke-virtual {v9}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
+    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
 
-    move-result v10
+    move-result v3
 
-    const/4 v14, -0x1
+    const/4 v5, -0x1
 
-    move v13, v10
+    move v7, v0
 
-    move v12, v14
+    move v8, v1
+
+    move v6, v3
+
+    move v0, v5
 
     :goto_8
-    invoke-virtual {v9}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
+    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
 
-    move-result v10
+    move-result v1
 
-    if-gt v13, v10, :cond_e
+    if-gt v6, v1, :cond_e
 
-    invoke-static {v3, v8, v13, v0}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getStartColumn(Lcom/google/zxing/pdf417/decoder/DetectionResult;IIZ)I
+    invoke-static {v11, v15, v6, v4}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getStartColumn(Lcom/google/zxing/pdf417/decoder/DetectionResult;IIZ)I
 
-    move-result v10
+    move-result v1
 
-    if-ltz v10, :cond_b
+    if-ltz v1, :cond_b
 
-    invoke-virtual {v9}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxX()I
+    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxX()I
 
-    move-result v11
+    move-result v3
 
-    if-le v10, v11, :cond_a
-
-    goto :goto_9
-
-    :cond_a
-    move/from16 v18, v10
+    if-le v1, v3, :cond_a
 
     goto :goto_a
 
-    :cond_b
+    :cond_a
     :goto_9
-    if-ne v12, v14, :cond_c
-
-    move/from16 v19, v12
-
-    move v11, v13
-
-    move/from16 v20, v14
-
-    move-object v1, v15
+    move-object v3, v2
 
     goto :goto_b
 
-    :cond_c
-    move/from16 v18, v12
-
+    :cond_b
     :goto_a
-    invoke-virtual {v9}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinX()I
+    if-ne v0, v5, :cond_c
 
-    move-result v11
+    move-object v9, v2
 
-    invoke-virtual {v9}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxX()I
-
-    move-result v16
-
-    move-object/from16 v10, p0
-
-    move/from16 v19, v12
-
-    move/from16 v12, v16
-
-    move/from16 p1, v13
-
-    move v13, v0
-
-    move/from16 v20, v14
-
-    move/from16 v14, v18
-
-    move-object v1, v15
-
-    move/from16 v15, p1
-
-    move/from16 v16, v2
-
-    move/from16 v17, v6
-
-    invoke-static/range {v10 .. v17}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->detectCodeword(Lcom/google/zxing/common/BitMatrix;IIZIIII)Lcom/google/zxing/pdf417/decoder/Codeword;
-
-    move-result-object v10
-
-    move/from16 v11, p1
-
-    if-eqz v10, :cond_d
-
-    invoke-virtual {v1, v11, v10}, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;->setCodeword(ILcom/google/zxing/pdf417/decoder/Codeword;)V
-
-    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/Codeword;->getWidth()I
-
-    move-result v12
-
-    invoke-static {v2, v12}, Ljava/lang/Math;->min(II)I
-
-    move-result v2
-
-    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/Codeword;->getWidth()I
-
-    move-result v10
-
-    invoke-static {v6, v10}, Ljava/lang/Math;->max(II)I
-
-    move-result v6
-
-    move/from16 v12, v18
+    move/from16 v16, v5
 
     goto :goto_c
 
-    :cond_d
+    :cond_c
+    move v1, v0
+
+    goto :goto_9
+
     :goto_b
-    move/from16 v12, v19
+    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinX()I
 
+    move-result v2
+
+    move-object/from16 v16, v3
+
+    invoke-virtual {v10}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxX()I
+
+    move-result v3
+
+    move-object/from16 v9, v16
+
+    move/from16 v16, v5
+
+    move v5, v1
+
+    move-object/from16 v1, p0
+
+    invoke-static/range {v1 .. v8}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->detectCodeword(Lcom/google/zxing/common/BitMatrix;IIZIIII)Lcom/google/zxing/pdf417/decoder/Codeword;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_d
+
+    invoke-virtual {v9, v6, v2}, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;->setCodeword(ILcom/google/zxing/pdf417/decoder/Codeword;)V
+
+    invoke-virtual {v2}, Lcom/google/zxing/pdf417/decoder/Codeword;->getWidth()I
+
+    move-result v0
+
+    invoke-static {v7, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    invoke-virtual {v2}, Lcom/google/zxing/pdf417/decoder/Codeword;->getWidth()I
+
+    move-result v1
+
+    invoke-static {v8, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    move v7, v0
+
+    move v8, v1
+
+    move v0, v5
+
+    :cond_d
     :goto_c
-    add-int/lit8 v13, v11, 0x1
+    add-int/lit8 v6, v6, 0x1
 
-    move-object v15, v1
+    move-object v2, v9
 
-    move/from16 v14, v20
+    move/from16 v5, v16
 
-    const/4 v1, 0x1
+    const/4 v9, 0x1
 
     goto :goto_8
 
     :cond_e
+    move v0, v7
+
+    move v1, v8
+
     :goto_d
-    add-int/lit8 v7, v7, 0x1
+    add-int/lit8 v14, v14, 0x1
 
-    const/4 v1, 0x1
+    const/4 v9, 0x1
 
-    goto/16 :goto_2
+    goto/16 :goto_3
 
     :cond_f
-    invoke-static {v3}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->createDecoderResult(Lcom/google/zxing/pdf417/decoder/DetectionResult;)Lcom/google/zxing/common/DecoderResult;
+    invoke-static {v11}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->createDecoderResult(Lcom/google/zxing/pdf417/decoder/DetectionResult;)Lcom/google/zxing/common/DecoderResult;
 
     move-result-object v0
 
@@ -1203,25 +1195,13 @@
 .end method
 
 .method private static detectCodeword(Lcom/google/zxing/common/BitMatrix;IIZIIII)Lcom/google/zxing/pdf417/decoder/Codeword;
-    .locals 7
+    .locals 2
 
     invoke-static/range {p0 .. p5}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->adjustCodewordStartColumn(Lcom/google/zxing/common/BitMatrix;IIZII)I
 
     move-result p4
 
-    move-object v0, p0
-
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move v5, p5
-
-    invoke-static/range {v0 .. v5}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getModuleBitCount(Lcom/google/zxing/common/BitMatrix;IIZII)[I
+    invoke-static/range {p0 .. p5}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->getModuleBitCount(Lcom/google/zxing/common/BitMatrix;IIZII)[I
 
     move-result-object p0
 
@@ -1279,11 +1259,11 @@
     :cond_2
     sub-int p3, p4, p2
 
-    move v6, p4
+    move v1, p4
 
     move p4, p3
 
-    move p3, v6
+    move p3, v1
 
     :goto_1
     invoke-static {p2, p6, p7}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->checkCodewordSkew(III)Z
@@ -1388,15 +1368,14 @@
     :goto_1
     if-nez p1, :cond_4
 
-    goto :goto_2
+    return-object v0
 
     :cond_4
     invoke-virtual {p1}, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;->getBarcodeMetadata()Lcom/google/zxing/pdf417/decoder/BarcodeMetadata;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_2
-    return-object v0
+    return-object p0
 .end method
 
 .method private static getBitCountForCodeword(I)[I
@@ -1606,31 +1585,27 @@
 .end method
 
 .method private static getRowIndicatorColumn(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/pdf417/decoder/BoundingBox;Lcom/google/zxing/ResultPoint;ZII)Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
-    .locals 15
+    .locals 11
 
-    move/from16 v8, p3
+    new-instance v8, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
 
-    new-instance v9, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;
-
-    move-object/from16 v10, p1
-
-    invoke-direct {v9, v10, v8}, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;-><init>(Lcom/google/zxing/pdf417/decoder/BoundingBox;Z)V
+    invoke-direct {v8, p1, p3}, Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;-><init>(Lcom/google/zxing/pdf417/decoder/BoundingBox;Z)V
 
     const/4 v0, 0x0
 
-    move v11, v0
+    move v9, v0
 
     :goto_0
     const/4 v0, 0x2
 
-    if-ge v11, v0, :cond_4
+    if-ge v9, v0, :cond_4
 
-    if-nez v11, :cond_0
+    if-nez v9, :cond_0
 
     const/4 v0, 0x1
 
     :goto_1
-    move v12, v0
+    move v10, v0
 
     goto :goto_2
 
@@ -1640,34 +1615,34 @@
     goto :goto_1
 
     :goto_2
-    invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/ResultPoint;->getX()F
+    invoke-virtual {p2}, Lcom/google/zxing/ResultPoint;->getX()F
 
     move-result v0
 
     float-to-int v0, v0
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/ResultPoint;->getY()F
+    invoke-virtual {p2}, Lcom/google/zxing/ResultPoint;->getY()F
 
     move-result v1
 
     float-to-int v1, v1
 
-    move v13, v0
+    move v4, v0
 
-    move v14, v1
+    move v5, v1
 
     :goto_3
-    invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
+    invoke-virtual {p1}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxY()I
 
     move-result v0
 
-    if-gt v14, v0, :cond_3
+    if-gt v5, v0, :cond_3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
+    invoke-virtual {p1}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMinY()I
 
     move-result v0
 
-    if-lt v14, v0, :cond_3
+    if-lt v5, v0, :cond_3
 
     invoke-virtual {p0}, Lcom/google/zxing/common/BitMatrix;->getWidth()I
 
@@ -1677,37 +1652,33 @@
 
     move-object v0, p0
 
-    move/from16 v3, p3
+    move v3, p3
 
-    move v4, v13
-
-    move v5, v14
-
-    move/from16 v6, p4
+    move v6, p4
 
     move/from16 v7, p5
 
     invoke-static/range {v0 .. v7}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->detectCodeword(Lcom/google/zxing/common/BitMatrix;IIZIIII)Lcom/google/zxing/pdf417/decoder/Codeword;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-eqz v0, :cond_2
+    if-eqz v1, :cond_2
 
-    invoke-virtual {v9, v14, v0}, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;->setCodeword(ILcom/google/zxing/pdf417/decoder/Codeword;)V
+    invoke-virtual {v8, v5, v1}, Lcom/google/zxing/pdf417/decoder/DetectionResultColumn;->setCodeword(ILcom/google/zxing/pdf417/decoder/Codeword;)V
 
-    if-eqz v8, :cond_1
+    if-eqz p3, :cond_1
 
-    invoke-virtual {v0}, Lcom/google/zxing/pdf417/decoder/Codeword;->getStartX()I
+    invoke-virtual {v1}, Lcom/google/zxing/pdf417/decoder/Codeword;->getStartX()I
 
     move-result v0
 
     :goto_4
-    move v13, v0
+    move v4, v0
 
     goto :goto_5
 
     :cond_1
-    invoke-virtual {v0}, Lcom/google/zxing/pdf417/decoder/Codeword;->getEndX()I
+    invoke-virtual {v1}, Lcom/google/zxing/pdf417/decoder/Codeword;->getEndX()I
 
     move-result v0
 
@@ -1715,17 +1686,17 @@
 
     :cond_2
     :goto_5
-    add-int/2addr v14, v12
+    add-int/2addr v5, v10
 
     goto :goto_3
 
     :cond_3
-    add-int/lit8 v11, v11, 0x1
+    add-int/lit8 v9, v9, 0x1
 
     goto :goto_0
 
     :cond_4
-    return-object v9
+    return-object v8
 .end method
 
 .method private static getStartColumn(Lcom/google/zxing/pdf417/decoder/DetectionResult;IIZ)I
@@ -1771,14 +1742,13 @@
 
     move-result p0
 
-    goto :goto_2
+    return p0
 
     :cond_2
     invoke-virtual {v2}, Lcom/google/zxing/pdf417/decoder/Codeword;->getStartX()I
 
     move-result p0
 
-    :goto_2
     return p0
 
     :cond_3
@@ -1798,14 +1768,13 @@
 
     move-result p0
 
-    goto :goto_3
+    return p0
 
     :cond_4
     invoke-virtual {v2}, Lcom/google/zxing/pdf417/decoder/Codeword;->getEndX()I
 
     move-result p0
 
-    :goto_3
     return p0
 
     :cond_5
@@ -1832,14 +1801,13 @@
 
     move-result p0
 
-    goto :goto_4
+    return p0
 
     :cond_7
     invoke-virtual {v2}, Lcom/google/zxing/pdf417/decoder/Codeword;->getStartX()I
 
     move-result p0
 
-    :goto_4
     return p0
 
     :cond_8
@@ -1847,7 +1815,7 @@
 
     move v1, p2
 
-    :goto_5
+    :goto_2
     sub-int/2addr p1, v0
 
     invoke-static {p0, p1}, Lcom/google/zxing/pdf417/decoder/PDF417ScanningDecoder;->isValidBarcodeColumn(Lcom/google/zxing/pdf417/decoder/DetectionResult;I)Z
@@ -1868,7 +1836,7 @@
 
     move v4, p2
 
-    :goto_6
+    :goto_3
     if-ge v4, v3, :cond_b
 
     aget-object v5, v2, v4
@@ -1881,14 +1849,14 @@
 
     move-result p0
 
-    goto :goto_7
+    goto :goto_4
 
     :cond_9
     invoke-virtual {v5}, Lcom/google/zxing/pdf417/decoder/Codeword;->getStartX()I
 
     move-result p0
 
-    :goto_7
+    :goto_4
     mul-int/2addr v0, v1
 
     invoke-virtual {v5}, Lcom/google/zxing/pdf417/decoder/Codeword;->getEndX()I
@@ -1899,7 +1867,7 @@
 
     move-result p2
 
-    invoke-static {p1, p2, v0, p0}, LA/c0;->a(IIII)I
+    invoke-static {p1, p2, v0, p0}, LA2/l;->f(IIII)I
 
     move-result p0
 
@@ -1908,12 +1876,12 @@
     :cond_a
     add-int/lit8 v4, v4, 0x1
 
-    goto :goto_6
+    goto :goto_3
 
     :cond_b
     add-int/lit8 v1, v1, 0x1
 
-    goto :goto_5
+    goto :goto_2
 
     :cond_c
     invoke-virtual {p0}, Lcom/google/zxing/pdf417/decoder/DetectionResult;->getBoundingBox()Lcom/google/zxing/pdf417/decoder/BoundingBox;
@@ -1926,14 +1894,13 @@
 
     move-result p0
 
-    goto :goto_8
+    return p0
 
     :cond_d
     invoke-virtual {p0}, Lcom/google/zxing/pdf417/decoder/BoundingBox;->getMaxX()I
 
     move-result p0
 
-    :goto_8
     return p0
 .end method
 
@@ -1952,13 +1919,12 @@
 
     if-gt p1, p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private static merge(Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;Lcom/google/zxing/pdf417/decoder/DetectionResultRowIndicatorColumn;)Lcom/google/zxing/pdf417/decoder/DetectionResult;
@@ -2182,7 +2148,7 @@
 
     aput v1, p0, v0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/google/zxing/FormatException;->getFormatInstance()Lcom/google/zxing/FormatException;
@@ -2192,7 +2158,6 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-void
 
     :cond_2

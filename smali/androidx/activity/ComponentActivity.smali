@@ -62,7 +62,7 @@
         "(I)V",
         "Landroid/os/Bundle;",
         "savedInstanceState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCreate",
         "(Landroid/os/Bundle;)V",
         "outState",
@@ -212,7 +212,7 @@
         "Landroidx/activity/ComponentActivity$ReportFullyDrawnExecutor;",
         "Landroidx/activity/FullyDrawnReporter;",
         "fullyDrawnReporter$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getFullyDrawnReporter",
         "()Landroidx/activity/FullyDrawnReporter;",
         "fullyDrawnReporter",
@@ -296,19 +296,19 @@
 
 .field private final contextAwareHelper:Landroidx/activity/contextaware/ContextAwareHelper;
 
-.field private final defaultViewModelProviderFactory$delegate:Lkf/f;
+.field private final defaultViewModelProviderFactory$delegate:Lnf/e;
 
 .field private dispatchingOnMultiWindowModeChanged:Z
 
 .field private dispatchingOnPictureInPictureModeChanged:Z
 
-.field private final fullyDrawnReporter$delegate:Lkf/f;
+.field private final fullyDrawnReporter$delegate:Lnf/e;
 
 .field private final menuHostHelper:Landroidx/core/view/MenuHostHelper;
 
 .field private final nextLocalRequestCode:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field private final onBackPressedDispatcher$delegate:Lkf/f;
+.field private final onBackPressedDispatcher$delegate:Lnf/e;
 
 .field private final onConfigurationChangedListeners:Ljava/util/concurrent/CopyOnWriteArrayList;
     .annotation system Ldalvik/annotation/Signature;
@@ -411,11 +411,11 @@
     .line 3
     new-instance v0, Landroidx/core/view/MenuHostHelper;
 
-    new-instance v1, LA/j3;
+    new-instance v1, LC/T0;
 
-    const/16 v2, 0xd
+    const/16 v2, 0xb
 
-    invoke-direct {v1, p0, v2}, LA/j3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/T0;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {v0, v1}, Landroidx/core/view/MenuHostHelper;-><init>(Ljava/lang/Runnable;)V
 
@@ -442,11 +442,11 @@
 
     invoke-direct {v1, p0}, Landroidx/activity/ComponentActivity$fullyDrawnReporter$2;-><init>(Landroidx/activity/ComponentActivity;)V
 
-    invoke-static {v1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v1
 
-    iput-object v1, p0, Landroidx/activity/ComponentActivity;->fullyDrawnReporter$delegate:Lkf/f;
+    iput-object v1, p0, Landroidx/activity/ComponentActivity;->fullyDrawnReporter$delegate:Lnf/e;
 
     .line 7
     new-instance v1, Ljava/util/concurrent/atomic/AtomicInteger;
@@ -566,7 +566,9 @@
     .line 22
     new-instance v0, Landroidx/activity/d;
 
-    invoke-direct {v0, p0}, Landroidx/activity/d;-><init>(Landroidx/activity/ComponentActivity;)V
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Landroidx/activity/d;-><init>(Landroidx/activity/ComponentActivity;I)V
 
     invoke-virtual {p0, v0}, Landroidx/activity/ComponentActivity;->addOnContextAvailableListener(Landroidx/activity/contextaware/OnContextAvailableListener;)V
 
@@ -575,22 +577,22 @@
 
     invoke-direct {v0, p0}, Landroidx/activity/ComponentActivity$defaultViewModelProviderFactory$2;-><init>(Landroidx/activity/ComponentActivity;)V
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/activity/ComponentActivity;->defaultViewModelProviderFactory$delegate:Lkf/f;
+    iput-object v0, p0, Landroidx/activity/ComponentActivity;->defaultViewModelProviderFactory$delegate:Lnf/e;
 
     .line 24
     new-instance v0, Landroidx/activity/ComponentActivity$onBackPressedDispatcher$2;
 
     invoke-direct {v0, p0}, Landroidx/activity/ComponentActivity$onBackPressedDispatcher$2;-><init>(Landroidx/activity/ComponentActivity;)V
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/activity/ComponentActivity;->onBackPressedDispatcher$delegate:Lkf/f;
+    iput-object v0, p0, Landroidx/activity/ComponentActivity;->onBackPressedDispatcher$delegate:Lnf/e;
 
     return-void
 
@@ -623,7 +625,7 @@
     return-void
 .end method
 
-.method public static synthetic Ni(Landroidx/activity/OnBackPressedDispatcher;Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+.method public static synthetic Oi(Landroidx/activity/OnBackPressedDispatcher;Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 0
 
     invoke-static {p0, p1, p2, p3}, Landroidx/activity/ComponentActivity;->addObserverForBackInvoker$lambda$7(Landroidx/activity/OnBackPressedDispatcher;Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
@@ -631,7 +633,7 @@
     return-void
 .end method
 
-.method public static synthetic Oi(Landroidx/activity/ComponentActivity;Landroid/content/Context;)V
+.method public static synthetic Pi(Landroidx/activity/ComponentActivity;Landroid/content/Context;)V
     .locals 0
 
     invoke-static {p0, p1}, Landroidx/activity/ComponentActivity;->_init_$lambda$5(Landroidx/activity/ComponentActivity;Landroid/content/Context;)V
@@ -639,7 +641,7 @@
     return-void
 .end method
 
-.method public static synthetic Pi(Landroidx/activity/ComponentActivity;)V
+.method public static synthetic Qi(Landroidx/activity/ComponentActivity;)V
     .locals 0
 
     invoke-static {p0}, Landroidx/activity/ComponentActivity;->menuHostHelper$lambda$0(Landroidx/activity/ComponentActivity;)V
@@ -647,7 +649,7 @@
     return-void
 .end method
 
-.method public static synthetic Qi(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+.method public static synthetic Ri(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 0
 
     invoke-static {p0, p1, p2}, Landroidx/activity/ComponentActivity;->_init_$lambda$2(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
@@ -655,7 +657,7 @@
     return-void
 .end method
 
-.method public static synthetic Ri(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+.method public static synthetic Si(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 0
 
     invoke-static {p0, p1, p2}, Landroidx/activity/ComponentActivity;->_init_$lambda$3(Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
@@ -663,7 +665,7 @@
     return-void
 .end method
 
-.method public static synthetic Si(Landroidx/activity/ComponentActivity;)Landroid/os/Bundle;
+.method public static synthetic Ti(Landroidx/activity/ComponentActivity;)Landroid/os/Bundle;
     .locals 0
 
     invoke-static {p0}, Landroidx/activity/ComponentActivity;->_init_$lambda$4(Landroidx/activity/ComponentActivity;)Landroid/os/Bundle;
@@ -1009,7 +1011,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "owner"
+    const-string/jumbo v0, "owner"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1033,7 +1035,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "owner"
+    const-string/jumbo v0, "owner"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1259,9 +1261,9 @@
 .method public getDefaultViewModelProviderFactory()Landroidx/lifecycle/ViewModelProvider$Factory;
     .locals 0
 
-    iget-object p0, p0, Landroidx/activity/ComponentActivity;->defaultViewModelProviderFactory$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/activity/ComponentActivity;->defaultViewModelProviderFactory$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1273,9 +1275,9 @@
 .method public getFullyDrawnReporter()Landroidx/activity/FullyDrawnReporter;
     .locals 0
 
-    iget-object p0, p0, Landroidx/activity/ComponentActivity;->fullyDrawnReporter$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/activity/ComponentActivity;->fullyDrawnReporter$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1299,12 +1301,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1321,9 +1322,9 @@
 .method public final getOnBackPressedDispatcher()Landroidx/activity/OnBackPressedDispatcher;
     .locals 0
 
-    iget-object p0, p0, Landroidx/activity/ComponentActivity;->onBackPressedDispatcher$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/activity/ComponentActivity;->onBackPressedDispatcher$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1601,12 +1602,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1620,7 +1620,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     .line 2
     :cond_0
@@ -1653,6 +1653,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -1790,7 +1791,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     .line 2
     :cond_0
@@ -1823,6 +1824,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -1923,7 +1925,7 @@
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    const-string v0, "permissions"
+    const-string/jumbo v0, "permissions"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2020,7 +2022,7 @@
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    const-string v0, "outState"
+    const-string/jumbo v0, "outState"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2400,15 +2402,7 @@
 
     invoke-static {v0}, Landroidx/tracing/Trace;->beginSection(Ljava/lang/String;)V
 
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     invoke-super {p0}, Landroid/app/Activity;->reportFullyDrawn()V
 
     invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->getFullyDrawnReporter()Landroidx/activity/FullyDrawnReporter;
@@ -2423,7 +2417,9 @@
 
     return-void
 
-    :goto_1
+    :catchall_0
+    move-exception p0
+
     invoke-static {}, Landroidx/tracing/Trace;->endSection()V
 
     throw p0

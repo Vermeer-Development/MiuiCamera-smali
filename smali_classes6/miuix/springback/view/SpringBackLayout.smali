@@ -5,8 +5,8 @@
 # interfaces
 .implements Landroidx/core/view/NestedScrollingParent3;
 .implements Landroidx/core/view/NestedScrollingChild3;
-.implements LYh/c;
-.implements LYh/d;
+.implements Lci/c;
+.implements Lci/d;
 
 
 # annotations
@@ -20,9 +20,9 @@
 # instance fields
 .field public A:I
 
-.field public final C:Lbj/c;
+.field public final C:Lfj/c;
 
-.field public final H:Lbj/a;
+.field public final H:Lfj/a;
 
 .field public M:I
 
@@ -34,13 +34,15 @@
 
 .field public final c:I
 
+.field public c0:F
+
 .field public d:F
 
 .field public d0:F
 
 .field public e:F
 
-.field public e0:F
+.field public e0:Z
 
 .field public f:F
 
@@ -48,7 +50,7 @@
 
 .field public g:F
 
-.field public g0:Z
+.field public g0:I
 
 .field public h:Z
 
@@ -56,15 +58,13 @@
 
 .field public i:I
 
-.field public i0:I
+.field public final i0:Ljava/util/ArrayList;
 
 .field public j:I
 
-.field public final j0:Ljava/util/ArrayList;
+.field public j0:I
 
 .field public final k:Landroidx/core/view/NestedScrollingParentHelper;
-
-.field public k0:I
 
 .field public final l:Landroidx/core/view/NestedScrollingChildHelper;
 
@@ -125,9 +125,9 @@
 
     invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v3, p0, Lmiuix/springback/view/SpringBackLayout;->j0:Ljava/util/ArrayList;
+    iput-object v3, p0, Lmiuix/springback/view/SpringBackLayout;->i0:Ljava/util/ArrayList;
 
-    iput v1, p0, Lmiuix/springback/view/SpringBackLayout;->k0:I
+    iput v1, p0, Lmiuix/springback/view/SpringBackLayout;->j0:I
 
     new-instance v3, Landroidx/core/view/NestedScrollingParentHelper;
 
@@ -151,13 +151,13 @@
 
     iput v3, p0, Lmiuix/springback/view/SpringBackLayout;->c:I
 
-    sget-object v3, Laj/a;->SpringBackLayout:[I
+    sget-object v3, Lej/a;->SpringBackLayout:[I
 
     invoke-virtual {p1, p2, v3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v3, Laj/a;->SpringBackLayout_scrollableView:I
+    sget v3, Lej/a;->SpringBackLayout_scrollableView:I
 
     invoke-virtual {p2, v3, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -165,7 +165,7 @@
 
     iput v3, p0, Lmiuix/springback/view/SpringBackLayout;->b:I
 
-    sget v3, Laj/a;->SpringBackLayout_scrollOrientation:I
+    sget v3, Lej/a;->SpringBackLayout_scrollOrientation:I
 
     invoke-virtual {p2, v3, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
@@ -173,7 +173,7 @@
 
     iput v2, p0, Lmiuix/springback/view/SpringBackLayout;->y:I
 
-    sget v2, Laj/a;->SpringBackLayout_springBackMode:I
+    sget v2, Lej/a;->SpringBackLayout_springBackMode:I
 
     const/4 v3, 0x3
 
@@ -185,23 +185,23 @@
 
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
-    new-instance p2, Lbj/c;
+    new-instance p2, Lfj/c;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
     const/4 v2, 0x1
 
-    iput-boolean v2, p2, Lbj/c;->o:Z
+    iput-boolean v2, p2, Lfj/c;->o:Z
 
-    iput-object p2, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iput-object p2, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
-    new-instance p2, Lbj/a;
+    new-instance p2, Lfj/a;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
-    iput v0, p2, Lbj/a;->d:I
+    iput v0, p2, Lfj/a;->d:I
 
-    iput-object p0, p2, Lbj/a;->f:Lmiuix/springback/view/SpringBackLayout;
+    iput-object p0, p2, Lfj/a;->f:Lmiuix/springback/view/SpringBackLayout;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -215,13 +215,13 @@
 
     move-result v0
 
-    iput v0, p2, Lbj/a;->a:I
+    iput v0, p2, Lfj/a;->a:I
 
-    iput-object p2, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lbj/a;
+    iput-object p2, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lfj/a;
 
     invoke-virtual {p0, v2}, Lmiuix/springback/view/SpringBackLayout;->setNestedScrollingEnabled(Z)V
 
-    invoke-static {p1}, LWh/a;->b(Landroid/content/Context;)Landroid/graphics/Point;
+    invoke-static {p1}, Lai/a;->b(Landroid/content/Context;)Landroid/graphics/Point;
 
     move-result-object p1
 
@@ -233,27 +233,26 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->Q:I
 
-    sget-boolean p1, Lwi/a;->a:Z
+    sget-boolean p1, LAi/a;->a:Z
 
     iput-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->p:Z
 
     if-eqz p1, :cond_0
 
-    iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
-    :goto_0
     return-void
 .end method
 
 .method private getFakeScrollX()I
     .locals 0
 
-    iget p0, p0, Lmiuix/springback/view/SpringBackLayout;->h0:I
+    iget p0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:I
 
     return p0
 .end method
@@ -261,7 +260,7 @@
 .method private getFakeScrollY()I
     .locals 0
 
-    iget p0, p0, Lmiuix/springback/view/SpringBackLayout;->i0:I
+    iget p0, p0, Lmiuix/springback/view/SpringBackLayout;->h0:I
 
     return p0
 .end method
@@ -281,14 +280,13 @@
 
     aput p0, p2, p1
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
 
     aput p0, p2, p1
 
-    :goto_0
     return-void
 .end method
 
@@ -332,15 +330,15 @@
 .method public final B(FIZ)V
     .locals 10
 
-    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lbj/c;->o:Z
+    iput-boolean v1, v0, Lfj/c;->o:Z
 
     const/4 v1, 0x0
 
-    iput v1, v0, Lbj/c;->q:I
+    iput v1, v0, Lfj/c;->q:I
 
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
 
@@ -354,41 +352,41 @@
 
     int-to-float v5, v3
 
-    iput-boolean v1, v0, Lbj/c;->o:Z
+    iput-boolean v1, v0, Lfj/c;->o:Z
 
-    iput-boolean v1, v0, Lbj/c;->p:Z
+    iput-boolean v1, v0, Lfj/c;->p:Z
 
     float-to-double v6, v4
 
-    iput-wide v6, v0, Lbj/c;->g:D
+    iput-wide v6, v0, Lfj/c;->g:D
 
-    iput-wide v6, v0, Lbj/c;->h:D
+    iput-wide v6, v0, Lfj/c;->h:D
 
     const/4 v4, 0x0
 
     float-to-double v6, v4
 
-    iput-wide v6, v0, Lbj/c;->f:D
+    iput-wide v6, v0, Lfj/c;->f:D
 
     float-to-double v8, v5
 
-    iput-wide v8, v0, Lbj/c;->j:D
+    iput-wide v8, v0, Lfj/c;->j:D
 
-    iput-wide v8, v0, Lbj/c;->k:D
+    iput-wide v8, v0, Lfj/c;->k:D
 
     double-to-int v5, v8
 
     int-to-double v8, v5
 
-    iput-wide v8, v0, Lbj/c;->d:D
+    iput-wide v8, v0, Lfj/c;->d:D
 
-    iput-wide v6, v0, Lbj/c;->i:D
+    iput-wide v6, v0, Lfj/c;->i:D
 
     float-to-double v5, p1
 
-    iput-wide v5, v0, Lbj/c;->l:D
+    iput-wide v5, v0, Lfj/c;->l:D
 
-    iput-wide v5, v0, Lbj/c;->m:D
+    iput-wide v5, v0, Lfj/c;->m:D
 
     invoke-static {v5, v6}, Ljava/lang/Math;->abs(D)D
 
@@ -400,33 +398,33 @@
 
     if-lez v5, :cond_0
 
-    new-instance v5, Lbj/b;
+    new-instance v5, Lfj/b;
 
     const v6, 0x3f0ccccd    # 0.55f
 
-    invoke-direct {v5, v6}, Lbj/b;-><init>(F)V
+    invoke-direct {v5, v6}, Lfj/b;-><init>(F)V
 
-    iput-object v5, v0, Lbj/c;->e:Lbj/b;
+    iput-object v5, v0, Lfj/c;->e:Lfj/b;
 
     goto :goto_0
 
     :cond_0
-    new-instance v5, Lbj/b;
+    new-instance v5, Lfj/b;
 
     const v6, 0x3ecccccd    # 0.4f
 
-    invoke-direct {v5, v6}, Lbj/b;-><init>(F)V
+    invoke-direct {v5, v6}, Lfj/b;-><init>(F)V
 
-    iput-object v5, v0, Lbj/c;->e:Lbj/b;
+    iput-object v5, v0, Lfj/c;->e:Lfj/b;
 
     :goto_0
-    iput p2, v0, Lbj/c;->n:I
+    iput p2, v0, Lfj/c;->n:I
 
-    invoke-static {}, Lij/a;->a()J
+    invoke-static {}, Lmj/a;->a()J
 
     move-result-wide v5
 
-    iput-wide v5, v0, Lbj/c;->a:J
+    iput-wide v5, v0, Lfj/c;->a:J
 
     if-nez v2, :cond_1
 
@@ -448,7 +446,7 @@
     :goto_1
     if-eqz p3, :cond_2
 
-    invoke-static {p0}, Lyi/a;->a(Landroid/view/ViewGroup;)V
+    invoke-static {p0}, LCi/a;->a(Landroid/view/ViewGroup;)V
 
     :cond_2
     return-void
@@ -473,13 +471,13 @@
 
     iput-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->q:Z
 
-    iget-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    iget-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
     if-eqz v1, :cond_2
 
-    iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
-    iget-boolean v1, v1, Lbj/c;->o:Z
+    iget-boolean v1, v1, Lfj/c;->o:Z
 
     if-eqz v1, :cond_1
 
@@ -487,25 +485,24 @@
 
     if-ne p1, v1, :cond_0
 
-    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->e0:F
+    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
 
     goto :goto_0
 
     :cond_0
-    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
+    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->c0:F
 
     :goto_0
     invoke-virtual {p0, v1, p1, v0}, Lmiuix/springback/view/SpringBackLayout;->B(FIZ)V
 
     :cond_1
-    invoke-static {p0}, Lyi/a;->a(Landroid/view/ViewGroup;)V
+    invoke-static {p0}, LCi/a;->a(Landroid/view/ViewGroup;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->C(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -514,31 +511,31 @@
 
     invoke-super {p0}, Landroid/view/View;->computeScroll()V
 
-    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
-    invoke-virtual {v0}, Lbj/c;->a()Z
+    invoke-virtual {v0}, Lfj/c;->a()Z
 
     move-result v1
 
     if-eqz v1, :cond_4
 
-    iget-wide v1, v0, Lbj/c;->c:D
+    iget-wide v1, v0, Lfj/c;->c:D
 
     double-to-int v1, v1
 
-    iget-wide v2, v0, Lbj/c;->d:D
+    iget-wide v2, v0, Lfj/c;->d:D
 
     double-to-int v2, v2
 
     invoke-virtual {p0, v1, v2}, Lmiuix/springback/view/SpringBackLayout;->scrollTo(II)V
 
-    iget-boolean v0, v0, Lbj/c;->o:Z
+    iget-boolean v0, v0, Lfj/c;->o:Z
 
     if-nez v0, :cond_0
 
-    invoke-static {p0}, Lyi/a;->a(Landroid/view/ViewGroup;)V
+    invoke-static {p0}, LCi/a;->a(Landroid/view/ViewGroup;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lmiuix/springback/view/SpringBackLayout;->getSpringScrollX()I
@@ -554,7 +551,7 @@
     if-eqz v0, :cond_3
 
     :cond_1
-    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->k0:I
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->j0:I
 
     const/4 v1, 0x2
 
@@ -578,7 +575,7 @@
     :goto_0
     invoke-virtual {p0, v1}, Lmiuix/springback/view/SpringBackLayout;->C(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     const/4 v0, 0x0
@@ -586,14 +583,13 @@
     invoke-virtual {p0, v0}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
 
     :cond_4
-    :goto_1
     return-void
 .end method
 
 .method public final d(Lmiuix/nestedheader/widget/NestedScrollingLayout$a;)V
     .locals 0
 
-    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->j0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->i0:Ljava/util/ArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -638,7 +634,7 @@
 .end method
 
 .method public final dispatchNestedPreScroll(II[I[II)Z
-    .locals 6
+    .locals 0
     .param p3    # [I
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -649,19 +645,9 @@
     .end param
 
     .line 1
-    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->l:Landroidx/core/view/NestedScrollingChildHelper;
+    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->l:Landroidx/core/view/NestedScrollingChildHelper;
 
-    move v1, p1
-
-    move v2, p2
-
-    move-object v3, p3
-
-    move-object v4, p4
-
-    move v5, p5
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedPreScroll(II[I[II)Z
+    invoke-virtual/range {p0 .. p5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedPreScroll(II[I[II)Z
 
     move-result p0
 
@@ -669,7 +655,7 @@
 .end method
 
 .method public final dispatchNestedScroll(IIII[II[I)V
-    .locals 8
+    .locals 0
     .param p5    # [I
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -680,50 +666,24 @@
     .end param
 
     .line 1
-    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->l:Landroidx/core/view/NestedScrollingChildHelper;
+    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->l:Landroidx/core/view/NestedScrollingChildHelper;
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
-    move v6, p6
-
-    move-object v7, p7
-
-    invoke-virtual/range {v0 .. v7}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II[I)V
+    invoke-virtual/range {p0 .. p7}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II[I)V
 
     return-void
 .end method
 
 .method public final dispatchNestedScroll(IIII[II)Z
-    .locals 7
+    .locals 0
     .param p5    # [I
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
     .line 2
-    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->l:Landroidx/core/view/NestedScrollingChildHelper;
+    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->l:Landroidx/core/view/NestedScrollingChildHelper;
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
-    move v6, p6
-
-    invoke-virtual/range {v0 .. v6}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II)Z
+    invoke-virtual/range {p0 .. p6}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[II)Z
 
     move-result p0
 
@@ -745,11 +705,11 @@
 
     if-nez v0, :cond_1
 
-    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->k0:I
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->j0:I
 
     if-ne v0, v2, :cond_1
 
-    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lbj/a;
+    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lfj/a;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -775,7 +735,7 @@
 
     move-result-object v6
 
-    iget-object v0, v0, Lbj/a;->f:Lmiuix/springback/view/SpringBackLayout;
+    iget-object v0, v0, Lfj/a;->f:Lmiuix/springback/view/SpringBackLayout;
 
     invoke-virtual {v0, v6}, Landroid/view/View;->getLocationInWindow([I)V
 
@@ -828,7 +788,7 @@
 
     if-ne p1, v3, :cond_2
 
-    iget p1, p0, Lmiuix/springback/view/SpringBackLayout;->k0:I
+    iget p1, p0, Lmiuix/springback/view/SpringBackLayout;->j0:I
 
     if-eq p1, v2, :cond_2
 
@@ -849,7 +809,7 @@
 .method public getSpringScrollX()I
     .locals 1
 
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz v0, :cond_0
 
@@ -870,7 +830,7 @@
 .method public getSpringScrollY()I
     .locals 1
 
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz v0, :cond_0
 
@@ -923,9 +883,9 @@
 .method public final j(FF)V
     .locals 0
 
-    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
+    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->c0:F
 
-    iput p2, p0, Lmiuix/springback/view/SpringBackLayout;->e0:F
+    iput p2, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
 
     return-void
 .end method
@@ -997,12 +957,12 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->e:F
 
-    goto :goto_2
+    return-void
 
     :cond_1
     iput-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    goto :goto_2
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
@@ -1061,25 +1021,24 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->g:F
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iput-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    :goto_2
     return-void
 .end method
 
 .method public final m(I)V
     .locals 2
 
-    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->k0:I
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->j0:I
 
     if-eq v0, p1, :cond_0
 
-    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->k0:I
+    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->j0:I
 
-    iget-object p1, p0, Lmiuix/springback/view/SpringBackLayout;->j0:Ljava/util/ArrayList;
+    iget-object p1, p0, Lmiuix/springback/view/SpringBackLayout;->i0:Ljava/util/ArrayList;
 
     invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -1096,11 +1055,11 @@
 
     move-result-object v0
 
-    check-cast v0, LYh/e;
+    check-cast v0, Lci/e;
 
-    iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
-    iget-boolean v1, v1, Lbj/c;->o:Z
+    iget-boolean v1, v1, Lfj/c;->o:Z
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1119,12 +1078,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1183,7 +1141,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, LWh/a;->b(Landroid/content/Context;)Landroid/graphics/Point;
+    invoke-static {p1}, Lai/a;->b(Landroid/content/Context;)Landroid/graphics/Point;
 
     move-result-object p1
 
@@ -1211,30 +1169,30 @@
 .method public onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 11
 
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     const/4 v1, 0x0
 
     if-nez v0, :cond_0
 
-    return v1
+    goto/16 :goto_c
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->isEnabled()Z
 
     move-result v0
 
-    if-eqz v0, :cond_3f
+    if-eqz v0, :cond_42
 
     iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->q:Z
 
-    if-nez v0, :cond_3f
+    if-nez v0, :cond_42
 
     iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->r:Z
 
     if-eqz v0, :cond_1
 
-    goto/16 :goto_9
+    goto/16 :goto_c
 
     :cond_1
     iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->a:Landroid/view/View;
@@ -1245,16 +1203,16 @@
 
     if-eqz v0, :cond_2
 
-    return v1
+    goto/16 :goto_c
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v0
 
-    iget-object v2, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object v2, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
-    iget-boolean v3, v2, Lbj/c;->o:Z
+    iget-boolean v3, v2, Lfj/c;->o:Z
 
     const/4 v4, 0x1
 
@@ -1262,9 +1220,9 @@
 
     if-nez v0, :cond_3
 
-    iput-boolean v4, v2, Lbj/c;->o:Z
+    iput-boolean v4, v2, Lfj/c;->o:Z
 
-    iput v1, v2, Lbj/c;->q:I
+    iput v1, v2, Lfj/c;->q:I
 
     :cond_3
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
@@ -1280,7 +1238,7 @@
     :cond_4
     and-int/2addr v0, v3
 
-    if-eqz v0, :cond_3f
+    if-eqz v0, :cond_42
 
     :goto_0
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->y:I
@@ -1295,7 +1253,7 @@
 
     if-eqz v2, :cond_1b
 
-    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lbj/a;
+    iget-object v0, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lfj/a;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1314,7 +1272,7 @@
     goto :goto_2
 
     :cond_5
-    iget v2, v0, Lbj/a;->d:I
+    iget v2, v0, Lfj/a;->d:I
 
     if-ne v2, v6, :cond_6
 
@@ -1338,11 +1296,11 @@
 
     move-result v2
 
-    iget v9, v0, Lbj/a;->b:F
+    iget v9, v0, Lfj/a;->b:F
 
     sub-float/2addr v8, v9
 
-    iget v9, v0, Lbj/a;->c:F
+    iget v9, v0, Lfj/a;->c:F
 
     sub-float/2addr v2, v9
 
@@ -1350,7 +1308,7 @@
 
     move-result v9
 
-    iget v10, v0, Lbj/a;->a:I
+    iget v10, v0, Lfj/a;->a:I
 
     int-to-float v10, v10
 
@@ -1387,14 +1345,14 @@
     move v2, v3
 
     :goto_1
-    iput v2, v0, Lbj/a;->e:I
+    iput v2, v0, Lfj/a;->e:I
 
     goto :goto_2
 
     :cond_a
-    iput v1, v0, Lbj/a;->e:I
+    iput v1, v0, Lfj/a;->e:I
 
-    iget-object v2, v0, Lbj/a;->f:Lmiuix/springback/view/SpringBackLayout;
+    iget-object v2, v0, Lfj/a;->f:Lmiuix/springback/view/SpringBackLayout;
 
     invoke-virtual {v2, v1}, Lmiuix/springback/view/SpringBackLayout;->requestDisallowInterceptTouchEvent(Z)V
 
@@ -1405,7 +1363,7 @@
 
     move-result v2
 
-    iput v2, v0, Lbj/a;->d:I
+    iput v2, v0, Lfj/a;->d:I
 
     invoke-virtual {p1, v2}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
@@ -1420,15 +1378,15 @@
 
     move-result v8
 
-    iput v8, v0, Lbj/a;->b:F
+    iput v8, v0, Lfj/a;->b:F
 
     invoke-virtual {p1, v2}, Landroid/view/MotionEvent;->getX(I)F
 
     move-result v2
 
-    iput v2, v0, Lbj/a;->c:F
+    iput v2, v0, Lfj/a;->c:F
 
-    iput v1, v0, Lbj/a;->e:I
+    iput v1, v0, Lfj/a;->e:I
 
     :cond_d
     :goto_2
@@ -1458,7 +1416,7 @@
 
     if-nez v2, :cond_17
 
-    iget v0, v0, Lbj/a;->e:I
+    iget v0, v0, Lfj/a;->e:I
 
     if-eqz v0, :cond_17
 
@@ -1492,15 +1450,15 @@
     goto :goto_4
 
     :cond_13
-    iget v2, v0, Lbj/a;->b:F
+    iget v2, v0, Lfj/a;->b:F
 
     iput v2, p0, Lmiuix/springback/view/SpringBackLayout;->d:F
 
-    iget v2, v0, Lbj/a;->c:F
+    iget v2, v0, Lfj/a;->c:F
 
     iput v2, p0, Lmiuix/springback/view/SpringBackLayout;->f:F
 
-    iget v0, v0, Lbj/a;->d:I
+    iget v0, v0, Lfj/a;->d:I
 
     iput v0, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
@@ -1572,7 +1530,7 @@
 
     if-nez v0, :cond_18
 
-    return v1
+    goto/16 :goto_c
 
     :cond_18
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->n(I)Z
@@ -1597,7 +1555,7 @@
 
     if-nez v0, :cond_19
 
-    return v1
+    goto/16 :goto_c
 
     :cond_19
     invoke-virtual {p0, v3}, Lmiuix/springback/view/SpringBackLayout;->n(I)Z
@@ -1640,7 +1598,7 @@
 
     const-string v10, "SpringBackLayout"
 
-    if-eqz v0, :cond_2e
+    if-eqz v0, :cond_2f
 
     invoke-virtual {p0, v3}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
@@ -1654,23 +1612,10 @@
 
     if-nez v0, :cond_1d
 
-    goto/16 :goto_7
+    goto/16 :goto_c
 
     :cond_1d
     invoke-virtual {p0, v3}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1e
-
-    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
-
-    and-int/2addr v0, v4
-
-    if-eqz v0, :cond_2d
-
-    :cond_1e
-    invoke-virtual {p0, v3}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
 
     move-result v0
 
@@ -1678,53 +1623,78 @@
 
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
 
-    and-int/2addr v0, v3
+    and-int/2addr v0, v4
 
-    if-eqz v0, :cond_2d
+    if-eqz v0, :cond_1e
+
+    goto :goto_6
+
+    :cond_1e
+    return v1
 
     :cond_1f
+    :goto_6
+    invoke-virtual {p0, v3}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_21
+
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
+
+    and-int/2addr v0, v3
+
+    if-eqz v0, :cond_20
+
+    goto :goto_7
+
+    :cond_20
+    return v1
+
+    :cond_21
+    :goto_7
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v0
 
-    if-eqz v0, :cond_29
+    if-eqz v0, :cond_2b
 
-    if-eq v0, v4, :cond_28
+    if-eq v0, v4, :cond_2a
 
-    if-eq v0, v3, :cond_21
+    if-eq v0, v3, :cond_23
 
-    if-eq v0, v7, :cond_28
+    if-eq v0, v7, :cond_2a
 
-    if-eq v0, v5, :cond_20
+    if-eq v0, v5, :cond_22
 
-    goto/16 :goto_6
+    goto/16 :goto_8
 
-    :cond_20
+    :cond_22
     invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->z(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_6
+    goto/16 :goto_8
 
-    :cond_21
+    :cond_23
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    if-ne v0, v6, :cond_22
+    if-ne v0, v6, :cond_24
 
     invoke-static {v10, v9}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto/16 :goto_7
+    return v1
 
-    :cond_22
+    :cond_24
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
     move-result v0
 
-    if-gez v0, :cond_23
+    if-gez v0, :cond_25
 
     invoke-static {v10, v8}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto/16 :goto_7
+    return v1
 
-    :cond_23
+    :cond_25
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
 
     move-result p1
@@ -1733,35 +1703,35 @@
 
     move-result v0
 
-    if-eqz v0, :cond_24
+    if-eqz v0, :cond_26
 
     invoke-virtual {p0, v3}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
     move-result v0
 
-    if-eqz v0, :cond_24
+    if-eqz v0, :cond_26
 
     move v1, v4
 
-    :cond_24
-    if-nez v1, :cond_25
+    :cond_26
+    if-nez v1, :cond_27
 
     invoke-virtual {p0, v3}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
     move-result v0
 
-    if-nez v0, :cond_26
+    if-nez v0, :cond_28
 
-    :cond_25
-    if-eqz v1, :cond_27
+    :cond_27
+    if-eqz v1, :cond_29
 
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->d:F
 
     cmpl-float v0, p1, v0
 
-    if-lez v0, :cond_27
+    if-lez v0, :cond_29
 
-    :cond_26
+    :cond_28
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->d:F
 
     sub-float v0, p1, v0
@@ -1770,11 +1740,11 @@
 
     cmpl-float v0, v0, v1
 
-    if-lez v0, :cond_2c
+    if-lez v0, :cond_2e
 
     iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-nez v0, :cond_2c
+    if-nez v0, :cond_2e
 
     iput-boolean v4, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
@@ -1782,9 +1752,9 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->e:F
 
-    goto :goto_6
+    goto :goto_8
 
-    :cond_27
+    :cond_29
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->d:F
 
     sub-float/2addr v0, p1
@@ -1793,11 +1763,11 @@
 
     cmpl-float v0, v0, v1
 
-    if-lez v0, :cond_2c
+    if-lez v0, :cond_2e
 
     iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-nez v0, :cond_2c
+    if-nez v0, :cond_2e
 
     iput-boolean v4, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
@@ -1805,16 +1775,16 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->e:F
 
-    goto :goto_6
+    goto :goto_8
 
-    :cond_28
+    :cond_2a
     iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
     iput v6, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    goto :goto_6
+    goto :goto_8
 
-    :cond_29
+    :cond_2b
     invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result v0
@@ -1825,11 +1795,11 @@
 
     move-result v0
 
-    if-gez v0, :cond_2a
+    if-gez v0, :cond_2c
 
-    goto :goto_7
+    goto/16 :goto_c
 
-    :cond_2a
+    :cond_2c
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
 
     move-result p1
@@ -1840,7 +1810,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_2b
+    if-eqz p1, :cond_2d
 
     iput-boolean v4, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
@@ -1848,109 +1818,119 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->e:F
 
-    goto :goto_6
-
-    :cond_2b
-    iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
-
-    :cond_2c
-    :goto_6
-    iget-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
+    goto :goto_8
 
     :cond_2d
-    :goto_7
-    return v1
+    iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
     :cond_2e
+    :goto_8
+    iget-boolean p0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
+
+    return p0
+
+    :cond_2f
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->n(I)Z
 
     move-result v0
 
-    if-eqz v0, :cond_3f
+    if-eqz v0, :cond_42
 
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
     move-result v0
 
-    if-nez v0, :cond_2f
+    if-nez v0, :cond_30
 
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
 
     move-result v0
 
-    if-nez v0, :cond_2f
+    if-nez v0, :cond_30
 
-    goto/16 :goto_9
+    goto/16 :goto_c
 
-    :cond_2f
+    :cond_30
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
     move-result v0
 
-    if-eqz v0, :cond_30
+    if-eqz v0, :cond_32
 
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
 
     and-int/2addr v0, v4
 
-    if-eqz v0, :cond_3f
+    if-eqz v0, :cond_31
 
-    :cond_30
+    goto :goto_9
+
+    :cond_31
+    return v1
+
+    :cond_32
+    :goto_9
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
 
     move-result v0
 
-    if-eqz v0, :cond_31
+    if-eqz v0, :cond_34
 
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
 
     and-int/2addr v0, v3
 
-    if-eqz v0, :cond_3f
+    if-eqz v0, :cond_33
 
-    :cond_31
+    goto :goto_a
+
+    :cond_33
+    return v1
+
+    :cond_34
+    :goto_a
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v0
 
-    if-eqz v0, :cond_3b
+    if-eqz v0, :cond_3e
 
-    if-eq v0, v4, :cond_3a
+    if-eq v0, v4, :cond_3d
 
-    if-eq v0, v3, :cond_33
+    if-eq v0, v3, :cond_36
 
-    if-eq v0, v7, :cond_3a
+    if-eq v0, v7, :cond_3d
 
-    if-eq v0, v5, :cond_32
+    if-eq v0, v5, :cond_35
 
-    goto/16 :goto_8
+    goto/16 :goto_b
 
-    :cond_32
+    :cond_35
     invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->z(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_8
+    goto/16 :goto_b
 
-    :cond_33
+    :cond_36
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    if-ne v0, v6, :cond_34
+    if-ne v0, v6, :cond_37
 
     invoke-static {v10, v9}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto/16 :goto_9
+    return v1
 
-    :cond_34
+    :cond_37
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
     move-result v0
 
-    if-gez v0, :cond_35
+    if-gez v0, :cond_38
 
     invoke-static {v10, v8}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto/16 :goto_9
+    return v1
 
-    :cond_35
+    :cond_38
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getX(I)F
 
     move-result p1
@@ -1959,35 +1939,35 @@
 
     move-result v0
 
-    if-eqz v0, :cond_36
+    if-eqz v0, :cond_39
 
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
     move-result v0
 
-    if-eqz v0, :cond_36
+    if-eqz v0, :cond_39
 
     move v1, v4
 
-    :cond_36
-    if-nez v1, :cond_37
+    :cond_39
+    if-nez v1, :cond_3a
 
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
     move-result v0
 
-    if-nez v0, :cond_38
+    if-nez v0, :cond_3b
 
-    :cond_37
-    if-eqz v1, :cond_39
+    :cond_3a
+    if-eqz v1, :cond_3c
 
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->f:F
 
     cmpl-float v0, p1, v0
 
-    if-lez v0, :cond_39
+    if-lez v0, :cond_3c
 
-    :cond_38
+    :cond_3b
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->f:F
 
     sub-float v0, p1, v0
@@ -1996,11 +1976,11 @@
 
     cmpl-float v0, v0, v1
 
-    if-lez v0, :cond_3e
+    if-lez v0, :cond_41
 
     iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-nez v0, :cond_3e
+    if-nez v0, :cond_41
 
     iput-boolean v4, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
@@ -2008,9 +1988,9 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->g:F
 
-    goto :goto_8
+    goto :goto_b
 
-    :cond_39
+    :cond_3c
     iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->f:F
 
     sub-float/2addr v0, p1
@@ -2019,11 +1999,11 @@
 
     cmpl-float v0, v0, v1
 
-    if-lez v0, :cond_3e
+    if-lez v0, :cond_41
 
     iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-nez v0, :cond_3e
+    if-nez v0, :cond_41
 
     iput-boolean v4, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
@@ -2031,16 +2011,16 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->g:F
 
-    goto :goto_8
+    goto :goto_b
 
-    :cond_3a
+    :cond_3d
     iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
     iput v6, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    goto :goto_8
+    goto :goto_b
 
-    :cond_3b
+    :cond_3e
     invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result v0
@@ -2051,11 +2031,11 @@
 
     move-result v0
 
-    if-gez v0, :cond_3c
+    if-gez v0, :cond_3f
 
-    goto :goto_9
+    goto :goto_c
 
-    :cond_3c
+    :cond_3f
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getX(I)F
 
     move-result p1
@@ -2066,7 +2046,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_3d
+    if-eqz p1, :cond_40
 
     iput-boolean v4, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
@@ -2074,17 +2054,19 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->g:F
 
-    goto :goto_8
+    goto :goto_b
 
-    :cond_3d
+    :cond_40
     iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    :cond_3e
-    :goto_8
-    iget-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
+    :cond_41
+    :goto_b
+    iget-boolean p0, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    :cond_3f
-    :goto_9
+    return p0
+
+    :cond_42
+    :goto_c
     return v1
 .end method
 
@@ -2204,7 +2186,7 @@
 
     if-eq v0, v1, :cond_3
 
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz v0, :cond_3
 
@@ -2394,7 +2376,7 @@
         .end annotation
     .end param
 
-    iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz p1, :cond_1
 
@@ -2427,35 +2409,33 @@
 
     iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->l:Landroidx/core/view/NestedScrollingChildHelper;
 
-    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->m:[I
+    iget-object v4, p0, Lmiuix/springback/view/SpringBackLayout;->m:[I
 
     const/4 v5, 0x0
-
-    move-object v4, p0
 
     move v6, p5
 
     invoke-virtual/range {v1 .. v6}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedPreScroll(II[I[II)Z
 
-    move-result p3
+    move-result p0
 
-    if-eqz p3, :cond_2
+    if-eqz p0, :cond_2
 
-    aget p3, p4, p1
+    aget p0, p4, p1
 
-    aget p5, p0, p1
+    aget p3, v4, p1
 
-    add-int/2addr p3, p5
+    add-int/2addr p0, p3
 
-    aput p3, p4, p1
+    aput p0, p4, p1
 
-    aget p1, p4, p2
+    aget p0, p4, p2
 
-    aget p0, p0, p2
+    aget p1, v4, p2
 
-    add-int/2addr p1, p0
+    add-int/2addr p0, p1
 
-    aput p1, p4, p2
+    aput p0, p4, p2
 
     :cond_2
     return-void
@@ -2516,7 +2496,7 @@
 .end method
 
 .method public final onNestedScroll(Landroid/view/View;IIIII[I)V
-    .locals 15
+    .locals 13
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -2526,524 +2506,517 @@
         .end annotation
     .end param
 
-    move-object v8, p0
-
     .line 1
-    iget v0, v8, Lmiuix/springback/view/SpringBackLayout;->w:I
+    iget p1, p0, Lmiuix/springback/view/SpringBackLayout;->w:I
 
-    const/4 v9, 0x0
+    const/4 v0, 0x0
 
-    const/4 v10, 0x1
+    const/4 v1, 0x1
 
-    const/4 v11, 0x2
+    const/4 v2, 0x2
 
-    if-ne v0, v11, :cond_0
+    if-ne p1, v2, :cond_0
 
-    move v12, v10
+    move p1, v1
 
     goto :goto_0
 
     :cond_0
-    move v12, v9
+    move p1, v0
 
     :goto_0
-    if-eqz v12, :cond_1
+    if-eqz p1, :cond_1
 
-    move/from16 v13, p3
+    move/from16 v3, p3
 
     goto :goto_1
 
     :cond_1
-    move/from16 v13, p2
+    move v3, p2
 
     :goto_1
-    if-eqz v12, :cond_2
+    if-eqz p1, :cond_2
 
     .line 2
-    aget v0, p7, v10
-
-    :goto_2
-    move v14, v0
-
-    goto :goto_3
-
-    :cond_2
-    aget v0, p7, v9
+    aget v4, p7, v1
 
     goto :goto_2
 
+    :cond_2
+    aget v4, p7, v0
+
     .line 3
-    :goto_3
-    iget-object v5, v8, Lmiuix/springback/view/SpringBackLayout;->n:[I
+    :goto_2
+    iget-object v10, p0, Lmiuix/springback/view/SpringBackLayout;->n:[I
 
-    move-object v0, p0
+    move-object v5, p0
 
-    move/from16 v1, p2
+    move v6, p2
 
-    move/from16 v2, p3
+    move/from16 v7, p3
 
-    move/from16 v3, p4
+    move/from16 v8, p4
 
-    move/from16 v4, p5
+    move/from16 v9, p5
 
-    move/from16 v6, p6
+    move/from16 v11, p6
 
-    move-object/from16 v7, p7
+    move-object/from16 v12, p7
 
-    invoke-virtual/range {v0 .. v7}, Lmiuix/springback/view/SpringBackLayout;->dispatchNestedScroll(IIII[II[I)V
+    invoke-virtual/range {v5 .. v12}, Lmiuix/springback/view/SpringBackLayout;->dispatchNestedScroll(IIII[II[I)V
 
     .line 4
-    iget-boolean v0, v8, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v6, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
-    if-nez v0, :cond_3
+    if-nez v6, :cond_3
 
-    return-void
+    goto/16 :goto_b
 
     :cond_3
-    if-eqz v12, :cond_4
+    if-eqz p1, :cond_4
 
     .line 5
-    aget v0, p7, v10
+    aget v6, p7, v1
 
-    :goto_4
-    sub-int/2addr v0, v14
-
-    goto :goto_5
-
-    :cond_4
-    aget v0, p7, v9
+    :goto_3
+    sub-int/2addr v6, v4
 
     goto :goto_4
 
-    :goto_5
-    if-eqz v12, :cond_5
+    :cond_4
+    aget v6, p7, v0
 
-    sub-int v0, p5, v0
+    goto :goto_3
+
+    :goto_4
+    if-eqz p1, :cond_5
+
+    sub-int v4, p5, v6
+
+    goto :goto_5
+
+    :cond_5
+    sub-int v4, p4, v6
+
+    :goto_5
+    if-eqz v4, :cond_6
+
+    move v0, v4
+
+    :cond_6
+    if-eqz p1, :cond_7
+
+    move p1, v2
 
     goto :goto_6
 
-    :cond_5
-    sub-int v0, p4, v0
-
-    :goto_6
-    if-eqz v0, :cond_6
-
-    move v9, v0
-
-    :cond_6
-    if-eqz v12, :cond_7
-
-    move v1, v11
-
-    goto :goto_7
-
     :cond_7
-    move v1, v10
+    move p1, v1
 
     .line 6
-    :goto_7
-    iget-object v2, v8, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    :goto_6
+    iget-object v6, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
-    const/4 v3, 0x4
+    const/4 v7, 0x4
 
-    const/4 v4, 0x0
+    const/4 v8, 0x0
 
-    if-gez v9, :cond_e
+    if-gez v0, :cond_e
 
-    invoke-virtual {p0, v1}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
+    invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
 
-    move-result v5
+    move-result v9
 
-    if-eqz v5, :cond_e
+    if-eqz v9, :cond_e
 
     .line 7
-    iget v5, v8, Lmiuix/springback/view/SpringBackLayout;->A:I
+    iget v9, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
 
-    and-int/2addr v5, v10
+    and-int/2addr v9, v1
 
-    if-eqz v5, :cond_e
+    if-eqz v9, :cond_e
 
     if-eqz p6, :cond_d
 
     .line 8
-    invoke-virtual {p0, v1}, Lmiuix/springback/view/SpringBackLayout;->r(I)F
+    invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->r(I)F
 
-    move-result v5
+    move-result v9
 
     .line 9
-    iget v6, v8, Lmiuix/springback/view/SpringBackLayout;->e0:F
+    iget v10, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
 
-    cmpl-float v6, v6, v4
+    cmpl-float v10, v10, v8
 
-    if-nez v6, :cond_b
+    if-nez v10, :cond_b
 
-    iget v6, v8, Lmiuix/springback/view/SpringBackLayout;->d0:F
+    iget v10, p0, Lmiuix/springback/view/SpringBackLayout;->c0:F
 
-    cmpl-float v6, v6, v4
+    cmpl-float v10, v10, v8
 
-    if-eqz v6, :cond_8
-
-    goto :goto_9
-
-    .line 10
-    :cond_8
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->t:F
-
-    cmpl-float v2, v2, v4
-
-    if-eqz v2, :cond_9
-
-    return-void
-
-    .line 11
-    :cond_9
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
-
-    sub-float/2addr v5, v2
-
-    .line 12
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->j:I
-
-    if-ge v2, v3, :cond_15
-
-    .line 13
-    invoke-static {v9}, Ljava/lang/Math;->abs(I)I
-
-    move-result v2
-
-    int-to-float v2, v2
-
-    cmpg-float v2, v5, v2
-
-    if-gtz v2, :cond_a
-
-    .line 14
-    iget v0, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
-
-    add-float/2addr v0, v5
-
-    iput v0, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
-
-    .line 15
-    aget v0, p7, v10
-
-    int-to-float v0, v0
-
-    add-float/2addr v0, v5
-
-    float-to-int v0, v0
-
-    aput v0, p7, v10
+    if-eqz v10, :cond_8
 
     goto :goto_8
 
-    .line 16
-    :cond_a
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
+    .line 10
+    :cond_8
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->t:F
 
-    invoke-static {v9}, Ljava/lang/Math;->abs(I)I
+    cmpl-float v3, v3, v8
+
+    if-eqz v3, :cond_9
+
+    goto/16 :goto_b
+
+    .line 11
+    :cond_9
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    sub-float/2addr v9, v3
+
+    .line 12
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->j:I
+
+    if-ge v3, v7, :cond_15
+
+    .line 13
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
 
     move-result v3
 
     int-to-float v3, v3
 
-    add-float/2addr v2, v3
+    cmpg-float v3, v9, v3
 
-    iput v2, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
+    if-gtz v3, :cond_a
 
-    .line 17
-    aget v2, p7, v10
+    .line 14
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
 
-    add-int/2addr v2, v0
+    add-float/2addr v0, v9
 
-    aput v2, p7, v10
+    iput v0, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
 
-    .line 18
-    :goto_8
-    invoke-virtual {p0, v11}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
-
-    .line 19
-    iget v0, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
-
-    invoke-virtual {p0, v0, v1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
-
-    move-result v0
-
-    invoke-virtual {p0, v0, v1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
-
-    .line 20
-    iget v0, v8, Lmiuix/springback/view/SpringBackLayout;->j:I
-
-    add-int/2addr v0, v10
-
-    iput v0, v8, Lmiuix/springback/view/SpringBackLayout;->j:I
-
-    goto/16 :goto_c
-
-    .line 21
-    :cond_b
-    :goto_9
-    iput-boolean v10, v8, Lmiuix/springback/view/SpringBackLayout;->f0:Z
-
-    if-eqz v13, :cond_c
-
-    neg-int v0, v9
+    .line 15
+    aget v0, p7, v1
 
     int-to-float v0, v0
 
-    cmpg-float v0, v0, v5
+    add-float/2addr v0, v9
 
-    if-gtz v0, :cond_c
+    float-to-int v0, v0
+
+    aput v0, p7, v1
+
+    goto :goto_7
+
+    .line 16
+    :cond_a
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    add-float/2addr v3, v0
+
+    iput v3, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    .line 17
+    aget v0, p7, v1
+
+    add-int/2addr v0, v4
+
+    aput v0, p7, v1
+
+    .line 18
+    :goto_7
+    invoke-virtual {p0, v2}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
+
+    .line 19
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
+
+    move-result v0
+
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
+
+    .line 20
+    iget p1, p0, Lmiuix/springback/view/SpringBackLayout;->j:I
+
+    add-int/2addr p1, v1
+
+    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->j:I
+
+    return-void
+
+    .line 21
+    :cond_b
+    :goto_8
+    iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
+
+    if-eqz v3, :cond_c
+
+    neg-int p1, v0
+
+    int-to-float p1, p1
+
+    cmpg-float p1, p1, v9
+
+    if-gtz p1, :cond_c
 
     .line 22
-    iput v9, v2, Lbj/c;->q:I
+    iput v0, v6, Lfj/c;->q:I
 
     .line 23
     :cond_c
-    invoke-virtual {p0, v11}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
+    invoke-virtual {p0, v2}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
 
-    goto/16 :goto_c
+    return-void
 
     .line 24
     :cond_d
-    iget-boolean v2, v2, Lbj/c;->o:Z
+    iget-boolean v2, v6, Lfj/c;->o:Z
 
     if-eqz v2, :cond_15
 
     .line 25
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->t:F
+    iget v2, p0, Lmiuix/springback/view/SpringBackLayout;->t:F
 
-    invoke-static {v9}, Ljava/lang/Math;->abs(I)I
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
 
-    move-result v3
+    move-result v0
 
-    int-to-float v3, v3
+    int-to-float v0, v0
 
-    add-float/2addr v2, v3
+    add-float/2addr v2, v0
 
-    iput v2, v8, Lmiuix/springback/view/SpringBackLayout;->t:F
+    iput v2, p0, Lmiuix/springback/view/SpringBackLayout;->t:F
 
     .line 26
-    invoke-virtual {p0, v10}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
+    invoke-virtual {p0, v1}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
 
     .line 27
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->t:F
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->t:F
 
-    invoke-virtual {p0, v2, v1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
 
-    move-result v2
+    move-result v0
 
-    invoke-virtual {p0, v2, v1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
     .line 28
-    aget v1, p7, v10
+    aget p0, p7, v1
 
-    add-int/2addr v1, v0
+    add-int/2addr p0, v4
 
-    aput v1, p7, v10
+    aput p0, p7, v1
 
-    goto/16 :goto_c
+    return-void
 
     :cond_e
-    if-lez v9, :cond_15
+    if-lez v0, :cond_15
 
     .line 29
-    invoke-virtual {p0, v1}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
+    invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
 
-    move-result v5
+    move-result v9
 
-    if-eqz v5, :cond_15
+    if-eqz v9, :cond_15
 
     .line 30
-    iget v5, v8, Lmiuix/springback/view/SpringBackLayout;->A:I
+    iget v9, p0, Lmiuix/springback/view/SpringBackLayout;->A:I
 
-    and-int/2addr v5, v11
+    and-int/2addr v9, v2
 
-    if-eqz v5, :cond_15
+    if-eqz v9, :cond_15
 
     if-eqz p6, :cond_14
 
     .line 31
-    invoke-virtual {p0, v1}, Lmiuix/springback/view/SpringBackLayout;->r(I)F
+    invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->r(I)F
 
-    move-result v5
+    move-result v9
 
     .line 32
-    iget v6, v8, Lmiuix/springback/view/SpringBackLayout;->e0:F
+    iget v10, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
 
-    cmpl-float v6, v6, v4
+    cmpl-float v10, v10, v8
 
-    if-nez v6, :cond_12
+    if-nez v10, :cond_12
 
-    iget v6, v8, Lmiuix/springback/view/SpringBackLayout;->d0:F
+    iget v10, p0, Lmiuix/springback/view/SpringBackLayout;->c0:F
 
-    cmpl-float v6, v6, v4
+    cmpl-float v10, v10, v8
 
-    if-eqz v6, :cond_f
-
-    goto :goto_b
-
-    .line 33
-    :cond_f
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->u:F
-
-    cmpl-float v2, v2, v4
-
-    if-eqz v2, :cond_10
-
-    return-void
-
-    .line 34
-    :cond_10
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
-
-    sub-float/2addr v5, v2
-
-    .line 35
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->j:I
-
-    if-ge v2, v3, :cond_15
-
-    .line 36
-    invoke-static {v9}, Ljava/lang/Math;->abs(I)I
-
-    move-result v2
-
-    int-to-float v2, v2
-
-    cmpg-float v2, v5, v2
-
-    if-gtz v2, :cond_11
-
-    .line 37
-    iget v0, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
-
-    add-float/2addr v0, v5
-
-    iput v0, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
-
-    .line 38
-    aget v0, p7, v10
-
-    int-to-float v0, v0
-
-    add-float/2addr v0, v5
-
-    float-to-int v0, v0
-
-    aput v0, p7, v10
+    if-eqz v10, :cond_f
 
     goto :goto_a
 
-    .line 39
-    :cond_11
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
+    .line 33
+    :cond_f
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->u:F
 
-    invoke-static {v9}, Ljava/lang/Math;->abs(I)I
+    cmpl-float v3, v3, v8
+
+    if-eqz v3, :cond_10
+
+    goto :goto_b
+
+    .line 34
+    :cond_10
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    sub-float/2addr v9, v3
+
+    .line 35
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->j:I
+
+    if-ge v3, v7, :cond_15
+
+    .line 36
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
 
     move-result v3
 
     int-to-float v3, v3
 
-    add-float/2addr v2, v3
+    cmpg-float v3, v9, v3
 
-    iput v2, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
+    if-gtz v3, :cond_11
+
+    .line 37
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    add-float/2addr v0, v9
+
+    iput v0, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    .line 38
+    aget v0, p7, v1
+
+    int-to-float v0, v0
+
+    add-float/2addr v0, v9
+
+    float-to-int v0, v0
+
+    aput v0, p7, v1
+
+    goto :goto_9
+
+    .line 39
+    :cond_11
+    iget v3, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
+
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    add-float/2addr v3, v0
+
+    iput v3, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
 
     .line 40
-    aget v2, p7, v10
+    aget v0, p7, v1
 
-    add-int/2addr v2, v0
+    add-int/2addr v0, v4
 
-    aput v2, p7, v10
+    aput v0, p7, v1
 
     .line 41
-    :goto_a
-    invoke-virtual {p0, v11}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
+    :goto_9
+    invoke-virtual {p0, v2}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
 
     .line 42
-    iget v0, v8, Lmiuix/springback/view/SpringBackLayout;->s:F
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->s:F
 
-    invoke-virtual {p0, v0, v1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
 
     move-result v0
 
     neg-float v0, v0
 
-    invoke-virtual {p0, v0, v1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
     .line 43
-    iget v0, v8, Lmiuix/springback/view/SpringBackLayout;->j:I
+    iget p1, p0, Lmiuix/springback/view/SpringBackLayout;->j:I
 
-    add-int/2addr v0, v10
+    add-int/2addr p1, v1
 
-    iput v0, v8, Lmiuix/springback/view/SpringBackLayout;->j:I
+    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->j:I
 
-    goto :goto_c
+    return-void
 
     .line 44
     :cond_12
-    :goto_b
-    iput-boolean v10, v8, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    :goto_a
+    iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
-    if-eqz v13, :cond_13
+    if-eqz v3, :cond_13
 
-    int-to-float v0, v9
+    int-to-float p1, v0
 
-    cmpg-float v0, v0, v5
+    cmpg-float p1, p1, v9
 
-    if-gtz v0, :cond_13
+    if-gtz p1, :cond_13
 
     .line 45
-    iput v9, v2, Lbj/c;->q:I
+    iput v0, v6, Lfj/c;->q:I
 
     .line 46
     :cond_13
-    invoke-virtual {p0, v11}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
+    invoke-virtual {p0, v2}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
 
-    goto :goto_c
+    return-void
 
     .line 47
     :cond_14
-    iget-boolean v2, v2, Lbj/c;->o:Z
+    iget-boolean v2, v6, Lfj/c;->o:Z
 
     if-eqz v2, :cond_15
 
     .line 48
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->u:F
+    iget v2, p0, Lmiuix/springback/view/SpringBackLayout;->u:F
 
-    invoke-static {v9}, Ljava/lang/Math;->abs(I)I
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
 
-    move-result v3
+    move-result v0
 
-    int-to-float v3, v3
+    int-to-float v0, v0
 
-    add-float/2addr v2, v3
+    add-float/2addr v2, v0
 
-    iput v2, v8, Lmiuix/springback/view/SpringBackLayout;->u:F
+    iput v2, p0, Lmiuix/springback/view/SpringBackLayout;->u:F
 
     .line 49
-    invoke-virtual {p0, v10}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
+    invoke-virtual {p0, v1}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
 
     .line 50
-    iget v2, v8, Lmiuix/springback/view/SpringBackLayout;->u:F
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->u:F
 
-    invoke-virtual {p0, v2, v1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->s(FI)F
 
-    move-result v2
+    move-result v0
 
-    neg-float v2, v2
+    neg-float v0, v0
 
-    invoke-virtual {p0, v2, v1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
+    invoke-virtual {p0, v0, p1}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
     .line 51
-    aget v1, p7, v10
+    aget p0, p7, v1
 
-    add-int/2addr v1, v0
+    add-int/2addr p0, v4
 
-    aput v1, p7, v10
+    aput p0, p7, v1
 
     :cond_15
-    :goto_c
+    :goto_b
     return-void
 .end method
 
@@ -3075,7 +3048,7 @@
     .end param
 
     .line 1
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz v0, :cond_7
 
@@ -3239,22 +3212,22 @@
 
     .line 15
     :goto_6
-    iput v4, p0, Lmiuix/springback/view/SpringBackLayout;->e0:F
-
-    .line 16
     iput v4, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
 
+    .line 16
+    iput v4, p0, Lmiuix/springback/view/SpringBackLayout;->c0:F
+
     .line 17
-    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
     .line 18
-    iget-object p4, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object p4, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
     .line 19
-    iput-boolean v1, p4, Lbj/c;->o:Z
+    iput-boolean v1, p4, Lfj/c;->o:Z
 
     .line 20
-    iput v2, p4, Lbj/c;->q:I
+    iput v2, p4, Lfj/c;->q:I
 
     .line 21
     :cond_7
@@ -3268,7 +3241,7 @@
 
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onScrollChanged(IIII)V
 
-    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->j0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->i0:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -3285,9 +3258,9 @@
 
     move-result-object p1
 
-    check-cast p1, LYh/e;
+    check-cast p1, Lci/e;
 
-    invoke-interface {p1, p2, p4}, LYh/e;->a(II)V
+    invoke-interface {p1, p2, p4}, Lci/e;->a(II)V
 
     goto :goto_0
 
@@ -3351,11 +3324,11 @@
 
     if-nez v0, :cond_2
 
-    return p2
+    goto :goto_4
 
     .line 3
     :cond_2
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz v0, :cond_5
 
@@ -3366,7 +3339,7 @@
 
     if-nez v0, :cond_3
 
-    return p2
+    goto :goto_4
 
     :cond_3
     if-eqz v1, :cond_4
@@ -3404,6 +3377,7 @@
 
     if-eqz v0, :cond_5
 
+    :goto_4
     return p2
 
     .line 7
@@ -3428,11 +3402,11 @@
 
     invoke-virtual {p0, p2}, Lmiuix/springback/view/SpringBackLayout;->stopNestedScroll(I)V
 
-    iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     iget p1, p0, Lmiuix/springback/view/SpringBackLayout;->w:I
@@ -3495,7 +3469,7 @@
 
     invoke-virtual {p0, v0}, Lmiuix/springback/view/SpringBackLayout;->C(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     cmpl-float p1, p1, v1
@@ -3504,7 +3478,7 @@
 
     invoke-virtual {p0, v0}, Lmiuix/springback/view/SpringBackLayout;->D(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_5
     iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->q:Z
@@ -3541,7 +3515,7 @@
 
     if-eqz v1, :cond_0
 
-    goto/16 :goto_2
+    goto/16 :goto_0
 
     :cond_0
     iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->a:Landroid/view/View;
@@ -3552,12 +3526,12 @@
 
     if-eqz v1, :cond_1
 
-    return v2
+    goto/16 :goto_0
 
     :cond_1
-    iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object v1, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
-    iget-boolean v3, v1, Lbj/c;->o:Z
+    iget-boolean v3, v1, Lfj/c;->o:Z
 
     const/4 v4, 0x1
 
@@ -3565,9 +3539,9 @@
 
     if-nez v0, :cond_2
 
-    iput-boolean v4, v1, Lbj/c;->o:Z
+    iput-boolean v4, v1, Lfj/c;->o:Z
 
-    iput v2, v1, Lbj/c;->q:I
+    iput v2, v1, Lfj/c;->q:I
 
     :cond_2
     const/4 v0, 0x2
@@ -3604,7 +3578,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_3
     invoke-virtual {p0, v0}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
@@ -3623,7 +3597,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_4
     invoke-virtual {p0, v0}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
@@ -3636,14 +3610,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_5
     invoke-virtual {p0, p1, v1, v0}, Lmiuix/springback/view/SpringBackLayout;->w(Landroid/view/MotionEvent;II)Z
 
     move-result p0
 
-    :goto_0
     return p0
 
     :cond_6
@@ -3679,7 +3652,7 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_7
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->p(I)Z
@@ -3698,7 +3671,7 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_8
     invoke-virtual {p0, v4}, Lmiuix/springback/view/SpringBackLayout;->o(I)Z
@@ -3711,18 +3684,17 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_9
     invoke-virtual {p0, p1, v0, v4}, Lmiuix/springback/view/SpringBackLayout;->w(Landroid/view/MotionEvent;II)Z
 
     move-result p0
 
-    :goto_1
     return p0
 
     :cond_a
-    :goto_2
+    :goto_0
     return v2
 .end method
 
@@ -3787,7 +3759,7 @@
 
     invoke-virtual {p0, v1, p1}, Lmiuix/springback/view/SpringBackLayout;->scrollTo(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     neg-float p1, p1
@@ -3796,7 +3768,6 @@
 
     invoke-virtual {p0, p1, v1}, Lmiuix/springback/view/SpringBackLayout;->scrollTo(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3857,16 +3828,21 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-super {p0, p1}, Landroid/view/ViewGroup;->requestDisallowInterceptTouchEvent(Z)V
+    return-void
 
     :cond_1
+    :goto_0
+    invoke-super {p0, p1}, Landroid/view/ViewGroup;->requestDisallowInterceptTouchEvent(Z)V
+
     return-void
 .end method
 
@@ -3933,29 +3909,35 @@
 .method public final scrollTo(II)V
     .locals 2
 
-    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean v0, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz v0, :cond_0
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->scrollTo(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->h0:I
+    iget v0, p0, Lmiuix/springback/view/SpringBackLayout;->g0:I
 
-    if-ne v0, p1, :cond_1
+    if-ne v0, p1, :cond_2
 
-    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->i0:I
+    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->h0:I
 
-    if-eq v1, p2, :cond_3
+    if-eq v1, p2, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->i0:I
+    return-void
 
-    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->h0:I
+    :cond_2
+    :goto_0
+    iget v1, p0, Lmiuix/springback/view/SpringBackLayout;->h0:I
 
-    iput p2, p0, Lmiuix/springback/view/SpringBackLayout;->i0:I
+    iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->g0:I
+
+    iput p2, p0, Lmiuix/springback/view/SpringBackLayout;->h0:I
 
     invoke-virtual {p0, p1, p2, v0, v1}, Lmiuix/springback/view/SpringBackLayout;->onScrollChanged(IIII)V
 
@@ -3963,15 +3945,13 @@
 
     move-result p1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_3
 
     invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
-    :cond_2
+    :cond_3
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
-    :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -4023,7 +4003,7 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->y:I
 
-    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lbj/a;
+    iget-object p0, p0, Lmiuix/springback/view/SpringBackLayout;->H:Lfj/a;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -4040,7 +4020,7 @@
     return-void
 
     :cond_0
-    iput-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iput-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     return-void
 .end method
@@ -4048,7 +4028,7 @@
 .method public setSpringBackEnableOnTriggerAttached(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iput-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     return-void
 .end method
@@ -4097,7 +4077,7 @@
 
     if-eq p1, v0, :cond_1
 
-    iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->g0:Z
+    iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
 
     if-eqz p1, :cond_1
 
@@ -4320,7 +4300,7 @@
 
     invoke-virtual {p0, p1, v4}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
-    goto/16 :goto_a
+    return-void
 
     :cond_4
     if-gez p1, :cond_13
@@ -4367,20 +4347,20 @@
 
     invoke-virtual {p0, p1, v4}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
-    goto/16 :goto_a
+    return-void
 
     :cond_6
     if-ne v4, v3, :cond_7
 
-    iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->e0:F
+    iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
 
     goto :goto_5
 
     :cond_7
-    iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->d0:F
+    iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->c0:F
 
     :goto_5
-    iget-object v3, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lbj/c;
+    iget-object v3, p0, Lmiuix/springback/view/SpringBackLayout;->C:Lfj/c;
 
     if-lez p1, :cond_c
 
@@ -4444,29 +4424,29 @@
 
     invoke-virtual {p0, v2}, Lmiuix/springback/view/SpringBackLayout;->m(I)V
 
-    goto/16 :goto_a
+    return-void
 
     :cond_9
-    iget-boolean v6, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    iget-boolean v6, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
     if-nez v6, :cond_a
 
-    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
     invoke-virtual {p0, p2, v4, v1}, Lmiuix/springback/view/SpringBackLayout;->B(FIZ)V
 
     :cond_a
-    invoke-virtual {v3}, Lbj/c;->a()Z
+    invoke-virtual {v3}, Lfj/c;->a()Z
 
     move-result p2
 
     if-eqz p2, :cond_b
 
-    iget-wide v1, v3, Lbj/c;->c:D
+    iget-wide v1, v3, Lfj/c;->c:D
 
     double-to-int p2, v1
 
-    iget-wide v1, v3, Lbj/c;->d:D
+    iget-wide v1, v3, Lfj/c;->d:D
 
     double-to-int v1, v1
 
@@ -4496,7 +4476,7 @@
     :goto_7
     invoke-static {p1, v4, p3}, Lmiuix/springback/view/SpringBackLayout;->l(II[I)V
 
-    goto/16 :goto_a
+    return-void
 
     :cond_c
     if-gez p1, :cond_11
@@ -4567,29 +4547,29 @@
 
     invoke-virtual {p0, p1, v4}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
-    goto :goto_a
+    return-void
 
     :cond_e
-    iget-boolean v6, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    iget-boolean v6, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
     if-nez v6, :cond_f
 
-    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    iput-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
     invoke-virtual {p0, p2, v4, v1}, Lmiuix/springback/view/SpringBackLayout;->B(FIZ)V
 
     :cond_f
-    invoke-virtual {v3}, Lbj/c;->a()Z
+    invoke-virtual {v3}, Lfj/c;->a()Z
 
     move-result p2
 
     if-eqz p2, :cond_10
 
-    iget-wide v1, v3, Lbj/c;->c:D
+    iget-wide v1, v3, Lfj/c;->c:D
 
     double-to-int p2, v1
 
-    iget-wide v1, v3, Lbj/c;->d:D
+    iget-wide v1, v3, Lfj/c;->d:D
 
     double-to-int v1, v1
 
@@ -4619,7 +4599,7 @@
     :goto_9
     invoke-static {p1, v4, p3}, Lmiuix/springback/view/SpringBackLayout;->l(II[I)V
 
-    goto :goto_a
+    return-void
 
     :cond_11
     if-eqz p1, :cond_13
@@ -4637,7 +4617,7 @@
     if-nez p2, :cond_13
 
     :cond_12
-    iget-boolean p2, p0, Lmiuix/springback/view/SpringBackLayout;->f0:Z
+    iget-boolean p2, p0, Lmiuix/springback/view/SpringBackLayout;->e0:Z
 
     if-eqz p2, :cond_13
 
@@ -4650,7 +4630,6 @@
     invoke-static {p1, v4, p3}, Lmiuix/springback/view/SpringBackLayout;->l(II[I)V
 
     :cond_13
-    :goto_a
     return-void
 .end method
 
@@ -4661,11 +4640,11 @@
 
     const/4 v1, 0x0
 
-    if-eqz p2, :cond_d
+    if-eqz p2, :cond_e
 
     const-string v2, "SpringBackLayout"
 
-    if-eq p2, v0, :cond_a
+    if-eq p2, v0, :cond_b
 
     const/4 v3, 0x2
 
@@ -4673,7 +4652,7 @@
 
     const/4 v4, 0x3
 
-    if-eq p2, v4, :cond_a
+    if-eq p2, v4, :cond_b
 
     const/4 v4, 0x5
 
@@ -4688,7 +4667,7 @@
     :cond_0
     invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->z(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_3
+    return v0
 
     :cond_1
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
@@ -4778,7 +4757,7 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    goto/16 :goto_3
+    return v0
 
     :cond_6
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
@@ -4798,7 +4777,7 @@
     :cond_7
     iget-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz v2, :cond_e
+    if-eqz v2, :cond_a
 
     if-ne p3, v3, :cond_8
 
@@ -4865,7 +4844,7 @@
 
     invoke-virtual {p0, p1, p3}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
-    goto :goto_3
+    return v0
 
     :cond_9
     invoke-virtual {p0, v2, p3}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
@@ -4873,13 +4852,17 @@
     return v1
 
     :cond_a
+    :goto_3
+    return v0
+
+    :cond_b
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     invoke-virtual {p1, p2}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
     move-result p1
 
-    if-gez p1, :cond_b
+    if-gez p1, :cond_c
 
     const-string p0, "Got ACTION_UP event but don\'t have an active pointer id."
 
@@ -4887,23 +4870,23 @@
 
     return v1
 
-    :cond_b
+    :cond_c
     iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz p1, :cond_c
+    if-eqz p1, :cond_d
 
     iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->C(I)V
 
-    :cond_c
+    :cond_d
     const/4 p1, -0x1
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     return v1
 
-    :cond_d
+    :cond_e
     invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result p1
@@ -4912,8 +4895,6 @@
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->k(I)V
 
-    :cond_e
-    :goto_3
     return v0
 .end method
 
@@ -4924,11 +4905,11 @@
 
     const/4 v1, 0x0
 
-    if-eqz p2, :cond_d
+    if-eqz p2, :cond_e
 
     const-string v2, "SpringBackLayout"
 
-    if-eq p2, v0, :cond_a
+    if-eq p2, v0, :cond_b
 
     const/4 v3, 0x2
 
@@ -4936,7 +4917,7 @@
 
     const/4 v4, 0x3
 
-    if-eq p2, v4, :cond_a
+    if-eq p2, v4, :cond_b
 
     const/4 v4, 0x5
 
@@ -4951,7 +4932,7 @@
     :cond_0
     invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->z(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_3
+    return v0
 
     :cond_1
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
@@ -5041,7 +5022,7 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    goto/16 :goto_3
+    return v0
 
     :cond_6
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
@@ -5061,7 +5042,7 @@
     :cond_7
     iget-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz v2, :cond_e
+    if-eqz v2, :cond_a
 
     if-ne p3, v3, :cond_8
 
@@ -5124,7 +5105,7 @@
 
     invoke-virtual {p0, p1, p3}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
-    goto :goto_3
+    return v0
 
     :cond_9
     invoke-virtual {p0, p2, p3}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
@@ -5132,13 +5113,17 @@
     return v1
 
     :cond_a
+    :goto_3
+    return v0
+
+    :cond_b
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     invoke-virtual {p1, p2}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
     move-result p1
 
-    if-gez p1, :cond_b
+    if-gez p1, :cond_c
 
     const-string p0, "Got ACTION_UP event but don\'t have an active pointer id."
 
@@ -5146,23 +5131,23 @@
 
     return v1
 
-    :cond_b
+    :cond_c
     iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz p1, :cond_c
+    if-eqz p1, :cond_d
 
     iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->C(I)V
 
-    :cond_c
+    :cond_d
     const/4 p1, -0x1
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     return v1
 
-    :cond_d
+    :cond_e
     invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result p1
@@ -5171,8 +5156,6 @@
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->k(I)V
 
-    :cond_e
-    :goto_3
     return v0
 .end method
 
@@ -5183,11 +5166,11 @@
 
     const/4 v1, 0x0
 
-    if-eqz p2, :cond_d
+    if-eqz p2, :cond_e
 
     const-string v2, "SpringBackLayout"
 
-    if-eq p2, v0, :cond_a
+    if-eq p2, v0, :cond_b
 
     const/4 v3, 0x2
 
@@ -5210,7 +5193,7 @@
     :cond_0
     invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->z(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_3
+    return v0
 
     :cond_1
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
@@ -5300,7 +5283,7 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    goto :goto_3
+    return v0
 
     :cond_6
     return v1
@@ -5323,7 +5306,7 @@
     :cond_8
     iget-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz v1, :cond_e
+    if-eqz v1, :cond_a
 
     if-ne p3, v3, :cond_9
 
@@ -5380,16 +5363,18 @@
 
     invoke-virtual {p0, p1, p3}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
-    goto :goto_3
-
     :cond_a
+    :goto_3
+    return v0
+
+    :cond_b
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     invoke-virtual {p1, p2}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
     move-result p1
 
-    if-gez p1, :cond_b
+    if-gez p1, :cond_c
 
     const-string p0, "Got ACTION_UP event but don\'t have an active pointer id."
 
@@ -5397,23 +5382,23 @@
 
     return v1
 
-    :cond_b
+    :cond_c
     iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz p1, :cond_c
+    if-eqz p1, :cond_d
 
     iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->C(I)V
 
-    :cond_c
+    :cond_d
     const/4 p1, -0x1
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     return v1
 
-    :cond_d
+    :cond_e
     invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result p1
@@ -5422,8 +5407,6 @@
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->k(I)V
 
-    :cond_e
-    :goto_3
     return v0
 .end method
 
@@ -5434,11 +5417,11 @@
 
     const/4 v1, 0x0
 
-    if-eqz p2, :cond_d
+    if-eqz p2, :cond_e
 
     const-string v2, "SpringBackLayout"
 
-    if-eq p2, v0, :cond_a
+    if-eq p2, v0, :cond_b
 
     const/4 v3, 0x2
 
@@ -5446,7 +5429,7 @@
 
     const/4 v4, 0x3
 
-    if-eq p2, v4, :cond_a
+    if-eq p2, v4, :cond_b
 
     const/4 v4, 0x5
 
@@ -5461,7 +5444,7 @@
     :cond_0
     invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->z(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_3
+    return v0
 
     :cond_1
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
@@ -5551,7 +5534,7 @@
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
-    goto :goto_3
+    return v0
 
     :cond_6
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
@@ -5571,7 +5554,7 @@
     :cond_7
     iget-boolean v2, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz v2, :cond_e
+    if-eqz v2, :cond_a
 
     if-ne p3, v3, :cond_8
 
@@ -5636,7 +5619,7 @@
 
     invoke-virtual {p0, p1, p3}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
 
-    goto :goto_3
+    return v0
 
     :cond_9
     invoke-virtual {p0, p2, p3}, Lmiuix/springback/view/SpringBackLayout;->q(FI)V
@@ -5644,13 +5627,17 @@
     return v1
 
     :cond_a
+    :goto_3
+    return v0
+
+    :cond_b
     iget p2, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     invoke-virtual {p1, p2}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
     move-result p1
 
-    if-gez p1, :cond_b
+    if-gez p1, :cond_c
 
     const-string p0, "Got ACTION_UP event but don\'t have an active pointer id."
 
@@ -5658,23 +5645,23 @@
 
     return v1
 
-    :cond_b
+    :cond_c
     iget-boolean p1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
-    if-eqz p1, :cond_c
+    if-eqz p1, :cond_d
 
     iput-boolean v1, p0, Lmiuix/springback/view/SpringBackLayout;->h:Z
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->C(I)V
 
-    :cond_c
+    :cond_d
     const/4 p1, -0x1
 
     iput p1, p0, Lmiuix/springback/view/SpringBackLayout;->i:I
 
     return v1
 
-    :cond_d
+    :cond_e
     invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result p1
@@ -5683,8 +5670,6 @@
 
     invoke-virtual {p0, p3}, Lmiuix/springback/view/SpringBackLayout;->k(I)V
 
-    :cond_e
-    :goto_3
     return v0
 .end method
 

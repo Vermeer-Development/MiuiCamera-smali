@@ -1,123 +1,115 @@
-.class public final LKc/a;
-.super Ljava/lang/Object;
+.class public final enum LKc/a;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
-# instance fields
-.field public a:Ljava/lang/String;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LKc/a;",
+        ">;"
+    }
+.end annotation
 
-.field public b:Ljava/lang/String;
 
-.field public c:Ljava/lang/String;
+# static fields
+.field public static final enum a:LKc/a;
 
-.field public d:Ljava/lang/String;
+.field public static final enum b:LKc/a;
 
-.field public e:Ljava/lang/String;
+.field public static final enum c:LKc/a;
 
-.field public f:Ljava/lang/String;
+.field public static final enum d:LKc/a;
 
-.field public g:Ljava/lang/String;
-
-.field public h:Ljava/lang/String;
-
-.field public final i:LKc/d;
-
-.field public j:Z
-
-.field public k:I
-
-.field public l:D
-
-.field public final m:Ljava/util/ArrayList;
-
-.field public final n:Ljava/util/ArrayList;
-
-.field public final o:Ljava/util/ArrayList;
-
-.field public final p:Ljava/util/ArrayList;
-
-.field public q:Ljava/lang/String;
+.field public static final synthetic e:[LKc/a;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 6
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LKc/a;
 
-    new-instance v0, LKc/d;
+    const-string v1, "REF_DIRECT"
 
-    invoke-direct {v0}, LKc/d;-><init>()V
+    const/4 v2, 0x0
 
-    iput-object v0, p0, LKc/a;->i:LKc/d;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    const-wide/high16 v0, 0x4059000000000000L    # 100.0
+    sput-object v0, LKc/a;->a:LKc/a;
 
-    iput-wide v0, p0, LKc/a;->l:D
+    new-instance v1, LKc/a;
 
-    new-instance v0, Ljava/util/ArrayList;
+    const-string v2, "REF_WIDTH"
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    const/4 v3, 0x1
 
-    iput-object v0, p0, LKc/a;->m:Ljava/util/ArrayList;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Ljava/util/ArrayList;
+    sput-object v1, LKc/a;->b:LKc/a;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, LKc/a;
 
-    iput-object v0, p0, LKc/a;->n:Ljava/util/ArrayList;
+    const-string v3, "REF_HEIGHT"
 
-    new-instance v0, Ljava/util/ArrayList;
+    const/4 v4, 0x2
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-object v0, p0, LKc/a;->o:Ljava/util/ArrayList;
+    sput-object v2, LKc/a;->c:LKc/a;
 
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v3, LKc/a;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    const-string v4, "REF_GRAVITY"
 
-    iput-object v0, p0, LKc/a;->p:Ljava/util/ArrayList;
+    const/4 v5, 0x3
+
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v3, LKc/a;->d:LKc/a;
+
+    filled-new-array {v0, v1, v2, v3}, [LKc/a;
+
+    move-result-object v0
+
+    sput-object v0, LKc/a;->e:[LKc/a;
 
     return-void
 .end method
 
-
-# virtual methods
-.method public final a()Ljava/lang/String;
+.method public constructor <init>()V
     .locals 0
-
-    iget-object p0, p0, LKc/a;->a:Ljava/lang/String;
-
-    if-eqz p0, :cond_0
-
-    return-object p0
-
-    :cond_0
-    const-string p0, "wmDescription"
-
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
     throw p0
 .end method
 
-.method public final b()Ljava/lang/String;
-    .locals 0
+.method public static valueOf(Ljava/lang/String;)LKc/a;
+    .locals 1
 
-    iget-object p0, p0, LKc/a;->d:Ljava/lang/String;
+    const-class v0, LKc/a;
 
-    if-eqz p0, :cond_0
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, LKc/a;
 
     return-object p0
+.end method
 
-    :cond_0
-    const-string p0, "wmId"
+.method public static values()[LKc/a;
+    .locals 1
 
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    sget-object v0, LKc/a;->e:[LKc/a;
 
-    const/4 p0, 0x0
+    invoke-virtual {v0}, [Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    throw p0
+    move-result-object v0
+
+    check-cast v0, [LKc/a;
+
+    return-object v0
 .end method

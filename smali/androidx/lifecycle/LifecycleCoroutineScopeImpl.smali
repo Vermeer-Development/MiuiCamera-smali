@@ -17,11 +17,11 @@
         "Landroidx/lifecycle/LifecycleEventObserver;",
         "Landroidx/lifecycle/Lifecycle;",
         "lifecycle",
-        "Lof/h;",
+        "Lrf/g;",
         "coroutineContext",
         "<init>",
-        "(Landroidx/lifecycle/Lifecycle;Lof/h;)V",
-        "Lkf/A;",
+        "(Landroidx/lifecycle/Lifecycle;Lrf/g;)V",
+        "Lnf/x;",
         "register",
         "()V",
         "Landroidx/lifecycle/LifecycleOwner;",
@@ -33,9 +33,9 @@
         "Landroidx/lifecycle/Lifecycle;",
         "getLifecycle$lifecycle_common",
         "()Landroidx/lifecycle/Lifecycle;",
-        "Lof/h;",
+        "Lrf/g;",
         "getCoroutineContext",
-        "()Lof/h;",
+        "()Lrf/g;",
         "lifecycle-common"
     }
     k = 0x1
@@ -49,13 +49,13 @@
 
 
 # instance fields
-.field private final coroutineContext:Lof/h;
+.field private final coroutineContext:Lrf/g;
 
 .field private final lifecycle:Landroidx/lifecycle/Lifecycle;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/Lifecycle;Lof/h;)V
+.method public constructor <init>(Landroidx/lifecycle/Lifecycle;Lrf/g;)V
     .locals 1
 
     const-string v0, "lifecycle"
@@ -70,7 +70,7 @@
 
     iput-object p1, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->lifecycle:Landroidx/lifecycle/Lifecycle;
 
-    iput-object p2, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->coroutineContext:Lof/h;
+    iput-object p2, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->coroutineContext:Lrf/g;
 
     invoke-virtual {p0}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->getLifecycle$lifecycle_common()Landroidx/lifecycle/Lifecycle;
 
@@ -84,11 +84,11 @@
 
     if-ne p1, p2, :cond_0
 
-    invoke-virtual {p0}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->getCoroutineContext()Lof/h;
+    invoke-virtual {p0}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->getCoroutineContext()Lrf/g;
 
     move-result-object p0
 
-    invoke-static {p0}, LSg/l;->b(Lof/h;)V
+    invoke-static {p0}, Lca/A;->e(Lrf/g;)V
 
     :cond_0
     return-void
@@ -96,10 +96,10 @@
 
 
 # virtual methods
-.method public getCoroutineContext()Lof/h;
+.method public getCoroutineContext()Lrf/g;
     .locals 0
 
-    iget-object p0, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->coroutineContext:Lof/h;
+    iget-object p0, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->coroutineContext:Lrf/g;
 
     return-object p0
 .end method
@@ -145,11 +145,11 @@
 
     invoke-virtual {p1, p0}, Landroidx/lifecycle/Lifecycle;->removeObserver(Landroidx/lifecycle/LifecycleObserver;)V
 
-    invoke-virtual {p0}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->getCoroutineContext()Lof/h;
+    invoke-virtual {p0}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl;->getCoroutineContext()Lrf/g;
 
     move-result-object p0
 
-    invoke-static {p0}, LSg/l;->b(Lof/h;)V
+    invoke-static {p0}, Lca/A;->e(Lrf/g;)V
 
     :cond_0
     return-void
@@ -158,11 +158,11 @@
 .method public final register()V
     .locals 4
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
@@ -170,11 +170,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScopeImpl;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScopeImpl;Lrf/e;)V
 
     const/4 v3, 0x2
 
-    invoke-static {p0, v0, v2, v1, v3}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p0, v0, v2, v1, v3}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method

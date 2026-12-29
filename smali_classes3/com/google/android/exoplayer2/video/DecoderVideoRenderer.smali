@@ -507,12 +507,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -527,12 +526,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -547,12 +545,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -568,7 +565,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->sourceDrmSession:Lcom/google/android/exoplayer2/drm/DrmSession;
@@ -593,16 +590,17 @@
 
     if-eqz v1, :cond_1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_1
+    :goto_0
     return-void
 
     :cond_2
     const/4 v0, 0x0
 
     :cond_3
-    :goto_0
+    :goto_1
     const/16 v1, 0xfa1
 
     :try_start_0
@@ -654,14 +652,14 @@
     :catch_0
     move-exception v0
 
-    goto :goto_1
+    goto :goto_2
 
     :catch_1
     move-exception v0
 
-    goto :goto_2
+    goto :goto_3
 
-    :goto_1
+    :goto_2
     iget-object v2, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->inputFormat:Lcom/google/android/exoplayer2/Format;
 
     invoke-virtual {p0, v0, v2, v1}, Lcom/google/android/exoplayer2/BaseRenderer;->createRendererException(Ljava/lang/Throwable;Lcom/google/android/exoplayer2/Format;I)Lcom/google/android/exoplayer2/ExoPlaybackException;
@@ -670,7 +668,7 @@
 
     throw p0
 
-    :goto_2
+    :goto_3
     const-string v2, "DecoderVideoRenderer"
 
     const-string v3, "Video codec error"
@@ -749,17 +747,23 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->reportedVideoSize:Lcom/google/android/exoplayer2/video/VideoSize;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget v1, v0, Lcom/google/android/exoplayer2/video/VideoSize;->width:I
 
-    if-ne v1, p1, :cond_0
+    if-ne v1, p1, :cond_1
 
     iget v0, v0, Lcom/google/android/exoplayer2/video/VideoSize;->height:I
 
-    if-eq v0, p2, :cond_1
+    if-eq v0, p2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     new-instance v0, Lcom/google/android/exoplayer2/video/VideoSize;
 
     invoke-direct {v0, p1, p2}, Lcom/google/android/exoplayer2/video/VideoSize;-><init>(II)V
@@ -770,7 +774,6 @@
 
     invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->videoSizeChanged(Lcom/google/android/exoplayer2/video/VideoSize;)V
 
-    :cond_1
     return-void
 .end method
 
@@ -1112,13 +1115,11 @@
 .method public canReuseDecoder(Ljava/lang/String;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/Format;)Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
     .locals 6
 
-    new-instance p0, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
+    new-instance v0, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
 
     const/4 v4, 0x0
 
     const/4 v5, 0x1
-
-    move-object v0, p0
 
     move-object v1, p1
 
@@ -1128,7 +1129,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/Format;II)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public abstract createDecoder(Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/CryptoConfig;)Lcom/google/android/exoplayer2/decoder/Decoder;
@@ -1196,7 +1197,7 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->maybeInitDecoder()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v1, 0x0
@@ -1218,7 +1219,6 @@
 
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->decoderReceivedBuffers:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -1240,7 +1240,7 @@
 
     invoke-virtual {p0, p2}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->setOutput(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x7
@@ -1251,12 +1251,11 @@
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->frameMetadataListener:Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-super {p0, p1, p2}, Lcom/google/android/exoplayer2/BaseRenderer;->handleMessage(ILjava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1494,7 +1493,7 @@
 
     if-eq v1, v2, :cond_1
 
-    new-instance v1, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
+    new-instance v2, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/decoder/Decoder;->getName()Ljava/lang/String;
 
@@ -1503,8 +1502,6 @@
     const/4 v6, 0x0
 
     const/16 v7, 0x80
-
-    move-object v2, v1
 
     invoke-direct/range {v2 .. v7}, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/Format;II)V
 
@@ -1517,10 +1514,10 @@
 
     invoke-virtual {p0, p1, v4, v5}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->canReuseDecoder(Ljava/lang/String;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/Format;)Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
 
-    move-result-object v1
+    move-result-object v2
 
     :goto_0
-    iget p1, v1, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;->result:I
+    iget p1, v2, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;->result:I
 
     if-nez p1, :cond_3
 
@@ -1543,7 +1540,7 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->inputFormat:Lcom/google/android/exoplayer2/Format;
 
-    invoke-virtual {p1, p0, v1}, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->inputFormatChanged(Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;)V
+    invoke-virtual {p1, p0, v2}, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->inputFormatChanged(Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;)V
 
     return-void
 .end method
@@ -1730,12 +1727,12 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->inputFormat:Lcom/google/android/exoplayer2/Format;
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_2
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/BaseRenderer;->getFormatHolder()Lcom/google/android/exoplayer2/FormatHolder;
 
@@ -1764,7 +1761,7 @@
     :cond_1
     const/4 p1, -0x4
 
-    if-ne v1, p1, :cond_2
+    if-ne v1, p1, :cond_5
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->flagsOnlyBuffer:Lcom/google/android/exoplayer2/decoder/DecoderInputBuffer;
 
@@ -1780,16 +1777,15 @@
 
     iput-boolean p1, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->outputStreamEnded:Z
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_2
     :goto_0
     invoke-direct {p0}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->maybeInitDecoder()V
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->decoder:Lcom/google/android/exoplayer2/decoder/Decoder;
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
 
     :try_start_0
     const-string v0, "drainAndFeed"
@@ -1801,21 +1797,21 @@
 
     move-result v0
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_3
 
     goto :goto_1
 
-    :cond_4
+    :cond_3
     :goto_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->feedInputBuffer()Z
 
     move-result p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
     goto :goto_2
 
-    :cond_5
+    :cond_4
     invoke-static {}, Lcom/google/android/exoplayer2/util/TraceUtil;->endSection()V
     :try_end_0
     .catch Lcom/google/android/exoplayer2/decoder/DecoderException; {:try_start_0 .. :try_end_0} :catch_0
@@ -1824,7 +1820,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/decoder/DecoderCounters;->ensureUpdated()V
 
-    goto :goto_3
+    return-void
 
     :catch_0
     move-exception p1
@@ -1849,7 +1845,7 @@
 
     throw p0
 
-    :cond_6
+    :cond_5
     :goto_3
     return-void
 .end method
@@ -1933,7 +1929,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->dropOutputBuffer(Lcom/google/android/exoplayer2/decoder/VideoDecoderOutputBuffer;)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
     iget v0, p1, Lcom/google/android/exoplayer2/decoder/VideoDecoderOutputBuffer;->width:I
@@ -1968,7 +1964,6 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->maybeNotifyRenderedFirstFrame()V
 
-    :goto_3
     return-void
 .end method
 
@@ -2060,12 +2055,12 @@
     :cond_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->onOutputChanged()V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-direct {p0}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->onOutputRemoved()V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     if-eqz p1, :cond_5
@@ -2073,7 +2068,6 @@
     invoke-direct {p0}, Lcom/google/android/exoplayer2/video/DecoderVideoRenderer;->onOutputReset()V
 
     :cond_5
-    :goto_1
     return-void
 .end method
 
@@ -2114,12 +2108,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

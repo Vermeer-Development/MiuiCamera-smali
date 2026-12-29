@@ -188,12 +188,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNullIf;
-        expression = {
-            "#1"
-        }
-        result = true
-    .end annotation
 
     if-eqz p1, :cond_0
 
@@ -213,12 +207,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -233,7 +226,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Landroidx/core/view/d;->b(Ljava/lang/Object;)Landroid/media/metrics/MediaMetricsManager;
+    invoke-static {v0}, Landroidx/appfunctions/c;->e(Ljava/lang/Object;)Landroid/media/metrics/MediaMetricsManager;
 
     move-result-object v0
 
@@ -241,21 +234,18 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v1, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;
 
-    invoke-static {v0}, Landroidx/core/view/e;->a(Landroid/media/metrics/MediaMetricsManager;)Landroid/media/metrics/PlaybackSession;
+    invoke-static {v0}, Landroidx/appfunctions/d;->e(Landroid/media/metrics/MediaMetricsManager;)Landroid/media/metrics/PlaybackSession;
 
     move-result-object v0
 
     invoke-direct {v1, p0, v0}, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;-><init>(Landroid/content/Context;Landroid/media/metrics/PlaybackSession;)V
 
-    move-object p0, v1
-
-    :goto_0
-    return-object p0
+    return-object v1
 .end method
 
 .method private finishCurrentSession()V
@@ -273,19 +263,19 @@
 
     iget v2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->audioUnderruns:I
 
-    invoke-static {v0, v2}, Lcom/google/android/exoplayer2/analytics/L;->b(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
+    invoke-static {v0, v2}, LFh/c;->k(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->metricsBuilder:Landroid/media/metrics/PlaybackMetrics$Builder;
 
     iget v2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->droppedFrames:I
 
-    invoke-static {v0, v2}, Lcom/google/android/exoplayer2/analytics/M;->c(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
+    invoke-static {v0, v2}, Landroidx/appsearch/platformstorage/i;->l(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->metricsBuilder:Landroid/media/metrics/PlaybackMetrics$Builder;
 
     iget v2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->playedFrames:I
 
-    invoke-static {v0, v2}, Lcom/google/android/exoplayer2/analytics/N;->c(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
+    invoke-static {v0, v2}, Landroidx/appfunctions/k;->m(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->bandwidthTimeMs:Ljava/util/HashMap;
 
@@ -313,7 +303,7 @@
     move-result-wide v5
 
     :goto_0
-    invoke-static {v2, v5, v6}, Lcom/google/android/exoplayer2/analytics/O;->d(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
+    invoke-static {v2, v5, v6}, Landroidx/appfunctions/l;->m(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->bandwidthBytes:Ljava/util/HashMap;
 
@@ -339,7 +329,7 @@
     move-result-wide v5
 
     :goto_1
-    invoke-static {v2, v5, v6}, Landroidx/core/view/h;->c(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
+    invoke-static {v2, v5, v6}, Landroidx/appfunctions/g;->j(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->metricsBuilder:Landroid/media/metrics/PlaybackMetrics$Builder;
 
@@ -361,17 +351,17 @@
     move v0, v1
 
     :goto_2
-    invoke-static {v2, v0}, Landroidx/core/view/i;->d(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
+    invoke-static {v2, v0}, Landroidx/appfunctions/h;->k(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->playbackSession:Landroid/media/metrics/PlaybackSession;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->metricsBuilder:Landroid/media/metrics/PlaybackMetrics$Builder;
 
-    invoke-static {v2}, Landroidx/core/view/j;->d(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics;
+    invoke-static {v2}, Landroidx/appsearch/platformstorage/x;->d(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics;
 
     move-result-object v2
 
-    invoke-static {v0, v2}, Landroidx/core/app/b;->c(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackMetrics;)V
+    invoke-static {v0, v2}, LFh/a;->j(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackMetrics;)V
 
     :cond_3
     const/4 v0, 0x0
@@ -1423,11 +1413,11 @@
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->playbackSession:Landroid/media/metrics/PlaybackSession;
 
-    invoke-static {}, Landroidx/core/view/j;->c()Landroid/media/metrics/NetworkEvent$Builder;
+    invoke-static {}, Landroidx/appsearch/platformstorage/x;->c()Landroid/media/metrics/NetworkEvent$Builder;
 
     move-result-object v2
 
-    invoke-static {v2, v0}, Lcom/google/android/exoplayer2/analytics/N;->a(Landroid/media/metrics/NetworkEvent$Builder;I)Landroid/media/metrics/NetworkEvent$Builder;
+    invoke-static {v2, v0}, Landroidx/appfunctions/k;->f(Landroid/media/metrics/NetworkEvent$Builder;I)Landroid/media/metrics/NetworkEvent$Builder;
 
     move-result-object v0
 
@@ -1435,15 +1425,15 @@
 
     sub-long/2addr p1, v2
 
-    invoke-static {v0, p1, p2}, Lcom/google/android/exoplayer2/analytics/O;->a(Landroid/media/metrics/NetworkEvent$Builder;J)Landroid/media/metrics/NetworkEvent$Builder;
+    invoke-static {v0, p1, p2}, Landroidx/appfunctions/l;->f(Landroid/media/metrics/NetworkEvent$Builder;J)Landroid/media/metrics/NetworkEvent$Builder;
 
     move-result-object p0
 
-    invoke-static {p0}, Landroidx/core/view/a;->a(Landroid/media/metrics/NetworkEvent$Builder;)Landroid/media/metrics/NetworkEvent;
+    invoke-static {p0}, Landroidx/appfunctions/m;->g(Landroid/media/metrics/NetworkEvent$Builder;)Landroid/media/metrics/NetworkEvent;
 
     move-result-object p0
 
-    invoke-static {v1, p0}, LBh/a;->d(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/NetworkEvent;)V
+    invoke-static {v1, p0}, Landroidx/appfunctions/n;->j(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/NetworkEvent;)V
 
     :cond_0
     return-void
@@ -1483,7 +1473,7 @@
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->playbackSession:Landroid/media/metrics/PlaybackSession;
 
-    invoke-static {}, Landroidx/core/view/h;->a()Landroid/media/metrics/PlaybackErrorEvent$Builder;
+    invoke-static {}, Landroidx/appfunctions/g;->b()Landroid/media/metrics/PlaybackErrorEvent$Builder;
 
     move-result-object v3
 
@@ -1491,31 +1481,31 @@
 
     sub-long/2addr p1, v5
 
-    invoke-static {v3, p1, p2}, Lcom/google/android/exoplayer2/analytics/K;->a(Landroid/media/metrics/PlaybackErrorEvent$Builder;J)Landroid/media/metrics/PlaybackErrorEvent$Builder;
+    invoke-static {v3, p1, p2}, LFh/b;->d(Landroid/media/metrics/PlaybackErrorEvent$Builder;J)Landroid/media/metrics/PlaybackErrorEvent$Builder;
 
     move-result-object p1
 
     iget p2, v1, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener$ErrorInfo;->errorCode:I
 
-    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/analytics/L;->a(Landroid/media/metrics/PlaybackErrorEvent$Builder;I)Landroid/media/metrics/PlaybackErrorEvent$Builder;
+    invoke-static {p1, p2}, LFh/c;->d(Landroid/media/metrics/PlaybackErrorEvent$Builder;I)Landroid/media/metrics/PlaybackErrorEvent$Builder;
 
     move-result-object p1
 
     iget p2, v1, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener$ErrorInfo;->subErrorCode:I
 
-    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/analytics/M;->a(Landroid/media/metrics/PlaybackErrorEvent$Builder;I)Landroid/media/metrics/PlaybackErrorEvent$Builder;
+    invoke-static {p1, p2}, Landroidx/appsearch/platformstorage/i;->g(Landroid/media/metrics/PlaybackErrorEvent$Builder;I)Landroid/media/metrics/PlaybackErrorEvent$Builder;
 
     move-result-object p1
 
-    invoke-static {p1, v0}, Lcom/google/android/exoplayer2/analytics/N;->b(Landroid/media/metrics/PlaybackErrorEvent$Builder;Ljava/lang/Exception;)Landroid/media/metrics/PlaybackErrorEvent$Builder;
+    invoke-static {p1, v0}, Landroidx/appfunctions/k;->g(Landroid/media/metrics/PlaybackErrorEvent$Builder;Ljava/lang/Exception;)Landroid/media/metrics/PlaybackErrorEvent$Builder;
 
     move-result-object p1
 
-    invoke-static {p1}, Lcom/google/android/exoplayer2/analytics/O;->b(Landroid/media/metrics/PlaybackErrorEvent$Builder;)Landroid/media/metrics/PlaybackErrorEvent;
+    invoke-static {p1}, Landroidx/appfunctions/l;->g(Landroid/media/metrics/PlaybackErrorEvent$Builder;)Landroid/media/metrics/PlaybackErrorEvent;
 
     move-result-object p1
 
-    invoke-static {v2, p1}, Landroidx/core/view/a;->c(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackErrorEvent;)V
+    invoke-static {v2, p1}, Landroidx/appfunctions/m;->i(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackErrorEvent;)V
 
     iput-boolean v4, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->reportedEventsForCurrentSession:Z
 
@@ -1581,13 +1571,13 @@
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->playbackSession:Landroid/media/metrics/PlaybackSession;
 
-    invoke-static {}, Landroidx/core/view/f;->b()Landroid/media/metrics/PlaybackStateEvent$Builder;
+    invoke-static {}, Landroidx/appfunctions/e;->g()Landroid/media/metrics/PlaybackStateEvent$Builder;
 
     move-result-object p2
 
     iget v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->currentPlaybackState:I
 
-    invoke-static {p2, v0}, Landroidx/core/view/g;->c(Landroid/media/metrics/PlaybackStateEvent$Builder;I)Landroid/media/metrics/PlaybackStateEvent$Builder;
+    invoke-static {p2, v0}, Landroidx/appfunctions/f;->h(Landroid/media/metrics/PlaybackStateEvent$Builder;I)Landroid/media/metrics/PlaybackStateEvent$Builder;
 
     move-result-object p2
 
@@ -1595,15 +1585,15 @@
 
     sub-long/2addr p3, v0
 
-    invoke-static {p2, p3, p4}, Lcom/google/android/exoplayer2/analytics/P;->a(Landroid/media/metrics/PlaybackStateEvent$Builder;J)Landroid/media/metrics/PlaybackStateEvent$Builder;
+    invoke-static {p2, p3, p4}, Landroidx/appsearch/platformstorage/t;->e(Landroid/media/metrics/PlaybackStateEvent$Builder;J)Landroid/media/metrics/PlaybackStateEvent$Builder;
 
     move-result-object p0
 
-    invoke-static {p0}, Landroidx/core/view/g;->d(Landroid/media/metrics/PlaybackStateEvent$Builder;)Landroid/media/metrics/PlaybackStateEvent;
+    invoke-static {p0}, Landroidx/appfunctions/f;->i(Landroid/media/metrics/PlaybackStateEvent$Builder;)Landroid/media/metrics/PlaybackStateEvent;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Lcom/google/android/exoplayer2/analytics/P;->c(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackStateEvent;)V
+    invoke-static {p1, p0}, Landroidx/appsearch/platformstorage/t;->i(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackStateEvent;)V
 
     :cond_3
     return-void
@@ -1834,7 +1824,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Landroidx/core/view/g;->b(Ljava/lang/Object;)Landroid/media/metrics/PlaybackMetrics$Builder;
+    invoke-static {v0}, Landroidx/appfunctions/f;->g(Ljava/lang/Object;)Landroid/media/metrics/PlaybackMetrics$Builder;
 
     move-result-object v0
 
@@ -1842,7 +1832,7 @@
 
     move-result p1
 
-    invoke-static {v0, p1}, Lcom/google/android/exoplayer2/analytics/K;->b(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
+    invoke-static {v0, p1}, LFh/b;->i(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
 
     :cond_1
     const/16 p1, 0x3f3
@@ -1913,17 +1903,12 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "metricsBuilder"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->metricsBuilder:Landroid/media/metrics/PlaybackMetrics$Builder;
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p2, p2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
@@ -1936,6 +1921,7 @@
 
     if-ne p2, v1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -1959,7 +1945,7 @@
 
     move-result p1
 
-    invoke-static {v0, p1}, Landroidx/core/view/b;->a(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
+    invoke-static {v0, p1}, Landroidx/appsearch/platformstorage/w;->g(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
@@ -1991,7 +1977,7 @@
 
     move-result-wide p1
 
-    invoke-static {v0, p1, p2}, Landroidx/core/location/t;->b(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
+    invoke-static {v0, p1, p2}, Landroidx/appsearch/platformstorage/o;->h(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
 
     :cond_2
     iget-object p1, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->window:Lcom/google/android/exoplayer2/Timeline$Window;
@@ -2006,13 +1992,13 @@
 
     const/4 p1, 0x2
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_3
     move p1, p2
 
-    :goto_0
-    invoke-static {v0, p1}, Landroidx/core/os/a;->c(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
+    :goto_1
+    invoke-static {v0, p1}, Landroidx/appfunctions/a;->i(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
 
     iput-boolean p2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->reportedEventsForCurrentSession:Z
 
@@ -2070,7 +2056,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Landroidx/core/view/i;->b(I)Landroid/media/metrics/TrackChangeEvent$Builder;
+    invoke-static {p1}, Landroidx/appfunctions/h;->d(I)Landroid/media/metrics/TrackChangeEvent$Builder;
 
     move-result-object p1
 
@@ -2078,39 +2064,39 @@
 
     sub-long/2addr p2, v0
 
-    invoke-static {p1, p2, p3}, LBh/a;->a(Landroid/media/metrics/TrackChangeEvent$Builder;J)Landroid/media/metrics/TrackChangeEvent$Builder;
+    invoke-static {p1, p2, p3}, Landroidx/appfunctions/n;->e(Landroid/media/metrics/TrackChangeEvent$Builder;J)Landroid/media/metrics/TrackChangeEvent$Builder;
 
     move-result-object p1
 
     if-eqz p4, :cond_9
 
-    invoke-static {p1}, Landroidx/core/view/e;->d(Landroid/media/metrics/TrackChangeEvent$Builder;)V
+    invoke-static {p1}, Landroidx/appfunctions/d;->k(Landroid/media/metrics/TrackChangeEvent$Builder;)V
 
     invoke-static {p5}, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->getTrackChangeReason(I)I
 
     move-result p2
 
-    invoke-static {p1, p2}, Landroidx/core/view/f;->c(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
+    invoke-static {p1, p2}, Landroidx/appfunctions/e;->j(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
 
     iget-object p2, p4, Lcom/google/android/exoplayer2/Format;->containerMimeType:Ljava/lang/String;
 
     if-eqz p2, :cond_0
 
-    invoke-static {p1, p2}, Landroidx/core/view/h;->d(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Landroidx/appfunctions/g;->k(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
 
     :cond_0
     iget-object p2, p4, Lcom/google/android/exoplayer2/Format;->sampleMimeType:Ljava/lang/String;
 
     if-eqz p2, :cond_1
 
-    invoke-static {p1, p2}, Landroidx/core/view/i;->e(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Landroidx/appfunctions/h;->l(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
 
     :cond_1
     iget-object p2, p4, Lcom/google/android/exoplayer2/Format;->codecs:Ljava/lang/String;
 
     if-eqz p2, :cond_2
 
-    invoke-static {p1, p2}, Landroidx/core/view/j;->f(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Landroidx/appsearch/platformstorage/x;->j(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
 
     :cond_2
     iget p2, p4, Lcom/google/android/exoplayer2/Format;->bitrate:I
@@ -2119,35 +2105,35 @@
 
     if-eq p2, p3, :cond_3
 
-    invoke-static {p1, p2}, Landroidx/core/app/b;->d(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
+    invoke-static {p1, p2}, LFh/a;->k(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
 
     :cond_3
     iget p2, p4, Lcom/google/android/exoplayer2/Format;->width:I
 
     if-eq p2, p3, :cond_4
 
-    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/analytics/K;->c(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
+    invoke-static {p1, p2}, LFh/b;->j(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
 
     :cond_4
     iget p2, p4, Lcom/google/android/exoplayer2/Format;->height:I
 
     if-eq p2, p3, :cond_5
 
-    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/analytics/L;->c(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
+    invoke-static {p1, p2}, LFh/c;->l(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
 
     :cond_5
     iget p2, p4, Lcom/google/android/exoplayer2/Format;->channelCount:I
 
     if-eq p2, p3, :cond_6
 
-    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/analytics/M;->d(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
+    invoke-static {p1, p2}, Landroidx/appsearch/platformstorage/i;->m(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
 
     :cond_6
     iget p2, p4, Lcom/google/android/exoplayer2/Format;->sampleRate:I
 
     if-eq p2, p3, :cond_7
 
-    invoke-static {p1, p2}, LBh/b;->e(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
+    invoke-static {p1, p2}, Landroidx/appsearch/platformstorage/converter/d;->j(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
 
     :cond_7
     iget-object p2, p4, Lcom/google/android/exoplayer2/Format;->language:Ljava/lang/String;
@@ -2162,7 +2148,7 @@
 
     check-cast p3, Ljava/lang/String;
 
-    invoke-static {p1, p3}, LBh/c;->c(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Landroidx/appsearch/platformstorage/v;->h(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
 
     iget-object p2, p2, Landroid/util/Pair;->second:Ljava/lang/Object;
 
@@ -2170,7 +2156,7 @@
 
     check-cast p2, Ljava/lang/String;
 
-    invoke-static {p1, p2}, Landroidx/core/view/b;->b(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Landroidx/appsearch/platformstorage/w;->h(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
 
     :cond_8
     iget p2, p4, Lcom/google/android/exoplayer2/Format;->frameRate:F
@@ -2181,12 +2167,12 @@
 
     if-eqz p3, :cond_a
 
-    invoke-static {p1, p2}, Landroidx/core/location/t;->c(Landroid/media/metrics/TrackChangeEvent$Builder;F)V
+    invoke-static {p1, p2}, Landroidx/appsearch/platformstorage/o;->i(Landroid/media/metrics/TrackChangeEvent$Builder;F)V
 
     goto :goto_0
 
     :cond_9
-    invoke-static {p1}, Landroidx/core/os/a;->d(Landroid/media/metrics/TrackChangeEvent$Builder;)V
+    invoke-static {p1}, Landroidx/appfunctions/a;->j(Landroid/media/metrics/TrackChangeEvent$Builder;)V
 
     :cond_a
     :goto_0
@@ -2196,11 +2182,11 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->playbackSession:Landroid/media/metrics/PlaybackSession;
 
-    invoke-static {p1}, Landroidx/core/view/c;->b(Landroid/media/metrics/TrackChangeEvent$Builder;)Landroid/media/metrics/TrackChangeEvent;
+    invoke-static {p1}, Landroidx/appfunctions/b;->d(Landroid/media/metrics/TrackChangeEvent$Builder;)Landroid/media/metrics/TrackChangeEvent;
 
     move-result-object p1
 
-    invoke-static {p0, p1}, Landroidx/core/view/d;->d(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/TrackChangeEvent;)V
+    invoke-static {p0, p1}, Landroidx/appfunctions/c;->j(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/TrackChangeEvent;)V
 
     return-void
 .end method
@@ -2249,7 +2235,7 @@
 
     if-ne p0, v2, :cond_3
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_3
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlayWhenReady()Z
@@ -2271,16 +2257,15 @@
 
     const/16 p0, 0xa
 
-    goto :goto_0
+    return p0
 
     :cond_5
     const/4 p0, 0x6
 
-    :goto_0
     return p0
 
     :cond_6
-    :goto_1
+    :goto_0
     return v2
 
     :cond_7
@@ -2303,7 +2288,9 @@
 
     if-eqz p0, :cond_9
 
-    const/16 v2, 0x9
+    const/16 p0, 0x9
+
+    return p0
 
     :cond_9
     return v2
@@ -2334,7 +2321,7 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->playbackSession:Landroid/media/metrics/PlaybackSession;
 
-    invoke-static {p0}, Landroidx/core/view/c;->a(Landroid/media/metrics/PlaybackSession;)Landroid/media/metrics/LogSessionId;
+    invoke-static {p0}, Landroidx/appfunctions/b;->c(Landroid/media/metrics/PlaybackSession;)Landroid/media/metrics/LogSessionId;
 
     move-result-object p0
 
@@ -2441,7 +2428,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     new-instance v0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener$PendingFormatUpdate;
@@ -2490,22 +2477,22 @@
 
     if-eq p1, p2, :cond_1
 
-    goto :goto_0
+    :goto_0
+    return-void
 
     :cond_1
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->pendingTextFormat:Lcom/google/android/exoplayer2/analytics/MediaMetricsListener$PendingFormatUpdate;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->pendingAudioFormat:Lcom/google/android/exoplayer2/analytics/MediaMetricsListener$PendingFormatUpdate;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->pendingVideoFormat:Lcom/google/android/exoplayer2/analytics/MediaMetricsListener$PendingFormatUpdate;
 
-    :goto_0
     return-void
 .end method
 
@@ -2518,7 +2505,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0, p2}, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->maybeAddSessions(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$Events;)V
@@ -2554,6 +2541,7 @@
     invoke-interface {p0, p1}, Lcom/google/android/exoplayer2/analytics/PlaybackSessionManager;->finishAllSessions(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -2610,15 +2598,15 @@
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/analytics/MediaMetricsListener;->activeSessionId:Ljava/lang/String;
 
-    invoke-static {}, Landroidx/core/app/b;->a()Landroid/media/metrics/PlaybackMetrics$Builder;
+    invoke-static {}, LFh/a;->d()Landroid/media/metrics/PlaybackMetrics$Builder;
 
     move-result-object p2
 
-    invoke-static {p2}, LBh/b;->b(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics$Builder;
+    invoke-static {p2}, Landroidx/appsearch/platformstorage/converter/d;->g(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics$Builder;
 
     move-result-object p2
 
-    invoke-static {p2}, LBh/c;->a(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics$Builder;
+    invoke-static {p2}, Landroidx/appsearch/platformstorage/v;->c(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics$Builder;
 
     move-result-object p2
 

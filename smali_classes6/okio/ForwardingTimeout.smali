@@ -31,7 +31,7 @@
         "clearTimeout",
         "()Lokio/Timeout;",
         "clearDeadline",
-        "Lkf/A;",
+        "Lnf/x;",
         "throwIfReached",
         "()V",
         "cancel",
@@ -215,7 +215,7 @@
 .method public timeout(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
     .locals 1
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

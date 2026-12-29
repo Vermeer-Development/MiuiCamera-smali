@@ -708,14 +708,13 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     invoke-static {v0}, Lcom/google/android/material/button/MaterialButtonToggleGroup$CornerData;->top(Lcom/google/android/material/button/MaterialButtonToggleGroup$CornerData;)Lcom/google/android/material/button/MaterialButtonToggleGroup$CornerData;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :cond_3
@@ -727,14 +726,13 @@
 
     move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :cond_4
     invoke-static {v0}, Lcom/google/android/material/button/MaterialButtonToggleGroup$CornerData;->bottom(Lcom/google/android/material/button/MaterialButtonToggleGroup$CornerData;)Lcom/google/android/material/button/MaterialButtonToggleGroup$CornerData;
 
     move-result-object p0
 
-    :goto_2
     return-object p0
 
     :cond_5
@@ -799,12 +797,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1345,12 +1342,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 

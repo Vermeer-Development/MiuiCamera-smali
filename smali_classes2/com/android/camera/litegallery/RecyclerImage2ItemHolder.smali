@@ -72,7 +72,7 @@
 
     iput-object p2, p0, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->b:Landroidx/fragment/app/FragmentActivity;
 
-    sget p2, Lm3/z;->imageView:I
+    sget p2, Lo3/w;->imageView:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -86,7 +86,7 @@
 
     iput-object p2, p0, Lcom/android/camera/litegallery/RecyclerImage2ItemHolder;->g:Landroid/widget/ImageView;
 
-    sget p2, Lm3/z;->logo:I
+    sget p2, Lo3/w;->logo:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -96,7 +96,7 @@
 
     check-cast p2, Landroid/widget/ImageView;
 
-    sget p2, Lm3/z;->playerView:I
+    sget p2, Lo3/w;->playerView:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -110,7 +110,7 @@
 
     iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->b:Landroidx/fragment/app/FragmentActivity;
 
-    sget p2, Lm3/B;->gallery_title:I
+    sget p2, Lo3/y;->gallery_title:I
 
     invoke-virtual {p0, p2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -140,7 +140,7 @@
 .end method
 
 .method public final c(Lcom/android/camera/litegallery/a;)V
-    .locals 3
+    .locals 2
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "ClickableViewAccessibility"
@@ -155,34 +155,15 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerImage2ItemHolder;->g:Landroid/widget/ImageView;
+    iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerImage2ItemHolder;->g:Landroid/widget/ImageView;
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    iget v1, p1, Lcom/android/camera/litegallery/a;->b:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/4 v2, 0x2
-
-    if-ne v1, v2, :cond_0
-
-    new-instance v1, Lm3/D;
-
-    invoke-direct {v1, p0}, Lm3/D;-><init>(Lcom/android/camera/litegallery/RecyclerImage2ItemHolder;)V
-
-    iget-object v2, p0, Lcom/android/camera/litegallery/RecyclerImage2ItemHolder;->f:Landroid/view/View;
-
-    invoke-virtual {v2, v1}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
-
-    new-instance v1, Lm3/E;
-
-    invoke-direct {v1, p0}, Lm3/E;-><init>(Lcom/android/camera/litegallery/RecyclerImage2ItemHolder;)V
-
-    invoke-virtual {v2, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
-
-    :cond_0
-    invoke-static {p1, v0}, Lcom/android/camera/litegallery/b;->g(Lcom/android/camera/litegallery/a;Landroid/widget/ImageView;)V
+    invoke-static {p1, p0}, Lcom/android/camera/litegallery/b;->g(Lcom/android/camera/litegallery/a;Landroid/widget/ImageView;)V
 
     return-void
 .end method
@@ -232,7 +213,7 @@
 
     sget-object v2, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->d:Ljava/lang/String;
 
-    const-string/jumbo v3, "stopLivePhoto"
+    const-string v3, "stopLivePhoto"
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -242,7 +223,7 @@
 
     iget-object v2, p0, Lcom/android/camera/litegallery/RecyclerImage2ItemHolder;->i:Landroid/os/ParcelFileDescriptor;
 
-    invoke-static {v2}, LWh/e;->a(Ljava/io/Closeable;)V
+    invoke-static {v2}, Lai/e;->a(Ljava/io/Closeable;)V
 
     const/4 v2, 0x4
 

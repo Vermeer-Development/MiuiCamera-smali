@@ -272,7 +272,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -285,7 +285,7 @@
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v1
 
@@ -293,13 +293,13 @@
 
     if-eqz v1, :cond_1
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v1
 
@@ -321,7 +321,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p2, v1, v2, v1}, LFa/b;->b(IIII)I
+    invoke-static {p2, v1, v2, v1}, LC/g2;->c(IIII)I
 
     move-result p2
 
@@ -336,7 +336,7 @@
     const/4 p2, 0x5
 
     :goto_1
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v1
 
@@ -349,7 +349,7 @@
     goto :goto_2
 
     :cond_4
-    invoke-static {}, Ls0/e;->i()I
+    invoke-static {}, Lu0/d;->i()I
 
     move-result v1
 
@@ -385,13 +385,13 @@
 
     add-int/2addr v0, v1
 
-    invoke-static {}, Ls0/b;->n()Ls0/c;
+    invoke-static {}, Lu0/b;->n()Lu0/c;
 
     move-result-object p1
 
-    iget-object p1, p1, Ls0/c;->b:Ls0/i;
+    iget-object p1, p1, Lu0/c;->b:Lu0/h;
 
-    invoke-interface {p1}, Ls0/i;->r()I
+    invoke-interface {p1}, Lu0/h;->r()I
 
     move-result p1
 
@@ -403,13 +403,13 @@
 
     iput p1, p0, Lcom/android/camera/ui/DragLayout$b;->mTotalDragDistance:F
 
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result p1
 
     if-eqz p1, :cond_6
 
-    invoke-static {}, Ls0/b;->x()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->x()Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -417,13 +417,13 @@
 
     move-result p1
 
-    invoke-static {}, Ls0/b;->n()Ls0/c;
+    invoke-static {}, Lu0/b;->n()Lu0/c;
 
     move-result-object p2
 
-    iget-object p2, p2, Ls0/c;->b:Ls0/i;
+    iget-object p2, p2, Lu0/c;->b:Lu0/h;
 
-    invoke-interface {p2}, Ls0/i;->r()I
+    invoke-interface {p2}, Lu0/h;->r()I
 
     move-result p2
 
@@ -434,6 +434,7 @@
     iput p1, p0, Lcom/android/camera/ui/DragLayout$b;->mTotalDragDistance:F
 
     :cond_6
+    :goto_3
     return-void
 .end method
 

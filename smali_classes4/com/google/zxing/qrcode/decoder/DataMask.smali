@@ -35,7 +35,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 16
+    .locals 17
 
     new-instance v0, Lcom/google/zxing/qrcode/decoder/DataMask$1;
 
@@ -111,9 +111,11 @@
 
     const-string v15, "DATA_MASK_111"
 
-    const/4 v14, 0x7
+    move/from16 v16, v2
 
-    invoke-direct {v13, v15, v14}, Lcom/google/zxing/qrcode/decoder/DataMask$8;-><init>(Ljava/lang/String;I)V
+    const/4 v2, 0x7
+
+    invoke-direct {v13, v15, v2}, Lcom/google/zxing/qrcode/decoder/DataMask$8;-><init>(Ljava/lang/String;I)V
 
     sput-object v13, Lcom/google/zxing/qrcode/decoder/DataMask;->DATA_MASK_111:Lcom/google/zxing/qrcode/decoder/DataMask;
 
@@ -121,7 +123,7 @@
 
     new-array v15, v15, [Lcom/google/zxing/qrcode/decoder/DataMask;
 
-    aput-object v0, v15, v2
+    aput-object v0, v15, v16
 
     aput-object v1, v15, v4
 
@@ -133,11 +135,9 @@
 
     aput-object v9, v15, v12
 
-    const/4 v0, 0x6
+    aput-object v11, v15, v14
 
-    aput-object v11, v15, v0
-
-    aput-object v13, v15, v14
+    aput-object v13, v15, v2
 
     sput-object v15, Lcom/google/zxing/qrcode/decoder/DataMask;->$VALUES:[Lcom/google/zxing/qrcode/decoder/DataMask;
 

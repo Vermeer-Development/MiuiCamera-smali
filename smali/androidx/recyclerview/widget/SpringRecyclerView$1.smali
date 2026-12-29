@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field mHapticFeedbackCompat:Lhj/a;
+.field mHapticFeedbackCompat:Llj/a;
 
 .field final synthetic this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
@@ -31,14 +31,14 @@
     return-void
 .end method
 
-.method private getHapticFeedbackCompat()Lhj/a;
+.method private getHapticFeedbackCompat()Llj/a;
     .locals 2
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->mHapticFeedbackCompat:Lhj/a;
+    iget-object v0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->mHapticFeedbackCompat:Llj/a;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lhj/a;
+    new-instance v0, Llj/a;
 
     iget-object v1, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
@@ -46,12 +46,12 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lhj/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Llj/a;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->mHapticFeedbackCompat:Lhj/a;
+    iput-object v0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->mHapticFeedbackCompat:Llj/a;
 
     :cond_0
-    iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->mHapticFeedbackCompat:Lhj/a;
+    iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->mHapticFeedbackCompat:Llj/a;
 
     return-object p0
 .end method
@@ -75,12 +75,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -101,12 +100,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -185,7 +183,7 @@
 .end method
 
 .method public dispatchNestedScroll(IIII[II[I)V
-    .locals 11
+    .locals 9
     .param p5    # [I
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -195,15 +193,9 @@
         .end annotation
     .end param
 
-    move-object v0, p0
+    iget-object v0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
-    move v9, p3
-
-    move v10, p4
-
-    iget-object v1, v0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
-
-    invoke-static {v1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$800(Landroidx/recyclerview/widget/SpringRecyclerView;)Landroidx/recyclerview/widget/SpringRecyclerView$SpringNestedScrollingHelper;
+    invoke-static {v0}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$800(Landroidx/recyclerview/widget/SpringRecyclerView;)Landroidx/recyclerview/widget/SpringRecyclerView$SpringNestedScrollingHelper;
 
     move-result-object v1
 
@@ -215,9 +207,9 @@
 
     move v5, p4
 
-    move-object/from16 v6, p5
+    move-object v6, p5
 
-    move/from16 v7, p6
+    move v7, p6
 
     move-object/from16 v8, p7
 
@@ -225,68 +217,68 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/SpringRecyclerView$1;->springAvailable()Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_1
+    if-eqz p1, :cond_1
 
-    iget-object v1, v0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
-    invoke-static {v1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$900(Landroidx/recyclerview/widget/SpringRecyclerView;)I
+    invoke-static {p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$900(Landroidx/recyclerview/widget/SpringRecyclerView;)I
 
-    move-result v1
+    move-result p1
 
-    const/4 v2, 0x2
+    const/4 p2, 0x2
 
-    if-ne v1, v2, :cond_1
+    if-ne p1, p2, :cond_1
 
-    iget-object v1, v0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
-    invoke-static {v1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$300(Landroidx/recyclerview/widget/SpringRecyclerView;)Z
+    invoke-static {p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$300(Landroidx/recyclerview/widget/SpringRecyclerView;)Z
 
-    move-result v1
+    move-result p1
 
-    if-nez v1, :cond_0
+    if-nez p1, :cond_0
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/SpringRecyclerView$1;->canScrollHorizontally()Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_0
+    if-eqz p1, :cond_0
 
-    if-eqz v9, :cond_0
+    if-eqz p3, :cond_0
 
-    iget-object v1, v0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
-    invoke-static {v1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$1000(Landroidx/recyclerview/widget/SpringRecyclerView;)Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;
+    invoke-static {p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$1000(Landroidx/recyclerview/widget/SpringRecyclerView;)Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;
 
-    move-result-object v1
+    move-result-object p1
 
-    invoke-virtual {v1, p3}, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->notifyHorizontalEdgeReached(I)V
+    invoke-virtual {p1, p3}, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->notifyHorizontalEdgeReached(I)V
 
     :cond_0
-    iget-object v1, v0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
+    iget-object p1, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
-    invoke-static {v1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$400(Landroidx/recyclerview/widget/SpringRecyclerView;)Z
+    invoke-static {p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$400(Landroidx/recyclerview/widget/SpringRecyclerView;)Z
 
-    move-result v1
+    move-result p1
 
-    if-nez v1, :cond_1
+    if-nez p1, :cond_1
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/SpringRecyclerView$1;->canScrollVertically()Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_1
+    if-eqz p1, :cond_1
 
-    if-eqz v10, :cond_1
+    if-eqz p4, :cond_1
 
-    iget-object v0, v0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
+    iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
-    invoke-static {v0}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$1000(Landroidx/recyclerview/widget/SpringRecyclerView;)Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;
+    invoke-static {p0}, Landroidx/recyclerview/widget/SpringRecyclerView;->access$1000(Landroidx/recyclerview/widget/SpringRecyclerView;)Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v0, p4}, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->notifyVerticalEdgeReached(I)V
+    invoke-virtual {p0, p4}, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->notifyVerticalEdgeReached(I)V
 
     :cond_1
     return-void
@@ -354,9 +346,9 @@
 
     move-result-object v2
 
-    check-cast v2, LZi/a;
+    check-cast v2, Ldj/a;
 
-    invoke-interface {v2, p1, p2}, LZi/a;->onSpringDistanceChanged(FF)V
+    invoke-interface {v2, p1, p2}, Ldj/a;->onSpringDistanceChanged(FF)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -391,7 +383,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     iget-object v0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
@@ -399,13 +391,13 @@
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
-    invoke-direct {p0}, Landroidx/recyclerview/widget/SpringRecyclerView$1;->getHapticFeedbackCompat()Lhj/a;
+    invoke-direct {p0}, Landroidx/recyclerview/widget/SpringRecyclerView$1;->getHapticFeedbackCompat()Llj/a;
 
     move-result-object p0
 
-    iget-object v0, p0, Lhj/a;->a:Lmiui/util/HapticFeedbackUtil;
+    iget-object v0, p0, Llj/a;->a:Lmiui/util/HapticFeedbackUtil;
 
     if-nez v0, :cond_0
 
@@ -422,33 +414,33 @@
 
     if-ne v0, v1, :cond_1
 
-    new-instance v0, LA3/P;
+    new-instance v0, LC3/u2;
 
-    const/16 v1, 0x19
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, p0, v1}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
-    sget-object p0, Lhj/a;->g:Ljava/util/concurrent/ExecutorService;
+    sget-object p0, Llj/a;->g:Ljava/util/concurrent/ExecutorService;
 
     invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 v0, 0xc9
 
-    invoke-virtual {p0, v0}, Lhj/a;->a(I)V
-
-    goto :goto_0
+    invoke-virtual {p0, v0}, Llj/a;->a(I)V
 
     :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
     iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$1;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
     sget v0, Lmiuix/view/g;->q:I
 
     invoke-static {p0, v0}, Lmiuix/view/HapticCompat;->performHapticFeedbackAsync(Landroid/view/View;I)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method

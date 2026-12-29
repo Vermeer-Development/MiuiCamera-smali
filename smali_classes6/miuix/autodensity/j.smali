@@ -19,7 +19,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string/jumbo v3, "test-keys"
+    const-string v3, "test-keys"
 
     invoke-virtual {v0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
@@ -52,7 +52,7 @@
 
     aget-object v4, v3, v2
 
-    invoke-static {v4}, LFa/b;->i(Ljava/lang/String;)Z
+    invoke-static {v4}, LC/F;->k(Ljava/lang/String;)Z
 
     move-result v4
 
@@ -71,7 +71,7 @@
     :goto_2
     if-eqz v1, :cond_3
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
@@ -79,7 +79,7 @@
 
     const-string v0, "Current device is rooted"
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_3
     sput-boolean v1, Lmiuix/autodensity/j;->a:Z

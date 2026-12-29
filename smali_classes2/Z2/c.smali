@@ -1,128 +1,131 @@
-.class public final LZ2/c;
-.super Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter$SingleChoiceViewHolder;
+.class public final synthetic LZ2/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static final i:Lcom/bumptech/glide/request/RequestOptions;
+# interfaces
+.implements LCf/l;
 
 
 # instance fields
-.field public final c:I
+.field public final synthetic a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field public final d:Landroid/view/ViewGroup;
+.field public final synthetic b:LZ2/i;
 
-.field public final e:Landroid/widget/ImageView;
-
-.field public final f:LZ2/c$a;
-
-.field public final g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/DownloadView;
-
-.field public final h:Landroid/widget/TextView;
+.field public final synthetic c:Lkotlin/jvm/internal/z;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicInteger;LZ2/i;Lkotlin/jvm/internal/z;)V
+    .locals 0
 
-    sget-object v0, Lcom/bumptech/glide/load/DecodeFormat;->PREFER_ARGB_8888:Lcom/bumptech/glide/load/DecodeFormat;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {v0}, Lcom/bumptech/glide/request/RequestOptions;->formatOf(Lcom/bumptech/glide/load/DecodeFormat;)Lcom/bumptech/glide/request/RequestOptions;
+    iput-object p1, p0, LZ2/c;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    move-result-object v0
+    iput-object p2, p0, LZ2/c;->b:LZ2/i;
 
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->skipMemoryCache(Z)Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
-
-    sget-object v1, Lcom/bumptech/glide/load/engine/DiskCacheStrategy;->AUTOMATIC:Lcom/bumptech/glide/load/engine/DiskCacheStrategy;
-
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->diskCacheStrategy(Lcom/bumptech/glide/load/engine/DiskCacheStrategy;)Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
-
-    invoke-virtual {v0}, Lcom/bumptech/glide/request/BaseRequestOptions;->autoClone()Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
-
-    sput-object v0, LZ2/c;->i:Lcom/bumptech/glide/request/RequestOptions;
+    iput-object p3, p0, LZ2/c;->c:Lkotlin/jvm/internal/z;
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/view/View;I)V
-    .locals 1
 
-    invoke-direct {p0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter$SingleChoiceViewHolder;-><init>(Landroid/view/View;)V
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
-    new-instance v0, LZ2/c$a;
+    check-cast p1, Ljava/lang/Throwable;
 
-    invoke-direct {v0, p0}, LZ2/c$a;-><init>(LZ2/c;)V
+    const-string v0, "it"
 
-    iput-object v0, p0, LZ2/c;->f:LZ2/c$a;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput p2, p0, LZ2/c;->c:I
+    instance-of v0, p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException;
 
-    const v0, 0x7f0b087c
+    if-eqz v0, :cond_2
 
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    move-object v0, p1
+
+    check-cast v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException;
+
+    invoke-virtual {v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException;->getError()Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException$a;
+
+    move-result-object v1
+
+    instance-of v1, v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException$a$d;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException;->getError()Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException$a;
 
     move-result-object v0
 
-    check-cast v0, Landroid/view/ViewGroup;
+    instance-of v0, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/DownloadException$a$g;
 
-    iput-object v0, p0, LZ2/c;->d:Landroid/view/ViewGroup;
-
-    const v0, 0x7f0b044f
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/widget/ImageView;
-
-    iput-object v0, p0, LZ2/c;->e:Landroid/widget/ImageView;
-
-    if-eqz p2, :cond_1
-
-    const/4 v0, 0x1
-
-    if-eq p2, v0, :cond_0
-
-    goto :goto_0
+    if-eqz v0, :cond_2
 
     :cond_0
-    const p2, 0x7f0b0435
+    iget-object v0, p0, LZ2/c;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
 
-    move-result-object p1
+    move-result v1
 
-    check-cast p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/DownloadView;
+    iget-object v2, p0, LZ2/c;->b:LZ2/i;
 
-    iput-object p1, p0, LZ2/c;->g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/DownloadView;
+    const/4 v3, 0x3
 
-    goto :goto_0
+    if-ge v1, v3, :cond_2
+
+    iget-object p0, p0, LZ2/c;->c:Lkotlin/jvm/internal/z;
+
+    iget-boolean p1, p0, Lkotlin/jvm/internal/z;->a:Z
+
+    const/4 v1, 0x0
+
+    if-eqz p1, :cond_1
+
+    sget-object p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/a;
+
+    invoke-virtual {p1, v2}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/a;->a(LZ2/i;)V
+
+    iput-boolean v1, p0, Lkotlin/jvm/internal/z;->a:Z
 
     :cond_1
-    const p2, 0x7f0b0928
+    iget-object p0, v2, LZ2/i;->a:LZ2/a;
 
-    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+
+    move-result p1
+
+    const-string v0, "delay retry "
+
+    const-string v2, " times by 1000 ms"
+
+    invoke-static {p1, v0, v2}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    check-cast p1, Landroid/widget/TextView;
+    new-array v0, v1, [Ljava/lang/Object;
 
-    iput-object p1, p0, LZ2/c;->h:Landroid/widget/TextView;
+    iget-object p0, p0, LZ2/a;->c:Ljava/lang/String;
 
-    :goto_0
-    return-void
+    invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    sget-object p0, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    const-wide/16 v0, 0x3e8
+
+    invoke-static {v0, v1, p0}, Lio/reactivex/Observable;->timer(JLjava/util/concurrent/TimeUnit;)Lio/reactivex/Observable;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_2
+    invoke-static {p1}, Lio/reactivex/Observable;->error(Ljava/lang/Throwable;)Lio/reactivex/Observable;
+
+    move-result-object p0
+
+    return-object p0
 .end method

@@ -259,7 +259,7 @@
     :goto_0
     iput v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->mCoordinate:I
 
-    goto :goto_2
+    return-void
 
     :cond_1
     iget-boolean v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->mLayoutFromEnd:Z
@@ -292,7 +292,6 @@
     :goto_1
     iput v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->mCoordinate:I
 
-    :goto_2
     return-void
 .end method
 
@@ -522,7 +521,7 @@
     :cond_0
     iput-boolean v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->mLayoutFromEnd:Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->this$0:Lcom/google/android/flexbox/FlexboxLayoutManager;
@@ -538,7 +537,7 @@
     :cond_2
     iput-boolean v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->mLayoutFromEnd:Z
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->this$0:Lcom/google/android/flexbox/FlexboxLayoutManager;
@@ -564,7 +563,7 @@
     :cond_4
     iput-boolean v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->mLayoutFromEnd:Z
 
-    goto :goto_0
+    return-void
 
     :cond_5
     iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->this$0:Lcom/google/android/flexbox/FlexboxLayoutManager;
@@ -580,7 +579,6 @@
     :cond_6
     iput-boolean v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->mLayoutFromEnd:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -649,7 +647,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

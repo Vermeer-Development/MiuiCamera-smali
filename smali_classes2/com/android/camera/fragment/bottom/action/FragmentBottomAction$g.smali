@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->r0(LA/a4;ZIZ)V
+    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->O(LC/A3;ZIZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

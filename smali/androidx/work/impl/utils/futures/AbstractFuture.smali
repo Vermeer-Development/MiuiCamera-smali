@@ -100,45 +100,43 @@
     sput-object v2, Landroidx/work/impl/utils/futures/AbstractFuture;->log:Ljava/util/logging/Logger;
 
     :try_start_0
-    new-instance v2, Landroidx/work/impl/utils/futures/AbstractFuture$SafeAtomicHelper;
+    new-instance v3, Landroidx/work/impl/utils/futures/AbstractFuture$SafeAtomicHelper;
 
-    const-class v3, Ljava/lang/Thread;
+    const-class v2, Ljava/lang/Thread;
 
     const-string/jumbo v4, "thread"
 
-    invoke-static {v0, v3, v4}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v0, v2, v4}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v4
 
-    const-string v3, "next"
+    const-string v2, "next"
 
-    invoke-static {v0, v0, v3}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v0, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v5
 
-    const-string/jumbo v3, "waiters"
+    const-string/jumbo v2, "waiters"
 
-    invoke-static {v1, v0, v3}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v1, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v6
 
     const-class v0, Landroidx/work/impl/utils/futures/AbstractFuture$Listener;
 
-    const-string v3, "listeners"
+    const-string v2, "listeners"
 
-    invoke-static {v1, v0, v3}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v1, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v7
 
     const-class v0, Ljava/lang/Object;
 
-    const-string/jumbo v3, "value"
+    const-string/jumbo v2, "value"
 
-    invoke-static {v1, v0, v3}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v1, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v8
-
-    move-object v3, v2
 
     invoke-direct/range {v3 .. v8}, Landroidx/work/impl/utils/futures/AbstractFuture$SafeAtomicHelper;-><init>(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;)V
     :try_end_0
@@ -151,12 +149,12 @@
     :catchall_0
     move-exception v0
 
-    new-instance v2, Landroidx/work/impl/utils/futures/AbstractFuture$SynchronizedHelper;
+    new-instance v3, Landroidx/work/impl/utils/futures/AbstractFuture$SynchronizedHelper;
 
-    invoke-direct {v2}, Landroidx/work/impl/utils/futures/AbstractFuture$SynchronizedHelper;-><init>()V
+    invoke-direct {v3}, Landroidx/work/impl/utils/futures/AbstractFuture$SynchronizedHelper;-><init>()V
 
     :goto_0
-    sput-object v2, Landroidx/work/impl/utils/futures/AbstractFuture;->ATOMIC_HELPER:Landroidx/work/impl/utils/futures/AbstractFuture$AtomicHelper;
+    sput-object v3, Landroidx/work/impl/utils/futures/AbstractFuture;->ATOMIC_HELPER:Landroidx/work/impl/utils/futures/AbstractFuture$AtomicHelper;
 
     if-eqz v0, :cond_0
 
@@ -212,7 +210,7 @@
     .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_2
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
@@ -418,7 +416,7 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -447,7 +445,6 @@
 
     invoke-virtual {v1, v2, p0, v0}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -554,13 +551,12 @@
 
     invoke-direct {p0, v1, v0}, Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;-><init>(ZLjava/lang/Throwable;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;->CAUSELESS_CANCELLED:Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;
 
     :cond_1
-    :goto_0
     return-object p0
 
     :cond_2
@@ -588,41 +584,32 @@
 
     if-nez v2, :cond_4
 
-    sget-object v2, Landroidx/work/impl/utils/futures/AbstractFuture;->NULL:Ljava/lang/Object;
+    sget-object p0, Landroidx/work/impl/utils/futures/AbstractFuture;->NULL:Ljava/lang/Object;
     :try_end_0
     .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_1
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_2
+    return-object p0
 
     :catch_0
     move-exception v2
 
-    goto :goto_3
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_4
+    goto :goto_0
 
     :cond_4
-    :goto_1
     return-object v2
 
-    :goto_2
+    :catchall_0
+    move-exception p0
+
     new-instance v0, Landroidx/work/impl/utils/futures/AbstractFuture$Failure;
 
     invoke-direct {v0, p0}, Landroidx/work/impl/utils/futures/AbstractFuture$Failure;-><init>(Ljava/lang/Throwable;)V
 
     return-object v0
 
-    :goto_3
+    :goto_0
     if-nez v0, :cond_5
 
     new-instance v0, Landroidx/work/impl/utils/futures/AbstractFuture$Failure;
@@ -654,7 +641,9 @@
 
     return-object p0
 
-    :goto_4
+    :catch_1
+    move-exception p0
+
     new-instance v0, Landroidx/work/impl/utils/futures/AbstractFuture$Failure;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
@@ -769,7 +758,7 @@
 
     if-ne p1, v1, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     move-object v1, v0
@@ -816,6 +805,7 @@
     goto :goto_1
 
     :cond_4
+    :goto_3
     return-void
 .end method
 
@@ -910,7 +900,7 @@
 
     or-int/2addr v3, v4
 
-    if-eqz v3, :cond_8
+    if-eqz v3, :cond_9
 
     sget-boolean v3, Landroidx/work/impl/utils/futures/AbstractFuture;->GENERATE_CANCELLATION_CAUSES:Z
 
@@ -949,7 +939,7 @@
 
     move-result v5
 
-    if-eqz v5, :cond_7
+    if-eqz v5, :cond_8
 
     if-eqz p1, :cond_4
 
@@ -960,7 +950,7 @@
 
     instance-of p0, v0, Landroidx/work/impl/utils/futures/AbstractFuture$SetFuture;
 
-    if-eqz p0, :cond_9
+    if-eqz p0, :cond_7
 
     check-cast v0, Landroidx/work/impl/utils/futures/AbstractFuture$SetFuture;
 
@@ -988,7 +978,7 @@
 
     or-int/2addr v4, v5
 
-    if-eqz v4, :cond_9
+    if-eqz v4, :cond_7
 
     move v4, v1
 
@@ -997,25 +987,20 @@
     :cond_6
     invoke-interface {p0, p1}, Ljava/util/concurrent/Future;->cancel(Z)Z
 
-    goto :goto_4
-
     :cond_7
+    return v1
+
+    :cond_8
     iget-object v0, p0, Landroidx/work/impl/utils/futures/AbstractFuture;->value:Ljava/lang/Object;
 
     instance-of v5, v0, Landroidx/work/impl/utils/futures/AbstractFuture$SetFuture;
 
     if-nez v5, :cond_3
 
-    move v1, v4
-
-    goto :goto_4
-
-    :cond_8
-    move v1, v2
+    return v4
 
     :cond_9
-    :goto_4
-    return v1
+    return v2
 .end method
 
 .method public final get()Ljava/lang/Object;
@@ -1447,12 +1432,12 @@
 
     .line 30
     :cond_e
-    invoke-virtual/range {p0 .. p0}, Landroidx/work/impl/utils/futures/AbstractFuture;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Landroidx/work/impl/utils/futures/AbstractFuture;->toString()Ljava/lang/String;
 
     move-result-object v6
 
     .line 31
-    invoke-virtual/range {p3 .. p3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v7
 
@@ -1468,12 +1453,12 @@
     const-string v15, " "
 
     .line 33
-    invoke-static {v1, v2, v12, v15}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v2, v12, v15}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
     .line 34
-    invoke-virtual/range {p3 .. p3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v2
 
@@ -1497,7 +1482,7 @@
     const-string v2, " (plus "
 
     .line 36
-    invoke-static {v1, v2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1562,13 +1547,13 @@
     const-string v2, ","
 
     .line 41
-    invoke-static {v1, v2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     .line 42
     :cond_11
-    invoke-static {v1, v15}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v15}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1597,13 +1582,13 @@
     const-string v2, "delay)"
 
     .line 45
-    invoke-static {v1, v2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     .line 46
     :cond_14
-    invoke-virtual/range {p0 .. p0}, Landroidx/work/impl/utils/futures/AbstractFuture;->isDone()Z
+    invoke-virtual {v0}, Landroidx/work/impl/utils/futures/AbstractFuture;->isDone()Z
 
     move-result v0
 
@@ -1615,7 +1600,7 @@
     const-string v2, " but future completed as timeout expired"
 
     .line 48
-    invoke-static {v1, v2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1631,7 +1616,7 @@
     const-string v2, " for "
 
     .line 51
-    invoke-static {v1, v2, v6}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v6}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1760,7 +1745,7 @@
 
     const-string v0, "]"
 
-    invoke-static {v1, p0, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2069,7 +2054,7 @@
 
     const-string p0, "PENDING, info=["
 
-    invoke-static {v0, p0, v1, v2}, LA3/E2;->i(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v1, v2}, LC/G;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_1
 
@@ -2116,11 +2101,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

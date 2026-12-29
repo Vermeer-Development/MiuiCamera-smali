@@ -57,7 +57,7 @@
         "sink",
         "(Lokio/Path;Z)Lokio/Sink;",
         "appendingSink",
-        "Lkf/A;",
+        "Lnf/x;",
         "createDirectory",
         "(Lokio/Path;Z)V",
         "target",
@@ -152,7 +152,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "zipPath"
+    const-string v0, "zipPath"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -241,7 +241,7 @@
     const-string p2, "not a directory: "
 
     .line 5
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -258,7 +258,7 @@
 
     check-cast p0, Ljava/lang/Iterable;
 
-    invoke-static {p0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {p0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
 
@@ -276,7 +276,7 @@
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "zip file systems are read-only"
+    const-string p1, "zip file systems are read-only"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -286,17 +286,17 @@
 .method public atomicMove(Lokio/Path;Lokio/Path;)V
     .locals 0
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "target"
+    const-string p0, "target"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "zip file systems are read-only"
+    const-string p1, "zip file systems are read-only"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -345,7 +345,7 @@
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "zip file systems are read-only"
+    const-string p1, "zip file systems are read-only"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -355,17 +355,17 @@
 .method public createSymlink(Lokio/Path;Lokio/Path;)V
     .locals 0
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "target"
+    const-string p0, "target"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "zip file systems are read-only"
+    const-string p1, "zip file systems are read-only"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -381,7 +381,7 @@
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "zip file systems are read-only"
+    const-string p1, "zip file systems are read-only"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -462,94 +462,92 @@
 
     check-cast p1, Lokio/internal/ZipEntry;
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     if-nez p1, :cond_0
 
-    return-object v0
+    return-object v1
 
     :cond_0
-    new-instance v12, Lokio/FileMetadata;
+    new-instance v2, Lokio/FileMetadata;
 
     invoke-virtual {p1}, Lokio/internal/ZipEntry;->isDirectory()Z
 
-    move-result v1
+    move-result v0
 
-    xor-int/lit8 v2, v1, 0x1
-
-    invoke-virtual {p1}, Lokio/internal/ZipEntry;->isDirectory()Z
-
-    move-result v3
+    xor-int/lit8 v3, v0, 0x1
 
     invoke-virtual {p1}, Lokio/internal/ZipEntry;->isDirectory()Z
 
-    move-result v1
+    move-result v4
 
-    if-eqz v1, :cond_1
+    invoke-virtual {p1}, Lokio/internal/ZipEntry;->isDirectory()Z
 
-    move-object v5, v0
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    move-object v6, v1
 
     goto :goto_0
 
     :cond_1
     invoke-virtual {p1}, Lokio/internal/ZipEntry;->getSize()J
 
-    move-result-wide v4
+    move-result-wide v5
 
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v1
+    move-result-object v0
 
-    move-object v5, v1
+    move-object v6, v0
 
     :goto_0
     invoke-virtual {p1}, Lokio/internal/ZipEntry;->getLastModifiedAtMillis()Ljava/lang/Long;
 
-    move-result-object v7
+    move-result-object v8
 
-    const/16 v10, 0x80
+    const/16 v11, 0x80
 
-    const/4 v11, 0x0
+    const/4 v12, 0x0
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    const/4 v6, 0x0
-
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
     const/4 v9, 0x0
 
-    move-object v1, v12
+    const/4 v10, 0x0
 
-    invoke-direct/range {v1 .. v11}, Lokio/FileMetadata;-><init>(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v2 .. v12}, Lokio/FileMetadata;-><init>(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     invoke-virtual {p1}, Lokio/internal/ZipEntry;->getOffset()J
 
-    move-result-wide v1
+    move-result-wide v3
 
-    const-wide/16 v3, -0x1
+    const-wide/16 v5, -0x1
 
-    cmp-long v1, v1, v3
+    cmp-long v0, v3, v5
 
-    if-nez v1, :cond_2
+    if-nez v0, :cond_2
 
-    return-object v12
+    return-object v2
 
     :cond_2
-    iget-object v1, p0, Lokio/ZipFileSystem;->fileSystem:Lokio/FileSystem;
+    iget-object v0, p0, Lokio/ZipFileSystem;->fileSystem:Lokio/FileSystem;
 
     iget-object p0, p0, Lokio/ZipFileSystem;->zipPath:Lokio/Path;
 
-    invoke-virtual {v1, p0}, Lokio/FileSystem;->openReadOnly(Lokio/Path;)Lokio/FileHandle;
+    invoke-virtual {v0, p0}, Lokio/FileSystem;->openReadOnly(Lokio/Path;)Lokio/FileHandle;
 
     move-result-object p0
 
     :try_start_0
     invoke-virtual {p1}, Lokio/internal/ZipEntry;->getOffset()J
 
-    move-result-wide v1
+    move-result-wide v3
 
-    invoke-virtual {p0, v1, v2}, Lokio/FileHandle;->source(J)Lokio/Source;
+    invoke-virtual {p0, v3, v4}, Lokio/FileHandle;->source(J)Lokio/Source;
 
     move-result-object p1
 
@@ -560,9 +558,9 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_3
 
     :try_start_1
-    invoke-static {p1, v12}, Lokio/internal/ZipFilesKt;->readLocalHeader(Lokio/BufferedSource;Lokio/FileMetadata;)Lokio/FileMetadata;
+    invoke-static {p1, v2}, Lokio/internal/ZipFilesKt;->readLocalHeader(Lokio/BufferedSource;Lokio/FileMetadata;)Lokio/FileMetadata;
 
-    move-result-object v1
+    move-result-object v2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -576,18 +574,22 @@
     goto :goto_1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_3
 
     :cond_3
     :goto_1
-    move-object p1, v0
+    move-object p1, v1
 
     goto :goto_3
 
     :catchall_1
-    move-exception v1
+    move-exception v0
+
+    move-object v2, v0
 
     if-eqz p1, :cond_4
 
@@ -599,28 +601,32 @@
     goto :goto_2
 
     :catchall_2
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_4
-    invoke-static {v1, p1}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {v2, p1}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     goto :goto_2
 
     :catchall_3
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_4
 
     :cond_4
     :goto_2
-    move-object p1, v1
+    move-object p1, v2
 
-    move-object v1, v0
+    move-object v2, v1
 
     :goto_3
     if-nez p1, :cond_5
 
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_3
 
@@ -635,6 +641,8 @@
 
     :catchall_4
     move-exception v0
+
+    move-object v1, v0
 
     goto :goto_6
 
@@ -655,26 +663,28 @@
     goto :goto_5
 
     :catchall_5
-    move-exception p0
+    move-exception v0
 
-    invoke-static {p1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    move-object p0, v0
+
+    invoke-static {p1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_6
     :goto_5
-    move-object v1, v0
+    move-object v2, v1
 
-    move-object v0, p1
+    move-object v1, p1
 
     :cond_7
     :goto_6
-    if-nez v0, :cond_8
+    if-nez v1, :cond_8
 
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    return-object v1
+    return-object v2
 
     :cond_8
-    throw v0
+    throw v1
 .end method
 
 .method public openReadOnly(Lokio/Path;)Lokio/FileHandle;
@@ -702,7 +712,7 @@
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "zip entries are not writable"
+    const-string p1, "zip entries are not writable"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -718,7 +728,7 @@
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "zip file systems are read-only"
+    const-string p1, "zip file systems are read-only"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -805,7 +815,7 @@
     :catchall_2
     move-exception p0
 
-    invoke-static {v1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_0
     :goto_0
@@ -881,7 +891,7 @@
 
     const-string v0, "no such file: "
 
-    invoke-static {p1, v0}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

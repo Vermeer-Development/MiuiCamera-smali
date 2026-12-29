@@ -152,7 +152,7 @@
 
     iget p0, p0, Lcom/google/android/exoplayer2/audio/SilenceSkippingAudioProcessor;->bytesPerFrame:I
 
-    invoke-static {v0, p0, p0, p0}, LA/S;->c(IIII)I
+    invoke-static {v0, p0, p0, p0}, LM4/w;->c(IIII)I
 
     move-result p0
 
@@ -312,7 +312,7 @@
 
     iput v6, p0, Lcom/google/android/exoplayer2/audio/SilenceSkippingAudioProcessor;->state:I
 
-    goto :goto_1
+    return-void
 
     :cond_0
     invoke-static {v2, v4}, Ljava/lang/Math;->min(II)I
@@ -408,7 +408,6 @@
     :cond_2
     invoke-virtual {p1, v0}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
 
-    :goto_1
     return-void
 .end method
 
@@ -591,13 +590,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
-    sget-object p1, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->NOT_SET:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
+    sget-object p0, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->NOT_SET:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
 
-    :goto_0
-    return-object p1
+    return-object p0
 
     :cond_1
     new-instance p0, Lcom/google/android/exoplayer2/audio/AudioProcessor$UnhandledAudioFormatException;

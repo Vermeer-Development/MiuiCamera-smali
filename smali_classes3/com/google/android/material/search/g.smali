@@ -42,17 +42,17 @@
 .method public final run()V
     .locals 4
 
-    iget-object v0, p0, Lcom/google/android/material/search/g;->b:Lcom/google/android/material/search/SearchBar;
+    iget-object v0, p0, Lcom/google/android/material/search/g;->a:Lcom/google/android/material/search/SearchBarAnimationHelper;
 
     iget-object v1, p0, Lcom/google/android/material/search/g;->c:Landroid/view/View;
 
-    iget-object v2, p0, Lcom/google/android/material/search/g;->a:Lcom/google/android/material/search/SearchBarAnimationHelper;
+    iget-object v2, p0, Lcom/google/android/material/search/g;->b:Lcom/google/android/material/search/SearchBar;
 
     iget-object v3, p0, Lcom/google/android/material/search/g;->d:Lcom/google/android/material/appbar/AppBarLayout;
 
     iget-boolean p0, p0, Lcom/google/android/material/search/g;->e:Z
 
-    invoke-static {v2, v0, v1, v3, p0}, Lcom/google/android/material/search/SearchBarAnimationHelper;->b(Lcom/google/android/material/search/SearchBarAnimationHelper;Lcom/google/android/material/search/SearchBar;Landroid/view/View;Lcom/google/android/material/appbar/AppBarLayout;Z)V
+    invoke-static {v0, v2, v1, v3, p0}, Lcom/google/android/material/search/SearchBarAnimationHelper;->b(Lcom/google/android/material/search/SearchBarAnimationHelper;Lcom/google/android/material/search/SearchBar;Landroid/view/View;Lcom/google/android/material/appbar/AppBarLayout;Z)V
 
     return-void
 .end method

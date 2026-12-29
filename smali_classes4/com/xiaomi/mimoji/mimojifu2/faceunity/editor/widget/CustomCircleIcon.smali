@@ -29,7 +29,7 @@
 
     iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCircleIcon;->e:Ljava/lang/Boolean;
 
-    sget-object v0, LA/H3;->CircleImageView:[I
+    sget-object v0, LC/g3;->CircleImageView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -37,7 +37,7 @@
 
     const p2, 0x418d5c29    # 17.67f
 
-    invoke-static {p2}, Ls0/e;->b(F)I
+    invoke-static {p2}, Lu0/d;->b(F)I
 
     move-result p2
 
@@ -51,7 +51,7 @@
 
     const p2, 0x41b2a3d7    # 22.33f
 
-    invoke-static {p2}, Ls0/e;->b(F)I
+    invoke-static {p2}, Lu0/d;->b(F)I
 
     move-result p2
 

@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/z;
+.implements LX3/z;
 
 
 # annotations
@@ -46,18 +46,18 @@
 
 
 # virtual methods
-.method public final Df(IZ)V
+.method public final Ef(IZ)V
     .locals 5
 
-    new-instance p2, LUb/h;
+    new-instance p2, LWb/h;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_clone"
 
-    iput-object v0, p2, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p2, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -65,21 +65,21 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p2, LUb/h;->b:LUb/f;
+    iput-object v0, p2, LWb/h;->b:LWb/f;
 
     iget-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->c:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
@@ -89,9 +89,9 @@
 
     const-string v1, "attr_photo_subject_count_template_click"
 
-    invoke-virtual {p2, v0, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p2, v0, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2}, LUb/h;->d()V
+    invoke-virtual {p2}, LWb/h;->d()V
 
     iget p2, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->f:I
 
@@ -101,7 +101,7 @@
 
     const-string v0, "onSelected newIndex="
 
-    invoke-static {p1, v0, p2}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, p2}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     iget p2, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->f:I
 
@@ -245,14 +245,14 @@
     return-void
 .end method
 
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 1
-    .param p1    # LT/b;
+    .param p1    # LV/b;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/16 p0, 0xf1
 
@@ -262,7 +262,7 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     const/16 p0, 0xf2
 
@@ -272,33 +272,33 @@
 
     const/4 v0, 0x2
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
 
-.method public final constructConfigItem()LT/a;
+.method public final constructConfigItem()LV/a;
     .locals 1
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LT/a$a;
+    new-instance p0, LV/a$a;
 
-    invoke-direct {p0}, LT/a$a;-><init>()V
+    invoke-direct {p0}, LV/a$a;-><init>()V
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, LT/a$a;->a:Z
+    iput-boolean v0, p0, LV/a$a;->a:Z
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, LT/a$a;->b:Z
+    iput-boolean v0, p0, LV/a$a;->b:Z
 
-    iput-boolean v0, p0, LT/a$a;->c:Z
+    iput-boolean v0, p0, LV/a$a;->c:Z
 
-    iput v0, p0, LT/a$a;->d:I
+    iput v0, p0, LV/a$a;->d:I
 
-    invoke-virtual {p0}, LT/a$a;->a()LT/a;
+    invoke-virtual {p0}, LV/a$a;->a()LV/a;
 
     move-result-object p0
 
@@ -349,7 +349,7 @@
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
+    invoke-static {p0, v0}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     return-void
 .end method
@@ -460,7 +460,7 @@
 
     iput v2, p1, Lcom/android/camera/fragment/clone/FragmentCloneGallery$RecyclerDecoration;->b:I
 
-    invoke-static {v1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v2
 
@@ -494,7 +494,7 @@
 
     iput v2, p1, Lcom/android/camera/fragment/clone/FragmentCloneGallery$RecyclerDecoration;->b:I
 
-    invoke-static {v1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v2
 
@@ -547,7 +547,7 @@
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->b:Lmiuix/recyclerview/widget/RecyclerView;
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/capture/w;->d(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-static {p0}, Lcom/android/camera/features/mode/capture/E;->d(Landroidx/recyclerview/widget/RecyclerView;)V
 
     return-void
 .end method
@@ -575,12 +575,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -597,22 +596,22 @@
 
     new-array v1, v0, [Ljava/lang/Object;
 
-    const-string/jumbo v2, "startShot ignore, mSelectedMode is null"
+    const-string v2, "startShot ignore, mSelectedMode is null"
 
     invoke-static {p0, v2, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return v0
 
     :cond_0
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/B;
+    new-instance v1, LC3/d2;
 
-    const/16 v2, 0xb
+    const/4 v2, 0x6
 
-    invoke-direct {v1, p0, v2}, LA/B;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/d2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -661,7 +660,7 @@
 
     const/4 v2, 0x1
 
-    if-eq v0, v1, :cond_2
+    if-eq v0, v1, :cond_3
 
     const v1, 0x7f0b01a6
 
@@ -694,11 +693,11 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->c:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    sput-object p1, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sput-object p1, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    invoke-virtual {p0, v2, v2}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Df(IZ)V
+    invoke-virtual {p0, v2, v2}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Ef(IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v0, 0x2
@@ -715,7 +714,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -727,13 +726,15 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->c:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    sput-object p1, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sput-object p1, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    invoke-virtual {p0, v0, v2}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Df(IZ)V
-
-    goto :goto_0
+    invoke-virtual {p0, v0, v2}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Ef(IZ)V
 
     :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string v0, "onClick: clone_photo_layout"
@@ -744,14 +745,12 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->c:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    sput-object p1, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sput-object p1, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1, v2}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Df(IZ)V
+    invoke-virtual {p0, p1, v2}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Ef(IZ)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -766,7 +765,7 @@
 
     if-eqz v0, :cond_4
 
-    sget-object v0, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sget-object v0, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     if-nez v0, :cond_0
 
@@ -806,11 +805,11 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->c:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    sput-object v0, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sput-object v0, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    invoke-virtual {p0, v2, v1}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Df(IZ)V
+    invoke-virtual {p0, v2, v1}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Ef(IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -823,11 +822,11 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->c:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    sput-object v0, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sput-object v0, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Df(IZ)V
+    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Ef(IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -840,11 +839,11 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->c:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    sput-object v0, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sput-object v0, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Df(IZ)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/clone/FragmentCloneGallery;->Ef(IZ)V
 
     :cond_4
     :goto_0
@@ -966,7 +965,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
+    invoke-static {p0}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
 
     move-result-object p0
 
@@ -984,37 +983,37 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
+    invoke-static {p0}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/z;
+    const-class v0, LX3/z;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/z;
+    const-class v0, LX3/z;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1028,7 +1027,7 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     return-void
 .end method

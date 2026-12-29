@@ -58,7 +58,7 @@
     const-string v1, "PhotoDeferredWriter"
 
     :try_start_0
-    invoke-static {p0}, Ll4/o;->a(Lcom/android/camera/storage/MigrateWorker;)Z
+    invoke-static {p0}, Ln4/q;->a(Lcom/android/camera/storage/MigrateWorker;)Z
 
     move-result p0
 
@@ -97,7 +97,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-object p0
 
     :goto_1
     invoke-static {v1, v0, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
@@ -108,6 +108,5 @@
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    :goto_2
     return-object p0
 .end method

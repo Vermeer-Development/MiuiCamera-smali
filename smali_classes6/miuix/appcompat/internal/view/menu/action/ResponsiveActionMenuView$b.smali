@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    const-string/jumbo p1, "target"
+    const-string p1, "target"
 
     invoke-static {p2, p1}, Lmiuix/animation/listener/UpdateInfo;->findByName(Ljava/util/Collection;Ljava/lang/String;)Lmiuix/animation/listener/UpdateInfo;
 
@@ -55,7 +55,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView$b;->a:Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;
 
-    iput p1, p0, Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;->g0:I
+    iput p1, p0, Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;->f0:I
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 

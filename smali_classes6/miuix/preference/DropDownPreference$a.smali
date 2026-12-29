@@ -115,7 +115,7 @@
 
     invoke-virtual {p1, p3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     const-string p0, "DropDownPreference"
@@ -124,7 +124,6 @@
 
     invoke-static {p0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_1
     return-void
 .end method
 

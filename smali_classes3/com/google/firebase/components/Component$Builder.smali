@@ -436,21 +436,21 @@
 
     invoke-static {v0, v1}, Lcom/google/firebase/components/Preconditions;->checkState(ZLjava/lang/String;)V
 
-    new-instance v0, Lcom/google/firebase/components/Component;
+    new-instance v2, Lcom/google/firebase/components/Component;
 
     iget-object v3, p0, Lcom/google/firebase/components/Component$Builder;->name:Ljava/lang/String;
 
     new-instance v4, Ljava/util/HashSet;
 
-    iget-object v1, p0, Lcom/google/firebase/components/Component$Builder;->providedInterfaces:Ljava/util/Set;
+    iget-object v0, p0, Lcom/google/firebase/components/Component$Builder;->providedInterfaces:Ljava/util/Set;
 
-    invoke-direct {v4, v1}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v4, v0}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
     new-instance v5, Ljava/util/HashSet;
 
-    iget-object v1, p0, Lcom/google/firebase/components/Component$Builder;->dependencies:Ljava/util/Set;
+    iget-object v0, p0, Lcom/google/firebase/components/Component$Builder;->dependencies:Ljava/util/Set;
 
-    invoke-direct {v5, v1}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v5, v0}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
     iget v6, p0, Lcom/google/firebase/components/Component$Builder;->instantiation:I
 
@@ -462,11 +462,9 @@
 
     const/4 v10, 0x0
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v10}, Lcom/google/firebase/components/Component;-><init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;IILcom/google/firebase/components/ComponentFactory;Ljava/util/Set;Lcom/google/firebase/components/Component$1;)V
 
-    return-object v0
+    return-object v2
 .end method
 
 .method public eagerInDefaultApp()Lcom/google/firebase/components/Component$Builder;

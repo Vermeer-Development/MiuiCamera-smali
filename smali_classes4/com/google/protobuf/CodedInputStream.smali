@@ -415,14 +415,12 @@
 .end method
 
 .method public static newInstance([BIIZ)Lcom/google/protobuf/CodedInputStream;
-    .locals 7
+    .locals 6
 
     .line 16
-    new-instance v6, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;
+    new-instance v0, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;
 
     const/4 v5, 0x0
-
-    move-object v0, v6
 
     move-object v1, p0
 
@@ -436,14 +434,16 @@
 
     .line 17
     :try_start_0
-    invoke-virtual {v6, p2}, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;->pushLimit(I)I
+    invoke-virtual {v0, v3}, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;->pushLimit(I)I
     :try_end_0
     .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
 
-    return-object v6
+    return-object v0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 18
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -962,7 +962,7 @@
 
     const-string v0, "Recursion limit cannot be negative: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -987,7 +987,7 @@
 
     const-string v0, "Size limit cannot be negative: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

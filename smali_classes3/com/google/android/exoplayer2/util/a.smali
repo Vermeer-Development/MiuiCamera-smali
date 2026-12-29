@@ -3,44 +3,34 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/os/Handler$Callback;
 
 
 # instance fields
-.field public final synthetic a:Ljava/util/concurrent/CopyOnWriteArraySet;
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Lcom/google/android/exoplayer2/util/ListenerSet$Event;
+.field public final synthetic a:Lcom/google/android/exoplayer2/util/ListenerSet;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/util/concurrent/CopyOnWriteArraySet;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
+.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/util/ListenerSet;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/android/exoplayer2/util/a;->a:Ljava/util/concurrent/CopyOnWriteArraySet;
-
-    iput p2, p0, Lcom/google/android/exoplayer2/util/a;->b:I
-
-    iput-object p3, p0, Lcom/google/android/exoplayer2/util/a;->c:Lcom/google/android/exoplayer2/util/ListenerSet$Event;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/util/a;->a:Lcom/google/android/exoplayer2/util/ListenerSet;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final handleMessage(Landroid/os/Message;)Z
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/util/a;->a:Ljava/util/concurrent/CopyOnWriteArraySet;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/util/a;->a:Lcom/google/android/exoplayer2/util/ListenerSet;
 
-    iget v1, p0, Lcom/google/android/exoplayer2/util/a;->b:I
+    invoke-static {p0, p1}, Lcom/google/android/exoplayer2/util/ListenerSet;->b(Lcom/google/android/exoplayer2/util/ListenerSet;Landroid/os/Message;)Z
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/util/a;->c:Lcom/google/android/exoplayer2/util/ListenerSet$Event;
+    move-result p0
 
-    invoke-static {v0, v1, p0}, Lcom/google/android/exoplayer2/util/ListenerSet;->a(Ljava/util/concurrent/CopyOnWriteArraySet;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
-
-    return-void
+    return p0
 .end method

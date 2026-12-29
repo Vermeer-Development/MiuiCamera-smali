@@ -84,7 +84,7 @@
 
     if-eqz p0, :cond_0
 
-    move v2, v3
+    return v3
 
     :cond_0
     return v2
@@ -123,7 +123,7 @@
 
     if-lez p0, :cond_3
 
-    move v2, v3
+    return v3
 
     :cond_3
     return v2

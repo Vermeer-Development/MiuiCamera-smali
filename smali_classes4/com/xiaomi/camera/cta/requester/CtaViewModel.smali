@@ -48,7 +48,7 @@
 # instance fields
 .field public final a:Landroidx/lifecycle/SavedStateHandle;
 
-.field public final b:LVg/C;
+.field public final b:LYg/F;
 
 
 # direct methods
@@ -85,11 +85,11 @@
     sget-object p1, Lcom/xiaomi/camera/cta/requester/CtaViewModel$a$a;->a:Lcom/xiaomi/camera/cta/requester/CtaViewModel$a$a;
 
     :goto_0
-    invoke-static {p1}, LVg/D;->a(Ljava/lang/Object;)LVg/C;
+    invoke-static {p1}, LYg/G;->a(Ljava/lang/Object;)LYg/F;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->b:LVg/C;
+    iput-object p1, p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->b:LYg/F;
 
     return-void
 .end method
@@ -104,9 +104,9 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     :cond_0
-    iget-object v0, p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->b:LVg/C;
+    iget-object v0, p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->b:LYg/F;
 
-    invoke-virtual {v0}, LVg/C;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LYg/F;->getValue()Ljava/lang/Object;
 
     move-result-object v1
 
@@ -150,7 +150,7 @@
 
     invoke-virtual {v3, v4, v2}, Landroidx/lifecycle/SavedStateHandle;->set(Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-virtual {v0, v1, p1}, LVg/C;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1, p1}, LYg/F;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 

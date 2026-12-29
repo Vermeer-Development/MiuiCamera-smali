@@ -48,11 +48,7 @@
 .end method
 
 .method public final getCount()I
-    .locals 1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$a;->b:Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .locals 0
 
     iget-object p0, p0, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$a;->a:Ljava/util/ArrayList;
 
@@ -86,7 +82,7 @@
 
     const/4 v5, 0x0
 
-    invoke-static {v1, v4, v1, v5}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {v1, v4, v1, v5}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object v4
 
@@ -163,8 +159,6 @@
     check-cast v14, Landroid/widget/TextView;
 
     iget-object v0, v0, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$a;->b:Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const v15, 0x7f0b03d8
 
@@ -327,7 +321,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    const v7, 0x7f140a73
+    const v7, 0x7f140b42
 
     invoke-virtual {v0, v7}, Landroidx/fragment/app/Fragment;->getText(I)Ljava/lang/CharSequence;
 
@@ -361,7 +355,7 @@
 
     invoke-virtual {v4, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    invoke-static/range {p2 .. p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
@@ -387,11 +381,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

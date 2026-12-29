@@ -55,9 +55,6 @@
             "TN;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private predecessorCount:I
@@ -80,10 +77,6 @@
 
 .method private constructor <init>(Ljava/util/Map;Ljava/util/List;II)V
     .locals 1
-    .param p2    # Ljava/util/List;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -146,6 +139,16 @@
     return-void
 .end method
 
+.method public static synthetic a(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/DirectedGraphConnections;->lambda$incidentEdgeIterator$0(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public static synthetic access$000(Lcom/google/common/graph/DirectedGraphConnections;)Ljava/util/List;
     .locals 0
 
@@ -198,12 +201,28 @@
     return p0
 .end method
 
+.method public static synthetic b(Ljava/lang/Object;Lcom/google/common/graph/DirectedGraphConnections$NodeConnection;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/DirectedGraphConnections;->lambda$incidentEdgeIterator$2(Ljava/lang/Object;Lcom/google/common/graph/DirectedGraphConnections$NodeConnection;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic c(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/DirectedGraphConnections;->lambda$incidentEdgeIterator$1(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method private static isPredecessor(Ljava/lang/Object;)Z
     .locals 1
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-object v0, Lcom/google/common/graph/DirectedGraphConnections;->PRED:Ljava/lang/Object;
 
@@ -218,22 +237,17 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
 .method private static isSuccessor(Ljava/lang/Object;)Z
     .locals 1
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-object v0, Lcom/google/common/graph/DirectedGraphConnections;->PRED:Ljava/lang/Object;
 
@@ -243,13 +257,57 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
+.end method
+
+.method private static synthetic lambda$incidentEdgeIterator$0(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-static {p1, p0}, Lcom/google/common/graph/EndpointPair;->ordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$incidentEdgeIterator$1(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/EndpointPair;->ordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$incidentEdgeIterator$2(Ljava/lang/Object;Lcom/google/common/graph/DirectedGraphConnections$NodeConnection;)Lcom/google/common/graph/EndpointPair;
+    .locals 1
+
+    instance-of v0, p1, Lcom/google/common/graph/DirectedGraphConnections$NodeConnection$Succ;
+
+    if-eqz v0, :cond_0
+
+    iget-object p1, p1, Lcom/google/common/graph/DirectedGraphConnections$NodeConnection;->node:Ljava/lang/Object;
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/EndpointPair;->ordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    iget-object p1, p1, Lcom/google/common/graph/DirectedGraphConnections$NodeConnection;->node:Ljava/lang/Object;
+
+    invoke-static {p1, p0}, Lcom/google/common/graph/EndpointPair;->ordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method public static of(Lcom/google/common/graph/ElementOrder;)Lcom/google/common/graph/DirectedGraphConnections;
@@ -268,7 +326,7 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/google/common/graph/DirectedGraphConnections$8;->$SwitchMap$com$google$common$graph$ElementOrder$Type:[I
+    sget-object v0, Lcom/google/common/graph/DirectedGraphConnections$5;->$SwitchMap$com$google$common$graph$ElementOrder$Type:[I
 
     invoke-virtual {p0}, Lcom/google/common/graph/ElementOrder;->type()Lcom/google/common/graph/ElementOrder$Type;
 
@@ -566,7 +624,7 @@
 
     invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     if-eq p2, v0, :cond_2
@@ -599,7 +657,6 @@
     invoke-interface {p0, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -609,9 +666,6 @@
         value = {
             "(TN;TV;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object v0, p0, Lcom/google/common/graph/DirectedGraphConnections;->adjacentNodeValues:Ljava/util/Map;
@@ -690,13 +744,10 @@
     :cond_3
     if-nez v0, :cond_4
 
-    goto :goto_2
+    return-object v1
 
     :cond_4
-    move-object v1, v0
-
-    :goto_2
-    return-object v1
+    return-object v0
 .end method
 
 .method public adjacentNodes()Ljava/util/Set;
@@ -758,9 +809,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/graph/DirectedGraphConnections$4;
+    new-instance v1, Lcom/google/common/graph/g;
 
-    invoke-direct {v1, p0, p1}, Lcom/google/common/graph/DirectedGraphConnections$4;-><init>(Lcom/google/common/graph/DirectedGraphConnections;Ljava/lang/Object;)V
+    invoke-direct {v1, p1}, Lcom/google/common/graph/g;-><init>(Ljava/lang/Object;)V
 
     invoke-static {v0, v1}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
 
@@ -774,9 +825,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/google/common/graph/DirectedGraphConnections$5;
+    new-instance v2, Lcom/google/common/graph/h;
 
-    invoke-direct {v2, p0, p1}, Lcom/google/common/graph/DirectedGraphConnections$5;-><init>(Lcom/google/common/graph/DirectedGraphConnections;Ljava/lang/Object;)V
+    invoke-direct {v2, p1}, Lcom/google/common/graph/h;-><init>(Ljava/lang/Object;)V
 
     invoke-static {v1, v2}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
 
@@ -793,9 +844,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/graph/DirectedGraphConnections$6;
+    new-instance v1, Lcom/google/common/graph/i;
 
-    invoke-direct {v1, p0, p1}, Lcom/google/common/graph/DirectedGraphConnections$6;-><init>(Lcom/google/common/graph/DirectedGraphConnections;Ljava/lang/Object;)V
+    invoke-direct {v1, p1}, Lcom/google/common/graph/i;-><init>(Ljava/lang/Object;)V
 
     invoke-static {v0, v1}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
 
@@ -808,9 +859,9 @@
 
     invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
-    new-instance v1, Lcom/google/common/graph/DirectedGraphConnections$7;
+    new-instance v1, Lcom/google/common/graph/DirectedGraphConnections$4;
 
-    invoke-direct {v1, p0, p1, v0}, Lcom/google/common/graph/DirectedGraphConnections$7;-><init>(Lcom/google/common/graph/DirectedGraphConnections;Ljava/util/Iterator;Ljava/util/concurrent/atomic/AtomicBoolean;)V
+    invoke-direct {v1, p0, p1, v0}, Lcom/google/common/graph/DirectedGraphConnections$4;-><init>(Lcom/google/common/graph/DirectedGraphConnections;Ljava/util/Iterator;Ljava/util/concurrent/atomic/AtomicBoolean;)V
 
     return-object v1
 .end method
@@ -906,9 +957,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     iget-object v0, p0, Lcom/google/common/graph/DirectedGraphConnections;->adjacentNodeValues:Ljava/util/Map;
@@ -979,13 +1027,10 @@
     :cond_3
     if-nez v0, :cond_4
 
-    goto :goto_2
+    return-object v1
 
     :cond_4
-    move-object v1, v0
-
-    :goto_2
-    return-object v1
+    return-object v0
 .end method
 
 .method public successors()Ljava/util/Set;
@@ -1011,9 +1056,6 @@
         value = {
             "(TN;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;

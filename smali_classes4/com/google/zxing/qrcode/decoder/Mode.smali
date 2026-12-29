@@ -81,7 +81,9 @@
 
     sput-object v2, Lcom/google/zxing/qrcode/decoder/Mode;->NUMERIC:Lcom/google/zxing/qrcode/decoder/Mode;
 
-    new-instance v3, Lcom/google/zxing/qrcode/decoder/Mode;
+    move-object v3, v2
+
+    new-instance v2, Lcom/google/zxing/qrcode/decoder/Mode;
 
     const/16 v6, 0x9
 
@@ -97,11 +99,13 @@
 
     const/4 v10, 0x2
 
-    invoke-direct {v3, v9, v10, v7, v10}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
+    invoke-direct {v2, v9, v10, v7, v10}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
 
-    sput-object v3, Lcom/google/zxing/qrcode/decoder/Mode;->ALPHANUMERIC:Lcom/google/zxing/qrcode/decoder/Mode;
+    sput-object v2, Lcom/google/zxing/qrcode/decoder/Mode;->ALPHANUMERIC:Lcom/google/zxing/qrcode/decoder/Mode;
 
-    new-instance v7, Lcom/google/zxing/qrcode/decoder/Mode;
+    move-object v7, v3
+
+    new-instance v3, Lcom/google/zxing/qrcode/decoder/Mode;
 
     const/4 v9, 0x3
 
@@ -111,9 +115,9 @@
 
     const-string v11, "STRUCTURED_APPEND"
 
-    invoke-direct {v7, v11, v9, v10, v9}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
+    invoke-direct {v3, v11, v9, v10, v9}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
 
-    sput-object v7, Lcom/google/zxing/qrcode/decoder/Mode;->STRUCTURED_APPEND:Lcom/google/zxing/qrcode/decoder/Mode;
+    sput-object v3, Lcom/google/zxing/qrcode/decoder/Mode;->STRUCTURED_APPEND:Lcom/google/zxing/qrcode/decoder/Mode;
 
     new-instance v9, Lcom/google/zxing/qrcode/decoder/Mode;
 
@@ -163,63 +167,55 @@
 
     sput-object v12, Lcom/google/zxing/qrcode/decoder/Mode;->KANJI:Lcom/google/zxing/qrcode/decoder/Mode;
 
-    new-instance v8, Lcom/google/zxing/qrcode/decoder/Mode;
+    move-object v4, v7
 
-    const-string v4, "FNC1_FIRST_POSITION"
+    new-instance v7, Lcom/google/zxing/qrcode/decoder/Mode;
+
+    const-string v8, "FNC1_FIRST_POSITION"
 
     filled-new-array {v1, v1, v1}, [I
 
     move-result-object v13
 
-    invoke-direct {v8, v4, v15, v13, v14}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
+    invoke-direct {v7, v8, v15, v13, v14}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
 
-    sput-object v8, Lcom/google/zxing/qrcode/decoder/Mode;->FNC1_FIRST_POSITION:Lcom/google/zxing/qrcode/decoder/Mode;
+    sput-object v7, Lcom/google/zxing/qrcode/decoder/Mode;->FNC1_FIRST_POSITION:Lcom/google/zxing/qrcode/decoder/Mode;
 
-    new-instance v13, Lcom/google/zxing/qrcode/decoder/Mode;
+    new-instance v8, Lcom/google/zxing/qrcode/decoder/Mode;
 
-    const-string v4, "FNC1_SECOND_POSITION"
+    const-string v13, "FNC1_SECOND_POSITION"
 
     filled-new-array {v1, v1, v1}, [I
 
     move-result-object v1
 
-    invoke-direct {v13, v4, v11, v1, v6}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
+    invoke-direct {v8, v13, v11, v1, v6}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
 
-    sput-object v13, Lcom/google/zxing/qrcode/decoder/Mode;->FNC1_SECOND_POSITION:Lcom/google/zxing/qrcode/decoder/Mode;
+    sput-object v8, Lcom/google/zxing/qrcode/decoder/Mode;->FNC1_SECOND_POSITION:Lcom/google/zxing/qrcode/decoder/Mode;
 
-    new-instance v14, Lcom/google/zxing/qrcode/decoder/Mode;
-
-    const-string v1, "HANZI"
-
-    const/16 v4, 0xa
-
-    filled-new-array {v11, v4, v5}, [I
-
-    move-result-object v4
-
-    const/16 v5, 0xd
-
-    invoke-direct {v14, v1, v6, v4, v5}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
-
-    sput-object v14, Lcom/google/zxing/qrcode/decoder/Mode;->HANZI:Lcom/google/zxing/qrcode/decoder/Mode;
-
-    move-object v1, v2
-
-    move-object v2, v3
-
-    move-object v3, v7
+    move-object v1, v4
 
     move-object v4, v9
+
+    new-instance v9, Lcom/google/zxing/qrcode/decoder/Mode;
+
+    const-string v13, "HANZI"
+
+    const/16 v14, 0xa
+
+    filled-new-array {v11, v14, v5}, [I
+
+    move-result-object v5
+
+    const/16 v11, 0xd
+
+    invoke-direct {v9, v13, v6, v5, v11}, Lcom/google/zxing/qrcode/decoder/Mode;-><init>(Ljava/lang/String;I[II)V
+
+    sput-object v9, Lcom/google/zxing/qrcode/decoder/Mode;->HANZI:Lcom/google/zxing/qrcode/decoder/Mode;
 
     move-object v5, v10
 
     move-object v6, v12
-
-    move-object v7, v8
-
-    move-object v8, v13
-
-    move-object v9, v14
 
     filled-new-array/range {v0 .. v9}, [Lcom/google/zxing/qrcode/decoder/Mode;
 

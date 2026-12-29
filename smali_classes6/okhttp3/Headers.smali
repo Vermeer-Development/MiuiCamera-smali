@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Ljava/lang/Iterable;
-.implements LAf/a;
+.implements LDf/a;
 
 
 # annotations
@@ -19,13 +19,13 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/lang/Iterable<",
-        "Lkf/j<",
+        "Lnf/h<",
         "+",
         "Ljava/lang/String;",
         "+",
         "Ljava/lang/String;",
         ">;>;",
-        "LAf/a;"
+        "LDf/a;"
     }
 .end annotation
 
@@ -36,7 +36,7 @@
     d2 = {
         "Lokhttp3/Headers;",
         "",
-        "Lkf/j;",
+        "Lnf/h;",
         "",
         "",
         "namesAndValues",
@@ -252,12 +252,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -294,14 +293,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p0}, Lokhttp3/internal/http/DatesKt;->toHttpDateOrNull(Ljava/lang/String;)Ljava/util/Date;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -322,14 +320,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/Date;->toInstant()Ljava/time/Instant;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -351,7 +348,7 @@
         value = {
             "()",
             "Ljava/util/Iterator<",
-            "Lkf/j<",
+            "Lnf/h<",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
             ">;>;"
@@ -362,7 +359,7 @@
 
     move-result v0
 
-    new-array v1, v0, [Lkf/j;
+    new-array v1, v0, [Lnf/h;
 
     const/4 v2, 0x0
 
@@ -377,9 +374,9 @@
 
     move-result-object v4
 
-    new-instance v5, Lkf/j;
+    new-instance v5, Lnf/h;
 
-    invoke-direct {v5, v3, v4}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v3, v4}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     aput-object v5, v1, v2
 
@@ -388,7 +385,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v1}, LE2/w;->n([Ljava/lang/Object;)Lkotlin/jvm/internal/c;
+    invoke-static {v1}, LC/r2;->r([Ljava/lang/Object;)Lkotlin/jvm/internal/c;
 
     move-result-object p0
 
@@ -420,9 +417,9 @@
 
     new-instance v0, Ljava/util/TreeSet;
 
-    invoke-static {}, LQg/l;->C()Ljava/util/Comparator;
+    invoke-static {}, LTg/l;->r()V
 
-    move-result-object v1
+    sget-object v1, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
 
     invoke-direct {v0, v1}, Ljava/util/TreeSet;-><init>(Ljava/util/Comparator;)V
 
@@ -452,7 +449,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "unmodifiableSet(result)"
+    const-string v0, "unmodifiableSet(result)"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -474,7 +471,7 @@
 
     iget-object p0, p0, Lokhttp3/Headers;->namesAndValues:[Ljava/lang/String;
 
-    invoke-static {v1, p0}, Llf/r;->D(Ljava/util/Collection;[Ljava/lang/Object;)V
+    invoke-static {v1, p0}, Lof/s;->F(Ljava/util/Collection;[Ljava/lang/Object;)V
 
     return-object v0
 .end method
@@ -506,9 +503,9 @@
 
     new-instance v0, Ljava/util/TreeMap;
 
-    invoke-static {}, LQg/l;->C()Ljava/util/Comparator;
+    invoke-static {}, LTg/l;->r()V
 
-    move-result-object v1
+    sget-object v1, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
 
     invoke-direct {v0, v1}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
 
@@ -537,7 +534,7 @@
 
     move-result-object v4
 
-    const-string/jumbo v5, "this as java.lang.String).toLowerCase(locale)"
+    const-string v5, "this as java.lang.String).toLowerCase(locale)"
 
     invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -610,7 +607,7 @@
 
     if-eqz v4, :cond_0
 
-    const-string/jumbo v2, "\u2588\u2588"
+    const-string v2, "\u2588\u2588"
 
     :cond_0
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -716,15 +713,14 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "{\n      Collections.unmodifiableList(result)\n    }"
+    const-string p1, "{\n      Collections.unmodifiableList(result)\n    }"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
-    :goto_1
     return-object p0
 .end method

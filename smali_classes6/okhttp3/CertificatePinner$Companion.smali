@@ -85,7 +85,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "sha256/"
+    const-string p1, "sha256/"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 

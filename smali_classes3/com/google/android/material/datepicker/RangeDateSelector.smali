@@ -215,12 +215,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -273,7 +272,7 @@
 
     iput-object p1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->error:Ljava/lang/CharSequence;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p2}, Lcom/google/android/material/textfield/TextInputLayout;->getError()Ljava/lang/CharSequence;
@@ -292,14 +291,13 @@
 
     iput-object p1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->error:Ljava/lang/CharSequence;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p1, 0x0
 
     iput-object p1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->error:Ljava/lang/CharSequence;
 
-    :goto_0
     return-void
 .end method
 
@@ -477,7 +475,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->error:Ljava/lang/CharSequence;
@@ -486,7 +484,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -792,17 +789,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public onCreateTextInputView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;Lcom/google/android/material/datepicker/CalendarConstraints;Lcom/google/android/material/datepicker/OnSelectionChangedListener;)Landroid/view/View;
-    .locals 17
+    .locals 10
     .param p1    # Landroid/view/LayoutInflater;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -835,199 +831,175 @@
         }
     .end annotation
 
-    move-object/from16 v9, p0
+    sget p3, Lcom/google/android/material/R$layout;->mtrl_picker_text_input_date_range:I
 
-    sget v0, Lcom/google/android/material/R$layout;->mtrl_picker_text_input_date_range:I
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    invoke-virtual {p1, p3, p2, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    move-object/from16 v2, p1
+    move-result-object p1
 
-    move-object/from16 v3, p2
+    sget p2, Lcom/google/android/material/R$id;->mtrl_picker_text_input_range_start:I
 
-    invoke-virtual {v2, v0, v3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v10
+    move-result-object p2
 
-    sget v0, Lcom/google/android/material/R$id;->mtrl_picker_text_input_range_start:I
+    move-object v5, p2
 
-    invoke-virtual {v10, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    check-cast v5, Lcom/google/android/material/textfield/TextInputLayout;
 
-    move-result-object v0
+    sget p2, Lcom/google/android/material/R$id;->mtrl_picker_text_input_range_end:I
 
-    move-object v11, v0
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    check-cast v11, Lcom/google/android/material/textfield/TextInputLayout;
+    move-result-object p2
 
-    sget v0, Lcom/google/android/material/R$id;->mtrl_picker_text_input_range_end:I
+    move-object v8, p2
 
-    invoke-virtual {v10, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    check-cast v8, Lcom/google/android/material/textfield/TextInputLayout;
 
-    move-result-object v0
+    invoke-virtual {v5}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
 
-    move-object v12, v0
+    move-result-object p2
 
-    check-cast v12, Lcom/google/android/material/textfield/TextInputLayout;
+    invoke-virtual {v8}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
 
-    invoke-virtual {v11}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
-
-    move-result-object v13
-
-    invoke-virtual {v12}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
-
-    move-result-object v14
+    move-result-object p3
 
     invoke-static {}, Lcom/google/android/material/internal/ManufacturerUtils;->isDateInputKeyboardMissingSeparatorCharacters()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    const/16 v0, 0x11
+    const/16 v1, 0x11
 
-    invoke-virtual {v13, v0}, Landroid/widget/TextView;->setInputType(I)V
+    invoke-virtual {p2, v1}, Landroid/widget/TextView;->setInputType(I)V
 
-    invoke-virtual {v14, v0}, Landroid/widget/TextView;->setInputType(I)V
+    invoke-virtual {p3, v1}, Landroid/widget/TextView;->setInputType(I)V
 
     :cond_0
-    invoke-virtual {v10}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object v1
 
     sget v2, Lcom/google/android/material/R$string;->mtrl_picker_invalid_range:I
 
-    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    iput-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->invalidRangeStartError:Ljava/lang/String;
+    iput-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->invalidRangeStartError:Ljava/lang/String;
 
-    iget-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->textInputFormat:Ljava/text/SimpleDateFormat;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->textInputFormat:Ljava/text/SimpleDateFormat;
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
     :cond_1
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
     :goto_0
-    move-object v15, v0
+    move-object v4, v1
 
     goto :goto_1
 
     :cond_2
     invoke-static {}, Lcom/google/android/material/datepicker/UtcDates;->getDefaultTextInputFormat()Ljava/text/SimpleDateFormat;
 
-    move-result-object v0
+    move-result-object v1
 
     goto :goto_0
 
     :goto_1
-    iget-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedStartItem:Ljava/lang/Long;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedStartItem:Ljava/lang/Long;
 
-    if-eqz v0, :cond_3
+    if-eqz v1, :cond_3
 
-    invoke-virtual {v15, v0}, Ljava/text/Format;->format(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v4, v1}, Ljava/text/Format;->format(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v13, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p2, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedStartItem:Ljava/lang/Long;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedStartItem:Ljava/lang/Long;
 
-    iput-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->proposedTextStart:Ljava/lang/Long;
+    iput-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->proposedTextStart:Ljava/lang/Long;
 
     :cond_3
-    iget-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedEndItem:Ljava/lang/Long;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedEndItem:Ljava/lang/Long;
 
-    if-eqz v0, :cond_4
+    if-eqz v1, :cond_4
 
-    invoke-virtual {v15, v0}, Ljava/text/Format;->format(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v4, v1}, Ljava/text/Format;->format(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v14, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p3, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedEndItem:Ljava/lang/Long;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedEndItem:Ljava/lang/Long;
 
-    iput-object v0, v9, Lcom/google/android/material/datepicker/RangeDateSelector;->proposedTextEnd:Ljava/lang/Long;
+    iput-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->proposedTextEnd:Ljava/lang/Long;
 
     :cond_4
-    if-eqz v1, :cond_5
+    if-eqz v0, :cond_5
 
-    invoke-virtual {v15}, Ljava/text/SimpleDateFormat;->toPattern()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/text/SimpleDateFormat;->toPattern()Ljava/lang/String;
 
     move-result-object v0
 
     :goto_2
-    move-object v8, v0
+    move-object v3, v0
 
     goto :goto_3
 
     :cond_5
-    invoke-virtual {v10}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    invoke-static {v0, v15}, Lcom/google/android/material/datepicker/UtcDates;->getDefaultTextInputHint(Landroid/content/res/Resources;Ljava/text/SimpleDateFormat;)Ljava/lang/String;
+    invoke-static {v0, v4}, Lcom/google/android/material/datepicker/UtcDates;->getDefaultTextInputHint(Landroid/content/res/Resources;Ljava/text/SimpleDateFormat;)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_2
 
     :goto_3
-    invoke-virtual {v11, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v5, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
 
-    invoke-virtual {v12, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v8, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
 
-    new-instance v7, Lcom/google/android/material/datepicker/RangeDateSelector$1;
+    new-instance v1, Lcom/google/android/material/datepicker/RangeDateSelector$1;
 
-    move-object v0, v7
+    move-object v7, v5
 
-    move-object/from16 v1, p0
+    move-object v2, p0
 
-    move-object v2, v8
+    move-object v6, p4
 
-    move-object v3, v15
+    move-object v9, p5
 
-    move-object v4, v11
+    invoke-direct/range {v1 .. v9}, Lcom/google/android/material/datepicker/RangeDateSelector$1;-><init>(Lcom/google/android/material/datepicker/RangeDateSelector;Ljava/lang/String;Ljava/text/DateFormat;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/CalendarConstraints;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/OnSelectionChangedListener;)V
 
-    move-object/from16 v5, p4
+    invoke-virtual {p2, v1}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
-    move-object v6, v11
+    new-instance v1, Lcom/google/android/material/datepicker/RangeDateSelector$2;
 
-    move-object v9, v7
+    move-object v5, v8
 
-    move-object v7, v12
+    invoke-direct/range {v1 .. v9}, Lcom/google/android/material/datepicker/RangeDateSelector$2;-><init>(Lcom/google/android/material/datepicker/RangeDateSelector;Ljava/lang/String;Ljava/text/DateFormat;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/CalendarConstraints;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/OnSelectionChangedListener;)V
 
-    move-object/from16 v16, v8
+    invoke-virtual {p3, v1}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
-    move-object/from16 v8, p5
+    filled-new-array {p2, p3}, [Landroid/widget/EditText;
 
-    invoke-direct/range {v0 .. v8}, Lcom/google/android/material/datepicker/RangeDateSelector$1;-><init>(Lcom/google/android/material/datepicker/RangeDateSelector;Ljava/lang/String;Ljava/text/DateFormat;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/CalendarConstraints;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/OnSelectionChangedListener;)V
+    move-result-object p0
 
-    invoke-virtual {v13, v9}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
+    invoke-static {p0}, Lcom/google/android/material/datepicker/DateSelector;->showKeyboardWithAutoHideBehavior([Landroid/widget/EditText;)V
 
-    new-instance v9, Lcom/google/android/material/datepicker/RangeDateSelector$2;
-
-    move-object v0, v9
-
-    move-object/from16 v2, v16
-
-    move-object v4, v12
-
-    invoke-direct/range {v0 .. v8}, Lcom/google/android/material/datepicker/RangeDateSelector$2;-><init>(Lcom/google/android/material/datepicker/RangeDateSelector;Ljava/lang/String;Ljava/text/DateFormat;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/CalendarConstraints;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/textfield/TextInputLayout;Lcom/google/android/material/datepicker/OnSelectionChangedListener;)V
-
-    invoke-virtual {v14, v9}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
-
-    filled-new-array {v13, v14}, [Landroid/widget/EditText;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lcom/google/android/material/datepicker/DateSelector;->showKeyboardWithAutoHideBehavior([Landroid/widget/EditText;)V
-
-    return-object v10
+    return-object p1
 .end method
 
 .method public select(J)V
@@ -1043,7 +1015,7 @@
 
     iput-object p1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedStartItem:Ljava/lang/Long;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedEndItem:Ljava/lang/Long;
@@ -1066,7 +1038,7 @@
 
     iput-object p1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedEndItem:Ljava/lang/Long;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v0, 0x0
@@ -1079,7 +1051,6 @@
 
     iput-object p1, p0, Lcom/google/android/material/datepicker/RangeDateSelector;->selectedStartItem:Ljava/lang/Long;
 
-    :goto_0
     return-void
 .end method
 

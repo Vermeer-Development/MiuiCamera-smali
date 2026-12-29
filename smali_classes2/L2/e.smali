@@ -1,89 +1,94 @@
-.class public final LL2/e;
+.class public final synthetic LL2/e;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+.implements LCf/l;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, LL2/e;->a:I
 
-    iput-object p1, p0, LL2/e;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onGlobalLayout()V
-    .locals 4
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    iget-object v0, p0, LL2/e;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+    iget p0, p0, LL2/e;->a:I
 
-    iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
+    packed-switch p0, :pswitch_data_0
 
-    const/4 v2, 0x0
+    check-cast p1, LX3/d;
 
-    const-string/jumbo v3, "watermarkIconContainer"
-
-    if-eqz v1, :cond_2
-
-    invoke-virtual {v1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    move-result-object v1
-
-    invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    iget-object p0, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
-
-    if-eqz p0, :cond_1
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, -0x1
-
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-static {p1}, Lcom/xiaomi/camera/module/PhotoBase;->A7(LX3/d;)Lnf/x;
 
     move-result-object p0
 
-    iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->b:Landroid/widget/HorizontalScrollView;
+    return-object p0
 
-    if-eqz v1, :cond_0
+    :pswitch_0
+    check-cast p1, Loa/h;
 
-    new-instance v2, LAb/u;
+    invoke-virtual {p1}, Loa/h;->c()V
 
-    const/4 v3, 0x3
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
-    invoke-direct {v2, v3, v0, p0}, LAb/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    return-object p0
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    :pswitch_1
+    check-cast p1, LX3/B;
 
-    return-void
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->Q7(LX3/B;)Lnf/x;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    check-cast p1, Ljava/lang/String;
+
+    sget p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomTextActivity;->u:I
+
+    const-string p0, "it"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    if-lez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
 
     :cond_0
-    const-string p0, "mScrollView"
+    const/4 p0, 0x0
 
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    throw v2
+    move-result-object p0
 
-    :cond_1
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    return-object p0
 
-    throw v2
-
-    :cond_2
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v2
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

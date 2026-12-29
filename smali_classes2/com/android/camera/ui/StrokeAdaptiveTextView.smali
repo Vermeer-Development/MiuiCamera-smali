@@ -140,7 +140,7 @@
 
     iput v0, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartY:F
 
-    goto :goto_1
+    return-void
 
     :cond_1
     and-int/lit8 v0, v0, 0x50
@@ -159,7 +159,7 @@
 
     iput v0, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartY:F
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroid/view/View;->getBaseline()I
@@ -170,7 +170,6 @@
 
     iput v0, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartY:F
 
-    :goto_1
     return-void
 .end method
 
@@ -325,7 +324,7 @@
 .method public init(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 2
 
-    sget-object v0, LA/H3;->StrokeAdaptiveTextView:[I
+    sget-object v0, LC/g3;->StrokeAdaptiveTextView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -401,69 +400,71 @@
 .end method
 
 .method public onDraw(Landroid/graphics/Canvas;)V
-    .locals 9
+    .locals 16
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->isOnlyShowIcon:Z
+    move-object/from16 v0, p0
 
-    if-eqz v0, :cond_0
+    iget-boolean v1, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->isOnlyShowIcon:Z
 
-    invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
+    if-eqz v1, :cond_0
+
+    invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
     return-void
 
     :cond_0
-    iget-boolean v0, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mEnableStroke:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mEnableStroke:Z
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
-    iget-object v2, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mText:Ljava/lang/CharSequence;
-
-    invoke-interface {v2}, Ljava/lang/CharSequence;->length()I
-
-    move-result v4
-
-    iget v5, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartX:F
-
-    iget v6, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartY:F
-
-    iget-object v7, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mStrokePaint:Landroid/text/TextPaint;
-
-    const/4 v3, 0x0
-
-    move-object v1, p1
-
-    invoke-virtual/range {v1 .. v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
-
-    :cond_1
-    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v0
-
-    invoke-virtual {p0}, Landroid/widget/TextView;->getCurrentTextColor()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-object v3, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mText:Ljava/lang/CharSequence;
+    iget-object v3, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mText:Ljava/lang/CharSequence;
 
     invoke-interface {v3}, Ljava/lang/CharSequence;->length()I
 
     move-result v5
 
-    iget v6, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartX:F
+    iget v6, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartX:F
 
-    iget v7, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartY:F
+    iget v7, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartY:F
 
-    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v8
+    iget-object v8, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mStrokePaint:Landroid/text/TextPaint;
 
     const/4 v4, 0x0
 
-    move-object v2, p1
+    move-object/from16 v2, p1
 
     invoke-virtual/range {v2 .. v8}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
+
+    :cond_1
+    invoke-virtual {v0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getCurrentTextColor()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget-object v10, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mText:Ljava/lang/CharSequence;
+
+    invoke-interface {v10}, Ljava/lang/CharSequence;->length()I
+
+    move-result v12
+
+    iget v13, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartX:F
+
+    iget v14, v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mDrawnStartY:F
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    move-result-object v15
+
+    const/4 v11, 0x0
+
+    move-object/from16 v9, p1
+
+    invoke-virtual/range {v9 .. v15}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
 
     return-void
 .end method

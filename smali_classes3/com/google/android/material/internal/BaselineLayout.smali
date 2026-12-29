@@ -121,7 +121,7 @@
 
     const/4 v3, 0x2
 
-    invoke-static {p4, v1, v3, p3}, LFa/b;->b(IIII)I
+    invoke-static {p4, v1, v3, p3}, LC/g2;->c(IIII)I
 
     move-result v3
 

@@ -89,7 +89,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
@@ -106,13 +106,10 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method private static toFileUri(Ljava/lang/String;)Landroid/net/Uri;

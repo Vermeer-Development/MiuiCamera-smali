@@ -1,17 +1,13 @@
 .class public final Lcom/android/camera/fragment/top/G;
-.super LF7/a;
+.super Landroidx/recyclerview/widget/LinearLayoutManager;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final c()V
+.method public final canScrollVertically()Z
     .locals 0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    const/4 p0, 0x0
 
-    move-result-object p0
-
-    invoke-virtual {p0}, Loc/c;->a()V
-
-    return-void
+    return p0
 .end method

@@ -302,1429 +302,1647 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 144
+    .locals 143
 
     new-instance v0, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+
+    const-string v2, "aliceBlue"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+
     new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v1, v2
+    const-string v3, "antiqueWhite"
 
-    const-string v3, "aliceBlue"
-
-    const/4 v4, 0x1
+    const/4 v4, 0x2
 
     invoke-direct {v2, v3, v4}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v3, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v2, v3
+    const-string v4, "aqua"
 
-    const-string v4, "antiqueWhite"
-
-    const/4 v5, 0x2
+    const/4 v5, 0x3
 
     invoke-direct {v3, v4, v5}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v4, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v3, v4
+    const-string v5, "aquamarine"
 
-    const-string v5, "aqua"
-
-    const/4 v6, 0x3
+    const/4 v6, 0x4
 
     invoke-direct {v4, v5, v6}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v5, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v4, v5
+    const-string v6, "azure"
 
-    const-string v6, "aquamarine"
-
-    const/4 v7, 0x4
+    const/4 v7, 0x5
 
     invoke-direct {v5, v6, v7}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v6, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v5, v6
+    const-string v7, "beige"
 
-    const-string v7, "azure"
-
-    const/4 v8, 0x5
+    const/4 v8, 0x6
 
     invoke-direct {v6, v7, v8}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v7, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v6, v7
+    const-string v8, "bisque"
 
-    const-string v8, "beige"
-
-    const/4 v9, 0x6
+    const/4 v9, 0x7
 
     invoke-direct {v7, v8, v9}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v8, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v7, v8
+    const-string v9, "black"
 
-    const-string v9, "bisque"
-
-    const/4 v10, 0x7
+    const/16 v10, 0x8
 
     invoke-direct {v8, v9, v10}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v9, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v8, v9
+    const-string v10, "blanchedAlmond"
 
-    const-string v10, "black"
-
-    const/16 v11, 0x8
+    const/16 v11, 0x9
 
     invoke-direct {v9, v10, v11}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v10, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v9, v10
+    const-string v11, "blue"
 
-    const-string v11, "blanchedAlmond"
-
-    const/16 v12, 0x9
+    const/16 v12, 0xa
 
     invoke-direct {v10, v11, v12}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v11, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v10, v11
+    const-string v12, "blueViolet"
 
-    const-string v12, "blue"
-
-    const/16 v13, 0xa
+    const/16 v13, 0xb
 
     invoke-direct {v11, v12, v13}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v12, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v11, v12
+    const-string v13, "brown"
 
-    const-string v13, "blueViolet"
-
-    const/16 v14, 0xb
+    const/16 v14, 0xc
 
     invoke-direct {v12, v13, v14}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v13, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v12, v13
+    const-string v14, "burlyWood"
 
-    const-string v14, "brown"
-
-    const/16 v15, 0xc
+    const/16 v15, 0xd
 
     invoke-direct {v13, v14, v15}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v14, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object v13, v14
-
-    const-string v15, "burlyWood"
-
-    move-object/from16 v141, v0
-
-    const/16 v0, 0xd
-
-    invoke-direct {v14, v15, v0}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
-
-    move-object v14, v0
-
     const-string v15, "cadetBlue"
 
-    move-object/from16 v142, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v14, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
-
-    move-object v15, v0
+    new-instance v15, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
     const-string v1, "chartreuse"
 
-    move-object/from16 v143, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xf
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v15, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v16, v0
+    const-string v2, "chocolate"
 
-    const-string v1, "chocolate"
+    move-object/from16 v18, v3
 
-    const/16 v2, 0x10
+    const/16 v3, 0x10
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v17, v0
+    const-string v3, "coral"
 
-    const-string v1, "coral"
+    move-object/from16 v19, v1
 
-    const/16 v2, 0x11
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v18, v0
+    const-string v3, "cornflowerBlue"
 
-    const-string v1, "cornflowerBlue"
+    move-object/from16 v20, v2
 
     const/16 v2, 0x12
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v19, v0
+    const-string v3, "cornsilk"
 
-    const-string v1, "cornsilk"
+    move-object/from16 v21, v1
 
-    const/16 v2, 0x13
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v20, v0
+    const-string v3, "crimson"
 
-    const-string v1, "crimson"
+    move-object/from16 v22, v2
 
     const/16 v2, 0x14
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v21, v0
+    const-string v3, "cyan"
 
-    const-string v1, "cyan"
+    move-object/from16 v23, v1
 
-    const/16 v2, 0x15
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v22, v0
+    const-string v3, "dkBlue"
 
-    const-string v1, "dkBlue"
+    move-object/from16 v24, v2
 
     const/16 v2, 0x16
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v23, v0
+    const-string v3, "dkCyan"
 
-    const-string v1, "dkCyan"
+    move-object/from16 v25, v1
 
-    const/16 v2, 0x17
+    const/16 v1, 0x17
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v24, v0
+    const-string v3, "dkGoldenrod"
 
-    const-string v1, "dkGoldenrod"
+    move-object/from16 v26, v2
 
     const/16 v2, 0x18
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v25, v0
+    const-string v3, "dkGray"
 
-    const-string v1, "dkGray"
+    move-object/from16 v27, v1
 
-    const/16 v2, 0x19
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v26, v0
+    const-string v3, "dkGreen"
 
-    const-string v1, "dkGreen"
+    move-object/from16 v28, v2
 
     const/16 v2, 0x1a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v27, v0
+    const-string v3, "dkKhaki"
 
-    const-string v1, "dkKhaki"
+    move-object/from16 v29, v1
 
-    const/16 v2, 0x1b
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v28, v0
+    const-string v3, "dkMagenta"
 
-    const-string v1, "dkMagenta"
+    move-object/from16 v30, v2
 
     const/16 v2, 0x1c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v29, v0
+    const-string v3, "dkOliveGreen"
 
-    const-string v1, "dkOliveGreen"
+    move-object/from16 v31, v1
 
-    const/16 v2, 0x1d
+    const/16 v1, 0x1d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v30, v0
+    const-string v3, "dkOrange"
 
-    const-string v1, "dkOrange"
+    move-object/from16 v32, v2
 
     const/16 v2, 0x1e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v31, v0
+    const-string v3, "dkOrchid"
 
-    const-string v1, "dkOrchid"
+    move-object/from16 v33, v1
 
-    const/16 v2, 0x1f
+    const/16 v1, 0x1f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v32, v0
+    const-string v3, "dkRed"
 
-    const-string v1, "dkRed"
+    move-object/from16 v34, v2
 
     const/16 v2, 0x20
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v33, v0
+    const-string v3, "dkSalmon"
 
-    const-string v1, "dkSalmon"
+    move-object/from16 v35, v1
 
-    const/16 v2, 0x21
+    const/16 v1, 0x21
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v34, v0
+    const-string v3, "dkSeaGreen"
 
-    const-string v1, "dkSeaGreen"
+    move-object/from16 v36, v2
 
     const/16 v2, 0x22
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v35, v0
+    const-string v3, "dkSlateBlue"
 
-    const-string v1, "dkSlateBlue"
+    move-object/from16 v37, v1
 
-    const/16 v2, 0x23
+    const/16 v1, 0x23
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v36, v0
+    const-string v3, "dkSlateGray"
 
-    const-string v1, "dkSlateGray"
+    move-object/from16 v38, v2
 
     const/16 v2, 0x24
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v37, v0
+    const-string v3, "dkTurquoise"
 
-    const-string v1, "dkTurquoise"
+    move-object/from16 v39, v1
 
-    const/16 v2, 0x25
+    const/16 v1, 0x25
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v38, v0
+    const-string v3, "dkViolet"
 
-    const-string v1, "dkViolet"
+    move-object/from16 v40, v2
 
     const/16 v2, 0x26
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v39, v0
+    const-string v3, "deepPink"
 
-    const-string v1, "deepPink"
+    move-object/from16 v41, v1
 
-    const/16 v2, 0x27
+    const/16 v1, 0x27
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v40, v0
+    const-string v3, "deepSkyBlue"
 
-    const-string v1, "deepSkyBlue"
+    move-object/from16 v42, v2
 
     const/16 v2, 0x28
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v41, v0
+    const-string v3, "dimGray"
 
-    const-string v1, "dimGray"
+    move-object/from16 v43, v1
 
-    const/16 v2, 0x29
+    const/16 v1, 0x29
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v42, v0
+    const-string v3, "dodgerBlue"
 
-    const-string v1, "dodgerBlue"
+    move-object/from16 v44, v2
 
     const/16 v2, 0x2a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v43, v0
+    const-string v3, "firebrick"
 
-    const-string v1, "firebrick"
+    move-object/from16 v45, v1
 
-    const/16 v2, 0x2b
+    const/16 v1, 0x2b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v44, v0
+    const-string v3, "floralWhite"
 
-    const-string v1, "floralWhite"
+    move-object/from16 v46, v2
 
     const/16 v2, 0x2c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v45, v0
+    const-string v3, "forestGreen"
 
-    const-string v1, "forestGreen"
+    move-object/from16 v47, v1
 
-    const/16 v2, 0x2d
+    const/16 v1, 0x2d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v46, v0
+    const-string v3, "fuchsia"
 
-    const-string v1, "fuchsia"
+    move-object/from16 v48, v2
 
     const/16 v2, 0x2e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v47, v0
+    const-string v3, "gainsboro"
 
-    const-string v1, "gainsboro"
+    move-object/from16 v49, v1
 
-    const/16 v2, 0x2f
+    const/16 v1, 0x2f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v48, v0
+    const-string v3, "ghostWhite"
 
-    const-string v1, "ghostWhite"
+    move-object/from16 v50, v2
 
     const/16 v2, 0x30
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v49, v0
+    const-string v3, "gold"
 
-    const-string v1, "gold"
+    move-object/from16 v51, v1
 
-    const/16 v2, 0x31
+    const/16 v1, 0x31
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v50, v0
+    const-string v3, "goldenrod"
 
-    const-string v1, "goldenrod"
+    move-object/from16 v52, v2
 
     const/16 v2, 0x32
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v51, v0
+    const-string v3, "gray"
 
-    const-string v1, "gray"
+    move-object/from16 v53, v1
 
-    const/16 v2, 0x33
+    const/16 v1, 0x33
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v52, v0
+    const-string v3, "green"
 
-    const-string v1, "green"
+    move-object/from16 v54, v2
 
     const/16 v2, 0x34
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v53, v0
+    const-string v3, "greenYellow"
 
-    const-string v1, "greenYellow"
+    move-object/from16 v55, v1
 
-    const/16 v2, 0x35
+    const/16 v1, 0x35
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v54, v0
+    const-string v3, "honeydew"
 
-    const-string v1, "honeydew"
+    move-object/from16 v56, v2
 
     const/16 v2, 0x36
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v55, v0
+    const-string v3, "hotPink"
 
-    const-string v1, "hotPink"
+    move-object/from16 v57, v1
 
-    const/16 v2, 0x37
+    const/16 v1, 0x37
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v56, v0
+    const-string v3, "indianRed"
 
-    const-string v1, "indianRed"
+    move-object/from16 v58, v2
 
     const/16 v2, 0x38
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v57, v0
+    const-string v3, "indigo"
 
-    const-string v1, "indigo"
+    move-object/from16 v59, v1
 
-    const/16 v2, 0x39
+    const/16 v1, 0x39
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v58, v0
+    const-string v3, "ivory"
 
-    const-string v1, "ivory"
+    move-object/from16 v60, v2
 
     const/16 v2, 0x3a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v59, v0
+    const-string v3, "khaki"
 
-    const-string v1, "khaki"
+    move-object/from16 v61, v1
 
-    const/16 v2, 0x3b
+    const/16 v1, 0x3b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v60, v0
+    const-string v3, "lavender"
 
-    const-string v1, "lavender"
+    move-object/from16 v62, v2
 
     const/16 v2, 0x3c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v61, v0
+    const-string v3, "lavenderBlush"
 
-    const-string v1, "lavenderBlush"
+    move-object/from16 v63, v1
 
-    const/16 v2, 0x3d
+    const/16 v1, 0x3d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v62, v0
+    const-string v3, "lawnGreen"
 
-    const-string v1, "lawnGreen"
+    move-object/from16 v64, v2
 
     const/16 v2, 0x3e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v63, v0
+    const-string v3, "lemonChiffon"
 
-    const-string v1, "lemonChiffon"
+    move-object/from16 v65, v1
 
-    const/16 v2, 0x3f
+    const/16 v1, 0x3f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v64, v0
+    const-string v3, "ltBlue"
 
-    const-string v1, "ltBlue"
+    move-object/from16 v66, v2
 
     const/16 v2, 0x40
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v65, v0
+    const-string v3, "ltCoral"
 
-    const-string v1, "ltCoral"
+    move-object/from16 v67, v1
 
-    const/16 v2, 0x41
+    const/16 v1, 0x41
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v66, v0
+    const-string v3, "ltCyan"
 
-    const-string v1, "ltCyan"
+    move-object/from16 v68, v2
 
     const/16 v2, 0x42
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v67, v0
+    const-string v3, "ltGoldenrodYellow"
 
-    const-string v1, "ltGoldenrodYellow"
+    move-object/from16 v69, v1
 
-    const/16 v2, 0x43
+    const/16 v1, 0x43
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v68, v0
+    const-string v3, "ltGray"
 
-    const-string v1, "ltGray"
+    move-object/from16 v70, v2
 
     const/16 v2, 0x44
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v69, v0
+    const-string v3, "ltGreen"
 
-    const-string v1, "ltGreen"
+    move-object/from16 v71, v1
 
-    const/16 v2, 0x45
+    const/16 v1, 0x45
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v70, v0
+    const-string v3, "ltPink"
 
-    const-string v1, "ltPink"
+    move-object/from16 v72, v2
 
     const/16 v2, 0x46
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v71, v0
+    const-string v3, "ltSalmon"
 
-    const-string v1, "ltSalmon"
+    move-object/from16 v73, v1
 
-    const/16 v2, 0x47
+    const/16 v1, 0x47
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v72, v0
+    const-string v3, "ltSeaGreen"
 
-    const-string v1, "ltSeaGreen"
+    move-object/from16 v74, v2
 
     const/16 v2, 0x48
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v73, v0
+    const-string v3, "ltSkyBlue"
 
-    const-string v1, "ltSkyBlue"
+    move-object/from16 v75, v1
 
-    const/16 v2, 0x49
+    const/16 v1, 0x49
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v74, v0
+    const-string v3, "ltSlateGray"
 
-    const-string v1, "ltSlateGray"
+    move-object/from16 v76, v2
 
     const/16 v2, 0x4a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v75, v0
+    const-string v3, "ltSteelBlue"
 
-    const-string v1, "ltSteelBlue"
+    move-object/from16 v77, v1
 
-    const/16 v2, 0x4b
+    const/16 v1, 0x4b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v76, v0
+    const-string v3, "ltYellow"
 
-    const-string v1, "ltYellow"
+    move-object/from16 v78, v2
 
     const/16 v2, 0x4c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v77, v0
+    const-string v3, "lime"
 
-    const-string v1, "lime"
+    move-object/from16 v79, v1
 
-    const/16 v2, 0x4d
+    const/16 v1, 0x4d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v78, v0
+    const-string v3, "limeGreen"
 
-    const-string v1, "limeGreen"
+    move-object/from16 v80, v2
 
     const/16 v2, 0x4e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v79, v0
+    const-string v3, "linen"
 
-    const-string v1, "linen"
+    move-object/from16 v81, v1
 
-    const/16 v2, 0x4f
+    const/16 v1, 0x4f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v80, v0
+    const-string v3, "magenta"
 
-    const-string v1, "magenta"
+    move-object/from16 v82, v2
 
     const/16 v2, 0x50
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v81, v0
+    const-string v3, "maroon"
 
-    const-string v1, "maroon"
+    move-object/from16 v83, v1
 
-    const/16 v2, 0x51
+    const/16 v1, 0x51
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v82, v0
+    const-string v3, "medAquamarine"
 
-    const-string v1, "medAquamarine"
+    move-object/from16 v84, v2
 
     const/16 v2, 0x52
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v83, v0
+    const-string v3, "medBlue"
 
-    const-string v1, "medBlue"
+    move-object/from16 v85, v1
 
-    const/16 v2, 0x53
+    const/16 v1, 0x53
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v84, v0
+    const-string v3, "medOrchid"
 
-    const-string v1, "medOrchid"
+    move-object/from16 v86, v2
 
     const/16 v2, 0x54
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v85, v0
+    const-string v3, "medPurple"
 
-    const-string v1, "medPurple"
+    move-object/from16 v87, v1
 
-    const/16 v2, 0x55
+    const/16 v1, 0x55
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v86, v0
+    const-string v3, "medSeaGreen"
 
-    const-string v1, "medSeaGreen"
+    move-object/from16 v88, v2
 
     const/16 v2, 0x56
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v87, v0
+    const-string v3, "medSlateBlue"
 
-    const-string v1, "medSlateBlue"
+    move-object/from16 v89, v1
 
-    const/16 v2, 0x57
+    const/16 v1, 0x57
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v88, v0
+    const-string v3, "medSpringGreen"
 
-    const-string v1, "medSpringGreen"
+    move-object/from16 v90, v2
 
     const/16 v2, 0x58
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v89, v0
+    const-string v3, "medTurquoise"
 
-    const-string v1, "medTurquoise"
+    move-object/from16 v91, v1
 
-    const/16 v2, 0x59
+    const/16 v1, 0x59
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v90, v0
+    const-string v3, "medVioletRed"
 
-    const-string v1, "medVioletRed"
+    move-object/from16 v92, v2
 
     const/16 v2, 0x5a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v91, v0
+    const-string v3, "midnightBlue"
 
-    const-string v1, "midnightBlue"
+    move-object/from16 v93, v1
 
-    const/16 v2, 0x5b
+    const/16 v1, 0x5b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v92, v0
+    const-string v3, "mintCream"
 
-    const-string v1, "mintCream"
+    move-object/from16 v94, v2
 
     const/16 v2, 0x5c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v93, v0
+    const-string v3, "mistyRose"
 
-    const-string v1, "mistyRose"
+    move-object/from16 v95, v1
 
-    const/16 v2, 0x5d
+    const/16 v1, 0x5d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v94, v0
+    const-string v3, "moccasin"
 
-    const-string v1, "moccasin"
+    move-object/from16 v96, v2
 
     const/16 v2, 0x5e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v95, v0
+    const-string v3, "navajoWhite"
 
-    const-string v1, "navajoWhite"
+    move-object/from16 v97, v1
 
-    const/16 v2, 0x5f
+    const/16 v1, 0x5f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v96, v0
+    const-string v3, "navy"
 
-    const-string v1, "navy"
+    move-object/from16 v98, v2
 
     const/16 v2, 0x60
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v97, v0
+    const-string v3, "oldLace"
 
-    const-string v1, "oldLace"
+    move-object/from16 v99, v1
 
-    const/16 v2, 0x61
+    const/16 v1, 0x61
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v98, v0
+    const-string v3, "olive"
 
-    const-string v1, "olive"
+    move-object/from16 v100, v2
 
     const/16 v2, 0x62
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v99, v0
+    const-string v3, "oliveDrab"
 
-    const-string v1, "oliveDrab"
+    move-object/from16 v101, v1
 
-    const/16 v2, 0x63
+    const/16 v1, 0x63
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v100, v0
+    const-string v3, "orange"
 
-    const-string v1, "orange"
+    move-object/from16 v102, v2
 
     const/16 v2, 0x64
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v101, v0
+    const-string v3, "orangeRed"
 
-    const-string v1, "orangeRed"
+    move-object/from16 v103, v1
 
-    const/16 v2, 0x65
+    const/16 v1, 0x65
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v102, v0
+    const-string v3, "orchid"
 
-    const-string v1, "orchid"
+    move-object/from16 v104, v2
 
     const/16 v2, 0x66
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v103, v0
+    const-string v3, "paleGoldenrod"
 
-    const-string v1, "paleGoldenrod"
+    move-object/from16 v105, v1
 
-    const/16 v2, 0x67
+    const/16 v1, 0x67
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v104, v0
+    const-string v3, "paleGreen"
 
-    const-string v1, "paleGreen"
+    move-object/from16 v106, v2
 
     const/16 v2, 0x68
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v105, v0
+    const-string v3, "paleTurquoise"
 
-    const-string v1, "paleTurquoise"
+    move-object/from16 v107, v1
 
-    const/16 v2, 0x69
+    const/16 v1, 0x69
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v106, v0
+    const-string v3, "paleVioletRed"
 
-    const-string v1, "paleVioletRed"
+    move-object/from16 v108, v2
 
     const/16 v2, 0x6a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v107, v0
+    const-string v3, "papayaWhip"
 
-    const-string v1, "papayaWhip"
+    move-object/from16 v109, v1
 
-    const/16 v2, 0x6b
+    const/16 v1, 0x6b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v108, v0
+    const-string v3, "peachPuff"
 
-    const-string v1, "peachPuff"
+    move-object/from16 v110, v2
 
     const/16 v2, 0x6c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v109, v0
+    const-string v3, "peru"
 
-    const-string v1, "peru"
+    move-object/from16 v111, v1
 
-    const/16 v2, 0x6d
+    const/16 v1, 0x6d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v110, v0
+    const-string v3, "pink"
 
-    const-string v1, "pink"
+    move-object/from16 v112, v2
 
     const/16 v2, 0x6e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v111, v0
+    const-string v3, "plum"
 
-    const-string v1, "plum"
+    move-object/from16 v113, v1
 
-    const/16 v2, 0x6f
+    const/16 v1, 0x6f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v112, v0
+    const-string v3, "powderBlue"
 
-    const-string v1, "powderBlue"
+    move-object/from16 v114, v2
 
     const/16 v2, 0x70
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v113, v0
+    const-string v3, "purple"
 
-    const-string v1, "purple"
+    move-object/from16 v115, v1
 
-    const/16 v2, 0x71
+    const/16 v1, 0x71
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v114, v0
+    const-string v3, "red"
 
-    const-string v1, "red"
+    move-object/from16 v116, v2
 
     const/16 v2, 0x72
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v115, v0
+    const-string v3, "rosyBrown"
 
-    const-string v1, "rosyBrown"
+    move-object/from16 v117, v1
 
-    const/16 v2, 0x73
+    const/16 v1, 0x73
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v116, v0
+    const-string v3, "royalBlue"
 
-    const-string v1, "royalBlue"
+    move-object/from16 v118, v2
 
     const/16 v2, 0x74
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v117, v0
+    const-string v3, "saddleBrown"
 
-    const-string v1, "saddleBrown"
+    move-object/from16 v119, v1
 
-    const/16 v2, 0x75
+    const/16 v1, 0x75
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v118, v0
+    const-string v3, "salmon"
 
-    const-string v1, "salmon"
+    move-object/from16 v120, v2
 
     const/16 v2, 0x76
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v119, v0
+    const-string v3, "sandyBrown"
 
-    const-string v1, "sandyBrown"
+    move-object/from16 v121, v1
 
-    const/16 v2, 0x77
+    const/16 v1, 0x77
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v120, v0
+    const-string v3, "seaGreen"
 
-    const-string v1, "seaGreen"
+    move-object/from16 v122, v2
 
     const/16 v2, 0x78
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v121, v0
+    const-string v3, "seaShell"
 
-    const-string v1, "seaShell"
+    move-object/from16 v123, v1
 
-    const/16 v2, 0x79
+    const/16 v1, 0x79
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v122, v0
+    const-string v3, "sienna"
 
-    const-string v1, "sienna"
+    move-object/from16 v124, v2
 
     const/16 v2, 0x7a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v123, v0
+    const-string v3, "silver"
 
-    const-string v1, "silver"
+    move-object/from16 v125, v1
 
-    const/16 v2, 0x7b
+    const/16 v1, 0x7b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v124, v0
+    const-string v3, "skyBlue"
 
-    const-string v1, "skyBlue"
+    move-object/from16 v126, v2
 
     const/16 v2, 0x7c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v125, v0
+    const-string v3, "slateBlue"
 
-    const-string v1, "slateBlue"
+    move-object/from16 v127, v1
 
-    const/16 v2, 0x7d
+    const/16 v1, 0x7d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v126, v0
+    const-string v3, "slateGray"
 
-    const-string v1, "slateGray"
+    move-object/from16 v128, v2
 
     const/16 v2, 0x7e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v127, v0
+    const-string v3, "snow"
 
-    const-string v1, "snow"
+    move-object/from16 v129, v1
 
-    const/16 v2, 0x7f
+    const/16 v1, 0x7f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v128, v0
+    const-string v3, "springGreen"
 
-    const-string v1, "springGreen"
+    move-object/from16 v130, v2
 
     const/16 v2, 0x80
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v129, v0
+    const-string v3, "steelBlue"
 
-    const-string v1, "steelBlue"
+    move-object/from16 v131, v1
 
-    const/16 v2, 0x81
+    const/16 v1, 0x81
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v130, v0
+    const-string v3, "tan"
 
-    const-string v1, "tan"
+    move-object/from16 v132, v2
 
     const/16 v2, 0x82
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v131, v0
+    const-string v3, "teal"
 
-    const-string v1, "teal"
+    move-object/from16 v133, v1
 
-    const/16 v2, 0x83
+    const/16 v1, 0x83
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v132, v0
+    const-string v3, "thistle"
 
-    const-string v1, "thistle"
+    move-object/from16 v134, v2
 
     const/16 v2, 0x84
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v133, v0
+    const-string v3, "tomato"
 
-    const-string v1, "tomato"
+    move-object/from16 v135, v1
 
-    const/16 v2, 0x85
+    const/16 v1, 0x85
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v134, v0
+    const-string v3, "turquoise"
 
-    const-string v1, "turquoise"
+    move-object/from16 v136, v2
 
     const/16 v2, 0x86
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v135, v0
+    const-string v3, "violet"
 
-    const-string v1, "violet"
+    move-object/from16 v137, v1
 
-    const/16 v2, 0x87
+    const/16 v1, 0x87
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v136, v0
+    const-string v3, "wheat"
 
-    const-string v1, "wheat"
+    move-object/from16 v138, v2
 
     const/16 v2, 0x88
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v137, v0
+    const-string v3, "white"
 
-    const-string v1, "white"
+    move-object/from16 v139, v1
 
-    const/16 v2, 0x89
+    const/16 v1, 0x89
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v138, v0
+    const-string v3, "whiteSmoke"
 
-    const-string v1, "whiteSmoke"
+    move-object/from16 v140, v2
 
     const/16 v2, 0x8a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v139, v0
+    const-string v3, "yellow"
 
-    const-string v1, "yellow"
+    move-object/from16 v141, v1
 
-    const/16 v2, 0x8b
+    const/16 v1, 0x8b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-object/from16 v140, v0
+    const-string v3, "yellowGreen"
 
-    const-string v1, "yellowGreen"
+    move-object/from16 v142, v2
 
     const/16 v2, 0x8c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    move-object/from16 v1, v142
+    move-object/from16 v2, v17
 
-    move-object/from16 v2, v143
+    move-object/from16 v3, v18
+
+    move-object/from16 v17, v20
+
+    move-object/from16 v18, v21
+
+    move-object/from16 v20, v23
+
+    move-object/from16 v21, v24
+
+    move-object/from16 v23, v26
+
+    move-object/from16 v24, v27
+
+    move-object/from16 v26, v29
+
+    move-object/from16 v27, v30
+
+    move-object/from16 v29, v32
+
+    move-object/from16 v30, v33
+
+    move-object/from16 v32, v35
+
+    move-object/from16 v33, v36
+
+    move-object/from16 v35, v38
+
+    move-object/from16 v36, v39
+
+    move-object/from16 v38, v41
+
+    move-object/from16 v39, v42
+
+    move-object/from16 v41, v44
+
+    move-object/from16 v42, v45
+
+    move-object/from16 v44, v47
+
+    move-object/from16 v45, v48
+
+    move-object/from16 v47, v50
+
+    move-object/from16 v48, v51
+
+    move-object/from16 v50, v53
+
+    move-object/from16 v51, v54
+
+    move-object/from16 v53, v56
+
+    move-object/from16 v54, v57
+
+    move-object/from16 v56, v59
+
+    move-object/from16 v57, v60
+
+    move-object/from16 v59, v62
+
+    move-object/from16 v60, v63
+
+    move-object/from16 v62, v65
+
+    move-object/from16 v63, v66
+
+    move-object/from16 v65, v68
+
+    move-object/from16 v66, v69
+
+    move-object/from16 v68, v71
+
+    move-object/from16 v69, v72
+
+    move-object/from16 v71, v74
+
+    move-object/from16 v72, v75
+
+    move-object/from16 v74, v77
+
+    move-object/from16 v75, v78
+
+    move-object/from16 v77, v80
+
+    move-object/from16 v78, v81
+
+    move-object/from16 v80, v83
+
+    move-object/from16 v81, v84
+
+    move-object/from16 v83, v86
+
+    move-object/from16 v84, v87
+
+    move-object/from16 v86, v89
+
+    move-object/from16 v87, v90
+
+    move-object/from16 v89, v92
+
+    move-object/from16 v90, v93
+
+    move-object/from16 v92, v95
+
+    move-object/from16 v93, v96
+
+    move-object/from16 v95, v98
+
+    move-object/from16 v96, v99
+
+    move-object/from16 v98, v101
+
+    move-object/from16 v99, v102
+
+    move-object/from16 v101, v104
+
+    move-object/from16 v102, v105
+
+    move-object/from16 v104, v107
+
+    move-object/from16 v105, v108
+
+    move-object/from16 v107, v110
+
+    move-object/from16 v108, v111
+
+    move-object/from16 v110, v113
+
+    move-object/from16 v111, v114
+
+    move-object/from16 v113, v116
+
+    move-object/from16 v114, v117
+
+    move-object/from16 v116, v119
+
+    move-object/from16 v117, v120
+
+    move-object/from16 v119, v122
+
+    move-object/from16 v120, v123
+
+    move-object/from16 v122, v125
+
+    move-object/from16 v123, v126
+
+    move-object/from16 v125, v128
+
+    move-object/from16 v126, v129
+
+    move-object/from16 v128, v131
+
+    move-object/from16 v129, v132
+
+    move-object/from16 v131, v134
+
+    move-object/from16 v132, v135
+
+    move-object/from16 v134, v137
+
+    move-object/from16 v135, v138
+
+    move-object/from16 v137, v140
+
+    move-object/from16 v138, v141
+
+    move-object/from16 v140, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v19
+
+    move-object/from16 v19, v22
+
+    move-object/from16 v22, v25
+
+    move-object/from16 v25, v28
+
+    move-object/from16 v28, v31
+
+    move-object/from16 v31, v34
+
+    move-object/from16 v34, v37
+
+    move-object/from16 v37, v40
+
+    move-object/from16 v40, v43
+
+    move-object/from16 v43, v46
+
+    move-object/from16 v46, v49
+
+    move-object/from16 v49, v52
+
+    move-object/from16 v52, v55
+
+    move-object/from16 v55, v58
+
+    move-object/from16 v58, v61
+
+    move-object/from16 v61, v64
+
+    move-object/from16 v64, v67
+
+    move-object/from16 v67, v70
+
+    move-object/from16 v70, v73
+
+    move-object/from16 v73, v76
+
+    move-object/from16 v76, v79
+
+    move-object/from16 v79, v82
+
+    move-object/from16 v82, v85
+
+    move-object/from16 v85, v88
+
+    move-object/from16 v88, v91
+
+    move-object/from16 v91, v94
+
+    move-object/from16 v94, v97
+
+    move-object/from16 v97, v100
+
+    move-object/from16 v100, v103
+
+    move-object/from16 v103, v106
+
+    move-object/from16 v106, v109
+
+    move-object/from16 v109, v112
+
+    move-object/from16 v112, v115
+
+    move-object/from16 v115, v118
+
+    move-object/from16 v118, v121
+
+    move-object/from16 v121, v124
+
+    move-object/from16 v124, v127
+
+    move-object/from16 v127, v130
+
+    move-object/from16 v130, v133
+
+    move-object/from16 v133, v136
+
+    move-object/from16 v136, v139
+
+    move-object/from16 v139, v142
 
     filled-new-array/range {v1 .. v140}, [Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;
 
-    move-result-object v0
+    move-result-object v1
 
-    move-object/from16 v1, v141
+    invoke-direct {v0, v1}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
 
-    invoke-direct {v1, v0}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
-
-    sput-object v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetColorVal$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
     return-void
 .end method

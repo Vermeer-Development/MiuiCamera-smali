@@ -76,7 +76,7 @@
 
     invoke-virtual {p0, p2, p3, p4}, Lcom/xiaomi/camera/mivi/pool/ImagePool;->init(III)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/camera/imagecodec/ImagePool;->getInstance()Lcom/xiaomi/camera/imagecodec/ImagePool;
@@ -91,7 +91,6 @@
 
     invoke-virtual {p0, p2, p3, p4}, Lcom/xiaomi/camera/imagecodec/ImagePool;->init(III)V
 
-    :goto_0
     return-void
 .end method
 
@@ -221,7 +220,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, p0, v1, p1, p2}, LC9/e;->l(Lcom/xiaomi/camera/mivi/pool/ImagePool;Landroid/media/Image;IIZ)Landroid/media/Image;
+    invoke-static {v0, p0, v1, p1, p2}, LD9/e;->l(Lcom/xiaomi/camera/mivi/pool/ImagePool;Landroid/media/Image;IIZ)Landroid/media/Image;
 
     move-result-object p0
 
@@ -232,7 +231,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p0, p1, p2}, LC9/e;->k(Lcom/xiaomi/camera/imagecodec/ImagePool;Landroid/media/Image;IZ)Landroid/media/Image;
+    invoke-static {v0, p0, p1, p2}, LD9/e;->k(Lcom/xiaomi/camera/imagecodec/ImagePool;Landroid/media/Image;IZ)Landroid/media/Image;
 
     move-result-object p0
 
@@ -256,7 +255,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p0, p1, p2, p3}, LC9/e;->l(Lcom/xiaomi/camera/mivi/pool/ImagePool;Landroid/media/Image;IIZ)Landroid/media/Image;
+    invoke-static {v0, p0, p1, p2, p3}, LD9/e;->l(Lcom/xiaomi/camera/mivi/pool/ImagePool;Landroid/media/Image;IIZ)Landroid/media/Image;
 
     move-result-object p0
 
@@ -267,7 +266,7 @@
 
     move-result-object p1
 
-    invoke-static {p1, p0, p2, p3}, LC9/e;->k(Lcom/xiaomi/camera/imagecodec/ImagePool;Landroid/media/Image;IZ)Landroid/media/Image;
+    invoke-static {p1, p0, p2, p3}, LD9/e;->k(Lcom/xiaomi/camera/imagecodec/ImagePool;Landroid/media/Image;IZ)Landroid/media/Image;
 
     move-result-object p0
 
@@ -293,7 +292,7 @@
 
     invoke-virtual {v0, p0}, Lcom/xiaomi/camera/mivi/pool/ImagePool;->releaseImage(Landroid/media/Image;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/camera/imagecodec/ImagePool;->getHalPoolInstance()Lcom/xiaomi/camera/imagecodec/ImagePool;
@@ -302,7 +301,6 @@
 
     invoke-virtual {v0, p0}, Lcom/xiaomi/camera/imagecodec/ImagePool;->releaseImage(Landroid/media/Image;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -325,7 +323,7 @@
 
     invoke-virtual {v0, p0}, Lcom/xiaomi/camera/mivi/pool/ImagePool;->releaseImage(Landroid/media/Image;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/camera/imagecodec/ImagePool;->getInstance()Lcom/xiaomi/camera/imagecodec/ImagePool;
@@ -334,7 +332,6 @@
 
     invoke-virtual {v0, p0}, Lcom/xiaomi/camera/imagecodec/ImagePool;->releaseImage(Landroid/media/Image;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -363,7 +360,7 @@
 
     invoke-virtual {v0}, Lcom/xiaomi/camera/mivi/pool/ImagePool;->trimPoolBuffer()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/camera/imagecodec/ImagePool;->getInstance()Lcom/xiaomi/camera/imagecodec/ImagePool;
@@ -378,6 +375,5 @@
 
     invoke-virtual {v0}, Lcom/xiaomi/camera/imagecodec/ImagePool;->trimPoolBuffer()V
 
-    :goto_0
     return-void
 .end method

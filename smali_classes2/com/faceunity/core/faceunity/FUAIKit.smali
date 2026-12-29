@@ -26,7 +26,7 @@
         "(Lcom/faceunity/core/enumeration/FUAITypeEnum;)Z",
         "",
         "path",
-        "Lkf/A;",
+        "Lnf/x;",
         "loadAIProcessor",
         "(Ljava/lang/String;Lcom/faceunity/core/enumeration/FUAITypeEnum;)V",
         "preProcessAIModel",
@@ -759,21 +759,20 @@
 
     if-eq p1, v1, :cond_0
 
-    goto :goto_0
+    goto/16 :goto_1
 
     :cond_0
     iget p1, p0, Lcom/faceunity/core/faceunity/FUAIKit;->maxHumans:I
 
     invoke-direct {p0, p1}, Lcom/faceunity/core/faceunity/FUAIKit;->humanProcessorSetMaxHumans(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget p1, p0, Lcom/faceunity/core/faceunity/FUAIKit;->maxFaces:I
 
     invoke-direct {p0, p1}, Lcom/faceunity/core/faceunity/FUAIKit;->setFaceProcessorMaxFaces(I)V
 
-    :goto_0
     return-void
 
     :cond_2
@@ -847,7 +846,7 @@
 
     invoke-virtual {p0, p2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_5
     new-instance p0, Ljava/lang/StringBuilder;
@@ -864,7 +863,6 @@
 
     invoke-static {v3, p0}, Lcom/faceunity/toolbox/utils/FULogger;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_1
     return-void
 
     :cond_6
@@ -892,26 +890,27 @@
 
     if-eq p1, v1, :cond_7
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_7
     iget p1, p0, Lcom/faceunity/core/faceunity/FUAIKit;->maxHumans:I
 
     invoke-direct {p0, p1}, Lcom/faceunity/core/faceunity/FUAIKit;->humanProcessorSetMaxHumans(I)V
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_8
     iget p1, p0, Lcom/faceunity/core/faceunity/FUAIKit;->maxFaces:I
 
     invoke-direct {p0, p1}, Lcom/faceunity/core/faceunity/FUAIKit;->setFaceProcessorMaxFaces(I)V
 
-    :goto_2
+    :goto_0
     iget-object p0, p0, Lcom/faceunity/core/faceunity/FUAIKit;->hasLoadAIProcessorSet:Ljava/util/HashSet;
 
     invoke-virtual {p0, p2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     :cond_9
+    :goto_1
     return-void
 .end method
 

@@ -71,7 +71,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-    .locals 7
+    .locals 6
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -87,16 +87,14 @@
     .line 5
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 6
     sget-object v2, Lcom/google/android/material/R$styleable;->BottomNavigationView:[I
 
-    const/4 v6, 0x0
+    const/4 p1, 0x0
 
-    new-array v5, v6, [I
-
-    move-object v0, p1
+    new-array v5, p1, [I
 
     move-object v1, p2
 
@@ -127,37 +125,37 @@
 
     invoke-virtual {p2, p3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     .line 12
-    invoke-virtual {p2, p3, v6}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result p3
+    move-result p1
 
     .line 13
-    invoke-virtual {p0, p3}, Landroid/view/View;->setMinimumHeight(I)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setMinimumHeight(I)V
 
     .line 14
     :cond_0
-    sget p3, Lcom/google/android/material/R$styleable;->BottomNavigationView_compatShadowEnabled:I
+    sget p1, Lcom/google/android/material/R$styleable;->BottomNavigationView_compatShadowEnabled:I
 
-    invoke-virtual {p2, p3, p4}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p1, p4}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result p3
+    move-result p1
 
-    if-eqz p3, :cond_1
+    if-eqz p1, :cond_1
 
     .line 15
     invoke-direct {p0}, Lcom/google/android/material/bottomnavigation/BottomNavigationView;->shouldDrawCompatibilityTopDivider()Z
 
-    move-result p3
+    move-result p1
 
-    if-eqz p3, :cond_1
+    if-eqz p1, :cond_1
 
     .line 16
-    invoke-direct {p0, p1}, Lcom/google/android/material/bottomnavigation/BottomNavigationView;->addCompatibilityTopDivider(Landroid/content/Context;)V
+    invoke-direct {p0, v0}, Lcom/google/android/material/bottomnavigation/BottomNavigationView;->addCompatibilityTopDivider(Landroid/content/Context;)V
 
     .line 17
     :cond_1

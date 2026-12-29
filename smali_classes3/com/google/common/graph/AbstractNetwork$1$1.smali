@@ -37,14 +37,34 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/graph/AbstractNetwork$1$1;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/google/common/graph/AbstractNetwork$1$1;->lambda$iterator$0(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private synthetic lambda$iterator$0(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/graph/AbstractNetwork$1$1;->this$1:Lcom/google/common/graph/AbstractNetwork$1;
+
+    iget-object p0, p0, Lcom/google/common/graph/AbstractNetwork$1;->this$0:Lcom/google/common/graph/AbstractNetwork;
+
+    invoke-interface {p0, p1}, Lcom/google/common/graph/Network;->incidentNodes(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 
 # virtual methods
 .method public contains(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/graph/EndpointPair;
 
@@ -101,7 +121,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -130,9 +152,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/graph/AbstractNetwork$1$1$1;
+    new-instance v1, Lcom/google/common/graph/e;
 
-    invoke-direct {v1, p0}, Lcom/google/common/graph/AbstractNetwork$1$1$1;-><init>(Lcom/google/common/graph/AbstractNetwork$1$1;)V
+    invoke-direct {v1, p0}, Lcom/google/common/graph/e;-><init>(Lcom/google/common/graph/AbstractNetwork$1$1;)V
 
     invoke-static {v0, v1}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
 

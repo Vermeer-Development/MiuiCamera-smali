@@ -95,13 +95,13 @@
 
     move-result-object v0
 
-    const-string/jumbo v2, "start"
+    const-string v2, "start"
 
     invoke-interface {v1, v2, v0}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
     iget-object v0, p0, Lmiuix/preference/StretchableWidgetPreference;->f:Landroid/widget/ImageView;
 
-    sget v1, Lcj/a;->miuix_stretchable_widget_state_expand:I
+    sget v1, Lgj/a;->miuix_stretchable_widget_state_expand:I
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -166,7 +166,7 @@
 
     iget-object v0, p0, Lmiuix/preference/StretchableWidgetPreference;->f:Landroid/widget/ImageView;
 
-    sget v1, Lcj/a;->miuix_stretchable_widget_state_collapse:I
+    sget v1, Lgj/a;->miuix_stretchable_widget_state_collapse:I
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -193,7 +193,7 @@
 
     move-result-object p0
 
-    sget v0, LJi/z;->miuix_appcompat_accessibility_expand_state:I
+    sget v0, LNi/z;->miuix_appcompat_accessibility_expand_state:I
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -206,7 +206,7 @@
 
     move-result-object p0
 
-    sget v0, LJi/z;->miuix_appcompat_accessibility_collapse_state:I
+    sget v0, LNi/z;->miuix_appcompat_accessibility_collapse_state:I
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -217,8 +217,6 @@
 
     :cond_2
     return-void
-
-    nop
 
     :array_0
     .array-data 4

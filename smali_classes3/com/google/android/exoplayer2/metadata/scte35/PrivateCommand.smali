@@ -114,15 +114,13 @@
 
     invoke-virtual {p0, v3, v0, p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readBytes([BII)V
 
-    new-instance p0, Lcom/google/android/exoplayer2/metadata/scte35/PrivateCommand;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/metadata/scte35/PrivateCommand;
 
     move-wide v4, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/metadata/scte35/PrivateCommand;-><init>(J[BJ)V
 
-    return-object p0
+    return-object v0
 .end method
 
 

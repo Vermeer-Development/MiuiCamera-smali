@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Landroidx/window/extensions/layout/WindowLayoutComponent;",
         ">;"
     }
@@ -116,7 +116,8 @@
 
     check-cast p0, Landroidx/window/extensions/layout/WindowLayoutComponent;
 
-    goto :goto_0
+    :goto_0
+    return-object v0
 
     .line 6
     :cond_0
@@ -124,7 +125,6 @@
 
     check-cast p0, Landroidx/window/extensions/layout/WindowLayoutComponent;
 
-    :goto_0
     return-object v0
 .end method
 

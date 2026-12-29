@@ -148,7 +148,7 @@
 .end method
 
 .method private createListView(Landroidx/appcompat/app/AlertController;)V
-    .locals 9
+    .locals 14
 
     iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mInflater:Landroid/view/LayoutInflater;
 
@@ -160,17 +160,19 @@
 
     move-result-object v0
 
-    check-cast v0, Landroidx/appcompat/app/AlertController$RecycleListView;
+    move-object v6, v0
 
-    iget-boolean v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mIsMultiChoice:Z
+    check-cast v6, Landroidx/appcompat/app/AlertController$RecycleListView;
 
-    if-eqz v1, :cond_1
+    iget-boolean v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mIsMultiChoice:Z
 
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
+    if-eqz v0, :cond_1
 
-    if-nez v1, :cond_0
+    iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
 
-    new-instance v8, Landroidx/appcompat/app/AlertController$AlertParams$1;
+    if-nez v0, :cond_0
+
+    new-instance v1, Landroidx/appcompat/app/AlertController$AlertParams$1;
 
     iget-object v3, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mContext:Landroid/content/Context;
 
@@ -178,32 +180,32 @@
 
     const v5, 0x1020014
 
-    iget-object v6, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mItems:[Ljava/lang/CharSequence;
+    move-object v7, v6
 
-    move-object v1, v8
+    iget-object v6, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mItems:[Ljava/lang/CharSequence;
 
     move-object v2, p0
 
-    move-object v7, v0
-
     invoke-direct/range {v1 .. v7}, Landroidx/appcompat/app/AlertController$AlertParams$1;-><init>(Landroidx/appcompat/app/AlertController$AlertParams;Landroid/content/Context;II[Ljava/lang/CharSequence;Landroidx/appcompat/app/AlertController$RecycleListView;)V
+
+    move-object v6, v7
+
+    move-object v7, p1
 
     goto :goto_2
 
     :cond_0
-    new-instance v8, Landroidx/appcompat/app/AlertController$AlertParams$2;
-
-    iget-object v3, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mContext:Landroid/content/Context;
-
-    iget-object v4, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
-
-    const/4 v5, 0x0
-
-    move-object v1, v8
-
     move-object v2, p0
 
-    move-object v6, v0
+    move-object v7, v6
+
+    new-instance v1, Landroidx/appcompat/app/AlertController$AlertParams$2;
+
+    iget-object v3, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mContext:Landroid/content/Context;
+
+    iget-object v4, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
+
+    const/4 v5, 0x0
 
     move-object v7, p1
 
@@ -212,135 +214,139 @@
     goto :goto_2
 
     :cond_1
-    iget-boolean v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mIsSingleChoice:Z
+    move-object v2, p0
 
-    if-eqz v1, :cond_2
+    move-object v7, p1
 
-    iget v1, p1, Landroidx/appcompat/app/AlertController;->mSingleChoiceItemLayout:I
+    iget-boolean p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mIsSingleChoice:Z
+
+    if-eqz p0, :cond_2
+
+    iget p0, v7, Landroidx/appcompat/app/AlertController;->mSingleChoiceItemLayout:I
 
     :goto_0
-    move v4, v1
+    move v10, p0
 
     goto :goto_1
 
     :cond_2
-    iget v1, p1, Landroidx/appcompat/app/AlertController;->mListItemLayout:I
+    iget p0, v7, Landroidx/appcompat/app/AlertController;->mListItemLayout:I
 
     goto :goto_0
 
     :goto_1
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
+    iget-object p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
 
-    const v2, 0x1020014
+    const p1, 0x1020014
 
-    if-eqz v1, :cond_3
+    if-eqz p0, :cond_3
 
     new-instance v8, Landroid/widget/SimpleCursorAdapter;
 
-    iget-object v3, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mContext:Landroid/content/Context;
+    iget-object v9, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mContext:Landroid/content/Context;
 
-    iget-object v5, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
+    iget-object v11, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
 
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mLabelColumn:Ljava/lang/String;
+    iget-object p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mLabelColumn:Ljava/lang/String;
 
-    filled-new-array {v1}, [Ljava/lang/String;
+    filled-new-array {p0}, [Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v12
 
-    filled-new-array {v2}, [I
+    filled-new-array {p1}, [I
 
-    move-result-object v7
+    move-result-object v13
 
-    move-object v2, v8
+    invoke-direct/range {v8 .. v13}, Landroid/widget/SimpleCursorAdapter;-><init>(Landroid/content/Context;ILandroid/database/Cursor;[Ljava/lang/String;[I)V
 
-    invoke-direct/range {v2 .. v7}, Landroid/widget/SimpleCursorAdapter;-><init>(Landroid/content/Context;ILandroid/database/Cursor;[Ljava/lang/String;[I)V
+    move-object v1, v8
 
     goto :goto_2
 
     :cond_3
-    iget-object v8, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mAdapter:Landroid/widget/ListAdapter;
+    iget-object v1, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mAdapter:Landroid/widget/ListAdapter;
 
-    if-eqz v8, :cond_4
+    if-eqz v1, :cond_4
 
     goto :goto_2
 
     :cond_4
-    new-instance v8, Landroidx/appcompat/app/AlertController$CheckedItemAdapter;
+    new-instance v1, Landroidx/appcompat/app/AlertController$CheckedItemAdapter;
 
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mContext:Landroid/content/Context;
+    iget-object p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mContext:Landroid/content/Context;
 
-    iget-object v3, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mItems:[Ljava/lang/CharSequence;
+    iget-object v0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mItems:[Ljava/lang/CharSequence;
 
-    invoke-direct {v8, v1, v4, v2, v3}, Landroidx/appcompat/app/AlertController$CheckedItemAdapter;-><init>(Landroid/content/Context;II[Ljava/lang/CharSequence;)V
+    invoke-direct {v1, p0, v10, p1, v0}, Landroidx/appcompat/app/AlertController$CheckedItemAdapter;-><init>(Landroid/content/Context;II[Ljava/lang/CharSequence;)V
 
     :goto_2
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mOnPrepareListViewListener:Landroidx/appcompat/app/AlertController$AlertParams$OnPrepareListViewListener;
+    iget-object p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mOnPrepareListViewListener:Landroidx/appcompat/app/AlertController$AlertParams$OnPrepareListViewListener;
 
-    if-eqz v1, :cond_5
+    if-eqz p0, :cond_5
 
-    invoke-interface {v1, v0}, Landroidx/appcompat/app/AlertController$AlertParams$OnPrepareListViewListener;->onPrepareListView(Landroid/widget/ListView;)V
+    invoke-interface {p0, v6}, Landroidx/appcompat/app/AlertController$AlertParams$OnPrepareListViewListener;->onPrepareListView(Landroid/widget/ListView;)V
 
     :cond_5
-    iput-object v8, p1, Landroidx/appcompat/app/AlertController;->mAdapter:Landroid/widget/ListAdapter;
+    iput-object v1, v7, Landroidx/appcompat/app/AlertController;->mAdapter:Landroid/widget/ListAdapter;
 
-    iget v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCheckedItem:I
+    iget p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mCheckedItem:I
 
-    iput v1, p1, Landroidx/appcompat/app/AlertController;->mCheckedItem:I
+    iput p0, v7, Landroidx/appcompat/app/AlertController;->mCheckedItem:I
 
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mOnClickListener:Landroid/content/DialogInterface$OnClickListener;
+    iget-object p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mOnClickListener:Landroid/content/DialogInterface$OnClickListener;
 
-    if-eqz v1, :cond_6
+    if-eqz p0, :cond_6
 
-    new-instance v1, Landroidx/appcompat/app/AlertController$AlertParams$3;
+    new-instance p0, Landroidx/appcompat/app/AlertController$AlertParams$3;
 
-    invoke-direct {v1, p0, p1}, Landroidx/appcompat/app/AlertController$AlertParams$3;-><init>(Landroidx/appcompat/app/AlertController$AlertParams;Landroidx/appcompat/app/AlertController;)V
+    invoke-direct {p0, v2, v7}, Landroidx/appcompat/app/AlertController$AlertParams$3;-><init>(Landroidx/appcompat/app/AlertController$AlertParams;Landroidx/appcompat/app/AlertController;)V
 
-    invoke-virtual {v0, v1}, Landroid/widget/AdapterView;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
+    invoke-virtual {v6, p0}, Landroid/widget/AdapterView;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
 
     goto :goto_3
 
     :cond_6
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mOnCheckboxClickListener:Landroid/content/DialogInterface$OnMultiChoiceClickListener;
+    iget-object p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mOnCheckboxClickListener:Landroid/content/DialogInterface$OnMultiChoiceClickListener;
 
-    if-eqz v1, :cond_7
+    if-eqz p0, :cond_7
 
-    new-instance v1, Landroidx/appcompat/app/AlertController$AlertParams$4;
+    new-instance p0, Landroidx/appcompat/app/AlertController$AlertParams$4;
 
-    invoke-direct {v1, p0, v0, p1}, Landroidx/appcompat/app/AlertController$AlertParams$4;-><init>(Landroidx/appcompat/app/AlertController$AlertParams;Landroidx/appcompat/app/AlertController$RecycleListView;Landroidx/appcompat/app/AlertController;)V
+    invoke-direct {p0, v2, v6, v7}, Landroidx/appcompat/app/AlertController$AlertParams$4;-><init>(Landroidx/appcompat/app/AlertController$AlertParams;Landroidx/appcompat/app/AlertController$RecycleListView;Landroidx/appcompat/app/AlertController;)V
 
-    invoke-virtual {v0, v1}, Landroid/widget/AdapterView;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
+    invoke-virtual {v6, p0}, Landroid/widget/AdapterView;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
 
     :cond_7
     :goto_3
-    iget-object v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mOnItemSelectedListener:Landroid/widget/AdapterView$OnItemSelectedListener;
+    iget-object p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mOnItemSelectedListener:Landroid/widget/AdapterView$OnItemSelectedListener;
 
-    if-eqz v1, :cond_8
+    if-eqz p0, :cond_8
 
-    invoke-virtual {v0, v1}, Landroid/widget/AdapterView;->setOnItemSelectedListener(Landroid/widget/AdapterView$OnItemSelectedListener;)V
+    invoke-virtual {v6, p0}, Landroid/widget/AdapterView;->setOnItemSelectedListener(Landroid/widget/AdapterView$OnItemSelectedListener;)V
 
     :cond_8
-    iget-boolean v1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mIsSingleChoice:Z
+    iget-boolean p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mIsSingleChoice:Z
 
-    if-eqz v1, :cond_9
+    if-eqz p0, :cond_9
 
     const/4 p0, 0x1
 
-    invoke-virtual {v0, p0}, Landroid/widget/AbsListView;->setChoiceMode(I)V
+    invoke-virtual {v6, p0}, Landroid/widget/AbsListView;->setChoiceMode(I)V
 
     goto :goto_4
 
     :cond_9
-    iget-boolean p0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mIsMultiChoice:Z
+    iget-boolean p0, v2, Landroidx/appcompat/app/AlertController$AlertParams;->mIsMultiChoice:Z
 
     if-eqz p0, :cond_a
 
     const/4 p0, 0x2
 
-    invoke-virtual {v0, p0}, Landroid/widget/AbsListView;->setChoiceMode(I)V
+    invoke-virtual {v6, p0}, Landroid/widget/AbsListView;->setChoiceMode(I)V
 
     :cond_a
     :goto_4
-    iput-object v0, p1, Landroidx/appcompat/app/AlertController;->mListView:Landroid/widget/ListView;
+    iput-object v6, v7, Landroidx/appcompat/app/AlertController;->mListView:Landroid/widget/ListView;
 
     return-void
 .end method
@@ -401,13 +407,21 @@
     :cond_5
     iget-object v3, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mPositiveButtonText:Ljava/lang/CharSequence;
 
-    if-nez v3, :cond_6
+    if-nez v3, :cond_7
 
     iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mPositiveButtonIcon:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_6
+
+    goto :goto_1
 
     :cond_6
+    move-object v7, p1
+
+    goto :goto_2
+
+    :cond_7
+    :goto_1
     iget-object v4, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mPositiveButtonListener:Landroid/content/DialogInterface$OnClickListener;
 
     const/4 v5, 0x0
@@ -420,14 +434,16 @@
 
     invoke-virtual/range {v1 .. v6}, Landroidx/appcompat/app/AlertController;->setButton(ILjava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;Landroid/os/Message;Landroid/graphics/drawable/Drawable;)V
 
-    :cond_7
+    move-object v7, v1
+
+    :goto_2
     iget-object v9, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNegativeButtonText:Ljava/lang/CharSequence;
 
     if-nez v9, :cond_8
 
-    iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNegativeButtonIcon:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNegativeButtonIcon:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v0, :cond_9
+    if-eqz p1, :cond_9
 
     :cond_8
     iget-object v10, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNegativeButtonListener:Landroid/content/DialogInterface$OnClickListener;
@@ -438,84 +454,77 @@
 
     const/4 v8, -0x2
 
-    move-object v7, p1
-
     invoke-virtual/range {v7 .. v12}, Landroidx/appcompat/app/AlertController;->setButton(ILjava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;Landroid/os/Message;Landroid/graphics/drawable/Drawable;)V
 
     :cond_9
-    iget-object v2, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonText:Ljava/lang/CharSequence;
+    iget-object v9, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonText:Ljava/lang/CharSequence;
 
-    if-nez v2, :cond_a
+    if-nez v9, :cond_a
 
-    iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonIcon:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonIcon:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v0, :cond_b
+    if-eqz p1, :cond_b
 
     :cond_a
-    iget-object v3, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonListener:Landroid/content/DialogInterface$OnClickListener;
+    iget-object v10, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonListener:Landroid/content/DialogInterface$OnClickListener;
 
-    const/4 v4, 0x0
+    const/4 v11, 0x0
 
-    iget-object v5, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonIcon:Landroid/graphics/drawable/Drawable;
+    iget-object v12, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mNeutralButtonIcon:Landroid/graphics/drawable/Drawable;
 
-    const/4 v1, -0x3
+    const/4 v8, -0x3
 
-    move-object v0, p1
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/app/AlertController;->setButton(ILjava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;Landroid/os/Message;Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual/range {v7 .. v12}, Landroidx/appcompat/app/AlertController;->setButton(ILjava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;Landroid/os/Message;Landroid/graphics/drawable/Drawable;)V
 
     :cond_b
-    iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mItems:[Ljava/lang/CharSequence;
+    iget-object p1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mItems:[Ljava/lang/CharSequence;
 
-    if-nez v0, :cond_c
+    if-nez p1, :cond_c
 
-    iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
+    iget-object p1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mCursor:Landroid/database/Cursor;
 
-    if-nez v0, :cond_c
+    if-nez p1, :cond_c
 
-    iget-object v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mAdapter:Landroid/widget/ListAdapter;
+    iget-object p1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mAdapter:Landroid/widget/ListAdapter;
 
-    if-eqz v0, :cond_d
+    if-eqz p1, :cond_d
 
     :cond_c
-    invoke-direct {p0, p1}, Landroidx/appcompat/app/AlertController$AlertParams;->createListView(Landroidx/appcompat/app/AlertController;)V
+    invoke-direct {p0, v7}, Landroidx/appcompat/app/AlertController$AlertParams;->createListView(Landroidx/appcompat/app/AlertController;)V
 
     :cond_d
-    iget-object v2, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mView:Landroid/view/View;
+    iget-object v8, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mView:Landroid/view/View;
 
-    if-eqz v2, :cond_f
+    if-eqz v8, :cond_f
 
-    iget-boolean v0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingSpecified:Z
+    iget-boolean p1, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingSpecified:Z
 
-    if-eqz v0, :cond_e
+    if-eqz p1, :cond_e
 
-    iget v3, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingLeft:I
+    iget v9, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingLeft:I
 
-    iget v4, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingTop:I
+    iget v10, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingTop:I
 
-    iget v5, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingRight:I
+    iget v11, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingRight:I
 
-    iget v6, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingBottom:I
+    iget v12, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewSpacingBottom:I
 
-    move-object v1, p1
+    invoke-virtual/range {v7 .. v12}, Landroidx/appcompat/app/AlertController;->setView(Landroid/view/View;IIII)V
 
-    invoke-virtual/range {v1 .. v6}, Landroidx/appcompat/app/AlertController;->setView(Landroid/view/View;IIII)V
-
-    goto :goto_1
+    return-void
 
     :cond_e
-    invoke-virtual {p1, v2}, Landroidx/appcompat/app/AlertController;->setView(Landroid/view/View;)V
+    invoke-virtual {v7, v8}, Landroidx/appcompat/app/AlertController;->setView(Landroid/view/View;)V
 
-    goto :goto_1
+    return-void
 
     :cond_f
     iget p0, p0, Landroidx/appcompat/app/AlertController$AlertParams;->mViewLayoutResId:I
 
     if-eqz p0, :cond_10
 
-    invoke-virtual {p1, p0}, Landroidx/appcompat/app/AlertController;->setView(I)V
+    invoke-virtual {v7, p0}, Landroidx/appcompat/app/AlertController;->setView(I)V
 
     :cond_10
-    :goto_1
     return-void
 .end method

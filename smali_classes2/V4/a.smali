@@ -3,328 +3,159 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:Z
-
-.field public final c:I
-
-.field public final d:Ljava/lang/String;
-
-.field public final e:J
-
-.field public final f:Ljava/lang/String;
-
-.field public final g:Ljava/lang/String;
-
-.field public final h:I
-
-.field public final i:Z
-
-
 # direct methods
-.method public constructor <init>(IZILjava/lang/String;JLjava/lang/String;Ljava/lang/String;IZ)V
-    .locals 1
+.method public static final a(Ljava/lang/String;)V
+    .locals 3
 
-    const-string v0, "musicName"
+    new-instance v0, LWb/h;
 
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    const-string v0, "filterValue"
+    const-string v1, "M_miLive_"
 
-    invoke-static {p8, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v1, LWb/f;
 
-    iput p1, p0, LV4/a;->a:I
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean p2, p0, LV4/a;->b:Z
+    new-instance v2, Ljava/util/LinkedHashMap;
 
-    iput p3, p0, LV4/a;->c:I
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p4, p0, LV4/a;->d:Ljava/lang/String;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
-    iput-wide p5, p0, LV4/a;->e:J
+    new-instance v2, Ljava/util/LinkedHashMap;
 
-    iput-object p7, p0, LV4/a;->f:Ljava/lang/String;
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p8, p0, LV4/a;->g:Ljava/lang/String;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
-    iput p9, p0, LV4/a;->h:I
+    new-instance v2, Ljava/util/LinkedHashMap;
 
-    iput-boolean p10, p0, LV4/a;->i:Z
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
+
+    iput-object v1, v0, LWb/h;->b:LWb/f;
+
+    const-string v1, "attr_operate_state"
+
+    invoke-virtual {v0, p0, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
 
+.method public static final b(Ljava/lang/String;)V
+    .locals 2
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 7
+    invoke-static {p0}, LV4/a;->a(Ljava/lang/String;)V
 
-    const/4 v0, 0x1
+    new-instance p0, LWb/h;
 
-    if-ne p0, p1, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    return v0
+    const-string v0, "key_common"
 
-    :cond_0
-    instance-of v1, p1, LV4/a;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    const/4 v2, 0x0
+    new-instance v0, LWb/f;
 
-    if-nez v1, :cond_1
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    return v2
+    new-instance v1, Ljava/util/LinkedHashMap;
 
-    :cond_1
-    check-cast p1, LV4/a;
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iget v1, p1, LV4/a;->a:I
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
-    iget v3, p0, LV4/a;->a:I
+    new-instance v1, Ljava/util/LinkedHashMap;
 
-    if-eq v3, v1, :cond_2
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    return v2
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
-    :cond_2
-    iget-boolean v1, p0, LV4/a;->b:Z
+    new-instance v1, Ljava/util/LinkedHashMap;
 
-    iget-boolean v3, p1, LV4/a;->b:Z
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    if-eq v1, v3, :cond_3
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    return v2
+    iput-object v0, p0, LWb/h;->b:LWb/f;
 
-    :cond_3
-    iget v1, p0, LV4/a;->c:I
+    invoke-static {}, Lcom/android/camera/data/data/s;->a()Z
 
-    iget v3, p1, LV4/a;->c:I
+    move-result v0
 
-    if-eq v1, v3, :cond_4
+    invoke-static {v0}, LH2/a;->j(Z)Ljava/lang/String;
 
-    return v2
+    move-result-object v0
 
-    :cond_4
-    iget-object v1, p0, LV4/a;->d:Ljava/lang/String;
+    const-string v1, "attr_pro_mode_ai_noise_reduction"
 
-    iget-object v3, p1, LV4/a;->d:Ljava/lang/String;
+    invoke-virtual {p0, v0, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    new-instance v0, LJ4/k;
 
-    move-result v1
+    const/4 v1, 0x0
 
-    if-nez v1, :cond_5
+    invoke-direct {v0, v1}, LJ4/k;-><init>(I)V
 
-    return v2
+    invoke-virtual {p0, v0}, LWb/h;->b(LWb/e;)V
 
-    :cond_5
-    iget-wide v3, p0, LV4/a;->e:J
+    new-instance v0, LJ4/f;
 
-    iget-wide v5, p1, LV4/a;->e:J
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    cmp-long v1, v3, v5
+    invoke-virtual {p0, v0}, LWb/h;->b(LWb/e;)V
 
-    if-eqz v1, :cond_6
+    invoke-virtual {p0}, LWb/h;->d()V
 
-    return v2
-
-    :cond_6
-    iget-object v1, p0, LV4/a;->f:Ljava/lang/String;
-
-    iget-object v3, p1, LV4/a;->f:Ljava/lang/String;
-
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_7
-
-    return v2
-
-    :cond_7
-    iget-object v1, p0, LV4/a;->g:Ljava/lang/String;
-
-    iget-object v3, p1, LV4/a;->g:Ljava/lang/String;
-
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_8
-
-    return v2
-
-    :cond_8
-    iget v1, p0, LV4/a;->h:I
-
-    iget v3, p1, LV4/a;->h:I
-
-    if-eq v1, v3, :cond_9
-
-    return v2
-
-    :cond_9
-    iget-boolean p0, p0, LV4/a;->i:Z
-
-    iget-boolean p1, p1, LV4/a;->i:Z
-
-    if-eq p0, p1, :cond_a
-
-    return v2
-
-    :cond_a
-    return v0
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 4
-
-    iget v0, p0, LV4/a;->a:I
-
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
-
-    move-result v0
-
-    const/16 v1, 0x1f
-
-    mul-int/2addr v0, v1
-
-    iget-boolean v2, p0, LV4/a;->b:Z
-
-    invoke-static {v0, v1, v2}, LA/O;->c(IIZ)I
-
-    move-result v0
-
-    iget v2, p0, LV4/a;->c:I
-
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
-
-    move-result v0
-
-    iget-object v2, p0, LV4/a;->d:Ljava/lang/String;
-
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
-
-    move-result v0
-
-    iget-wide v2, p0, LV4/a;->e:J
-
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
-
-    move-result v0
-
-    iget-object v2, p0, LV4/a;->f:Ljava/lang/String;
-
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
-
-    move-result v0
-
-    iget-object v2, p0, LV4/a;->g:Ljava/lang/String;
-
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
-
-    move-result v0
-
-    iget v2, p0, LV4/a;->h:I
-
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
-
-    move-result v0
-
-    iget-boolean p0, p0, LV4/a;->i:Z
-
-    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    move-result p0
-
-    add-int/2addr p0, v0
-
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
+.method public static final c(Ljava/lang/String;Ljava/lang/String;)V
     .locals 3
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v0, LWb/h;
 
-    const-string v1, "KeyMiLiveVideoSegmentBean(quality="
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v1, "M_miLive_"
 
-    iget v1, p0, LV4/a;->a:I
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    new-instance v1, LWb/f;
 
-    const-string v1, ", isFrontCamera="
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/util/LinkedHashMap;
 
-    iget-boolean v1, p0, LV4/a;->b:Z
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
-    const-string v1, ", count="
+    new-instance v2, Ljava/util/LinkedHashMap;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iget v1, p0, LV4/a;->c:I
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/util/LinkedHashMap;
 
-    const-string v1, ", musicName="
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iget-object v1, p0, LV4/a;->d:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v1, "attr_operate_state"
 
-    const-string v1, ", totalDuration="
+    const-string v2, "attr_menu_place"
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, p0, v2, p1}, LA2/l;->o(LWb/h;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-wide v1, p0, LV4/a;->e:J
-
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v1, ", filterName="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v1, p0, LV4/a;->f:Ljava/lang/String;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", filterValue="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v1, p0, LV4/a;->g:Ljava/lang/String;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", speedId="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v1, p0, LV4/a;->h:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, ", isFaceBeautyOn="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-boolean p0, p0, LV4/a;->i:Z
-
-    const-string v1, ")"
-
-    invoke-static {v0, p0, v1}, LA/H2;->e(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

@@ -33,7 +33,7 @@
         "len",
         "read",
         "([CII)I",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Lokio/BufferedSource;",
@@ -69,7 +69,7 @@
 .method public constructor <init>(Lokio/BufferedSource;Ljava/nio/charset/Charset;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -111,7 +111,7 @@
     :cond_0
     invoke-virtual {v0}, Ljava/io/Reader;->close()V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     :goto_0
     if-nez v0, :cond_1

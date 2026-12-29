@@ -28,10 +28,8 @@
     return-void
 .end method
 
-.method public static Df(Lcom/android/camera/fragment/beauty/BeautyLevelFragment;I)V
+.method public static Ef(Lcom/android/camera/fragment/beauty/BeautyLevelFragment;I)V
     .locals 4
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string v0, "i:0"
 
@@ -43,7 +41,7 @@
 
     move-result v0
 
-    invoke-static {}, LV3/n;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/n;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
@@ -63,9 +61,9 @@
 
     move-result-object v0
 
-    check-cast v0, LV3/n;
+    check-cast v0, LX3/n;
 
-    invoke-interface {v0, v3}, LV3/n;->V6(Z)V
+    invoke-interface {v0, v3}, LX3/n;->X6(Z)V
 
     goto :goto_0
 
@@ -78,11 +76,11 @@
 
     move-result-object v0
 
-    check-cast v0, LV3/n;
+    check-cast v0, LX3/n;
 
     const/4 v1, 0x1
 
-    invoke-interface {v0, v1}, LV3/n;->V6(Z)V
+    invoke-interface {v0, v1}, LX3/n;->X6(Z)V
 
     :cond_1
     :goto_0
@@ -102,15 +100,15 @@
 
     invoke-static {p0, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_beauty_click"
 
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -118,21 +116,21 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p0, LUb/h;->b:LUb/f;
+    iput-object v0, p0, LWb/h;->b:LWb/f;
 
     const-string v0, "attr_beauty_level"
 
@@ -140,15 +138,15 @@
 
     move-result-object v1
 
-    invoke-virtual {p0, v1, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v1, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     const-string p0, "pref_old_beautify_level_key_capture"
 
-    invoke-static {p1, p0}, Lcom/android/camera/data/data/j;->q1(ILjava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/android/camera/data/data/j;->r1(ILjava/lang/String;)V
 
-    invoke-static {v3}, Lcom/android/camera/fragment/beauty/D;->b(Z)V
+    invoke-static {v3}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
 
     return-void
 .end method
@@ -234,7 +232,7 @@
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    const v3, 0x7f08067e
+    const v3, 0x7f08067f
 
     iput v3, v2, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$a;->a:I
 
@@ -374,11 +372,11 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/beauty/BeautyLevelFragment;->b:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
 
-    new-instance v2, Lcom/android/camera/fragment/beauty/l;
+    new-instance v2, Lcom/android/camera/fragment/beauty/h;
 
-    invoke-direct {v2, p0}, Lcom/android/camera/fragment/beauty/l;-><init>(Lcom/android/camera/fragment/beauty/BeautyLevelFragment;)V
+    invoke-direct {v2, p0}, Lcom/android/camera/fragment/beauty/h;-><init>(Lcom/android/camera/fragment/beauty/BeautyLevelFragment;)V
 
-    iput-object v2, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->e:Lcom/android/camera/fragment/beauty/l;
+    iput-object v2, p1, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->e:Lcom/android/camera/fragment/beauty/h;
 
     invoke-static {}, Lcom/android/camera/data/data/j;->l()I
 
@@ -520,7 +518,7 @@
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->i:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BeautyLevelFragment;->b:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
@@ -532,6 +530,5 @@
     iput-boolean p1, p0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->i:Z
 
     :cond_1
-    :goto_0
     return-void
 .end method

@@ -99,7 +99,7 @@
 
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/source/MaskingMediaSource;->hasRealTimeline:Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-interface {p1}, Lcom/google/android/exoplayer2/source/MediaSource;->getMediaItem()Lcom/google/android/exoplayer2/MediaItem;
@@ -112,7 +112,6 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/MaskingMediaSource;->timeline:Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;
 
-    :goto_1
     return-void
 .end method
 
@@ -139,7 +138,9 @@
 
     if-eqz p0, :cond_0
 
-    sget-object p1, Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;->MASKING_EXTERNAL_PERIOD_UID:Ljava/lang/Object;
+    sget-object p0, Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;->MASKING_EXTERNAL_PERIOD_UID:Ljava/lang/Object;
+
+    return-object p0
 
     :cond_0
     return-object p1
@@ -168,7 +169,9 @@
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;->access$000(Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object p1
@@ -176,11 +179,6 @@
 
 .method private setPreparePositionOverrideToUnpreparedMaskingPeriod(J)V
     .locals 5
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "unpreparedMaskingMediaPeriod"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/MaskingMediaSource;->unpreparedMaskingMediaPeriod:Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;
 
@@ -271,7 +269,7 @@
     .line 6
     invoke-virtual {v0, p0}, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->createPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)V
 
-    goto :goto_0
+    return-object v0
 
     .line 7
     :cond_0
@@ -295,7 +293,6 @@
     invoke-virtual {p0, p1, p2}, Lcom/google/android/exoplayer2/source/CompositeMediaSource;->prepareChildSource(Ljava/lang/Object;Lcom/google/android/exoplayer2/source/MediaSource;)V
 
     :cond_1
-    :goto_0
     return-object v0
 .end method
 
@@ -543,7 +540,7 @@
     move-result-object p2
 
     .line 22
-    iget-object v0, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
+    iget-object p3, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
 
     .line 23
     iget-object p2, p2, Landroid/util/Pair;->second:Ljava/lang/Object;
@@ -552,7 +549,7 @@
 
     invoke-virtual {p2}, Ljava/lang/Long;->longValue()J
 
-    move-result-wide v1
+    move-result-wide v0
 
     .line 24
     iget-boolean p2, p0, Lcom/google/android/exoplayer2/source/MaskingMediaSource;->hasRealTimeline:Z
@@ -562,7 +559,7 @@
     .line 25
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/MaskingMediaSource;->timeline:Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;
 
-    invoke-virtual {p1, p3}, Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;->cloneWithUpdatedTimeline(Lcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;
+    invoke-virtual {p1, v6}, Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;->cloneWithUpdatedTimeline(Lcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;
 
     move-result-object p1
 
@@ -570,7 +567,7 @@
 
     .line 26
     :cond_4
-    invoke-static {p3, p1, v0}, Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;->createWithRealTimeline(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;
+    invoke-static {v6, p1, p3}, Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;->createWithRealTimeline(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/android/exoplayer2/source/MaskingMediaSource$MaskingTimeline;
 
     move-result-object p1
 
@@ -583,7 +580,7 @@
     if-eqz p1, :cond_5
 
     .line 28
-    invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MaskingMediaSource;->setPreparePositionOverrideToUnpreparedMaskingPeriod(J)V
+    invoke-direct {p0, v0, v1}, Lcom/google/android/exoplayer2/source/MaskingMediaSource;->setPreparePositionOverrideToUnpreparedMaskingPeriod(J)V
 
     .line 29
     iget-object p1, p1, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;

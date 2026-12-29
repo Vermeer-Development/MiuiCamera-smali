@@ -25,7 +25,7 @@
         "Lcom/faceunity/core/camera/listener/OnFUCameraListener;",
         "Lcom/faceunity/core/camera/entity/FUCameraPreviewData;",
         "previewData",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPreviewFrame",
         "(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V",
         "lib_core_release"
@@ -140,7 +140,7 @@
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/entity/FURenderInputData;->setHeight(I)V
 
-    new-instance v1, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
+    new-instance v2, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
 
     sget-object v3, Lcom/faceunity/core/enumeration/FUInputBufferEnum;->FU_FORMAT_NV21_BUFFER:Lcom/faceunity/core/enumeration/FUInputBufferEnum;
 
@@ -156,11 +156,9 @@
 
     const/4 v6, 0x0
 
-    move-object v2, v1
-
     invoke-direct/range {v2 .. v8}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;-><init>(Lcom/faceunity/core/enumeration/FUInputBufferEnum;[B[B[BILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-virtual {v0, v1}, Lcom/faceunity/core/entity/FURenderInputData;->setImageBuffer(Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;)V
+    invoke-virtual {v0, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setImageBuffer(Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;)V
 
     invoke-virtual {v0}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
@@ -207,7 +205,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_1
 

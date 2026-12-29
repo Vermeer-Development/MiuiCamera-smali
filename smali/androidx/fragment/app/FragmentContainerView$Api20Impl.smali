@@ -74,7 +74,7 @@
 .method public final onApplyWindowInsets(Landroid/view/View$OnApplyWindowInsetsListener;Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
     .locals 0
 
-    const-string p0, "onApplyWindowInsetsListener"
+    const-string/jumbo p0, "onApplyWindowInsetsListener"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -90,7 +90,7 @@
 
     move-result-object p0
 
-    const-string p1, "onApplyWindowInsetsListe\u2026lyWindowInsets(v, insets)"
+    const-string/jumbo p1, "onApplyWindowInsetsListe\u2026lyWindowInsets(v, insets)"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 

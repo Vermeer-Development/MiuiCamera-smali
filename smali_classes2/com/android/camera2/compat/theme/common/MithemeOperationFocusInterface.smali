@@ -4,12 +4,12 @@
 
 
 # virtual methods
-.method public getCameraFocusPaintCenterIndicator(Landroid/content/Context;)Li5/m;
+.method public getCameraFocusPaintCenterIndicator(Landroid/content/Context;)Lk5/k;
     .locals 0
 
-    new-instance p0, Li5/m;
+    new-instance p0, Lk5/k;
 
-    invoke-direct {p0, p1}, Lh5/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Lj5/c;-><init>(Landroid/content/Context;)V
 
     return-object p0
 .end method
@@ -22,7 +22,7 @@
     return p0
 .end method
 
-.method public setCenterFlag(Li5/m;Z)V
+.method public setCenterFlag(Lk5/k;Z)V
     .locals 0
 
     if-eqz p2, :cond_0
@@ -35,12 +35,12 @@
     const/4 p0, 0x2
 
     :goto_0
-    invoke-virtual {p1, p0}, Li5/m;->o(I)V
+    invoke-virtual {p1, p0}, Lk5/k;->o(I)V
 
     return-void
 .end method
 
-.method public setIndicatorBitmapSun(Li5/m;Landroid/graphics/Bitmap;)V
+.method public setIndicatorBitmapSun(Lk5/k;Landroid/graphics/Bitmap;)V
     .locals 0
 
     return-void

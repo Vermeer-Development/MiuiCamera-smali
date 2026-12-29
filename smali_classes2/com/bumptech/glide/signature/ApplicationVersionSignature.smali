@@ -112,7 +112,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
@@ -123,7 +123,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -152,23 +151,22 @@
 
     invoke-static {p0}, Lcom/bumptech/glide/signature/ApplicationVersionSignature;->obtainVersionSignature(Landroid/content/Context;)Lcom/bumptech/glide/load/Key;
 
-    move-result-object v2
-
-    invoke-interface {v1, v0, v2}, Ljava/util/concurrent/ConcurrentMap;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object p0
 
-    check-cast p0, Lcom/bumptech/glide/load/Key;
+    invoke-interface {v1, v0, p0}, Ljava/util/concurrent/ConcurrentMap;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-nez p0, :cond_0
+    move-result-object v0
 
-    goto :goto_0
+    check-cast v0, Lcom/bumptech/glide/load/Key;
+
+    if-nez v0, :cond_0
+
+    return-object p0
 
     :cond_0
-    move-object v2, p0
+    return-object v0
 
     :cond_1
-    :goto_0
     return-object v2
 .end method
 

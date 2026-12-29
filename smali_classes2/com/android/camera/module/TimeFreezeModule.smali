@@ -68,7 +68,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic Hd(Lcom/android/camera/module/TimeFreezeModule;F)V
+.method public static bridge synthetic Ad(Lcom/android/camera/module/TimeFreezeModule;F)V
     .locals 0
 
     iput p1, p0, Lcom/android/camera/module/TimeFreezeModule;->maxFreezeRatio:F
@@ -76,23 +76,7 @@
     return-void
 .end method
 
-.method public static synthetic Jb(Lcom/android/camera/module/TimeFreezeModule;LV3/A;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/android/camera/module/TimeFreezeModule;->lambda$onTimeFreezeClicked$3(LV3/A;)V
-
-    return-void
-.end method
-
-.method public static synthetic Nb(LV3/h1;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera/module/TimeFreezeModule;->lambda$onShutterButtonClick$0(LV3/h1;)V
-
-    return-void
-.end method
-
-.method public static bridge synthetic Pd(Lcom/android/camera/module/TimeFreezeModule;F)V
+.method public static bridge synthetic Rd(Lcom/android/camera/module/TimeFreezeModule;F)V
     .locals 0
 
     iput p1, p0, Lcom/android/camera/module/TimeFreezeModule;->minFreezeRatio:F
@@ -100,7 +84,15 @@
     return-void
 .end method
 
-.method public static synthetic Rc()V
+.method public static synthetic Tc(Lcom/android/camera/module/TimeFreezeModule;LX3/A;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/android/camera/module/TimeFreezeModule;->lambda$startFenShenCam$1(LX3/A;)V
+
+    return-void
+.end method
+
+.method public static synthetic Wc()V
     .locals 0
 
     invoke-static {}, Lcom/android/camera/module/TimeFreezeModule;->lambda$setFrameAvailable$2()V
@@ -108,7 +100,15 @@
     return-void
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/module/TimeFreezeModule;)V
+.method public static synthetic Xb(Lcom/android/camera/module/TimeFreezeModule;LX3/A;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/android/camera/module/TimeFreezeModule;->lambda$onTimeFreezeClicked$3(LX3/A;)V
+
+    return-void
+.end method
+
+.method public static synthetic Zc(Lcom/android/camera/module/TimeFreezeModule;)V
     .locals 0
 
     invoke-direct {p0}, Lcom/android/camera/module/TimeFreezeModule;->lambda$onFragmentResume$5()V
@@ -121,7 +121,7 @@
 
     iput p1, p0, Lcom/android/camera/module/TimeFreezeModule;->mState:I
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object p1
 
@@ -129,28 +129,18 @@
 
     iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->mState:I
 
-    invoke-interface {p1, p0}, LV3/A;->h4(I)V
+    invoke-interface {p1, p0}, LX3/A;->g4(I)V
 
     :cond_0
     return-void
 .end method
 
-.method public static bridge synthetic fe(Lcom/android/camera/module/TimeFreezeModule;)V
-    .locals 1
-
-    const/16 v0, 0x10
-
-    invoke-direct {p0, v0}, Lcom/android/camera/module/TimeFreezeModule;->changeState(I)V
-
-    return-void
-.end method
-
-.method public static synthetic ic(LV3/h1;)V
+.method public static bridge synthetic id(Lcom/android/camera/module/TimeFreezeModule;)F
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/module/TimeFreezeModule;->lambda$onReviewDoneClicked$4(LV3/h1;)V
+    iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->maxFreezeRatio:F
 
-    return-void
+    return p0
 .end method
 
 .method private isInRecording()Z
@@ -164,19 +154,20 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static synthetic jc(Lcom/android/camera/module/TimeFreezeModule;LV3/A;)V
-    .locals 0
+.method public static bridge synthetic je(Lcom/android/camera/module/TimeFreezeModule;)V
+    .locals 1
 
-    invoke-direct {p0, p1}, Lcom/android/camera/module/TimeFreezeModule;->lambda$startFenShenCam$1(LV3/A;)V
+    const/16 v0, 0x10
+
+    invoke-direct {p0, v0}, Lcom/android/camera/module/TimeFreezeModule;->changeState(I)V
 
     return-void
 .end method
@@ -191,7 +182,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onReviewDoneClicked$4(LV3/h1;)V
+.method private static synthetic lambda$onReviewDoneClicked$4(LX3/h1;)V
     .locals 2
 
     const/4 v0, 0x0
@@ -200,12 +191,12 @@
 
     const/4 v1, 0x1
 
-    invoke-interface {p0, v1, v0}, LV3/h1;->showTopBar(Z[I)V
+    invoke-interface {p0, v1, v0}, LX3/h1;->showTopBar(Z[I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onShutterButtonClick$0(LV3/h1;)V
+.method private static synthetic lambda$onShutterButtonClick$0(LX3/h1;)V
     .locals 2
 
     const/4 v0, 0x0
@@ -214,19 +205,19 @@
 
     const/4 v1, 0x1
 
-    invoke-interface {p0, v1, v0}, LV3/h1;->hideTopBar(Z[I)V
+    invoke-interface {p0, v1, v0}, LX3/h1;->hideTopBar(Z[I)V
 
     return-void
 .end method
 
-.method private synthetic lambda$onTimeFreezeClicked$3(LV3/A;)V
+.method private synthetic lambda$onTimeFreezeClicked$3(LX3/A;)V
     .locals 1
 
-    invoke-interface {p1}, LV3/A;->getStatus()LW1/j;
+    invoke-interface {p1}, LX3/A;->getStatus()LY1/k;
 
     move-result-object p1
 
-    sget-object v0, LW1/j;->a:LW1/j;
+    sget-object v0, LY1/k;->a:LY1/k;
 
     if-ne p1, v0, :cond_0
 
@@ -239,25 +230,25 @@
 .method private static lambda$setFrameAvailable$2()V
     .locals 1
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Ld0/j;->j:Z
+    iget-boolean v0, v0, Lf0/j;->j:Z
 
     invoke-static {v0}, Lcom/xiaomi/fenshen/FenShenCam;->setFilmFormat(Z)V
 
     return-void
 .end method
 
-.method private synthetic lambda$startFenShenCam$1(LV3/A;)V
+.method private synthetic lambda$startFenShenCam$1(LX3/A;)V
     .locals 1
 
-    invoke-interface {p1}, LV3/A;->getStatus()LW1/j;
+    invoke-interface {p1}, LX3/A;->getStatus()LY1/k;
 
     move-result-object p1
 
-    sget-object v0, LW1/j;->e:LW1/j;
+    sget-object v0, LY1/k;->e:LY1/k;
 
     if-eq p1, v0, :cond_0
 
@@ -273,10 +264,18 @@
     return-void
 .end method
 
-.method public static bridge synthetic me(Lcom/android/camera/module/TimeFreezeModule;)V
+.method public static synthetic lc(LX3/h1;)V
     .locals 0
 
-    invoke-direct {p0}, Lcom/android/camera/module/TimeFreezeModule;->pausePlayEffect()V
+    invoke-static {p0}, Lcom/android/camera/module/TimeFreezeModule;->lambda$onShutterButtonClick$0(LX3/h1;)V
+
+    return-void
+.end method
+
+.method public static synthetic mc(LX3/h1;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera/module/TimeFreezeModule;->lambda$onReviewDoneClicked$4(LX3/h1;)V
 
     return-void
 .end method
@@ -290,15 +289,23 @@
 
     invoke-direct {p0, v0}, Lcom/android/camera/module/TimeFreezeModule;->changeState(I)V
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, LV3/A;->M4()V
+    invoke-interface {p0}, LX3/A;->N4()V
 
     :cond_0
+    return-void
+.end method
+
+.method public static bridge synthetic qe(Lcom/android/camera/module/TimeFreezeModule;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/camera/module/TimeFreezeModule;->pausePlayEffect()V
+
     return-void
 .end method
 
@@ -325,7 +332,7 @@
 
     invoke-static {v0, v1}, Lcom/xiaomi/fenshen/FenShenCam;->onMoveDoubleSeekBar(FF)V
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object v0
 
@@ -333,11 +340,11 @@
 
     iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->maxFreezeRatio:F
 
-    invoke-interface {v0, v1, p0}, LV3/A;->if(FF)V
+    invoke-interface {v0, v1, p0}, LX3/A;->kf(FF)V
 
     const/high16 p0, -0x40800000    # -1.0f
 
-    invoke-interface {v0, p0}, LV3/A;->H4(F)V
+    invoke-interface {v0, p0}, LX3/A;->I4(F)V
 
     invoke-static {}, Lcom/xiaomi/fenshen/FenShenCam;->saveDraft()V
 
@@ -354,13 +361,13 @@
 
     invoke-direct {p0, v0}, Lcom/android/camera/module/TimeFreezeModule;->changeState(I)V
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, LV3/A;->D3()V
+    invoke-interface {p0}, LX3/A;->C3()V
 
     :cond_0
     return-void
@@ -373,15 +380,15 @@
 
     iput-boolean v0, p0, Lcom/android/camera/module/CloneModule;->mDetectedPerson:Z
 
-    invoke-static {}, LV3/A;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/A;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/d1;
+    new-instance v1, LA2/t;
 
-    const/16 v2, 0xb
+    const/16 v2, 0xd
 
-    invoke-direct {v1, p0, v2}, LA3/d1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LA2/t;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -403,7 +410,7 @@
 
     invoke-static {}, Lcom/xiaomi/fenshen/FenShenCam;->stopTimeFreeze()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v2, 0x2
@@ -415,7 +422,6 @@
     invoke-static {}, Lcom/xiaomi/fenshen/FenShenCam;->startTimeFreeze()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -477,7 +483,7 @@
 
     iput v0, p0, Lcom/android/camera/module/TimeFreezeModule;->mOriginMaxRatio:F
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object v0
 
@@ -485,27 +491,19 @@
 
     iget v3, p0, Lcom/android/camera/module/TimeFreezeModule;->maxFreezeRatio:F
 
-    invoke-interface {v0, v2, v3}, LV3/A;->if(FF)V
+    invoke-interface {v0, v2, v3}, LX3/A;->kf(FF)V
 
-    invoke-interface {v0, v1}, LV3/A;->H4(F)V
+    invoke-interface {v0, v1}, LX3/A;->I4(F)V
 
     iget-object p0, p0, Lcom/android/camera/module/TimeFreezeModule;->mSlideChangeListener:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar$a;
 
-    invoke-interface {v0, p0}, LV3/A;->V1(Lcom/android/camera/fragment/clone/DoubleSlideSeekBar$a;)V
+    invoke-interface {v0, p0}, LX3/A;->V1(Lcom/android/camera/fragment/clone/DoubleSlideSeekBar$a;)V
 
     :cond_1
     return-void
 .end method
 
-.method public static bridge synthetic vd(Lcom/android/camera/module/TimeFreezeModule;)F
-    .locals 0
-
-    iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->maxFreezeRatio:F
-
-    return p0
-.end method
-
-.method public static bridge synthetic xd(Lcom/android/camera/module/TimeFreezeModule;)F
+.method public static bridge synthetic yd(Lcom/android/camera/module/TimeFreezeModule;)F
     .locals 0
 
     iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->minFreezeRatio:F
@@ -576,27 +574,27 @@
 
     if-ne p1, p0, :cond_0
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p0
 
-    iget-boolean p0, p0, Ld0/j;->j:Z
+    iget-boolean p0, p0, Lf0/j;->j:Z
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p1
 
     xor-int/lit8 p0, p0, 0x1
 
-    iput-boolean p0, p1, Ld0/j;->j:Z
+    iput-boolean p0, p1, Lf0/j;->j:Z
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, LV3/A;->Oc()V
+    invoke-interface {p0}, LX3/A;->Qc()V
 
     :cond_0
     const/4 p0, 0x0
@@ -612,12 +610,12 @@
     return-wide v0
 .end method
 
-.method public getColorSpaceDescriptionInner()LUe/a$j;
+.method public getColorSpaceDescriptionInner()LWe/a$j;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getTexSrgbDpyP3ColorSpaceDescription()LUe/a$j;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getTexSrgbDpyP3ColorSpaceDescription()LWe/a$j;
 
     move-result-object p0
 
@@ -650,7 +648,7 @@
     return p0
 .end method
 
-.method public bridge synthetic getModuleDeviceParam()Lc1/q;
+.method public bridge synthetic getModuleDeviceParam()Le1/o;
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -713,13 +711,13 @@
     return p0
 .end method
 
-.method public bridge synthetic isGamutMappingSupported(LUe/a;LUe/a;)Z
+.method public bridge synthetic isGamutMappingSupported(LWe/a;LWe/a;)Z
     .locals 0
-    .param p1    # LUe/a;
+    .param p1    # LWe/a;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p2    # LUe/a;
+    .param p2    # LWe/a;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -812,16 +810,15 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public bridge synthetic onActivityResult(Lcom/android/camera/module/N;IILandroid/content/Intent;)V
+.method public bridge synthetic onActivityResult(Lcom/android/camera/module/I;IILandroid/content/Intent;)V
     .locals 0
 
     return-void
@@ -866,7 +863,7 @@
     return-void
 .end method
 
-.method public bridge synthetic onButtonStatusFocused(LG9/a;)V
+.method public bridge synthetic onButtonStatusFocused(LH9/a;)V
     .locals 0
 
     return-void
@@ -886,13 +883,13 @@
     return-void
 .end method
 
-.method public bridge synthetic onCaptureProgress(LZ5/W0;Landroid/hardware/camera2/CaptureResult;)V
+.method public bridge synthetic onCaptureProgress(Lb6/W0;Landroid/hardware/camera2/CaptureResult;)V
     .locals 0
 
     return-void
 .end method
 
-.method public bridge synthetic onCaptureShutter(LZ5/W0;)V
+.method public bridge synthetic onCaptureShutter(Lb6/W0;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -903,20 +900,20 @@
     return-void
 .end method
 
-.method public onCloneMessage(Lcom/xiaomi/fenshen/FenShenCam$Mode;Lcom/xiaomi/fenshen/FenShenCam$Message;LV3/A;I)Z
+.method public onCloneMessage(Lcom/xiaomi/fenshen/FenShenCam$Mode;Lcom/xiaomi/fenshen/FenShenCam$Message;LX3/A;I)Z
     .locals 6
 
-    invoke-interface {p3}, LV3/A;->getStatus()LW1/j;
+    invoke-interface {p3}, LX3/A;->getStatus()LY1/k;
 
     move-result-object p1
 
-    sget-object v0, LW1/j;->e:LW1/j;
+    sget-object v0, LY1/k;->e:LY1/k;
 
     const/4 v1, 0x0
 
     if-ne p1, v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->EDIT_POS:Lcom/xiaomi/fenshen/FenShenCam$Message;
@@ -930,41 +927,40 @@
     :cond_1
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->PLAY_ONE_TIME:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    if-ne p2, p1, :cond_3
+    if-ne p2, p1, :cond_2
 
     sget-boolean p1, Lcom/xiaomi/fenshen/FenShenCam;->sIsEdit:Z
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_5
 
     invoke-direct {p0}, Lcom/android/camera/module/TimeFreezeModule;->pausePlayEffect()V
 
     const/high16 p0, -0x40800000    # -1.0f
 
-    invoke-interface {p3, p0}, LV3/A;->H4(F)V
+    invoke-interface {p3, p0}, LX3/A;->I4(F)V
 
-    :cond_2
     return v1
 
-    :cond_3
+    :cond_2
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->PLAY_CURRENT_POS:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
     const/16 v0, 0x10
 
     const-string v2, "TimeFreezeModule"
 
-    if-ne p2, p1, :cond_5
+    if-ne p2, p1, :cond_3
 
     sget-boolean p1, Lcom/xiaomi/fenshen/FenShenCam;->sIsEdit:Z
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_5
 
     iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->mState:I
 
-    if-ne p0, v0, :cond_4
+    if-ne p0, v0, :cond_5
 
     sget p0, Lcom/xiaomi/fenshen/FenShenCam;->mCurrentPlayPos:F
 
-    invoke-interface {p3, p0}, LV3/A;->H4(F)V
+    invoke-interface {p3, p0}, LX3/A;->I4(F)V
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -982,17 +978,16 @@
 
     invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :cond_4
     return v1
 
-    :cond_5
+    :cond_3
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->ALIGN_TOO_LARGE_OR_FAILED:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
     const/4 v3, 0x4
 
     const/4 v4, 0x1
 
-    if-ne p2, p1, :cond_8
+    if-ne p2, p1, :cond_6
 
     const-string/jumbo p1, "too much movement, stop capture"
 
@@ -1004,69 +999,69 @@
 
     move-result p1
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_4
 
-    const p1, 0x7f140457
+    const p1, 0x7f14049e
 
-    invoke-interface {p3, p1, v1}, LV3/A;->Y(IZ)V
+    invoke-interface {p3, p1, v1}, LX3/A;->a0(IZ)V
 
     const/16 p1, 0xa
 
     invoke-virtual {p0, p1, v4}, Lcom/android/camera/module/CloneModule;->onShutterButtonClick(IZ)V
 
-    goto :goto_0
+    return v1
 
-    :cond_6
+    :cond_4
     iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->mState:I
 
-    if-ne p0, v3, :cond_7
+    if-ne p0, v3, :cond_5
 
-    invoke-interface {p3}, LV3/A;->wa()V
+    invoke-interface {p3}, LX3/A;->ua()V
 
-    :cond_7
+    :cond_5
     :goto_0
     return v1
 
-    :cond_8
+    :cond_6
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->PREVIEW_NO_PERSON:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    if-eq p2, p1, :cond_b
+    if-eq p2, p1, :cond_9
 
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->NO_PERSON:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    if-ne p2, p1, :cond_9
+    if-ne p2, p1, :cond_7
 
     goto :goto_1
 
-    :cond_9
+    :cond_7
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->START:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    if-eq p2, p1, :cond_a
+    if-eq p2, p1, :cond_8
 
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->PREVIEW_PERSON:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    if-ne p2, p1, :cond_c
+    if-ne p2, p1, :cond_a
 
-    :cond_a
-    invoke-interface {p3, v4}, LV3/A;->O1(Z)V
+    :cond_8
+    invoke-interface {p3, v4}, LX3/A;->O1(Z)V
 
-    invoke-interface {p3}, LV3/A;->Ve()V
+    invoke-interface {p3}, LX3/A;->Ze()V
 
     iput-boolean v4, p0, Lcom/android/camera/module/CloneModule;->mDetectedPerson:Z
 
     return v1
 
-    :cond_b
+    :cond_9
     :goto_1
     invoke-direct {p0}, Lcom/android/camera/module/TimeFreezeModule;->isInRecording()Z
 
     move-result p1
 
-    if-nez p1, :cond_c
+    if-nez p1, :cond_a
 
-    invoke-interface {p3, v1}, LV3/A;->O1(Z)V
+    invoke-interface {p3, v1}, LX3/A;->O1(Z)V
 
-    :cond_c
+    :cond_a
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string/jumbo v5, "updateCaptureMessage "
@@ -1091,48 +1086,49 @@
 
     move-result p1
 
-    if-eqz p1, :cond_d
+    if-eqz p1, :cond_b
 
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->NO_PERSON:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    if-ne p2, p1, :cond_d
+    if-ne p2, p1, :cond_b
 
-    return v4
+    goto :goto_2
 
-    :cond_d
+    :cond_b
     iget p0, p0, Lcom/android/camera/module/TimeFreezeModule;->mState:I
 
     const/4 p1, 0x2
 
-    if-ne p0, p1, :cond_e
+    if-ne p0, p1, :cond_c
 
     sget-object p1, Lcom/xiaomi/fenshen/FenShenCam$Message;->ALIGN_OK:Lcom/xiaomi/fenshen/FenShenCam$Message;
 
-    if-ne p2, p1, :cond_e
+    if-ne p2, p1, :cond_c
 
-    const p4, 0x7f14109c
+    const p4, 0x7f141224
 
-    :cond_e
-    if-ne p0, v3, :cond_f
+    :cond_c
+    if-ne p0, v3, :cond_d
 
-    const p4, 0x7f14109b
+    const p4, 0x7f141223
 
-    :cond_f
+    :cond_d
     const/16 p1, 0x8
 
-    if-ne p0, p1, :cond_10
+    if-ne p0, p1, :cond_e
 
-    invoke-interface {p3}, LV3/A;->Ve()V
+    invoke-interface {p3}, LX3/A;->Ze()V
 
     return v1
 
-    :cond_10
-    if-ne p0, v0, :cond_11
+    :cond_e
+    if-ne p0, v0, :cond_f
 
+    :goto_2
     return v4
 
-    :cond_11
-    invoke-interface {p3, p4, v1}, LV3/A;->Y(IZ)V
+    :cond_f
+    invoke-interface {p3, p4, v1}, LX3/A;->a0(IZ)V
 
     return v4
 .end method
@@ -1157,7 +1153,7 @@
     return-void
 .end method
 
-.method public bridge synthetic onDrawFrame(Lp6/g;[FLandroid/graphics/Rect;Lp6/f;Landroid/util/Size;)Z
+.method public bridge synthetic onDrawFrame(Lr6/g;[FLandroid/graphics/Rect;Lr6/f;Landroid/util/Size;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -1182,11 +1178,11 @@
 
     iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/a0;
+    new-instance v1, LC/B2;
 
-    const/16 v2, 0x11
+    const/16 v2, 0xe
 
-    invoke-direct {v1, p0, v2}, LA/a0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1198,11 +1194,11 @@
 
     iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/k;
+    new-instance v1, LB2/k;
 
     const/16 v2, 0x14
 
-    invoke-direct {v1, p0, v2}, LA/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1276,19 +1272,19 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->i8()Lo5/f;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->e8()Lq5/f;
 
     move-result-object v0
 
-    new-instance v1, LA/S1;
+    new-instance v1, LC/e0;
 
-    const/16 v2, 0x12
+    const/16 v2, 0x14
 
-    invoke-direct {v1, p0, v2}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {v0, v1}, Lo5/f;->t(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lq5/f;->t(Ljava/lang/Runnable;)V
 
     :cond_1
     return-void
@@ -1428,30 +1424,30 @@
 
     const/4 p0, 0x0
 
-    sput-object p0, LW1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
+    sput-object p0, LY1/c;->a:Lcom/xiaomi/fenshen/FenShenCam$Mode;
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LV3/A;->y()V
+    invoke-interface {v0}, LX3/A;->y()V
 
     :cond_0
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, La2/c;
+    new-instance v1, Lcom/android/camera/features/mode/capture/h;
 
-    const/16 v2, 0x13
+    const/16 v2, 0x10
 
-    invoke-direct {v1, v2}, La2/c;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object v0
 
@@ -1459,7 +1455,7 @@
 
     const/4 v1, 0x0
 
-    invoke-interface {v0, p0, v1}, LV3/B;->U9(Lcom/android/camera/fragment/film/FilmItem;Z)V
+    invoke-interface {v0, p0, v1}, LX3/B;->S9(Lcom/android/camera/fragment/film/FilmItem;Z)V
 
     :cond_1
     return-void
@@ -1542,16 +1538,16 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object p1
 
-    iget-object v5, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v5, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v5}, Ls3/f;->D()Z
+    invoke-interface {v5}, Lu3/g;->D()Z
 
     move-result v5
 
@@ -1562,7 +1558,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object p1
 
@@ -1585,7 +1581,7 @@
     goto :goto_0
 
     :cond_3
-    invoke-interface {p1, v5}, LV3/A;->h4(I)V
+    invoke-interface {p1, v5}, LX3/A;->g4(I)V
 
     iget p1, p0, Lcom/android/camera/module/CloneModule;->mFrameCount:I
 
@@ -1608,30 +1604,30 @@
 
     invoke-direct {p0, v3}, Lcom/android/camera/module/TimeFreezeModule;->changeState(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     invoke-virtual {p0}, Lcom/android/camera/module/TimeFreezeModule;->onTimeFreezeClicked()V
 
-    goto :goto_0
+    return-void
 
     :cond_6
-    invoke-interface {p1, v5}, LV3/A;->h4(I)V
+    invoke-interface {p1, v5}, LX3/A;->g4(I)V
 
     invoke-virtual {p0}, Lcom/android/camera/module/TimeFreezeModule;->onTimeFreezeClicked()V
 
-    goto :goto_0
+    return-void
 
     :cond_7
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LV1/A;
+    new-instance v0, LX1/D;
 
-    const/16 v1, 0x11
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1}, LV1/A;-><init>(I)V
+    invoke-direct {v0, v1}, LX1/D;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1707,15 +1703,15 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/A;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/A;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/o;
+    new-instance v1, LC/z0;
 
-    const/16 v2, 0xd
+    const/16 v2, 0xe
 
-    invoke-direct {v1, p0, v2}, LA/o;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/z0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1821,11 +1817,13 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v1, LPg/l;
+    new-instance v1, LGa/d;
 
-    invoke-direct {v1, v0}, LPg/l;-><init>(Ljava/lang/String;)V
+    const/4 v2, 0x5
 
-    invoke-static {v1}, Ljc/M;->d(Lzf/l;)J
+    invoke-direct {v1, v0, v2}, LGa/d;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v1}, Llc/G;->d(LCf/l;)J
 
     move-result-wide v0
 
@@ -1910,11 +1908,11 @@
 
     iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    new-instance v0, Lcom/android/camera/module/S;
+    new-instance v0, LC3/B0;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x2
 
-    invoke-direct {v0, v1}, Lcom/android/camera/module/S;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/B0;-><init>(I)V
 
     const-wide/16 v1, 0x190
 
@@ -1922,7 +1920,7 @@
 
     invoke-direct {p0}, Lcom/android/camera/module/TimeFreezeModule;->startFenShenCam()V
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     :cond_0
     return-void
@@ -1970,13 +1968,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2015,26 +2012,26 @@
 .method public startPreviewSession()V
     .locals 8
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LV3/A;->getStatus()LW1/j;
+    invoke-interface {v0}, LX3/A;->getStatus()LY1/k;
 
     move-result-object v0
 
-    sget-object v1, LW1/j;->e:LW1/j;
+    sget-object v1, LY1/k;->e:LY1/k;
 
     if-ne v0, v1, :cond_0
 
     return-void
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
@@ -2046,102 +2043,102 @@
 
     const-string v0, "TimeFreezeModule"
 
-    const-string/jumbo v1, "startPreview: camera has been closed"
+    const-string v1, "startPreview: camera has been closed"
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p0}, LZ5/a;->C0(LZ5/a$f;)V
-
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
-
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    invoke-virtual {v0, p0}, Lb6/a;->C0(Lb6/a$f;)V
 
-    invoke-interface {v1}, Ls3/j;->A()Landroid/util/Size;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
+
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
+
+    invoke-interface {v1}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, LZ5/H;->R(Landroid/util/Size;)V
+    invoke-virtual {v0, v1}, Lb6/F;->R(Landroid/util/Size;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     iget-object v1, p0, Lcom/android/camera/module/CloneModule;->mAlgorithmPreviewSize:Landroid/util/Size;
 
-    invoke-virtual {v0, v1}, LZ5/a;->u0(Landroid/util/Size;)V
+    invoke-virtual {v0, v1}, Lb6/a;->u0(Landroid/util/Size;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->K0()Landroid/util/Size;
+    invoke-interface {v1}, Lu3/k;->K0()Landroid/util/Size;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, LZ5/a;->N0(Landroid/util/Size;)V
+    invoke-virtual {v0, v1}, Lb6/a;->N0(Landroid/util/Size;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, LZ5/a;->M0(I)V
+    invoke-virtual {v0, v1}, Lb6/a;->M0(I)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     const/16 v1, 0x23
 
-    invoke-virtual {v0, v1}, LZ5/a;->L0(I)V
+    invoke-virtual {v0, v1}, Lb6/a;->L0(I)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v1}, Lcom/android/camera/module/N;->n0()J
+    invoke-interface {v1}, Lcom/android/camera/module/I;->n0()J
 
     move-result-wide v1
 
-    invoke-interface {v0, v1, v2}, Ls3/f;->x(J)V
+    invoke-interface {v0, v1, v2}, Lu3/g;->x(J)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->getSurfaceTexture()Lcf/a;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->getSurfaceTexture()Lff/a;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcf/a;->a()Landroid/view/Surface;
+    invoke-virtual {v0}, Lff/a;->a()Landroid/view/Surface;
 
     move-result-object v2
 
@@ -2155,15 +2152,15 @@
 
     move-object v7, p0
 
-    invoke-virtual/range {v1 .. v7}, LZ5/a;->c1(Landroid/view/Surface;ILandroid/view/Surface;IZLZ5/a$d;)V
+    invoke-virtual/range {v1 .. v7}, Lb6/a;->c1(Landroid/view/Surface;ILandroid/view/Surface;IZLb6/a$d;)V
 
     return-void
 .end method
 
-.method public startVideoRecording(Lcom/xiaomi/fenshen/FenShenCam$Mode;LV3/A;)V
+.method public startVideoRecording(Lcom/xiaomi/fenshen/FenShenCam$Mode;LX3/A;)V
     .locals 0
 
-    invoke-super {p0, p1, p2}, Lcom/android/camera/module/CloneModule;->startVideoRecording(Lcom/xiaomi/fenshen/FenShenCam$Mode;LV3/A;)V
+    invoke-super {p0, p1, p2}, Lcom/android/camera/module/CloneModule;->startVideoRecording(Lcom/xiaomi/fenshen/FenShenCam$Mode;LX3/A;)V
 
     const/4 p1, 0x2
 
@@ -2182,20 +2179,20 @@
     return-void
 .end method
 
-.method public stopVideoRecording(ZLcom/xiaomi/fenshen/FenShenCam$Mode;LV3/A;)V
+.method public stopVideoRecording(ZLcom/xiaomi/fenshen/FenShenCam$Mode;LX3/A;)V
     .locals 0
 
-    invoke-super {p0, p1, p2, p3}, Lcom/android/camera/module/CloneModule;->stopVideoRecording(ZLcom/xiaomi/fenshen/FenShenCam$Mode;LV3/A;)V
+    invoke-super {p0, p1, p2, p3}, Lcom/android/camera/module/CloneModule;->stopVideoRecording(ZLcom/xiaomi/fenshen/FenShenCam$Mode;LX3/A;)V
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Loc/c;->q()V
+    invoke-virtual {p2}, Lqc/c;->o()V
 
     if-eqz p3, :cond_0
 
-    invoke-interface {p3}, LV3/A;->Ve()V
+    invoke-interface {p3}, LX3/A;->Ze()V
 
     :cond_0
     if-nez p1, :cond_1
@@ -2216,7 +2213,7 @@
     return p0
 .end method
 
-.method public bridge synthetic updateColorSpace(LUe/a$j;)V
+.method public bridge synthetic updateColorSpace(LWe/a$j;)V
     .locals 0
 
     return-void
@@ -2225,7 +2222,7 @@
 .method public updatePictureAndPreviewSize()V
     .locals 11
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     new-instance v1, Landroid/util/Size;
 
@@ -2235,7 +2232,7 @@
 
     invoke-direct {v1, v2, v3}, Landroid/util/Size;-><init>(II)V
 
-    invoke-interface {v0, v1}, Ls3/j;->N(Landroid/util/Size;)V
+    invoke-interface {v0, v1}, Lu3/k;->N(Landroid/util/Size;)V
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -2243,9 +2240,9 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {v1}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v1
 
@@ -2277,37 +2274,37 @@
 
     iput-object v0, p0, Lcom/android/camera/module/CloneModule;->mAlgorithmPreviewSize:Landroid/util/Size;
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     const/4 v2, 0x0
 
-    invoke-interface {v0, v2}, Ls3/j;->F0(Landroid/util/Size;)V
+    invoke-interface {v0, v2}, Lu3/k;->F0(Landroid/util/Size;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {v0}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object v0
 
-    iget v2, v0, LZ5/d;->b:I
+    iget v2, v0, Lb6/c;->b:I
 
     const/16 v4, 0x23
 
-    invoke-virtual {v0, v4, v2}, LZ5/d;->b0(II)Ljava/util/List;
+    invoke-virtual {v0, v4, v2}, Lb6/c;->b0(II)Ljava/util/List;
 
     move-result-object v5
 
     iget v8, p0, Lcom/android/camera/module/BaseModule;->mModuleIndex:I
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->X()I
+    invoke-interface {v0}, Lu3/k;->X()I
 
     move-result v9
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {v0}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object v10
 
@@ -2315,19 +2312,19 @@
 
     const v7, 0x12c000
 
-    invoke-static/range {v5 .. v10}, LA/z3;->g(Ljava/util/List;IIIILZ5/d;)V
+    invoke-static/range {v5 .. v10}, LC/Y2;->g(Ljava/util/List;IIIILb6/c;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     iget v2, p0, Lcom/android/camera/module/BaseModule;->mModuleIndex:I
 
-    sget-object v4, LA/z3;->a:Ljava/util/ArrayList;
+    sget-object v4, LC/Y2;->a:Ljava/util/ArrayList;
 
-    invoke-static {v2, v4}, LA/z3;->c(ILjava/util/List;)Landroid/util/Size;
+    invoke-static {v2, v4}, LC/Y2;->c(ILjava/util/List;)Landroid/util/Size;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Ls3/j;->F0(Landroid/util/Size;)V
+    invoke-interface {v0, v2}, Lu3/k;->F0(Landroid/util/Size;)V
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -2335,9 +2332,9 @@
 
     invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v2}, Ls3/j;->K0()Landroid/util/Size;
+    invoke-interface {v2}, Lu3/k;->K0()Landroid/util/Size;
 
     move-result-object v2
 
@@ -2359,9 +2356,9 @@
 
     invoke-static {v3, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {v0}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v0
 
@@ -2369,9 +2366,9 @@
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {v1}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v1
 

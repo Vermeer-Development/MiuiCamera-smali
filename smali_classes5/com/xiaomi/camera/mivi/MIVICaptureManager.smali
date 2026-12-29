@@ -36,7 +36,7 @@
 
 .field private static sImageProcessorListener:Lcom/xiaomi/camera/mivi/MIVICaptureManager$ImageProcessorListener;
 
-.field private static sParallelCallback:Laa/l;
+.field private static sParallelCallback:Lca/l;
 
 
 # direct methods
@@ -102,7 +102,7 @@
     return-void
 .end method
 
-.method public static addAll(JLjava/lang/String;Laa/o;Lcom/xiaomi/camera/mivi/MIVICaptureManager$FinalPictureListener;Ljava/lang/String;)V
+.method public static addAll(JLjava/lang/String;Lca/n;Lcom/xiaomi/camera/mivi/MIVICaptureManager$FinalPictureListener;Ljava/lang/String;)V
     .locals 7
 
     sget-object v0, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->IMPL:Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;
@@ -117,7 +117,7 @@
 
     move-object v6, p5
 
-    invoke-virtual/range {v0 .. v6}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->addAll(JLjava/lang/String;Laa/o;Lcom/xiaomi/camera/mivi/MIVICaptureManager$FinalPictureListener;Ljava/lang/String;)V
+    invoke-virtual/range {v0 .. v6}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->addAll(JLjava/lang/String;Lca/n;Lcom/xiaomi/camera/mivi/MIVICaptureManager$FinalPictureListener;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -233,14 +233,13 @@
 
     const/4 v0, 0x0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-virtual {v0}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->getJpegListenerMapSize()I
 
     move-result v0
 
-    :goto_0
     return v0
 .end method
 
@@ -253,31 +252,30 @@
 
     const/4 v0, 0x0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-virtual {v0}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->getListenerMapSize()I
 
     move-result v0
 
-    :goto_0
     return v0
 .end method
 
-.method public static getParallelCallback()Laa/l;
+.method public static getParallelCallback()Lca/l;
     .locals 1
 
-    sget-object v0, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->sParallelCallback:Laa/l;
+    sget-object v0, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->sParallelCallback:Lca/l;
 
     return-object v0
 .end method
 
-.method public static getParallelTaskData(Ljava/lang/String;JZ)Laa/o;
+.method public static getParallelTaskData(Ljava/lang/String;JZ)Lca/n;
     .locals 1
 
     sget-object v0, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->IMPL:Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;
 
-    invoke-virtual {v0, p0, p1, p2, p3}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->getParallelTaskData(Ljava/lang/String;JZ)Laa/o;
+    invoke-virtual {v0, p0, p1, p2, p3}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->getParallelTaskData(Ljava/lang/String;JZ)Lca/n;
 
     move-result-object p0
 
@@ -314,12 +312,11 @@
 
     move-result-object v0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     const-string v0, "NULL"
 
-    :goto_0
     return-object v0
 .end method
 
@@ -463,12 +460,11 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 
@@ -525,7 +521,7 @@
     return-void
 .end method
 
-.method public static notifyFinish(Laa/o;Ljava/lang/String;)V
+.method public static notifyFinish(Lca/n;Ljava/lang/String;)V
     .locals 1
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -536,7 +532,7 @@
     .line 1
     sget-object v0, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->IMPL:Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;
 
-    invoke-virtual {v0, p0, p1}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->notifyFinish(Laa/o;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, p1}, Lcom/xiaomi/camera/mivi/MIVICaptureManagerImpl;->notifyFinish(Lca/n;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -697,10 +693,10 @@
     return-void
 .end method
 
-.method public static setParallelCallback(Laa/l;)V
+.method public static setParallelCallback(Lca/l;)V
     .locals 0
 
-    sput-object p0, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->sParallelCallback:Laa/l;
+    sput-object p0, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->sParallelCallback:Lca/l;
 
     return-void
 .end method

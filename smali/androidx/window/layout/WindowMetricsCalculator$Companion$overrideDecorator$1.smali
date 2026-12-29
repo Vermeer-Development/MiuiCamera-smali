@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/k;",
-        "Lzf/l<",
+        "LCf/l<",
         "Landroidx/window/layout/WindowMetricsCalculator;",
         "Landroidx/window/layout/WindowMetricsCalculator;",
         ">;"
@@ -65,7 +65,7 @@
 .method public final invoke(Landroidx/window/layout/WindowMetricsCalculator;)Landroidx/window/layout/WindowMetricsCalculator;
     .locals 1
 
-    const-string v0, "p0"
+    const-string/jumbo v0, "p0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -88,7 +88,7 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
     const/16 v5, 0xe
 
@@ -100,13 +100,11 @@
 
     const/4 v4, 0x0
 
-    move-object v0, p0
-
     move-object v1, p1
 
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final varargs fromIds([Ljava/util/UUID;)Landroidx/work/WorkQuery;
@@ -117,9 +115,9 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
-    invoke-static {p1}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v1
 
@@ -133,11 +131,9 @@
 
     const/4 v4, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final fromStates(Ljava/util/List;)Landroidx/work/WorkQuery;
@@ -158,7 +154,7 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
     const/4 v5, 0x7
 
@@ -170,13 +166,11 @@
 
     const/4 v3, 0x0
 
-    move-object v0, p0
-
     move-object v4, p1
 
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final varargs fromStates([Landroidx/work/WorkInfo$State;)Landroidx/work/WorkQuery;
@@ -187,9 +181,9 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
-    invoke-static {p1}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v4
 
@@ -203,11 +197,9 @@
 
     const/4 v3, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final fromTags(Ljava/util/List;)Landroidx/work/WorkQuery;
@@ -227,7 +219,7 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
     const/16 v5, 0xb
 
@@ -239,13 +231,11 @@
 
     const/4 v4, 0x0
 
-    move-object v0, p0
-
     move-object v3, p1
 
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final varargs fromTags([Ljava/lang/String;)Landroidx/work/WorkQuery;
@@ -256,9 +246,9 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
-    invoke-static {p1}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v3
 
@@ -272,11 +262,9 @@
 
     const/4 v4, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final fromUniqueWorkNames(Ljava/util/List;)Landroidx/work/WorkQuery;
@@ -296,7 +284,7 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
     const/16 v5, 0xd
 
@@ -308,13 +296,11 @@
 
     const/4 v4, 0x0
 
-    move-object v0, p0
-
     move-object v2, p1
 
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final varargs fromUniqueWorkNames([Ljava/lang/String;)Landroidx/work/WorkQuery;
@@ -325,9 +311,9 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    new-instance p0, Landroidx/work/WorkQuery;
+    new-instance v0, Landroidx/work/WorkQuery;
 
-    invoke-static {p1}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v2
 
@@ -341,9 +327,7 @@
 
     const/4 v4, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v6}, Landroidx/work/WorkQuery;-><init>(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method

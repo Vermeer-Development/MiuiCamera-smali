@@ -171,7 +171,7 @@
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/ExVideoContainer;->pathAtom:Lorg/apache/poi/hslf/record/CString;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     sget-object v0, Lorg/apache/poi/hslf/record/Record;->logger:Lorg/apache/poi/util/POILogger;
@@ -198,7 +198,6 @@
 
     invoke-virtual {v0, v3, p0}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 

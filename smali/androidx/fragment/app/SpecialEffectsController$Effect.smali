@@ -24,7 +24,7 @@
         "()V",
         "Landroid/view/ViewGroup;",
         "container",
-        "Lkf/A;",
+        "Lnf/x;",
         "performStart",
         "(Landroid/view/ViewGroup;)V",
         "onStart",

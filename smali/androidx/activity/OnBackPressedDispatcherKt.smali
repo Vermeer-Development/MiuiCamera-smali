@@ -16,10 +16,10 @@
         "enabled",
         "Lkotlin/Function1;",
         "Landroidx/activity/OnBackPressedCallback;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onBackPressed",
         "addCallback",
-        "(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLzf/l;)Landroidx/activity/OnBackPressedCallback;",
+        "(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLCf/l;)Landroidx/activity/OnBackPressedCallback;",
         "activity_release"
     }
     k = 0x2
@@ -33,7 +33,7 @@
 
 
 # direct methods
-.method public static final addCallback(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLzf/l;)Landroidx/activity/OnBackPressedCallback;
+.method public static final addCallback(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLCf/l;)Landroidx/activity/OnBackPressedCallback;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -41,10 +41,10 @@
             "Landroidx/activity/OnBackPressedDispatcher;",
             "Landroidx/lifecycle/LifecycleOwner;",
             "Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/activity/OnBackPressedCallback;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroidx/activity/OnBackPressedCallback;"
         }
@@ -54,28 +54,27 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onBackPressed"
+    const-string/jumbo v0, "onBackPressed"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Landroidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1;
 
-    invoke-direct {v0, p2, p3}, Landroidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1;-><init>(ZLzf/l;)V
+    invoke-direct {v0, p2, p3}, Landroidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1;-><init>(ZLCf/l;)V
 
     if-eqz p1, :cond_0
 
     invoke-virtual {p0, p1, v0}, Landroidx/activity/OnBackPressedDispatcher;->addCallback(Landroidx/lifecycle/LifecycleOwner;Landroidx/activity/OnBackPressedCallback;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-virtual {p0, v0}, Landroidx/activity/OnBackPressedDispatcher;->addCallback(Landroidx/activity/OnBackPressedCallback;)V
 
-    :goto_0
     return-object v0
 .end method
 
-.method public static synthetic addCallback$default(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLzf/l;ILjava/lang/Object;)Landroidx/activity/OnBackPressedCallback;
+.method public static synthetic addCallback$default(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLCf/l;ILjava/lang/Object;)Landroidx/activity/OnBackPressedCallback;
     .locals 0
 
     and-int/lit8 p5, p4, 0x1
@@ -92,7 +91,7 @@
     const/4 p2, 0x1
 
     :cond_1
-    invoke-static {p0, p1, p2, p3}, Landroidx/activity/OnBackPressedDispatcherKt;->addCallback(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLzf/l;)Landroidx/activity/OnBackPressedCallback;
+    invoke-static {p0, p1, p2, p3}, Landroidx/activity/OnBackPressedDispatcherKt;->addCallback(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLCf/l;)Landroidx/activity/OnBackPressedCallback;
 
     move-result-object p0
 

@@ -80,11 +80,11 @@
 
     const-string v3, " / 0x"
 
-    invoke-static {v2, v3}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v3}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -93,7 +93,7 @@
 
     const-string v3, " - "
 
-    invoke-static {v1, v0, v3}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v0, v3}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -139,13 +139,7 @@
 
     iget-object p1, p1, Lorg/apache/poi/hsmf/datatypes/MAPIProperty;->mapiProperty:Ljava/lang/String;
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p2, p1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-static {v0, p1, p2}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
     goto :goto_0
 
@@ -164,7 +158,11 @@
 
     invoke-virtual {p0, v0}, Lorg/apache/poi/hsmf/dev/TypesLister;->listByName(Ljava/io/PrintStream;)V
 
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     invoke-virtual {v0}, Ljava/io/PrintStream;->println()V
+
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     invoke-virtual {p0, v0}, Lorg/apache/poi/hsmf/dev/TypesLister;->listById(Ljava/io/PrintStream;)V
 

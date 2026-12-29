@@ -73,7 +73,7 @@
 
     invoke-virtual {p0, v2}, Landroid/view/View;->setActivated(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstCompletelyVisibleItemPosition()I
@@ -91,6 +91,5 @@
     invoke-virtual {p0, v2}, Landroid/view/View;->setActivated(Z)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

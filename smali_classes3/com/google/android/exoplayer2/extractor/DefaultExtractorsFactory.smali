@@ -50,35 +50,37 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 4
 
     const/16 v0, 0xc
 
-    const/16 v1, 0x10
+    const/16 v1, 0x8
 
-    new-array v1, v1, [I
+    const/16 v2, 0x10
 
-    fill-array-data v1, :array_0
+    new-array v2, v2, [I
 
-    sput-object v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->DEFAULT_EXTRACTOR_ORDER:[I
+    fill-array-data v2, :array_0
 
-    new-instance v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
+    sput-object v2, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->DEFAULT_EXTRACTOR_ORDER:[I
 
-    new-instance v2, LVa/a;
+    new-instance v2, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
 
-    invoke-direct {v2, v0}, LVa/a;-><init>(I)V
+    new-instance v3, LC/P;
 
-    invoke-direct {v1, v2}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;-><init>(Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader$ConstructorSupplier;)V
+    invoke-direct {v3, v0}, LC/P;-><init>(I)V
 
-    sput-object v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->FLAC_EXTENSION_LOADER:Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
+    invoke-direct {v2, v3}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;-><init>(Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader$ConstructorSupplier;)V
+
+    sput-object v2, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->FLAC_EXTENSION_LOADER:Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
 
     new-instance v0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
 
-    new-instance v1, LA/A2;
+    new-instance v2, LJ1/d;
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v2, v1}, LJ1/d;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;-><init>(Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader$ConstructorSupplier;)V
+    invoke-direct {v0, v2}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;-><init>(Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader$ConstructorSupplier;)V
 
     sput-object v0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->MIDI_EXTENSION_LOADER:Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
 
@@ -139,7 +141,7 @@
     packed-switch p1, :pswitch_data_0
 
     :pswitch_0
-    goto/16 :goto_3
+    goto :goto_0
 
     :pswitch_1
     new-instance p0, Lcom/google/android/exoplayer2/extractor/avi/AviExtractor;
@@ -148,7 +150,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_2
     sget-object p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->MIDI_EXTENSION_LOADER:Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
@@ -159,11 +161,13 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_0
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    :cond_0
+    :goto_0
+    return-void
 
     :pswitch_3
     new-instance p0, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;
@@ -172,7 +176,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_4
     new-instance p0, Lcom/google/android/exoplayer2/extractor/wav/WavExtractor;
@@ -181,7 +185,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_5
     new-instance p1, Lcom/google/android/exoplayer2/extractor/ts/TsExtractor;
@@ -196,7 +200,7 @@
 
     invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_6
     new-instance p0, Lcom/google/android/exoplayer2/extractor/ts/PsExtractor;
@@ -205,7 +209,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_7
     new-instance p0, Lcom/google/android/exoplayer2/extractor/ogg/OggExtractor;
@@ -214,7 +218,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_8
     new-instance p1, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor;
@@ -233,7 +237,7 @@
 
     invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_9
     new-instance p1, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;
@@ -246,21 +250,21 @@
 
     iget-boolean p0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->constantBitrateSeekingAlwaysEnabled:Z
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
-    goto :goto_0
+    goto :goto_1
 
-    :cond_0
+    :cond_1
     move v0, v1
 
-    :goto_0
+    :goto_1
     or-int p0, v2, v0
 
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;-><init>(I)V
 
     invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_a
     new-instance p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;
@@ -271,7 +275,7 @@
 
     invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_3
+    return-void
 
     :pswitch_b
     new-instance p0, Lcom/google/android/exoplayer2/extractor/flv/FlvExtractor;
@@ -280,7 +284,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_3
+    return-void
 
     :pswitch_c
     sget-object p1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->FLAC_EXTENSION_LOADER:Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory$ExtensionLoader;
@@ -299,13 +303,13 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_3
+    return-void
 
-    :cond_1
+    :cond_2
     new-instance p1, Lcom/google/android/exoplayer2/extractor/flac/FlacExtractor;
 
     iget p0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->flacFlags:I
@@ -314,39 +318,12 @@
 
     invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_3
+    return-void
 
     :pswitch_d
     new-instance p1, Lcom/google/android/exoplayer2/extractor/amr/AmrExtractor;
 
     iget v2, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->amrFlags:I
-
-    iget-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->constantBitrateSeekingEnabled:Z
-
-    or-int/2addr v2, v3
-
-    iget-boolean p0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->constantBitrateSeekingAlwaysEnabled:Z
-
-    if-eqz p0, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    move v0, v1
-
-    :goto_1
-    or-int p0, v2, v0
-
-    invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/extractor/amr/AmrExtractor;-><init>(I)V
-
-    invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    goto :goto_3
-
-    :pswitch_e
-    new-instance p1, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;
-
-    iget v2, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->adtsFlags:I
 
     iget-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->constantBitrateSeekingEnabled:Z
 
@@ -364,11 +341,38 @@
     :goto_2
     or-int p0, v2, v0
 
+    invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/extractor/amr/AmrExtractor;-><init>(I)V
+
+    invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-void
+
+    :pswitch_e
+    new-instance p1, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;
+
+    iget v2, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->adtsFlags:I
+
+    iget-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->constantBitrateSeekingEnabled:Z
+
+    or-int/2addr v2, v3
+
+    iget-boolean p0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorsFactory;->constantBitrateSeekingAlwaysEnabled:Z
+
+    if-eqz p0, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    move v0, v1
+
+    :goto_3
+    or-int p0, v2, v0
+
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;-><init>(I)V
 
     invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_3
+    return-void
 
     :pswitch_f
     new-instance p0, Lcom/google/android/exoplayer2/extractor/ts/Ac4Extractor;
@@ -377,7 +381,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_3
+    return-void
 
     :pswitch_10
     new-instance p0, Lcom/google/android/exoplayer2/extractor/ts/Ac3Extractor;
@@ -386,11 +390,7 @@
 
     invoke-interface {p2, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    :cond_4
-    :goto_3
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0
@@ -435,7 +435,7 @@
 .end method
 
 .method private static getFlacExtractorConstructor()Ljava/lang/reflect/Constructor;
-    .locals 4
+    .locals 5
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -466,15 +466,21 @@
 
     move-result-object v1
 
-    const-string v2, "isAvailable"
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
+    new-array v3, v2, [Ljava/lang/Class;
 
-    invoke-virtual {v1, v2, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const-string v4, "isAvailable"
+
+    invoke-virtual {v1, v4, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v1
 
-    invoke-virtual {v1, v3, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v2, v2, [Ljava/lang/Object;
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v1, v3, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -544,6 +550,8 @@
     move-result-object v0
 
     const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Class;
 
     invoke-virtual {v0, v1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 

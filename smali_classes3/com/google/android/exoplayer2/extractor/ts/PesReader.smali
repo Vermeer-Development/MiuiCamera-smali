@@ -121,13 +121,12 @@
 
     if-ne p1, p3, :cond_2
 
-    goto :goto_1
+    return v1
 
     :cond_2
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_1
-    return v1
+    return p0
 .end method
 
 .method private parseHeader()Z
@@ -157,7 +156,7 @@
 
     const-string v4, "Unexpected start code prefix: "
 
-    invoke-static {v0, v4, v2}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v4, v2}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     iput v3, p0, Lcom/google/android/exoplayer2/extractor/ts/PesReader;->payloadSize:I
 
@@ -268,11 +267,6 @@
 
 .method private parseHeaderExtension()V
     .locals 10
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "timestampAdjuster"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/PesReader;->pesScratch:Lcom/google/android/exoplayer2/util/ParsableBitArray;
 

@@ -87,14 +87,13 @@
 
     invoke-static {p0}, Landroidx/preference/PreferenceDialogFragment$Api30Impl;->showIme(Landroid/view/Window;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x5
 
     invoke-virtual {p0, p1}, Landroid/view/Window;->setSoftInputMode(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -356,7 +355,7 @@
 
     iput-object p1, p0, Landroidx/preference/PreferenceDialogFragment;->mDialogIcon:Landroid/graphics/drawable/BitmapDrawable;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -364,7 +363,7 @@
 
     iput-object p1, p0, Landroidx/preference/PreferenceDialogFragment;->mDialogIcon:Landroid/graphics/drawable/BitmapDrawable;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     const-string v0, "PreferenceDialogFragment.title"
@@ -428,7 +427,6 @@
     iput-object v0, p0, Landroidx/preference/PreferenceDialogFragment;->mDialogIcon:Landroid/graphics/drawable/BitmapDrawable;
 
     :cond_3
-    :goto_1
     return-void
 
     :cond_4

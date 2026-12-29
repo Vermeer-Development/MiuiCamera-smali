@@ -183,109 +183,110 @@
 .end method
 
 .method private final findAffinity(Ljava/lang/String;)I
-    .locals 2
+    .locals 1
     .annotation build Landroidx/room/ColumnInfo$SQLiteTypeAffinity;
     .end annotation
 
-    const/4 p0, 0x5
-
     if-nez p1, :cond_0
 
-    return p0
+    goto :goto_0
 
     :cond_0
-    sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
+    sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v1, "US"
+    const-string v0, "US"
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
+    invoke-virtual {p1, p0}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    const-string/jumbo v0, "this as java.lang.String).toUpperCase(locale)"
+    const-string/jumbo p1, "this as java.lang.String).toUpperCase(locale)"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "INT"
+    const-string p1, "INT"
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    invoke-static {p1, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result v0
+    move-result p1
 
-    if-eqz v0, :cond_1
+    if-eqz p1, :cond_1
 
     const/4 p0, 0x3
 
     return p0
 
     :cond_1
-    const-string v0, "CHAR"
+    const-string p1, "CHAR"
 
-    invoke-static {p1, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result v0
+    move-result p1
 
-    if-nez v0, :cond_6
+    if-nez p1, :cond_6
 
-    const-string v0, "CLOB"
+    const-string p1, "CLOB"
 
-    invoke-static {p1, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result v0
+    move-result p1
 
-    if-nez v0, :cond_6
+    if-nez p1, :cond_6
 
-    const-string v0, "TEXT"
+    const-string p1, "TEXT"
 
-    invoke-static {p1, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result v0
+    move-result p1
 
-    if-eqz v0, :cond_2
+    if-eqz p1, :cond_2
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_2
-    const-string v0, "BLOB"
+    const-string p1, "BLOB"
 
-    invoke-static {p1, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result v0
+    move-result p1
 
-    if-eqz v0, :cond_3
+    if-eqz p1, :cond_3
+
+    :goto_0
+    const/4 p0, 0x5
 
     return p0
 
     :cond_3
-    const-string p0, "REAL"
+    const-string p1, "REAL"
 
-    invoke-static {p1, p0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result p0
+    move-result p1
 
-    if-nez p0, :cond_5
+    if-nez p1, :cond_5
 
-    const-string p0, "FLOA"
+    const-string p1, "FLOA"
 
-    invoke-static {p1, p0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result p0
+    move-result p1
 
-    if-nez p0, :cond_5
+    if-nez p1, :cond_5
 
-    const-string p0, "DOUB"
+    const-string p1, "DOUB"
 
-    invoke-static {p1, p0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p0
 
     if-eqz p0, :cond_4
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
     const/4 p0, 0x1
@@ -293,13 +294,13 @@
     return p0
 
     :cond_5
-    :goto_0
+    :goto_1
     const/4 p0, 0x4
 
     return p0
 
     :cond_6
-    :goto_1
+    :goto_2
     const/4 p0, 0x2
 
     return p0
@@ -462,13 +463,10 @@
 
     if-ne p0, p1, :cond_9
 
-    goto :goto_1
+    return v0
 
     :cond_9
-    move v0, v2
-
-    :goto_1
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I
@@ -520,12 +518,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -587,7 +584,7 @@
     :cond_0
     const-string v1, "\'}"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

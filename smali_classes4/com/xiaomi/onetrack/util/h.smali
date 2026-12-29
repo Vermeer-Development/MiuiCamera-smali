@@ -49,7 +49,7 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     iget-object v1, p0, Lcom/xiaomi/onetrack/util/h;->a:Ljava/lang/String;
@@ -93,11 +93,6 @@
     move-result-object v0
 
     goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto/16 :goto_3
 
     :cond_2
     :goto_0
@@ -203,7 +198,7 @@
 
     invoke-static {p0, v0}, Lcom/xiaomi/onetrack/util/e;->c(Lcom/xiaomi/onetrack/util/e;Ljava/lang/String;)V
 
-    goto :goto_4
+    return-void
 
     :cond_4
     :goto_2
@@ -221,7 +216,7 @@
 
     const-string v2, "hint"
 
-    const-string/jumbo v3, "\u6ce8\u518c\u4fe1\u606f\u5931\u8d25\uff0c\u8bf7\u68c0\u67e5\u662f\u7f51\u7edc\u73af\u5883\u662f\u5426\u5728\u5185\u7f51"
+    const-string v3, "\u6ce8\u518c\u4fe1\u606f\u5931\u8d25\uff0c\u8bf7\u68c0\u67e5\u662f\u7f51\u7edc\u73af\u5883\u662f\u5426\u5728\u5185\u7f51"
 
     invoke-virtual {v1, v2, v3}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -239,7 +234,9 @@
 
     return-void
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     invoke-static {}, Lcom/xiaomi/onetrack/util/e;->b()Ljava/lang/String;
 
     move-result-object v0
@@ -250,6 +247,6 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_4
+    :goto_3
     return-void
 .end method

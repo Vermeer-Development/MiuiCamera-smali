@@ -21,7 +21,7 @@
         "(Lokio/Source;JZ)V",
         "Lokio/Buffer;",
         "newSize",
-        "Lkf/A;",
+        "Lnf/x;",
         "truncateToSize",
         "(Lokio/Buffer;J)V",
         "sink",
@@ -89,7 +89,7 @@
 .method public read(Lokio/Buffer;J)J
     .locals 9
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

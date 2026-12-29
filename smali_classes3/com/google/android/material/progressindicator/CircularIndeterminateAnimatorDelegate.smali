@@ -434,7 +434,7 @@
 
     iput p1, p0, Lcom/google/android/material/progressindicator/DrawingDelegate$ActiveIndicator;->color:I
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -442,7 +442,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -629,7 +628,7 @@
 
     invoke-virtual {p0}, Landroid/animation/ObjectAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/CircularIndeterminateAnimatorDelegate;->cancelAnimatorImmediately()V

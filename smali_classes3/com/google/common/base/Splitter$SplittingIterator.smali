@@ -71,8 +71,6 @@
 # virtual methods
 .method public bridge synthetic computeNext()Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0}, Lcom/google/common/base/Splitter$SplittingIterator;->computeNext()Ljava/lang/String;
@@ -84,8 +82,6 @@
 
 .method public computeNext()Ljava/lang/String;
     .locals 6
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 2
     iget v0, p0, Lcom/google/common/base/Splitter$SplittingIterator;->offset:I

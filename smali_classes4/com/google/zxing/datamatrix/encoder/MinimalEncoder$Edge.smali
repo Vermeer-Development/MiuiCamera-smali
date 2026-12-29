@@ -531,7 +531,7 @@
 .end method
 
 .method private static getC40Value(ZICI)I
-    .locals 9
+    .locals 11
 
     if-ne p2, p3, :cond_0
 
@@ -554,188 +554,179 @@
 
     const/16 v5, 0x1f
 
-    const/16 v6, 0x40
+    const/16 v6, 0x60
 
-    const/4 v7, 0x3
+    const/16 v7, 0x40
 
-    if-eqz p0, :cond_9
+    const/16 v8, 0x21
+
+    const/4 v9, 0x3
+
+    if-eqz p0, :cond_8
 
     if-gt p2, v5, :cond_1
 
-    goto :goto_0
+    goto/16 :goto_0
 
     :cond_1
     if-ne p2, v4, :cond_2
 
-    move p2, v7
-
-    goto :goto_0
+    return v9
 
     :cond_2
     if-gt p2, v3, :cond_3
 
-    add-int/lit8 p2, p2, -0x21
+    sub-int/2addr p2, v8
 
-    goto :goto_0
+    return p2
 
     :cond_3
     if-gt p2, v2, :cond_4
 
     add-int/lit8 p2, p2, -0x2c
 
-    goto :goto_0
+    return p2
 
     :cond_4
-    if-gt p2, v6, :cond_5
+    if-gt p2, v7, :cond_5
 
     add-int/lit8 p2, p2, -0x2b
 
-    goto :goto_0
+    return p2
 
     :cond_5
     if-gt p2, v1, :cond_6
 
     add-int/lit8 p2, p2, -0x33
 
-    goto :goto_0
+    return p2
 
     :cond_6
     if-gt p2, v0, :cond_7
 
     add-int/lit8 p2, p2, -0x45
 
-    goto :goto_0
-
-    :cond_7
-    if-gt p2, p3, :cond_8
-
-    add-int/lit8 p2, p2, -0x60
-
-    :cond_8
-    :goto_0
     return p2
 
-    :cond_9
+    :cond_7
+    if-gt p2, p3, :cond_14
+
+    sub-int/2addr p2, v6
+
+    return p2
+
+    :cond_8
     const/4 p0, 0x0
 
-    if-nez p2, :cond_a
+    if-nez p2, :cond_9
 
-    :goto_1
-    move p2, p0
+    return p0
 
-    goto/16 :goto_2
+    :cond_9
+    const/4 v10, 0x1
+
+    if-nez p1, :cond_a
+
+    if-gt p2, v9, :cond_a
+
+    sub-int/2addr p2, v10
+
+    return p2
 
     :cond_a
-    if-nez p1, :cond_b
+    if-ne p1, v10, :cond_b
 
-    if-gt p2, v7, :cond_b
+    if-gt p2, v5, :cond_b
 
-    add-int/lit8 p2, p2, -0x1
-
-    goto :goto_2
+    goto :goto_0
 
     :cond_b
-    const/4 v8, 0x1
+    if-ne p2, v4, :cond_c
 
-    if-ne p1, v8, :cond_c
-
-    if-gt p2, v5, :cond_c
-
-    goto :goto_2
+    return v9
 
     :cond_c
-    if-ne p2, v4, :cond_d
+    if-lt p2, v8, :cond_d
 
-    move p2, v7
+    if-gt p2, v3, :cond_d
 
-    goto :goto_2
+    sub-int/2addr p2, v8
+
+    return p2
 
     :cond_d
-    const/16 p1, 0x21
+    const/16 p1, 0x30
 
     if-lt p2, p1, :cond_e
 
-    if-gt p2, v3, :cond_e
-
-    add-int/lit8 p2, p2, -0x21
-
-    goto :goto_2
-
-    :cond_e
-    const/16 p1, 0x30
-
-    if-lt p2, p1, :cond_f
-
-    if-gt p2, v2, :cond_f
+    if-gt p2, v2, :cond_e
 
     add-int/lit8 p2, p2, -0x2c
 
-    goto :goto_2
+    return p2
 
-    :cond_f
+    :cond_e
     const/16 p1, 0x3a
 
-    if-lt p2, p1, :cond_10
+    if-lt p2, p1, :cond_f
 
-    if-gt p2, v6, :cond_10
+    if-gt p2, v7, :cond_f
 
     add-int/lit8 p2, p2, -0x2b
 
-    goto :goto_2
+    return p2
+
+    :cond_f
+    const/16 p1, 0x41
+
+    if-lt p2, p1, :cond_10
+
+    if-gt p2, v1, :cond_10
+
+    sub-int/2addr p2, v7
+
+    return p2
 
     :cond_10
-    const/16 p1, 0x41
+    const/16 p1, 0x5b
 
     if-lt p2, p1, :cond_11
 
-    if-gt p2, v1, :cond_11
-
-    add-int/lit8 p2, p2, -0x40
-
-    goto :goto_2
-
-    :cond_11
-    const/16 p1, 0x5b
-
-    if-lt p2, p1, :cond_12
-
-    if-gt p2, v0, :cond_12
+    if-gt p2, v0, :cond_11
 
     add-int/lit8 p2, p2, -0x45
 
-    goto :goto_2
+    return p2
+
+    :cond_11
+    if-ne p2, v6, :cond_12
+
+    return p0
 
     :cond_12
-    const/16 p1, 0x60
-
-    if-ne p2, p1, :cond_13
-
-    goto :goto_1
-
-    :cond_13
     const/16 p0, 0x61
 
-    if-lt p2, p0, :cond_14
+    if-lt p2, p0, :cond_13
 
     const/16 p0, 0x7a
 
-    if-gt p2, p0, :cond_14
+    if-gt p2, p0, :cond_13
 
     add-int/lit8 p2, p2, -0x53
 
-    goto :goto_2
+    return p2
 
-    :cond_14
+    :cond_13
     const/16 p0, 0x7b
 
-    if-lt p2, p0, :cond_15
+    if-lt p2, p0, :cond_14
 
-    if-gt p2, p3, :cond_15
+    if-gt p2, p3, :cond_14
 
-    add-int/lit8 p2, p2, -0x60
+    sub-int/2addr p2, v6
 
-    :cond_15
-    :goto_2
+    :cond_14
+    :goto_0
     return p2
 .end method
 
@@ -762,7 +753,7 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_2
     if-eqz p1, :cond_3
@@ -785,12 +776,11 @@
     :cond_4
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_5
     const/4 p0, 0x2
 
-    :goto_0
     return p0
 .end method
 
@@ -803,7 +793,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 v0, 0x2a
@@ -812,7 +802,7 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/16 v0, 0x3e
@@ -821,7 +811,7 @@
 
     const/4 p0, 0x2
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/16 v0, 0x20
@@ -830,7 +820,7 @@
 
     const/4 p0, 0x3
 
-    goto :goto_0
+    return p0
 
     :cond_3
     const/16 v0, 0x30
@@ -843,7 +833,7 @@
 
     add-int/lit8 p0, p0, -0x2c
 
-    goto :goto_0
+    return p0
 
     :cond_4
     const/16 v0, 0x41
@@ -857,7 +847,6 @@
     add-int/lit8 p0, p0, -0x33
 
     :cond_5
-    :goto_0
     return p0
 .end method
 
@@ -2326,14 +2315,13 @@
 
     sget-object p0, Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Mode;->ASCII:Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Mode;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Edge;->getEndMode()Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Mode;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2346,12 +2334,11 @@
 
     sget-object p0, Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Mode;->ASCII:Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Mode;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Edge;->mode:Lcom/google/zxing/datamatrix/encoder/MinimalEncoder$Mode;
 
-    :goto_0
     return-object p0
 .end method
 

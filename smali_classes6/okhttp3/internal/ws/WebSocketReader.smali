@@ -30,7 +30,7 @@
         "noContextTakeover",
         "<init>",
         "(ZLokio/BufferedSource;Lokhttp3/internal/ws/WebSocketReader$FrameCallback;ZZ)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "readHeader",
         "()V",
         "readControlFrame",
@@ -118,7 +118,7 @@
 .method public constructor <init>(ZLokio/BufferedSource;Lokhttp3/internal/ws/WebSocketReader$FrameCallback;ZZ)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -267,7 +267,7 @@
 
     invoke-interface {v0, p0}, Lokhttp3/internal/ws/WebSocketReader$FrameCallback;->onReadPong(Lokio/ByteString;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_1
     iget-object v0, p0, Lokhttp3/internal/ws/WebSocketReader;->frameCallback:Lokhttp3/internal/ws/WebSocketReader$FrameCallback;
@@ -280,7 +280,7 @@
 
     invoke-interface {v0, p0}, Lokhttp3/internal/ws/WebSocketReader$FrameCallback;->onReadPing(Lokio/ByteString;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_2
     iget-object v0, p0, Lokhttp3/internal/ws/WebSocketReader;->controlFrameBuffer:Lokio/Buffer;
@@ -342,7 +342,6 @@
 
     iput-boolean v0, p0, Lokhttp3/internal/ws/WebSocketReader;->closed:Z
 
-    :goto_1
     return-void
 
     :cond_3
@@ -927,7 +926,7 @@
 
     invoke-interface {v0, p0}, Lokhttp3/internal/ws/WebSocketReader$FrameCallback;->onReadMessage(Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     iget-object v0, p0, Lokhttp3/internal/ws/WebSocketReader;->frameCallback:Lokhttp3/internal/ws/WebSocketReader$FrameCallback;
@@ -940,7 +939,6 @@
 
     invoke-interface {v0, p0}, Lokhttp3/internal/ws/WebSocketReader$FrameCallback;->onReadMessage(Lokio/ByteString;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -989,12 +987,11 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lokhttp3/internal/ws/MessageInflater;->close()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1022,11 +1019,10 @@
 
     invoke-direct {p0}, Lokhttp3/internal/ws/WebSocketReader;->readControlFrame()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lokhttp3/internal/ws/WebSocketReader;->readMessageFrame()V
 
-    :goto_0
     return-void
 .end method

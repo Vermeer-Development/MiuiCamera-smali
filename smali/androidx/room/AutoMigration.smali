@@ -33,10 +33,10 @@
         "",
         "from",
         "to",
-        "LGf/d;",
+        "LJf/d;",
         "spec",
         "<init>",
-        "(IILGf/d;)V",
+        "(IILJf/d;)V",
         "()I",
         "()Ljava/lang/Class;",
         "room-common"

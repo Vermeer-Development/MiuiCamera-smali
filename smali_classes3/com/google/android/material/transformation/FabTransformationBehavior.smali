@@ -754,7 +754,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     instance-of v0, p2, Lcom/google/android/material/circularreveal/CircularRevealWidget;
@@ -765,7 +765,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-direct {p0, p2}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateChildContentContainer(Landroid/view/View;)Landroid/view/ViewGroup;
@@ -774,6 +774,7 @@
 
     if-nez p0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -804,7 +805,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
     sget-object p3, Lcom/google/android/material/animation/ChildrenAlphaProperty;->CHILDREN_ALPHA:Landroid/util/Property;
@@ -817,7 +818,7 @@
 
     move-result-object p0
 
-    :goto_0
+    :goto_1
     iget-object p1, p5, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->timings:Lcom/google/android/material/animation/MotionSpec;
 
     const-string p2, "contentFade"
@@ -1139,7 +1140,7 @@
 .end method
 
 .method private createExpansionAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;FFLjava/util/List;Ljava/util/List;)V
-    .locals 17
+    .locals 15
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1173,44 +1174,42 @@
         }
     .end annotation
 
-    move-object/from16 v8, p0
-
     move-object/from16 v0, p1
 
-    move-object/from16 v9, p2
+    move-object/from16 v1, p2
 
-    move-object/from16 v10, p5
+    move-object/from16 v8, p5
 
-    instance-of v1, v9, Lcom/google/android/material/circularreveal/CircularRevealWidget;
+    instance-of v2, v1, Lcom/google/android/material/circularreveal/CircularRevealWidget;
 
-    if-nez v1, :cond_0
+    if-nez v2, :cond_0
 
     return-void
 
     :cond_0
-    move-object v12, v9
+    move-object v12, v1
 
     check-cast v12, Lcom/google/android/material/circularreveal/CircularRevealWidget;
 
-    iget-object v1, v10, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
+    iget-object v2, v8, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
 
-    invoke-direct {v8, v0, v9, v1}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateRevealCenterX(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
+    invoke-direct {p0, v0, v1, v2}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateRevealCenterX(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
 
-    move-result v1
+    move-result v3
 
-    iget-object v2, v10, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
+    iget-object v2, v8, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
 
-    invoke-direct {v8, v0, v9, v2}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateRevealCenterY(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
+    invoke-direct {p0, v0, v1, v2}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateRevealCenterY(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
 
-    move-result v11
+    move-result v4
 
     check-cast v0, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
-    iget-object v2, v8, Lcom/google/android/material/transformation/FabTransformationBehavior;->tmpRect:Landroid/graphics/Rect;
+    iget-object v2, p0, Lcom/google/android/material/transformation/FabTransformationBehavior;->tmpRect:Landroid/graphics/Rect;
 
     invoke-virtual {v0, v2}, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;->getContentRect(Landroid/graphics/Rect;)Z
 
-    iget-object v0, v8, Lcom/google/android/material/transformation/FabTransformationBehavior;->tmpRect:Landroid/graphics/Rect;
+    iget-object v0, p0, Lcom/google/android/material/transformation/FabTransformationBehavior;->tmpRect:Landroid/graphics/Rect;
 
     invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
@@ -1220,15 +1219,15 @@
 
     const/high16 v2, 0x40000000    # 2.0f
 
-    div-float v13, v0, v2
+    div-float v10, v0, v2
 
-    iget-object v0, v10, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->timings:Lcom/google/android/material/animation/MotionSpec;
+    iget-object v0, v8, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->timings:Lcom/google/android/material/animation/MotionSpec;
 
     const-string v2, "expansion"
 
     invoke-virtual {v0, v2}, Lcom/google/android/material/animation/MotionSpec;->getTiming(Ljava/lang/String;)Lcom/google/android/material/animation/MotionTiming;
 
-    move-result-object v14
+    move-result-object v13
 
     if-eqz p3, :cond_3
 
@@ -1236,7 +1235,7 @@
 
     new-instance v0, Lcom/google/android/material/circularreveal/CircularRevealWidget$RevealInfo;
 
-    invoke-direct {v0, v1, v11, v13}, Lcom/google/android/material/circularreveal/CircularRevealWidget$RevealInfo;-><init>(FFF)V
+    invoke-direct {v0, v3, v4, v10}, Lcom/google/android/material/circularreveal/CircularRevealWidget$RevealInfo;-><init>(FFF)V
 
     invoke-interface {v12, v0}, Lcom/google/android/material/circularreveal/CircularRevealWidget;->setRevealInfo(Lcom/google/android/material/circularreveal/CircularRevealWidget$RevealInfo;)V
 
@@ -1247,52 +1246,48 @@
 
     move-result-object v0
 
-    iget v0, v0, Lcom/google/android/material/circularreveal/CircularRevealWidget$RevealInfo;->radius:F
-
-    move v13, v0
+    iget v10, v0, Lcom/google/android/material/circularreveal/CircularRevealWidget$RevealInfo;->radius:F
 
     :cond_2
-    const/4 v4, 0x0
-
     const/4 v5, 0x0
 
-    move v2, v1
+    const/4 v6, 0x0
 
-    move v3, v11
+    move/from16 v7, p6
 
-    move/from16 v6, p6
+    move/from16 v8, p7
 
-    move/from16 v7, p7
-
-    invoke-static/range {v2 .. v7}, Lcom/google/android/material/math/MathUtils;->distanceToFurthestCorner(FFFFFF)F
+    invoke-static/range {v3 .. v8}, Lcom/google/android/material/math/MathUtils;->distanceToFurthestCorner(FFFFFF)F
 
     move-result v0
 
-    invoke-static {v12, v1, v11, v0}, Lcom/google/android/material/circularreveal/CircularRevealCompat;->createCircularReveal(Lcom/google/android/material/circularreveal/CircularRevealWidget;FFF)Landroid/animation/Animator;
+    invoke-static {v12, v3, v4, v0}, Lcom/google/android/material/circularreveal/CircularRevealCompat;->createCircularReveal(Lcom/google/android/material/circularreveal/CircularRevealWidget;FFF)Landroid/animation/Animator;
 
-    move-result-object v10
+    move-result-object v8
 
     new-instance v0, Lcom/google/android/material/transformation/FabTransformationBehavior$4;
 
-    invoke-direct {v0, v8, v12}, Lcom/google/android/material/transformation/FabTransformationBehavior$4;-><init>(Lcom/google/android/material/transformation/FabTransformationBehavior;Lcom/google/android/material/circularreveal/CircularRevealWidget;)V
+    invoke-direct {v0, p0, v12}, Lcom/google/android/material/transformation/FabTransformationBehavior$4;-><init>(Lcom/google/android/material/transformation/FabTransformationBehavior;Lcom/google/android/material/circularreveal/CircularRevealWidget;)V
 
-    invoke-virtual {v10, v0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v8, v0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    invoke-virtual {v14}, Lcom/google/android/material/animation/MotionTiming;->getDelay()J
+    invoke-virtual {v13}, Lcom/google/android/material/animation/MotionTiming;->getDelay()J
 
-    move-result-wide v2
+    move-result-wide v5
 
-    float-to-int v4, v1
+    float-to-int v0, v3
 
-    float-to-int v5, v11
+    move-wide v2, v5
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p2
-
-    move v6, v13
+    float-to-int v5, v4
 
     move-object/from16 v7, p8
+
+    move v4, v0
+
+    move v6, v10
+
+    move-object v0, p0
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createPreFillRadialExpansion(Landroid/view/View;JIIFLjava/util/List;)V
 
@@ -1305,74 +1300,74 @@
 
     iget v6, v0, Lcom/google/android/material/circularreveal/CircularRevealWidget$RevealInfo;->radius:F
 
-    invoke-static {v12, v1, v11, v13}, Lcom/google/android/material/circularreveal/CircularRevealCompat;->createCircularReveal(Lcom/google/android/material/circularreveal/CircularRevealWidget;FFF)Landroid/animation/Animator;
+    invoke-static {v12, v3, v4, v10}, Lcom/google/android/material/circularreveal/CircularRevealCompat;->createCircularReveal(Lcom/google/android/material/circularreveal/CircularRevealWidget;FFF)Landroid/animation/Animator;
 
-    move-result-object v15
+    move-result-object v14
 
-    invoke-virtual {v14}, Lcom/google/android/material/animation/MotionTiming;->getDelay()J
+    invoke-virtual {v13}, Lcom/google/android/material/animation/MotionTiming;->getDelay()J
 
-    move-result-wide v2
+    move-result-wide v0
 
-    float-to-int v7, v1
+    float-to-int v2, v3
 
-    float-to-int v11, v11
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p2
-
-    move v4, v7
-
-    move v5, v11
-
-    move/from16 v16, v7
+    float-to-int v9, v4
 
     move-object/from16 v7, p8
 
+    move v4, v2
+
+    move v5, v9
+
+    move-wide v2, v0
+
+    move-object v0, p0
+
+    move-object/from16 v1, p2
+
     invoke-direct/range {v0 .. v7}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createPreFillRadialExpansion(Landroid/view/View;JIIFLjava/util/List;)V
 
-    invoke-virtual {v14}, Lcom/google/android/material/animation/MotionTiming;->getDelay()J
+    invoke-virtual {v13}, Lcom/google/android/material/animation/MotionTiming;->getDelay()J
 
     move-result-wide v2
 
-    invoke-virtual {v14}, Lcom/google/android/material/animation/MotionTiming;->getDuration()J
+    move v0, v4
+
+    invoke-virtual {v13}, Lcom/google/android/material/animation/MotionTiming;->getDuration()J
 
     move-result-wide v4
 
-    iget-object v0, v10, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->timings:Lcom/google/android/material/animation/MotionSpec;
+    iget-object v1, v8, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->timings:Lcom/google/android/material/animation/MotionSpec;
 
-    invoke-virtual {v0}, Lcom/google/android/material/animation/MotionSpec;->getTotalDuration()J
+    invoke-virtual {v1}, Lcom/google/android/material/animation/MotionSpec;->getTotalDuration()J
 
     move-result-wide v6
 
-    move-object/from16 v0, p0
-
-    move/from16 v8, v16
-
-    move v9, v11
-
-    move v10, v13
+    move-object/from16 v1, p2
 
     move-object/from16 v11, p8
 
+    move v8, v0
+
+    move-object v0, p0
+
     invoke-direct/range {v0 .. v11}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createPostFillRadialExpansion(Landroid/view/View;JJJIIFLjava/util/List;)V
 
-    move-object v10, v15
+    move-object v8, v14
 
     :goto_0
-    invoke-virtual {v14, v10}, Lcom/google/android/material/animation/MotionTiming;->apply(Landroid/animation/Animator;)V
+    invoke-virtual {v13, v8}, Lcom/google/android/material/animation/MotionTiming;->apply(Landroid/animation/Animator;)V
 
-    move-object/from16 v0, p8
+    move-object/from16 v7, p8
 
-    invoke-interface {v0, v10}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v7, v8}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     invoke-static {v12}, Lcom/google/android/material/circularreveal/CircularRevealCompat;->createCircularRevealListener(Lcom/google/android/material/circularreveal/CircularRevealWidget;)Landroid/animation/Animator$AnimatorListener;
 
-    move-result-object v0
+    move-result-object p0
 
-    move-object/from16 v1, p9
+    move-object/from16 v0, p9
 
-    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v0, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method
@@ -1430,7 +1425,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
@@ -1576,7 +1571,7 @@
 .end method
 
 .method private createTranslationAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;Landroid/graphics/RectF;)V
-    .locals 15
+    .locals 13
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1615,140 +1610,136 @@
         }
     .end annotation
 
-    move-object v0, p0
-
-    move-object/from16 v1, p1
-
-    move-object/from16 v2, p2
-
-    move/from16 v3, p3
-
-    move-object/from16 v4, p5
-
-    move-object/from16 v10, p6
-
-    const/4 v5, 0x0
-
-    const/4 v6, 0x1
-
-    iget-object v7, v4, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
-
-    invoke-direct {p0, v1, v2, v7}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateTranslationX(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
-
-    move-result v7
-
-    iget-object v8, v4, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
-
-    invoke-direct {p0, v1, v2, v8}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateTranslationY(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
-
-    move-result v1
-
-    invoke-direct {p0, v7, v1, v3, v4}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateMotionTiming(FFZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;)Landroid/util/Pair;
-
-    move-result-object v8
-
-    iget-object v9, v8, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    move-object v11, v9
-
-    check-cast v11, Lcom/google/android/material/animation/MotionTiming;
-
-    iget-object v8, v8, Landroid/util/Pair;->second:Ljava/lang/Object;
-
-    move-object v12, v8
-
-    check-cast v12, Lcom/google/android/material/animation/MotionTiming;
-
-    if-eqz v3, :cond_1
-
-    if-nez p4, :cond_0
-
-    neg-float v3, v7
-
-    invoke-virtual {v2, v3}, Landroid/view/View;->setTranslationX(F)V
-
-    neg-float v3, v1
-
-    invoke-virtual {v2, v3}, Landroid/view/View;->setTranslationY(F)V
-
-    :cond_0
-    sget-object v3, Landroid/view/View;->TRANSLATION_X:Landroid/util/Property;
-
-    const/4 v8, 0x0
-
-    new-array v9, v6, [F
-
-    aput v8, v9, v5
-
-    invoke-static {v2, v3, v9}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v13
-
-    sget-object v3, Landroid/view/View;->TRANSLATION_Y:Landroid/util/Property;
-
-    new-array v6, v6, [F
-
-    aput v8, v6, v5
-
-    invoke-static {v2, v3, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v14
-
-    neg-float v5, v7
-
-    neg-float v6, v1
-
-    const/4 v7, 0x0
-
-    move-object v0, p0
-
-    move-object/from16 v1, p2
+    move/from16 v0, p3
 
     move-object/from16 v2, p5
 
-    move-object v3, v11
+    move-object/from16 v10, p6
 
-    move-object v4, v12
+    const/4 v1, 0x0
+
+    const/4 v3, 0x1
+
+    iget-object v4, v2, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
+
+    invoke-direct {p0, p1, p2, v4}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateTranslationX(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
+
+    move-result v4
+
+    iget-object v5, v2, Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;->positioning:Lcom/google/android/material/animation/Positioning;
+
+    invoke-direct {p0, p1, p2, v5}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateTranslationY(Landroid/view/View;Landroid/view/View;Lcom/google/android/material/animation/Positioning;)F
+
+    move-result p1
+
+    invoke-direct {p0, v4, p1, v0, v2}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateMotionTiming(FFZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;)Landroid/util/Pair;
+
+    move-result-object v5
+
+    iget-object v6, v5, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v6, Lcom/google/android/material/animation/MotionTiming;
+
+    iget-object v5, v5, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast v5, Lcom/google/android/material/animation/MotionTiming;
+
+    if-eqz v0, :cond_1
+
+    if-nez p4, :cond_0
+
+    neg-float v0, v4
+
+    invoke-virtual {p2, v0}, Landroid/view/View;->setTranslationX(F)V
+
+    neg-float v0, p1
+
+    invoke-virtual {p2, v0}, Landroid/view/View;->setTranslationY(F)V
+
+    :cond_0
+    sget-object v0, Landroid/view/View;->TRANSLATION_X:Landroid/util/Property;
+
+    const/4 v7, 0x0
+
+    new-array v8, v3, [F
+
+    aput v7, v8, v1
+
+    invoke-static {p2, v0, v8}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object v11
+
+    sget-object v0, Landroid/view/View;->TRANSLATION_Y:Landroid/util/Property;
+
+    new-array v3, v3, [F
+
+    aput v7, v3, v1
+
+    invoke-static {p2, v0, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object v12
+
+    move-object v0, v5
+
+    neg-float v5, v4
+
+    move-object v3, v6
+
+    neg-float v6, p1
+
+    const/4 v8, 0x0
+
+    move-object v1, p2
 
     move-object/from16 v9, p8
 
+    move-object v4, v0
+
+    move-object v0, p0
+
     invoke-direct/range {v0 .. v9}, Lcom/google/android/material/transformation/FabTransformationBehavior;->calculateChildVisibleBoundsAtEndOfExpansion(Landroid/view/View;Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Lcom/google/android/material/animation/MotionTiming;Lcom/google/android/material/animation/MotionTiming;FFFFLandroid/graphics/RectF;)V
+
+    move-object v6, v3
+
+    move-object v0, v4
 
     goto :goto_0
 
     :cond_1
-    sget-object v0, Landroid/view/View;->TRANSLATION_X:Landroid/util/Property;
+    move-object v0, v5
 
-    neg-float v3, v7
+    sget-object v2, Landroid/view/View;->TRANSLATION_X:Landroid/util/Property;
 
-    new-array v4, v6, [F
+    neg-float v4, v4
 
-    aput v3, v4, v5
+    new-array v5, v3, [F
 
-    invoke-static {v2, v0, v4}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aput v4, v5, v1
 
-    move-result-object v13
+    invoke-static {p2, v2, v5}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
-    sget-object v0, Landroid/view/View;->TRANSLATION_Y:Landroid/util/Property;
+    move-result-object v11
 
-    neg-float v1, v1
+    sget-object v2, Landroid/view/View;->TRANSLATION_Y:Landroid/util/Property;
 
-    new-array v3, v6, [F
+    neg-float p1, p1
 
-    aput v1, v3, v5
+    new-array v3, v3, [F
 
-    invoke-static {v2, v0, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aput p1, v3, v1
 
-    move-result-object v14
+    invoke-static {p2, v2, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object v12
 
     :goto_0
-    invoke-virtual {v11, v13}, Lcom/google/android/material/animation/MotionTiming;->apply(Landroid/animation/Animator;)V
+    invoke-virtual {v6, v11}, Lcom/google/android/material/animation/MotionTiming;->apply(Landroid/animation/Animator;)V
 
-    invoke-virtual {v12, v14}, Lcom/google/android/material/animation/MotionTiming;->apply(Landroid/animation/Animator;)V
+    invoke-virtual {v0, v12}, Lcom/google/android/material/animation/MotionTiming;->apply(Landroid/animation/Animator;)V
 
-    invoke-interface {v10, v13}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v10, v11}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-interface {v10, v14}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v10, v12}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method
@@ -1830,13 +1821,13 @@
 
     const/16 p1, 0x8
 
-    if-eq p0, p1, :cond_2
+    if-eq p0, p1, :cond_3
 
     instance-of p0, p3, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
     const/4 p1, 0x0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_2
 
     check-cast p3, Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
@@ -1844,21 +1835,29 @@
 
     move-result p0
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     invoke-virtual {p2}, Landroid/view/View;->getId()I
 
     move-result p2
 
-    if-ne p0, p2, :cond_1
+    if-ne p0, p2, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 p1, 0x1
-
-    :cond_1
     return p1
 
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+
     :cond_2
+    return p1
+
+    :cond_3
     new-instance p0, Ljava/lang/IllegalStateException;
 
     const-string p1, "This behavior cannot be attached to a GONE view. Set the view to INVISIBLE instead."
@@ -1890,7 +1889,7 @@
 .end method
 
 .method public onCreateExpandedStateChangeAnimation(Landroid/view/View;Landroid/view/View;ZZ)Landroid/animation/AnimatorSet;
-    .locals 15
+    .locals 11
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1902,158 +1901,128 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object v10, p0
-
-    move/from16 v11, p3
-
-    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {p2}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0, v11}, Lcom/google/android/material/transformation/FabTransformationBehavior;->onCreateMotionSpec(Landroid/content/Context;Z)Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;
+    invoke-virtual {p0, v0, p3}, Lcom/google/android/material/transformation/FabTransformationBehavior;->onCreateMotionSpec(Landroid/content/Context;Z)Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;
 
-    move-result-object v12
+    move-result-object v6
 
-    if-eqz v11, :cond_0
+    if-eqz p3, :cond_0
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getTranslationX()F
-
-    move-result v0
-
-    iput v0, v10, Lcom/google/android/material/transformation/FabTransformationBehavior;->dependencyOriginalTranslationX:F
-
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getTranslationY()F
+    invoke-virtual {p1}, Landroid/view/View;->getTranslationX()F
 
     move-result v0
 
-    iput v0, v10, Lcom/google/android/material/transformation/FabTransformationBehavior;->dependencyOriginalTranslationY:F
+    iput v0, p0, Lcom/google/android/material/transformation/FabTransformationBehavior;->dependencyOriginalTranslationX:F
+
+    invoke-virtual {p1}, Landroid/view/View;->getTranslationY()F
+
+    move-result v0
+
+    iput v0, p0, Lcom/google/android/material/transformation/FabTransformationBehavior;->dependencyOriginalTranslationY:F
 
     :cond_0
-    new-instance v13, Ljava/util/ArrayList;
+    new-instance v7, Ljava/util/ArrayList;
 
-    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v14, Ljava/util/ArrayList;
+    new-instance v8, Ljava/util/ArrayList;
 
-    invoke-direct {v14}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v8}, Ljava/util/ArrayList;-><init>()V
 
-    move-object v0, p0
+    move-object v1, p0
 
-    move-object/from16 v1, p1
+    move-object v2, p1
 
-    move-object/from16 v2, p2
+    move-object v3, p2
 
-    move/from16 v3, p3
+    move v4, p3
 
-    move/from16 v4, p4
+    move v5, p4
 
-    move-object v5, v12
+    invoke-direct/range {v1 .. v8}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createElevationAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
 
-    move-object v6, v13
+    iget-object v9, v1, Lcom/google/android/material/transformation/FabTransformationBehavior;->tmpRectF1:Landroid/graphics/RectF;
 
-    move-object v7, v14
+    invoke-direct/range {v1 .. v9}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createTranslationAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;Landroid/graphics/RectF;)V
 
-    invoke-direct/range {v0 .. v7}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createElevationAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
-
-    iget-object v9, v10, Lcom/google/android/material/transformation/FabTransformationBehavior;->tmpRectF1:Landroid/graphics/RectF;
-
-    move-object v0, p0
-
-    move-object/from16 v1, p1
-
-    move-object/from16 v2, p2
-
-    move/from16 v3, p3
-
-    move/from16 v4, p4
-
-    move-object v5, v12
-
-    move-object v6, v13
-
-    move-object v7, v14
-
-    move-object v8, v9
-
-    invoke-direct/range {v0 .. v8}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createTranslationAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;Landroid/graphics/RectF;)V
+    move p0, v5
 
     invoke-virtual {v9}, Landroid/graphics/RectF;->width()F
 
-    move-result v8
+    move-result p1
 
     invoke-virtual {v9}, Landroid/graphics/RectF;->height()F
 
-    move-result v9
+    move-result p2
 
-    move-object v4, v12
+    move-object v5, v6
 
-    move-object v5, v13
+    move-object v6, v7
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createDependencyTranslationAnimation(Landroid/view/View;Landroid/view/View;ZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createDependencyTranslationAnimation(Landroid/view/View;Landroid/view/View;ZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;)V
 
-    move/from16 v4, p4
+    move-object v6, v5
 
-    move-object v5, v12
+    move v5, p0
 
-    invoke-direct/range {v0 .. v7}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createIconFadeAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
+    invoke-direct/range {v1 .. v8}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createIconFadeAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
 
-    move v6, v8
+    move-object v9, v7
 
-    move v7, v9
+    move-object v10, v8
 
-    move-object v8, v13
+    move v7, p1
 
-    move-object v9, v14
+    move v8, p2
 
-    invoke-direct/range {v0 .. v9}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createExpansionAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;FFLjava/util/List;Ljava/util/List;)V
+    invoke-direct/range {v1 .. v10}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createExpansionAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;FFLjava/util/List;Ljava/util/List;)V
 
-    move-object v6, v13
+    move-object v7, v9
 
-    move-object v7, v14
+    move-object v8, v10
 
-    invoke-direct/range {v0 .. v7}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createColorAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
+    invoke-direct/range {v1 .. v8}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createColorAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-direct/range {v0 .. v7}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createChildrenFadeAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
+    invoke-direct/range {v1 .. v8}, Lcom/google/android/material/transformation/FabTransformationBehavior;->createChildrenFadeAnimation(Landroid/view/View;Landroid/view/View;ZZLcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;Ljava/util/List;Ljava/util/List;)V
 
-    new-instance v0, Landroid/animation/AnimatorSet;
+    new-instance p0, Landroid/animation/AnimatorSet;
 
-    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
+    invoke-direct {p0}, Landroid/animation/AnimatorSet;-><init>()V
 
-    invoke-static {v0, v13}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
+    invoke-static {p0, v7}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
 
-    new-instance v1, Lcom/google/android/material/transformation/FabTransformationBehavior$1;
+    new-instance p1, Lcom/google/android/material/transformation/FabTransformationBehavior$1;
 
-    move-object/from16 v2, p1
+    invoke-direct {p1, v1, v4, v3, v2}, Lcom/google/android/material/transformation/FabTransformationBehavior$1;-><init>(Lcom/google/android/material/transformation/FabTransformationBehavior;ZLandroid/view/View;Landroid/view/View;)V
 
-    move-object/from16 v3, p2
+    invoke-virtual {p0, p1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    invoke-direct {v1, p0, v11, v3, v2}, Lcom/google/android/material/transformation/FabTransformationBehavior$1;-><init>(Lcom/google/android/material/transformation/FabTransformationBehavior;ZLandroid/view/View;Landroid/view/View;)V
+    invoke-virtual {v8}, Ljava/util/ArrayList;->size()I
 
-    invoke-virtual {v0, v1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    move-result p1
 
-    invoke-virtual {v14}, Ljava/util/ArrayList;->size()I
-
-    move-result v1
-
-    const/4 v2, 0x0
+    const/4 p2, 0x0
 
     :goto_0
-    if-ge v2, v1, :cond_1
+    if-ge p2, p1, :cond_1
 
-    invoke-virtual {v14, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v8, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object p3
 
-    check-cast v3, Landroid/animation/Animator$AnimatorListener;
+    check-cast p3, Landroid/animation/Animator$AnimatorListener;
 
-    invoke-virtual {v0, v3}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p0, p3}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 p2, p2, 0x1
 
     goto :goto_0
 
     :cond_1
-    return-object v0
+    return-object p0
 .end method
 
 .method public abstract onCreateMotionSpec(Landroid/content/Context;Z)Lcom/google/android/material/transformation/FabTransformationBehavior$FabTransformationSpec;

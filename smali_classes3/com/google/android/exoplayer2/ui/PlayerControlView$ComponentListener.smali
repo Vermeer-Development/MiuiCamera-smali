@@ -57,7 +57,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;
@@ -70,7 +70,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekToNext()V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;
@@ -83,7 +83,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekToPrevious()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;
@@ -104,7 +104,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekForward()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;
@@ -117,7 +117,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekBack()V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;
@@ -132,7 +132,7 @@
 
     invoke-static {p0, v0}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->access$1800(Lcom/google/android/exoplayer2/ui/PlayerControlView;Lcom/google/android/exoplayer2/Player;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;
@@ -147,7 +147,7 @@
 
     invoke-static {p0, v0}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->access$2000(Lcom/google/android/exoplayer2/ui/PlayerControlView;Lcom/google/android/exoplayer2/Player;)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;
@@ -174,7 +174,7 @@
 
     invoke-interface {v0, p0}, Lcom/google/android/exoplayer2/Player;->setRepeatMode(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_7
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/PlayerControlView;

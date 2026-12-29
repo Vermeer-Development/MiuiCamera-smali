@@ -167,16 +167,16 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v1, 0x1
 
-    if-eq p1, v1, :cond_4
+    if-eq p1, v1, :cond_5
 
     const/4 v1, 0x2
 
-    if-eq p1, v1, :cond_3
+    if-eq p1, v1, :cond_4
 
     const/4 v1, 0x3
 
@@ -197,7 +197,7 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_3
 
     invoke-static {p1}, Landroidx/core/location/GnssStatusCompat;->wrap(Landroid/location/GpsStatus;)Landroidx/core/location/GnssStatusCompat;
 
@@ -209,7 +209,7 @@
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p1, p0, Landroidx/core/location/LocationManagerCompat$GpsStatusTransport;->mLocationManager:Landroid/location/LocationManager;
@@ -218,7 +218,7 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_3
 
     invoke-virtual {p1}, Landroid/location/GpsStatus;->getTimeToFirstFix()I
 
@@ -230,26 +230,26 @@
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_0
-
     :cond_3
+    :goto_0
+    return-void
+
+    :cond_4
     new-instance p1, Landroidx/core/location/g;
 
     invoke-direct {p1, p0, v0}, Landroidx/core/location/g;-><init>(Landroidx/core/location/LocationManagerCompat$GpsStatusTransport;Ljava/util/concurrent/Executor;)V
 
     invoke-interface {v0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
-    :cond_4
+    :cond_5
     new-instance p1, Landroidx/core/location/f;
 
     invoke-direct {p1, p0, v0}, Landroidx/core/location/f;-><init>(Landroidx/core/location/LocationManagerCompat$GpsStatusTransport;Ljava/util/concurrent/Executor;)V
 
     invoke-interface {v0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    :cond_5
-    :goto_0
     return-void
 .end method
 

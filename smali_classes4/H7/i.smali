@@ -1,87 +1,232 @@
 .class public final LH7/i;
-.super LH7/j;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public final a(Ljava/lang/StringBuilder;)Ljava/lang/StringBuilder;
-    .locals 4
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LH7/i$c;,
+        LH7/i$d;,
+        LH7/i$b;,
+        LH7/i$e;,
+        LH7/i$a;
+    }
+.end annotation
 
-    const-string p0, "ro.boot.camera.poco"
 
-    const/4 v0, -0x1
+# static fields
+.field public static final a:Landroid/os/Handler;
 
-    invoke-static {p0, v0}, Lic/f;->e(Ljava/lang/String;I)I
+.field public static final b:Ljava/util/HashMap;
 
-    move-result p0
+.field public static final c:Ljava/util/concurrent/ConcurrentHashMap;
 
-    const/4 v1, 0x0
+.field public static final d:I
 
-    const/4 v2, 0x2
+.field public static e:LH7/h;
 
-    if-le p0, v0, :cond_0
 
-    goto :goto_0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
-    :cond_0
-    sget-object p0, Landroid/os/Build;->PRODUCT:Ljava/lang/String;
+    new-instance v0, Landroid/os/Handler;
 
-    const-string v0, "PRODUCT"
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result-object v1
 
-    const-string v0, "_p"
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    invoke-static {p0, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    sput-object v0, LH7/i;->a:Landroid/os/Handler;
 
-    move-result p0
+    new-instance v0, Ljava/util/HashMap;
 
-    if-eqz p0, :cond_1
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    move p0, v2
+    sput-object v0, LH7/i;->b:Ljava/util/HashMap;
 
-    goto :goto_0
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
 
-    :cond_1
-    const-string p0, "ro.boot.camera.config"
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
-    const/4 v0, 0x1
+    sput-object v0, LH7/i;->c:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {p0, v0}, Lic/f;->e(Ljava/lang/String;I)I
-
-    move-result p0
-
-    :goto_0
-    const-string v0, "this is ro.boot.camera.poco "
-
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 
     move-result-object v0
 
-    new-array v1, v1, [Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Runtime;->availableProcessors()I
 
-    const-string v3, "DeviceExchangeManager"
+    move-result v0
 
-    invoke-static {v3, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    sput v0, LH7/i;->d:I
 
-    if-eqz p0, :cond_3
+    new-instance v0, Ljava/util/Timer;
 
-    if-eq p0, v2, :cond_2
+    invoke-direct {v0}, Ljava/util/Timer;-><init>()V
 
-    const-string p0, ""
+    return-void
+.end method
+
+.method public static a(LH7/i$b;)V
+    .locals 5
+
+    sget-object v0, LH7/i;->b:Ljava/util/HashMap;
+
+    monitor-enter v0
+
+    const/4 v1, -0x8
+
+    :try_start_0
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/util/Map;
+
+    const/4 v3, 0x5
+
+    if-nez v2, :cond_0
+
+    new-instance v2, Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-direct {v2}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+
+    invoke-static {}, LH7/i$d;->a()LH7/i$d;
+
+    move-result-object v4
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3, v4}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_2
+
+    :cond_0
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-interface {v2, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v4, v1
+
+    check-cast v4, Ljava/util/concurrent/ExecutorService;
+
+    if-nez v4, :cond_1
+
+    invoke-static {}, LH7/i$d;->a()LH7/i$d;
+
+    move-result-object v4
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-interface {v2, v1, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_1
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    sget-object v1, LH7/i;->c:Ljava/util/concurrent/ConcurrentHashMap;
+
+    monitor-enter v1
+
+    :try_start_1
+    invoke-virtual {v1, p0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    const-string p0, "ThreadUtils"
+
+    const-string v0, "Task can only be executed once."
+
+    invoke-static {p0, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    monitor-exit v1
+
+    return-void
+
+    :catchall_1
+    move-exception p0
 
     goto :goto_1
 
     :cond_2
-    const-string p0, "_pre"
+    invoke-virtual {v1, p0, v4}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    monitor-exit v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    :cond_3
-    const-string p0, "_pro"
+    invoke-interface {v4, p0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    return-void
 
     :goto_1
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :try_start_2
+    monitor-exit v1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    return-object p1
+    throw p0
+
+    :goto_2
+    :try_start_3
+    monitor-exit v0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    throw p0
+.end method
+
+.method public static b(Ljava/lang/Runnable;)V
+    .locals 2
+
+    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
+
+    move-result-object v0
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    if-ne v0, v1, :cond_0
+
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    return-void
+
+    :cond_0
+    sget-object v0, LH7/i;->a:Landroid/os/Handler;
+
+    invoke-virtual {v0, p0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
 .end method

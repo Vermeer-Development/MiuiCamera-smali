@@ -34,7 +34,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/android/camera/module/M;",
+            "Lcom/android/camera/module/H;",
             ">;"
         }
     .end annotation
@@ -51,7 +51,7 @@
             "Lcom/android/camera/Camera;",
             ">;",
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/android/camera/module/M;",
+            "Lcom/android/camera/module/H;",
             ">;)V"
         }
     .end annotation
@@ -68,52 +68,52 @@
 
 # virtual methods
 .method public final run()V
-    .locals 8
+    .locals 9
 
-    const/4 v0, 0x0
+    const/4 v0, 0x1
 
-    const-string v1, "CameraRunnable"
+    const/4 v1, 0x0
 
-    const-string v2, "CameraRunnable run start to close camera"
+    const-string v2, "CameraRunnable"
 
-    invoke-static {v1, v2}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v3, "CameraRunnable run start to close camera"
 
-    iget-object v2, p0, Lcom/android/camera/Camera$i;->a:Ljava/lang/ref/WeakReference;
+    invoke-static {v2, v3}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v2}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/android/camera/Camera;
-
-    if-nez v2, :cond_0
-
-    return-void
-
-    :cond_0
-    iget-object v3, p0, Lcom/android/camera/Camera$i;->c:Ljava/lang/ref/WeakReference;
+    iget-object v3, p0, Lcom/android/camera/Camera$i;->a:Ljava/lang/ref/WeakReference;
 
     invoke-virtual {v3}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Lcom/android/camera/module/M;
+    check-cast v3, Lcom/android/camera/Camera;
 
-    const/4 v4, 0x1
+    if-nez v3, :cond_0
 
-    if-eqz v3, :cond_1
+    goto/16 :goto_3
 
-    invoke-interface {v3}, Lcom/android/camera/module/M;->getModuleState()Ls3/f;
+    :cond_0
+    iget-object v4, p0, Lcom/android/camera/Camera$i;->c:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v4}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/android/camera/module/H;
+
+    if-eqz v4, :cond_1
+
+    invoke-interface {v4}, Lcom/android/camera/module/H;->getModuleState()Lu3/g;
 
     move-result-object v5
 
-    invoke-interface {v5}, Ls3/f;->isCreated()Z
+    invoke-interface {v5}, Lu3/g;->isCreated()Z
 
     move-result v5
 
     if-eqz v5, :cond_1
 
-    invoke-interface {v3, v4}, Lcom/android/camera/module/M;->release(Z)V
+    invoke-interface {v4, v0}, Lcom/android/camera/module/H;->release(Z)V
 
     goto :goto_0
 
@@ -122,22 +122,22 @@
 
     move-result-object v5
 
-    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+    invoke-virtual {v3}, Ljava/lang/Object;->hashCode()I
 
     move-result v6
 
     invoke-virtual {v5, v6}, Lcom/android/camera/module/video/r;->b(I)V
 
     :goto_0
-    sget-object v5, Lcom/android/camera/Camera;->b2:Ljava/util/concurrent/atomic/AtomicBoolean;
+    sget-object v5, Lcom/android/camera/Camera;->a2:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    sget-object v5, LF9/d;->a:Ljava/util/concurrent/ConcurrentLinkedDeque;
+    sget-object v5, LG9/d;->a:Ljava/util/concurrent/ConcurrentLinkedDeque;
 
     new-instance v5, Ljava/util/Stack;
 
     invoke-direct {v5}, Ljava/util/Stack;-><init>()V
 
-    sget-object v6, LF9/d;->a:Ljava/util/concurrent/ConcurrentLinkedDeque;
+    sget-object v6, LG9/d;->a:Ljava/util/concurrent/ConcurrentLinkedDeque;
 
     invoke-virtual {v5, v6}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
 
@@ -145,17 +145,17 @@
 
     move-result-object v5
 
-    new-instance v6, LA/V1;
+    new-instance v6, LC/a0;
 
-    invoke-direct {v6, v0}, LA/V1;-><init>(I)V
+    invoke-direct {v6, v0}, LC/a0;-><init>(I)V
 
     invoke-interface {v5, v6}, Ljava/util/stream/Stream;->map(Ljava/util/function/Function;)Ljava/util/stream/Stream;
 
     move-result-object v5
 
-    new-instance v6, LA/W1;
+    new-instance v6, LC/D1;
 
-    invoke-direct {v6, v0}, LA/W1;-><init>(I)V
+    invoke-direct {v6, v1}, LC/D1;-><init>(I)V
 
     invoke-interface {v5, v6}, Ljava/util/stream/Stream;->anyMatch(Ljava/util/function/Predicate;)Z
 
@@ -170,7 +170,7 @@
     goto :goto_2
 
     :cond_2
-    iget-boolean v6, v2, Lcom/android/camera/ActivityBase;->n:Z
+    iget-boolean v6, v3, Lcom/android/camera/ActivityBase;->n:Z
 
     if-eqz v6, :cond_4
 
@@ -186,67 +186,69 @@
 
     const-string/jumbo v6, "release surfaceTexture..."
 
-    new-array v7, v0, [Ljava/lang/Object;
+    new-array v7, v1, [Ljava/lang/Object;
 
-    invoke-static {v1, v6, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v6, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v6, v2, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v6, v3, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     invoke-static {v6}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
 
     move-result-object v6
 
-    new-instance v7, LA/r2;
+    new-instance v7, LB2/e;
 
-    invoke-direct {v7, v0, v0}, LA/r2;-><init>(IB)V
+    const/4 v8, 0x2
+
+    invoke-direct {v7, v8}, LB2/e;-><init>(I)V
 
     invoke-virtual {v6, v7}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_3
-    iget-object v2, v2, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v3, v3, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
-    if-eqz v2, :cond_4
+    if-eqz v3, :cond_4
 
     iget-object p0, p0, Lcom/android/camera/Camera$i;->a:Ljava/lang/ref/WeakReference;
 
-    new-instance v2, LA/P1;
+    new-instance v3, LAc/x;
 
-    invoke-direct {v2, p0, v0}, LA/P1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0}, LAc/x;-><init>(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_4
-    const/4 v2, 0x0
+    const/4 v3, 0x0
 
     :goto_1
-    if-eqz v3, :cond_5
+    if-eqz v4, :cond_5
 
-    invoke-interface {v3}, Lcom/android/camera/module/M;->abandonModuleCallback()V
+    invoke-interface {v4}, Lcom/android/camera/module/H;->abandonModuleCallback()V
 
     :cond_5
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v3, "start releaseCameraDevice: "
+    const-string/jumbo v4, "start releaseCameraDevice: "
 
-    invoke-direct {p0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    xor-int/lit8 v3, v5, 0x1
+    xor-int/2addr v0, v5
 
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    new-array v0, v0, [Ljava/lang/Object;
+    new-array v0, v1, [Ljava/lang/Object;
 
-    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LF3/j;->c()LF3/j;
+    invoke-static {}, LH3/j;->c()LH3/j;
 
     move-result-object p0
 
-    invoke-virtual {p0, v2}, LF3/j;->e(LA/P1;)V
+    invoke-virtual {p0, v3}, LH3/j;->e(LAc/x;)V
 
     return-void
 
@@ -254,56 +256,57 @@
     :goto_2
     const-string v5, "Camera2OpenManager release ignored."
 
-    new-array v6, v0, [Ljava/lang/Object;
+    new-array v6, v1, [Ljava/lang/Object;
 
-    invoke-static {v1, v5, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v5, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-boolean v5, LG7/b;->i:Z
+    sget-boolean v5, LI7/c;->i:Z
 
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    sget-object v5, LI7/c$b;->a:LI7/c;
 
-    iget-object v5, v5, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v5, v5, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v5}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->D4()Z
+    invoke-virtual {v5}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F4()Z
 
     move-result v5
 
     if-eqz v5, :cond_7
 
+    if-eqz v4, :cond_7
+
+    invoke-interface {v4}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Lu3/k;->v0()Lb6/a;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_7
+
+    iget-object v3, v3, Lcom/android/camera/Camera;->o1:Lcom/android/camera/module/loader/base/StartControl;
+
+    invoke-virtual {v3}, Lcom/android/camera/module/loader/base/StartControl;->isNeedSwitch()Z
+
+    move-result v3
+
     if-eqz v3, :cond_7
 
-    invoke-interface {v3}, Lcom/android/camera/module/M;->getCameraManager()Ls3/j;
+    const-string/jumbo v3, "switchToOffline when start releaseCameraDevice=false"
 
-    move-result-object v3
+    invoke-static {v2, v3}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {v3}, Ls3/j;->v0()LZ5/a;
+    invoke-virtual {v4, v0}, Lb6/a;->m1(Z)Lio/reactivex/Completable;
 
-    move-result-object v3
+    move-result-object v0
 
-    if-eqz v3, :cond_7
+    new-instance v2, LC/Y1;
 
-    iget-object v2, v2, Lcom/android/camera/Camera;->p1:Lcom/android/camera/module/loader/base/StartControl;
+    invoke-direct {v2, p0, v1}, LC/Y1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {v2}, Lcom/android/camera/module/loader/base/StartControl;->isNeedSwitch()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_7
-
-    const-string/jumbo v2, "switchToOffline when start releaseCameraDevice=false"
-
-    invoke-static {v1, v2}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v3, v4}, LZ5/a;->m1(Z)Lio/reactivex/Completable;
-
-    move-result-object v1
-
-    new-instance v2, LA/q2;
-
-    invoke-direct {v2, p0, v0}, LA/q2;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v1, v2}, Lio/reactivex/Completable;->subscribe(Lio/reactivex/functions/Action;)Lio/reactivex/disposables/Disposable;
+    invoke-virtual {v0, v2}, Lio/reactivex/Completable;->subscribe(Lio/reactivex/functions/Action;)Lio/reactivex/disposables/Disposable;
 
     :cond_7
+    :goto_3
     return-void
 .end method

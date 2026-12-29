@@ -237,7 +237,9 @@
 
     invoke-static {v3, p0}, Ljava/lang/Math;->min(II)I
 
-    move-result v3
+    move-result p0
+
+    return p0
 
     :cond_2
     return v3

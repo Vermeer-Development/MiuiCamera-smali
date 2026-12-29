@@ -30,7 +30,7 @@
 
     const-string v2, "personDetectionMode"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -38,7 +38,7 @@
 
     const-string v2, "landmarkDetectionMode"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -46,21 +46,21 @@
 
     const-string v2, "preferredHardwareConfigs"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x4
 
-    const-string/jumbo v2, "runConfig"
+    const-string v2, "runConfig"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x5
 
-    invoke-static {v1, v0}, LA/Q;->n(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LAc/d0;->l(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

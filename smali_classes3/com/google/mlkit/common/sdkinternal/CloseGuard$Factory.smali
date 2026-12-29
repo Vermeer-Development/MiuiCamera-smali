@@ -62,9 +62,7 @@
 
     move-result-object v5
 
-    new-instance p0, Lcom/google/mlkit/common/sdkinternal/CloseGuard;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/mlkit/common/sdkinternal/CloseGuard;
 
     move-object v1, p1
 
@@ -74,5 +72,5 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/mlkit/common/sdkinternal/CloseGuard;-><init>(Ljava/lang/Object;ILcom/google/mlkit/common/sdkinternal/Cleaner;Ljava/lang/Runnable;Lcom/google/android/gms/internal/mlkit_common/zzsh;)V
 
-    return-object p0
+    return-object v0
 .end method

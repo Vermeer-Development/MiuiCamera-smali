@@ -46,7 +46,7 @@
 
 
 # virtual methods
-.method public final b()V
+.method public final c()V
     .locals 4
 
     iget-object p0, p0, Lcom/android/camera/module/video/AiAudioController$b;->a:Ljava/lang/ref/WeakReference;
@@ -59,7 +59,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/module/video/AiAudioController;->g()Z
@@ -68,42 +68,43 @@
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/module/video/AiAudioController;->h:Lcom/android/camera/module/video/s;
+    iget-object v0, p0, Lcom/android/camera/module/video/AiAudioController;->h:Lcom/android/camera/module/video/t;
 
-    iget-boolean v0, v0, Lcom/android/camera/module/video/s;->f:Z
+    iget-boolean v0, v0, Lcom/android/camera/module/video/t;->f:Z
 
     if-nez v0, :cond_3
 
-    iget-object v0, p0, Lcom/android/camera/module/video/AiAudioController;->h:Lcom/android/camera/module/video/s;
+    iget-object v0, p0, Lcom/android/camera/module/video/AiAudioController;->h:Lcom/android/camera/module/video/t;
 
-    iget-boolean v0, v0, Lcom/android/camera/module/video/s;->a:Z
+    iget-boolean v0, v0, Lcom/android/camera/module/video/t;->a:Z
 
     if-eqz v0, :cond_2
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
     const/4 v0, 0x0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
-    :goto_0
+    :goto_1
     const/4 v0, 0x1
 
-    :goto_1
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    :goto_2
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA3/H0;
+    new-instance v2, LC3/c1;
 
-    const/4 v3, 0x3
+    const/4 v3, 0x1
 
-    invoke-direct {v2, p0, v0, v3}, LA3/H0;-><init>(Ljava/lang/Object;ZI)V
+    invoke-direct {v2, p0, v0, v3}, LC3/c1;-><init>(Ljava/lang/Object;ZI)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

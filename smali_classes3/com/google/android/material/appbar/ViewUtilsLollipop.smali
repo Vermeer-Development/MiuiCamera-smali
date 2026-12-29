@@ -149,7 +149,7 @@
 .end method
 
 .method public static setStateListAnimatorFromAttrs(Landroid/view/View;Landroid/util/AttributeSet;II)V
-    .locals 8
+    .locals 7
     .param p0    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -157,15 +157,13 @@
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v6
+    move-result-object v0
 
     sget-object v2, Lcom/google/android/material/appbar/ViewUtilsLollipop;->STATE_LIST_ANIM_ATTRS:[I
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    new-array v5, v7, [I
-
-    move-object v0, v6
+    new-array v5, v6, [I
 
     move-object v1, p1
 
@@ -178,17 +176,17 @@
     move-result-object p1
 
     :try_start_0
-    invoke-virtual {p1, v7}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p1, v6}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result p2
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p1, v7, v7}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {p1, v6, v6}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p2
 
-    invoke-static {v6, p2}, Landroid/animation/AnimatorInflater;->loadStateListAnimator(Landroid/content/Context;I)Landroid/animation/StateListAnimator;
+    invoke-static {v0, p2}, Landroid/animation/AnimatorInflater;->loadStateListAnimator(Landroid/content/Context;I)Landroid/animation/StateListAnimator;
 
     move-result-object p2
 
@@ -199,7 +197,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 

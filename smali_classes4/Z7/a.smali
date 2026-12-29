@@ -2,200 +2,191 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lokhttp3/Interceptor;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LZ7/a$c;
+    }
+.end annotation
 
 
-# instance fields
-.field public final a:Ld8/b;
+# static fields
+.field public static final a:Ljava/nio/charset/CharsetDecoder;
+
+.field public static final b:[B
+
+.field public static final c:[B
+
+.field public static final d:[B
+
+.field public static final e:[B
+
+.field public static final f:[B
+
+.field public static final g:LZ7/a$a;
+
+.field public static final h:LZ7/a$b;
+
+.field public static i:Lc8/a;
 
 
 # direct methods
-.method public constructor <init>(Ld8/b;)V
-    .locals 1
-
-    const-string v0, "networkMonitor"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LZ7/a;->a:Ld8/b;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final intercept(Lokhttp3/Interceptor$Chain;)Lokhttp3/Response;
-    .locals 1
-
-    const-string v0, "chain"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    :try_start_0
-    invoke-interface {p1}, Lokhttp3/Interceptor$Chain;->request()Lokhttp3/Request;
-
-    move-result-object v0
-
-    invoke-interface {p1, v0}, Lokhttp3/Interceptor$Chain;->proceed(Lokhttp3/Request;)Lokhttp3/Response;
-
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p1
-
-    invoke-static {p1}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
-
-    move-result-object p1
-
-    :goto_0
-    instance-of v0, p1, Lkf/k$a;
-
-    if-nez v0, :cond_0
-
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
-
-    check-cast p1, Lokhttp3/Response;
-
-    return-object p1
-
-    :cond_0
-    invoke-static {p1}, Lkf/k;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
-
-    move-result-object p1
-
-    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    instance-of v0, p1, Ljava/net/SocketTimeoutException;
-
-    if-nez v0, :cond_6
-
-    instance-of v0, p1, Ljava/net/UnknownHostException;
-
-    if-nez v0, :cond_5
-
-    instance-of v0, p1, Ljava/net/ConnectException;
-
-    if-nez v0, :cond_4
-
-    instance-of v0, p1, LJj/i;
-
-    if-eqz v0, :cond_2
-
-    move-object p0, p1
-
-    check-cast p0, LJj/i;
-
-    const/16 v0, 0x1f4
-
-    iget p0, p0, LJj/i;->a:I
-
-    if-gt v0, p0, :cond_1
-
-    const/16 v0, 0x258
-
-    if-ge p0, v0, :cond_1
-
-    new-instance p0, LW7/d;
+.method static constructor <clinit>()V
+    .locals 3
 
     const/16 v0, 0x8
 
-    invoke-direct {p0, v0, p1}, LW7/d;-><init>(ILjava/lang/Throwable;)V
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
-    goto :goto_1
+    invoke-virtual {v1}, Ljava/nio/charset/Charset;->newDecoder()Ljava/nio/charset/CharsetDecoder;
 
-    :cond_1
-    new-instance p0, LW7/d;
+    move-result-object v1
 
-    const/4 v0, 0x7
+    const-string v2, "UTF_8.newDecoder()"
 
-    invoke-direct {p0, v0, p1}, LW7/d;-><init>(ILjava/lang/Throwable;)V
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_1
+    sput-object v1, LZ7/a;->a:Ljava/nio/charset/CharsetDecoder;
 
-    :cond_2
-    iget-object p0, p0, LZ7/a;->a:Ld8/b;
+    new-array v1, v0, [B
 
-    invoke-virtual {p0}, Ld8/b;->a()Z
+    fill-array-data v1, :array_0
 
-    move-result p0
+    sput-object v1, LZ7/a;->b:[B
 
-    if-nez p0, :cond_3
+    const/16 v1, 0xd
 
-    new-instance p0, LW7/d;
+    new-array v1, v1, [B
 
-    const/4 v0, 0x3
+    fill-array-data v1, :array_1
 
-    invoke-direct {p0, v0, p1}, LW7/d;-><init>(ILjava/lang/Throwable;)V
+    sput-object v1, LZ7/a;->c:[B
 
-    goto :goto_1
+    const/16 v1, 0xb
 
-    :cond_3
-    new-instance p0, LW7/d;
+    new-array v1, v1, [B
 
-    const/16 v0, 0x9
+    fill-array-data v1, :array_2
 
-    invoke-direct {p0, v0, p1}, LW7/d;-><init>(ILjava/lang/Throwable;)V
+    sput-object v1, LZ7/a;->d:[B
 
-    goto :goto_1
+    const/4 v1, 0x3
 
-    :cond_4
-    new-instance p0, LW7/d;
+    new-array v1, v1, [B
 
-    const/4 v0, 0x6
+    fill-array-data v1, :array_3
 
-    invoke-direct {p0, v0, p1}, LW7/d;-><init>(ILjava/lang/Throwable;)V
+    sput-object v1, LZ7/a;->e:[B
 
-    goto :goto_1
+    new-array v0, v0, [B
 
-    :cond_5
-    new-instance p0, LW7/d;
+    fill-array-data v0, :array_4
 
-    const/4 v0, 0x5
+    sput-object v0, LZ7/a;->f:[B
 
-    invoke-direct {p0, v0, p1}, LW7/d;-><init>(ILjava/lang/Throwable;)V
+    sget-object v0, LZ7/a$a;->a:LZ7/a$a;
 
-    goto :goto_1
+    sput-object v0, LZ7/a;->g:LZ7/a$a;
 
-    :cond_6
-    new-instance p0, LW7/d;
+    new-instance v0, LZ7/a$b;
 
-    const/4 v0, 0x4
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, v0, p1}, LW7/d;-><init>(ILjava/lang/Throwable;)V
+    sput-object v0, LZ7/a;->h:LZ7/a$b;
 
-    :goto_1
-    new-instance p1, Ljava/lang/StringBuilder;
+    return-void
 
-    const-string v0, "request net work failed, errorCode: "
+    nop
 
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    :array_0
+    .array-data 1
+        0x68t
+        0x74t
+        0x74t
+        0x70t
+        0x73t
+        0x3at
+        0x2ft
+        0x2ft
+    .end array-data
 
-    iget v0, p0, LW7/d;->a:I
+    :array_1
+    .array-data 1
+        0x2et
+        0x69t
+        0x6et
+        0x66t
+        0x2et
+        0x6dt
+        0x69t
+        0x75t
+        0x69t
+        0x2et
+        0x63t
+        0x6ft
+        0x6dt
+    .end array-data
 
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    nop
 
-    const-string v0, ", cause:\n "
+    :array_2
+    .array-data 1
+        0x73t
+        0x74t
+        0x61t
+        0x67t
+        0x69t
+        0x6et
+        0x67t
+        0x2et
+        0x6dt
+        0x63t
+        0x63t
+    .end array-data
 
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :array_3
+    .array-data 1
+        0x6dt
+        0x63t
+        0x63t
+    .end array-data
 
-    iget-object v0, p0, LW7/d;->b:Ljava/lang/Throwable;
+    :array_4
+    .array-data 1
+        0x6dt
+        0x63t
+        0x63t
+        0x2dt
+        0x69t
+        0x6et
+        0x74t
+        0x6ct
+    .end array-data
+.end method
 
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+.method public static a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "CloudConfig"
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    const/16 p0, 0x5f
 
-    throw p0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

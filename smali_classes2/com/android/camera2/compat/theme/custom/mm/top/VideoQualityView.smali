@@ -73,7 +73,7 @@
     const v0, 0x3f4ccccd    # 0.8f
 
     .line 9
-    invoke-static {v0, p2}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v0, p2}, LO/h;->j(F[Landroid/view/View;)V
 
     add-int/lit8 p1, p1, 0x1
 
@@ -169,7 +169,7 @@
 
     if-gtz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
@@ -192,6 +192,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 

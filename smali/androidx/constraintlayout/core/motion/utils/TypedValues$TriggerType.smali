@@ -82,7 +82,7 @@
 
     const-string/jumbo v2, "viewTransitionOnNegativeCross"
 
-    const-string v3, "postLayout"
+    const-string/jumbo v3, "postLayout"
 
     const-string/jumbo v4, "triggerSlack"
 
@@ -92,7 +92,7 @@
 
     const-string/jumbo v7, "triggerID"
 
-    const-string v8, "positiveCross"
+    const-string/jumbo v8, "positiveCross"
 
     const-string v9, "negativeCross"
 
@@ -140,7 +140,7 @@
     goto/16 :goto_1
 
     :sswitch_1
-    const-string v1, "postLayout"
+    const-string/jumbo v1, "postLayout"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -300,7 +300,7 @@
     goto :goto_1
 
     :sswitch_b
-    const-string v1, "positiveCross"
+    const-string/jumbo v1, "positiveCross"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

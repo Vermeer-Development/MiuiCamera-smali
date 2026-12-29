@@ -65,7 +65,7 @@
 
     iput p1, p0, Lcom/android/camera/fragment/beauty/BokehSmoothLevelFragment;->b:I
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->o()F
+    invoke-static {}, Lcom/android/camera/data/data/z;->o()F
 
     move-result p1
 
@@ -91,7 +91,7 @@
 
     move-result-object v1
 
-    const v2, 0x7f080d3d
+    const v2, 0x7f080d41
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -117,7 +117,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BokehSmoothLevelFragment;->a:Lcom/android/camera/ui/SeekBarCompat;
 
-    const v0, 0x7f140701
+    const v0, 0x7f14075d
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 

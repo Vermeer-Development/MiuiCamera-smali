@@ -393,12 +393,11 @@
 
     check-cast p0, Landroid/view/View;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -450,9 +449,9 @@
     iget-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetDragHandleView;->clickToCollapseActionLabel:Ljava/lang/String;
 
     :goto_1
-    new-instance v1, LL2/l;
+    new-instance v1, LAc/o;
 
-    invoke-direct {v1, p0}, LL2/l;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v1, p0}, LAc/o;-><init>(Ljava/lang/Object;)V
 
     invoke-static {p0, p1, v0, v1}, Landroidx/core/view/ViewCompat;->replaceAccessibilityAction(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$AccessibilityActionCompat;Ljava/lang/CharSequence;Landroidx/core/view/accessibility/AccessibilityViewCommand;)V
 

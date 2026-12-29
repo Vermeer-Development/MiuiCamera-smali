@@ -202,19 +202,9 @@
 
     check-cast p0, Lorg/apache/poi/ddf/EscherChildAnchorRecord;
 
-    new-instance v2, Ljava/awt/geom/Rectangle2D$Float;
+    new-instance v0, Ljava/awt/geom/Rectangle2D$Float;
 
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherChildAnchorRecord;->getDx1()I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    mul-float/2addr v0, v4
-
-    div-float/2addr v0, v3
-
-    invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherChildAnchorRecord;->getDy1()I
 
     move-result v1
 
@@ -223,6 +213,16 @@
     mul-float/2addr v1, v4
 
     div-float/2addr v1, v3
+
+    invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherChildAnchorRecord;->getDy1()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    mul-float/2addr v2, v4
+
+    div-float/2addr v2, v3
 
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherChildAnchorRecord;->getDx2()I
 
@@ -256,9 +256,9 @@
 
     div-float/2addr p0, v3
 
-    invoke-direct {v2, v0, v1, v5, p0}, Ljava/awt/geom/Rectangle2D$Float;-><init>(FFFF)V
+    invoke-direct {v0, v1, v2, v5, p0}, Ljava/awt/geom/Rectangle2D$Float;-><init>(FFFF)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-virtual {v1}, Lorg/apache/poi/ddf/EscherClientAnchorRecord;->getCol1()S
@@ -321,7 +321,6 @@
 
     iput p0, v2, Ljava/awt/geom/Rectangle2D$Float;->height:F
 
-    :goto_0
     return-object v2
 .end method
 

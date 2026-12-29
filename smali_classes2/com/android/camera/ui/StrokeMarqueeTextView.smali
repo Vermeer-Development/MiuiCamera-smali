@@ -53,7 +53,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -90,13 +90,11 @@
 
 # virtual methods
 .method public final a(Landroid/graphics/Canvas;Ljava/lang/CharSequence;)V
-    .locals 7
-
-    if-eqz p1, :cond_1
+    .locals 15
 
     if-eqz p2, :cond_1
 
-    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
+    invoke-interface/range {p2 .. p2}, Ljava/lang/CharSequence;->length()I
 
     move-result v0
 
@@ -105,55 +103,59 @@
     goto :goto_0
 
     :cond_0
-    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
+    invoke-interface/range {p2 .. p2}, Ljava/lang/CharSequence;->length()I
 
-    move-result v3
-
-    invoke-virtual {p0}, Landroid/widget/TextView;->getCompoundPaddingLeft()I
-
-    move-result v0
-
-    int-to-float v4, v0
-
-    invoke-virtual {p0}, Landroid/view/View;->getBaseline()I
-
-    move-result v0
-
-    int-to-float v5, v0
-
-    iget-object v6, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mStrokePaint:Landroid/text/TextPaint;
-
-    const/4 v2, 0x0
-
-    move-object v0, p1
-
-    move-object v1, p2
-
-    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
-
-    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
-
-    move-result v3
+    move-result v4
 
     invoke-virtual {p0}, Landroid/widget/TextView;->getCompoundPaddingLeft()I
 
     move-result v0
 
-    int-to-float v4, v0
+    int-to-float v5, v0
 
     invoke-virtual {p0}, Landroid/view/View;->getBaseline()I
 
     move-result v0
 
-    int-to-float v5, v0
+    int-to-float v6, v0
+
+    iget-object v7, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mStrokePaint:Landroid/text/TextPaint;
+
+    const/4 v3, 0x0
+
+    move-object/from16 v1, p1
+
+    move-object/from16 v2, p2
+
+    invoke-virtual/range {v1 .. v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
+
+    invoke-interface/range {p2 .. p2}, Ljava/lang/CharSequence;->length()I
+
+    move-result v11
+
+    invoke-virtual {p0}, Landroid/widget/TextView;->getCompoundPaddingLeft()I
+
+    move-result v0
+
+    int-to-float v12, v0
+
+    invoke-virtual {p0}, Landroid/view/View;->getBaseline()I
+
+    move-result v0
+
+    int-to-float v13, v0
 
     invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
-    move-result-object v6
+    move-result-object v14
 
-    move-object v0, p1
+    const/4 v10, 0x0
 
-    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
+    move-object/from16 v8, p1
+
+    move-object/from16 v9, p2
+
+    invoke-virtual/range {v8 .. v14}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
 
     :cond_1
     :goto_0
@@ -590,18 +592,18 @@
     :goto_0
     xor-int/2addr v3, v1
 
-    if-eq v3, p1, :cond_7
+    if-eq v3, p1, :cond_8
 
     :cond_1
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_6
 
     iget-object p1, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mText:Ljava/lang/CharSequence;
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_8
 
     iget-object v3, p0, Lcom/android/camera/ui/StrokeMarqueeTextView;->d:Ljava/lang/CharSequence;
 
-    if-eqz v3, :cond_7
+    if-eqz v3, :cond_8
 
     iget-object v3, p0, Lcom/android/camera/ui/StrokeAdaptiveTextView;->mStrokePaint:Landroid/text/TextPaint;
 
@@ -634,15 +636,15 @@
 
     move-result v4
 
-    if-eqz v4, :cond_7
+    if-eqz v4, :cond_8
 
     iget-byte v4, v2, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->a:B
 
-    if-nez v4, :cond_7
+    if-nez v4, :cond_5
 
     cmpl-float p1, p1, v3
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_8
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setHorizontalFadingEdgeEnabled(Z)V
 
@@ -650,7 +652,7 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_8
 
     iput-byte v1, v2, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->a:B
 
@@ -763,17 +765,17 @@
 
     iget-object p1, v2, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->i:Landroid/animation/ValueAnimator;
 
-    new-instance v0, Lcom/android/camera/ui/m;
+    new-instance v0, Lcom/android/camera/ui/k;
 
-    invoke-direct {v0, v1, v2, p0}, Lcom/android/camera/ui/m;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, v2, p0}, Lcom/android/camera/ui/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     iget-object p1, v2, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->i:Landroid/animation/ValueAnimator;
 
-    new-instance v0, Lcom/android/camera/ui/q0;
+    new-instance v0, Lcom/android/camera/ui/p0;
 
-    invoke-direct {v0, v2, p0}, Lcom/android/camera/ui/q0;-><init>(Lcom/android/camera/ui/StrokeMarqueeTextView$a;Lcom/android/camera/ui/StrokeMarqueeTextView;)V
+    invoke-direct {v0, v2, p0}, Lcom/android/camera/ui/p0;-><init>(Lcom/android/camera/ui/StrokeMarqueeTextView$a;Lcom/android/camera/ui/StrokeMarqueeTextView;)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
@@ -787,25 +789,26 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_2
-
     :cond_5
+    return-void
+
+    :cond_6
     invoke-virtual {p0, v0}, Landroid/view/View;->setHorizontalFadingEdgeEnabled(Z)V
 
     iget-byte p0, v2, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->a:B
 
-    if-nez p0, :cond_6
+    if-nez p0, :cond_7
 
-    goto :goto_2
+    return-void
 
-    :cond_6
+    :cond_7
     iget-object p0, v2, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->i:Landroid/animation/ValueAnimator;
 
-    if-eqz p0, :cond_7
+    if-eqz p0, :cond_8
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->cancel()V
 
-    :cond_7
+    :cond_8
     :goto_2
     return-void
 .end method

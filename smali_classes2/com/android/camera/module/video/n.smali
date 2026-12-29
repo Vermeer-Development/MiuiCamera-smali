@@ -4,9 +4,9 @@
 
 
 # instance fields
-.field public a:LHb/q;
+.field public a:LJb/p;
 
-.field public b:LHb/r;
+.field public b:LJb/q;
 
 .field public c:Z
 

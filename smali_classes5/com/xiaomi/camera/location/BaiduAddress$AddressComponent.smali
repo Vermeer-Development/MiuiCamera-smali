@@ -186,123 +186,117 @@
 
 # direct methods
 .method public constructor <init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 15
+    .locals 13
 
-    move-object v0, p0
+    move-object/from16 v0, p3
 
-    move-object/from16 v1, p1
+    move-object/from16 v1, p4
 
-    move-object/from16 v2, p3
+    move-object/from16 v2, p5
 
-    move-object/from16 v3, p4
+    move-object/from16 v3, p6
 
-    move-object/from16 v4, p5
+    move-object/from16 v4, p8
 
-    move-object/from16 v5, p6
+    move-object/from16 v5, p9
 
-    move-object/from16 v6, p8
+    move-object/from16 v6, p10
 
-    move-object/from16 v7, p9
+    move-object/from16 v7, p11
 
-    move-object/from16 v8, p10
+    move-object/from16 v8, p12
 
-    move-object/from16 v9, p11
+    move-object/from16 v9, p13
 
-    move-object/from16 v10, p12
+    move-object/from16 v10, p14
 
-    move-object/from16 v11, p13
+    move-object/from16 v11, p15
 
-    move-object/from16 v12, p14
+    const-string v12, "country"
 
-    move-object/from16 v13, p15
+    invoke-static {p1, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "country"
+    const-string v12, "countryCodeIso"
 
-    invoke-static {v1, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "countryCodeIso"
+    const-string v12, "countryCodeIso2"
 
-    invoke-static {v2, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "countryCodeIso2"
+    const-string v12, "province"
 
-    invoke-static {v3, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "province"
+    const-string v12, "city"
 
-    invoke-static {v4, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "city"
+    const-string v12, "district"
 
-    invoke-static {v5, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "district"
+    const-string v12, "town"
 
-    invoke-static {v6, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "town"
+    const-string v12, "townCode"
 
-    invoke-static {v7, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "townCode"
+    const-string v12, "distance"
 
-    invoke-static {v8, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "distance"
+    const-string v12, "direction"
 
-    invoke-static {v9, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "direction"
+    const-string v12, "adcode"
 
-    invoke-static {v10, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "adcode"
+    const-string v12, "street"
 
-    invoke-static {v11, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v10, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v14, "street"
+    const-string v12, "streetNumber"
 
-    invoke-static {v12, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v14, "streetNumber"
-
-    invoke-static {v13, v14}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v12}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v1, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->country:Ljava/lang/String;
+    iput-object p1, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->country:Ljava/lang/String;
 
-    move/from16 v1, p2
+    iput p2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCode:I
 
-    iput v1, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCode:I
+    iput-object v0, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCodeIso:Ljava/lang/String;
 
-    iput-object v2, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCodeIso:Ljava/lang/String;
+    iput-object v1, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCodeIso2:Ljava/lang/String;
 
-    iput-object v3, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCodeIso2:Ljava/lang/String;
+    iput-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->province:Ljava/lang/String;
 
-    iput-object v4, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->province:Ljava/lang/String;
+    iput-object v3, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->city:Ljava/lang/String;
 
-    iput-object v5, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->city:Ljava/lang/String;
+    move/from16 p1, p7
 
-    move/from16 v1, p7
+    iput p1, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->cityLevel:I
 
-    iput v1, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->cityLevel:I
+    iput-object v4, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->district:Ljava/lang/String;
 
-    iput-object v6, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->district:Ljava/lang/String;
+    iput-object v5, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->town:Ljava/lang/String;
 
-    iput-object v7, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->town:Ljava/lang/String;
+    iput-object v6, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->townCode:Ljava/lang/String;
 
-    iput-object v8, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->townCode:Ljava/lang/String;
+    iput-object v7, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->distance:Ljava/lang/String;
 
-    iput-object v9, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->distance:Ljava/lang/String;
+    iput-object v8, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->direction:Ljava/lang/String;
 
-    iput-object v10, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->direction:Ljava/lang/String;
+    iput-object v9, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->adcode:Ljava/lang/String;
 
-    iput-object v11, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->adcode:Ljava/lang/String;
+    iput-object v10, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->street:Ljava/lang/String;
 
-    iput-object v12, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->street:Ljava/lang/String;
-
-    iput-object v13, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->streetNumber:Ljava/lang/String;
+    iput-object v11, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->streetNumber:Ljava/lang/String;
 
     return-void
 .end method
@@ -488,43 +482,48 @@
 
     iget-object v1, v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->streetNumber:Ljava/lang/String;
 
-    goto :goto_e
-
-    :cond_e
-    move-object/from16 v1, p15
+    move-object/from16 p16, v1
 
     :goto_e
-    move-object/from16 p1, v2
+    move-object/from16 p1, v0
 
-    move/from16 p2, v3
+    move-object/from16 p2, v2
 
-    move-object/from16 p3, v4
+    move/from16 p3, v3
 
-    move-object/from16 p4, v5
+    move-object/from16 p4, v4
 
-    move-object/from16 p5, v6
+    move-object/from16 p5, v5
 
-    move-object/from16 p6, v7
+    move-object/from16 p6, v6
 
-    move/from16 p7, v8
+    move-object/from16 p7, v7
 
-    move-object/from16 p8, v9
+    move/from16 p8, v8
 
-    move-object/from16 p9, v10
+    move-object/from16 p9, v9
 
-    move-object/from16 p10, v11
+    move-object/from16 p10, v10
 
-    move-object/from16 p11, v12
+    move-object/from16 p11, v11
 
-    move-object/from16 p12, v13
+    move-object/from16 p12, v12
 
-    move-object/from16 p13, v14
+    move-object/from16 p13, v13
 
-    move-object/from16 p14, v15
+    move-object/from16 p14, v14
 
-    move-object/from16 p15, v1
+    move-object/from16 p15, v15
 
-    invoke-virtual/range {p0 .. p15}, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->copy(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;
+    goto :goto_f
+
+    :cond_e
+    move-object/from16 p16, p15
+
+    goto :goto_e
+
+    :goto_f
+    invoke-virtual/range {p1 .. p16}, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->copy(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;
 
     move-result-object v0
 
@@ -730,13 +729,11 @@
 
     const-string v0, "streetNumber"
 
-    move-object/from16 v8, p15
+    move-object/from16 v1, p15
 
-    invoke-static {v8, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;
-
-    move-object v1, v0
+    new-instance v1, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;
 
     move/from16 v3, p2
 
@@ -746,7 +743,7 @@
 
     invoke-direct/range {v1 .. v16}, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -1095,79 +1092,79 @@
 
     iget v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCode:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCodeIso:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->countryCodeIso2:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->province:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->city:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->cityLevel:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->district:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->town:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->townCode:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->distance:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->direction:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->adcode:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/xiaomi/camera/location/BaiduAddress$AddressComponent;->street:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
@@ -1227,7 +1224,7 @@
 
     const-string v13, ", countryCodeIso="
 
-    invoke-static {v15, v1, v0, v2, v13}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v15, v1, v0, v2, v13}, LB2/m;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1235,31 +1232,31 @@
 
     const-string v2, ", province="
 
-    invoke-static {v0, v3, v1, v4, v2}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v3, v1, v4, v2}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, ", city="
 
     const-string v2, ", cityLevel="
 
-    invoke-static {v0, v5, v1, v6, v2}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v5, v1, v6, v2}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, ", district="
 
     const-string v2, ", town="
 
-    invoke-static {v0, v7, v1, v8, v2}, LA/P;->m(Ljava/lang/StringBuilder;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v7, v1, v8, v2}, LAc/N;->m(Ljava/lang/StringBuilder;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, ", townCode="
 
     const-string v2, ", distance="
 
-    invoke-static {v0, v9, v1, v10, v2}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v9, v1, v10, v2}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, ", direction="
 
     const-string v2, ", adcode="
 
-    invoke-static {v0, v11, v1, v12, v2}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v11, v1, v12, v2}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, ", street="
 
@@ -1267,13 +1264,13 @@
 
     move-object/from16 v3, v16
 
-    invoke-static {v0, v3, v1, v14, v2}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v3, v1, v14, v2}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, ")"
 
     move-object/from16 v2, p0
 
-    invoke-static {v0, v2, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

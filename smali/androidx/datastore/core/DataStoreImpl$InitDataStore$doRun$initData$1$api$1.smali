@@ -32,11 +32,11 @@
         "androidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1",
         "Landroidx/datastore/core/InitializerApi;",
         "Lkotlin/Function2;",
-        "Lof/e;",
+        "Lrf/e;",
         "",
         "transform",
         "updateData",
-        "(Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(LCf/p;Lrf/e;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x1
@@ -61,7 +61,7 @@
 
 .field final synthetic $initializationComplete:Lkotlin/jvm/internal/z;
 
-.field final synthetic $updateLock:Lbh/a;
+.field final synthetic $updateLock:Lfh/a;
 
 .field final synthetic this$0:Landroidx/datastore/core/DataStoreImpl;
     .annotation system Ldalvik/annotation/Signature;
@@ -74,12 +74,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lbh/a;Lkotlin/jvm/internal/z;Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;)V
+.method public constructor <init>(Lfh/a;Lkotlin/jvm/internal/z;Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lbh/a;",
+            "Lfh/a;",
             "Lkotlin/jvm/internal/z;",
             "Lkotlin/jvm/internal/C<",
             "TT;>;",
@@ -88,7 +88,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->$updateLock:Lbh/a;
+    iput-object p1, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->$updateLock:Lfh/a;
 
     iput-object p2, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->$initializationComplete:Lkotlin/jvm/internal/z;
 
@@ -103,18 +103,18 @@
 
 
 # virtual methods
-.method public updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
-    .locals 9
+.method public updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -145,12 +145,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;
 
-    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;-><init>(Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;-><init>(Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->label:I
 
@@ -178,19 +178,19 @@
 
     iget-object v0, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->L$0:Ljava/lang/Object;
 
-    check-cast v0, Lbh/a;
+    check-cast v0, Lfh/a;
 
     :try_start_0
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto/16 :goto_3
+    goto/16 :goto_4
 
     :catchall_0
     move-exception p0
 
-    goto/16 :goto_5
+    goto/16 :goto_6
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -212,10 +212,10 @@
 
     iget-object v2, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->L$0:Ljava/lang/Object;
 
-    check-cast v2, Lbh/a;
+    check-cast v2, Lfh/a;
 
     :try_start_1
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -226,7 +226,7 @@
 
     move-object v0, v2
 
-    goto/16 :goto_5
+    goto/16 :goto_6
 
     :cond_3
     iget-object p0, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->L$4:Ljava/lang/Object;
@@ -243,28 +243,28 @@
 
     iget-object v5, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->L$1:Ljava/lang/Object;
 
-    check-cast v5, Lbh/a;
+    check-cast v5, Lfh/a;
 
     iget-object v7, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->L$0:Ljava/lang/Object;
 
-    check-cast v7, Lzf/p;
+    check-cast v7, LCf/p;
 
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    move-object p2, v5
-
-    move-object v8, v7
+    move-object p2, v7
 
     move-object v7, p1
 
-    move-object p1, v8
+    move-object p1, p2
+
+    move-object p2, v5
 
     goto :goto_1
 
     :cond_4
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    iget-object p2, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->$updateLock:Lbh/a;
+    iget-object p2, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->$updateLock:Lfh/a;
 
     iget-object v2, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->$initializationComplete:Lkotlin/jvm/internal/z;
 
@@ -284,13 +284,13 @@
 
     iput v5, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->label:I
 
-    invoke-interface {p2, v0}, Lbh/a;->b(Lqf/c;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, Lfh/a;->b(Ltf/c;)Ljava/lang/Object;
 
     move-result-object v5
 
     if-ne v5, v1, :cond_5
 
-    return-object v1
+    goto :goto_3
 
     :cond_5
     :goto_1
@@ -313,7 +313,7 @@
 
     iput v4, v0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->label:I
 
-    invoke-interface {p1, v2, v0}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v0}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_2
@@ -321,7 +321,7 @@
 
     if-ne p1, v1, :cond_6
 
-    return-object v1
+    goto :goto_3
 
     :cond_6
     move-object v2, p2
@@ -350,7 +350,7 @@
 
     const/4 v3, 0x0
 
-    invoke-virtual {p0, p2, v3, v0}, Landroidx/datastore/core/DataStoreImpl;->writeData$datastore_core_release(Ljava/lang/Object;ZLof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p2, v3, v0}, Landroidx/datastore/core/DataStoreImpl;->writeData$datastore_core_release(Ljava/lang/Object;ZLrf/e;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_3
@@ -358,6 +358,7 @@
 
     if-ne p0, v1, :cond_7
 
+    :goto_3
     return-object v1
 
     :cond_7
@@ -365,21 +366,21 @@
 
     move-object v0, v2
 
-    :goto_3
+    :goto_4
     :try_start_4
     iput-object p0, p1, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_8
     move-object v0, v2
 
-    :goto_4
+    :goto_5
     iget-object p0, p1, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    invoke-interface {v0, v6}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {v0, v6}, Lfh/a;->c(Ljava/lang/Object;)V
 
     return-object p0
 
@@ -388,7 +389,7 @@
 
     move-object v0, p2
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_9
     :try_start_5
@@ -402,8 +403,8 @@
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
-    :goto_5
-    invoke-interface {v0, v6}, Lbh/a;->c(Ljava/lang/Object;)V
+    :goto_6
+    invoke-interface {v0, v6}, Lfh/a;->c(Ljava/lang/Object;)V
 
     throw p0
 .end method

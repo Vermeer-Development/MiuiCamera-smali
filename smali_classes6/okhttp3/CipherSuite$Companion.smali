@@ -221,11 +221,11 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p1, p0, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p0, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v1
 
-    const-string/jumbo v2, "this as java.lang.String).substring(startIndex)"
+    const-string v2, "this as java.lang.String).substring(startIndex)"
 
     const/4 v3, 0x4
 
@@ -241,12 +241,12 @@
 
     invoke-static {p0, v4}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    invoke-static {p1, v4, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v4, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -260,10 +260,11 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
-    :goto_0
     return-object p1
 .end method
 

@@ -214,13 +214,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public getBufferFormat()I
@@ -472,13 +469,12 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeByte(B)V
 
-    :goto_0
     return-void
 .end method

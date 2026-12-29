@@ -43,7 +43,7 @@
 .method public final onSensorChanged(Landroid/hardware/SensorEvent;)V
     .locals 1
 
-    sget-boolean v0, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean v0, Lcom/android/camera/SensorStateManager;->r0:Z
 
     iget-object p0, p0, Lcom/android/camera/SensorStateManager$k;->a:Lcom/android/camera/SensorStateManager;
 

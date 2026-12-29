@@ -136,13 +136,13 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/t;->P(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p0}, Lof/u;->R(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
     check-cast p0, Ljava/net/InetAddress;
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     invoke-virtual {p1}, Ljava/net/Proxy;->address()Ljava/net/SocketAddress;
@@ -161,7 +161,6 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_1
     return-object p0
 
     :cond_2
@@ -177,7 +176,7 @@
 
 # virtual methods
 .method public authenticate(Lokhttp3/Route;Lokhttp3/Response;)Lokhttp3/Request;
-    .locals 18
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -192,11 +191,11 @@
 
     invoke-static {v2, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual/range {p2 .. p2}, Lokhttp3/Response;->challenges()Ljava/util/List;
+    invoke-virtual {v2}, Lokhttp3/Response;->challenges()Ljava/util/List;
 
     move-result-object v1
 
-    invoke-virtual/range {p2 .. p2}, Lokhttp3/Response;->request()Lokhttp3/Request;
+    invoke-virtual {v2}, Lokhttp3/Response;->request()Lokhttp3/Request;
 
     move-result-object v3
 
@@ -204,7 +203,7 @@
 
     move-result-object v4
 
-    invoke-virtual/range {p2 .. p2}, Lokhttp3/Response;->code()I
+    invoke-virtual {v2}, Lokhttp3/Response;->code()I
 
     move-result v2
 
@@ -365,45 +364,35 @@
 
     invoke-direct {v0, v6, v4, v8}, Lokhttp3/internal/authenticator/JavaNetAuthenticator;->connectToInetAddress(Ljava/net/Proxy;Lokhttp3/HttpUrl;Lokhttp3/Dns;)Ljava/net/InetAddress;
 
-    move-result-object v10
+    move-result-object v8
 
     invoke-virtual {v4}, Lokhttp3/HttpUrl;->port()I
 
-    move-result v11
+    move-result v10
 
     invoke-virtual {v4}, Lokhttp3/HttpUrl;->scheme()Ljava/lang/String;
 
-    move-result-object v12
+    move-result-object v11
 
     invoke-virtual {v7}, Lokhttp3/Challenge;->realm()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v12
 
     invoke-virtual {v7}, Lokhttp3/Challenge;->scheme()Ljava/lang/String;
 
-    move-result-object v14
+    move-result-object v13
 
     invoke-virtual {v4}, Lokhttp3/HttpUrl;->url()Ljava/net/URL;
 
-    move-result-object v15
+    move-result-object v14
 
-    sget-object v16, Ljava/net/Authenticator$RequestorType;->SERVER:Ljava/net/Authenticator$RequestorType;
+    sget-object v15, Ljava/net/Authenticator$RequestorType;->SERVER:Ljava/net/Authenticator$RequestorType;
 
-    move-object v8, v9
+    move-object/from16 v18, v9
 
-    move-object v9, v10
+    move-object v9, v8
 
-    move v10, v11
-
-    move-object v11, v12
-
-    move-object v12, v13
-
-    move-object v13, v14
-
-    move-object v14, v15
-
-    move-object/from16 v15, v16
+    move-object/from16 v8, v18
 
     invoke-static/range {v8 .. v15}, Ljava/net/Authenticator;->requestPasswordAuthentication(Ljava/lang/String;Ljava/net/InetAddress;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/net/URL;Ljava/net/Authenticator$RequestorType;)Ljava/net/PasswordAuthentication;
 

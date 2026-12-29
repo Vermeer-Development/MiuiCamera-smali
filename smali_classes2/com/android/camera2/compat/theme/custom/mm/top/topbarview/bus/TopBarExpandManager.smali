@@ -55,11 +55,11 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mItemAnimator:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/ExpandItemAnimator;
 
-    new-instance v0, LA/Y2;
+    new-instance v0, LC/h;
 
     const/16 v1, 0x16
 
-    invoke-direct {v0, p0, v1}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/h;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mItemAnimatorRunner:Ljava/lang/Runnable;
 
@@ -143,7 +143,7 @@
 .end method
 
 .method private synthetic lambda$expandView$1(Landroid/view/View;)V
-    .locals 10
+    .locals 9
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
 
@@ -162,62 +162,60 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mAnchorViewInfo:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;
 
-    iget p1, v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->left:I
+    iget v3, v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->left:I
 
-    iget v0, v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->top:I
+    iget v4, v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->top:I
 
-    const/4 v1, 0x0
-
-    move v9, v1
+    const/4 p1, 0x0
 
     :goto_0
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
 
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v1
+    move-result v0
 
-    if-ge v9, v1, :cond_2
+    if-ge p1, v0, :cond_2
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
 
-    invoke-virtual {v1, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {v0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v2
 
     invoke-virtual {v2}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
     invoke-virtual {v2}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Lcom/android/camera/data/data/d;
+    check-cast v0, Lcom/android/camera/data/data/d;
 
-    iget-object v1, v1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+    iget-object v0, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mCurrentSelectValue:Ljava/lang/String;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mCurrentSelectValue:Ljava/lang/String;
 
-    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
     invoke-virtual {v2}, Landroid/view/View;->getAlpha()F
 
-    move-result v1
+    move-result v0
 
     :goto_1
-    move v7, v1
+    move v7, v0
 
     goto :goto_2
 
     :cond_1
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     goto :goto_1
 
@@ -236,13 +234,9 @@
 
     move-result v8
 
-    move v3, p1
-
-    move v4, v0
-
     invoke-virtual/range {v1 .. v8}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/ExpandItemAnimator;->animate(Landroid/view/View;IIIIFF)Z
 
-    add-int/lit8 v9, v9, 0x1
+    add-int/lit8 p1, p1, 0x1
 
     goto :goto_0
 
@@ -286,7 +280,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
@@ -295,6 +289,7 @@
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -340,11 +335,11 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
 
-    new-instance p3, LJa/a;
+    new-instance p3, LAc/W;
 
     const/4 p4, 0x2
 
-    invoke-direct {p3, p4, p0, p2}, LJa/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p3, p4, p0, p2}, LAc/W;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;->setLayoutCallable(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView$LayoutCallable;)V
 
@@ -371,19 +366,24 @@
     :cond_0
     iget-boolean p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mIsItemAnimateRunning:Z
 
-    if-nez p0, :cond_1
+    if-nez p0, :cond_2
 
     invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/ExpandItemAnimator;->isRunning()Z
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    const/4 v1, 0x1
+    return v1
 
     :cond_2
-    return v1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public onClick(Landroid/view/View;)V
@@ -435,7 +435,7 @@
     :cond_1
     const-string/jumbo v1, "topbar expand onclick value="
 
-    invoke-static {v1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -635,7 +635,7 @@
 .end method
 
 .method public unexpandViews(Z)Z
-    .locals 11
+    .locals 10
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
 
@@ -694,58 +694,58 @@
     :cond_4
     iput-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mIsItemAnimateRunning:Z
 
-    iget v10, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->left:I
+    iget v6, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->left:I
 
-    iget p1, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->top:I
+    iget v7, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->top:I
 
     :goto_0
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
 
-    invoke-virtual {v2}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v2
+    move-result p1
 
-    if-ge v1, v2, :cond_6
+    if-ge v1, p1, :cond_6
 
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mTopBarExpandView:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandView;
 
-    invoke-virtual {v2, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p1, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v3
 
     invoke-virtual {v3}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object p1
 
-    if-eqz v2, :cond_5
+    if-eqz p1, :cond_5
 
     invoke-virtual {v3}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object p1
 
-    check-cast v2, Lcom/android/camera/data/data/d;
+    check-cast p1, Lcom/android/camera/data/data/d;
 
-    iget-object v2, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+    iget-object p1, p1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mCurrentSelectValue:Ljava/lang/String;
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager;->mCurrentSelectValue:Ljava/lang/String;
 
-    invoke-static {v2, v4}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v2
+    move-result p1
 
-    if-eqz v2, :cond_5
+    if-eqz p1, :cond_5
 
     invoke-virtual {v3}, Landroid/view/View;->getAlpha()F
 
-    move-result v2
+    move-result p1
 
     :goto_1
-    move v9, v2
+    move v9, p1
 
     goto :goto_2
 
     :cond_5
-    const/4 v2, 0x0
+    const/4 p1, 0x0
 
     goto :goto_1
 
@@ -763,10 +763,6 @@
     invoke-virtual {v3}, Landroid/view/View;->getAlpha()F
 
     move-result v8
-
-    move v6, v10
-
-    move v7, p1
 
     invoke-virtual/range {v2 .. v9}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/ExpandItemAnimator;->animate(Landroid/view/View;IIIIFF)Z
 

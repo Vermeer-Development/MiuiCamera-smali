@@ -24,7 +24,7 @@
         "()V",
         "Landroidx/room/migration/Migration;",
         "migration",
-        "Lkf/A;",
+        "Lnf/x;",
         "addMigration",
         "(Landroidx/room/migration/Migration;)V",
         "",
@@ -189,14 +189,17 @@
     .end annotation
 
     :cond_0
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_2
 
-    if-ge p3, p4, :cond_7
+    if-ge p3, p4, :cond_1
 
     goto :goto_0
 
     :cond_1
-    if-le p3, p4, :cond_7
+    return-object p1
+
+    :cond_2
+    if-le p3, p4, :cond_8
 
     :goto_0
     iget-object v0, p0, Landroidx/room/RoomDatabase$MigrationContainer;->migrations:Ljava/util/Map;
@@ -213,12 +216,12 @@
 
     const/4 v1, 0x0
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_3
 
     return-object v1
 
-    :cond_2
-    if-eqz p2, :cond_3
+    :cond_3
+    if-eqz p2, :cond_4
 
     invoke-virtual {v0}, Ljava/util/TreeMap;->descendingKeySet()Ljava/util/NavigableSet;
 
@@ -226,7 +229,7 @@
 
     goto :goto_1
 
-    :cond_3
+    :cond_4
     invoke-virtual {v0}, Ljava/util/TreeMap;->keySet()Ljava/util/Set;
 
     move-result-object v2
@@ -236,12 +239,12 @@
 
     move-result-object v2
 
-    :cond_4
+    :cond_5
     invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v3
 
-    if-eqz v3, :cond_6
+    if-eqz v3, :cond_7
 
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -251,7 +254,7 @@
 
     const-string/jumbo v4, "targetVersion"
 
-    if-eqz p2, :cond_5
+    if-eqz p2, :cond_6
 
     add-int/lit8 v5, p3, 0x1
 
@@ -261,22 +264,22 @@
 
     move-result v4
 
-    if-gt v5, v4, :cond_4
+    if-gt v5, v4, :cond_5
 
-    if-gt v4, p4, :cond_4
+    if-gt v4, p4, :cond_5
 
     goto :goto_2
 
-    :cond_5
+    :cond_6
     invoke-static {v3, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
 
     move-result v4
 
-    if-gt p4, v4, :cond_4
+    if-gt p4, v4, :cond_5
 
-    if-ge v4, p3, :cond_4
+    if-ge v4, p3, :cond_5
 
     :goto_2
     invoke-virtual {v0, v3}, Ljava/util/TreeMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -295,7 +298,7 @@
 
     goto :goto_3
 
-    :cond_6
+    :cond_7
     const/4 v0, 0x0
 
     :goto_3
@@ -303,7 +306,7 @@
 
     return-object v1
 
-    :cond_7
+    :cond_8
     return-object p1
 .end method
 
@@ -412,7 +415,7 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, Llf/w;->a:Llf/w;
+    sget-object p0, Lof/x;->a:Lof/x;
 
     :cond_0
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -444,7 +447,7 @@
 
     if-ne p1, p2, :cond_0
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 

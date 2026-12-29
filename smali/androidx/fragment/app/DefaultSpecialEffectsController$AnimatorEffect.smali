@@ -26,7 +26,7 @@
         "(Landroidx/fragment/app/DefaultSpecialEffectsController$AnimationInfo;)V",
         "Landroid/view/ViewGroup;",
         "container",
-        "Lkf/A;",
+        "Lnf/x;",
         "onStart",
         "(Landroid/view/ViewGroup;)V",
         "Landroidx/activity/BackEventCompat;",
@@ -126,7 +126,7 @@
 
     invoke-virtual {p1, p0}, Landroidx/fragment/app/SpecialEffectsController$Operation;->completeEffect(Landroidx/fragment/app/SpecialEffectsController$Effect;)V
 
-    goto :goto_2
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect;->animatorInfo:Landroidx/fragment/app/DefaultSpecialEffectsController$AnimationInfo;
@@ -200,7 +200,6 @@
     invoke-static {p1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
@@ -413,7 +412,7 @@
 .end method
 
 .method public onStart(Landroid/view/ViewGroup;)V
-    .locals 9
+    .locals 7
 
     const-string v0, "container"
 
@@ -427,7 +426,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_4
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -487,36 +486,38 @@
     goto :goto_1
 
     :goto_2
-    iget-object v0, v0, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
+    iget-object v3, v0, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
 
-    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->startViewTransition(Landroid/view/View;)V
+    invoke-virtual {p1, v3}, Landroid/view/ViewGroup;->startViewTransition(Landroid/view/View;)V
 
-    iget-object v7, p0, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect;->animator:Landroid/animation/AnimatorSet;
+    iget-object v0, p0, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect;->animator:Landroid/animation/AnimatorSet;
 
-    if-eqz v7, :cond_3
+    if-eqz v0, :cond_3
 
-    new-instance v8, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect$onStart$1;
-
-    move-object v1, v8
-
-    move-object v2, p1
-
-    move-object v3, v0
+    new-instance v1, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect$onStart$1;
 
     move-object v6, p0
 
+    move-object v2, p1
+
     invoke-direct/range {v1 .. v6}, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect$onStart$1;-><init>(Landroid/view/ViewGroup;Landroid/view/View;ZLandroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect;)V
 
-    invoke-virtual {v7, v8}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v0, v1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    goto :goto_3
 
     :cond_3
-    iget-object p0, p0, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect;->animator:Landroid/animation/AnimatorSet;
+    move-object v6, p0
+
+    :goto_3
+    iget-object p0, v6, Landroidx/fragment/app/DefaultSpecialEffectsController$AnimatorEffect;->animator:Landroid/animation/AnimatorSet;
 
     if-eqz p0, :cond_4
 
-    invoke-virtual {p0, v0}, Landroid/animation/AnimatorSet;->setTarget(Ljava/lang/Object;)V
+    invoke-virtual {p0, v3}, Landroid/animation/AnimatorSet;->setTarget(Ljava/lang/Object;)V
 
     :cond_4
+    :goto_4
     return-void
 .end method
 

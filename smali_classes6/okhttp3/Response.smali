@@ -85,7 +85,7 @@
         "-deprecated_sentRequestAtMillis",
         "()J",
         "-deprecated_receivedResponseAtMillis",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "toString",
@@ -151,79 +151,53 @@
 
 # direct methods
 .method public constructor <init>(Lokhttp3/Request;Lokhttp3/Protocol;Ljava/lang/String;ILokhttp3/Handshake;Lokhttp3/Headers;Lokhttp3/ResponseBody;Lokhttp3/Response;Lokhttp3/Response;Lokhttp3/Response;JJLokhttp3/internal/connection/Exchange;)V
-    .locals 6
+    .locals 1
 
-    move-object v0, p0
+    const-string v0, "request"
 
-    move-object v1, p1
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v2, p2
+    const-string v0, "protocol"
 
-    move-object v3, p3
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v4, p6
+    const-string v0, "message"
 
-    const-string v5, "request"
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v0, "headers"
 
-    const-string v5, "protocol"
-
-    invoke-static {p2, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v5, "message"
-
-    invoke-static {p3, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v5, "headers"
-
-    invoke-static {p6, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v1, v0, Lokhttp3/Response;->request:Lokhttp3/Request;
+    iput-object p1, p0, Lokhttp3/Response;->request:Lokhttp3/Request;
 
-    iput-object v2, v0, Lokhttp3/Response;->protocol:Lokhttp3/Protocol;
+    iput-object p2, p0, Lokhttp3/Response;->protocol:Lokhttp3/Protocol;
 
-    iput-object v3, v0, Lokhttp3/Response;->message:Ljava/lang/String;
+    iput-object p3, p0, Lokhttp3/Response;->message:Ljava/lang/String;
 
-    move v1, p4
+    iput p4, p0, Lokhttp3/Response;->code:I
 
-    iput v1, v0, Lokhttp3/Response;->code:I
+    iput-object p5, p0, Lokhttp3/Response;->handshake:Lokhttp3/Handshake;
 
-    move-object v1, p5
+    iput-object p6, p0, Lokhttp3/Response;->headers:Lokhttp3/Headers;
 
-    iput-object v1, v0, Lokhttp3/Response;->handshake:Lokhttp3/Handshake;
+    iput-object p7, p0, Lokhttp3/Response;->body:Lokhttp3/ResponseBody;
 
-    iput-object v4, v0, Lokhttp3/Response;->headers:Lokhttp3/Headers;
+    iput-object p8, p0, Lokhttp3/Response;->networkResponse:Lokhttp3/Response;
 
-    move-object v1, p7
+    iput-object p9, p0, Lokhttp3/Response;->cacheResponse:Lokhttp3/Response;
 
-    iput-object v1, v0, Lokhttp3/Response;->body:Lokhttp3/ResponseBody;
+    iput-object p10, p0, Lokhttp3/Response;->priorResponse:Lokhttp3/Response;
 
-    move-object v1, p8
+    iput-wide p11, p0, Lokhttp3/Response;->sentRequestAtMillis:J
 
-    iput-object v1, v0, Lokhttp3/Response;->networkResponse:Lokhttp3/Response;
+    iput-wide p13, p0, Lokhttp3/Response;->receivedResponseAtMillis:J
 
-    move-object v1, p9
+    move-object/from16 p1, p15
 
-    iput-object v1, v0, Lokhttp3/Response;->cacheResponse:Lokhttp3/Response;
-
-    move-object/from16 v1, p10
-
-    iput-object v1, v0, Lokhttp3/Response;->priorResponse:Lokhttp3/Response;
-
-    move-wide/from16 v1, p11
-
-    iput-wide v1, v0, Lokhttp3/Response;->sentRequestAtMillis:J
-
-    move-wide/from16 v1, p13
-
-    iput-wide v1, v0, Lokhttp3/Response;->receivedResponseAtMillis:J
-
-    move-object/from16 v1, p15
-
-    iput-object v1, v0, Lokhttp3/Response;->exchange:Lokhttp3/internal/connection/Exchange;
+    iput-object p1, p0, Lokhttp3/Response;->exchange:Lokhttp3/internal/connection/Exchange;
 
     return-void
 .end method
@@ -413,7 +387,7 @@
 
     if-eq p0, v1, :cond_0
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 
@@ -513,13 +487,10 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object p2
 
     :cond_0
-    move-object p2, p0
-
-    :goto_0
-    return-object p2
+    return-object p0
 .end method
 
 .method public final headers(Ljava/lang/String;)Ljava/util/List;
@@ -575,13 +546,12 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     :pswitch_0
     const/4 p0, 0x1
 
-    :goto_0
     return p0
 
     nop
@@ -610,7 +580,9 @@
 
     if-ge p0, v0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -814,7 +786,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "trailers not available"
+    const-string v0, "trailers not available"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 

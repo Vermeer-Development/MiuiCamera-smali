@@ -218,13 +218,10 @@
 
     iput-boolean p1, p0, Lcom/google/android/material/ripple/RippleDrawableCompat$RippleDrawableCompatState;->shouldDrawDelegate:Z
 
-    goto :goto_0
+    return v2
 
     :cond_1
-    move v2, v0
-
-    :goto_0
-    return v2
+    return v0
 .end method
 
 .method public setAlpha(I)V

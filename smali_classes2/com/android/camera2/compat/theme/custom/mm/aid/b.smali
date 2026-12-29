@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay$1;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay$1;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/aid/b;->a:I
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/aid/b;->a:Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay$1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
@@ -26,11 +26,27 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/aid/b;->a:Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay$1;
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/aid/b;->a:I
 
-    check-cast p1, LV3/f1;
+    packed-switch p0, :pswitch_data_0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay$1;->b(Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay$1;LV3/f1;)V
+    check-cast p1, LX3/B;
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay;->Lf(LX3/B;)V
 
     return-void
+
+    :pswitch_0
+    check-cast p1, LX3/d;
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay$1;->a(LX3/d;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

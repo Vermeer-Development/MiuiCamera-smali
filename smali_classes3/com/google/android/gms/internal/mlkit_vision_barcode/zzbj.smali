@@ -10,14 +10,8 @@
 .field final zza:Ljava/util/Iterator;
 
 .field zzb:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field zzc:Ljava/util/Collection;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field zzd:Ljava/util/Iterator;
 

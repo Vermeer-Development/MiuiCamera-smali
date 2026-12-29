@@ -78,17 +78,17 @@
 
     if-eqz p1, :cond_0
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    invoke-virtual {p1}, LY/a;->h()Z
+    invoke-virtual {p1}, La0/a;->h()Z
 
     move-result p1
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f060b23
 
-    invoke-virtual {v0, v1, p1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, p1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -116,17 +116,17 @@
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/ui/TextViewCv;->mDotDrawable:Lcom/android/camera2/compat/theme/custom/cv/ui/DotDrawable;
 
     :cond_0
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v2, 0x7f060b23
 
-    invoke-virtual {v1, v2, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v2, v0}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -162,7 +162,7 @@
 
     if-eqz p1, :cond_3
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v3
 
@@ -227,7 +227,7 @@
     :cond_3
     invoke-virtual {p0, v2, v2, v2, v2}, Landroidx/appcompat/widget/AppCompatTextView;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 
@@ -257,7 +257,7 @@
     const/16 v1, 0x1f4
 
     :goto_2
-    invoke-static {p0, v0, v1}, Lq6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
+    invoke-static {p0, v0, v1}, Ls6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
 
     invoke-super {p0, p1}, Landroid/view/View;->setActivated(Z)V
 

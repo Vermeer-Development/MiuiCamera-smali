@@ -272,12 +272,11 @@
 
     invoke-static {p0, p1, p3, p2}, Landroidx/work/impl/foreground/SystemForegroundService$Api31Impl;->startForeground(Landroid/app/Service;ILandroid/app/Notification;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0, p1, p3, p2}, Landroidx/work/impl/foreground/SystemForegroundService$Api29Impl;->startForeground(Landroid/app/Service;ILandroid/app/Notification;I)V
 
-    :goto_0
     return-void
 .end method
 

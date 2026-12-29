@@ -420,7 +420,7 @@
 
     invoke-direct {p0, p1, p2}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->startScaleDownReturnToStartAnimation(ILandroid/view/animation/Animation$AnimationListener;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput p1, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mFrom:I
@@ -458,7 +458,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -540,7 +539,7 @@
 
     iput-object v1, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mTarget:Landroid/view/View;
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v0, v0, 0x1
@@ -548,7 +547,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -565,7 +563,7 @@
 
     invoke-direct {p0, p1, p1}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->setRefreshing(ZZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -600,7 +598,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/swiperefreshlayout/widget/CircularProgressDrawable;->setArrowEnabled(Z)V
 
-    :goto_1
     return-void
 .end method
 
@@ -623,12 +620,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -983,7 +979,7 @@
 
     invoke-direct {p0, p1, p2}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->animateOffsetToCorrectPosition(ILandroid/view/animation/Animation$AnimationListener;)V
 
-    goto :goto_0
+    return-void
 
     .line 15
     :cond_0
@@ -992,7 +988,6 @@
     invoke-virtual {p0, p1}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->startScaleDownAnimation(Landroid/view/animation/Animation$AnimationListener;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1272,21 +1267,11 @@
 .end method
 
 .method public dispatchNestedScroll(IIII[I)Z
-    .locals 6
+    .locals 0
 
-    iget-object v0, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mNestedScrollingChildHelper:Landroidx/core/view/NestedScrollingChildHelper;
+    iget-object p0, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mNestedScrollingChildHelper:Landroidx/core/view/NestedScrollingChildHelper;
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[I)Z
+    invoke-virtual/range {p0 .. p5}, Landroidx/core/view/NestedScrollingChildHelper;->dispatchNestedScroll(IIII[I)Z
 
     move-result p0
 
@@ -1300,7 +1285,7 @@
 
     if-gez p0, :cond_0
 
-    return p2
+    goto :goto_0
 
     :cond_0
     add-int/lit8 p1, p1, -0x1
@@ -1315,6 +1300,7 @@
     add-int/lit8 p2, p2, 0x1
 
     :cond_2
+    :goto_0
     return p2
 .end method
 
@@ -1601,7 +1587,7 @@
 
     if-nez p3, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p3, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mTarget:Landroid/view/View;
@@ -1615,6 +1601,7 @@
 
     if-nez p3, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -1703,7 +1690,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
@@ -1789,7 +1776,7 @@
 
     iput p1, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mCircleViewIndex:I
 
-    goto :goto_1
+    return-void
 
     :cond_2
     add-int/lit8 p1, p1, 0x1
@@ -1935,21 +1922,19 @@
 .end method
 
 .method public onNestedScroll(Landroid/view/View;IIII)V
-    .locals 6
+    .locals 0
 
-    iget-object v5, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mParentOffsetInWindow:[I
+    move p1, p2
 
-    move-object v0, p0
+    move p2, p3
 
-    move v1, p2
+    move p3, p4
 
-    move v2, p3
+    move p4, p5
 
-    move v3, p4
+    iget-object p5, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mParentOffsetInWindow:[I
 
-    move v4, p5
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->dispatchNestedScroll(IIII[I)Z
+    invoke-virtual/range {p0 .. p5}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->dispatchNestedScroll(IIII[I)Z
 
     iget-object p1, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mParentOffsetInWindow:[I
 
@@ -1957,7 +1942,7 @@
 
     aget p1, p1, p2
 
-    add-int/2addr p5, p1
+    add-int p5, p4, p1
 
     if-gez p5, :cond_0
 
@@ -2030,12 +2015,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2292,12 +2276,11 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/view/ViewGroup;->requestDisallowInterceptTouchEvent(Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2623,13 +2606,12 @@
 
     invoke-direct {p0, p1}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->startScaleUpAnimation(Landroid/view/animation/Animation$AnimationListener;)V
 
-    goto :goto_1
+    return-void
 
     .line 9
     :cond_1
     invoke-direct {p0, p1, v0}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->setRefreshing(ZZ)V
 
-    :goto_1
     return-void
 .end method
 

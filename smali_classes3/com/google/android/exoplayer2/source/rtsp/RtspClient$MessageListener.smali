@@ -71,12 +71,11 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->handleRtspResponse(Ljava/util/List;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->handleRtspRequest(Ljava/util/List;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -171,7 +170,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_7
 
     :cond_0
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspClient;
@@ -207,7 +206,7 @@
 
     if-eq v1, v2, :cond_1
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspClient;
@@ -229,7 +228,7 @@
     :catch_0
     move-exception p1
 
-    goto/16 :goto_7
+    goto/16 :goto_6
 
     :cond_2
     :goto_0
@@ -253,7 +252,7 @@
 
     invoke-interface {p1, v0, v3}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$SessionInfoListener;->onSessionTimelineRequestFailed(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
@@ -296,7 +295,6 @@
 
     invoke-virtual {p1, v0, v1}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageSender;->sendDescribeRequest(Landroid/net/Uri;Ljava/lang/String;)V
 
-    :goto_1
     return-void
 
     :cond_4
@@ -330,7 +328,7 @@
 
     if-nez v0, :cond_7
 
-    :goto_2
+    :goto_1
     invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
 
     move-result v0
@@ -363,15 +361,15 @@
 
     if-ne v0, v1, :cond_5
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_5
     add-int/lit8 v4, v4, 0x1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_6
-    :goto_3
+    :goto_2
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspClient;
 
     invoke-static {p1}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient;->access$1100(Lcom/google/android/exoplayer2/source/rtsp/RtspClient;)Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageSender;
@@ -398,7 +396,7 @@
     throw p1
 
     :cond_8
-    :goto_4
+    :goto_3
     iget-object v1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspClient;
 
     new-instance v2, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource$RtspPlaybackException;
@@ -473,7 +471,7 @@
 
     invoke-direct {p0, v2}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->onSetupResponseReceived(Lcom/google/android/exoplayer2/source/rtsp/RtspSetupResponse;)V
 
-    goto/16 :goto_8
+    goto/16 :goto_7
 
     :cond_a
     const-string p1, "Missing mandatory session or transport header"
@@ -497,7 +495,7 @@
 
     sget-object v0, Lcom/google/android/exoplayer2/source/rtsp/RtspSessionTiming;->DEFAULT:Lcom/google/android/exoplayer2/source/rtsp/RtspSessionTiming;
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_b
     invoke-static {v0}, Lcom/google/android/exoplayer2/source/rtsp/RtspSessionTiming;->parseTiming(Ljava/lang/String;)Lcom/google/android/exoplayer2/source/rtsp/RtspSessionTiming;
@@ -506,7 +504,7 @@
     :try_end_0
     .catch Lcom/google/android/exoplayer2/ParserException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_5
+    :goto_4
     :try_start_1
     iget-object v1, p1, Lcom/google/android/exoplayer2/source/rtsp/RtspResponse;->headers:Lcom/google/android/exoplayer2/source/rtsp/RtspHeaders;
 
@@ -522,7 +520,7 @@
 
     move-result-object v1
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_c
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspClient;
@@ -537,7 +535,7 @@
     :try_end_1
     .catch Lcom/google/android/exoplayer2/ParserException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_6
+    goto :goto_5
 
     :catch_1
     :try_start_2
@@ -545,7 +543,7 @@
 
     move-result-object v1
 
-    :goto_6
+    :goto_5
     new-instance v2, Lcom/google/android/exoplayer2/source/rtsp/RtspPlayResponse;
 
     iget p1, p1, Lcom/google/android/exoplayer2/source/rtsp/RtspResponse;->status:I
@@ -554,12 +552,12 @@
 
     invoke-direct {p0, v2}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->onPlayResponseReceived(Lcom/google/android/exoplayer2/source/rtsp/RtspPlayResponse;)V
 
-    goto :goto_8
+    goto :goto_7
 
     :pswitch_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->onPauseResponseReceived()V
 
-    goto :goto_8
+    goto :goto_7
 
     :pswitch_3
     new-instance v0, Lcom/google/android/exoplayer2/source/rtsp/RtspOptionsResponse;
@@ -580,7 +578,7 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->onOptionsResponseReceived(Lcom/google/android/exoplayer2/source/rtsp/RtspOptionsResponse;)V
 
-    goto :goto_8
+    goto :goto_7
 
     :pswitch_4
     new-instance v0, Lcom/google/android/exoplayer2/source/rtsp/RtspDescribeResponse;
@@ -597,9 +595,9 @@
     :try_end_2
     .catch Lcom/google/android/exoplayer2/ParserException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_8
+    goto :goto_7
 
-    :goto_7
+    :goto_6
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspClient;
 
     new-instance v0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource$RtspPlaybackException;
@@ -608,11 +606,9 @@
 
     invoke-static {p0, v0}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient;->access$700(Lcom/google/android/exoplayer2/source/rtsp/RtspClient;Ljava/lang/Throwable;)V
 
-    :goto_8
+    :goto_7
     :pswitch_5
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -776,7 +772,7 @@
 
     invoke-virtual {p1, v0, p0}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageSender;->sendDescribeRequest(Landroid/net/Uri;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$MessageListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspClient;
@@ -791,7 +787,6 @@
 
     invoke-interface {p0, p1, v0}, Lcom/google/android/exoplayer2/source/rtsp/RtspClient$SessionInfoListener;->onSessionTimelineRequestFailed(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 

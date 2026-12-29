@@ -3,464 +3,188 @@
 .source "SourceFile"
 
 # interfaces
-.implements LU1/h;
+.implements LP3/c;
 
 
 # instance fields
-.field public final a:Landroid/util/SparseArray;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/util/SparseArray<",
-            "Ljava/util/Optional<",
-            "LU1/h;",
-            ">;>;"
-        }
-    .end annotation
-.end field
+.field public final synthetic a:Ljava/lang/String;
+
+.field public final synthetic b:I
+
+.field public final synthetic c:LJ/m;
+
+.field public final synthetic d:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method public constructor <init>(Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;Ljava/lang/String;ILJ/m;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Landroid/util/SparseArray;
+    iput-object p1, p0, LU1/d;->d:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
 
-    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
+    iput-object p2, p0, LU1/d;->a:Ljava/lang/String;
 
-    iput-object v0, p0, LU1/d;->a:Landroid/util/SparseArray;
+    iput p3, p0, LU1/d;->b:I
 
-    new-instance p0, LU1/p;
+    iput-object p4, p0, LU1/d;->c:LJ/m;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {p0}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1, p0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance p0, LU1/t;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {p0}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    const/4 v1, 0x5
-
-    invoke-virtual {v0, v1, p0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance p0, LU1/w;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {p0}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    const/16 v1, 0xa3
-
-    invoke-virtual {v0, v1, p0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    sget-boolean p0, LG7/b;->i:Z
-
-    sget-object p0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {}, LG7/b;->R()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    new-instance v1, LU1/q;
-
-    invoke-direct {v1}, LU1/q;-><init>()V
-
-    invoke-static {v1}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    const/4 v2, 0x2
-
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance v1, LU1/u;
-
-    invoke-direct {v1}, LU1/q;-><init>()V
-
-    invoke-static {v1}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    const/4 v2, 0x3
-
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    :cond_0
-    invoke-static {}, LG7/c;->c()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    new-instance v1, LU1/x;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {v1}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    const/16 v2, 0x8
-
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance v1, LU1/e;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {v1}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    const/16 v2, 0xa0
-
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance v1, LU1/r;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {v1}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    const/16 v2, 0xa1
-
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    :cond_1
-    invoke-virtual {p0}, LG7/b;->M0()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    invoke-static {}, LG7/c;->d()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    new-instance p0, LU1/y;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {p0}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    const/4 v1, 0x4
-
-    invoke-virtual {v0, v1, p0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance p0, LU1/j;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {p0}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    const/16 v1, 0xa2
-
-    invoke-virtual {v0, v1, p0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance p0, LU1/v;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {p0}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    const/4 v1, 0x6
-
-    invoke-virtual {v0, v1, p0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    new-instance p0, LU1/s;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {p0}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    const/4 v1, 0x7
-
-    invoke-virtual {v0, v1, p0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    :cond_2
     return-void
 .end method
 
 
 # virtual methods
-.method public final initView(Landroid/view/View;)V
-    .locals 4
+.method public final M6(Ljava/lang/String;)V
+    .locals 9
 
-    if-nez p1, :cond_0
+    iget-object p0, p0, LU1/d;->d:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
+
+    iget-object p1, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->c:Lmiuix/appcompat/app/AlertDialog;
+
+    if-eqz p1, :cond_0
 
     return-void
 
     :cond_0
-    const/4 v0, 0x0
+    invoke-static {}, Lv6/g;->c()Z
 
-    :goto_0
-    iget-object v1, p0, LU1/d;->a:Landroid/util/SparseArray;
+    move-result p1
 
-    invoke-virtual {v1}, Landroid/util/SparseArray;->size()I
+    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->b:Landroidx/fragment/app/FragmentActivity;
 
-    move-result v2
+    if-eqz p1, :cond_1
 
-    if-ge v0, v2, :cond_1
+    const p1, 0x7f1408d9
 
-    invoke-virtual {v1, v0}, Landroid/util/SparseArray;->keyAt(I)I
+    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
 
-    move-result v2
+    move-result-object v2
 
-    invoke-virtual {v1, v2}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+    const p1, 0x7f1408ee
 
-    move-result-object v1
+    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
 
-    check-cast v1, Ljava/util/Optional;
+    move-result-object v3
 
-    new-instance v2, LA/U0;
+    new-instance v4, LC/a1;
 
-    const/16 v3, 0xa
+    const/16 p1, 0xa
 
-    invoke-direct {v2, p1, v3}, LA/U0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, p0, p1}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    const p1, 0x7f1405e2
 
-    add-int/lit8 v0, v0, 0x1
+    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    new-instance v8, LC/B2;
+
+    const/4 p1, 0x5
+
+    invoke-direct {v8, p0, p1}, LC/B2;-><init>(Ljava/lang/Object;I)V
+
+    const/4 v1, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    invoke-static/range {v0 .. v8}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->c:Lmiuix/appcompat/app/AlertDialog;
 
     goto :goto_0
 
     :cond_1
+    const p1, 0x7f1408db
+
+    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    const p1, 0x7f1408ec
+
+    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, LCb/p;
+
+    const/4 p1, 0x4
+
+    invoke-direct {v4, p1, p0, v0}, LCb/p;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/high16 p1, 0x1040000
+
+    invoke-virtual {v0, p1}, Landroidx/fragment/app/FragmentActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    new-instance v8, LC3/L0;
+
+    const/4 p1, 0x5
+
+    invoke-direct {v8, p0, p1}, LC3/L0;-><init>(Ljava/lang/Object;I)V
+
+    const/4 v1, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    invoke-static/range {v0 .. v8}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->c:Lmiuix/appcompat/app/AlertDialog;
+
+    :goto_0
+    iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->c:Lmiuix/appcompat/app/AlertDialog;
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1}, Lmiuix/appcompat/app/AlertDialog;->setCanceledOnTouchOutside(Z)V
+
     return-void
 .end method
 
-.method public final updateLayout()V
-    .locals 4
+.method public final a()V
+    .locals 3
 
-    invoke-static {}, Ls0/b;->U()Z
+    const-string v0, "onPermissionResult result =true"
 
-    move-result v0
+    const-string v1, "WatermarkAdapter"
 
-    if-eqz v0, :cond_0
+    invoke-static {v1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, Lcom/android/camera/module/O;->k()Z
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x3
-
-    goto/16 :goto_0
-
-    :cond_0
-    invoke-static {}, Ls0/b;->N()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    invoke-static {}, Lcom/android/camera/module/O;->k()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    const/4 v0, 0x6
-
-    goto/16 :goto_0
-
-    :cond_1
-    invoke-static {}, Ls0/b;->P()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    invoke-static {}, Lcom/android/camera/module/O;->k()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    const/4 v0, 0x7
-
-    goto :goto_0
-
-    :cond_2
-    invoke-static {}, Ls0/b;->L()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    invoke-static {}, Lcom/android/camera/module/O;->k()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    const/16 v0, 0xa1
-
-    goto :goto_0
-
-    :cond_3
-    invoke-static {}, Ls0/b;->S()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_4
-
-    invoke-static {}, Lcom/android/camera/module/O;->k()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_4
-
-    const/4 v0, 0x5
-
-    goto :goto_0
-
-    :cond_4
-    invoke-static {}, Ls0/b;->Y()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_5
-
-    const/16 v0, 0xa3
-
-    goto :goto_0
-
-    :cond_5
-    invoke-static {}, Ls0/b;->b0()Z
-
-    move-result v0
+    move-result-object v0
 
     const/4 v1, 0x1
 
-    if-eqz v0, :cond_7
+    invoke-virtual {v0, v1}, Ls3/b;->f(Z)V
 
-    :cond_6
-    move v0, v1
+    invoke-static {v1}, Lcom/android/camera/data/data/s;->I0(Z)V
 
-    goto :goto_0
+    iget-object v0, p0, LU1/d;->c:LJ/m;
 
-    :cond_7
-    invoke-static {}, Ls0/b;->U()Z
+    iget-object v1, p0, LU1/d;->a:Ljava/lang/String;
 
-    move-result v0
+    iget-object v2, p0, LU1/d;->d:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
 
-    if-eqz v0, :cond_8
+    iget p0, p0, LU1/d;->b:I
 
-    const/4 v0, 0x2
-
-    goto :goto_0
-
-    :cond_8
-    invoke-static {}, Ls0/b;->N()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_9
-
-    const/4 v0, 0x4
-
-    goto :goto_0
-
-    :cond_9
-    invoke-static {}, Ls0/b;->P()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_a
-
-    const/16 v0, 0xa2
-
-    goto :goto_0
-
-    :cond_a
-    invoke-static {}, Ls0/b;->Z()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_b
-
-    const/16 v0, 0x8
-
-    goto :goto_0
-
-    :cond_b
-    invoke-static {}, Ls0/b;->L()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_6
-
-    const/16 v0, 0xa0
-
-    :goto_0
-    const-string v1, "getCurrentBottomTipsLayout layoutMode: "
-
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    const-string v3, "BottomTipsLayoutManager"
-
-    invoke-static {v3, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p0, p0, LU1/d;->a:Landroid/util/SparseArray;
-
-    new-instance v1, LU1/p;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {v1}, Ljava/util/Optional;->of(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object v1
-
-    invoke-virtual {p0, v0, v1}, Landroid/util/SparseArray;->get(ILjava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/util/Optional;
-
-    new-instance v0, LA/D;
-
-    const/16 v1, 0x1c
-
-    invoke-direct {v0, v1}, LA/D;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {v2, v1, p0, v0}, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->j(Ljava/lang/String;ILJ/m;)V
 
     return-void
 .end method

@@ -29,11 +29,11 @@
 
 
 # instance fields
-.field private final synthetic function:Lzf/l;
+.field private final synthetic function:LCf/l;
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;)V
+.method public constructor <init>(LCf/l;)V
     .locals 1
 
     const-string v0, "function"
@@ -42,7 +42,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->function:Lzf/l;
+    iput-object p1, p0, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->function:LCf/l;
 
     return-void
 .end method
@@ -62,35 +62,37 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->getFunctionDelegate()Lkf/a;
+    invoke-virtual {p0}, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->getFunctionDelegate()Lnf/a;
 
     move-result-object p0
 
     check-cast p1, Lkotlin/jvm/internal/h;
 
-    invoke-interface {p1}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lkf/a;
+    invoke-interface {p1}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lnf/a;
 
     move-result-object p1
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_0
     return v1
 .end method
 
-.method public final getFunctionDelegate()Lkf/a;
+.method public final getFunctionDelegate()Lnf/a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lkf/a<",
+            "Lnf/a<",
             "*>;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->function:Lzf/l;
+    iget-object p0, p0, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->function:LCf/l;
 
     return-object p0
 .end method
@@ -98,7 +100,7 @@
 .method public final hashCode()I
     .locals 0
 
-    invoke-virtual {p0}, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->getFunctionDelegate()Lkf/a;
+    invoke-virtual {p0}, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->getFunctionDelegate()Lnf/a;
 
     move-result-object p0
 
@@ -112,9 +114,9 @@
 .method public final synthetic onChanged(Ljava/lang/Object;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->function:Lzf/l;
+    iget-object p0, p0, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;->function:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

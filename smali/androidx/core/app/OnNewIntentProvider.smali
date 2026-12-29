@@ -14,7 +14,7 @@
         "Landroidx/core/util/Consumer;",
         "Landroid/content/Intent;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addOnNewIntentListener",
         "(Landroidx/core/util/Consumer;)V",
         "removeOnNewIntentListener",

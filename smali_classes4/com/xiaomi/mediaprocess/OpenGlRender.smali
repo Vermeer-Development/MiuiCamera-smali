@@ -48,7 +48,7 @@
 
     const-string v1, "OpenGlRender"
 
-    invoke-static {p0, v0, v1}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     invoke-static {p0}, Lcom/xiaomi/mediaprocess/OpenGlRender;->SetCurrentGLContextJni(I)V
 

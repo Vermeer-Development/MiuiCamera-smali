@@ -105,7 +105,9 @@
     if-nez p1, :cond_0
 
     .line 3
-    iget-object p1, p0, Landroidx/datastore/preferences/protobuf/Internal$MapAdapter$1;->val$unrecognizedValue:Landroidx/datastore/preferences/protobuf/Internal$EnumLite;
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/Internal$MapAdapter$1;->val$unrecognizedValue:Landroidx/datastore/preferences/protobuf/Internal$EnumLite;
+
+    return-object p0
 
     :cond_0
     return-object p1

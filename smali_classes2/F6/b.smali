@@ -1,126 +1,73 @@
-.class public abstract LF6/b;
-.super Ly6/a;
+.class public final LF6/b;
+.super LF6/a;
 .source "SourceFile"
 
 
-# instance fields
-.field public a:Lv6/c;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ly6/a;-><init>()V
-
-    const/4 v0, 0x0
-
-    .line 2
-    iput-object v0, p0, LF6/b;->a:Lv6/c;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lorg/xmlpull/v1/XmlPullParser;Lv6/c;)V
-    .locals 0
-
-    .line 3
-    invoke-direct {p0, p1}, Ly6/a;-><init>(Lorg/xmlpull/v1/XmlPullParser;)V
-
-    .line 4
-    iput-object p2, p0, LF6/b;->a:Lv6/c;
-
-    return-void
-.end method
-
-
 # virtual methods
-.method public final c()Lv6/c;
+.method public final i()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, LF6/b;->a:Lv6/c;
+    const-string p0, "sdcard/DCIM/Camera/evZeroMainImage%s.yuv"
 
     return-object p0
 .end method
 
-.method public final f(Lv6/c;)V
+.method public final j()Ljava/lang/String;
     .locals 0
 
-    iput-object p1, p0, LF6/b;->a:Lv6/c;
+    const-string p0, "DepthMainYuvData"
 
-    return-void
+    return-object p0
 .end method
 
-.method public final i(Lv6/d;Ljava/io/ByteArrayOutputStream;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final k()Ljava/lang/String;
+    .locals 0
 
-    iget-object v0, p0, LF6/b;->a:Lv6/c;
+    const-string p0, "mainyuv"
 
-    if-eqz v0, :cond_1
+    return-object p0
+.end method
 
-    invoke-interface {v0, p1, p2}, Lv6/c;->c(Lv6/d;Ljava/io/ByteArrayOutputStream;)Z
+.method public final toString()Ljava/lang/String;
+    .locals 3
 
-    move-result p2
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    if-eqz p2, :cond_0
+    const-string v1, "DepthMainYuvData{offset="
 
-    invoke-virtual {p0}, LF6/b;->j()Ljava/lang/String;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v1, p0, LF6/a;->a:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ", length="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LF6/a;->b:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ", width="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, LF6/a;->c:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", height="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget p0, p0, LF6/a;->d:I
+
+    const/16 v1, 0x7d
+
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    const-string v0, "do encodeBuffer "
-
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
-
-    move-result p1
-
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0}, LF6/b;->j()Ljava/lang/String;
-
-    move-result-object p0
-
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    const-string v0, "do encodeBuffer error"
-
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
-
-    move-result p1
-
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
-
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public abstract j()Ljava/lang/String;
+    return-object p0
 .end method

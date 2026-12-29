@@ -60,7 +60,7 @@
 
     if-ne p1, p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/16 p0, 0x66
@@ -71,13 +71,12 @@
 
     if-ge p1, p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 
@@ -565,7 +564,7 @@
     :goto_9
     if-eqz v4, :cond_11
 
-    invoke-static {v4, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {v4, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     throw v4
 

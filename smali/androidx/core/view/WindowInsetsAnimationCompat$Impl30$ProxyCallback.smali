@@ -214,7 +214,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Landroidx/core/view/t;->b(Ljava/lang/Object;)Landroid/view/WindowInsetsAnimation;
+    invoke-static {v1}, LDh/g;->b(Ljava/lang/Object;)Landroid/view/WindowInsetsAnimation;
 
     move-result-object v1
 
@@ -222,7 +222,7 @@
 
     move-result-object v2
 
-    invoke-static {v1}, LA/x0;->a(Landroid/view/WindowInsetsAnimation;)F
+    invoke-static {v1}, Landroidx/core/view/w;->a(Landroid/view/WindowInsetsAnimation;)F
 
     move-result v1
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopConfig;->me(IZZ)V
+    value = Lcom/android/camera/fragment/top/FragmentTopConfig;->qe(IZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -56,7 +56,7 @@
 
     if-nez p1, :cond_0
 
-    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopConfig;->re()V
+    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopConfig;->ve()V
 
     goto :goto_0
 
@@ -100,7 +100,7 @@
 
     if-nez p1, :cond_0
 
-    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopConfig;->re()V
+    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopConfig;->ve()V
 
     goto :goto_0
 

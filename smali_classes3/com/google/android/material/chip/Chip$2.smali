@@ -57,13 +57,12 @@
 
     invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->getOutline(Landroid/graphics/Outline;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
 
     invoke-virtual {p2, p0}, Landroid/graphics/Outline;->setAlpha(F)V
 
-    :goto_0
     return-void
 .end method

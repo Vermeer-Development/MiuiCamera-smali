@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<miuix.nestedheader.widget.NestedScrollingLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:apr="@id/live_work_space_list"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/live_workspace_empty_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/e1z" android:contentDescription="@string/fv3">
-        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vlog_pro_workspace_empty" android:importantForAccessibility="no" />
-        <TextView android:textSize="15.269989sp" android:textColor="@color/vp_workspace_empty_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/e25" android:text="@string/fv3" android:importantForAccessibility="no" />
-    </LinearLayout>
-    <miuix.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@id/live_work_space_list" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="fill_parent" />
-</miuix.nestedheader.widget.NestedScrollingLayout>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/live_share_item" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/live_share_icon" android:layout_width="@dimen/c4p" android:layout_height="@dimen/c4p" android:scaleType="centerCrop" />
+    <TextView android:textSize="@dimen/c4s" android:textColor="@color/c4s" android:gravity="center" android:id="@id/live_share_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c4r" android:singleLine="true" />
+</LinearLayout>

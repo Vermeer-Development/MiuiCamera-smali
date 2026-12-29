@@ -51,14 +51,13 @@
 
     iput p1, p0, Landroidx/core/app/JobIntentService$WorkEnqueuer;->mJobId:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Landroidx/core/app/JobIntentService$WorkEnqueuer;->mJobId:I
 
     if-ne v0, p1, :cond_1
 
-    :goto_0
     return-void
 
     :cond_1
@@ -68,7 +67,7 @@
 
     const-string v2, " is different than previous "
 
-    invoke-static {p1, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v1, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

@@ -60,7 +60,7 @@
     iget-boolean v0, p1, Lcom/xiaomi/mimoji/common/bean/MimojiBgItem;->c:Z
 
     .line 5
-    invoke-static {p2, v0}, Lr5/c;->o(Landroid/view/View;Z)V
+    invoke-static {p2, v0}, Lt5/c;->o(Landroid/view/View;Z)V
 
     .line 6
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiBgAdapterMM$BgViewViewHolder;->this$0:Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiBgAdapterMM;

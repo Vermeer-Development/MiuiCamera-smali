@@ -46,7 +46,7 @@
 
     iput v0, p0, Lcom/bumptech/glide/util/ContentLengthInputStream;->readSoFar:I
 
-    goto :goto_0
+    return p1
 
     :cond_0
     iget-wide v0, p0, Lcom/bumptech/glide/util/ContentLengthInputStream;->contentLength:J
@@ -63,7 +63,6 @@
 
     if-gtz v0, :cond_1
 
-    :goto_0
     return p1
 
     :cond_1
@@ -160,7 +159,7 @@
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
     move-exception v0
@@ -192,7 +191,6 @@
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 

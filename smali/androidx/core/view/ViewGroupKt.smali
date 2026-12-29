@@ -19,7 +19,7 @@
         "",
         "contains",
         "(Landroid/view/ViewGroup;Landroid/view/View;)Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "plusAssign",
         "(Landroid/view/ViewGroup;Landroid/view/View;)V",
         "minusAssign",
@@ -29,10 +29,10 @@
         "Lkotlin/Function1;",
         "action",
         "forEach",
-        "(Landroid/view/ViewGroup;Lzf/l;)V",
+        "(Landroid/view/ViewGroup;LCf/l;)V",
         "Lkotlin/Function2;",
         "forEachIndexed",
-        "(Landroid/view/ViewGroup;Lzf/p;)V",
+        "(Landroid/view/ViewGroup;LCf/p;)V",
         "",
         "iterator",
         "(Landroid/view/ViewGroup;)Ljava/util/Iterator;",
@@ -51,13 +51,13 @@
         "updateMarginsRelative",
         "getSize",
         "(Landroid/view/ViewGroup;)I",
-        "LFf/d;",
+        "LIf/d;",
         "getIndices",
-        "(Landroid/view/ViewGroup;)LFf/d;",
+        "(Landroid/view/ViewGroup;)LIf/d;",
         "indices",
-        "LPg/h;",
+        "LSg/h;",
         "getChildren",
-        "(Landroid/view/ViewGroup;)LPg/h;",
+        "(Landroid/view/ViewGroup;)LSg/h;",
         "children",
         "getDescendants",
         "descendants",
@@ -87,25 +87,24 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final forEach(Landroid/view/ViewGroup;Lzf/l;)V
+.method public static final forEach(Landroid/view/ViewGroup;LCf/l;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/ViewGroup;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -123,7 +122,7 @@
 
     move-result-object v2
 
-    invoke-interface {p1, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -133,18 +132,18 @@
     return-void
 .end method
 
-.method public static final forEachIndexed(Landroid/view/ViewGroup;Lzf/p;)V
+.method public static final forEachIndexed(Landroid/view/ViewGroup;LCf/p;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/ViewGroup;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Integer;",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -166,7 +165,7 @@
 
     move-result-object v3
 
-    invoke-interface {p1, v2, v3}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v3}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -194,7 +193,7 @@
 
     const-string v2, ", Size: "
 
-    invoke-static {p1, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v1, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -213,14 +212,14 @@
     throw v0
 .end method
 
-.method public static final getChildren(Landroid/view/ViewGroup;)LPg/h;
+.method public static final getChildren(Landroid/view/ViewGroup;)LSg/h;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/ViewGroup;",
             ")",
-            "LPg/h<",
+            "LSg/h<",
             "Landroid/view/View;",
             ">;"
         }
@@ -233,14 +232,14 @@
     return-object v0
 .end method
 
-.method public static final getDescendants(Landroid/view/ViewGroup;)LPg/h;
+.method public static final getDescendants(Landroid/view/ViewGroup;)LSg/h;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/ViewGroup;",
             ")",
-            "LPg/h<",
+            "LSg/h<",
             "Landroid/view/View;",
             ">;"
         }
@@ -253,7 +252,7 @@
     return-object v0
 .end method
 
-.method public static final getIndices(Landroid/view/ViewGroup;)LFf/d;
+.method public static final getIndices(Landroid/view/ViewGroup;)LIf/d;
     .locals 1
 
     const/4 v0, 0x0
@@ -262,7 +261,7 @@
 
     move-result p0
 
-    invoke-static {v0, p0}, LFf/e;->r(II)LFf/d;
+    invoke-static {v0, p0}, LIf/e;->I(II)LIf/d;
 
     move-result-object p0
 
@@ -290,12 +289,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -310,12 +308,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -41,13 +41,13 @@
 
     const/4 v2, 0x0
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_5
 
     invoke-virtual {p1}, Landroid/view/DragEvent;->getLocalState()Ljava/lang/Object;
 
     move-result-object v0
 
-    if-nez v0, :cond_4
+    if-nez v0, :cond_5
 
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->getOnReceiveContentMimeTypes(Landroid/view/View;)[Ljava/lang/String;
 
@@ -55,7 +55,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     invoke-static {p0}, Landroidx/appcompat/widget/AppCompatReceiveContentHelper;->tryGetActivity(Landroid/view/View;)Landroid/app/Activity;
@@ -89,26 +89,29 @@
 
     const/4 v3, 0x1
 
-    if-ne v1, v3, :cond_2
+    if-ne v1, v3, :cond_3
 
     instance-of p0, p0, Landroid/widget/TextView;
 
-    xor-int/2addr p0, v3
+    if-nez p0, :cond_2
 
-    return p0
+    return v3
 
     :cond_2
+    return v2
+
+    :cond_3
     invoke-virtual {p1}, Landroid/view/DragEvent;->getAction()I
 
     move-result v1
 
     const/4 v3, 0x3
 
-    if-ne v1, v3, :cond_4
+    if-ne v1, v3, :cond_5
 
     instance-of v1, p0, Landroid/widget/TextView;
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_4
 
     check-cast p0, Landroid/widget/TextView;
 
@@ -116,18 +119,17 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
-    :cond_3
+    :cond_4
     invoke-static {p1, p0, v0}, Landroidx/appcompat/widget/AppCompatReceiveContentHelper$OnDropApi24Impl;->onDropForView(Landroid/view/DragEvent;Landroid/view/View;Landroid/app/Activity;)Z
 
     move-result p0
 
-    :goto_0
     return p0
 
-    :cond_4
-    :goto_1
+    :cond_5
+    :goto_0
     return v2
 .end method
 

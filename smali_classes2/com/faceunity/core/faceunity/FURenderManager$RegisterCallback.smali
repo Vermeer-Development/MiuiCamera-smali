@@ -30,7 +30,7 @@
         "code",
         "",
         "msg",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRegister",
         "(ILjava/lang/String;)V",
         "Companion",

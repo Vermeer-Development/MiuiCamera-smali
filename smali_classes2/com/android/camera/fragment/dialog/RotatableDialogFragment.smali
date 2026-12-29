@@ -38,19 +38,7 @@
 
 
 # virtual methods
-.method public final J9(Landroidx/fragment/app/FragmentManager;)V
-    .locals 0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getTag()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p1, p0}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
-
-    return-void
-.end method
-
-.method public final X9(IIIII)V
+.method public final Ga(IIIII)V
     .locals 2
 
     new-instance v0, Landroid/os/Bundle;
@@ -78,6 +66,18 @@
     invoke-virtual {v0, p1, p5}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
+
+    return-void
+.end method
+
+.method public final V9(Landroidx/fragment/app/FragmentManager;)V
+    .locals 0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getTag()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p1, p0}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     return-void
 .end method
@@ -142,21 +142,21 @@
 
     move-result p1
 
-    new-instance v1, LX1/f;
+    new-instance v1, LZ1/g;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LX1/f;-><init>(Landroidx/fragment/app/Fragment;I)V
+    invoke-direct {v1, p0, v2}, LZ1/g;-><init>(Landroidx/fragment/app/Fragment;I)V
 
-    new-instance v2, Ljc/m;
+    new-instance v2, Llc/m;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    iput-object v1, v2, Ljc/m;->a:Landroid/content/DialogInterface$OnClickListener;
+    iput-object v1, v2, Llc/m;->a:Landroid/content/DialogInterface$OnClickListener;
 
     const/4 v1, 0x0
 
-    iput-object v1, v2, Ljc/m;->b:Ljc/o;
+    iput-object v1, v2, Llc/m;->b:Llc/o;
 
     const-string v1, "key_title_res"
 
@@ -223,7 +223,7 @@
 
     invoke-virtual {v6, v2}, Lmiuix/appcompat/app/AlertDialog$a;->y(Landroid/content/DialogInterface$OnCancelListener;)V
 
-    new-instance v0, LX1/h;
+    new-instance v0, LZ1/i;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -233,11 +233,11 @@
 
     move-result-object v0
 
-    invoke-virtual {v2, v0}, Ljc/m;->a(Lmiuix/appcompat/app/AlertDialog;)V
+    invoke-virtual {v2, v0}, Llc/m;->a(Lmiuix/appcompat/app/AlertDialog;)V
 
-    new-instance v1, LX1/g;
+    new-instance v1, LZ1/h;
 
-    invoke-direct {v1, p0, v0, p1}, LX1/g;-><init>(Lcom/android/camera/fragment/dialog/RotatableDialogFragment;Lmiuix/appcompat/app/AlertDialog;I)V
+    invoke-direct {v1, p0, v0, p1}, LZ1/h;-><init>(Lcom/android/camera/fragment/dialog/RotatableDialogFragment;Lmiuix/appcompat/app/AlertDialog;I)V
 
     invoke-virtual {v0, v1}, Landroid/app/Dialog;->setOnShowListener(Landroid/content/DialogInterface$OnShowListener;)V
 

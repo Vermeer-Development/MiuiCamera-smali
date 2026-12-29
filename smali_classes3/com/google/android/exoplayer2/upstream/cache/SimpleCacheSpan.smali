@@ -83,71 +83,60 @@
 
     if-nez v2, :cond_1
 
-    move-object v2, p0
-
     .line 4
     invoke-static {p0, v0}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;->upgradeFile(Ljava/io/File;Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;)Ljava/io/File;
 
-    move-result-object v1
+    move-result-object p0
 
-    if-nez v1, :cond_0
+    if-nez p0, :cond_0
 
     return-object v3
 
     .line 5
     :cond_0
-    invoke-virtual {v1}, Ljava/io/File;->getName()Ljava/lang/String;
-
-    move-result-object v2
-
-    move-object v12, v1
-
-    move-object v1, v2
-
-    goto :goto_0
-
-    :cond_1
-    move-object v2, p0
-
-    move-object v12, v2
-
-    .line 6
-    :goto_0
-    sget-object v2, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;->CACHE_FILE_PATTERN_V3:Ljava/util/regex/Pattern;
-
-    invoke-virtual {v2, v1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+    invoke-virtual {p0}, Ljava/io/File;->getName()Ljava/lang/String;
 
     move-result-object v1
 
+    :cond_1
+    move-object v12, p0
+
+    .line 6
+    sget-object p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;->CACHE_FILE_PATTERN_V3:Ljava/util/regex/Pattern;
+
+    invoke-virtual {p0, v1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object p0
+
     .line 7
-    invoke-virtual {v1}, Ljava/util/regex/Matcher;->matches()Z
+    invoke-virtual {p0}, Ljava/util/regex/Matcher;->matches()Z
 
-    move-result v2
+    move-result v1
 
-    if-nez v2, :cond_2
+    if-nez v1, :cond_2
 
     return-object v3
 
     :cond_2
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
     .line 8
-    invoke-virtual {v1, v2}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {p0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    check-cast v2, Ljava/lang/String;
+    check-cast v1, Ljava/lang/String;
 
-    invoke-static {v2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
-    move-result v2
+    move-result v1
 
     .line 9
-    invoke-virtual {v0, v2}, Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;->getKeyForId(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;->getKeyForId(I)Ljava/lang/String;
 
     move-result-object v5
 
@@ -156,90 +145,83 @@
     return-object v3
 
     :cond_3
-    const-wide/16 v6, -0x1
+    const-wide/16 v0, -0x1
 
-    cmp-long v0, p1, v6
+    cmp-long v0, p1, v0
 
     if-nez v0, :cond_4
 
     .line 10
     invoke-virtual {v12}, Ljava/io/File;->length()J
 
-    move-result-wide v6
-
-    move-wide v8, v6
-
-    goto :goto_1
+    move-result-wide p1
 
     :cond_4
     move-wide v8, p1
 
-    :goto_1
-    const-wide/16 v6, 0x0
+    const-wide/16 p1, 0x0
 
-    cmp-long v0, v8, v6
+    cmp-long p1, v8, p1
 
-    if-nez v0, :cond_5
+    if-nez p1, :cond_5
 
     return-object v3
 
     :cond_5
-    const/4 v0, 0x2
+    const/4 p1, 0x2
 
     .line 11
-    invoke-virtual {v1, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p1
 
-    check-cast v0, Ljava/lang/String;
+    check-cast p1, Ljava/lang/String;
 
-    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+    invoke-static {p1}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
     move-result-wide v6
 
-    const-wide v2, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide p1, -0x7fffffffffffffffL    # -4.9E-324
 
-    cmp-long v0, p3, v2
+    cmp-long p1, p3, p1
 
-    if-nez v0, :cond_6
+    if-nez p1, :cond_6
 
-    const/4 v0, 0x3
+    const/4 p1, 0x3
 
     .line 12
-    invoke-virtual {v1, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p0
 
-    check-cast v0, Ljava/lang/String;
+    check-cast p0, Ljava/lang/String;
 
-    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+    invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    move-result-wide v0
+    move-result-wide p0
 
-    move-wide v10, v0
+    move-wide v10, p0
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_6
     move-wide/from16 v10, p3
 
     .line 13
-    :goto_2
-    new-instance v0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
-
-    move-object v4, v0
+    :goto_0
+    new-instance v4, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
 
     invoke-direct/range {v4 .. v12}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;-><init>(Ljava/lang/String;JJJLjava/io/File;)V
 
-    return-object v0
+    return-object v4
 .end method
 
 .method public static createCacheEntry(Ljava/io/File;JLcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
@@ -264,15 +246,13 @@
 .end method
 
 .method public static createHole(Ljava/lang/String;JJ)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
-    .locals 10
+    .locals 9
 
-    new-instance v9, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
 
     const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
 
     const/4 v8, 0x0
-
-    move-object v0, v9
 
     move-object v1, p0
 
@@ -282,13 +262,13 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;-><init>(Ljava/lang/String;JJJLjava/io/File;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static createLookup(Ljava/lang/String;J)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
-    .locals 10
+    .locals 9
 
-    new-instance v9, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
 
     const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
 
@@ -296,15 +276,13 @@
 
     const-wide/16 v4, -0x1
 
-    move-object v0, v9
-
     move-object v1, p0
 
     move-wide v2, p1
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;-><init>(Ljava/lang/String;JJJLjava/io/File;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static getCacheFile(Ljava/io/File;IJJ)Ljava/io/File;
@@ -328,7 +306,7 @@
 
     const-string p1, ".v3.exo"
 
-    invoke-static {p4, p5, p1, v1}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p4, p5, p1, v1}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -485,7 +463,7 @@
 
     invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    new-instance v0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
+    new-instance v1, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->key:Ljava/lang/String;
 
@@ -493,13 +471,11 @@
 
     iget-wide v5, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheSpan;->length:J
 
-    move-object v1, v0
+    move-object v9, p1
 
     move-wide v7, p2
 
-    move-object v9, p1
-
     invoke-direct/range {v1 .. v9}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;-><init>(Ljava/lang/String;JJJLjava/io/File;)V
 
-    return-object v0
+    return-object v1
 .end method

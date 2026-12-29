@@ -91,6 +91,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -100,7 +101,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -112,13 +113,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -181,6 +178,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -190,7 +188,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -198,13 +196,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -265,6 +259,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -274,7 +269,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -286,13 +281,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -361,6 +352,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -370,7 +362,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -382,13 +374,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -449,6 +437,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -458,7 +447,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -470,13 +459,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -537,6 +522,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -546,7 +532,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -554,13 +540,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -621,6 +603,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -630,7 +613,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -642,13 +625,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -709,6 +688,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -718,7 +698,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -730,13 +710,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -780,7 +756,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -816,6 +792,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -832,13 +809,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -897,6 +870,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -906,7 +880,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -914,13 +888,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -979,6 +949,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -988,7 +959,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -996,13 +967,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1063,6 +1030,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1072,7 +1040,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1084,13 +1052,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1147,6 +1111,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1156,7 +1121,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1168,13 +1133,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-object p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1235,6 +1196,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1244,7 +1206,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1252,13 +1214,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1319,6 +1277,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1328,7 +1287,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1340,13 +1299,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1407,6 +1362,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1416,7 +1372,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1428,13 +1384,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1491,6 +1443,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1500,7 +1453,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1512,13 +1465,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-object p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1583,6 +1532,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1592,7 +1542,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1604,13 +1554,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1671,6 +1617,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1680,7 +1627,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1692,13 +1639,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1757,6 +1700,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1766,7 +1710,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1774,13 +1718,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1845,6 +1785,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1854,7 +1795,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1866,13 +1807,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1931,6 +1868,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1940,7 +1878,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -1948,13 +1886,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -1998,7 +1932,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -2034,6 +1968,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2050,13 +1985,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-object p0
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2100,7 +2031,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -2136,6 +2067,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2152,13 +2084,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2198,7 +2126,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -2234,6 +2162,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2250,13 +2179,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2317,6 +2242,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2326,7 +2252,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -2334,13 +2260,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2401,6 +2323,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2410,7 +2333,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -2422,13 +2345,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-object p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2489,6 +2408,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2498,7 +2418,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -2506,13 +2426,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2573,6 +2489,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2582,7 +2499,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -2594,13 +2511,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2663,6 +2576,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2672,7 +2586,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -2680,13 +2594,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2747,6 +2657,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2756,7 +2667,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -2764,13 +2675,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2814,7 +2721,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -2848,6 +2755,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2860,13 +2768,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2927,6 +2831,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2936,7 +2841,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -2948,13 +2853,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -2998,7 +2899,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -3034,6 +2935,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3050,13 +2952,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3065,7 +2963,7 @@
 .end method
 
 .method public startAdvertising(I[BII[B)V
-    .locals 8
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -3074,34 +2972,34 @@
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v0
+    move-result-object v1
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v1
+    move-result-object v2
 
     :try_start_0
-    const-string v2, "com.xiaomi.mi_connect_service.IMiConnect"
+    const-string v0, "com.xiaomi.mi_connect_service.IMiConnect"
 
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeByteArray([B)V
+    invoke-virtual {v1, p2}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeByteArray([B)V
+    invoke-virtual {v1, p5}, Landroid/os/Parcel;->writeByteArray([B)V
 
     iget-object p0, p0, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/4 v2, 0x2
+    const/4 v0, 0x2
 
     const/4 v3, 0x0
 
-    invoke-interface {p0, v2, v0, v1, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    invoke-interface {p0, v0, v1, v2, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     move-result p0
 
@@ -3115,49 +3013,48 @@
 
     invoke-static {}, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub;->getDefaultImpl()Lcom/xiaomi/mi_connect_service/IMiConnect;
 
-    move-result-object v2
+    move-result-object v3
 
-    move v3, p1
+    move v4, p1
 
-    move-object v4, p2
+    move-object v5, p2
 
-    move v5, p3
+    move v6, p3
 
-    move v6, p4
+    move v7, p4
 
-    move-object v7, p5
+    move-object v8, p5
 
-    invoke-interface/range {v2 .. v7}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startAdvertising(I[BII[B)V
+    invoke-interface/range {v3 .. v8}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startAdvertising(I[BII[B)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    :goto_0
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    goto :goto_0
+    move-object p0, v0
+
+    goto :goto_1
 
     :cond_0
     :try_start_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
+    invoke-virtual {v2}, Landroid/os/Parcel;->readException()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    goto :goto_0
+
+    :goto_1
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
     throw p0
 .end method
@@ -3215,6 +3112,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3224,7 +3122,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -3236,13 +3134,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-object p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3251,7 +3145,7 @@
 .end method
 
 .method public startDiscovery(I[BIII)V
-    .locals 8
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -3260,34 +3154,34 @@
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v0
+    move-result-object v1
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v1
+    move-result-object v2
 
     :try_start_0
-    const-string v2, "com.xiaomi.mi_connect_service.IMiConnect"
+    const-string v0, "com.xiaomi.mi_connect_service.IMiConnect"
 
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeByteArray([B)V
+    invoke-virtual {v1, p2}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p5}, Landroid/os/Parcel;->writeInt(I)V
 
     iget-object p0, p0, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/4 v2, 0x4
+    const/4 v0, 0x4
 
     const/4 v3, 0x0
 
-    invoke-interface {p0, v2, v0, v1, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    invoke-interface {p0, v0, v1, v2, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     move-result p0
 
@@ -3301,49 +3195,48 @@
 
     invoke-static {}, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub;->getDefaultImpl()Lcom/xiaomi/mi_connect_service/IMiConnect;
 
-    move-result-object v2
+    move-result-object v3
 
-    move v3, p1
+    move v4, p1
 
-    move-object v4, p2
+    move-object v5, p2
 
-    move v5, p3
+    move v6, p3
 
-    move v6, p4
+    move v7, p4
 
-    move v7, p5
+    move v8, p5
 
-    invoke-interface/range {v2 .. v7}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscovery(I[BIII)V
+    invoke-interface/range {v3 .. v8}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscovery(I[BIII)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    :goto_0
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    goto :goto_0
+    move-object p0, v0
+
+    goto :goto_1
 
     :cond_0
     :try_start_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
+    invoke-virtual {v2}, Landroid/os/Parcel;->readException()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    goto :goto_0
+
+    :goto_1
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
     throw p0
 .end method
@@ -3401,6 +3294,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3410,7 +3304,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -3422,13 +3316,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3437,7 +3327,7 @@
 .end method
 
 .method public startDiscoveryV2(I[BIII[I)V
-    .locals 9
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -3446,36 +3336,38 @@
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v0
+    move-result-object v1
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v1
+    move-result-object v2
 
     :try_start_0
-    const-string v2, "com.xiaomi.mi_connect_service.IMiConnect"
+    const-string v0, "com.xiaomi.mi_connect_service.IMiConnect"
 
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeByteArray([B)V
+    invoke-virtual {v1, p2}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p6}, Landroid/os/Parcel;->writeIntArray([I)V
+    move-object/from16 v9, p6
+
+    invoke-virtual {v1, v9}, Landroid/os/Parcel;->writeIntArray([I)V
 
     iget-object p0, p0, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/16 v2, 0x1f
+    const/16 v0, 0x1f
 
     const/4 v3, 0x0
 
-    invoke-interface {p0, v2, v0, v1, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    invoke-interface {p0, v0, v1, v2, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     move-result p0
 
@@ -3489,57 +3381,54 @@
 
     invoke-static {}, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub;->getDefaultImpl()Lcom/xiaomi/mi_connect_service/IMiConnect;
 
-    move-result-object v2
+    move-result-object v3
 
-    move v3, p1
+    move v4, p1
 
-    move-object v4, p2
+    move-object v5, p2
 
-    move v5, p3
+    move v6, p3
 
-    move v6, p4
+    move v7, p4
 
-    move v7, p5
+    move v8, p5
 
-    move-object v8, p6
-
-    invoke-interface/range {v2 .. v8}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscoveryV2(I[BIII[I)V
+    invoke-interface/range {v3 .. v9}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscoveryV2(I[BIII[I)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    :goto_0
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    goto :goto_0
+    move-object p0, v0
+
+    goto :goto_1
 
     :cond_0
     :try_start_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
+    invoke-virtual {v2}, Landroid/os/Parcel;->readException()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    goto :goto_0
+
+    :goto_1
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
     throw p0
 .end method
 
 .method public startSap(Ljava/lang/String;Ljava/lang/String;IZLcom/xiaomi/mi_connect_service/IApStateCallback;)J
-    .locals 8
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -3548,26 +3437,26 @@
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v0
+    move-result-object v1
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v1
+    move-result-object v2
 
     :try_start_0
-    const-string v2, "com.xiaomi.mi_connect_service.IMiConnect"
+    const-string v0, "com.xiaomi.mi_connect_service.IMiConnect"
 
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {v1, p1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {v1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p4}, Landroid/os/Parcel;->writeInt(I)V
 
     if-eqz p5, :cond_0
 
@@ -3578,21 +3467,23 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    goto :goto_1
+    move-object p0, v0
+
+    goto :goto_2
 
     :cond_0
     const/4 v3, 0x0
 
     :goto_0
-    invoke-virtual {v0, v3}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+    invoke-virtual {v1, v3}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
 
     iget-object p0, p0, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/16 v3, 0x25
 
-    invoke-interface {p0, v3, v0, v1, v2}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    invoke-interface {p0, v3, v1, v2, v0}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     move-result p0
 
@@ -3606,50 +3497,47 @@
 
     invoke-static {}, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub;->getDefaultImpl()Lcom/xiaomi/mi_connect_service/IMiConnect;
 
-    move-result-object v2
+    move-result-object v3
 
-    move-object v3, p1
+    move-object v4, p1
 
-    move-object v4, p2
+    move-object v5, p2
 
-    move v5, p3
+    move v6, p3
 
-    move v6, p4
+    move v7, p4
 
-    move-object v7, p5
+    move-object v8, p5
 
-    invoke-interface/range {v2 .. v7}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startSap(Ljava/lang/String;Ljava/lang/String;IZLcom/xiaomi/mi_connect_service/IApStateCallback;)J
+    invoke-interface/range {v3 .. v8}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startSap(Ljava/lang/String;Ljava/lang/String;IZLcom/xiaomi/mi_connect_service/IApStateCallback;)J
 
     move-result-wide p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    :goto_1
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     return-wide p0
 
     :cond_1
     :try_start_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
+    invoke-virtual {v2}, Landroid/os/Parcel;->readException()V
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->readLong()J
+    invoke-virtual {v2}, Landroid/os/Parcel;->readLong()J
 
     move-result-wide p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    goto :goto_1
+
+    :goto_2
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-wide p0
-
-    :goto_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
     throw p0
 .end method
@@ -3688,7 +3576,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -3726,6 +3614,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3742,13 +3631,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3805,6 +3690,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3814,7 +3700,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -3822,13 +3708,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3889,6 +3771,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3898,7 +3781,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -3910,13 +3793,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3973,6 +3852,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -3982,7 +3862,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -3990,13 +3870,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4057,6 +3933,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4066,7 +3943,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -4078,13 +3955,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4141,6 +4014,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4150,7 +4024,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -4158,13 +4032,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4210,7 +4080,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     const/4 v2, 0x0
@@ -4246,6 +4116,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4262,13 +4133,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_1
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_1
+    :goto_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4327,6 +4194,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4336,7 +4204,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -4344,13 +4212,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4409,6 +4273,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4418,7 +4283,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -4430,13 +4295,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4495,6 +4356,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4504,7 +4366,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -4516,13 +4378,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4531,7 +4389,7 @@
 .end method
 
 .method public updateCommConfig(III[BI)I
-    .locals 8
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -4540,34 +4398,34 @@
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v0
+    move-result-object v1
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    move-result-object v1
+    move-result-object v2
 
     :try_start_0
-    const-string v2, "com.xiaomi.mi_connect_service.IMiConnect"
+    const-string v0, "com.xiaomi.mi_connect_service.IMiConnect"
 
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeByteArray([B)V
+    invoke-virtual {v1, p4}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p5}, Landroid/os/Parcel;->writeInt(I)V
 
     iget-object p0, p0, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/16 v2, 0x2d
+    const/16 v0, 0x2d
 
     const/4 v3, 0x0
 
-    invoke-interface {p0, v2, v0, v1, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    invoke-interface {p0, v0, v1, v2, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     move-result p0
 
@@ -4581,55 +4439,54 @@
 
     invoke-static {}, Lcom/xiaomi/mi_connect_service/IMiConnect$Stub;->getDefaultImpl()Lcom/xiaomi/mi_connect_service/IMiConnect;
 
-    move-result-object v2
+    move-result-object v3
 
-    move v3, p1
+    move v4, p1
 
-    move v4, p2
+    move v5, p2
 
-    move v5, p3
+    move v6, p3
 
-    move-object v6, p4
+    move-object v7, p4
 
-    move v7, p5
+    move v8, p5
 
-    invoke-interface/range {v2 .. v7}, Lcom/xiaomi/mi_connect_service/IMiConnect;->updateCommConfig(III[BI)I
+    invoke-interface/range {v3 .. v8}, Lcom/xiaomi/mi_connect_service/IMiConnect;->updateCommConfig(III[BI)I
 
     move-result p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    :goto_0
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     return p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    goto :goto_0
+    move-object p0, v0
+
+    goto :goto_1
 
     :cond_0
     :try_start_1
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
+    invoke-virtual {v2}, Landroid/os/Parcel;->readException()V
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
+    invoke-virtual {v2}, Landroid/os/Parcel;->readInt()I
 
     move-result p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    goto :goto_0
+
+    :goto_1
+    invoke-virtual {v2}, Landroid/os/Parcel;->recycle()V
+
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return p0
-
-    :goto_0
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
     throw p0
 .end method
@@ -4687,6 +4544,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -4696,7 +4554,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -4704,13 +4562,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V

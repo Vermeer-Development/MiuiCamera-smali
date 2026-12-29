@@ -1,99 +1,133 @@
-.class public final synthetic Lcom/android/camera/features/mode/pro/rec/b;
-.super Ljava/lang/Object;
+.class public final Lcom/android/camera/features/mode/pro/rec/b;
+.super Le1/a;
 .source "SourceFile"
-
-# interfaces
-.implements Lcom/android/camera/module/VideoBase$e;
-.implements Lcom/google/android/exoplayer2/util/ListenerSet$Event;
-.implements Lio/reactivex/CompletableOnSubscribe;
-.implements Lcom/xiaomi/continuity/netbus/d$d;
-
-
-# instance fields
-.field public final synthetic a:Ljava/lang/Object;
-
-.field public final synthetic b:Ljava/lang/Object;
-
-
-# direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
-
-    iput-object p1, p0, Lcom/android/camera/features/mode/pro/rec/b;->a:Ljava/lang/Object;
-
-    iput-object p2, p0, Lcom/android/camera/features/mode/pro/rec/b;->b:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public a(Ljava/util/List;)V
+.method public final D(Lu3/k;)Z
+    .locals 0
+
+    const/16 p0, 0xb4
+
+    invoke-static {p0}, Lcom/android/camera/data/data/k;->B(I)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final a(Le1/o;)I
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/pro/rec/b;->a:Ljava/lang/Object;
+    invoke-static {}, Lcom/android/camera/data/data/z;->A()Z
 
-    check-cast v0, Lcom/android/camera/features/mode/pro/rec/ProRecModule;
+    move-result v0
 
-    iget-object p0, p0, Lcom/android/camera/features/mode/pro/rec/b;->b:Ljava/lang/Object;
+    if-eqz v0, :cond_0
 
-    check-cast p0, Lcom/android/camera/module/VideoBase$e;
+    const p0, 0x8032
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->ek(Lcom/android/camera/features/mode/pro/rec/ProRecModule;Lcom/android/camera/module/VideoBase$e;Ljava/util/List;)V
+    return p0
+
+    :cond_0
+    check-cast p1, Le1/p;
+
+    invoke-virtual {p0, p1}, Le1/a;->A(Le1/p;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final e(Lu3/k;)V
+    .locals 0
+
+    invoke-super {p0, p1}, Le1/a;->e(Lu3/k;)V
+
+    invoke-static {p1}, Le1/d;->u(Lu3/k;)V
+
+    invoke-virtual {p0, p1}, Le1/a;->H(Lu3/k;)V
+
+    invoke-virtual {p0, p1}, Le1/a;->E(Lu3/k;)V
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/pro/rec/b;->n(Lu3/k;)V
+
+    invoke-virtual {p0, p1}, Le1/a;->F(Lu3/k;)V
+
+    invoke-virtual {p0, p1}, Le1/a;->N(Lu3/k;)V
 
     return-void
 .end method
 
-.method public d(Ljava/lang/Exception;)V
+.method public final getModuleId()I
+    .locals 0
+
+    const/16 p0, 0xb4
+
+    return p0
+.end method
+
+.method public final m()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "ProRecModuleDevice"
+
+    return-object p0
+.end method
+
+.method public final n(Lu3/k;)V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/pro/rec/b;->b:Ljava/lang/Object;
+    invoke-interface {p1}, Lu3/k;->getCapabilities()Lb6/c;
 
-    check-cast v0, Lyc/c;
+    move-result-object p0
 
-    iget-object p0, p0, Lcom/android/camera/features/mode/pro/rec/b;->a:Ljava/lang/Object;
+    if-eqz p0, :cond_0
 
-    check-cast p0, Lcom/xiaomi/continuity/netbus/NetBusManager;
+    sget-object v0, Lp6/h;->L2:Lp6/K;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lp6/K;->b()Ljava/lang/String;
 
-    invoke-static {p1, v0}, Lcom/xiaomi/continuity/netbus/NetBusManager;->b(Ljava/lang/Exception;Lyc/c;)V
+    move-result-object v0
 
+    invoke-virtual {p0, v0}, Lb6/c;->B0(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p1}, Lu3/k;->getCapabilities()Lb6/c;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lb6/d;->s(Lb6/c;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    invoke-interface {p1}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lb6/F;->b:Lb6/Z0;
+
+    sget-object p1, Lp6/j;->f:Lp6/K;
+
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {p0, p1, v0}, Lb6/Z0;->a(Lp6/K;Ljava/lang/Object;)V
+
+    :cond_0
     return-void
 .end method
 
-.method public invoke(Ljava/lang/Object;)V
-    .locals 1
+.method public final r(Lu3/k;)V
+    .locals 0
 
-    check-cast p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
+    invoke-super {p0, p1}, Le1/a;->r(Lu3/k;)V
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/pro/rec/b;->a:Ljava/lang/Object;
-
-    check-cast v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
-
-    iget-object p0, p0, Lcom/android/camera/features/mode/pro/rec/b;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/exoplayer2/PlaybackParameters;
-
-    invoke-static {v0, p0, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->Z(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/PlaybackParameters;Lcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
-
-    return-void
-.end method
-
-.method public subscribe(Lio/reactivex/CompletableEmitter;)V
-    .locals 1
-
-    iget-object v0, p0, Lcom/android/camera/features/mode/pro/rec/b;->a:Ljava/lang/Object;
-
-    check-cast v0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
-
-    iget-object p0, p0, Lcom/android/camera/features/mode/pro/rec/b;->b:Ljava/lang/Object;
-
-    check-cast p0, Ljava/lang/String;
-
-    invoke-static {v0, p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->ej(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Ljava/lang/String;Lio/reactivex/CompletableEmitter;)V
+    invoke-virtual {p0, p1}, Le1/a;->M(Lu3/k;)V
 
     return-void
 .end method

@@ -207,12 +207,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -383,7 +382,7 @@
 
     invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v3, v5, v4}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v3, v5, v4}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     goto/16 :goto_0
 
@@ -402,12 +401,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_3
+    return p0
 
     :cond_4
     const/4 p0, 0x0
 
-    :goto_3
     return p0
 .end method
 

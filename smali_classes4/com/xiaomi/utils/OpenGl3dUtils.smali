@@ -11,9 +11,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 3
 
-    sget v0, LP0/d;->w:I
+    sget v0, LR0/d;->w:I
 
     invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
@@ -33,11 +33,19 @@
 
     sget-object v1, Ljava/io/File;->separator:Ljava/lang/String;
 
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     const-string v2, "filter_resource"
 
-    const-string v3, "filter_table/"
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v0, v1, v2, v1, v3}, LJ/b;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "filter_table/"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -89,11 +97,11 @@
 
     move-result-object v0
 
-    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/filter/a;
+    new-instance v2, LG9/b;
 
-    const/4 v3, 0x1
+    const/4 v3, 0x2
 
-    invoke-direct {v2, p1, v3}, Lcom/android/camera2/compat/theme/custom/mm/filter/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p1, v3}, LG9/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v2}, Ljava/util/stream/Stream;->allMatch(Ljava/util/function/Predicate;)Z
 
@@ -103,7 +111,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0, v2}, LUe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p0, v2}, LWe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p0
 
@@ -134,7 +142,7 @@
 
     move-result-object p2
 
-    invoke-static {p2}, LUe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p2}, LWe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
@@ -152,20 +160,20 @@
 
     move-result-object p2
 
-    invoke-static {p2}, LUe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p2}, LWe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
     if-nez p2, :cond_4
 
-    invoke-static {p0, v2}, LUe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p0, v2}, LWe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
     goto :goto_0
 
     :cond_1
-    sget p2, LUe/i;->a:I
+    sget p2, LWe/i;->a:I
 
     const/4 v0, 0x1
 
@@ -203,7 +211,7 @@
 
     move-result-object p2
 
-    invoke-static {p2}, LUe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p2}, LWe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
@@ -234,7 +242,7 @@
 
     if-ne p2, v0, :cond_3
 
-    invoke-static {p0, v2}, LUe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p0, v2}, LWe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
@@ -253,14 +261,14 @@
 
     if-eqz p3, :cond_5
 
-    invoke-static {p1}, LUe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p1}, LWe/g;->a(Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
     goto :goto_1
 
     :cond_5
-    invoke-static {p0, p1}, LUe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p0, p1}, LWe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
@@ -268,9 +276,11 @@
     :goto_1
     if-nez p2, :cond_7
 
-    invoke-static {p0, v2}, LUe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {p0, v2}, LWe/g;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
 
-    move-result-object p2
+    move-result-object p0
+
+    return-object p0
 
     :cond_7
     return-object p2
@@ -353,23 +363,26 @@
 
     const/16 p1, 0x40
 
-    goto :goto_0
+    :goto_0
+    move v5, p1
+
+    goto :goto_1
 
     :cond_0
     const/16 p1, 0x10
 
-    :goto_0
+    goto :goto_0
+
+    :goto_1
     const/4 v3, 0x1
 
     const v4, 0x8058
 
     const v2, 0x806f
 
-    move v5, p1
+    move v6, v5
 
-    move v6, p1
-
-    move v7, p1
+    move v7, v5
 
     invoke-static/range {v2 .. v7}, Landroid/opengl/GLES30;->glTexStorage3D(IIIIII)V
 
@@ -377,9 +390,9 @@
 
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
 
-    move-result p2
+    move-result p1
 
-    invoke-static {p0, p1, p2}, Lcom/xiaomi/utils/OpenGl3dUtils;->putPngToTexture3D(Landroid/graphics/Bitmap;II)V
+    invoke-static {p0, v5, p1}, Lcom/xiaomi/utils/OpenGl3dUtils;->putPngToTexture3D(Landroid/graphics/Bitmap;II)V
 
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->recycle()V
 

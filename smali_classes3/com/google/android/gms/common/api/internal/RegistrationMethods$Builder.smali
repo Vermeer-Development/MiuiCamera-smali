@@ -97,7 +97,7 @@
 
 # virtual methods
 .method public build()Lcom/google/android/gms/common/api/internal/RegistrationMethods;
-    .locals 9
+    .locals 8
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
@@ -177,7 +177,7 @@
 
     new-instance v1, Lcom/google/android/gms/common/api/internal/RegistrationMethods;
 
-    new-instance v8, Lcom/google/android/gms/common/api/internal/zack;
+    new-instance v2, Lcom/google/android/gms/common/api/internal/zack;
 
     iget-object v4, p0, Lcom/google/android/gms/common/api/internal/RegistrationMethods$Builder;->zad:Lcom/google/android/gms/common/api/internal/ListenerHolder;
 
@@ -187,21 +187,19 @@
 
     iget v7, p0, Lcom/google/android/gms/common/api/internal/RegistrationMethods$Builder;->zag:I
 
-    move-object v2, v8
-
     move-object v3, p0
 
     invoke-direct/range {v2 .. v7}, Lcom/google/android/gms/common/api/internal/zack;-><init>(Lcom/google/android/gms/common/api/internal/RegistrationMethods$Builder;Lcom/google/android/gms/common/api/internal/ListenerHolder;[Lcom/google/android/gms/common/Feature;ZI)V
 
-    new-instance v2, Lcom/google/android/gms/common/api/internal/zacl;
+    new-instance p0, Lcom/google/android/gms/common/api/internal/zacl;
 
-    invoke-direct {v2, p0, v0}, Lcom/google/android/gms/common/api/internal/zacl;-><init>(Lcom/google/android/gms/common/api/internal/RegistrationMethods$Builder;Lcom/google/android/gms/common/api/internal/ListenerHolder$ListenerKey;)V
+    invoke-direct {p0, v3, v0}, Lcom/google/android/gms/common/api/internal/zacl;-><init>(Lcom/google/android/gms/common/api/internal/RegistrationMethods$Builder;Lcom/google/android/gms/common/api/internal/ListenerHolder$ListenerKey;)V
 
-    iget-object p0, p0, Lcom/google/android/gms/common/api/internal/RegistrationMethods$Builder;->zac:Ljava/lang/Runnable;
+    iget-object v0, v3, Lcom/google/android/gms/common/api/internal/RegistrationMethods$Builder;->zac:Ljava/lang/Runnable;
 
-    const/4 v0, 0x0
+    const/4 v3, 0x0
 
-    invoke-direct {v1, v8, v2, p0, v0}, Lcom/google/android/gms/common/api/internal/RegistrationMethods;-><init>(Lcom/google/android/gms/common/api/internal/RegisterListenerMethod;Lcom/google/android/gms/common/api/internal/UnregisterListenerMethod;Ljava/lang/Runnable;Lcom/google/android/gms/common/api/internal/zacn;)V
+    invoke-direct {v1, v2, p0, v0, v3}, Lcom/google/android/gms/common/api/internal/RegistrationMethods;-><init>(Lcom/google/android/gms/common/api/internal/RegisterListenerMethod;Lcom/google/android/gms/common/api/internal/UnregisterListenerMethod;Ljava/lang/Runnable;Lcom/google/android/gms/common/api/internal/zacn;)V
 
     return-object v1
 .end method

@@ -66,12 +66,11 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -246,15 +245,14 @@
 
     if-eqz p1, :cond_2
 
-    goto :goto_1
+    return-wide v0
 
     :cond_2
     iget p0, p0, Lcom/google/android/exoplayer2/upstream/DataSchemeDataSource;->bytesRemaining:I
 
-    int-to-long v0, p0
+    int-to-long p0, p0
 
-    :goto_1
-    return-wide v0
+    return-wide p0
 
     :cond_3
     iput-object v4, p0, Lcom/google/android/exoplayer2/upstream/DataSchemeDataSource;->data:[B

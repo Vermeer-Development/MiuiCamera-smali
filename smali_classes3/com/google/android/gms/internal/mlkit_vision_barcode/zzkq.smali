@@ -28,7 +28,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LA/Q;->n(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LAc/d0;->l(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

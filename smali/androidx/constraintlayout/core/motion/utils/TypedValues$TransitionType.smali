@@ -66,7 +66,7 @@
 
     const-string/jumbo v2, "to"
 
-    const-string v3, "pathMotionArc"
+    const-string/jumbo v3, "pathMotionArc"
 
     const-string v4, "autoTransition"
 
@@ -118,7 +118,7 @@
     goto :goto_1
 
     :sswitch_1
-    const-string v1, "pathMotionArc"
+    const-string/jumbo v1, "pathMotionArc"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -271,6 +271,8 @@
     const/16 p0, 0x2c3
 
     return p0
+
+    nop
 
     :sswitch_data_0
     .sparse-switch

@@ -86,7 +86,7 @@
 
     if-ge p2, p0, :cond_3
 
-    move v2, v1
+    return v1
 
     :cond_3
     return v2
@@ -156,7 +156,7 @@
 
     if-gt p0, p1, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -174,7 +174,7 @@
 
     if-gt p0, p1, :cond_4
 
-    move v1, v2
+    return v2
 
     :cond_4
     return v1
@@ -647,7 +647,7 @@
 
     if-ge p2, p0, :cond_4
 
-    move v1, v2
+    return v2
 
     :cond_4
     return v1
@@ -701,7 +701,7 @@
 
     if-ge p0, p1, :cond_1
 
-    move v1, v2
+    return v2
 
     :cond_1
     return v1
@@ -733,7 +733,7 @@
 
     if-ge p0, p1, :cond_5
 
-    move v1, v2
+    return v2
 
     :cond_5
     return v1
@@ -756,7 +756,7 @@
 
     if-le p0, p1, :cond_8
 
-    move v1, v2
+    return v2
 
     :cond_8
     return v1
@@ -779,7 +779,7 @@
 
     if-le p0, p1, :cond_b
 
-    move v1, v2
+    return v2
 
     :cond_b
     return v1
@@ -822,7 +822,7 @@
 
     if-gt p0, p1, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -843,7 +843,7 @@
 
     if-gt p0, p1, :cond_3
 
-    move v1, v2
+    return v2
 
     :cond_3
     return v1
@@ -855,7 +855,7 @@
 
     if-lt p0, p1, :cond_5
 
-    move v1, v2
+    return v2
 
     :cond_5
     return v1
@@ -867,7 +867,7 @@
 
     if-lt p0, p1, :cond_7
 
-    move v1, v2
+    return v2
 
     :cond_7
     return v1

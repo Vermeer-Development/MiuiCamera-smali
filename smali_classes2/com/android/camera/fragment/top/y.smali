@@ -9,24 +9,24 @@
 # instance fields
 .field public final synthetic a:Lcom/android/camera/fragment/top/FragmentTopMenu;
 
-.field public final synthetic b:Landroid/widget/FrameLayout$LayoutParams;
+.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field public final synthetic c:I
+.field public final synthetic c:Ljava/util/concurrent/atomic/AtomicBoolean;
 
 .field public final synthetic d:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/widget/FrameLayout$LayoutParams;II)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicBoolean;I)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/android/camera/fragment/top/y;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
 
-    iput-object p2, p0, Lcom/android/camera/fragment/top/y;->b:Landroid/widget/FrameLayout$LayoutParams;
+    iput-object p2, p0, Lcom/android/camera/fragment/top/y;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    iput p3, p0, Lcom/android/camera/fragment/top/y;->c:I
+    iput-object p3, p0, Lcom/android/camera/fragment/top/y;->c:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     iput p4, p0, Lcom/android/camera/fragment/top/y;->d:I
 
@@ -38,15 +38,15 @@
 .method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/y;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/y;->c:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/y;->b:Landroid/widget/FrameLayout$LayoutParams;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/y;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    iget v2, p0, Lcom/android/camera/fragment/top/y;->c:I
+    iget-object v2, p0, Lcom/android/camera/fragment/top/y;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
 
     iget p0, p0, Lcom/android/camera/fragment/top/y;->d:I
 
-    invoke-static {v0, v1, v2, p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wc(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/widget/FrameLayout$LayoutParams;IILandroid/animation/ValueAnimator;)V
+    invoke-static {v2, v1, v0, p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->se(Lcom/android/camera/fragment/top/FragmentTopMenu;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicBoolean;ILandroid/animation/ValueAnimator;)V
 
     return-void
 .end method

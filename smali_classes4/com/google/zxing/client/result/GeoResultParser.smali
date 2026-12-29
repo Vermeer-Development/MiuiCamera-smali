@@ -157,13 +157,11 @@
 
     .line 10
     :goto_0
-    new-instance p0, Lcom/google/zxing/client/result/GeoParsedResult;
-
-    move-object v1, p0
+    new-instance v1, Lcom/google/zxing/client/result/GeoParsedResult;
 
     invoke-direct/range {v1 .. v8}, Lcom/google/zxing/client/result/GeoParsedResult;-><init>(DDDLjava/lang/String;)V
 
-    return-object p0
+    return-object v1
 
     :catch_0
     :cond_5

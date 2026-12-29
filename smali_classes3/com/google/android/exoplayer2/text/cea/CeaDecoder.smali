@@ -362,21 +362,21 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/google/android/exoplayer2/text/SubtitleOutputBuffer;
+    move-object v3, v1
+
+    check-cast v3, Lcom/google/android/exoplayer2/text/SubtitleOutputBuffer;
 
     .line 14
     iget-wide v4, v0, Lcom/google/android/exoplayer2/decoder/DecoderInputBuffer;->timeUs:J
 
     const-wide v7, 0x7fffffffffffffffL
 
-    move-object v3, v1
-
     invoke-virtual/range {v3 .. v8}, Lcom/google/android/exoplayer2/text/SubtitleOutputBuffer;->setContent(JLcom/google/android/exoplayer2/text/Subtitle;J)V
 
     .line 15
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/text/cea/CeaDecoder;->releaseInputBuffer(Lcom/google/android/exoplayer2/text/cea/CeaDecoder$CeaInputBuffer;)V
 
-    return-object v1
+    return-object v3
 
     .line 16
     :cond_2

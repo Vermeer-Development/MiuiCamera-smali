@@ -346,7 +346,7 @@
 
     move-object/from16 v1, p1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
     move-result v2
 
@@ -354,7 +354,7 @@
 
     if-eq v2, v3, :cond_0
 
-    return-void
+    goto/16 :goto_8
 
     :cond_0
     iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/ts/TsExtractor$PmtReader;->this$0:Lcom/google/android/exoplayer2/extractor/ts/TsExtractor;
@@ -433,7 +433,7 @@
     check-cast v2, Lcom/google/android/exoplayer2/util/TimestampAdjuster;
 
     :goto_1
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
     move-result v6
 
@@ -441,12 +441,12 @@
 
     if-nez v6, :cond_3
 
-    return-void
+    goto/16 :goto_8
 
     :cond_3
     invoke-virtual {v1, v5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
     move-result v6
 
@@ -569,7 +569,7 @@
 
     invoke-virtual {v8}, Landroid/util/SparseIntArray;->clear()V
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
     move-result v8
 
@@ -845,7 +845,7 @@
 
     invoke-static {v0, v5}, Lcom/google/android/exoplayer2/extractor/ts/TsExtractor;->access$1002(Lcom/google/android/exoplayer2/extractor/ts/TsExtractor;Z)Z
 
-    goto :goto_8
+    return-void
 
     :cond_10
     const/4 v2, 0x0

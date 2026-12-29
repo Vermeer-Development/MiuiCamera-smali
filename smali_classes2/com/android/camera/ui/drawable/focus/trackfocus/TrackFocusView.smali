@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public a:Ld5/m;
+.field public a:Lf5/i;
 
 .field public b:Z
 
@@ -16,11 +16,11 @@
 
 .field public d:Landroid/animation/ValueAnimator;
 
-.field public final e:Lj5/a;
+.field public final e:Ll5/a;
 
-.field public final f:Lj5/b;
+.field public final f:Ll5/b;
 
-.field public g:Ld5/a;
+.field public g:Lf5/a;
 
 .field public final h:Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$a;
     .annotation build Landroid/annotation/SuppressLint;
@@ -61,15 +61,15 @@
 
     iput-object p2, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->h:Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$a;
 
-    new-instance p2, Lj5/a;
+    new-instance p2, Ll5/a;
 
-    invoke-direct {p2, p1}, Li5/h;-><init>(Landroid/content/Context;)V
+    invoke-direct {p2, p1}, Lk5/f;-><init>(Landroid/content/Context;)V
 
-    iget-object v0, p2, Li5/h;->b:Li5/w;
+    iget-object v0, p2, Lk5/f;->b:Lk5/r;
 
     const v1, 0x3faa3d71    # 1.33f
 
-    invoke-static {v1}, Ls0/e;->b(F)I
+    invoke-static {v1}, Lu0/d;->b(F)I
 
     move-result v1
 
@@ -81,25 +81,25 @@
 
     const/16 v4, 0xff
 
-    invoke-virtual {v0, v2, v3, v4, v1}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v2, v3, v4, v1}, Lj5/c;->l(FIIF)V
 
-    iget-object v0, p2, Li5/h;->b:Li5/w;
+    iget-object v0, p2, Lk5/f;->b:Lk5/r;
 
-    invoke-virtual {v0, v4}, Lh5/c;->e(I)V
+    invoke-virtual {v0, v4}, Lj5/c;->e(I)V
 
-    invoke-virtual {v0, v4}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v4}, Lj5/c;->i(I)V
 
-    iget-object v0, p2, Li5/h;->b:Li5/w;
+    iget-object v0, p2, Lk5/f;->b:Lk5/r;
 
-    invoke-virtual {v0}, Lh5/d;->h()V
+    invoke-virtual {v0}, Lj5/d;->h()V
 
-    iput-object p2, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Lj5/a;
+    iput-object p2, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Ll5/a;
 
-    new-instance p2, Lj5/b;
+    new-instance p2, Ll5/b;
 
-    invoke-direct {p2, p1}, Lj5/b;-><init>(Landroid/content/Context;)V
+    invoke-direct {p2, p1}, Ll5/b;-><init>(Landroid/content/Context;)V
 
-    iput-object p2, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iput-object p2, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
     return-void
 .end method
@@ -111,7 +111,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Ld5/m;
+    iput-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Lf5/i;
 
     invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
 
@@ -127,16 +127,15 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    :goto_0
     return-void
 .end method
 
-.method public final b(Ld5/m;)V
+.method public final b(Lf5/i;)V
     .locals 7
 
     iget-boolean v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b:Z
@@ -151,7 +150,7 @@
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p1}, Ld5/m;->a()Z
+    invoke-virtual {p1}, Lf5/i;->a()Z
 
     move-result v0
 
@@ -194,17 +193,17 @@
 
     :cond_1
     :goto_0
-    iget-object v0, p1, Ld5/m;->e:[I
+    iget-object v0, p1, Lf5/i;->e:[I
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
-    iget-boolean v1, v0, Lj5/b;->n:Z
+    iget-boolean v1, v0, Ll5/b;->n:Z
 
     if-eqz v1, :cond_3
 
-    iput-boolean v5, v0, Lj5/b;->n:Z
+    iput-boolean v5, v0, Ll5/b;->n:Z
 
     const-string v0, "setTrackResult consume refresh"
 
@@ -245,27 +244,26 @@
 
     invoke-static {v4, v0, v1}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Ld5/m;
+    iput-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Lf5/i;
 
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     invoke-virtual {v3, v2}, Landroid/os/Handler;->removeMessages(I)V
 
     invoke-virtual {v3, v1}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    :goto_2
     return-void
 .end method
 
-.method public getDrawable()Lj5/a;
+.method public getDrawable()Ll5/a;
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Lj5/a;
+    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Ll5/a;
 
     return-object p0
 .end method
@@ -273,7 +271,7 @@
 .method public final onDraw(Landroid/graphics/Canvas;)V
     .locals 13
 
-    iget-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Ld5/m;
+    iget-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Lf5/i;
 
     iget-boolean v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b:Z
 
@@ -286,15 +284,15 @@
     :cond_0
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    iget-object v1, v0, Ld5/m;->e:[I
+    iget-object v1, v0, Lf5/i;->e:[I
 
     const/4 v2, 0x1
 
     if-eqz v1, :cond_4
 
-    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Ld5/m;
+    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Lf5/i;
 
-    iget-object v1, v1, Ld5/m;->e:[I
+    iget-object v1, v1, Lf5/i;->e:[I
 
     if-eqz v1, :cond_6
 
@@ -322,7 +320,7 @@
 
     invoke-virtual {v8, v4, v5, v6, v7}, Landroid/graphics/Rect;->set(IIII)V
 
-    iget-object v4, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iget-object v4, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
     const/4 v5, 0x4
 
@@ -366,25 +364,25 @@
 
     int-to-float v1, v7
 
-    invoke-static {v1}, Lj5/b;->b(F)F
+    invoke-static {v1}, Ll5/b;->b(F)F
 
     move-result v1
 
     float-to-int v1, v1
 
-    iget-object v7, v4, Lj5/b;->i:Lj5/b$a;
+    iget-object v7, v4, Ll5/b;->i:Ll5/b$a;
 
-    iput-object v10, v7, Lj5/b$a;->a:[B
+    iput-object v10, v7, Ll5/b$a;->a:[B
 
-    iput v5, v7, Lj5/b$a;->b:I
+    iput v5, v7, Ll5/b$a;->b:I
 
-    iput v6, v7, Lj5/b$a;->c:I
+    iput v6, v7, Ll5/b$a;->c:I
 
-    iput v1, v7, Lj5/b$a;->d:I
+    iput v1, v7, Ll5/b$a;->d:I
 
-    iget-object v1, v4, Lj5/b;->d:Landroid/graphics/RectF;
+    iget-object v1, v4, Ll5/b;->d:Landroid/graphics/RectF;
 
-    iget-object v5, v4, Lj5/b;->e:Landroid/graphics/RectF;
+    iget-object v5, v4, Ll5/b;->e:Landroid/graphics/RectF;
 
     invoke-virtual {v1, v5}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
 
@@ -430,7 +428,7 @@
     :goto_1
     const-string v5, "setSaliencyInfo: stable: "
 
-    invoke-static {v5, v1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v5, v1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v5
 
@@ -442,49 +440,49 @@
 
     if-nez v1, :cond_3
 
-    iget-boolean v1, v4, Lj5/b;->n:Z
+    iget-boolean v1, v4, Ll5/b;->n:Z
 
     if-nez v1, :cond_3
 
-    iput-boolean v2, v4, Lj5/b;->n:Z
+    iput-boolean v2, v4, Ll5/b;->n:Z
 
     :cond_3
-    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
-    invoke-virtual {v1, p1}, Lj5/b;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, p1}, Ll5/b;->draw(Landroid/graphics/Canvas;)V
 
     goto :goto_3
 
     :cond_4
-    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Lj5/a;
+    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Ll5/a;
 
-    iget v3, v0, Ld5/m;->c:I
+    iget v3, v0, Lf5/i;->c:I
 
     if-ne v3, v2, :cond_5
 
-    iget-object v2, v1, Li5/h;->b:Li5/w;
+    iget-object v2, v1, Lk5/f;->b:Lk5/r;
 
-    iget v3, v1, Li5/h;->a:I
+    iget v3, v1, Lk5/f;->a:I
 
-    invoke-virtual {v2, v3}, Lh5/c;->f(I)V
+    invoke-virtual {v2, v3}, Lj5/c;->f(I)V
 
-    invoke-virtual {v2, v3}, Lh5/c;->j(I)V
+    invoke-virtual {v2, v3}, Lj5/c;->j(I)V
 
     goto :goto_2
 
     :cond_5
-    iget-object v2, v1, Li5/h;->b:Li5/w;
+    iget-object v2, v1, Lk5/f;->b:Lk5/r;
 
     const/4 v3, -0x1
 
-    invoke-virtual {v2, v3}, Lh5/c;->f(I)V
+    invoke-virtual {v2, v3}, Lj5/c;->f(I)V
 
-    invoke-virtual {v2, v3}, Lh5/c;->j(I)V
+    invoke-virtual {v2, v3}, Lj5/c;->j(I)V
 
     :goto_2
-    iget-object v4, v1, Li5/h;->b:Li5/w;
+    iget-object v4, v1, Lk5/f;->b:Lk5/r;
 
-    iget-object v2, v0, Ld5/m;->a:Landroid/graphics/Rect;
+    iget-object v2, v0, Lf5/i;->a:Landroid/graphics/Rect;
 
     invoke-virtual {v2}, Landroid/graphics/Rect;->centerX()I
 
@@ -518,19 +516,19 @@
 
     const/high16 v2, 0x41900000    # 18.0f
 
-    invoke-static {v2}, Ls0/e;->b(F)I
+    invoke-static {v2}, Lu0/d;->b(F)I
 
     move-result v9
 
     int-to-float v9, v9
 
-    invoke-static {v2}, Ls0/e;->b(F)I
+    invoke-static {v2}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v10, v2
 
-    invoke-static {v7}, Ls0/e;->b(F)I
+    invoke-static {v7}, Lu0/d;->b(F)I
 
     move-result v2
 
@@ -538,7 +536,7 @@
 
     const/high16 v2, 0x41000000    # 8.0f
 
-    invoke-static {v2}, Ls0/e;->b(F)I
+    invoke-static {v2}, Lu0/d;->b(F)I
 
     move-result v2
 
@@ -546,25 +544,25 @@
 
     move v7, v3
 
-    invoke-virtual/range {v4 .. v12}, Li5/w;->r(FFFFFFFF)V
+    invoke-virtual/range {v4 .. v12}, Lk5/r;->r(FFFFFFFF)V
 
-    iget-object v1, v1, Li5/h;->b:Li5/w;
+    iget-object v1, v1, Lk5/f;->b:Lk5/r;
 
-    invoke-virtual {v1}, Lh5/d;->h()V
+    invoke-virtual {v1}, Lj5/d;->h()V
 
-    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Lj5/a;
+    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->e:Ll5/a;
 
-    invoke-virtual {v1, p1}, Lj5/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, p1}, Ll5/a;->draw(Landroid/graphics/Canvas;)V
 
     :cond_6
     :goto_3
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->g:Ld5/a;
+    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->g:Lf5/a;
 
     if-eqz p0, :cond_7
 
-    invoke-virtual {p0, v0}, Ld5/a;->a(Ld5/m;)V
+    invoke-virtual {p0, v0}, Lf5/a;->a(Lf5/i;)V
 
     :cond_7
     :goto_4
@@ -574,9 +572,9 @@
 .method public final onSizeChanged(IIII)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
-    iget-object p0, p0, Lj5/b;->g:Landroid/graphics/RectF;
+    iget-object p0, p0, Ll5/b;->g:Landroid/graphics/RectF;
 
     int-to-float p1, p1
 
@@ -589,10 +587,10 @@
     return-void
 .end method
 
-.method public setCameraTrackInfo(Ld5/a;)V
+.method public setCameraTrackInfo(Lf5/a;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->g:Ld5/a;
+    iput-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->g:Lf5/a;
 
     return-void
 .end method
@@ -627,48 +625,50 @@
     return-void
 .end method
 
-.method public setTrackResult(Ld5/m;)V
-    .locals 4
+.method public setTrackResult(Lf5/i;)V
+    .locals 5
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b:Z
+    const/4 v0, 0x1
 
-    if-nez v0, :cond_3
+    iget-boolean v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b:Z
 
-    iget-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Ld5/m;
+    if-nez v1, :cond_3
 
-    if-eqz v0, :cond_3
+    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->a:Lf5/i;
 
-    invoke-virtual {v0}, Ld5/m;->a()Z
+    if-eqz v1, :cond_3
 
-    move-result v0
+    invoke-virtual {v1}, Lf5/i;->a()Z
 
-    if-eqz v0, :cond_3
+    move-result v1
+
+    if-eqz v1, :cond_3
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Ld5/m;->a()Z
+    invoke-virtual {p1}, Lf5/i;->a()Z
 
-    move-result v0
+    move-result v1
 
-    if-nez v0, :cond_3
+    if-nez v1, :cond_3
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->d:Landroid/animation/ValueAnimator;
+    iget-object v1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->d:Landroid/animation/ValueAnimator;
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->isRunning()Z
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->isRunning()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
     return-void
 
     :cond_1
-    new-instance v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;
+    new-instance v1, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;
 
-    invoke-direct {v0, p0, p1}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;-><init>(Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;Ld5/m;)V
+    invoke-direct {v1, p0, p1}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView$b;-><init>(Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;Lf5/i;)V
 
     iget-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->d:Landroid/animation/ValueAnimator;
 
@@ -682,41 +682,37 @@
 
     invoke-virtual {p0}, Landroid/view/View;->getAlpha()F
 
-    move-result v1
+    move-result v2
 
-    const/4 v2, 0x2
+    const/4 v3, 0x2
 
-    new-array v2, v2, [F
+    new-array v3, v3, [F
 
-    const/4 v3, 0x0
+    const/4 v4, 0x0
 
-    aput v1, v2, v3
+    aput v2, v3, v4
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    const/4 v3, 0x1
+    aput v2, v3, v0
 
-    aput v1, v2, v3
+    invoke-virtual {p1, v3}, Landroid/animation/ValueAnimator;->setFloatValues([F)V
 
-    invoke-virtual {p1, v2}, Landroid/animation/ValueAnimator;->setFloatValues([F)V
+    const-wide/16 v2, 0x12c
 
-    const-wide/16 v1, 0x12c
+    invoke-virtual {p1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    invoke-virtual {p1, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    new-instance v2, Lmj/g;
 
-    new-instance v1, Lij/g;
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    new-instance v2, Li1/d;
 
-    new-instance v1, Lcom/android/camera/ui/E;
+    invoke-direct {v2, p0, v0}, Li1/d;-><init>(Ljava/lang/Object;I)V
 
-    const/4 v2, 0x5
-
-    invoke-direct {v1, p0, v2}, Lcom/android/camera/ui/E;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {p1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_2
     iget-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->d:Landroid/animation/ValueAnimator;
@@ -725,13 +721,13 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->d:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     iget-object p0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->d:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->d:Landroid/animation/ValueAnimator;
@@ -749,13 +745,12 @@
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
 
     :cond_4
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b(Ld5/m;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->b(Lf5/i;)V
 
     const/high16 p1, 0x3f800000    # 1.0f
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -781,18 +776,18 @@
 
     if-nez p1, :cond_0
 
-    sget-object v0, Lga/a$c;->t:Lga/a$c;
+    sget-object v0, Lia/a$c;->t:Lia/a$c;
 
-    invoke-virtual {v0}, Lga/a$c;->a()V
+    invoke-virtual {v0}, Lia/a$c;->a()V
 
     goto :goto_0
 
     :cond_0
-    sget-object v0, Lga/a$c;->t:Lga/a$c;
+    sget-object v0, Lia/a$c;->t:Lia/a$c;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Lga/a$c;->b(Z)V
+    invoke-virtual {v0, v1}, Lia/a$c;->b(Z)V
 
     :cond_1
     :goto_0

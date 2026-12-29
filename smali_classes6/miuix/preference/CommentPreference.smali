@@ -25,9 +25,9 @@
         .end annotation
     .end param
 
-    sget v0, LJi/t;->commentPreferenceStyle:I
+    sget v0, LNi/t;->commentPreferenceStyle:I
 
-    sget v1, LJi/A;->Miuix_Preference_CommentPreference:I
+    sget v1, LNi/A;->Miuix_Preference_CommentPreference:I
 
     invoke-direct {p0, p1, p2, v0, v1}, Lmiuix/preference/BasePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
@@ -39,13 +39,13 @@
 
     iput v2, p0, Lmiuix/preference/CommentPreference;->i:I
 
-    sget-object v3, LJi/B;->CommentPreference:[I
+    sget-object v3, LNi/B;->CommentPreference:[I
 
     invoke-virtual {p1, p2, v3, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v0, LJi/B;->CommentPreference_verticalMarginChoice:I
+    sget v0, LNi/B;->CommentPreference_verticalMarginChoice:I
 
     invoke-virtual {p2, v0, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
@@ -53,7 +53,7 @@
 
     iput v0, p0, Lmiuix/preference/CommentPreference;->i:I
 
-    sget v0, LJi/B;->CommentPreference_android_text:I
+    sget v0, LNi/B;->CommentPreference_android_text:I
 
     const/4 v1, 0x0
 
@@ -79,7 +79,7 @@
     iput-object v0, p0, Lmiuix/preference/CommentPreference;->f:Ljava/lang/CharSequence;
 
     :goto_0
-    sget v0, LJi/B;->BasePreference_clickable:I
+    sget v0, LNi/B;->BasePreference_clickable:I
 
     invoke-virtual {p2, v0, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -87,7 +87,7 @@
 
     iput-boolean v0, p0, Lmiuix/preference/BasePreference;->a:Z
 
-    sget v0, LJi/B;->BasePreference_cardEnable:I
+    sget v0, LNi/B;->BasePreference_cardEnable:I
 
     invoke-virtual {p2, v0, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -95,7 +95,7 @@
 
     iput-boolean v0, p0, Lmiuix/preference/BasePreference;->c:Z
 
-    sget v0, LJi/B;->BasePreference_touchAnimationEnable:I
+    sget v0, LNi/B;->BasePreference_touchAnimationEnable:I
 
     invoke-virtual {p2, v0, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -107,7 +107,7 @@
 
     move-result-object v0
 
-    sget v1, LJi/v;->miuix_preference_comment_margin_vertical_traditional:I
+    sget v1, LNi/v;->miuix_preference_comment_margin_vertical_traditional:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -119,7 +119,7 @@
 
     move-result-object p1
 
-    sget v0, LJi/v;->miuix_preference_comment_margin_vertical_card:I
+    sget v0, LNi/v;->miuix_preference_comment_margin_vertical_card:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -145,7 +145,7 @@
 
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    sget v0, LJi/x;->content:I
+    sget v0, LNi/x;->content:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -177,7 +177,7 @@
 
     move-result-object v2
 
-    sget v3, LJi/t;->preferenceCardStyleEnable:I
+    sget v3, LNi/t;->preferenceCardStyleEnable:I
 
     filled-new-array {v3}, [I
 
@@ -204,7 +204,7 @@
 
     if-eq v5, v2, :cond_2
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v2
 
@@ -286,7 +286,7 @@
 
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_6
+    return-void
 
     :catchall_0
     move-exception p0
@@ -310,6 +310,5 @@
     throw p0
 
     :cond_8
-    :goto_6
     return-void
 .end method

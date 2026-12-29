@@ -59,15 +59,15 @@
 
     mul-float/2addr p4, p0
 
-    mul-float v4, p4, p3
+    mul-float v3, p4, p3
 
     const/high16 v5, 0x43340000    # 180.0f
 
     const/4 v1, 0x0
 
-    move-object v0, p1
+    move v4, v3
 
-    move v3, v4
+    move-object v0, p1
 
     move v6, p2
 

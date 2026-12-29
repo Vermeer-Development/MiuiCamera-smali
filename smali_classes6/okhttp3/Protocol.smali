@@ -124,7 +124,7 @@
 
     const/4 v1, 0x2
 
-    const-string/jumbo v2, "spdy/3.1"
+    const-string v2, "spdy/3.1"
 
     const-string v3, "SPDY_3"
 

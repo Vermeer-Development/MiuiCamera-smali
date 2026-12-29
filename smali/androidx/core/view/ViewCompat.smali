@@ -220,79 +220,79 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 32
+    .locals 33
 
-    sget v0, Landroidx/core/R$id;->accessibility_custom_action_0:I
+    sget v1, Landroidx/core/R$id;->accessibility_custom_action_0:I
 
-    sget v1, Landroidx/core/R$id;->accessibility_custom_action_1:I
+    sget v2, Landroidx/core/R$id;->accessibility_custom_action_1:I
 
-    sget v2, Landroidx/core/R$id;->accessibility_custom_action_2:I
+    sget v3, Landroidx/core/R$id;->accessibility_custom_action_2:I
 
-    sget v3, Landroidx/core/R$id;->accessibility_custom_action_3:I
+    sget v4, Landroidx/core/R$id;->accessibility_custom_action_3:I
 
-    sget v4, Landroidx/core/R$id;->accessibility_custom_action_4:I
+    sget v5, Landroidx/core/R$id;->accessibility_custom_action_4:I
 
-    sget v5, Landroidx/core/R$id;->accessibility_custom_action_5:I
+    sget v6, Landroidx/core/R$id;->accessibility_custom_action_5:I
 
-    sget v6, Landroidx/core/R$id;->accessibility_custom_action_6:I
+    sget v7, Landroidx/core/R$id;->accessibility_custom_action_6:I
 
-    sget v7, Landroidx/core/R$id;->accessibility_custom_action_7:I
+    sget v8, Landroidx/core/R$id;->accessibility_custom_action_7:I
 
-    sget v8, Landroidx/core/R$id;->accessibility_custom_action_8:I
+    sget v9, Landroidx/core/R$id;->accessibility_custom_action_8:I
 
-    sget v9, Landroidx/core/R$id;->accessibility_custom_action_9:I
+    sget v10, Landroidx/core/R$id;->accessibility_custom_action_9:I
 
-    sget v10, Landroidx/core/R$id;->accessibility_custom_action_10:I
+    sget v11, Landroidx/core/R$id;->accessibility_custom_action_10:I
 
-    sget v11, Landroidx/core/R$id;->accessibility_custom_action_11:I
+    sget v12, Landroidx/core/R$id;->accessibility_custom_action_11:I
 
-    sget v12, Landroidx/core/R$id;->accessibility_custom_action_12:I
+    sget v13, Landroidx/core/R$id;->accessibility_custom_action_12:I
 
-    sget v13, Landroidx/core/R$id;->accessibility_custom_action_13:I
+    sget v14, Landroidx/core/R$id;->accessibility_custom_action_13:I
 
-    sget v14, Landroidx/core/R$id;->accessibility_custom_action_14:I
+    sget v15, Landroidx/core/R$id;->accessibility_custom_action_14:I
 
-    sget v15, Landroidx/core/R$id;->accessibility_custom_action_15:I
+    sget v16, Landroidx/core/R$id;->accessibility_custom_action_15:I
 
-    sget v16, Landroidx/core/R$id;->accessibility_custom_action_16:I
+    sget v17, Landroidx/core/R$id;->accessibility_custom_action_16:I
 
-    sget v17, Landroidx/core/R$id;->accessibility_custom_action_17:I
+    sget v18, Landroidx/core/R$id;->accessibility_custom_action_17:I
 
-    sget v18, Landroidx/core/R$id;->accessibility_custom_action_18:I
+    sget v19, Landroidx/core/R$id;->accessibility_custom_action_18:I
 
-    sget v19, Landroidx/core/R$id;->accessibility_custom_action_19:I
+    sget v20, Landroidx/core/R$id;->accessibility_custom_action_19:I
 
-    sget v20, Landroidx/core/R$id;->accessibility_custom_action_20:I
+    sget v21, Landroidx/core/R$id;->accessibility_custom_action_20:I
 
-    sget v21, Landroidx/core/R$id;->accessibility_custom_action_21:I
+    sget v22, Landroidx/core/R$id;->accessibility_custom_action_21:I
 
-    sget v22, Landroidx/core/R$id;->accessibility_custom_action_22:I
+    sget v23, Landroidx/core/R$id;->accessibility_custom_action_22:I
 
-    sget v23, Landroidx/core/R$id;->accessibility_custom_action_23:I
+    sget v24, Landroidx/core/R$id;->accessibility_custom_action_23:I
 
-    sget v24, Landroidx/core/R$id;->accessibility_custom_action_24:I
+    sget v25, Landroidx/core/R$id;->accessibility_custom_action_24:I
 
-    sget v25, Landroidx/core/R$id;->accessibility_custom_action_25:I
+    sget v26, Landroidx/core/R$id;->accessibility_custom_action_25:I
 
-    sget v26, Landroidx/core/R$id;->accessibility_custom_action_26:I
+    sget v27, Landroidx/core/R$id;->accessibility_custom_action_26:I
 
-    sget v27, Landroidx/core/R$id;->accessibility_custom_action_27:I
+    sget v28, Landroidx/core/R$id;->accessibility_custom_action_27:I
 
-    sget v28, Landroidx/core/R$id;->accessibility_custom_action_28:I
+    sget v29, Landroidx/core/R$id;->accessibility_custom_action_28:I
 
-    sget v29, Landroidx/core/R$id;->accessibility_custom_action_29:I
+    sget v30, Landroidx/core/R$id;->accessibility_custom_action_29:I
 
-    sget v30, Landroidx/core/R$id;->accessibility_custom_action_30:I
+    sget v31, Landroidx/core/R$id;->accessibility_custom_action_30:I
 
-    sget v31, Landroidx/core/R$id;->accessibility_custom_action_31:I
+    sget v32, Landroidx/core/R$id;->accessibility_custom_action_31:I
 
-    filled-new-array/range {v0 .. v31}, [I
+    filled-new-array/range {v1 .. v32}, [I
 
     move-result-object v0
 
     sput-object v0, Landroidx/core/view/ViewCompat;->ACCESSIBILITY_ACTIONS_RESOURCE_IDS:[I
 
-    new-instance v0, Landroidx/core/view/x;
+    new-instance v0, Landroidx/core/view/n;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -510,7 +510,7 @@
 .end method
 
 .method private static bindTempDetach()V
-    .locals 3
+    .locals 4
 
     const-class v0, Landroid/view/View;
 
@@ -519,13 +519,17 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v3, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v1
 
     sput-object v1, Landroidx/core/view/ViewCompat;->sDispatchStartTemporaryDetach:Ljava/lang/reflect/Method;
 
     const-string v1, "dispatchFinishTemporaryDetach"
+
+    new-array v2, v2, [Ljava/lang/Class;
 
     invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
@@ -787,7 +791,7 @@
 .end method
 
 .method public static dispatchNestedPreScroll(Landroid/view/View;II[I[II)Z
-    .locals 7
+    .locals 1
     .param p0    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -807,21 +811,9 @@
     if-eqz v0, :cond_0
 
     .line 3
-    move-object v1, p0
+    check-cast p0, Landroidx/core/view/NestedScrollingChild2;
 
-    check-cast v1, Landroidx/core/view/NestedScrollingChild2;
-
-    move v2, p1
-
-    move v3, p2
-
-    move-object v4, p3
-
-    move-object v5, p4
-
-    move v6, p5
-
-    invoke-interface/range {v1 .. v6}, Landroidx/core/view/NestedScrollingChild2;->dispatchNestedPreScroll(II[I[II)Z
+    invoke-interface/range {p0 .. p5}, Landroidx/core/view/NestedScrollingChild2;->dispatchNestedPreScroll(II[I[II)Z
 
     move-result p0
 
@@ -844,7 +836,7 @@
 .end method
 
 .method public static dispatchNestedScroll(Landroid/view/View;IIII[II[I)V
-    .locals 10
+    .locals 1
     .param p0    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -858,41 +850,36 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
     .line 2
-    instance-of v1, v0, Landroidx/core/view/NestedScrollingChild3;
+    instance-of v0, p0, Landroidx/core/view/NestedScrollingChild3;
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     .line 3
-    move-object v2, v0
+    check-cast p0, Landroidx/core/view/NestedScrollingChild3;
 
-    check-cast v2, Landroidx/core/view/NestedScrollingChild3;
+    invoke-interface/range {p0 .. p7}, Landroidx/core/view/NestedScrollingChild3;->dispatchNestedScroll(IIII[II[I)V
 
-    move v3, p1
+    return-void
 
-    move v4, p2
+    :cond_0
+    move p7, p6
 
-    move v5, p3
+    move-object p6, p5
 
-    move v6, p4
+    move p5, p4
 
-    move-object v7, p5
+    move p4, p3
 
-    move/from16 v8, p6
+    move p3, p2
 
-    move-object/from16 v9, p7
+    move p2, p1
 
-    invoke-interface/range {v2 .. v9}, Landroidx/core/view/NestedScrollingChild3;->dispatchNestedScroll(IIII[II[I)V
-
-    goto :goto_0
+    move-object p1, p0
 
     .line 4
-    :cond_0
-    invoke-static/range {p0 .. p6}, Landroidx/core/view/ViewCompat;->dispatchNestedScroll(Landroid/view/View;IIII[II)Z
+    invoke-static/range {p1 .. p7}, Landroidx/core/view/ViewCompat;->dispatchNestedScroll(Landroid/view/View;IIII[II)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -916,7 +903,7 @@
 .end method
 
 .method public static dispatchNestedScroll(Landroid/view/View;IIII[II)Z
-    .locals 8
+    .locals 1
     .param p0    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -932,23 +919,9 @@
     if-eqz v0, :cond_0
 
     .line 6
-    move-object v1, p0
+    check-cast p0, Landroidx/core/view/NestedScrollingChild2;
 
-    check-cast v1, Landroidx/core/view/NestedScrollingChild2;
-
-    move v2, p1
-
-    move v3, p2
-
-    move v4, p3
-
-    move v5, p4
-
-    move-object v6, p5
-
-    move v7, p6
-
-    invoke-interface/range {v1 .. v7}, Landroidx/core/view/NestedScrollingChild2;->dispatchNestedScroll(IIII[II)Z
+    invoke-interface/range {p0 .. p6}, Landroidx/core/view/NestedScrollingChild2;->dispatchNestedScroll(IIII[II)Z
 
     move-result p0
 
@@ -957,8 +930,20 @@
     :cond_0
     if-nez p6, :cond_1
 
+    move-object p6, p5
+
+    move p5, p4
+
+    move p4, p3
+
+    move p3, p2
+
+    move p2, p1
+
+    move-object p1, p0
+
     .line 7
-    invoke-static/range {p0 .. p5}, Landroidx/core/view/ViewCompat;->dispatchNestedScroll(Landroid/view/View;IIII[I)Z
+    invoke-static/range {p1 .. p6}, Landroidx/core/view/ViewCompat;->dispatchNestedScroll(Landroid/view/View;IIII[I)Z
 
     move-result p0
 
@@ -2195,7 +2180,9 @@
 
     invoke-static {v0, p0}, Landroidx/core/view/WindowCompat;->getInsetsController(Landroid/view/Window;Landroid/view/View;)Landroidx/core/view/WindowInsetsControllerCompat;
 
-    move-result-object v2
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v2
@@ -2282,12 +2269,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2433,12 +2419,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2658,12 +2643,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2724,7 +2708,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->getAccessibilityPaneTitle(Landroid/view/View;)Ljava/lang/CharSequence;
@@ -2759,11 +2743,11 @@
 
     const/16 v3, 0x20
 
-    if-nez v2, :cond_4
+    if-nez v2, :cond_5
 
     if-eqz v1, :cond_2
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_2
     if-ne p1, v3, :cond_3
@@ -2794,14 +2778,14 @@
 
     invoke-virtual {v0, v1}, Landroid/view/accessibility/AccessibilityManager;->sendAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
     invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v0
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_4
 
     invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
@@ -2812,7 +2796,7 @@
     :try_end_0
     .catch Ljava/lang/AbstractMethodError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     :catch_0
     move-exception p1
@@ -2839,27 +2823,29 @@
 
     invoke-static {v0, p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    goto :goto_3
-
     :cond_4
     :goto_1
+    return-void
+
+    :cond_5
+    :goto_2
     invoke-static {}, Landroid/view/accessibility/AccessibilityEvent;->obtain()Landroid/view/accessibility/AccessibilityEvent;
 
     move-result-object v0
 
-    if-eqz v1, :cond_5
+    if-eqz v1, :cond_6
 
-    goto :goto_2
+    goto :goto_3
 
-    :cond_5
+    :cond_6
     const/16 v3, 0x800
 
-    :goto_2
+    :goto_3
     invoke-virtual {v0, v3}, Landroid/view/accessibility/AccessibilityEvent;->setEventType(I)V
 
     invoke-virtual {v0, p1}, Landroid/view/accessibility/AccessibilityEvent;->setContentChangeTypes(I)V
 
-    if-eqz v1, :cond_6
+    if-eqz v1, :cond_7
 
     invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityRecord;->getText()Ljava/util/List;
 
@@ -2873,11 +2859,9 @@
 
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->setImportantForAccessibilityIfNeeded(Landroid/view/View;)V
 
-    :cond_6
+    :cond_7
     invoke-virtual {p0, v0}, Landroid/view/View;->sendAccessibilityEventUnchecked(Landroid/view/accessibility/AccessibilityEvent;)V
 
-    :cond_7
-    :goto_3
     return-void
 .end method
 
@@ -3115,7 +3099,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v2, "performReceiveContent: "
+    const-string/jumbo v2, "performReceiveContent: "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -3187,7 +3171,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->getFallback(Landroid/view/View;)Landroidx/core/view/OnReceiveContentViewBehavior;
@@ -3198,7 +3182,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     :cond_3
@@ -3331,7 +3314,7 @@
 
     invoke-interface {p1, v0}, Ljava/util/List;->remove(I)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v0, v0, 0x1
@@ -3339,7 +3322,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -3388,7 +3370,7 @@
 
     invoke-static {p0, p1}, Landroidx/core/view/ViewCompat;->removeAccessibilityAction(Landroid/view/View;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1, p2, p3}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$AccessibilityActionCompat;->createReplacementAction(Ljava/lang/CharSequence;Landroidx/core/view/accessibility/AccessibilityViewCommand;)Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$AccessibilityActionCompat;
@@ -3397,7 +3379,6 @@
 
     invoke-static {p0, p1}, Landroidx/core/view/ViewCompat;->addAccessibilityAction(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$AccessibilityActionCompat;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3635,14 +3616,13 @@
 
     invoke-virtual {p1, p0}, Landroidx/core/view/ViewCompat$AccessibilityPaneVisibilityManager;->addAccessibilityPane(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p1, Landroidx/core/view/ViewCompat;->sAccessibilityPaneVisibilityManager:Landroidx/core/view/ViewCompat$AccessibilityPaneVisibilityManager;
 
     invoke-virtual {p1, p0}, Landroidx/core/view/ViewCompat$AccessibilityPaneVisibilityManager;->removeAccessibilityPane(Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4729,7 +4709,7 @@
 
     invoke-interface {p0, p1}, Landroidx/core/view/NestedScrollingChild2;->stopNestedScroll(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-nez p1, :cond_1
@@ -4738,7 +4718,6 @@
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->stopNestedScroll(Landroid/view/View;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

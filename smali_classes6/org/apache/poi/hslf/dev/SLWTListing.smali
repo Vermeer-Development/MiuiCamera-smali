@@ -72,7 +72,7 @@
 
     const-string v6, " had "
 
-    invoke-static {v0, v5, v6}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v5, v6}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -131,7 +131,7 @@
 
     const-string v9, " - SLWT at "
 
-    invoke-static {v4, v9, v6}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v9, v6}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v9
 
@@ -168,6 +168,8 @@
     goto :goto_2
 
     :cond_3
+    sget-object v8, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v9, Ljava/lang/StringBuilder;
 
     const-string v10, "  - Contains "
@@ -197,7 +199,7 @@
 
     const-string v10, " SlideAtomSets! (expected 0)"
 
-    invoke-static {v4, v5, v9, v6, v10}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5, v9, v6, v10}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 

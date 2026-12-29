@@ -27,7 +27,7 @@
 .method public final fitSystemWindows(Landroid/graphics/Rect;)Z
     .locals 1
 
-    sget v0, LCh/a$h;->action_bar_overlay_layout:I
+    sget v0, LGh/a$h;->action_bar_overlay_layout:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 

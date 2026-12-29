@@ -41,21 +41,21 @@
 .end method
 
 .method public gravityCompatApply(IIILandroid/graphics/Rect;Landroid/graphics/Rect;)V
-    .locals 6
+    .locals 0
 
-    const/4 v5, 0x0
+    move p0, p1
 
-    move v0, p1
+    move p1, p2
 
-    move v1, p2
+    move p2, p3
 
-    move v2, p3
+    move-object p3, p4
 
-    move-object v3, p4
+    move-object p4, p5
 
-    move-object v4, p5
+    const/4 p5, 0x0
 
-    invoke-static/range {v0 .. v5}, Landroid/view/Gravity;->apply(IIILandroid/graphics/Rect;Landroid/graphics/Rect;I)V
+    invoke-static/range {p0 .. p5}, Landroid/view/Gravity;->apply(IIILandroid/graphics/Rect;Landroid/graphics/Rect;I)V
 
     return-void
 .end method
@@ -75,12 +75,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

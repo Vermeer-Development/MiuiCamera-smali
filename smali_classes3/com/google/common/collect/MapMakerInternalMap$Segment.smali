@@ -44,8 +44,6 @@
     .end annotation
 .end field
 
-.field final maxSegmentSize:I
-
 .field modCount:I
 
 .field final readCount:Ljava/util/concurrent/atomic/AtomicInteger;
@@ -57,22 +55,19 @@
             "TE;>;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field threshold:I
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;II)V
+.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;I)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/common/collect/MapMakerInternalMap<",
-            "TK;TV;TE;TS;>;II)V"
+            "TK;TV;TE;TS;>;I)V"
         }
     .end annotation
 
@@ -85,8 +80,6 @@
     iput-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap$Segment;->readCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
     iput-object p1, p0, Lcom/google/common/collect/MapMakerInternalMap$Segment;->map:Lcom/google/common/collect/MapMakerInternalMap;
-
-    iput p3, p0, Lcom/google/common/collect/MapMakerInternalMap$Segment;->maxSegmentSize:I
 
     invoke-virtual {p0, p2}, Lcom/google/common/collect/MapMakerInternalMap$Segment;->newEntryArray(I)Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
@@ -119,12 +112,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -195,7 +187,7 @@
 
     invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
-    goto :goto_2
+    return-void
 
     :goto_1
     invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
@@ -203,7 +195,6 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -518,10 +509,6 @@
 
 .method public copyForTesting(Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;)Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
     .locals 2
-    .param p2    # Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -974,9 +961,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-
     invoke-interface {p1}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;->getKey()Ljava/lang/Object;
 
     move-result-object v0
@@ -1012,9 +996,6 @@
             "Lcom/google/common/collect/MapMakerInternalMap$InternalEntry<",
             "TK;TV;*>;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/MapMakerInternalMap$Segment;->castForTesting(Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;)Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
@@ -1065,7 +1046,7 @@
 .end method
 
 .method public initTable(Ljava/util/concurrent/atomic/AtomicReferenceArray;)V
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1084,15 +1065,6 @@
 
     iput v0, p0, Lcom/google/common/collect/MapMakerInternalMap$Segment;->threshold:I
 
-    iget v1, p0, Lcom/google/common/collect/MapMakerInternalMap$Segment;->maxSegmentSize:I
-
-    if-ne v0, v1, :cond_0
-
-    add-int/lit8 v0, v0, 0x1
-
-    iput v0, p0, Lcom/google/common/collect/MapMakerInternalMap$Segment;->threshold:I
-
-    :cond_0
     iput-object p1, p0, Lcom/google/common/collect/MapMakerInternalMap$Segment;->table:Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
     return-void
@@ -1132,10 +1104,6 @@
 
 .method public newEntryForTesting(Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$InternalEntry;)Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
     .locals 2
-    .param p3    # Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;I",
@@ -2461,7 +2429,7 @@
 
     invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -2471,7 +2439,6 @@
     throw v0
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -2589,7 +2556,7 @@
 
     invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -2599,6 +2566,5 @@
     throw v0
 
     :cond_0
-    :goto_0
     return-void
 .end method

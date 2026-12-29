@@ -22,7 +22,7 @@
         "",
         "",
         "text",
-        "Lkf/A;",
+        "Lnf/x;",
         "onReadMessage",
         "(Ljava/lang/String;)V",
         "Lokio/ByteString;",

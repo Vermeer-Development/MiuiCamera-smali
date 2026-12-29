@@ -145,7 +145,7 @@
 .end method
 
 .method private getImageOwner(Landroid/media/Image;)Ljava/lang/Object;
-    .locals 2
+    .locals 3
 
     :try_start_0
     const-class p0, Landroid/media/Image;
@@ -154,7 +154,9 @@
 
     const/4 v1, 0x0
 
-    invoke-virtual {p0, v0, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v2, v1, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v0, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
 
@@ -162,7 +164,9 @@
 
     invoke-virtual {p0, v0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    invoke-virtual {p0, p1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v0, v1, [Ljava/lang/Object;
+
+    invoke-virtual {p0, p1, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_0
@@ -696,9 +700,9 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/xiaomi/media/imagecodec/ImageCodec;->nativeCreate(Ljava/lang/Object;IIILandroid/view/Surface;)J
 
-    move-result-wide v0
+    move-result-wide p0
 
-    iput-wide v0, p0, Lcom/xiaomi/media/imagecodec/ImageCodec;->mNativeContext:J
+    iput-wide p0, v0, Lcom/xiaomi/media/imagecodec/ImageCodec;->mNativeContext:J
 
     return-void
 

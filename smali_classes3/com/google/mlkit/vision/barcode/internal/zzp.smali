@@ -22,7 +22,7 @@
 .end method
 
 .method private static zza(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;)Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;
-    .locals 10
+    .locals 9
     .param p0    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -37,7 +37,7 @@
     return-object p0
 
     :cond_0
-    new-instance v9, Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;
+    new-instance v0, Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;
 
     iget v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;->zza:I
 
@@ -55,11 +55,9 @@
 
     iget-object v8, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;->zzh:Ljava/lang/String;
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;-><init>(IIIIIIZLjava/lang/String;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 
@@ -138,7 +136,7 @@
 .end method
 
 .method public final getCalendarEvent()Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarEvent;
-    .locals 9
+    .locals 8
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -153,7 +151,7 @@
     return-object p0
 
     :cond_0
-    new-instance v8, Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarEvent;
+    new-instance v0, Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarEvent;
 
     iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzk;->zza:Ljava/lang/String;
 
@@ -165,9 +163,9 @@
 
     iget-object v5, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzk;->zze:Ljava/lang/String;
 
-    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzk;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;
+    iget-object v6, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzk;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;
 
-    invoke-static {v0}, Lcom/google/mlkit/vision/barcode/internal/zzp;->zza(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;)Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;
+    invoke-static {v6}, Lcom/google/mlkit/vision/barcode/internal/zzp;->zza(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzj;)Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;
 
     move-result-object v6
 
@@ -177,211 +175,195 @@
 
     move-result-object v7
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarEvent;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;Lcom/google/mlkit/vision/barcode/common/Barcode$CalendarDateTime;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public final getContactInfo()Lcom/google/mlkit/vision/barcode/common/Barcode$ContactInfo;
-    .locals 19
+    .locals 14
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    move-object/from16 v0, p0
+    iget-object p0, p0, Lcom/google/mlkit/vision/barcode/internal/zzp;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
 
-    iget-object v0, v0, Lcom/google/mlkit/vision/barcode/internal/zzp;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
+    iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzm:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;
 
-    iget-object v0, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzm:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    if-nez p0, :cond_0
 
-    if-nez v0, :cond_0
-
-    return-object v1
+    return-object v0
 
     :cond_0
-    new-instance v10, Lcom/google/mlkit/vision/barcode/common/Barcode$ContactInfo;
+    new-instance v1, Lcom/google/mlkit/vision/barcode/common/Barcode$ContactInfo;
 
-    iget-object v2, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;
+    iget-object v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;
 
     if-nez v2, :cond_1
 
-    :goto_0
-    move-object v3, v1
-
-    goto :goto_1
-
-    :cond_1
-    new-instance v1, Lcom/google/mlkit/vision/barcode/common/Barcode$PersonName;
-
-    iget-object v12, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zza:Ljava/lang/String;
-
-    iget-object v13, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzb:Ljava/lang/String;
-
-    iget-object v14, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzc:Ljava/lang/String;
-
-    iget-object v15, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzd:Ljava/lang/String;
-
-    iget-object v3, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zze:Ljava/lang/String;
-
-    iget-object v4, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzf:Ljava/lang/String;
-
-    iget-object v2, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzg:Ljava/lang/String;
-
-    move-object v11, v1
-
-    move-object/from16 v16, v3
-
-    move-object/from16 v17, v4
-
-    move-object/from16 v18, v2
-
-    invoke-direct/range {v11 .. v18}, Lcom/google/mlkit/vision/barcode/common/Barcode$PersonName;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    move-object v2, v0
 
     goto :goto_0
 
+    :cond_1
+    new-instance v3, Lcom/google/mlkit/vision/barcode/common/Barcode$PersonName;
+
+    iget-object v4, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zza:Ljava/lang/String;
+
+    iget-object v5, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzb:Ljava/lang/String;
+
+    iget-object v6, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzc:Ljava/lang/String;
+
+    iget-object v7, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzd:Ljava/lang/String;
+
+    iget-object v8, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zze:Ljava/lang/String;
+
+    iget-object v9, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzf:Ljava/lang/String;
+
+    iget-object v10, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;->zzg:Ljava/lang/String;
+
+    invoke-direct/range {v3 .. v10}, Lcom/google/mlkit/vision/barcode/common/Barcode$PersonName;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    move-object v2, v3
+
+    :goto_0
+    iget-object v3, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzb:Ljava/lang/String;
+
+    iget-object v4, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzc:Ljava/lang/String;
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzd:[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;
+
+    new-instance v5, Ljava/util/ArrayList;
+
+    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
+
+    const/4 v6, 0x0
+
+    if-eqz v0, :cond_3
+
+    move v7, v6
+
     :goto_1
-    iget-object v4, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzb:Ljava/lang/String;
-
-    iget-object v5, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzc:Ljava/lang/String;
-
-    iget-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzd:[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;
-
-    new-instance v6, Ljava/util/ArrayList;
-
-    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
-
-    const/4 v2, 0x0
-
-    if-eqz v1, :cond_3
-
-    move v7, v2
-
-    :goto_2
-    array-length v8, v1
+    array-length v8, v0
 
     if-ge v7, v8, :cond_3
 
-    aget-object v8, v1, v7
+    aget-object v8, v0, v7
 
     if-eqz v8, :cond_2
 
     new-instance v9, Lcom/google/mlkit/vision/barcode/common/Barcode$Phone;
 
-    iget-object v11, v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;->zzb:Ljava/lang/String;
+    iget-object v10, v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;->zzb:Ljava/lang/String;
 
     iget v8, v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;->zza:I
 
-    invoke-direct {v9, v11, v8}, Lcom/google/mlkit/vision/barcode/common/Barcode$Phone;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v9, v10, v8}, Lcom/google/mlkit/vision/barcode/common/Barcode$Phone;-><init>(Ljava/lang/String;I)V
 
-    invoke-virtual {v6, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_2
     add-int/lit8 v7, v7, 0x1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_3
-    iget-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zze:[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zze:[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;
 
-    new-instance v7, Ljava/util/ArrayList;
+    move v7, v6
 
-    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
+    new-instance v6, Ljava/util/ArrayList;
 
-    if-eqz v1, :cond_5
+    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
 
-    move v8, v2
+    if-eqz v0, :cond_5
 
-    :goto_3
-    array-length v9, v1
+    move v8, v7
+
+    :goto_2
+    array-length v9, v0
 
     if-ge v8, v9, :cond_5
 
-    aget-object v9, v1, v8
+    aget-object v9, v0, v8
 
     if-eqz v9, :cond_4
 
-    new-instance v11, Lcom/google/mlkit/vision/barcode/common/Barcode$Email;
+    new-instance v10, Lcom/google/mlkit/vision/barcode/common/Barcode$Email;
 
-    iget v12, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;->zza:I
+    iget v11, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;->zza:I
 
-    iget-object v13, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;->zzb:Ljava/lang/String;
+    iget-object v12, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;->zzb:Ljava/lang/String;
 
-    iget-object v14, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;->zzc:Ljava/lang/String;
+    iget-object v13, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;->zzc:Ljava/lang/String;
 
     iget-object v9, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;->zzd:Ljava/lang/String;
 
-    invoke-direct {v11, v12, v13, v14, v9}, Lcom/google/mlkit/vision/barcode/common/Barcode$Email;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v10, v11, v12, v13, v9}, Lcom/google/mlkit/vision/barcode/common/Barcode$Email;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v7, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_4
     add-int/lit8 v8, v8, 0x1
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_5
-    iget-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzf:[Ljava/lang/String;
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzf:[Ljava/lang/String;
 
-    if-eqz v1, :cond_6
+    if-eqz v0, :cond_6
 
-    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    move-result-object v1
+    move-result-object v0
 
-    :goto_4
-    move-object v8, v1
-
-    goto :goto_5
+    goto :goto_3
 
     :cond_6
-    new-instance v1, Ljava/util/ArrayList;
+    new-instance v0, Ljava/util/ArrayList;
 
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    :goto_3
+    iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzg:[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzi;
+
+    new-instance v8, Ljava/util/ArrayList;
+
+    invoke-direct {v8}, Ljava/util/ArrayList;-><init>()V
+
+    if-eqz p0, :cond_8
+
+    :goto_4
+    array-length v9, p0
+
+    if-ge v7, v9, :cond_8
+
+    aget-object v9, p0, v7
+
+    if-eqz v9, :cond_7
+
+    new-instance v10, Lcom/google/mlkit/vision/barcode/common/Barcode$Address;
+
+    iget v11, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzi;->zza:I
+
+    iget-object v9, v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzi;->zzb:[Ljava/lang/String;
+
+    invoke-direct {v10, v11, v9}, Lcom/google/mlkit/vision/barcode/common/Barcode$Address;-><init>(I[Ljava/lang/String;)V
+
+    invoke-virtual {v8, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_7
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_4
 
-    :goto_5
-    iget-object v0, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;->zzg:[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzi;
-
-    new-instance v9, Ljava/util/ArrayList;
-
-    invoke-direct {v9}, Ljava/util/ArrayList;-><init>()V
-
-    if-eqz v0, :cond_8
-
-    :goto_6
-    array-length v1, v0
-
-    if-ge v2, v1, :cond_8
-
-    aget-object v1, v0, v2
-
-    if-eqz v1, :cond_7
-
-    new-instance v11, Lcom/google/mlkit/vision/barcode/common/Barcode$Address;
-
-    iget v12, v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzi;->zza:I
-
-    iget-object v1, v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzi;->zzb:[Ljava/lang/String;
-
-    invoke-direct {v11, v12, v1}, Lcom/google/mlkit/vision/barcode/common/Barcode$Address;-><init>(I[Ljava/lang/String;)V
-
-    invoke-virtual {v9, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :cond_7
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_6
-
     :cond_8
-    move-object v2, v10
+    move-object v7, v0
 
-    invoke-direct/range {v2 .. v9}, Lcom/google/mlkit/vision/barcode/common/Barcode$ContactInfo;-><init>(Lcom/google/mlkit/vision/barcode/common/Barcode$PersonName;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
+    invoke-direct/range {v1 .. v8}, Lcom/google/mlkit/vision/barcode/common/Barcode$ContactInfo;-><init>(Lcom/google/mlkit/vision/barcode/common/Barcode$PersonName;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
 
-    return-object v10
+    return-object v1
 .end method
 
 .method public final getCornerPoints()[Landroid/graphics/Point;
@@ -409,58 +391,54 @@
 .end method
 
 .method public final getDriverLicense()Lcom/google/mlkit/vision/barcode/common/Barcode$DriverLicense;
-    .locals 17
+    .locals 15
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    move-object/from16 v0, p0
+    iget-object p0, p0, Lcom/google/mlkit/vision/barcode/internal/zzp;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
 
-    iget-object v0, v0, Lcom/google/mlkit/vision/barcode/internal/zzp;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;
+    iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;
 
-    iget-object v0, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;
+    if-nez p0, :cond_0
 
-    if-nez v0, :cond_0
+    const/4 p0, 0x0
 
-    const/4 v0, 0x0
-
-    return-object v0
+    return-object p0
 
     :cond_0
-    new-instance v16, Lcom/google/mlkit/vision/barcode/common/Barcode$DriverLicense;
+    new-instance v0, Lcom/google/mlkit/vision/barcode/common/Barcode$DriverLicense;
 
-    iget-object v2, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zza:Ljava/lang/String;
+    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zza:Ljava/lang/String;
 
-    iget-object v3, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzb:Ljava/lang/String;
+    iget-object v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzb:Ljava/lang/String;
 
-    iget-object v4, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzc:Ljava/lang/String;
+    iget-object v3, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzc:Ljava/lang/String;
 
-    iget-object v5, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzd:Ljava/lang/String;
+    iget-object v4, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzd:Ljava/lang/String;
 
-    iget-object v6, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zze:Ljava/lang/String;
+    iget-object v5, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zze:Ljava/lang/String;
 
-    iget-object v7, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzf:Ljava/lang/String;
+    iget-object v6, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzf:Ljava/lang/String;
 
-    iget-object v8, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzg:Ljava/lang/String;
+    iget-object v7, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzg:Ljava/lang/String;
 
-    iget-object v9, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzh:Ljava/lang/String;
+    iget-object v8, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzh:Ljava/lang/String;
 
-    iget-object v10, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzi:Ljava/lang/String;
+    iget-object v9, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzi:Ljava/lang/String;
 
-    iget-object v11, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzj:Ljava/lang/String;
+    iget-object v10, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzj:Ljava/lang/String;
 
-    iget-object v12, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzk:Ljava/lang/String;
+    iget-object v11, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzk:Ljava/lang/String;
 
-    iget-object v13, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzl:Ljava/lang/String;
+    iget-object v12, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzl:Ljava/lang/String;
 
-    iget-object v14, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzm:Ljava/lang/String;
+    iget-object v13, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzm:Ljava/lang/String;
 
-    iget-object v15, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzn:Ljava/lang/String;
+    iget-object v14, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;->zzn:Ljava/lang/String;
 
-    move-object/from16 v1, v16
+    invoke-direct/range {v0 .. v14}, Lcom/google/mlkit/vision/barcode/common/Barcode$DriverLicense;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct/range {v1 .. v15}, Lcom/google/mlkit/vision/barcode/common/Barcode$DriverLicense;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    return-object v16
+    return-object v0
 .end method
 
 .method public final getEmail()Lcom/google/mlkit/vision/barcode/common/Barcode$Email;

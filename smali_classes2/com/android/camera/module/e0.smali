@@ -3,52 +3,42 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lio/reactivex/functions/Function;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera/module/VideoModule;
 
-.field public final synthetic b:Lcom/android/camera/module/VideoModule;
+.field public final synthetic b:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;I)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;Z)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/module/e0;->a:I
-
-    iput-object p1, p0, Lcom/android/camera/module/e0;->b:Lcom/android/camera/module/VideoModule;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/module/e0;->a:Lcom/android/camera/module/VideoModule;
+
+    iput-boolean p2, p0, Lcom/android/camera/module/e0;->b:Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iget v0, p0, Lcom/android/camera/module/e0;->a:I
+    check-cast p1, Ljava/lang/Boolean;
 
-    iget-object p0, p0, Lcom/android/camera/module/e0;->b:Lcom/android/camera/module/VideoModule;
+    iget-object v0, p0, Lcom/android/camera/module/e0;->a:Lcom/android/camera/module/VideoModule;
 
-    packed-switch v0, :pswitch_data_0
+    iget-boolean p0, p0, Lcom/android/camera/module/e0;->b:Z
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Dj(Lcom/android/camera/module/VideoModule;)V
+    invoke-static {v0, p0, p1}, Lcom/android/camera/module/VideoModule;->Zi(Lcom/android/camera/module/VideoModule;ZLjava/lang/Boolean;)Ljava/lang/Boolean;
 
-    return-void
+    move-result-object p0
 
-    :pswitch_0
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Pd(Lcom/android/camera/module/VideoModule;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

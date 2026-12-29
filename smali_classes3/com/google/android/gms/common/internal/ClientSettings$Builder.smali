@@ -19,9 +19,6 @@
 
 # instance fields
 .field private zaa:Landroid/accounts/Account;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field private zab:Landroidx/collection/ArraySet;
 
@@ -48,14 +45,14 @@
 
 # virtual methods
 .method public build()Lcom/google/android/gms/common/internal/ClientSettings;
-    .locals 11
+    .locals 10
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
     .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
     .end annotation
 
-    new-instance v10, Lcom/google/android/gms/common/internal/ClientSettings;
+    new-instance v0, Lcom/google/android/gms/common/internal/ClientSettings;
 
     iget-object v1, p0, Lcom/google/android/gms/common/internal/ClientSettings$Builder;->zaa:Landroid/accounts/Account;
 
@@ -75,11 +72,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/google/android/gms/common/internal/ClientSettings;-><init>(Landroid/accounts/Account;Ljava/util/Set;Ljava/util/Map;ILandroid/view/View;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/gms/signin/SignInOptions;Z)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public setRealClientPackageName(Ljava/lang/String;)Lcom/google/android/gms/common/internal/ClientSettings$Builder;
@@ -134,10 +129,6 @@
 
 .method public final zab(Landroid/accounts/Account;)Lcom/google/android/gms/common/internal/ClientSettings$Builder;
     .locals 0
-    .param p1    # Landroid/accounts/Account;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 

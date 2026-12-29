@@ -178,12 +178,12 @@
 
     const/4 v2, 0x3
 
-    if-ge v0, v2, :cond_1
+    if-ge v0, v2, :cond_0
 
     :goto_0
     iget v0, p0, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->rawCodeLen:I
 
-    if-ge v1, v0, :cond_0
+    if-ge v1, v0, :cond_3
 
     iget-object v0, p0, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->rawCode:[B
 
@@ -196,20 +196,17 @@
     goto :goto_0
 
     :cond_0
-    return-void
-
-    :cond_1
     invoke-direct {p0}, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->findRawCodeInBuffer()I
 
     move-result v0
 
     add-int/lit8 v3, v0, -0x12
 
-    if-gez v3, :cond_2
+    if-gez v3, :cond_1
 
     add-int/lit16 v3, v0, 0xfee
 
-    :cond_2
+    :cond_1
     iget v0, p0, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->maskBitsSet:I
 
     add-int/lit8 v0, v0, 0x1
@@ -261,7 +258,7 @@
     :goto_1
     iget v0, p0, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->rawCodeLen:I
 
-    if-ge v1, v0, :cond_3
+    if-ge v1, v0, :cond_2
 
     iget-object v0, p0, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->dict:[B
 
@@ -283,16 +280,16 @@
 
     goto :goto_1
 
-    :cond_3
+    :cond_2
     iget v0, p0, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->maskBitsSet:I
 
     const/16 v1, 0x8
 
-    if-ne v0, v1, :cond_4
+    if-ne v0, v1, :cond_3
 
     invoke-direct {p0, p1}, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->output8Codes(Ljava/io/OutputStream;)V
 
-    :cond_4
+    :cond_3
     return-void
 .end method
 
@@ -406,7 +403,7 @@
 
     invoke-direct {p0, p2}, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->output8Codes(Ljava/io/OutputStream;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object v5, p0, Lorg/apache/poi/hdgf/HDGFLZWCompressor;->rawCode:[B
@@ -478,6 +475,5 @@
     goto :goto_0
 
     :cond_6
-    :goto_1
     return-void
 .end method

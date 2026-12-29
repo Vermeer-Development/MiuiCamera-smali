@@ -26,11 +26,11 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast p1, Lcom/android/camera/ui/c$a;
+    check-cast p1, Lcom/android/camera/ui/b$a;
 
     iget-object p0, p0, Lcom/android/camera/ui/t0;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/ui/ZoomViewMM;->i(Lcom/android/camera/ui/c$a;I)V
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/ui/ZoomViewMM;->i(Lcom/android/camera/ui/b$a;I)V
 
     return-void
 .end method
@@ -65,12 +65,12 @@
     return-void
 .end method
 
-.method public final e(Lcom/android/camera/ui/c$e;)V
+.method public final e(Lcom/android/camera/ui/b$e;)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/ui/t0;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/c;->setListener(Lcom/android/camera/ui/c$e;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/b;->setListener(Lcom/android/camera/ui/b$e;)V
 
     return-void
 .end method
@@ -88,11 +88,11 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/t0;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1}, Lcom/android/camera/ui/c$a;->updateColor(Z)V
+    invoke-virtual {v0, p1}, Lcom/android/camera/ui/b$a;->updateColor(Z)V
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
@@ -100,22 +100,22 @@
     return-void
 .end method
 
-.method public final h(Lcom/android/camera/ui/c$b;)V
+.method public final h(Lcom/android/camera/ui/b$b;)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/ui/t0;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/ZoomViewMM;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/ZoomViewMM;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     return-void
 .end method
 
-.method public final i()Lcom/android/camera/ui/c$a;
+.method public final i()Lcom/android/camera/ui/b$a;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/ui/t0;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/ZoomViewMM;->getDrawAdapter()Lcom/android/camera/ui/c$a;
+    invoke-virtual {p0}, Lcom/android/camera/ui/ZoomViewMM;->getDrawAdapter()Lcom/android/camera/ui/b$a;
 
     move-result-object p0
 

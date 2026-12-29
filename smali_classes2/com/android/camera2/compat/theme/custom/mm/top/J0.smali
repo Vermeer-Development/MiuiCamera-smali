@@ -3,24 +3,28 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # instance fields
-.field public final synthetic a:Lr2/a$a;
+.field public final synthetic a:Ld0/b0;
 
 .field public final synthetic b:I
 
+.field public final synthetic c:I
+
 
 # direct methods
-.method public synthetic constructor <init>(ILr2/a$a;)V
+.method public synthetic constructor <init>(Ld0/b0;II)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->a:Lr2/a$a;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->a:Ld0/b0;
 
-    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->b:I
+    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->b:I
+
+    iput p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->c:I
 
     return-void
 .end method
@@ -28,15 +32,17 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+    .locals 2
 
-    check-cast p1, Lb0/h;
+    check-cast p1, LX3/B;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->a:Lr2/a$a;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->a:Ld0/b0;
 
-    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->b:I
+    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->b:I
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->Z(Lr2/a$a;ILb0/h;)Lkf/A;
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/J0;->c:I
+
+    invoke-static {v0, v1, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->s8(Ld0/b0;IILX3/B;)Lnf/x;
 
     move-result-object p0
 

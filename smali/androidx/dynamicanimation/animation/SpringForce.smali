@@ -480,7 +480,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-direct/range {p0 .. p0}, Landroidx/dynamicanimation/animation/SpringForce;->init()V
+    invoke-direct {v0}, Landroidx/dynamicanimation/animation/SpringForce;->init()V
 
     move-wide/from16 v1, p5
 
@@ -706,27 +706,27 @@
 
     iget-wide v9, v0, Landroidx/dynamicanimation/animation/SpringForce;->mDampedFreq:D
 
-    move-wide/from16 p1, v12
+    move-wide/from16 p5, v1
 
-    neg-double v11, v9
+    neg-double v1, v9
 
-    mul-double/2addr v11, v3
+    mul-double/2addr v1, v3
 
-    mul-double/2addr v9, v1
+    mul-double v9, v9, p5
 
     invoke-static {v9, v10}, Ljava/lang/Math;->sin(D)D
 
     move-result-wide v3
 
-    mul-double/2addr v3, v11
+    mul-double/2addr v3, v1
 
-    iget-wide v9, v0, Landroidx/dynamicanimation/animation/SpringForce;->mDampedFreq:D
+    iget-wide v1, v0, Landroidx/dynamicanimation/animation/SpringForce;->mDampedFreq:D
 
-    mul-double/2addr v14, v9
+    mul-double/2addr v14, v1
 
-    mul-double/2addr v9, v1
+    mul-double v1, v1, p5
 
-    invoke-static {v9, v10}, Ljava/lang/Math;->cos(D)D
+    invoke-static {v1, v2}, Ljava/lang/Math;->cos(D)D
 
     move-result-wide v1
 
@@ -737,8 +737,6 @@
     mul-double/2addr v1, v5
 
     add-double/2addr v1, v7
-
-    move-wide/from16 v12, p1
 
     :goto_0
     iget-object v3, v0, Landroidx/dynamicanimation/animation/SpringForce;->mMassState:Landroidx/dynamicanimation/animation/DynamicAnimation$MassState;

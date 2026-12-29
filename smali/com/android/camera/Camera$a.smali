@@ -43,9 +43,9 @@
 
     iput-boolean v0, p0, Lcom/android/camera/ActivityBase;->r:Z
 
-    sget-object v0, Lcom/android/camera/Camera;->b2:Ljava/util/concurrent/atomic/AtomicBoolean;
+    sget-object v0, Lcom/android/camera/Camera;->a2:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    invoke-virtual {p0}, Lcom/android/camera/Camera;->wk()V
+    invoke-virtual {p0}, Lcom/android/camera/Camera;->xk()V
 
     return-void
 .end method

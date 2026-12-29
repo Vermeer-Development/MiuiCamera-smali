@@ -49,6 +49,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
 .end field
@@ -62,6 +65,9 @@
 
 .field static final powersOf10:[J
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
@@ -643,8 +649,6 @@
 
 .method public static ceilingPowerOfTwo(J)J
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const-string/jumbo v0, "x"
 
@@ -673,23 +677,11 @@
     :cond_0
     new-instance v0, Ljava/lang/ArithmeticException;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    const-string v1, "ceilingPowerOfTwo("
 
-    const/16 v2, 0x46
+    const-string v2, ") is not representable as a long"
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    const-string v2, "ceilingPowerOfTwo("
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, p0, p1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string p0, ") is not representable as a long"
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p0, p1, v1, v2}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -700,8 +692,6 @@
 
 .method public static checkedAdd(JJ)J
     .locals 10
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
-    .end annotation
 
     add-long v0, p0, p2
 
@@ -809,53 +799,53 @@
 
     invoke-static/range {v4 .. v9}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
 
-    const-wide/16 v0, 0x0
+    move-wide v10, v8
 
-    cmp-long v0, p0, v0
+    move-wide v8, v6
 
-    if-ltz v0, :cond_2
+    const-wide/16 p0, 0x0
 
-    move v1, v3
+    cmp-long p0, v8, p0
+
+    if-ltz p0, :cond_2
+
+    move p1, v3
 
     goto :goto_1
 
     :cond_2
-    move v1, v2
+    move p1, v2
 
     :goto_1
-    const-wide/high16 v4, -0x8000000000000000L
+    const-wide/high16 p2, -0x8000000000000000L
 
-    cmp-long v4, p2, v4
+    cmp-long p2, v10, p2
 
-    if-eqz v4, :cond_3
+    if-eqz p2, :cond_3
 
-    move v4, v3
+    move p2, v3
 
     goto :goto_2
 
     :cond_3
-    move v4, v2
+    move p2, v2
 
     :goto_2
-    or-int v5, v1, v4
+    or-int v6, p1, p2
 
-    const-string v6, "checkedMultiply"
+    const-string v7, "checkedMultiply"
 
-    move-wide v7, p0
+    invoke-static/range {v6 .. v11}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
 
-    move-wide v9, p2
+    mul-long p1, v8, v10
 
-    invoke-static/range {v5 .. v10}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
+    if-eqz p0, :cond_5
 
-    mul-long v4, p0, p2
+    div-long v0, p1, v8
 
-    if-eqz v0, :cond_5
+    cmp-long p0, v0, v10
 
-    div-long v0, v4, p0
-
-    cmp-long v0, v0, p2
-
-    if-nez v0, :cond_4
+    if-nez p0, :cond_4
 
     goto :goto_3
 
@@ -871,27 +861,30 @@
     :goto_4
     const-string v7, "checkedMultiply"
 
-    move-wide v8, p0
-
-    move-wide v10, p2
-
     invoke-static/range {v6 .. v11}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
 
-    return-wide v4
+    return-wide p1
 .end method
 
 .method public static checkedPow(JI)J
-    .locals 13
+    .locals 15
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    move-wide v2, p0
+
+    move/from16 v6, p2
+
     const-string v0, "exponent"
 
-    invoke-static {v0, p2}, Lcom/google/common/math/MathPreconditions;->checkNonNegative(Ljava/lang/String;I)I
+    invoke-static {v0, v6}, Lcom/google/common/math/MathPreconditions;->checkNonNegative(Ljava/lang/String;I)I
 
     const-wide/16 v0, -0x2
 
-    cmp-long v0, p0, v0
+    cmp-long v0, v2, v0
 
     const/4 v1, 0x0
 
@@ -909,7 +902,7 @@
     :goto_0
     const-wide/16 v7, 0x2
 
-    cmp-long v5, p0, v7
+    cmp-long v5, v2, v7
 
     if-gtz v5, :cond_1
 
@@ -927,7 +920,7 @@
 
     if-eqz v0, :cond_c
 
-    long-to-int v0, p0
+    long-to-int v0, v2
 
     const/4 v5, -0x2
 
@@ -949,7 +942,7 @@
 
     const/16 v0, 0x3f
 
-    if-ge p2, v0, :cond_2
+    if-ge v6, v0, :cond_2
 
     move v0, v4
 
@@ -961,13 +954,11 @@
     :goto_2
     const-string v1, "checkedPow"
 
-    int-to-long v4, p2
-
-    move-wide v2, p0
+    int-to-long v4, v6
 
     invoke-static/range {v0 .. v5}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
 
-    shl-long v0, v7, p2
+    shl-long v0, v7, v6
 
     return-wide v0
 
@@ -982,128 +973,115 @@
     return-wide v7
 
     :cond_5
-    if-nez p2, :cond_6
+    if-nez v6, :cond_6
 
-    goto :goto_3
-
-    :cond_6
-    const-wide/16 v7, 0x0
-
-    :goto_3
     return-wide v7
 
+    :cond_6
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+
     :cond_7
-    and-int/lit8 v0, p2, 0x1
+    and-int/lit8 v0, v6, 0x1
 
     if-nez v0, :cond_8
 
-    goto :goto_4
+    return-wide v7
 
     :cond_8
-    move-wide v7, v9
-
-    :goto_4
-    return-wide v7
+    return-wide v9
 
     :cond_9
     const/16 v0, 0x40
 
-    if-ge p2, v0, :cond_a
+    if-ge v6, v0, :cond_a
 
     move v0, v4
 
-    goto :goto_5
+    goto :goto_3
 
     :cond_a
     move v0, v1
 
-    :goto_5
+    :goto_3
     const-string v1, "checkedPow"
 
-    int-to-long v4, p2
+    int-to-long v4, v6
 
     move-wide v2, p0
 
     invoke-static/range {v0 .. v5}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
 
-    and-int/lit8 v0, p2, 0x1
+    and-int/lit8 v0, v6, 0x1
 
     if-nez v0, :cond_b
 
-    shl-long v0, v7, p2
+    shl-long v0, v7, v6
 
-    goto :goto_6
+    return-wide v0
 
     :cond_b
-    shl-long v0, v9, p2
+    shl-long v0, v9, v6
 
-    :goto_6
     return-wide v0
 
     :cond_c
-    move-wide v2, p0
+    move-wide v11, p0
 
-    move v6, p2
-
-    :goto_7
+    :cond_d
+    :goto_4
     if-eqz v6, :cond_11
 
     if-eq v6, v4, :cond_10
 
     and-int/lit8 v0, v6, 0x1
 
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_e
 
-    invoke-static {v7, v8, v2, v3}, Lcom/google/common/math/LongMath;->checkedMultiply(JJ)J
+    invoke-static {v7, v8, v11, v12}, Lcom/google/common/math/LongMath;->checkedMultiply(JJ)J
 
-    move-result-wide v7
-
-    :cond_d
-    move-wide v11, v7
-
-    shr-int/lit8 v0, v6, 0x1
-
-    if-lez v0, :cond_f
-
-    const-wide v5, -0xb504f333L
-
-    cmp-long v5, v5, v2
-
-    if-gtz v5, :cond_e
-
-    const-wide v5, 0xb504f333L
-
-    cmp-long v5, v2, v5
-
-    if-gtz v5, :cond_e
-
-    move v5, v4
-
-    goto :goto_8
-
-    :cond_e
-    move v5, v1
-
-    :goto_8
-    const-string v6, "checkedPow"
-
-    int-to-long v9, v0
+    move-result-wide v2
 
     move-wide v7, v2
 
-    invoke-static/range {v5 .. v10}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
+    :cond_e
+    shr-int/lit8 v6, v6, 0x1
 
-    mul-long/2addr v2, v2
+    if-lez v6, :cond_d
+
+    const-wide v2, -0xb504f333L
+
+    cmp-long v0, v2, v11
+
+    if-gtz v0, :cond_f
+
+    const-wide v2, 0xb504f333L
+
+    cmp-long v0, v11, v2
+
+    if-gtz v0, :cond_f
+
+    move v9, v4
+
+    goto :goto_5
 
     :cond_f
-    move v6, v0
+    move v9, v1
 
-    move-wide v7, v11
+    :goto_5
+    const-string v10, "checkedPow"
 
-    goto :goto_7
+    int-to-long v13, v6
+
+    invoke-static/range {v9 .. v14}, Lcom/google/common/math/MathPreconditions;->checkNoOverflow(ZLjava/lang/String;JJ)V
+
+    mul-long/2addr v11, v11
+
+    goto :goto_4
 
     :cond_10
-    invoke-static {v7, v8, v2, v3}, Lcom/google/common/math/LongMath;->checkedMultiply(JJ)J
+    invoke-static {v7, v8, v11, v12}, Lcom/google/common/math/LongMath;->checkedMultiply(JJ)J
 
     move-result-wide v0
 
@@ -1116,6 +1094,9 @@
 .method public static checkedSubtract(JJ)J
     .locals 10
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     sub-long v0, p0, p2
@@ -1167,6 +1148,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     invoke-static {p4}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     div-long v0, p0, p2
@@ -1204,8 +1188,6 @@
 
     aget v7, v7, v8
 
-    const/4 v8, 0x0
-
     packed-switch v7, :pswitch_data_0
 
     new-instance p0, Ljava/lang/AssertionError;
@@ -1221,109 +1203,86 @@
 
     invoke-static {p2, p3}, Ljava/lang/Math;->abs(J)J
 
-    move-result-wide p2
+    move-result-wide p1
 
-    sub-long/2addr p2, v2
+    sub-long/2addr p1, v2
 
-    sub-long/2addr v2, p2
+    sub-long/2addr v2, p1
 
-    cmp-long p2, v2, v4
+    cmp-long p1, v2, v4
 
-    if-nez p2, :cond_4
+    if-nez p1, :cond_2
 
-    sget-object p2, Ljava/math/RoundingMode;->HALF_UP:Ljava/math/RoundingMode;
+    sget-object p1, Ljava/math/RoundingMode;->HALF_UP:Ljava/math/RoundingMode;
 
-    if-ne p4, p2, :cond_1
+    if-eq p4, p1, :cond_5
 
-    move p2, p1
+    sget-object p1, Ljava/math/RoundingMode;->HALF_EVEN:Ljava/math/RoundingMode;
+
+    if-ne p4, p1, :cond_1
+
+    const-wide/16 p1, 0x1
+
+    and-long/2addr p1, v0
+
+    cmp-long p1, p1, v4
+
+    if-eqz p1, :cond_1
 
     goto :goto_0
 
     :cond_1
-    move p2, v8
-
-    :goto_0
-    sget-object p3, Ljava/math/RoundingMode;->HALF_EVEN:Ljava/math/RoundingMode;
-
-    if-ne p4, p3, :cond_2
-
-    move p3, p1
-
-    goto :goto_1
+    return-wide v0
 
     :cond_2
-    move p3, v8
+    if-lez p1, :cond_3
 
-    :goto_1
-    const-wide/16 v2, 0x1
-
-    and-long/2addr v2, v0
-
-    cmp-long p4, v2, v4
-
-    if-eqz p4, :cond_3
-
-    goto :goto_2
+    goto :goto_0
 
     :cond_3
-    move p1, v8
-
-    :goto_2
-    and-int/2addr p1, p3
-
-    or-int/2addr p1, p2
-
-    goto :goto_4
-
-    :cond_4
-    if-lez p2, :cond_6
-
-    goto :goto_4
+    return-wide v0
 
     :pswitch_1
-    if-lez p0, :cond_6
+    if-lez p0, :cond_4
 
-    goto :goto_4
+    goto :goto_0
+
+    :cond_4
+    return-wide v0
 
     :pswitch_2
     if-gez p0, :cond_6
 
-    goto :goto_4
-
-    :pswitch_3
-    if-nez v6, :cond_5
-
-    goto :goto_3
-
     :cond_5
-    move p1, v8
-
-    :goto_3
-    invoke-static {p1}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
-
-    :cond_6
-    :pswitch_4
-    move p1, v8
-
-    :goto_4
-    :pswitch_5
-    if-eqz p1, :cond_7
-
+    :goto_0
+    :pswitch_3
     int-to-long p0, p0
 
     add-long/2addr v0, p0
 
-    :cond_7
+    :cond_6
     return-wide v0
 
-    nop
+    :pswitch_4
+    if-nez v6, :cond_7
+
+    goto :goto_1
+
+    :cond_7
+    const/4 p1, 0x0
+
+    :goto_1
+    invoke-static {p1}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
+
+    :pswitch_5
+    return-wide v0
 
     :pswitch_data_0
     .packed-switch 0x1
-        :pswitch_3
         :pswitch_4
-        :pswitch_2
         :pswitch_5
+        :pswitch_2
+        :pswitch_3
         :pswitch_1
         :pswitch_0
         :pswitch_0
@@ -1334,6 +1293,9 @@
 .method public static factorial(I)J
     .locals 2
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-string v0, "n"
@@ -1348,12 +1310,11 @@
 
     aget-wide v0, v0, p0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide v0, 0x7fffffffffffffffL
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -1370,19 +1331,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public static floorPowerOfTwo(J)J
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const-string/jumbo v0, "x"
 
@@ -1518,10 +1476,10 @@
 
 .method public static isPrime(J)Z
     .locals 8
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-wide/16 v0, 0x2
@@ -1565,7 +1523,7 @@
 
     if-eqz p0, :cond_1
 
-    move v1, v4
+    return v4
 
     :cond_1
     return v1
@@ -1708,6 +1666,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const-string/jumbo v0, "x"
 
     invoke-static {v0, p0, p1}, Lcom/google/common/math/MathPreconditions;->checkPositive(Ljava/lang/String;J)J
@@ -1758,6 +1719,9 @@
     goto :goto_0
 
     :pswitch_2
+    return v0
+
+    :pswitch_3
     cmp-long p0, p0, v1
 
     if-nez p0, :cond_0
@@ -1772,16 +1736,13 @@
     :goto_1
     invoke-static {p0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
-    :pswitch_3
     return v0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1
+        :pswitch_3
         :pswitch_2
-        :pswitch_3
-        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_1
         :pswitch_0
@@ -1793,6 +1754,9 @@
 .method public static log10Floor(J)I
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     sget-object v0, Lcom/google/common/math/LongMath;->maxLog10ForLeadingZeros:[B
@@ -1925,6 +1889,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     int-to-long v0, p2
 
     .line 1
@@ -1942,6 +1909,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const-wide/16 v0, 0x0
 
     cmp-long v2, p2, v0
@@ -1955,12 +1925,11 @@
 
     if-ltz v0, :cond_0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     add-long/2addr p0, p2
 
-    :goto_0
     return-wide p0
 
     .line 3
@@ -2008,6 +1977,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const-string v0, "exponent"
 
     invoke-static {v0, p2}, Lcom/google/common/math/MathPreconditions;->checkNonNegative(Ljava/lang/String;I)I
@@ -2052,7 +2024,9 @@
 
     if-ge p2, v0, :cond_0
 
-    shl-long v4, v2, p2
+    shl-long p0, v2, p2
+
+    return-wide p0
 
     :cond_0
     return-wide v4
@@ -2070,26 +2044,22 @@
     :cond_3
     if-nez p2, :cond_4
 
-    goto :goto_0
+    return-wide v2
 
     :cond_4
-    move-wide v2, v4
-
-    :goto_0
-    return-wide v2
+    return-wide v4
 
     :cond_5
     and-int/lit8 p0, p2, 0x1
 
     if-nez p0, :cond_6
 
-    goto :goto_1
+    return-wide v2
 
     :cond_6
-    const-wide/16 v2, -0x1
+    const-wide/16 p0, -0x1
 
-    :goto_1
-    return-wide v2
+    return-wide p0
 
     :cond_7
     if-ge p2, v0, :cond_9
@@ -2100,14 +2070,13 @@
 
     shl-long p0, v2, p2
 
-    goto :goto_2
+    return-wide p0
 
     :cond_8
     shl-long p0, v2, p2
 
     neg-long p0, p0
 
-    :goto_2
     return-wide p0
 
     :cond_9
@@ -2116,7 +2085,7 @@
     :cond_a
     move-wide v4, v2
 
-    :goto_3
+    :goto_0
     if-eqz p2, :cond_d
 
     if-eq p2, v1, :cond_c
@@ -2127,19 +2096,19 @@
 
     move-wide v6, v2
 
-    goto :goto_4
+    goto :goto_1
 
     :cond_b
     move-wide v6, p0
 
-    :goto_4
+    :goto_1
     mul-long/2addr v4, v6
 
     mul-long/2addr p0, p0
 
     shr-int/lit8 p2, p2, 0x1
 
-    goto :goto_3
+    goto :goto_0
 
     :cond_c
     mul-long/2addr v4, p0
@@ -2149,8 +2118,11 @@
 .end method
 
 .method public static roundToDouble(JLjava/math/RoundingMode;)D
-    .locals 20
+    .locals 22
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     move-wide/from16 v0, p0
@@ -2185,6 +2157,8 @@
 
     const-string v11, "impossible"
 
+    const-wide/16 v12, 0x0
+
     packed-switch v10, :pswitch_data_0
 
     new-instance v0, Ljava/lang/AssertionError;
@@ -2200,63 +2174,69 @@
 
     move-result-wide v14
 
+    move-wide/from16 v16, v6
+
     invoke-static {v14, v15}, Ljava/lang/Math;->ceil(D)D
 
-    move-result-wide v12
+    move-result-wide v6
 
-    double-to-long v12, v12
+    double-to-long v6, v6
 
     goto :goto_1
 
     :cond_1
+    move-wide/from16 v16, v6
+
     invoke-static {v2, v3}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
 
-    move-result-wide v12
+    move-result-wide v6
 
-    invoke-static {v12, v13}, Ljava/lang/Math;->floor(D)D
+    invoke-static {v6, v7}, Ljava/lang/Math;->floor(D)D
 
     move-result-wide v14
 
     double-to-long v14, v14
 
-    move-wide/from16 v18, v4
-
-    move-wide v4, v14
+    move-wide/from16 v20, v14
 
     move-wide v14, v2
 
-    move-wide v2, v12
+    move-wide v2, v6
 
-    move-wide/from16 v12, v18
+    move-wide v6, v4
+
+    move-wide/from16 v4, v20
 
     :goto_1
     sub-long v4, v0, v4
 
-    sub-long v16, v12, v0
+    sub-long v18, v6, v0
 
-    cmp-long v6, v12, v6
+    cmp-long v6, v6, v16
 
     const-wide/16 v7, 0x1
 
     if-nez v6, :cond_2
 
-    add-long v16, v16, v7
+    add-long v18, v18, v7
 
     :cond_2
-    move-wide/from16 v12, v16
+    move-wide/from16 v16, v7
 
-    invoke-static {v4, v5, v12, v13}, Lcom/google/common/primitives/Longs;->compare(JJ)I
+    move-wide/from16 v7, v18
+
+    invoke-static {v4, v5, v7, v8}, Lcom/google/common/primitives/Longs;->compare(JJ)I
 
     move-result v4
 
     if-gez v4, :cond_3
 
-    return-wide v2
+    goto :goto_2
 
     :cond_3
     if-lez v4, :cond_4
 
-    return-wide v14
+    goto :goto_3
 
     :cond_4
     invoke-virtual/range {p2 .. p2}, Ljava/lang/Enum;->ordinal()I
@@ -2267,71 +2247,72 @@
 
     const/4 v5, 0x6
 
-    if-eq v4, v5, :cond_9
+    if-eq v4, v5, :cond_7
 
     const/4 v5, 0x7
 
-    if-eq v4, v5, :cond_7
+    if-eq v4, v5, :cond_6
 
     const/16 v0, 0x8
 
-    if-ne v4, v0, :cond_6
+    if-ne v4, v0, :cond_5
 
     invoke-static {v2, v3}, Lcom/google/common/math/DoubleUtils;->getSignificand(D)J
 
     move-result-wide v0
 
-    and-long/2addr v0, v7
+    and-long v0, v0, v16
 
-    const-wide/16 v4, 0x0
+    cmp-long v0, v0, v12
 
-    cmp-long v0, v0, v4
-
-    if-nez v0, :cond_5
+    if-nez v0, :cond_9
 
     goto :goto_2
 
     :cond_5
-    move-wide v2, v14
-
-    :goto_2
-    return-wide v2
-
-    :cond_6
     new-instance v0, Ljava/lang/AssertionError;
 
     invoke-direct {v0, v11}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
 
     throw v0
 
-    :cond_7
-    const-wide/16 v4, 0x0
-
-    cmp-long v0, v0, v4
+    :cond_6
+    cmp-long v0, v0, v12
 
     if-ltz v0, :cond_8
 
-    move-wide v2, v14
+    goto :goto_3
+
+    :cond_7
+    cmp-long v0, v0, v12
+
+    if-ltz v0, :cond_9
 
     :cond_8
+    :goto_2
     return-wide v2
 
     :cond_9
-    const-wide/16 v4, 0x0
-
-    cmp-long v0, v0, v4
-
-    if-ltz v0, :cond_a
-
-    goto :goto_3
-
-    :cond_a
-    move-wide v2, v14
-
     :goto_3
-    return-wide v2
+    return-wide v14
 
     :pswitch_1
+    if-gtz v8, :cond_a
+
+    goto :goto_4
+
+    :cond_a
+    invoke-static {v2, v3}, Ljava/lang/Math;->nextUp(D)D
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :pswitch_2
+    cmp-long v0, v0, v12
+
+    if-ltz v0, :cond_c
+
     if-gtz v8, :cond_b
 
     goto :goto_4
@@ -2339,102 +2320,79 @@
     :cond_b
     invoke-static {v2, v3}, Ljava/lang/Math;->nextUp(D)D
 
-    move-result-wide v2
+    move-result-wide v0
 
-    :goto_4
-    return-wide v2
-
-    :pswitch_2
-    const-wide/16 v4, 0x0
-
-    cmp-long v0, v0, v4
-
-    if-ltz v0, :cond_d
-
-    if-gtz v8, :cond_c
-
-    goto :goto_5
+    return-wide v0
 
     :cond_c
-    invoke-static {v2, v3}, Ljava/lang/Math;->nextUp(D)D
+    if-ltz v8, :cond_d
 
-    move-result-wide v2
-
-    :goto_5
-    return-wide v2
+    goto :goto_4
 
     :cond_d
+    invoke-static {v2, v3}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :pswitch_3
     if-ltz v8, :cond_e
 
-    goto :goto_6
+    goto :goto_4
 
     :cond_e
     invoke-static {v2, v3}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
 
-    move-result-wide v2
+    move-result-wide v0
 
-    :goto_6
-    return-wide v2
+    return-wide v0
 
-    :pswitch_3
+    :pswitch_4
+    cmp-long v0, v0, v12
+
+    if-ltz v0, :cond_10
+
     if-ltz v8, :cond_f
 
-    goto :goto_7
+    goto :goto_4
 
     :cond_f
     invoke-static {v2, v3}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
 
-    move-result-wide v2
+    move-result-wide v0
 
-    :goto_7
-    return-wide v2
-
-    :pswitch_4
-    const-wide/16 v4, 0x0
-
-    cmp-long v0, v0, v4
-
-    if-ltz v0, :cond_11
-
-    if-ltz v8, :cond_10
-
-    goto :goto_8
+    return-wide v0
 
     :cond_10
-    invoke-static {v2, v3}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
+    if-gtz v8, :cond_11
 
-    move-result-wide v2
-
-    :goto_8
+    :goto_4
     return-wide v2
 
     :cond_11
-    if-gtz v8, :cond_12
-
-    goto :goto_9
-
-    :cond_12
     invoke-static {v2, v3}, Ljava/lang/Math;->nextUp(D)D
 
-    move-result-wide v2
+    move-result-wide v0
 
-    :goto_9
-    return-wide v2
+    return-wide v0
 
     :pswitch_5
-    if-nez v8, :cond_13
+    if-nez v8, :cond_12
 
     const/4 v0, 0x1
 
-    goto :goto_a
+    goto :goto_5
 
-    :cond_13
+    :cond_12
     const/4 v0, 0x0
 
-    :goto_a
+    :goto_5
     invoke-static {v0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
     return-wide v2
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -2451,8 +2409,6 @@
 
 .method public static saturatedAdd(JJ)J
     .locals 5
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     add-long v0, p0, p2
 
@@ -2509,8 +2465,6 @@
 
 .method public static saturatedMultiply(JJ)J
     .locals 9
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     invoke-static {p0, p1}, Ljava/lang/Long;->numberOfLeadingZeros(J)I
 
@@ -2602,7 +2556,7 @@
 
     if-eqz v0, :cond_4
 
-    return-wide v2
+    goto :goto_2
 
     :cond_4
     mul-long v4, p0, p2
@@ -2615,20 +2569,19 @@
 
     if-nez p0, :cond_5
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
+    :goto_2
     return-wide v2
 
     :cond_6
-    :goto_2
+    :goto_3
     return-wide v4
 .end method
 
 .method public static saturatedPow(JI)J
     .locals 12
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const-string v0, "exponent"
 
@@ -2718,26 +2671,22 @@
     :cond_5
     if-nez p2, :cond_6
 
-    goto :goto_2
+    return-wide v6
 
     :cond_6
-    const-wide/16 v6, 0x0
+    const-wide/16 p0, 0x0
 
-    :goto_2
-    return-wide v6
+    return-wide p0
 
     :cond_7
     and-int/lit8 p0, p2, 0x1
 
     if-nez p0, :cond_8
 
-    goto :goto_3
+    return-wide v6
 
     :cond_8
-    move-wide v6, v0
-
-    :goto_3
-    return-wide v6
+    return-wide v0
 
     :cond_9
     const/16 p0, 0x40
@@ -2759,12 +2708,11 @@
 
     shl-long p0, v6, p2
 
-    goto :goto_4
+    return-wide p0
 
     :cond_b
     shl-long p0, v0, p2
 
-    :goto_4
     return-wide p0
 
     :cond_c
@@ -2779,7 +2727,7 @@
     add-long/2addr v8, v4
 
     :cond_d
-    :goto_5
+    :goto_2
     if-eqz p2, :cond_13
 
     if-eq p2, v2, :cond_12
@@ -2807,12 +2755,12 @@
 
     move v0, v2
 
-    goto :goto_6
+    goto :goto_3
 
     :cond_f
     move v0, v1
 
-    :goto_6
+    :goto_3
     const-wide v3, 0xb504f333L
 
     cmp-long v3, p0, v3
@@ -2821,12 +2769,12 @@
 
     move v3, v2
 
-    goto :goto_7
+    goto :goto_4
 
     :cond_10
     move v3, v1
 
-    :goto_7
+    :goto_4
     or-int/2addr v0, v3
 
     if-eqz v0, :cond_11
@@ -2836,7 +2784,7 @@
     :cond_11
     mul-long/2addr p0, p0
 
-    goto :goto_5
+    goto :goto_2
 
     :cond_12
     invoke-static {v6, v7, p0, p1}, Lcom/google/common/math/LongMath;->saturatedMultiply(JJ)J
@@ -2851,8 +2799,6 @@
 
 .method public static saturatedSubtract(JJ)J
     .locals 5
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     sub-long v0, p0, p2
 
@@ -2910,6 +2856,9 @@
 .method public static sqrt(JLjava/math/RoundingMode;)J
     .locals 8
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-string/jumbo v0, "x"
@@ -2998,27 +2947,26 @@
 
     add-long/2addr v0, v4
 
-    :cond_2
     return-wide v0
 
     :pswitch_2
     cmp-long p0, p0, v2
 
-    if-gez p0, :cond_3
+    if-gez p0, :cond_2
 
     sub-long/2addr v0, v4
 
-    :cond_3
+    :cond_2
     return-wide v0
 
     :pswitch_3
     cmp-long p0, v2, p0
 
-    if-nez p0, :cond_4
+    if-nez p0, :cond_3
 
     move v6, v7
 
-    :cond_4
+    :cond_3
     invoke-static {v6}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
     return-wide v0

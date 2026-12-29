@@ -78,183 +78,171 @@
 
     new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v0, v1
+    const-string v0, "Invite Connection SUCCESS"
 
-    const-string v2, "Invite Connection SUCCESS"
+    const-string v2, "INVITE_CONNECTION_SUCCESS"
 
-    const-string v3, "INVITE_CONNECTION_SUCCESS"
+    const/4 v3, 0x0
 
-    const/4 v4, 0x0
+    const/16 v4, 0x10
 
-    const/16 v15, 0x10
-
-    invoke-direct {v1, v3, v4, v15, v2}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v1, v2, v3, v4, v0}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_CONNECTION_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
     new-instance v2, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v1, v2
+    const-string v0, "Abort InvitationCode SUCCESS"
 
-    const-string v3, "Abort InvitationCode SUCCESS"
-
-    const-string v4, "ABORT_INVITATION_SUCCESS"
+    const-string v3, "ABORT_INVITATION_SUCCESS"
 
     const/4 v5, 0x1
 
-    const/16 v14, 0x11
+    const/16 v6, 0x11
 
-    invoke-direct {v2, v4, v5, v14, v3}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v2, v3, v5, v6, v0}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v2, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->ABORT_INVITATION_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
     new-instance v3, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v2, v3
-
-    const/16 v4, 0x14
+    const/16 v0, 0x14
 
     const-string v5, "Accept Invitation SUCCESS"
 
-    const-string v6, "ACCEPT_INVITATION_SUCCESS"
+    const-string v7, "ACCEPT_INVITATION_SUCCESS"
 
-    const/4 v7, 0x2
+    const/4 v8, 0x2
 
-    invoke-direct {v3, v6, v7, v4, v5}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v3, v7, v8, v0, v5}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v3, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->ACCEPT_INVITATION_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    new-instance v4, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
-
-    move-object v3, v4
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
     const/16 v5, 0x15
 
-    const-string v6, "Deny Invitation SUCCESS"
+    const-string v7, "Deny Invitation SUCCESS"
 
-    const-string v7, "DENY_INVITATION_SUCCESS"
+    const-string v8, "DENY_INVITATION_SUCCESS"
 
-    const/4 v8, 0x3
+    const/4 v9, 0x3
 
-    invoke-direct {v4, v7, v8, v5, v6}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v8, v9, v5, v7}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v4, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->DENY_INVITATION_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->DENY_INVITATION_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
     new-instance v5, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v4, v5
+    const/16 v7, 0x16
 
-    const/16 v6, 0x16
+    const-string v8, "Receive Invitation SUCCESS"
 
-    const-string v7, "Receive Invitation SUCCESS"
+    const-string v9, "RECEIVE_INVITATION_SUCCESS"
 
-    const-string v8, "RECEIVE_INVITATION_SUCCESS"
+    const/4 v10, 0x4
 
-    const/4 v9, 0x4
-
-    invoke-direct {v5, v8, v9, v6, v7}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v5, v9, v10, v7, v8}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v5, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->RECEIVE_INVITATION_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    new-instance v6, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
-
-    move-object v5, v6
-
-    const/16 v7, 0x17
-
-    const-string v8, "Connection resources released"
-
-    const-string v9, "INV_CONNECTION_RESOURCES_RELEASED"
-
-    const/4 v10, 0x5
-
-    invoke-direct {v6, v9, v10, v7, v8}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v6, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INV_CONNECTION_RESOURCES_RELEASED:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
-
     new-instance v7, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v6, v7
+    const/16 v8, 0x17
 
-    const/16 v8, 0x12
+    const-string v9, "Connection resources released"
 
-    const-string v9, "WLAN server started"
+    const-string v10, "INV_CONNECTION_RESOURCES_RELEASED"
 
-    const-string v10, "WLAN_SERVER_STARTED"
-
-    const/4 v11, 0x6
+    const/4 v11, 0x5
 
     invoke-direct {v7, v10, v11, v8, v9}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
+    sput-object v7, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INV_CONNECTION_RESOURCES_RELEASED:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+
+    move-object v8, v7
+
+    new-instance v7, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+
+    const/16 v9, 0x12
+
+    const-string v10, "WLAN server started"
+
+    const-string v11, "WLAN_SERVER_STARTED"
+
+    const/4 v12, 0x6
+
+    invoke-direct {v7, v11, v12, v9, v10}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
     sput-object v7, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->WLAN_SERVER_STARTED:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+
+    move-object v9, v8
 
     new-instance v8, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v7, v8
+    const/16 v10, 0x13
 
-    const/16 v9, 0x13
+    const-string v11, "WLAN server stopped"
 
-    const-string v10, "WLAN server stopped"
+    const-string v12, "WLAN_SERVER_STOPPED"
 
-    const-string v11, "WLAN_SERVER_STOPPED"
+    const/4 v13, 0x7
 
-    const/4 v12, 0x7
-
-    invoke-direct {v8, v11, v12, v9, v10}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v8, v12, v13, v10, v11}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v8, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->WLAN_SERVER_STOPPED:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
+    move-object v10, v9
+
     new-instance v9, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v8, v9
+    const/16 v11, -0x84
 
-    const/16 v10, -0x84
+    const-string v12, "WLAN server create error"
 
-    const-string v11, "WLAN server create error"
+    const-string v13, "INVITE_ERR_WLAN_SERVER_CREATE_ERROR"
 
-    const-string v12, "INVITE_ERR_WLAN_SERVER_CREATE_ERROR"
+    const/16 v14, 0x8
 
-    const/16 v13, 0x8
-
-    invoke-direct {v9, v12, v13, v10, v11}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v9, v13, v14, v11, v12}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v9, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_ERR_WLAN_SERVER_CREATE_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
+    move-object v11, v10
+
     new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v9, v10
+    const/16 v12, -0x86
 
-    const/16 v11, -0x86
+    const-string v13, "General inviting connection error"
 
-    const-string v12, "General inviting connection error"
+    const-string v14, "INVITE_CONNECTION_ERROR"
 
-    const-string v13, "INVITE_CONNECTION_ERROR"
+    const/16 v15, 0x9
 
-    const/16 v14, 0x9
-
-    invoke-direct {v10, v13, v14, v11, v12}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v10, v14, v15, v12, v13}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_CONNECTION_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
+    move-object v12, v11
+
     new-instance v11, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v10, v11
+    const/16 v13, -0x87
 
-    const/16 v12, -0x87
+    const-string v14, "Inviting connection is timeout and aborted"
 
-    const-string v13, "Inviting connection is timeout and aborted"
+    const-string v15, "INVITE_CONNECTION_TIMEOUT"
 
-    const-string v14, "INVITE_CONNECTION_TIMEOUT"
+    const/16 v6, 0xa
 
-    const/16 v15, 0xa
-
-    invoke-direct {v11, v14, v15, v12, v13}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v11, v15, v6, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v11, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_CONNECTION_TIMEOUT:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+    move-object v6, v12
 
-    move-object v11, v12
+    new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
     const/16 v13, -0x88
 
@@ -262,123 +250,109 @@
 
     const-string v15, "ABORT_INVITATION_ERROR"
 
-    move-object/from16 v18, v0
+    const/16 v4, 0xb
 
-    const/16 v0, 0xb
-
-    invoke-direct {v12, v15, v0, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v12, v15, v4, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v12, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->ABORT_INVITATION_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+    new-instance v13, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v12, v0
-
-    const/16 v13, -0x89
+    const/16 v4, -0x89
 
     const-string v14, "Invite Busy"
 
     const-string v15, "INVITE_BUSY"
 
-    move-object/from16 v19, v1
+    move-object/from16 v18, v0
 
-    const/16 v1, 0xc
+    const/16 v0, 0xc
 
-    invoke-direct {v0, v15, v1, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v13, v15, v0, v4, v14}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_BUSY:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+    sput-object v13, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_BUSY:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+    new-instance v14, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object v13, v0
+    const/16 v0, -0x8a
 
-    const/16 v1, -0x8a
-
-    const-string v14, "Not In Inviting"
+    const-string v4, "Not In Inviting"
 
     const-string v15, "NOT_IN_INVITING"
 
+    move-object/from16 v19, v1
+
+    const/16 v1, 0xd
+
+    invoke-direct {v14, v15, v1, v0, v4}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v14, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->NOT_IN_INVITING:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+
+    new-instance v15, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+
+    const/16 v0, -0x8f
+
+    const-string v1, "WLAN channel occupied"
+
+    const-string v4, "INV_ERR_WLAN_CHANNEL_OCCUPIED"
+
     move-object/from16 v20, v2
 
-    const/16 v2, 0xd
+    const/16 v2, 0xe
 
-    invoke-direct {v0, v15, v2, v1, v14}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v15, v4, v2, v0, v1}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->NOT_IN_INVITING:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+    sput-object v15, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INV_ERR_WLAN_CHANNEL_OCCUPIED:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    const/16 v1, 0x11
+    const/16 v1, -0x92
 
-    move-object v14, v0
+    const-string v2, "WLAN WiFi Director not support"
 
-    const/16 v2, -0x8f
-
-    const-string v15, "WLAN channel occupied"
-
-    const-string v1, "INV_ERR_WLAN_CHANNEL_OCCUPIED"
+    const-string v4, "INV_ERR_WLAN_WFD_NOT_SUPPORT"
 
     move-object/from16 v21, v3
 
-    const/16 v3, 0xe
+    const/16 v3, 0xf
 
-    invoke-direct {v0, v1, v3, v2, v15}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INV_ERR_WLAN_CHANNEL_OCCUPIED:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
-
-    const/16 v1, 0x10
-
-    move-object v15, v0
-
-    const/16 v2, -0x92
-
-    const-string v3, "WLAN WiFi Director not support"
-
-    const-string v1, "INV_ERR_WLAN_WFD_NOT_SUPPORT"
-
-    move-object/from16 v22, v4
-
-    const/16 v4, 0xf
-
-    invoke-direct {v0, v1, v4, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v4, v3, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INV_ERR_WLAN_WFD_NOT_SUPPORT:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+
+    const/16 v2, -0x99
+
+    const-string v3, "WLAN channel not supported"
+
+    const-string v4, "INVITE_ERR_WLAN_CHANNEL_NOT_SUPPORT"
+
+    move-object/from16 v22, v0
+
+    const/16 v0, 0x10
+
+    invoke-direct {v1, v4, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_ERR_WLAN_CHANNEL_NOT_SUPPORT:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object/from16 v16, v0
+    const/16 v2, -0x270f
 
-    const/16 v1, -0x99
+    const-string v3, "Unknown invitation error"
 
-    const-string v2, "WLAN channel not supported"
+    const-string v4, "INV_UNKNOWN"
 
-    const-string v3, "INVITE_ERR_WLAN_CHANNEL_NOT_SUPPORT"
+    move-object/from16 v17, v1
 
-    const/16 v4, 0x10
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INVITE_ERR_WLAN_CHANNEL_NOT_SUPPORT:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
-
-    move-object/from16 v17, v0
-
-    const/16 v1, -0x270f
-
-    const-string v2, "Unknown invitation error"
-
-    const-string v3, "INV_UNKNOWN"
-
-    const/16 v4, 0x11
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v4, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;->INV_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
-    move-object/from16 v0, v18
+    move-object/from16 v4, v18
 
     move-object/from16 v1, v19
 
@@ -386,9 +360,11 @@
 
     move-object/from16 v3, v21
 
-    move-object/from16 v4, v22
+    move-object/from16 v16, v22
 
-    filled-new-array/range {v0 .. v17}, [Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
+    move-object/from16 v18, v0
+
+    filled-new-array/range {v1 .. v18}, [Lcom/xiaomi/idm/constant/ResponseCode$InvitationCode;
 
     move-result-object v0
 
@@ -483,7 +459,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

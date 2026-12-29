@@ -184,7 +184,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "orders"
+    const-string/jumbo v0, "orders"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -265,7 +265,7 @@
 
     if-nez v0, :cond_1
 
-    return v1
+    goto :goto_0
 
     :cond_1
     iget-boolean v0, p0, Landroidx/room/util/TableInfo$Index;->unique:Z
@@ -276,7 +276,7 @@
 
     if-eq v0, v2, :cond_2
 
-    return v1
+    goto :goto_0
 
     :cond_2
     iget-object v0, p0, Landroidx/room/util/TableInfo$Index;->columns:Ljava/util/List;
@@ -289,7 +289,7 @@
 
     if-nez v0, :cond_3
 
-    return v1
+    goto :goto_0
 
     :cond_3
     iget-object v0, p0, Landroidx/room/util/TableInfo$Index;->orders:Ljava/util/List;
@@ -302,6 +302,7 @@
 
     if-nez v0, :cond_4
 
+    :goto_0
     return v1
 
     :cond_4
@@ -309,7 +310,7 @@
 
     const-string v2, "index_"
 
-    invoke-static {v0, v2, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v0, v2, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -317,11 +318,11 @@
 
     iget-object p0, p1, Landroidx/room/util/TableInfo$Index;->name:Ljava/lang/String;
 
-    invoke-static {p0, v2, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p0, v2, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_5
     iget-object p0, p0, Landroidx/room/util/TableInfo$Index;->name:Ljava/lang/String;
@@ -332,7 +333,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -345,7 +345,7 @@
 
     const-string v2, "index_"
 
-    invoke-static {v0, v2, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v0, v2, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -363,23 +363,21 @@
     move-result v0
 
     :goto_0
-    mul-int/lit8 v0, v0, 0x1f
+    const/16 v1, 0x1f
 
-    iget-boolean v1, p0, Landroidx/room/util/TableInfo$Index;->unique:Z
+    mul-int/2addr v0, v1
 
-    add-int/2addr v0, v1
+    iget-boolean v2, p0, Landroidx/room/util/TableInfo$Index;->unique:Z
 
-    mul-int/lit8 v0, v0, 0x1f
+    add-int/2addr v0, v2
 
-    iget-object v1, p0, Landroidx/room/util/TableInfo$Index;->columns:Ljava/util/List;
+    mul-int/2addr v0, v1
 
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+    iget-object v2, p0, Landroidx/room/util/TableInfo$Index;->columns:Ljava/util/List;
 
-    move-result v1
+    invoke-static {v0, v1, v2}, LC/X2;->a(IILjava/util/List;)I
 
-    add-int/2addr v1, v0
-
-    mul-int/lit8 v1, v1, 0x1f
+    move-result v0
 
     iget-object p0, p0, Landroidx/room/util/TableInfo$Index;->orders:Ljava/util/List;
 
@@ -387,7 +385,7 @@
 
     move-result p0
 
-    add-int/2addr p0, v1
+    add-int/2addr p0, v0
 
     return p0
 .end method

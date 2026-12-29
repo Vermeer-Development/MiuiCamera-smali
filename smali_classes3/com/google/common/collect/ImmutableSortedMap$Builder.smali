@@ -161,6 +161,48 @@
     return-object p0
 .end method
 
+.method public bridge synthetic buildKeepingLast()Lcom/google/common/collect/ImmutableMap;
+    .locals 0
+    .annotation build Lcom/google/errorprone/annotations/DoNotCall;
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/common/collect/ImmutableSortedMap$Builder;->buildKeepingLast()Lcom/google/common/collect/ImmutableSortedMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final buildKeepingLast()Lcom/google/common/collect/ImmutableSortedMap;
+    .locals 1
+    .annotation build Lcom/google/errorprone/annotations/DoNotCall;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/common/collect/ImmutableSortedMap<",
+            "TK;TV;>;"
+        }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 2
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string v0, "ImmutableSortedMap.Builder does not yet implement buildKeepingLast()"
+
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
 .method public bridge synthetic buildOrThrow()Lcom/google/common/collect/ImmutableMap;
     .locals 0
 
@@ -239,52 +281,40 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    aget-object v2, v0, v4
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    const-string v3, "keys required to be distinct but compared as equal: "
 
-    move-result-object v2
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    aget-object v3, v0, v4
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v3, " and "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     aget-object v0, v0, v1
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v2}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x39
-
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
-
-    move-result v3
-
-    add-int/2addr v3, v1
-
-    const-string v1, "keys required to be distinct but compared as equal: "
-
-    const-string v4, " and "
-
-    .line 9
-    invoke-static {v1, v2, v4, v3, v0}, LA/T;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 10
     invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
-    .line 11
+    .line 9
     :cond_1
     :goto_1
     iget-object v3, p0, Lcom/google/common/collect/ImmutableSortedMap$Builder;->keys:[Ljava/lang/Object;
 
     aget-object v3, v3, v1
 
-    .line 12
+    .line 10
     invoke-static {v3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     iget-object v4, p0, Lcom/google/common/collect/ImmutableSortedMap$Builder;->comparator:Ljava/util/Comparator;
@@ -293,7 +323,7 @@
 
     move-result v3
 
-    .line 13
+    .line 11
     iget-object v4, p0, Lcom/google/common/collect/ImmutableSortedMap$Builder;->values:[Ljava/lang/Object;
 
     aget-object v4, v4, v1
@@ -306,13 +336,13 @@
 
     goto :goto_0
 
-    .line 14
+    .line 12
     :cond_2
     new-instance v1, Lcom/google/common/collect/ImmutableSortedMap;
 
     new-instance v3, Lcom/google/common/collect/RegularImmutableSortedSet;
 
-    .line 15
+    .line 13
     invoke-static {v0}, Lcom/google/common/collect/ImmutableList;->asImmutableList([Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
 
     move-result-object v0
@@ -321,7 +351,7 @@
 
     invoke-direct {v3, v0, p0}, Lcom/google/common/collect/RegularImmutableSortedSet;-><init>(Lcom/google/common/collect/ImmutableList;Ljava/util/Comparator;)V
 
-    .line 16
+    .line 14
     invoke-static {v2}, Lcom/google/common/collect/ImmutableList;->asImmutableList([Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
 
     move-result-object p0
@@ -330,7 +360,7 @@
 
     return-object v1
 
-    .line 17
+    .line 15
     :cond_3
     iget-object v0, p0, Lcom/google/common/collect/ImmutableSortedMap$Builder;->comparator:Ljava/util/Comparator;
 
@@ -352,7 +382,7 @@
 
     return-object p0
 
-    .line 18
+    .line 16
     :cond_4
     iget-object p0, p0, Lcom/google/common/collect/ImmutableSortedMap$Builder;->comparator:Ljava/util/Comparator;
 
@@ -421,9 +451,6 @@
 
 .method public bridge synthetic orderEntriesByValue(Ljava/util/Comparator;)Lcom/google/common/collect/ImmutableMap$Builder;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -444,9 +471,6 @@
 
 .method public final orderEntriesByValue(Ljava/util/Comparator;)Lcom/google/common/collect/ImmutableSortedMap$Builder;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -569,9 +593,6 @@
 
 .method public bridge synthetic putAll(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableMap$Builder;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -598,9 +619,6 @@
 
 .method public putAll(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableSortedMap$Builder;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 

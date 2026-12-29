@@ -39,7 +39,7 @@
         "([Ljava/lang/String;)Z",
         "Landroidx/core/app/ComponentActivity$ExtraData;",
         "extraData",
-        "Lkf/A;",
+        "Lnf/x;",
         "putExtraData",
         "(Landroidx/core/app/ComponentActivity$ExtraData;)V",
         "Landroid/os/Bundle;",
@@ -219,7 +219,7 @@
 
     if-lt p1, v0, :cond_4
 
-    move p0, v1
+    return v1
 
     :cond_4
     return p0
@@ -242,7 +242,7 @@
 
     if-lt p1, v0, :cond_6
 
-    move p0, v1
+    return v1
 
     :cond_6
     :goto_0
@@ -262,7 +262,7 @@
 
 
 # virtual methods
-.method public Mi()V
+.method public Ni()V
     .locals 0
 
     invoke-virtual {p0}, Landroidx/core/app/ComponentActivity;->finish()V
@@ -297,14 +297,13 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p0, v0, p0, p1}, Landroidx/core/view/KeyEventDispatcher;->dispatchKeyEvent(Landroidx/core/view/KeyEventDispatcher$Component;Landroid/view/View;Landroid/view/Window$Callback;Landroid/view/KeyEvent;)Z
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -335,14 +334,13 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-super {p0, p1}, Landroid/app/Activity;->dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -404,7 +402,7 @@
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    const-string v0, "outState"
+    const-string/jumbo v0, "outState"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -82,7 +82,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "placeholderIntent"
+    const-string/jumbo v0, "placeholderIntent"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -93,7 +93,7 @@
     iput-object p2, p0, Landroidx/window/embedding/SplitPlaceholderRule;->placeholderIntent:Landroid/content/Intent;
 
     .line 4
-    invoke-static {p1}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p1}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p1
 
@@ -103,70 +103,40 @@
 .end method
 
 .method public synthetic constructor <init>(Ljava/util/Set;Landroid/content/Intent;IIFIILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 9
+    .locals 1
 
-    and-int/lit8 v0, p7, 0x4
+    and-int/lit8 p8, p7, 0x4
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    if-eqz v0, :cond_0
+    if-eqz p8, :cond_0
 
-    move v5, v1
-
-    goto :goto_0
+    move p3, v0
 
     :cond_0
-    move v5, p3
+    and-int/lit8 p8, p7, 0x8
 
-    :goto_0
-    and-int/lit8 v0, p7, 0x8
+    if-eqz p8, :cond_1
 
-    if-eqz v0, :cond_1
-
-    move v6, v1
-
-    goto :goto_1
+    move p4, v0
 
     :cond_1
-    move v6, p4
+    and-int/lit8 p8, p7, 0x10
 
-    :goto_1
-    and-int/lit8 v0, p7, 0x10
+    if-eqz p8, :cond_2
 
-    if-eqz v0, :cond_2
-
-    const/high16 v0, 0x3f000000    # 0.5f
-
-    move v7, v0
-
-    goto :goto_2
+    const/high16 p5, 0x3f000000    # 0.5f
 
     :cond_2
-    move v7, p5
+    and-int/lit8 p7, p7, 0x20
 
-    :goto_2
-    and-int/lit8 v0, p7, 0x20
+    if-eqz p7, :cond_3
 
-    if-eqz v0, :cond_3
-
-    const/4 v0, 0x3
-
-    move v8, v0
-
-    goto :goto_3
-
-    :cond_3
-    move v8, p6
-
-    :goto_3
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move-object v4, p2
+    const/4 p6, 0x3
 
     .line 1
-    invoke-direct/range {v2 .. v8}, Landroidx/window/embedding/SplitPlaceholderRule;-><init>(Ljava/util/Set;Landroid/content/Intent;IIFI)V
+    :cond_3
+    invoke-direct/range {p0 .. p6}, Landroidx/window/embedding/SplitPlaceholderRule;-><init>(Ljava/util/Set;Landroid/content/Intent;IIFI)V
 
     return-void
 .end method
@@ -312,9 +282,9 @@
 
     invoke-interface {v0, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
-    new-instance p1, Landroidx/window/embedding/SplitPlaceholderRule;
+    new-instance v2, Landroidx/window/embedding/SplitPlaceholderRule;
 
-    invoke-static {v0}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v0}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v3
 
@@ -336,9 +306,7 @@
 
     move-result v8
 
-    move-object v2, p1
-
     invoke-direct/range {v2 .. v8}, Landroidx/window/embedding/SplitPlaceholderRule;-><init>(Ljava/util/Set;Landroid/content/Intent;IIFI)V
 
-    return-object p1
+    return-object v2
 .end method

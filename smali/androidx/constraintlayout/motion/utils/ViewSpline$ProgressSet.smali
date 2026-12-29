@@ -52,14 +52,14 @@
 
     invoke-virtual {p1, p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setProgress(F)V
 
-    goto :goto_3
+    return-void
 
     :cond_0
     iget-boolean v2, p0, Landroidx/constraintlayout/motion/utils/ViewSpline$ProgressSet;->mNoMethod:Z
 
     if-eqz v2, :cond_1
 
-    return-void
+    goto :goto_3
 
     :cond_1
     :try_start_0

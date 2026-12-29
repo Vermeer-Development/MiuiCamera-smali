@@ -27,13 +27,13 @@
         "Landroidx/datastore/core/SharedCounter;",
         "createCounterFromFd",
         "(Landroid/os/ParcelFileDescriptor;)Landroidx/datastore/core/SharedCounter;",
-        "Lkf/A;",
+        "Lnf/x;",
         "loadLib",
         "Lkotlin/Function0;",
         "Ljava/io/File;",
         "produceFile",
         "create$datastore_core_release",
-        "(Lzf/a;)Landroidx/datastore/core/SharedCounter;",
+        "(LCf/a;)Landroidx/datastore/core/SharedCounter;",
         "create",
         "Landroidx/datastore/core/NativeSharedCounter;",
         "nativeSharedCounter",
@@ -131,12 +131,12 @@
 
 
 # virtual methods
-.method public final create$datastore_core_release(Lzf/a;)Landroidx/datastore/core/SharedCounter;
+.method public final create$datastore_core_release(LCf/a;)Landroidx/datastore/core/SharedCounter;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Ljava/io/File;",
             ">;)",
@@ -148,7 +148,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
 

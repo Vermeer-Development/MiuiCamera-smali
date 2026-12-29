@@ -550,7 +550,7 @@
 
     const-string v4, "htc_video_rotA-090"
 
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LC/P;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     const/16 v1, 0xb4
 
@@ -560,7 +560,7 @@
 
     const-string v4, "htc_video_rotA-270"
 
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v0, v2, v3, v4}, LC/P;->k(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     invoke-static {v0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
@@ -923,13 +923,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "cueTimesUs",
-            "cueClusterPositions"
-        }
-    .end annotation
-
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->cueTimesUs:Lcom/google/android/exoplayer2/util/LongArray;
 
     if-eqz v0, :cond_0
@@ -974,12 +967,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "currentTrack"
-        }
-    .end annotation
-
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     if-eqz p0, :cond_0
@@ -1014,11 +1001,6 @@
 
 .method private assertInitialized()V
     .locals 0
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "extractorOutput"
-        }
-    .end annotation
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->extractorOutput:Lcom/google/android/exoplayer2/extractor/ExtractorOutput;
 
@@ -1226,216 +1208,224 @@
 .end method
 
 .method private commitSampleToOutput(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;JIII)V
-    .locals 9
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "#1.output"
-        }
-    .end annotation
+    .locals 17
 
-    iget-object v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->trueHdSampleRechunker:Lcom/google/android/exoplayer2/extractor/TrueHdSampleRechunker;
+    move-object/from16 v0, p0
 
-    const/4 v8, 0x1
+    move-object/from16 v1, p1
 
-    if-eqz v0, :cond_0
+    iget-object v2, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->trueHdSampleRechunker:Lcom/google/android/exoplayer2/extractor/TrueHdSampleRechunker;
 
-    iget-object v1, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
+    const/4 v9, 0x1
 
-    iget-object v7, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->cryptoData:Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;
+    if-eqz v2, :cond_0
 
-    move-wide v2, p2
+    move-object v3, v2
 
-    move v4, p4
+    iget-object v2, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
-    move v5, p5
+    iget-object v8, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->cryptoData:Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;
 
-    move v6, p6
+    move/from16 v5, p4
 
-    invoke-virtual/range {v0 .. v7}, Lcom/google/android/exoplayer2/extractor/TrueHdSampleRechunker;->sampleMetadata(Lcom/google/android/exoplayer2/extractor/TrackOutput;JIIILcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;)V
+    move/from16 v6, p5
 
-    goto/16 :goto_4
+    move/from16 v7, p6
+
+    move-object v1, v3
+
+    move-wide/from16 v3, p2
+
+    invoke-virtual/range {v1 .. v8}, Lcom/google/android/exoplayer2/extractor/TrueHdSampleRechunker;->sampleMetadata(Lcom/google/android/exoplayer2/extractor/TrackOutput;JIIILcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;)V
+
+    goto/16 :goto_5
 
     :cond_0
-    const-string v0, "S_TEXT/UTF8"
+    const-string v2, "S_TEXT/UTF8"
 
-    iget-object v1, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
+    iget-object v3, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    const-string v0, "S_TEXT/ASS"
-
-    iget-object v1, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    const-string v0, "S_TEXT/WEBVTT"
-
-    iget-object v1, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_6
-
-    :cond_1
-    iget v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
-
-    const-string v1, "MatroskaExtractor"
-
-    if-le v0, v8, :cond_2
-
-    const-string v0, "Skipping subtitle sample in laced block."
-
-    invoke-static {v1, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_2
-
-    :cond_2
-    iget-wide v2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockDurationUs:J
-
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
-
-    cmp-long v0, v2, v4
-
-    if-nez v0, :cond_3
-
-    const-string v0, "Skipping subtitle sample with no duration."
-
-    invoke-static {v1, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_2
-
-    :cond_3
-    iget-object v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
-
-    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
-
-    move-result-object v1
-
-    invoke-static {v0, v2, v3, v1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->setSubtitleEndTime(Ljava/lang/String;J[B)V
-
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
-
-    move-result v0
-
-    :goto_0
-    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
-
-    move-result v1
-
-    if-ge v0, v1, :cond_5
-
-    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
-
-    move-result-object v1
-
-    aget-byte v1, v1, v0
-
-    if-nez v1, :cond_4
-
-    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    invoke-virtual {v1, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setLimit(I)V
-
-    goto :goto_1
-
-    :cond_4
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_0
-
-    :cond_5
-    :goto_1
-    iget-object v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
-
-    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
 
-    invoke-interface {v0, v1, v2}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
+    if-nez v2, :cond_1
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    const-string v2, "S_TEXT/ASS"
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+    iget-object v3, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
 
-    move-result v0
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    add-int/2addr p5, v0
+    move-result v2
 
-    :cond_6
-    :goto_2
-    const/high16 v0, 0x10000000
+    if-nez v2, :cond_1
 
-    and-int/2addr v0, p4
+    const-string v2, "S_TEXT/WEBVTT"
 
-    if-eqz v0, :cond_8
+    iget-object v3, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
 
-    iget v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-le v0, v8, :cond_7
+    move-result v2
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    if-eqz v2, :cond_3
 
-    const/4 v1, 0x0
+    :cond_1
+    iget v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset(I)V
+    const-string v3, "MatroskaExtractor"
+
+    if-le v2, v9, :cond_2
+
+    const-string v2, "Skipping subtitle sample in laced block."
+
+    invoke-static {v3, v2}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_2
+    iget-wide v4, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockDurationUs:J
+
+    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
+
+    cmp-long v2, v4, v6
+
+    if-nez v2, :cond_4
+
+    const-string v2, "Skipping subtitle sample with no duration."
+
+    invoke-static {v3, v2}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_3
+    :goto_0
+    move/from16 v2, p5
 
     goto :goto_3
 
+    :cond_4
+    iget-object v2, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
+
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+
+    move-result-object v3
+
+    invoke-static {v2, v4, v5, v3}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->setSubtitleEndTime(Ljava/lang/String;J[B)V
+
+    iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+
+    move-result v2
+
+    :goto_1
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+
+    move-result v3
+
+    if-ge v2, v3, :cond_6
+
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+
+    move-result-object v3
+
+    aget-byte v3, v3, v2
+
+    if-nez v3, :cond_5
+
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    invoke-virtual {v3, v2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setLimit(I)V
+
+    goto :goto_2
+
+    :cond_5
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_1
+
+    :cond_6
+    :goto_2
+    iget-object v2, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
+
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+
+    move-result v4
+
+    invoke-interface {v2, v3, v4}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
+
+    iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->subtitleSample:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+
+    move-result v2
+
+    add-int v2, v2, p5
+
+    :goto_3
+    const/high16 v3, 0x10000000
+
+    and-int v3, p4, v3
+
+    if-eqz v3, :cond_8
+
+    iget v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+
+    if-le v3, v9, :cond_7
+
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v3, v4}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset(I)V
+
+    goto :goto_4
+
     :cond_7
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->limit()I
 
-    move-result v0
+    move-result v3
 
-    iget-object v1, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
+    iget-object v4, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
-    iget-object v2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    const/4 v3, 0x2
+    const/4 v6, 0x2
 
-    invoke-interface {v1, v2, v0, v3}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;II)V
+    invoke-interface {v4, v5, v3, v6}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;II)V
 
-    add-int/2addr p5, v0
+    add-int/2addr v2, v3
 
     :cond_8
-    :goto_3
-    move v4, p5
-
-    iget-object v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
-
-    iget-object v6, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->cryptoData:Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;
-
-    move-wide v1, p2
-
-    move v3, p4
-
-    move v5, p6
-
-    invoke-interface/range {v0 .. v6}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleMetadata(JIIILcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;)V
-
     :goto_4
-    iput-boolean v8, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->haveOutputSample:Z
+    move v14, v2
+
+    iget-object v10, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
+
+    iget-object v1, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->cryptoData:Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;
+
+    move-wide/from16 v11, p2
+
+    move/from16 v13, p4
+
+    move/from16 v15, p6
+
+    move-object/from16 v16, v1
+
+    invoke-interface/range {v10 .. v16}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleMetadata(JIIILcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;)V
+
+    :goto_5
+    iput-boolean v9, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->haveOutputSample:Z
 
     return-void
 .end method
@@ -2546,12 +2536,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "#2.output"
-        }
-    .end annotation
-
     iget-object v0, p2, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
 
     const-string v1, "S_TEXT/UTF8"
@@ -3396,17 +3380,16 @@
 
     invoke-interface {p2, p0, p1}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
 
-    goto :goto_0
+    return p1
 
     :cond_0
     const/4 p0, 0x0
 
     invoke-interface {p2, p1, p3, p0}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/upstream/DataReader;IZ)I
 
-    move-result p1
+    move-result p0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method private writeToTarget(Lcom/google/android/exoplayer2/extractor/ExtractorInput;[BII)V
@@ -3446,7 +3429,7 @@
 
 # virtual methods
 .method public binaryElement(IILcom/google/android/exoplayer2/extractor/ExtractorInput;)V
-    .locals 21
+    .locals 23
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
@@ -3456,84 +3439,84 @@
         }
     .end annotation
 
-    move-object/from16 v7, p0
+    move-object/from16 v0, p0
 
-    move/from16 v0, p1
+    move/from16 v1, p1
 
-    move/from16 v1, p2
+    move/from16 v2, p2
 
-    move-object/from16 v8, p3
+    move-object/from16 v7, p3
 
-    const/16 v2, 0xa1
+    const/16 v3, 0xa1
 
-    const/16 v3, 0xa3
+    const/16 v4, 0xa3
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    const/4 v5, 0x2
+    const/4 v6, 0x2
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    const/4 v10, 0x1
+    const/4 v9, 0x1
 
-    if-eq v0, v2, :cond_8
+    if-eq v1, v3, :cond_8
 
-    if-eq v0, v3, :cond_8
+    if-eq v1, v4, :cond_8
 
-    const/16 v2, 0xa5
+    const/16 v3, 0xa5
 
-    if-eq v0, v2, :cond_6
+    if-eq v1, v3, :cond_6
 
-    const/16 v2, 0x41ed
+    const/16 v3, 0x41ed
 
-    if-eq v0, v2, :cond_5
+    if-eq v1, v3, :cond_5
 
-    const/16 v2, 0x4255
+    const/16 v3, 0x4255
 
-    if-eq v0, v2, :cond_4
+    if-eq v1, v3, :cond_4
 
-    const/16 v2, 0x47e2
+    const/16 v3, 0x47e2
 
-    if-eq v0, v2, :cond_3
+    if-eq v1, v3, :cond_3
 
-    const/16 v2, 0x53ab
+    const/16 v3, 0x53ab
 
-    if-eq v0, v2, :cond_2
+    if-eq v1, v3, :cond_2
 
-    const/16 v2, 0x63a2
+    const/16 v3, 0x63a2
 
-    if-eq v0, v2, :cond_1
+    if-eq v1, v3, :cond_1
 
-    const/16 v2, 0x7672
+    const/16 v3, 0x7672
 
-    if-ne v0, v2, :cond_0
+    if-ne v1, v3, :cond_0
 
     invoke-direct/range {p0 .. p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
 
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    new-array v2, v1, [B
+    new-array v1, v2, [B
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionData:[B
+    iput-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionData:[B
 
-    invoke-interface {v8, v2, v9, v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
+    invoke-interface {v7, v1, v8, v2}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
 
-    goto/16 :goto_f
+    return-void
 
     :cond_0
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v2, "Unexpected id: "
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0, v4}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
+    invoke-static {v0, v5}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
 
     move-result-object v0
 
@@ -3542,55 +3525,55 @@
     :cond_1
     invoke-direct/range {p0 .. p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
 
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    new-array v2, v1, [B
+    new-array v1, v2, [B
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecPrivate:[B
+    iput-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecPrivate:[B
 
-    invoke-interface {v8, v2, v9, v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
+    invoke-interface {v7, v1, v8, v2}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
 
-    goto/16 :goto_f
+    return-void
 
     :cond_2
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-static {v0, v9}, Ljava/util/Arrays;->fill([BB)V
+    invoke-static {v1, v8}, Ljava/util/Arrays;->fill([BB)V
 
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    move-result-object v0
+    move-result-object v1
 
-    rsub-int/lit8 v2, v1, 0x4
+    rsub-int/lit8 v3, v2, 0x4
 
-    invoke-interface {v8, v0, v2, v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
+    invoke-interface {v7, v1, v3, v2}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
 
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    invoke-virtual {v0, v9}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    invoke-virtual {v1, v8}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryIdBytes:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
 
-    move-result-wide v0
+    move-result-wide v1
 
-    long-to-int v0, v0
+    long-to-int v1, v1
 
-    iput v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryId:I
+    iput v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryId:I
 
-    goto/16 :goto_f
+    return-void
 
     :cond_3
-    new-array v2, v1, [B
+    new-array v3, v2, [B
 
-    invoke-interface {v8, v2, v9, v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
+    invoke-interface {v7, v3, v8, v2}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
 
     invoke-virtual/range {p0 .. p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
@@ -3598,307 +3581,315 @@
 
     new-instance v1, Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;
 
-    invoke-direct {v1, v10, v2, v9, v9}, Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;-><init>(I[BII)V
+    invoke-direct {v1, v9, v3, v8, v8}, Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;-><init>(I[BII)V
 
     iput-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->cryptoData:Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;
 
-    goto/16 :goto_f
+    return-void
 
     :cond_4
     invoke-direct/range {p0 .. p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
 
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    new-array v2, v1, [B
+    new-array v1, v2, [B
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->sampleStrippedBytes:[B
+    iput-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->sampleStrippedBytes:[B
 
-    invoke-interface {v8, v2, v9, v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
+    invoke-interface {v7, v1, v8, v2}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
 
-    goto/16 :goto_f
+    return-void
 
     :cond_5
     invoke-virtual/range {p0 .. p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v7, v0, v8, v1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->handleBlockAddIDExtraData(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
-
-    goto/16 :goto_f
-
-    :cond_6
-    iget v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
-
-    if-eq v0, v5, :cond_7
+    invoke-virtual {v0, v1, v7, v2}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->handleBlockAddIDExtraData(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
 
     return-void
 
-    :cond_7
-    iget-object v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->tracks:Landroid/util/SparseArray;
+    :cond_6
+    iget v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
 
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumber:I
-
-    invoke-virtual {v0, v2}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
-
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockAdditionalId:I
-
-    invoke-virtual {v7, v0, v2, v8, v1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->handleBlockAdditionalData(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;ILcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+    if-eq v1, v6, :cond_7
 
     goto/16 :goto_f
 
+    :cond_7
+    iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->tracks:Landroid/util/SparseArray;
+
+    iget v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumber:I
+
+    invoke-virtual {v1, v3}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
+
+    iget v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockAdditionalId:I
+
+    invoke-virtual {v0, v1, v3, v7, v2}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->handleBlockAdditionalData(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;ILcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+
+    return-void
+
     :cond_8
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+    iget v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
 
-    const/16 v6, 0x8
+    const/16 v10, 0x8
 
-    if-nez v2, :cond_9
+    if-nez v3, :cond_9
 
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->varintReader:Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->varintReader:Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;
 
-    invoke-virtual {v2, v8, v9, v10, v6}, Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;->readUnsignedVarint(Lcom/google/android/exoplayer2/extractor/ExtractorInput;ZZI)J
+    invoke-virtual {v3, v7, v8, v9, v10}, Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;->readUnsignedVarint(Lcom/google/android/exoplayer2/extractor/ExtractorInput;ZZI)J
 
     move-result-wide v11
 
-    long-to-int v2, v11
+    long-to-int v3, v11
 
-    iput v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumber:I
+    iput v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumber:I
 
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->varintReader:Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->varintReader:Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;->getLastLength()I
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/extractor/mkv/VarintReader;->getLastLength()I
 
-    move-result v2
+    move-result v3
 
-    iput v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
+    iput v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
 
     const-wide v11, -0x7fffffffffffffffL    # -4.9E-324
 
-    iput-wide v11, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockDurationUs:J
+    iput-wide v11, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockDurationUs:J
 
-    iput v10, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+    iput v9, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
 
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    invoke-virtual {v2, v9}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset(I)V
+    invoke-virtual {v3, v8}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset(I)V
 
     :cond_9
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->tracks:Landroid/util/SparseArray;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->tracks:Landroid/util/SparseArray;
 
-    iget v11, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumber:I
+    iget v11, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumber:I
 
-    invoke-virtual {v2, v11}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+    invoke-virtual {v3, v11}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v3
 
-    move-object v11, v2
+    check-cast v3, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    check-cast v11, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
+    if-nez v3, :cond_a
 
-    if-nez v11, :cond_a
+    iget v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
 
-    iget v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
+    sub-int v1, v2, v1
 
-    sub-int v0, v1, v0
+    invoke-interface {v7, v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->skipFully(I)V
 
-    invoke-interface {v8, v0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->skipFully(I)V
-
-    iput v9, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+    iput v8, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
 
     return-void
 
     :cond_a
-    invoke-static {v11}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->access$100(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;)V
+    invoke-static {v3}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->access$100(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;)V
 
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+    iget v11, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
 
-    if-ne v2, v10, :cond_1b
+    if-ne v11, v9, :cond_1b
 
-    const/4 v2, 0x3
+    const/4 v11, 0x3
 
-    invoke-direct {v7, v8, v2}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+    invoke-direct {v0, v7, v11}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
 
-    iget-object v12, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v12, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
     invoke-virtual {v12}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v12
 
-    aget-byte v12, v12, v5
+    aget-byte v12, v12, v6
 
     and-int/lit8 v12, v12, 0x6
 
-    shr-int/2addr v12, v10
+    shr-int/2addr v12, v9
 
     const/16 v13, 0xff
 
     if-nez v12, :cond_b
 
-    iput v10, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    iput v9, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    iget-object v4, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iget-object v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    invoke-static {v4, v10}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->ensureArrayCapacity([II)[I
+    invoke-static {v5, v9}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->ensureArrayCapacity([II)[I
 
-    move-result-object v4
+    move-result-object v5
 
-    iput-object v4, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iput-object v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    iget v12, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
+    iget v12, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
 
-    sub-int/2addr v1, v12
+    sub-int/2addr v2, v12
 
-    sub-int/2addr v1, v2
+    sub-int/2addr v2, v11
 
-    aput v1, v4, v9
+    aput v2, v5, v8
 
     :goto_0
-    move v4, v10
+    move/from16 v17, v8
 
-    move-object/from16 v18, v11
+    move/from16 v16, v9
+
+    move/from16 v18, v10
 
     goto/16 :goto_9
 
     :cond_b
     const/4 v14, 0x4
 
-    invoke-direct {v7, v8, v14}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+    invoke-direct {v0, v7, v14}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
 
-    iget-object v15, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v15, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
     invoke-virtual {v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v15
 
-    aget-byte v15, v15, v2
+    aget-byte v15, v15, v11
 
     and-int/2addr v15, v13
 
-    add-int/2addr v15, v10
+    add-int/2addr v15, v9
 
-    iput v15, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    iput v15, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    iget-object v3, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    move/from16 v16, v14
 
-    invoke-static {v3, v15}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->ensureArrayCapacity([II)[I
+    iget-object v14, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    move-result-object v3
+    invoke-static {v14, v15}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->ensureArrayCapacity([II)[I
 
-    iput-object v3, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    move-result-object v14
 
-    if-ne v12, v5, :cond_c
+    iput-object v14, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
+    if-ne v12, v6, :cond_c
 
-    sub-int/2addr v1, v2
+    iget v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
 
-    sub-int/2addr v1, v14
+    sub-int/2addr v2, v5
 
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    add-int/lit8 v2, v2, -0x4
 
-    div-int/2addr v1, v2
+    iget v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    invoke-static {v3, v9, v2, v1}, Ljava/util/Arrays;->fill([IIII)V
+    div-int/2addr v2, v5
+
+    invoke-static {v14, v8, v5, v2}, Ljava/util/Arrays;->fill([IIII)V
 
     goto :goto_0
 
     :cond_c
-    if-ne v12, v10, :cond_f
+    if-ne v12, v9, :cond_f
 
-    move v2, v9
+    move v5, v8
 
-    move v3, v2
+    move v11, v5
+
+    move/from16 v14, v16
 
     :goto_1
-    iget v4, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    iget v12, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    add-int/lit8 v12, v4, -0x1
+    add-int/lit8 v15, v12, -0x1
 
-    if-ge v2, v12, :cond_e
+    if-ge v5, v15, :cond_e
 
-    iget-object v4, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iget-object v12, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    aput v9, v4, v2
+    aput v8, v12, v5
 
     :goto_2
-    add-int/lit8 v4, v14, 0x1
+    add-int/lit8 v12, v14, 0x1
 
-    invoke-direct {v7, v8, v4}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+    invoke-direct {v0, v7, v12}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
 
-    iget-object v12, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v15, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    invoke-virtual {v12}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    move-result-object v12
+    move-result-object v15
 
-    aget-byte v12, v12, v14
+    aget-byte v14, v15, v14
 
-    and-int/2addr v12, v13
+    and-int/2addr v14, v13
 
-    iget-object v14, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iget-object v15, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    aget v15, v14, v2
+    aget v16, v15, v5
 
-    add-int/2addr v15, v12
+    add-int v16, v16, v14
 
-    aput v15, v14, v2
+    aput v16, v15, v5
 
-    if-eq v12, v13, :cond_d
+    if-eq v14, v13, :cond_d
 
-    add-int/2addr v3, v15
+    add-int v11, v11, v16
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v5, v5, 0x1
 
-    move v14, v4
+    move v14, v12
 
     goto :goto_1
 
     :cond_d
-    move v14, v4
+    move v14, v12
 
     goto :goto_2
 
     :cond_e
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iget-object v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    sub-int/2addr v4, v10
+    sub-int/2addr v12, v9
 
-    iget v12, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
+    iget v15, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
 
-    invoke-static {v1, v12, v14, v3}, LE5/a;->b(IIII)I
+    invoke-static {v2, v15, v14, v11}, LC/H;->b(IIII)I
 
-    move-result v1
+    move-result v2
 
-    aput v1, v2, v4
+    aput v2, v5, v12
 
     goto :goto_0
 
     :cond_f
-    if-ne v12, v2, :cond_1a
+    if-ne v12, v11, :cond_1a
 
-    move v2, v9
+    move v11, v8
 
-    move v3, v2
+    move v12, v11
+
+    move/from16 v14, v16
 
     :goto_3
-    iget v12, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    iget v15, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    add-int/lit8 v15, v12, -0x1
+    move/from16 v16, v9
 
-    if-ge v2, v15, :cond_17
+    add-int/lit8 v9, v15, -0x1
 
-    iget-object v12, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    if-ge v11, v9, :cond_17
 
-    aput v9, v12, v2
+    iget-object v9, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    add-int/lit8 v12, v14, 0x1
+    aput v8, v9, v11
 
-    invoke-direct {v7, v8, v12}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+    add-int/lit8 v9, v14, 0x1
 
-    iget-object v15, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    invoke-direct {v0, v7, v9}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+
+    iget-object v15, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
     invoke-virtual {v15}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
@@ -3908,174 +3899,182 @@
 
     if-eqz v15, :cond_16
 
-    move v15, v9
+    move v15, v8
 
     :goto_4
-    if-ge v15, v6, :cond_13
+    if-ge v15, v10, :cond_13
 
-    rsub-int/lit8 v16, v15, 0x7
+    rsub-int/lit8 v17, v15, 0x7
 
-    shl-int v5, v10, v16
+    move/from16 v18, v10
 
-    iget-object v9, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    shl-int v10, v16, v17
 
-    invoke-virtual {v9}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    move/from16 v17, v8
 
-    move-result-object v9
+    iget-object v8, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    aget-byte v9, v9, v14
+    invoke-virtual {v8}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    and-int/2addr v9, v5
+    move-result-object v8
 
-    if-eqz v9, :cond_12
+    aget-byte v8, v8, v14
 
-    add-int/2addr v12, v15
+    and-int/2addr v8, v10
 
-    invoke-direct {v7, v8, v12}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
+    if-eqz v8, :cond_12
 
-    iget-object v9, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    add-int/2addr v9, v15
 
-    invoke-virtual {v9}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-direct {v0, v7, v9}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->readScratch(Lcom/google/android/exoplayer2/extractor/ExtractorInput;I)V
 
-    move-result-object v9
+    iget-object v8, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    add-int/lit8 v17, v14, 0x1
+    invoke-virtual {v8}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    aget-byte v9, v9, v14
+    move-result-object v8
 
-    and-int/2addr v9, v13
+    add-int/lit8 v19, v14, 0x1
 
-    not-int v5, v5
+    aget-byte v8, v8, v14
 
-    and-int/2addr v5, v9
+    and-int/2addr v8, v13
 
-    move-object/from16 v18, v11
+    not-int v10, v10
 
-    int-to-long v10, v5
+    and-int/2addr v8, v10
 
-    move/from16 v5, v17
+    int-to-long v6, v8
 
     :goto_5
-    if-ge v5, v12, :cond_10
+    move/from16 v8, v19
 
-    shl-long/2addr v10, v6
+    if-ge v8, v9, :cond_10
 
-    iget-object v14, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    shl-long v6, v6, v18
+
+    iget-object v14, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
     invoke-virtual {v14}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v14
 
-    add-int/lit8 v17, v5, 0x1
+    add-int/lit8 v19, v8, 0x1
 
-    aget-byte v5, v14, v5
+    aget-byte v8, v14, v8
 
-    and-int/2addr v5, v13
+    and-int/2addr v8, v13
 
-    int-to-long v13, v5
+    move/from16 v20, v11
 
-    or-long/2addr v10, v13
+    int-to-long v10, v8
 
-    move/from16 v5, v17
+    or-long/2addr v6, v10
 
-    const/16 v13, 0xff
+    move/from16 v11, v20
 
     goto :goto_5
 
     :cond_10
-    if-lez v2, :cond_11
+    move/from16 v20, v11
+
+    if-lez v20, :cond_11
 
     mul-int/lit8 v15, v15, 0x7
 
     add-int/lit8 v15, v15, 0x6
 
-    const-wide/16 v13, 0x1
+    const-wide/16 v10, 0x1
 
-    shl-long v19, v13, v15
+    shl-long v14, v10, v15
 
-    sub-long v19, v19, v13
+    sub-long/2addr v14, v10
 
-    sub-long v10, v10, v19
+    sub-long/2addr v6, v14
 
     :cond_11
     :goto_6
-    move v14, v12
+    move v14, v9
 
     goto :goto_7
 
     :cond_12
-    move-object/from16 v18, v11
+    move/from16 v20, v11
 
     add-int/lit8 v15, v15, 0x1
 
-    const/4 v5, 0x2
+    move-object/from16 v7, p3
 
-    const/4 v9, 0x0
+    move/from16 v8, v17
 
-    const/4 v10, 0x1
+    move/from16 v10, v18
 
-    const/16 v13, 0xff
+    const/4 v6, 0x2
 
     goto :goto_4
 
     :cond_13
-    move-object/from16 v18, v11
+    move/from16 v17, v8
 
-    const-wide/16 v10, 0x0
+    move/from16 v18, v10
+
+    move/from16 v20, v11
+
+    const-wide/16 v6, 0x0
 
     goto :goto_6
 
     :goto_7
-    const-wide/32 v12, -0x80000000
+    const-wide/32 v8, -0x80000000
 
-    cmp-long v5, v10, v12
+    cmp-long v8, v6, v8
 
-    if-ltz v5, :cond_15
+    if-ltz v8, :cond_15
 
-    const-wide/32 v12, 0x7fffffff
+    const-wide/32 v8, 0x7fffffff
 
-    cmp-long v5, v10, v12
+    cmp-long v8, v6, v8
 
-    if-gtz v5, :cond_15
+    if-gtz v8, :cond_15
 
-    long-to-int v5, v10
+    long-to-int v6, v6
 
-    iget-object v10, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iget-object v7, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    if-nez v2, :cond_14
+    if-nez v20, :cond_14
 
     goto :goto_8
 
     :cond_14
-    add-int/lit8 v11, v2, -0x1
+    add-int/lit8 v11, v20, -0x1
 
-    aget v11, v10, v11
+    aget v8, v7, v11
 
-    add-int/2addr v5, v11
+    add-int/2addr v6, v8
 
     :goto_8
-    aput v5, v10, v2
+    aput v6, v7, v20
 
-    add-int/2addr v3, v5
+    add-int/2addr v12, v6
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v11, v20, 0x1
 
-    move-object/from16 v11, v18
+    move-object/from16 v7, p3
 
-    const/4 v5, 0x2
+    move/from16 v9, v16
 
-    const/4 v9, 0x0
+    move/from16 v8, v17
 
-    const/4 v10, 0x1
+    move/from16 v10, v18
 
-    const/16 v13, 0xff
+    const/4 v6, 0x2
 
     goto/16 :goto_3
 
     :cond_15
     const-string v0, "EBML lacing sample size out of range."
 
-    invoke-static {v0, v4}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
+    invoke-static {v0, v5}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
 
     move-result-object v0
 
@@ -4084,115 +4083,105 @@
     :cond_16
     const-string v0, "No valid varint length mask found"
 
-    invoke-static {v0, v4}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
+    invoke-static {v0, v5}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
 
     move-result-object v0
 
     throw v0
 
     :cond_17
-    move-object/from16 v18, v11
+    move/from16 v17, v8
 
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    move/from16 v18, v10
 
-    const/4 v4, 0x1
+    iget-object v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    sub-int/2addr v12, v4
+    add-int/lit8 v15, v15, -0x1
 
-    iget v5, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
+    iget v6, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumberLength:I
 
-    invoke-static {v1, v5, v14, v3}, LE5/a;->b(IIII)I
+    invoke-static {v2, v6, v14, v12}, LC/H;->b(IIII)I
 
-    move-result v1
+    move-result v2
 
-    aput v1, v2, v12
+    aput v2, v5, v15
 
     :goto_9
-    iget-object v1, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    aget-byte v1, v1, v2
-
-    shl-int/2addr v1, v6
-
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
     invoke-virtual {v2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v2
 
-    aget-byte v2, v2, v4
+    aget-byte v2, v2, v17
 
-    const/16 v3, 0xff
+    shl-int/lit8 v2, v2, 0x8
 
-    and-int/2addr v2, v3
+    iget-object v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    or-int/2addr v1, v2
+    invoke-virtual {v5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    iget-wide v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->clusterTimecodeUs:J
+    move-result-object v5
 
-    int-to-long v4, v1
+    aget-byte v5, v5, v16
 
-    invoke-direct {v7, v4, v5}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scaleTimecodeToUs(J)J
+    and-int/2addr v5, v13
 
-    move-result-wide v4
+    or-int/2addr v2, v5
 
-    add-long/2addr v2, v4
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->clusterTimecodeUs:J
 
-    iput-wide v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTimeUs:J
+    int-to-long v7, v2
 
-    move-object/from16 v10, v18
+    invoke-direct {v0, v7, v8}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scaleTimecodeToUs(J)J
 
-    iget v1, v10, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->type:I
+    move-result-wide v7
 
-    const/4 v2, 0x2
+    add-long/2addr v5, v7
 
-    if-eq v1, v2, :cond_19
+    iput-wide v5, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTimeUs:J
 
-    const/16 v1, 0xa3
+    iget v2, v3, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->type:I
 
-    if-ne v0, v1, :cond_18
+    const/4 v10, 0x2
 
-    iget-object v1, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    if-eq v2, v10, :cond_19
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    if-ne v1, v4, :cond_18
 
-    move-result-object v1
+    iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scratch:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    aget-byte v1, v1, v2
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
-    const/16 v3, 0x80
+    move-result-object v2
 
-    and-int/2addr v1, v3
+    aget-byte v2, v2, v10
 
-    if-ne v1, v3, :cond_18
+    const/16 v5, 0x80
+
+    and-int/2addr v2, v5
+
+    if-ne v2, v5, :cond_18
 
     goto :goto_a
 
     :cond_18
-    const/4 v1, 0x0
+    move/from16 v2, v17
 
     goto :goto_b
 
     :cond_19
     :goto_a
-    const/4 v1, 0x1
+    move/from16 v2, v16
 
     :goto_b
-    iput v1, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockFlags:I
+    iput v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockFlags:I
 
-    iput v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+    iput v10, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
 
-    const/4 v1, 0x0
+    move/from16 v2, v17
 
-    iput v1, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
-
-    const/16 v1, 0xa3
+    iput v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
     goto :goto_c
 
@@ -4209,103 +4198,109 @@
 
     move-result-object v0
 
-    invoke-static {v0, v4}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
+    invoke-static {v0, v5}, Lcom/google/android/exoplayer2/ParserException;->createForMalformedContainer(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;
 
     move-result-object v0
 
     throw v0
 
     :cond_1b
-    move-object v10, v11
-
-    move v1, v3
+    move/from16 v16, v9
 
     :goto_c
-    if-ne v0, v1, :cond_1d
+    if-ne v1, v4, :cond_1d
 
     :goto_d
-    iget v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
+    iget v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
-    iget v1, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    iget v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    if-ge v0, v1, :cond_1c
+    if-ge v1, v2, :cond_1c
 
-    iget-object v1, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    aget v0, v1, v0
+    aget v1, v2, v1
 
-    const/4 v1, 0x0
+    move-object/from16 v7, p3
 
-    invoke-direct {v7, v8, v10, v0, v1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->writeSampleData(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;IZ)I
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v7, v3, v1, v2}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->writeSampleData(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;IZ)I
 
     move-result v5
 
-    iget-wide v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTimeUs:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTimeUs:J
 
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
+    iget v4, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
-    iget v3, v10, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->defaultSampleDurationNs:I
+    iget v6, v3, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->defaultSampleDurationNs:I
 
-    mul-int/2addr v2, v3
+    mul-int/2addr v4, v6
 
-    div-int/lit16 v2, v2, 0x3e8
+    div-int/lit16 v4, v4, 0x3e8
 
-    int-to-long v2, v2
+    int-to-long v8, v4
 
-    add-long/2addr v2, v0
+    add-long/2addr v1, v8
 
-    iget v4, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockFlags:I
+    iget v4, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockFlags:I
 
     const/4 v6, 0x0
 
-    move-object/from16 v0, p0
+    move-wide/from16 v21, v1
 
-    move-object v1, v10
+    move-object v1, v3
+
+    move-wide/from16 v2, v21
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->commitSampleToOutput(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;JIII)V
 
-    iget v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
+    iget v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
-    const/4 v1, 0x1
+    add-int/lit8 v2, v2, 0x1
 
-    add-int/2addr v0, v1
+    iput v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
-    iput v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
+    move-object v3, v1
 
     goto :goto_d
 
     :cond_1c
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
-    iput v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+    iput v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
 
-    goto :goto_f
+    return-void
 
     :cond_1d
-    const/4 v1, 0x1
+    move-object/from16 v7, p3
+
+    move-object v1, v3
 
     :goto_e
-    iget v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
+    iget v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
-    iget v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    iget v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    if-ge v0, v2, :cond_1e
+    if-ge v2, v3, :cond_1e
 
-    iget-object v2, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
 
-    aget v3, v2, v0
+    aget v4, v3, v2
 
-    invoke-direct {v7, v8, v10, v3, v1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->writeSampleData(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;IZ)I
+    move/from16 v5, v16
 
-    move-result v3
+    invoke-direct {v0, v7, v1, v4, v5}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->writeSampleData(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;IZ)I
 
-    aput v3, v2, v0
+    move-result v4
 
-    iget v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
+    aput v4, v3, v2
 
-    add-int/2addr v0, v1
+    iget v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
-    iput v0, v7, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
+    add-int/2addr v2, v5
+
+    iput v2, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleIndex:I
 
     goto :goto_e
 
@@ -4315,7 +4310,7 @@
 .end method
 
 .method public endMasterElement(I)V
-    .locals 10
+    .locals 8
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
@@ -4361,7 +4356,7 @@
 
     if-eq p1, v2, :cond_0
 
-    goto/16 :goto_2
+    goto/16 :goto_0
 
     :cond_0
     iget-boolean p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->sentSeekMap:Z
@@ -4389,7 +4384,7 @@
 
     iput-object v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->cueClusterPositions:Lcom/google/android/exoplayer2/util/LongArray;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_2
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->tracks:Landroid/util/SparseArray;
@@ -4404,7 +4399,7 @@
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/extractor/ExtractorOutput;->endTracks()V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_3
     const-string p0, "No valid tracks were found"
@@ -4433,7 +4428,7 @@
 
     cmp-long p1, v0, v2
 
-    if-eqz p1, :cond_15
+    if-eqz p1, :cond_10
 
     invoke-direct {p0, v0, v1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scaleTimecodeToUs(J)J
 
@@ -4441,7 +4436,7 @@
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->durationUs:J
 
-    goto/16 :goto_2
+    return-void
 
     :cond_6
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
@@ -4450,13 +4445,13 @@
 
     iget-boolean p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->hasContentEncryption:Z
 
-    if-eqz p1, :cond_15
+    if-eqz p1, :cond_10
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->sampleStrippedBytes:[B
 
     if-nez p0, :cond_7
 
-    goto/16 :goto_2
+    goto/16 :goto_0
 
     :cond_7
     const-string p0, "Combining encryption and compression is not supported"
@@ -4474,7 +4469,7 @@
 
     iget-boolean v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->hasContentEncryption:Z
 
-    if-eqz v0, :cond_15
+    if-eqz v0, :cond_10
 
     iget-object v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->cryptoData:Lcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;
 
@@ -4504,7 +4499,7 @@
 
     iput-object v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->drmInitData:Lcom/google/android/exoplayer2/drm/DrmInitData;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_9
     const-string p0, "Encrypted Track found but ContentEncKeyID was not found"
@@ -4530,11 +4525,11 @@
 
     if-eqz v0, :cond_b
 
-    if-ne p1, v2, :cond_15
+    if-ne p1, v2, :cond_10
 
     iput-wide v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->cuesContentPosition:J
 
-    goto/16 :goto_2
+    return-void
 
     :cond_b
     const-string p0, "Mandatory element SeekID or SeekPosition not found"
@@ -4579,7 +4574,7 @@
     :cond_d
     iput-object v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_e
     const-string p0, "CodecId is missing in TrackEntry element"
@@ -4595,11 +4590,13 @@
 
     const/4 v0, 0x2
 
-    if-eq p1, v0, :cond_10
-
-    return-void
+    if-eq p1, v0, :cond_11
 
     :cond_10
+    :goto_0
+    return-void
+
+    :cond_11
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->tracks:Landroid/util/SparseArray;
 
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTrackNumber:I
@@ -4608,134 +4605,134 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
+    move-object v1, p1
 
-    invoke-static {p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->access$100(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;)V
+    check-cast v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    iget-wide v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockGroupDiscardPaddingNs:J
-
-    const-wide/16 v2, 0x0
-
-    cmp-long v0, v0, v2
-
-    if-lez v0, :cond_11
-
-    const-string v0, "A_OPUS"
-
-    iget-object v1, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_11
-
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
-
-    const/16 v1, 0x8
-
-    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
-
-    move-result-object v1
-
-    sget-object v2, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
-
-    invoke-virtual {v1, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
-
-    move-result-object v1
+    invoke-static {v1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->access$100(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;)V
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockGroupDiscardPaddingNs:J
 
-    invoke-virtual {v1, v2, v3}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
+    const-wide/16 v4, 0x0
 
-    move-result-object v1
+    cmp-long p1, v2, v4
 
-    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->array()[B
+    if-lez p1, :cond_12
 
-    move-result-object v1
+    const-string p1, "A_OPUS"
 
-    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset([B)V
+    iget-object v0, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
 
-    :cond_11
-    const/4 v7, 0x0
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move v0, v7
+    move-result p1
 
-    move v1, v0
+    if-eqz p1, :cond_12
 
-    :goto_0
-    iget v2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+    iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->supplementalData:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    if-ge v0, v2, :cond_12
+    const/16 v0, 0x8
 
-    iget-object v2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
 
-    aget v2, v2, v0
+    move-result-object v0
 
-    add-int/2addr v1, v2
+    sget-object v2, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+
+    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+
+    move-result-object v0
+
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockGroupDiscardPaddingNs:J
+
+    invoke-virtual {v0, v2, v3}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->array()[B
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset([B)V
+
+    :cond_12
+    const/4 p1, 0x0
+
+    move v0, p1
+
+    move v2, v0
+
+    :goto_1
+    iget v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
+
+    if-ge v0, v3, :cond_13
+
+    iget-object v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+
+    aget v3, v3, v0
+
+    add-int/2addr v2, v3
 
     add-int/lit8 v0, v0, 0x1
 
-    goto :goto_0
+    goto :goto_1
 
-    :cond_12
-    move v8, v7
+    :cond_13
+    move v7, p1
 
-    :goto_1
+    :goto_2
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleCount:I
 
-    if-ge v8, v0, :cond_14
+    if-ge v7, v0, :cond_15
 
-    iget-wide v2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTimeUs:J
+    iget-wide v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockTimeUs:J
 
-    iget v0, p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->defaultSampleDurationNs:I
+    iget v0, v1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->defaultSampleDurationNs:I
 
-    mul-int/2addr v0, v8
+    mul-int/2addr v0, v7
 
     div-int/lit16 v0, v0, 0x3e8
 
-    int-to-long v4, v0
+    int-to-long v5, v0
 
-    add-long/2addr v2, v4
+    add-long/2addr v3, v5
 
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockFlags:I
 
-    if-nez v8, :cond_13
+    if-nez v7, :cond_14
 
-    iget-boolean v4, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockHasReferenceBlock:Z
+    iget-boolean v5, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockHasReferenceBlock:Z
 
-    if-nez v4, :cond_13
+    if-nez v5, :cond_14
 
     or-int/lit8 v0, v0, 0x1
 
-    :cond_13
+    :cond_14
+    iget-object v5, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
+
+    aget v5, v5, v7
+
+    sub-int v6, v2, v5
+
+    move-wide v2, v3
+
     move v4, v0
-
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockSampleSizes:[I
-
-    aget v5, v0, v8
-
-    sub-int v9, v1, v5
 
     move-object v0, p0
 
-    move-object v1, p1
-
-    move v6, v9
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->commitSampleToOutput(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;JIII)V
 
-    add-int/lit8 v8, v8, 0x1
+    add-int/lit8 v7, v7, 0x1
 
-    move v1, v9
+    move v2, v6
 
-    goto :goto_1
-
-    :cond_14
-    iput v7, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+    goto :goto_2
 
     :cond_15
-    :goto_2
+    move-object v0, p0
+
+    iput p1, v0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockState:I
+
     return-void
 .end method
 
@@ -4762,7 +4759,7 @@
 
     packed-switch p1, :pswitch_data_1
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_0
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4773,7 +4770,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionPoseRoll:F
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4784,7 +4781,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionPosePitch:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4795,7 +4792,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionPoseYaw:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4806,7 +4803,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->minMasteringLuminance:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_4
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4817,7 +4814,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->maxMasteringLuminance:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_5
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4828,7 +4825,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->whitePointChromaticityY:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_6
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4839,7 +4836,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->whitePointChromaticityX:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_7
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4850,7 +4847,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->primaryBChromaticityY:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_8
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4861,7 +4858,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->primaryBChromaticityX:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_9
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4872,7 +4869,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->primaryGChromaticityY:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_a
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4883,7 +4880,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->primaryGChromaticityX:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_b
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4894,7 +4891,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->primaryRChromaticityY:F
 
-    goto :goto_0
+    return-void
 
     :pswitch_c
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4905,14 +4902,14 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->primaryRChromaticityX:F
 
-    goto :goto_0
+    return-void
 
     :cond_0
     double-to-long p1, p2
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->durationTimecode:J
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -4923,7 +4920,6 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->sampleRate:I
 
-    :goto_0
     return-void
 
     nop
@@ -5129,7 +5125,7 @@
     :cond_0
     invoke-interface {p2, p3}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->skipFully(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -5141,7 +5137,6 @@
 
     invoke-interface {p2, p0, p1, p3}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
 
-    :goto_1
     return-void
 .end method
 
@@ -5181,12 +5176,11 @@
 
     invoke-interface {p3, p0, p1, p4}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->readFully([BII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p3, p4}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->skipFully(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -5248,7 +5242,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->maxFrameAverageLuminance:I
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5259,7 +5253,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->maxContentLuminance:I
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
@@ -5280,7 +5274,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->colorSpace:I
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_3
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
@@ -5297,7 +5291,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->colorTransfer:I
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_4
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
@@ -5315,19 +5309,19 @@
 
     iput v7, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->colorRange:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     iput v6, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->colorRange:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_0
     iput-wide p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->timecodeScale:J
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_1
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5338,7 +5332,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->defaultSampleDurationNs:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_2
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInTrackEntry(I)V
@@ -5360,33 +5354,33 @@
 
     iput v5, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionType:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_3
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     iput v6, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionType:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_4
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     iput v7, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionType:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_5
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     iput v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->projectionType:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_3
     iput-wide p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockGroupDiscardPaddingNs:J
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_4
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5397,7 +5391,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->audioBitDepth:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_5
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5406,7 +5400,7 @@
 
     iput-wide p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->seekPreRollNs:J
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_6
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5415,7 +5409,7 @@
 
     iput-wide p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecDelayNs:J
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_7
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5426,7 +5420,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->maxBlockAdditionId:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_8
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5442,7 +5436,7 @@
     :cond_6
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->flagForced:Z
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_9
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5453,7 +5447,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->displayHeight:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_a
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5464,7 +5458,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->displayUnit:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_b
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5475,7 +5469,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->displayWidth:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_c
     long-to-int p2, p2
@@ -5499,28 +5493,28 @@
 
     iput v5, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->stereoMode:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_8
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     iput v7, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->stereoMode:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_9
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     iput v6, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->stereoMode:I
 
-    goto/16 :goto_0
+    return-void
 
     :cond_a
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     iput v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->stereoMode:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_d
     iget-wide v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->segmentContentPosition:J
@@ -5529,7 +5523,7 @@
 
     iput-wide p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryPosition:J
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_e
     cmp-long p0, p2, v3
@@ -5690,12 +5684,12 @@
 
     invoke-static {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->access$202(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;I)I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_14
     iput-boolean v7, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockHasReferenceBlock:Z
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_15
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seenClusterPositionForCurrentCuePoint:Z
@@ -5710,14 +5704,14 @@
 
     iput-boolean v7, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seenClusterPositionForCurrentCuePoint:Z
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_16
     long-to-int p1, p2
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockAdditionalId:I
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_17
     invoke-direct {p0, p2, p3}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scaleTimecodeToUs(J)J
@@ -5726,7 +5720,7 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->clusterTimecodeUs:J
 
-    goto/16 :goto_0
+    return-void
 
     :sswitch_18
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5737,7 +5731,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->number:I
 
-    goto :goto_0
+    return-void
 
     :sswitch_19
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5748,7 +5742,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->height:I
 
-    goto :goto_0
+    return-void
 
     :sswitch_1a
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->assertInCues(I)V
@@ -5761,7 +5755,7 @@
 
     invoke-virtual {p1, p2, p3}, Lcom/google/android/exoplayer2/util/LongArray;->add(J)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_1b
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5772,7 +5766,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->width:I
 
-    goto :goto_0
+    return-void
 
     :sswitch_1c
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5783,7 +5777,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->channelCount:I
 
-    goto :goto_0
+    return-void
 
     :sswitch_1d
     invoke-direct {p0, p2, p3}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->scaleTimecodeToUs(J)J
@@ -5792,7 +5786,7 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockDurationUs:J
 
-    goto :goto_0
+    return-void
 
     :sswitch_1e
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5808,7 +5802,7 @@
     :cond_10
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->flagDefault:Z
 
-    goto :goto_0
+    return-void
 
     :sswitch_1f
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -5819,7 +5813,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->type:I
 
-    goto :goto_0
+    return-void
 
     :cond_11
     cmp-long p0, p2, v3
@@ -5880,8 +5874,6 @@
     move-result-object p0
 
     throw p0
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -5955,13 +5947,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -6137,50 +6128,50 @@
 
     const/4 v1, 0x0
 
-    if-eq p1, v0, :cond_b
+    if-eq p1, v0, :cond_c
 
     const/16 v0, 0xae
 
-    if-eq p1, v0, :cond_a
+    if-eq p1, v0, :cond_b
 
     const/16 v0, 0xbb
 
-    if-eq p1, v0, :cond_9
+    if-eq p1, v0, :cond_a
 
     const/16 v0, 0x4dbb
 
     const-wide/16 v1, -0x1
 
-    if-eq p1, v0, :cond_8
+    if-eq p1, v0, :cond_9
 
     const/16 v0, 0x5035
 
     const/4 v3, 0x1
 
-    if-eq p1, v0, :cond_7
+    if-eq p1, v0, :cond_8
 
     const/16 v0, 0x55d0
 
-    if-eq p1, v0, :cond_6
+    if-eq p1, v0, :cond_7
 
     const v0, 0x18538067
 
-    if-eq p1, v0, :cond_3
+    if-eq p1, v0, :cond_4
 
     const p2, 0x1c53bb6b
 
-    if-eq p1, p2, :cond_2
+    if-eq p1, p2, :cond_3
 
     const p2, 0x1f43b675
 
     if-eq p1, p2, :cond_0
 
-    goto/16 :goto_1
+    goto :goto_0
 
     :cond_0
     iget-boolean p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->sentSeekMap:Z
 
-    if-nez p1, :cond_c
+    if-nez p1, :cond_2
 
     iget-boolean p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekForCuesEnabled:Z
 
@@ -6194,7 +6185,7 @@
 
     iput-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekForCues:Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->extractorOutput:Lcom/google/android/exoplayer2/extractor/ExtractorOutput;
@@ -6209,9 +6200,11 @@
 
     iput-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->sentSeekMap:Z
 
-    goto :goto_1
-
     :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
     new-instance p1, Lcom/google/android/exoplayer2/util/LongArray;
 
     invoke-direct {p1}, Lcom/google/android/exoplayer2/util/LongArray;-><init>()V
@@ -6224,22 +6217,22 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->cueClusterPositions:Lcom/google/android/exoplayer2/util/LongArray;
 
-    goto :goto_1
+    return-void
 
-    :cond_3
+    :cond_4
     iget-wide v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->segmentContentPosition:J
 
     cmp-long p1, v3, v1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_6
 
     cmp-long p1, v3, p2
 
-    if-nez p1, :cond_4
+    if-nez p1, :cond_5
 
-    goto :goto_0
+    goto :goto_1
 
-    :cond_4
+    :cond_5
     const-string p0, "Multiple Segment elements not supported"
 
     const/4 p1, 0x0
@@ -6250,64 +6243,62 @@
 
     throw p0
 
-    :cond_5
-    :goto_0
+    :cond_6
+    :goto_1
     iput-wide p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->segmentContentPosition:J
 
     iput-wide p4, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->segmentContentSize:J
 
-    goto :goto_1
-
-    :cond_6
-    invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
-
-    move-result-object p0
-
-    iput-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->hasColorInfo:Z
-
-    goto :goto_1
+    return-void
 
     :cond_7
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     move-result-object p0
 
-    iput-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->hasContentEncryption:Z
+    iput-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->hasColorInfo:Z
 
-    goto :goto_1
+    return-void
 
     :cond_8
+    invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
+
+    move-result-object p0
+
+    iput-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->hasContentEncryption:Z
+
+    return-void
+
+    :cond_9
     const/4 p1, -0x1
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryId:I
 
     iput-wide v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seekEntryPosition:J
 
-    goto :goto_1
-
-    :cond_9
-    iput-boolean v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seenClusterPositionForCurrentCuePoint:Z
-
-    goto :goto_1
+    return-void
 
     :cond_a
+    iput-boolean v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->seenClusterPositionForCurrentCuePoint:Z
+
+    return-void
+
+    :cond_b
     new-instance p1, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     invoke-direct {p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;-><init>()V
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->currentTrack:Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
-    goto :goto_1
+    return-void
 
-    :cond_b
+    :cond_c
     iput-boolean v1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockHasReferenceBlock:Z
 
     const-wide/16 p1, 0x0
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->blockGroupDiscardPaddingNs:J
 
-    :cond_c
-    :goto_1
     return-void
 .end method
 
@@ -6324,7 +6315,7 @@
 
     const/16 v0, 0x86
 
-    if-eq p1, v0, :cond_4
+    if-eq p1, v0, :cond_5
 
     const/16 v0, 0x4282
 
@@ -6347,7 +6338,7 @@
 
     invoke-static {p0, p2}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->access$302(Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;Ljava/lang/String;)Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
@@ -6356,7 +6347,7 @@
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->name:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string/jumbo p0, "webm"
@@ -6365,7 +6356,7 @@
 
     move-result p0
 
-    if-nez p0, :cond_5
+    if-nez p0, :cond_4
 
     const-string p0, "matroska"
 
@@ -6403,13 +6394,15 @@
     throw p0
 
     :cond_4
+    :goto_0
+    return-void
+
+    :cond_5
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->getCurrentTrack(I)Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;
 
     move-result-object p0
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->codecId:Ljava/lang/String;
 
-    :cond_5
-    :goto_0
     return-void
 .end method

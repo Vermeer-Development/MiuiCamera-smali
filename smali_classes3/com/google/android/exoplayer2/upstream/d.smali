@@ -12,7 +12,7 @@
 
     check-cast p1, Ljava/util/Map$Entry;
 
-    invoke-static {p1}, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource$NullFilteringHeadersMap;->d(Ljava/util/Map$Entry;)Z
+    invoke-static {p1}, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource$NullFilteringHeadersMap;->e(Ljava/util/Map$Entry;)Z
 
     move-result p0
 

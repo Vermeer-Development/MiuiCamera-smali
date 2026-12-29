@@ -1,78 +1,178 @@
-.class public abstract LGd/a;
+.class public final LGd/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/View$OnClickListener;
 
+# static fields
+.field public static final a:[Ljava/lang/String;
 
-# instance fields
-.field public a:J
+.field public static final b:[I
 
-.field public b:I
+.field public static final c:[I
+
+.field public static final d:Ljava/util/HashMap;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 12
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v8, "15"
 
-    const-wide/16 v0, 0x0
+    const-string v9, "16"
 
-    iput-wide v0, p0, LGd/a;->a:J
+    const-string v0, "ok"
 
-    const/4 v0, -0x1
+    const-string v1, "aixin"
 
-    iput v0, p0, LGd/a;->b:I
+    const-string v2, "beishang"
+
+    const-string v3, "love"
+
+    const-string v4, "qidai"
+
+    const-string v5, "shengqi"
+
+    const-string v6, "13"
+
+    const-string v7, "14"
+
+    const-string v10, "17"
+
+    const-string v11, "18"
+
+    filled-new-array/range {v0 .. v11}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, LGd/a;->a:[Ljava/lang/String;
+
+    const/16 v0, 0xc
+
+    new-array v1, v0, [I
+
+    fill-array-data v1, :array_0
+
+    sput-object v1, LGd/a;->b:[I
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_1
+
+    sput-object v0, LGd/a;->c:[I
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    sput-object v0, LGd/a;->d:Ljava/util/HashMap;
 
     return-void
+
+    :array_0
+    .array-data 4
+        0x25
+        0x1f
+        0x14
+        0x11
+        0x9
+        0xb
+        0x1a
+        0x2a
+        0x49
+        0x19
+        0x3b
+        0x2b
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x7f1409da
+        0x7f1409d7
+        0x7f1409dc
+        0x7f1409d9
+        0x7f1409d4
+        0x7f1409d1
+        0x7f1409d5
+        0x7f1409d8
+        0x7f1409d6
+        0x7f1409db
+        0x7f1409d3
+        0x7f1409d2
+    .end array-data
 .end method
 
+.method public static a(I)Ljava/lang/String;
+    .locals 4
 
-# virtual methods
-.method public abstract a()V
-.end method
+    sget-object v0, LGd/a;->d:Ljava/util/HashMap;
 
-.method public final onClick(Landroid/view/View;)V
-    .locals 6
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    move-result-object v1
 
-    move-result-wide v0
+    invoke-virtual {v0, v1}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
-    invoke-virtual {p1}, Landroid/view/View;->getId()I
+    move-result v1
 
-    move-result p1
+    if-eqz v1, :cond_0
 
-    iget v2, p0, LGd/a;->b:I
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    if-ne v2, p1, :cond_0
+    move-result-object p0
 
-    iget-wide v2, p0, LGd/a;->a:J
+    invoke-virtual {v0, p0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    sub-long v2, v0, v2
+    move-result-object p0
 
-    const-wide/16 v4, 0x3e8
+    check-cast p0, Ljava/lang/String;
 
-    cmp-long p1, v2, v4
-
-    if-ltz p1, :cond_1
-
-    iput-wide v0, p0, LGd/a;->a:J
-
-    invoke-virtual {p0}, LGd/a;->a()V
-
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    iput p1, p0, LGd/a;->b:I
+    new-instance v1, Ljava/text/SimpleDateFormat;
 
-    iput-wide v0, p0, LGd/a;->a:J
+    const-string v2, "yyyyMMdd_HHmmss"
 
-    invoke-virtual {p0}, LGd/a;->a()V
+    sget-object v3, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    :cond_1
-    :goto_0
-    return-void
+    invoke-direct {v1, v2, v3}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "GIF_"
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    new-instance v3, Ljava/util/Date;
+
+    invoke-direct {v3}, Ljava/util/Date;-><init>()V
+
+    invoke-virtual {v1, v3}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "_"
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v1, LGd/a;->a:[Ljava/lang/String;
+
+    aget-object v1, v1, p0
+
+    const-string v3, ".gif"
+
+    invoke-static {v2, v1, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object v1
 .end method

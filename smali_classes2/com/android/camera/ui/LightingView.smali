@@ -8,7 +8,7 @@
 
 .field public b:I
 
-.field public final c:Lk5/h;
+.field public final c:Lm5/h;
 
 .field public final d:Landroid/graphics/RectF;
 
@@ -29,43 +29,43 @@
 
     invoke-direct {p0, p1, p2}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance p2, Lk5/h;
+    new-instance p2, Lm5/h;
 
     invoke-direct {p2}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    iput v0, p2, Lk5/h;->n:F
+    iput v0, p2, Lm5/h;->n:F
 
-    iput v0, p2, Lk5/h;->o:F
+    iput v0, p2, Lm5/h;->o:F
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p2, Lk5/h;->q:Z
+    iput-boolean v0, p2, Lm5/h;->q:Z
 
-    new-instance v0, Lk5/j;
+    new-instance v0, Lm5/j;
 
-    invoke-direct {v0, p1}, Lh5/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, Lj5/c;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p2, Lk5/h;->a:Lk5/j;
+    iput-object v0, p2, Lm5/h;->a:Lm5/j;
 
-    new-instance v0, Lk5/i;
+    new-instance v0, Lm5/i;
 
-    invoke-direct {v0, p1}, Lh5/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, Lj5/c;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p2, Lk5/h;->b:Lk5/i;
+    iput-object v0, p2, Lm5/h;->b:Lm5/i;
 
     const/4 p1, 0x1
 
-    invoke-static {p1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
     iget p1, p1, Landroid/graphics/Rect;->top:I
 
-    iput p1, p2, Lk5/h;->i:I
+    iput p1, p2, Lm5/h;->i:I
 
-    iput-object p2, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iput-object p2, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
     invoke-virtual {p2, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
@@ -89,37 +89,37 @@
 .method public final a()V
     .locals 5
 
-    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
-    invoke-virtual {p0}, Lk5/h;->a()V
+    invoke-virtual {p0}, Lm5/h;->a()V
 
     const/4 v0, -0x1
 
-    iput v0, p0, Lk5/h;->p:I
+    iput v0, p0, Lm5/h;->p:I
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lk5/h;->c:Z
+    iput-boolean v0, p0, Lm5/h;->c:Z
 
-    iget-object v0, p0, Lk5/h;->b:Lk5/i;
+    iget-object v0, p0, Lm5/h;->b:Lm5/i;
 
     const/16 v1, 0x8
 
-    iput v1, v0, Lh5/c;->e:I
+    iput v1, v0, Lj5/c;->e:I
 
-    iget-object v0, p0, Lk5/h;->a:Lk5/j;
+    iget-object v0, p0, Lm5/h;->a:Lm5/j;
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    iput v1, v0, Lh5/c;->m:F
+    iput v1, v0, Lj5/c;->m:F
 
     const v2, 0x3f0c49ba    # 0.548f
 
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
 
     const/16 v2, 0x72
 
-    invoke-virtual {v0, v2}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v2}, Lj5/c;->i(I)V
 
     const/4 v0, 0x2
 
@@ -131,13 +131,13 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lk5/h;->j:Landroid/animation/ValueAnimator;
+    iput-object v0, p0, Lm5/h;->j:Landroid/animation/ValueAnimator;
 
     const-wide/16 v2, 0x17c
 
     invoke-virtual {v0, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    iget-object v0, p0, Lk5/h;->j:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lm5/h;->j:Landroid/animation/ValueAnimator;
 
     new-instance v2, Landroid/view/animation/PathInterpolator;
 
@@ -149,23 +149,23 @@
 
     invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    iget-object v0, p0, Lk5/h;->j:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lm5/h;->j:Landroid/animation/ValueAnimator;
 
-    new-instance v1, Lk5/a;
+    new-instance v1, Lm5/a;
 
-    invoke-direct {v1, p0}, Lk5/a;-><init>(Lk5/h;)V
+    invoke-direct {v1, p0}, Lm5/a;-><init>(Lm5/h;)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    iget-object v0, p0, Lk5/h;->j:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lm5/h;->j:Landroid/animation/ValueAnimator;
 
-    new-instance v1, Lk5/b;
+    new-instance v1, Lm5/b;
 
-    invoke-direct {v1, p0}, Lk5/b;-><init>(Lk5/h;)V
+    invoke-direct {v1, p0}, Lm5/b;-><init>(Lm5/h;)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    iget-object p0, p0, Lk5/h;->j:Landroid/animation/ValueAnimator;
+    iget-object p0, p0, Lm5/h;->j:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
@@ -197,11 +197,11 @@
 .method public getIsFocusingSuccess()Z
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
     if-eqz p0, :cond_0
 
-    iget p0, p0, Lk5/h;->p:I
+    iget p0, p0, Lm5/h;->p:I
 
     const/4 v0, 0x2
 
@@ -209,12 +209,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -231,23 +230,23 @@
 
     invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
-    iget-object v0, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object v0, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
     const/4 v1, 0x0
 
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
     const/4 v0, -0x1
 
-    iput v0, p0, Lk5/h;->p:I
+    iput v0, p0, Lm5/h;->p:I
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lk5/h;->c:Z
+    iput-boolean v0, p0, Lm5/h;->c:Z
 
-    invoke-virtual {p0}, Lk5/h;->a()V
+    invoke-virtual {p0}, Lm5/h;->a()V
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -257,9 +256,9 @@
 .method public final onDraw(Landroid/graphics/Canvas;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
-    invoke-virtual {p0, p1}, Lk5/h;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lm5/h;->draw(Landroid/graphics/Canvas;)V
 
     return-void
 .end method
@@ -277,7 +276,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    goto/16 :goto_4
+    return-void
 
     :cond_0
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
@@ -296,7 +295,7 @@
 
     invoke-virtual {p0, p2, p1}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    iget-object p1, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p1, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
     if-eqz p1, :cond_6
 
@@ -306,14 +305,14 @@
 
     if-eqz p2, :cond_1
 
-    iput v0, p1, Lk5/h;->n:F
+    iput v0, p1, Lm5/h;->n:F
 
     goto :goto_0
 
     :cond_1
     const/high16 p2, 0x3f800000    # 1.0f
 
-    iput p2, p1, Lk5/h;->n:F
+    iput p2, p1, Lm5/h;->n:F
 
     :goto_0
     iget p2, p0, Lcom/android/camera/ui/LightingView;->a:I
@@ -322,9 +321,9 @@
 
     iget v2, p0, Lcom/android/camera/ui/LightingView;->f:I
 
-    iput p2, p1, Lk5/h;->g:I
+    iput p2, p1, Lm5/h;->g:I
 
-    iput v1, p1, Lk5/h;->h:I
+    iput v1, p1, Lm5/h;->h:I
 
     int-to-float p2, p2
 
@@ -332,7 +331,7 @@
 
     div-float v3, p2, v1
 
-    iput v3, p1, Lk5/h;->d:F
+    iput v3, p1, Lm5/h;->d:F
 
     const v3, 0x3faa3d71    # 1.33f
 
@@ -344,7 +343,7 @@
 
     const/high16 v4, 0x41c00000    # 24.0f
 
-    invoke-static {v4}, Ls0/e;->b(F)I
+    invoke-static {v4}, Lu0/d;->b(F)I
 
     move-result v4
 
@@ -352,11 +351,11 @@
 
     add-float/2addr p2, v4
 
-    iput p2, p1, Lk5/h;->e:F
+    iput p2, p1, Lm5/h;->e:F
 
-    iget p2, p1, Lk5/h;->g:I
+    iget p2, p1, Lm5/h;->g:I
 
-    iget v4, p1, Lk5/h;->h:I
+    iget v4, p1, Lm5/h;->h:I
 
     invoke-static {p2, v4}, Ljava/lang/Math;->min(II)I
 
@@ -368,33 +367,33 @@
 
     div-float/2addr p2, v1
 
-    iget v4, p1, Lk5/h;->e:F
+    iget v4, p1, Lm5/h;->e:F
 
-    iget v5, p1, Lk5/h;->o:F
+    iget v5, p1, Lm5/h;->o:F
 
     mul-float/2addr v4, v5
 
-    iput v4, p1, Lk5/h;->e:F
+    iput v4, p1, Lm5/h;->e:F
 
     mul-float/2addr p2, v5
 
-    iput p2, p1, Lk5/h;->f:F
+    iput p2, p1, Lm5/h;->f:F
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p2
-
-    const-class v4, Lf0/s0;
-
-    invoke-virtual {p2, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p2
 
-    check-cast p2, Lf0/s0;
+    const-class v4, Lh0/y0;
+
+    invoke-virtual {p2, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Lh0/y0;
 
     invoke-static {p2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p2}, Lf0/s0;->b()I
+    invoke-virtual {p2}, Lh0/y0;->b()I
 
     move-result p2
 
@@ -402,21 +401,21 @@
 
     if-ne p2, v4, :cond_2
 
-    iget p2, p1, Lk5/h;->e:F
+    iget p2, p1, Lm5/h;->e:F
 
-    iget v4, p1, Lk5/h;->i:I
+    iget v4, p1, Lm5/h;->i:I
 
     int-to-float v4, v4
 
     add-float/2addr p2, v4
 
-    iput p2, p1, Lk5/h;->e:F
+    iput p2, p1, Lm5/h;->e:F
 
-    iget p2, p1, Lk5/h;->f:F
+    iget p2, p1, Lm5/h;->f:F
 
     add-float/2addr p2, v4
 
-    iput p2, p1, Lk5/h;->f:F
+    iput p2, p1, Lm5/h;->f:F
 
     goto :goto_1
 
@@ -425,23 +424,9 @@
 
     if-ne p2, v4, :cond_3
 
-    iget p2, p1, Lk5/h;->g:I
+    iget p2, p1, Lm5/h;->g:I
 
-    iget v4, p1, Lk5/h;->h:I
-
-    invoke-static {p2, v4}, Ljava/lang/Math;->min(II)I
-
-    move-result p2
-
-    int-to-float p2, p2
-
-    div-float/2addr p2, v1
-
-    iput p2, p1, Lk5/h;->f:F
-
-    iget p2, p1, Lk5/h;->g:I
-
-    iget v4, p1, Lk5/h;->h:I
+    iget v4, p1, Lm5/h;->h:I
 
     invoke-static {p2, v4}, Ljava/lang/Math;->min(II)I
 
@@ -451,23 +436,37 @@
 
     div-float/2addr p2, v1
 
-    iput p2, p1, Lk5/h;->e:F
+    iput p2, p1, Lm5/h;->f:F
+
+    iget p2, p1, Lm5/h;->g:I
+
+    iget v4, p1, Lm5/h;->h:I
+
+    invoke-static {p2, v4}, Ljava/lang/Math;->min(II)I
+
+    move-result p2
+
+    int-to-float p2, p2
+
+    div-float/2addr p2, v1
+
+    iput p2, p1, Lm5/h;->e:F
 
     :cond_3
     :goto_1
-    iget p2, p1, Lk5/h;->g:I
+    iget p2, p1, Lm5/h;->g:I
 
-    iget v4, p1, Lk5/h;->h:I
+    iget v4, p1, Lm5/h;->h:I
 
-    iget-object v5, p1, Lk5/h;->a:Lk5/j;
+    iget-object v5, p1, Lm5/h;->a:Lm5/j;
 
-    iput p2, v5, Lk5/j;->I:I
+    iput p2, v5, Lm5/j;->I:I
 
-    iput v4, v5, Lk5/j;->J:I
+    iput v4, v5, Lm5/j;->J:I
 
     const/16 v6, 0x5a
 
-    iget-object v7, p1, Lk5/h;->b:Lk5/i;
+    iget-object v7, p1, Lm5/h;->b:Lm5/i;
 
     if-eq v2, v6, :cond_5
 
@@ -478,9 +477,9 @@
     goto :goto_2
 
     :cond_4
-    iget v2, p1, Lk5/h;->d:F
+    iget v2, p1, Lm5/h;->d:F
 
-    iget v6, p1, Lk5/h;->e:F
+    iget v6, p1, Lm5/h;->e:F
 
     invoke-static {p2, v4}, Ljava/lang/Math;->min(II)I
 
@@ -488,7 +487,7 @@
 
     int-to-float p2, p2
 
-    iget v4, p1, Lk5/h;->n:F
+    iget v4, p1, Lm5/h;->n:F
 
     mul-float/2addr p2, v4
 
@@ -496,15 +495,15 @@
 
     div-float/2addr p2, v1
 
-    invoke-virtual {v5, v2, v6, p2}, Lh5/c;->g(FFF)V
+    invoke-virtual {v5, v2, v6, p2}, Lj5/c;->g(FFF)V
 
-    iget p2, p1, Lk5/h;->d:F
+    iget p2, p1, Lm5/h;->d:F
 
-    iget v2, p1, Lk5/h;->e:F
+    iget v2, p1, Lm5/h;->e:F
 
-    iget v4, p1, Lk5/h;->g:I
+    iget v4, p1, Lm5/h;->g:I
 
-    iget v5, p1, Lk5/h;->h:I
+    iget v5, p1, Lm5/h;->h:I
 
     invoke-static {v4, v5}, Ljava/lang/Math;->min(II)I
 
@@ -512,7 +511,7 @@
 
     int-to-float v4, v4
 
-    iget p1, p1, Lk5/h;->n:F
+    iget p1, p1, Lm5/h;->n:F
 
     mul-float/2addr v4, p1
 
@@ -520,15 +519,15 @@
 
     div-float/2addr v4, v1
 
-    invoke-virtual {v7, p2, v2, v4}, Lh5/c;->g(FFF)V
+    invoke-virtual {v7, p2, v2, v4}, Lj5/c;->g(FFF)V
 
     goto :goto_3
 
     :cond_5
     :goto_2
-    iget v2, p1, Lk5/h;->d:F
+    iget v2, p1, Lm5/h;->d:F
 
-    iget v6, p1, Lk5/h;->f:F
+    iget v6, p1, Lm5/h;->f:F
 
     invoke-static {p2, v4}, Ljava/lang/Math;->min(II)I
 
@@ -536,7 +535,7 @@
 
     int-to-float p2, p2
 
-    iget v4, p1, Lk5/h;->n:F
+    iget v4, p1, Lm5/h;->n:F
 
     mul-float/2addr p2, v4
 
@@ -548,15 +547,15 @@
 
     div-float/2addr p2, v4
 
-    invoke-virtual {v5, v2, v6, p2}, Lh5/c;->g(FFF)V
+    invoke-virtual {v5, v2, v6, p2}, Lj5/c;->g(FFF)V
 
-    iget p2, p1, Lk5/h;->d:F
+    iget p2, p1, Lm5/h;->d:F
 
-    iget v2, p1, Lk5/h;->f:F
+    iget v2, p1, Lm5/h;->f:F
 
-    iget v5, p1, Lk5/h;->g:I
+    iget v5, p1, Lm5/h;->g:I
 
-    iget v6, p1, Lk5/h;->h:I
+    iget v6, p1, Lm5/h;->h:I
 
     invoke-static {v5, v6}, Ljava/lang/Math;->min(II)I
 
@@ -564,7 +563,7 @@
 
     int-to-float v5, v5
 
-    iget p1, p1, Lk5/h;->n:F
+    iget p1, p1, Lm5/h;->n:F
 
     mul-float/2addr v5, p1
 
@@ -574,7 +573,7 @@
 
     div-float/2addr v5, v4
 
-    invoke-virtual {v7, p2, v2, v5}, Lh5/c;->g(FFF)V
+    invoke-virtual {v7, p2, v2, v5}, Lj5/c;->g(FFF)V
 
     :goto_3
     iget p1, p0, Lcom/android/camera/ui/LightingView;->a:I
@@ -620,7 +619,6 @@
     invoke-virtual {p0, v0, v1, p2, v2}, Landroid/graphics/RectF;->set(FFFF)V
 
     :cond_6
-    :goto_4
     return-void
 .end method
 
@@ -642,9 +640,9 @@
 .method public setCircleHeightRatio(F)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
-    iput p1, p0, Lk5/h;->o:F
+    iput p1, p0, Lm5/h;->o:F
 
     return-void
 .end method
@@ -652,9 +650,9 @@
 .method public setCircleRatio(F)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lk5/h;
+    iget-object p0, p0, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
 
-    iput p1, p0, Lk5/h;->n:F
+    iput p1, p0, Lm5/h;->n:F
 
     return-void
 .end method

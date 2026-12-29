@@ -404,7 +404,7 @@
 
     move-result-object v6
 
-    new-instance v0, Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    new-instance v1, Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -414,70 +414,69 @@
 
     const/4 v8, 0x0
 
-    move-object v1, v0
-
     move-object v2, p0
 
     invoke-direct/range {v1 .. v8}, Lorg/apache/poi/hslf/usermodel/RichTextRun;-><init>(Lorg/apache/poi/hslf/model/TextRun;IILorg/apache/poi/hslf/model/textproperties/TextPropCollection;Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;ZZ)V
 
-    iget-object p1, p0, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    iget-object p0, v2, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
-    array-length v1, p1
+    array-length p1, p0
 
-    add-int/lit8 v2, v1, 0x1
+    add-int/lit8 v0, p1, 0x1
 
-    new-array v2, v2, [Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    new-array v0, v0, [Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
-    array-length v3, p1
+    array-length v3, p0
 
     const/4 v4, 0x0
 
-    invoke-static {p1, v4, v2, v4, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {p0, v4, v0, v4, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    aput-object v0, v2, v1
+    aput-object v1, v0, p1
 
-    iput-object v2, p0, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    iput-object v0, v2, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public buildRichTextRuns(Ljava/util/LinkedList;Ljava/util/LinkedList;Ljava/lang/String;)V
-    .locals 21
-
-    move-object/from16 v8, p0
+    .locals 19
 
     invoke-virtual/range {p1 .. p1}, Ljava/util/LinkedList;->size()I
 
     move-result v0
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    const/4 v10, 0x1
+    const/4 v9, 0x1
 
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_0
 
     invoke-virtual/range {p2 .. p2}, Ljava/util/LinkedList;->size()I
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
+
+    :cond_0
+    move-object/from16 v1, p0
 
     goto/16 :goto_7
 
-    :cond_0
-    new-instance v11, Ljava/util/Vector;
+    :cond_1
+    new-instance v10, Ljava/util/Vector;
 
-    invoke-direct {v11}, Ljava/util/Vector;-><init>()V
+    invoke-direct {v10}, Ljava/util/Vector;-><init>()V
 
-    const/4 v12, -0x1
+    const/4 v11, -0x1
 
-    move v0, v9
+    move v0, v8
 
     move v1, v0
 
     move v2, v1
 
-    move v3, v12
+    move v3, v11
 
     move v4, v3
 
@@ -486,31 +485,31 @@
 
     move-result v5
 
-    if-gt v2, v5, :cond_c
+    if-gt v2, v5, :cond_d
 
     invoke-virtual/range {p1 .. p1}, Ljava/util/LinkedList;->size()I
 
     move-result v5
 
-    if-ge v0, v5, :cond_c
+    if-ge v0, v5, :cond_d
 
     invoke-virtual/range {p2 .. p2}, Ljava/util/LinkedList;->size()I
 
     move-result v5
 
-    if-ge v1, v5, :cond_c
+    if-ge v1, v5, :cond_d
 
-    move-object/from16 v13, p1
+    move-object/from16 v12, p1
 
-    invoke-virtual {v13, v0}, Ljava/util/LinkedList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v12, v0}, Ljava/util/LinkedList;->get(I)Ljava/lang/Object;
 
     move-result-object v5
 
     check-cast v5, Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;
 
-    move-object/from16 v14, p2
+    move-object/from16 v13, p2
 
-    invoke-virtual {v14, v1}, Ljava/util/LinkedList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v13, v1}, Ljava/util/LinkedList;->get(I)Ljava/lang/Object;
 
     move-result-object v6
 
@@ -522,265 +521,281 @@
 
     invoke-virtual {v6}, Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;->getCharactersCovered()I
 
-    move-result v15
+    move-result v14
 
-    if-ne v3, v12, :cond_1
+    if-ne v3, v11, :cond_2
 
-    if-ne v4, v12, :cond_1
+    if-ne v4, v11, :cond_2
 
-    move/from16 v16, v10
+    move v15, v9
 
     goto :goto_1
 
-    :cond_1
-    move/from16 v16, v9
+    :cond_2
+    move v15, v8
 
     :goto_1
-    if-ne v3, v12, :cond_2
+    if-ne v3, v11, :cond_3
 
     move v3, v7
 
-    :cond_2
-    if-ne v4, v12, :cond_3
-
-    move v4, v15
-
     :cond_3
-    if-ne v7, v15, :cond_4
+    if-ne v4, v11, :cond_4
 
-    if-eqz v16, :cond_4
-
-    add-int/lit8 v0, v0, 0x1
-
-    add-int/lit8 v1, v1, 0x1
-
-    move/from16 v16, v1
-
-    move v7, v9
-
-    move/from16 v19, v7
-
-    move/from16 v17, v12
-
-    move/from16 v18, v17
-
-    move v3, v15
-
-    move v15, v0
-
-    goto/16 :goto_6
+    move v4, v14
 
     :cond_4
-    if-ge v3, v7, :cond_7
+    if-ne v7, v14, :cond_5
 
-    if-ne v3, v4, :cond_5
-
-    add-int/lit8 v0, v0, 0x1
-
-    add-int/lit8 v1, v1, 0x1
-
-    move v15, v0
-
-    move/from16 v16, v1
-
-    move/from16 v19, v9
-
-    move v7, v10
-
-    :goto_2
-    move/from16 v17, v12
-
-    move/from16 v18, v17
-
-    goto/16 :goto_6
-
-    :cond_5
-    if-ge v3, v4, :cond_6
-
-    add-int/lit8 v0, v0, 0x1
-
-    sub-int/2addr v4, v3
-
-    move v15, v0
-
-    move/from16 v16, v1
-
-    move/from16 v18, v4
-
-    move v7, v10
-
-    move/from16 v19, v7
-
-    :goto_3
-    move/from16 v17, v12
-
-    goto :goto_6
-
-    :cond_6
-    add-int/lit8 v1, v1, 0x1
-
-    sub-int/2addr v3, v4
-
-    move v15, v0
-
-    move/from16 v16, v1
-
-    move/from16 v17, v3
-
-    move v3, v4
-
-    move/from16 v19, v9
-
-    move v7, v10
-
-    :goto_4
-    move/from16 v18, v12
-
-    goto :goto_6
-
-    :cond_7
-    if-ge v4, v15, :cond_a
-
-    if-ne v3, v4, :cond_8
+    if-eqz v15, :cond_5
 
     add-int/lit8 v0, v0, 0x1
 
     add-int/lit8 v1, v1, 0x1
 
-    move v15, v0
-
-    move/from16 v16, v1
-
-    move v3, v4
-
-    move v7, v9
-
-    move/from16 v19, v10
-
-    goto :goto_2
-
-    :cond_8
-    if-ge v4, v3, :cond_9
-
-    add-int/lit8 v1, v1, 0x1
-
-    sub-int/2addr v3, v4
-
-    move v15, v0
-
-    move/from16 v16, v1
-
-    move/from16 v17, v3
-
-    move v3, v4
-
-    move v7, v10
-
-    move/from16 v19, v7
-
-    goto :goto_4
-
-    :cond_9
-    :goto_5
-    add-int/lit8 v0, v0, 0x1
-
-    sub-int/2addr v4, v3
-
-    move v15, v0
-
-    move/from16 v16, v1
-
-    move/from16 v18, v4
-
-    move v7, v9
-
-    move/from16 v19, v10
-
-    goto :goto_3
-
-    :cond_a
-    if-ge v3, v4, :cond_6
-
-    goto :goto_5
-
-    :goto_6
-    add-int v4, v2, v3
-
-    invoke-virtual/range {p3 .. p3}, Ljava/lang/String;->length()I
-
-    move-result v0
-
-    if-le v4, v0, :cond_b
-
-    add-int/lit8 v3, v3, -0x1
-
-    :cond_b
-    new-instance v1, Lorg/apache/poi/hslf/usermodel/RichTextRun;
-
-    move-object v0, v1
-
-    move-object v12, v1
-
-    move-object/from16 v1, p0
-
-    move/from16 v20, v4
+    move v15, v1
 
     move-object v4, v5
 
     move-object v5, v6
 
-    move v6, v7
+    move v6, v8
 
-    move/from16 v7, v19
+    move v7, v6
+
+    move/from16 v16, v11
+
+    move/from16 v17, v16
+
+    move v3, v14
+
+    move v14, v0
+
+    goto/16 :goto_6
+
+    :cond_5
+    if-ge v3, v7, :cond_8
+
+    if-ne v3, v4, :cond_6
+
+    add-int/lit8 v0, v0, 0x1
+
+    add-int/lit8 v1, v1, 0x1
+
+    move v14, v0
+
+    move v15, v1
+
+    move-object v4, v5
+
+    move-object v5, v6
+
+    move v7, v8
+
+    move v6, v9
+
+    :goto_2
+    move/from16 v16, v11
+
+    move/from16 v17, v16
+
+    goto/16 :goto_6
+
+    :cond_6
+    if-ge v3, v4, :cond_7
+
+    add-int/lit8 v0, v0, 0x1
+
+    sub-int/2addr v4, v3
+
+    move v14, v0
+
+    move v15, v1
+
+    move/from16 v17, v4
+
+    move-object v4, v5
+
+    move-object v5, v6
+
+    move v6, v9
+
+    move v7, v6
+
+    :goto_3
+    move/from16 v16, v11
+
+    goto/16 :goto_6
+
+    :cond_7
+    add-int/lit8 v1, v1, 0x1
+
+    sub-int/2addr v3, v4
+
+    move v14, v0
+
+    move v15, v1
+
+    move/from16 v16, v3
+
+    move v3, v4
+
+    move-object v4, v5
+
+    move-object v5, v6
+
+    move v7, v8
+
+    move v6, v9
+
+    :goto_4
+    move/from16 v17, v11
+
+    goto :goto_6
+
+    :cond_8
+    if-ge v4, v14, :cond_b
+
+    if-ne v3, v4, :cond_9
+
+    add-int/lit8 v0, v0, 0x1
+
+    add-int/lit8 v1, v1, 0x1
+
+    move v14, v0
+
+    move v15, v1
+
+    move v3, v4
+
+    move-object v4, v5
+
+    move-object v5, v6
+
+    move v6, v8
+
+    move v7, v9
+
+    goto :goto_2
+
+    :cond_9
+    if-ge v4, v3, :cond_a
+
+    add-int/lit8 v1, v1, 0x1
+
+    sub-int/2addr v3, v4
+
+    move v14, v0
+
+    move v15, v1
+
+    move/from16 v16, v3
+
+    move v3, v4
+
+    move-object v4, v5
+
+    move-object v5, v6
+
+    move v6, v9
+
+    move v7, v6
+
+    goto :goto_4
+
+    :cond_a
+    :goto_5
+    add-int/lit8 v0, v0, 0x1
+
+    sub-int/2addr v4, v3
+
+    move v14, v0
+
+    move v15, v1
+
+    move/from16 v17, v4
+
+    move-object v4, v5
+
+    move-object v5, v6
+
+    move v6, v8
+
+    move v7, v9
+
+    goto :goto_3
+
+    :cond_b
+    if-ge v3, v4, :cond_7
+
+    goto :goto_5
+
+    :goto_6
+    add-int v0, v2, v3
+
+    invoke-virtual/range {p3 .. p3}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    if-le v0, v1, :cond_c
+
+    add-int/lit8 v3, v3, -0x1
+
+    :cond_c
+    move v1, v0
+
+    new-instance v0, Lorg/apache/poi/hslf/usermodel/RichTextRun;
+
+    move/from16 v18, v1
+
+    move-object/from16 v1, p0
 
     invoke-direct/range {v0 .. v7}, Lorg/apache/poi/hslf/usermodel/RichTextRun;-><init>(Lorg/apache/poi/hslf/model/TextRun;IILorg/apache/poi/hslf/model/textproperties/TextPropCollection;Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;ZZ)V
 
-    invoke-virtual {v11, v12}, Ljava/util/Vector;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v0}, Ljava/util/Vector;->add(Ljava/lang/Object;)Z
 
-    move v0, v15
+    move v0, v14
 
-    move/from16 v1, v16
+    move v1, v15
 
-    move/from16 v3, v17
+    move/from16 v3, v16
 
-    move/from16 v4, v18
+    move/from16 v4, v17
 
-    move/from16 v2, v20
-
-    const/4 v12, -0x1
+    move/from16 v2, v18
 
     goto/16 :goto_0
 
-    :cond_c
-    invoke-virtual {v11}, Ljava/util/Vector;->size()I
+    :cond_d
+    move-object/from16 v1, p0
+
+    invoke-virtual {v10}, Ljava/util/Vector;->size()I
 
     move-result v0
 
     new-array v0, v0, [Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
-    iput-object v0, v8, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    iput-object v0, v1, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
-    invoke-virtual {v11, v0}, Ljava/util/Vector;->copyInto([Ljava/lang/Object;)V
+    invoke-virtual {v10, v0}, Ljava/util/Vector;->copyInto([Ljava/lang/Object;)V
 
-    goto :goto_8
+    return-void
 
-    :cond_d
     :goto_7
-    new-array v0, v10, [Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    new-array v0, v9, [Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
-    iput-object v0, v8, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    iput-object v0, v1, Lorg/apache/poi/hslf/model/TextRun;->_rtRuns:[Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
-    new-instance v1, Lorg/apache/poi/hslf/usermodel/RichTextRun;
+    new-instance v2, Lorg/apache/poi/hslf/usermodel/RichTextRun;
 
     invoke-virtual/range {p3 .. p3}, Ljava/lang/String;->length()I
 
-    move-result v2
+    move-result v3
 
-    invoke-direct {v1, v8, v9, v2}, Lorg/apache/poi/hslf/usermodel/RichTextRun;-><init>(Lorg/apache/poi/hslf/model/TextRun;II)V
+    invoke-direct {v2, v1, v8, v3}, Lorg/apache/poi/hslf/usermodel/RichTextRun;-><init>(Lorg/apache/poi/hslf/model/TextRun;II)V
 
-    aput-object v1, v0, v9
+    aput-object v2, v0, v8
 
-    :goto_8
     return-void
 .end method
 
@@ -1295,7 +1310,7 @@
 
     move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :cond_2
     :goto_1
@@ -1303,7 +1318,6 @@
 
     move-result-object p0
 
-    :goto_2
     return-object p0
 .end method
 
@@ -1454,7 +1468,7 @@
 
     invoke-virtual {p0, p1}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->setText(Ljava/lang/String;)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
     new-instance v0, Lorg/apache/poi/hslf/usermodel/RichTextRun;
@@ -1467,7 +1481,6 @@
 
     aput-object v0, v3, v1
 
-    :goto_3
     return-void
 .end method
 

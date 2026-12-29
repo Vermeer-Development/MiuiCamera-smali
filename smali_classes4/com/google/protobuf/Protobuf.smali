@@ -328,7 +328,7 @@
 
     if-eqz p0, :cond_0
 
-    move-object v0, p0
+    return-object p0
 
     :cond_0
     return-object v0

@@ -43,6 +43,37 @@
 
 
 # virtual methods
+.method public getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType;
+    .locals 0
+    .annotation build Lcom/google/common/reflect/IgnoreJRERequirement;
+    .end annotation
+
+    iget-object p0, p0, Lcom/google/common/reflect/Invokable$MethodInvokable;->method:Ljava/lang/reflect/Method;
+
+    invoke-virtual {p0}, Ljava/lang/reflect/Method;->getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getAnnotatedReturnType()Ljava/lang/reflect/AnnotatedType;
+    .locals 0
+    .annotation build Lcom/google/common/reflect/IgnoreJRERequirement;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/DoNotCall;
+    .end annotation
+
+    iget-object p0, p0, Lcom/google/common/reflect/Invokable$MethodInvokable;->method:Ljava/lang/reflect/Method;
+
+    invoke-virtual {p0}, Ljava/lang/reflect/Method;->getAnnotatedReturnType()Ljava/lang/reflect/AnnotatedType;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public getGenericExceptionTypes()[Ljava/lang/reflect/Type;
     .locals 0
 
@@ -112,18 +143,11 @@
 
 .method public final invokeInternal(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/reflect/InvocationTargetException;,
             Ljava/lang/IllegalAccessException;
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object p0, p0, Lcom/google/common/reflect/Invokable$MethodInvokable;->method:Ljava/lang/reflect/Method;
@@ -172,12 +196,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -19,7 +19,7 @@
 
 # virtual methods
 .method public final a()V
-    .locals 4
+    .locals 3
 
     invoke-virtual {p0}, Landroid/widget/TextView;->getTextColors()Landroid/content/res/ColorStateList;
 
@@ -27,19 +27,19 @@
 
     iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/o;->a:Landroid/content/res/ColorStateList;
 
-    sget-object v1, Landroid/widget/TextView;->ENABLED_STATE_SET:[I
-
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v2
+    move-result-object v1
 
-    sget v3, LCh/a$e;->miuix_appcompat_action_bar_tab_text_color_normal_light:I
+    sget v2, LGh/a$e;->miuix_appcompat_action_bar_tab_text_color_normal_light:I
 
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getColor(I)I
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getColor(I)I
 
-    move-result v2
+    move-result v1
 
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    sget-object v2, Landroid/widget/TextView;->ENABLED_STATE_SET:[I
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     move-result v0
 
@@ -47,19 +47,19 @@
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/o;->a:Landroid/content/res/ColorStateList;
 
-    sget-object v1, Landroid/widget/TextView;->ENABLED_SELECTED_STATE_SET:[I
-
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v2
+    move-result-object v1
 
-    sget v3, LCh/a$e;->miuix_appcompat_action_bar_tab_text_color_selected_light:I
+    sget v2, LGh/a$e;->miuix_appcompat_action_bar_tab_text_color_selected_light:I
 
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getColor(I)I
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getColor(I)I
 
-    move-result v2
+    move-result v1
 
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    sget-object v2, Landroid/widget/TextView;->ENABLED_SELECTED_STATE_SET:[I
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     move-result v0
 

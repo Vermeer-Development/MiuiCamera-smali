@@ -23,7 +23,7 @@
         "queryCallback",
         "<init>",
         "(Landroidx/sqlite/db/SupportSQLiteOpenHelper;Ljava/util/concurrent/Executor;Landroidx/room/RoomDatabase$QueryCallback;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "",

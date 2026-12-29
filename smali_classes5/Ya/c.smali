@@ -1,236 +1,125 @@
-.class public final LYa/c;
-.super LYa/a;
+.class public final synthetic LYa/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/util/function/BiConsumer;
 
-# static fields
-.field public static final d:[I
 
-.field public static final e:[I
+# instance fields
+.field public final synthetic a:Landroid/media/MediaFormat;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Landroid/media/MediaFormat;)V
+    .locals 0
 
-    const/16 v0, 0x13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-array v1, v0, [I
-
-    fill-array-data v1, :array_0
-
-    sput-object v1, LYa/c;->d:[I
-
-    new-array v0, v0, [I
-
-    fill-array-data v0, :array_1
-
-    sput-object v0, LYa/c;->e:[I
+    iput-object p1, p0, LYa/c;->a:Landroid/media/MediaFormat;
 
     return-void
-
-    nop
-
-    :array_0
-    .array-data 4
-        0x3033
-        0x4
-        0x3040
-        0x0
-        0x303f
-        0x3300
-        0x3301
-        0x3302
-        0x3311
-        0x2
-        0x3312
-        0x3313
-        0x3317
-        0x3319
-        0x330a
-        0x330b
-        0x331a
-        0x331c
-        0x3038
-    .end array-data
-
-    :array_1
-    .array-data 4
-        0x3033
-        0x4
-        0x3040
-        0x0
-        0x303f
-        0x3300
-        0x3301
-        0x3303
-        0x3311
-        0x3
-        0x3312
-        0x3313
-        0x3317
-        0x3319
-        0x330a
-        0x330b
-        0x331a
-        0x331c
-        0x3038
-    .end array-data
 .end method
 
 
 # virtual methods
-.method public final b(II)Landroid/opengl/EGLConfig;
-    .locals 0
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 3
 
-    const/4 p1, 0x3
+    check-cast p1, Ljava/lang/String;
 
-    if-lt p2, p1, :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    const/16 p1, 0x44
+    const-string v1, "setVideoParams "
 
-    goto :goto_0
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    :cond_0
-    const/4 p1, 0x4
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :goto_0
-    sget-object p2, LYa/c;->d:[I
+    const-string v1, ":"
 
-    invoke-virtual {p0, p1, p2}, LYa/c;->d(I[I)Landroid/opengl/EGLConfig;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object p2
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    if-nez p2, :cond_1
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    sget-object p2, LYa/c;->e:[I
+    move-result-object v0
 
-    invoke-virtual {p0, p1, p2}, LYa/c;->d(I[I)Landroid/opengl/EGLConfig;
+    const/4 v1, 0x0
 
-    move-result-object p2
+    new-array v1, v1, [Ljava/lang/Object;
 
-    :cond_1
-    return-object p2
-.end method
+    const-string v2, "CircularMediaRecorderV2"
 
-.method public final d(I[I)Landroid/opengl/EGLConfig;
-    .locals 10
+    invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const/4 v0, 0x3
+    instance-of v0, p2, Ljava/lang/Integer;
 
-    aput p1, p2, v0
+    iget-object p0, p0, LYa/c;->a:Landroid/media/MediaFormat;
 
-    const/4 v6, 0x1
+    if-eqz v0, :cond_0
 
-    new-array v0, v6, [Landroid/opengl/EGLConfig;
+    move-object v0, p2
 
-    const/4 v9, 0x1
+    check-cast v0, Ljava/lang/Integer;
 
-    new-array v7, v9, [I
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
-    iget-object v1, p0, LYa/a;->a:Landroid/opengl/EGLDisplay;
+    move-result v0
 
-    const/4 v8, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v5, 0x0
-
-    move-object v2, p2
-
-    move-object v4, v0
-
-    invoke-static/range {v1 .. v8}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
-
-    move-result v1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x7
-
-    const-string v4, "YuvEglCore"
-
-    if-nez v1, :cond_0
-
-    const-string p0, "Unable to find YUV420. EGLConfig with renderableType = "
-
-    const-string v0, "order = "
-
-    invoke-static {p1, p0, v0}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p0
-
-    aget p1, p2, v3
-
-    invoke-static {p1, p0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-array p1, v5, [Ljava/lang/Object;
-
-    invoke-static {v4, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-object v2
+    invoke-virtual {p0, p1, v0}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
 
     :cond_0
-    new-array p1, v9, [I
+    instance-of v0, p2, Ljava/lang/Long;
 
-    iget-object p0, p0, LYa/a;->a:Landroid/opengl/EGLDisplay;
+    if-eqz v0, :cond_1
 
-    aget-object v1, v0, v5
+    move-object v0, p2
 
-    const/16 v6, 0x303f
+    check-cast v0, Ljava/lang/Long;
 
-    invoke-static {p0, v1, v6, p1, v5}, Landroid/opengl/EGL14;->eglGetConfigAttrib(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;I[II)Z
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
 
-    aget p0, p1, v5
+    move-result-wide v0
 
-    const/16 v1, 0x3300
-
-    if-eq p0, v1, :cond_1
-
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v0, "Unable to match EGL_YUV_BUFFER_EXT. Found: "
-
-    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    aget p1, p1, v5
-
-    const-string v0, " with order = "
-
-    invoke-static {p0, v0, p1}, LE5/a;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
-
-    aget p1, p2, v3
-
-    invoke-static {p1, p0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-array p1, v5, [Ljava/lang/Object;
-
-    invoke-static {v4, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-object v2
+    invoke-virtual {p0, p1, v0, v1}, Landroid/media/MediaFormat;->setLong(Ljava/lang/String;J)V
 
     :cond_1
-    new-instance p0, Ljava/lang/StringBuilder;
+    instance-of v0, p2, Ljava/lang/Float;
 
-    const-string p1, "try config YUV420 successful with order = "
+    if-eqz v0, :cond_2
 
-    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-object v0, p2
 
-    aget p1, p2, v3
+    check-cast v0, Ljava/lang/Float;
 
-    invoke-static {p1, p0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
 
-    move-result-object p0
+    move-result v0
 
-    new-array p1, v5, [Ljava/lang/Object;
+    invoke-virtual {p0, p1, v0}, Landroid/media/MediaFormat;->setFloat(Ljava/lang/String;F)V
 
-    invoke-static {v4, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    :cond_2
+    instance-of v0, p2, Ljava/lang/String;
 
-    aget-object p0, v0, v5
+    if-eqz v0, :cond_3
 
-    return-object p0
+    move-object v0, p2
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {p0, p1, v0}, Landroid/media/MediaFormat;->setString(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_3
+    instance-of v0, p2, Ljava/nio/ByteBuffer;
+
+    if-eqz v0, :cond_4
+
+    check-cast p2, Ljava/nio/ByteBuffer;
+
+    invoke-virtual {p0, p1, p2}, Landroid/media/MediaFormat;->setByteBuffer(Ljava/lang/String;Ljava/nio/ByteBuffer;)V
+
+    :cond_4
+    return-void
 .end method

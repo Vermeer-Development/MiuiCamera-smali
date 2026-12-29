@@ -62,10 +62,6 @@
 # virtual methods
 .method public contains(Ljava/lang/Object;)Z
     .locals 5
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/graph/EndpointPair;
 
@@ -151,7 +147,7 @@
     if-eqz p0, :cond_4
 
     :cond_3
-    move v1, v2
+    return v2
 
     :cond_4
     return v1
@@ -212,7 +208,7 @@
     if-eqz p0, :cond_9
 
     :cond_8
-    move v1, v2
+    return v2
 
     :cond_9
     return v1
@@ -220,10 +216,6 @@
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     new-instance p0, Ljava/lang/UnsupportedOperationException;
 

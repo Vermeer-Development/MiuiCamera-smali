@@ -80,7 +80,7 @@
 .end method
 
 .method public onConnectionInitiated(IILjava/lang/String;[B[B)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1;->this$0:Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp;
 
@@ -88,9 +88,7 @@
 
     move-result-object v0
 
-    new-instance v8, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$5;
-
-    move-object v1, v8
+    new-instance v1, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$5;
 
     move-object v2, p0
 
@@ -106,13 +104,13 @@
 
     invoke-direct/range {v1 .. v7}, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$5;-><init>(Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1;IILjava/lang/String;[B[B)V
 
-    invoke-virtual {v0, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
 
 .method public onConnectionResult(IILjava/lang/String;I)V
-    .locals 8
+    .locals 7
 
     iget-object v0, p0, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1;->this$0:Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp;
 
@@ -120,9 +118,7 @@
 
     move-result-object v0
 
-    new-instance v7, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$6;
-
-    move-object v1, v7
+    new-instance v1, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$6;
 
     move-object v2, p0
 
@@ -136,7 +132,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$6;-><init>(Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1;IILjava/lang/String;I)V
 
-    invoke-virtual {v0, v7}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
@@ -208,7 +204,7 @@
 .end method
 
 .method public onEndpointFound(IILjava/lang/String;[B)V
-    .locals 8
+    .locals 7
 
     const-string v0, "DefaultMiApp"
 
@@ -222,9 +218,7 @@
 
     move-result-object v0
 
-    new-instance v7, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$3;
-
-    move-object v1, v7
+    new-instance v1, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$3;
 
     move-object v2, p0
 
@@ -238,7 +232,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1$3;-><init>(Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp$1;IILjava/lang/String;[B)V
 
-    invoke-virtual {v0, v7}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method

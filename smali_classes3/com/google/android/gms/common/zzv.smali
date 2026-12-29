@@ -27,7 +27,7 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/gms/common/zzx;-><init>(ZIILjava/lang/String;Ljava/lang/Throwable;Lcom/google/android/gms/common/zzw;)V
 
-    iput-object p1, p0, Lcom/google/android/gms/common/zzv;->zze:Ljava/util/concurrent/Callable;
+    iput-object p1, v0, Lcom/google/android/gms/common/zzv;->zze:Ljava/util/concurrent/Callable;
 
     return-void
 .end method

@@ -23,7 +23,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;Landroid/view/View;LUe/c;)V
+.method public constructor <init>(Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;Landroid/view/View;LWe/c;)V
     .locals 0
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;->this$0:Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;
@@ -44,7 +44,7 @@
 
     new-instance p1, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;
 
-    invoke-direct {p1, p3}, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;-><init>(LUe/c;)V
+    invoke-direct {p1, p3}, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;-><init>(LWe/c;)V
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;->textureListener:Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;
 
@@ -58,20 +58,19 @@
 
 
 # virtual methods
-.method public getEglSurface()LUe/f;
+.method public getEglSurface()LWe/f;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;->textureListener:Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LUe/f;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$SurfaceRealTimeTextureListener;->mEglSurface:LWe/f;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method

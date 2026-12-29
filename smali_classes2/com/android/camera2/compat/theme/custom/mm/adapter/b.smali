@@ -30,7 +30,7 @@
 
     check-cast p1, Ljava/lang/Float;
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/adapter/HorizontalManuallyDualLensSliderDrawAdapter;->d(FLjava/lang/Float;)Z
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/adapter/HorizontalNonSATTypeZoomSliderDrawAdapter;->e(FLjava/lang/Float;)Z
 
     move-result p0
 

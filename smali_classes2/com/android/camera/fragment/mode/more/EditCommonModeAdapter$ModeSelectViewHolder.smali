@@ -39,7 +39,7 @@
     :cond_0
     invoke-virtual {p1, p3, p2}, Lcom/android/camera/fragment/mode/more/BaseEditCommonModeAdapter;->g(ILandroid/view/View;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -67,34 +67,34 @@
 
     if-nez p2, :cond_3
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    invoke-virtual {p1}, LY/a;->h()Z
+    invoke-virtual {p1}, La0/a;->h()Z
 
     move-result p1
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     if-ne p3, v0, :cond_2
 
     move v2, v3
 
     :cond_2
-    invoke-virtual {p2, v2, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v2, p1}, La0/d;->a(IZ)I
 
     move-result p2
 
     invoke-virtual {p0, p2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const p2, 0x7f08010a
 
     const p3, 0x7f06095a
 
-    invoke-virtual {p0, v1, p2, p3, p1}, LY/d;->c(Landroid/view/View;IIZ)V
+    invoke-virtual {p0, v1, p2, p3, p1}, La0/d;->c(Landroid/view/View;IIZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iget-object p1, p1, Lcom/android/camera/fragment/mode/more/BaseEditCommonModeAdapter;->c:Landroid/content/Context;
@@ -114,6 +114,5 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    :goto_1
     return-void
 .end method

@@ -68,9 +68,9 @@
 .end method
 
 .method public static embeddedClosedCaptionTrack([II)Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
 
     const/4 v6, -0x1
 
@@ -82,21 +82,19 @@
 
     const/4 v5, -0x1
 
-    move-object v0, v8
-
     move-object v3, p0
 
     move v4, p1
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;-><init>(II[IIIII)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static embeddedEmsgTrack([II)Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
 
     const/4 v6, -0x1
 
@@ -108,25 +106,23 @@
 
     const/4 v5, -0x1
 
-    move-object v0, v8
-
     move-object v3, p0
 
     move v4, p1
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;-><init>(II[IIIII)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static mpdEventTrack(I)Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    new-array v3, v0, [I
+    new-array v3, v1, [I
 
     const/4 v5, -0x1
 
@@ -138,25 +134,21 @@
 
     const/4 v4, -0x1
 
-    move-object v0, v8
-
     move v7, p0
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;-><init>(II[IIIII)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static primaryTrack(I[IIII)Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;
 
     const/4 v2, 0x0
 
     const/4 v7, -0x1
-
-    move-object v0, v8
 
     move v1, p0
 
@@ -170,5 +162,5 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod$TrackGroupInfo;-><init>(II[IIIII)V
 
-    return-object v8
+    return-object v0
 .end method

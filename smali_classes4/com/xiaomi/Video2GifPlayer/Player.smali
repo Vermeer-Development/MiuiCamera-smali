@@ -674,7 +674,7 @@
 
     const-string v1, "callback:onOpenStreamFailed"
 
-    invoke-static {p1, v1, v0}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v0}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/xiaomi/Video2GifPlayer/Player;->pc:Lcom/xiaomi/Video2GifPlayer/callback/PlayerCallback;
 

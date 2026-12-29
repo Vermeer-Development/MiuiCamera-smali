@@ -126,733 +126,763 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 49
+    .locals 48
 
     new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v0, v1
+    const/4 v0, 0x0
 
-    const/4 v2, 0x0
+    const-string v2, "Service connected"
 
-    const-string v3, "Service connected"
+    const-string v3, "CONN_STAT_CONNECTED"
 
-    const-string v4, "CONN_STAT_CONNECTED"
-
-    invoke-direct {v1, v4, v2, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v1, v3, v0, v0, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_CONNECTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v2, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v1, v2
+    const-string v0, "Connect service to be confirmed"
 
-    const-string v3, "Connect service to be confirmed"
+    const-string v3, "CONN_STAT_TO_BE_CONFIRM"
 
-    const-string v4, "CONN_STAT_TO_BE_CONFIRM"
+    const/4 v4, 0x1
 
-    const/4 v5, 0x1
+    const/16 v5, 0xd
 
-    const/16 v14, 0xd
-
-    invoke-direct {v2, v4, v5, v14, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v2, v3, v4, v5, v0}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v2, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_TO_BE_CONFIRM:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v3, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v2, v3
+    const-string v0, "Local reject to connect"
 
-    const-string v4, "Local reject to connect"
-
-    const-string v5, "CONN_STAT_LOCAL_REJECTED"
+    const-string v4, "CONN_STAT_LOCAL_REJECTED"
 
     const/4 v6, 0x2
 
-    const/4 v8, 0x7
+    const/4 v7, 0x7
 
-    invoke-direct {v3, v5, v6, v8, v4}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v3, v4, v6, v7, v0}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v3, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_LOCAL_REJECTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v4, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v3, v4
-
-    const-string v5, "Service disconnected"
+    const-string v0, "Service disconnected"
 
     const-string v6, "CONN_STAT_DISCONNECT"
 
-    const/4 v7, 0x3
+    const/4 v8, 0x3
 
     const/16 v9, 0x8
 
-    invoke-direct {v4, v6, v7, v9, v5}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v4, v6, v8, v9, v0}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v4, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_DISCONNECT:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v5, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object v4, v5
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     const-string v6, "Service invited"
 
-    const-string v7, "CONN_STAT_INVITED"
+    const-string v8, "CONN_STAT_INVITED"
 
     const/4 v10, 0x4
 
-    const/16 v15, 0xe
+    const/16 v11, 0xe
 
-    invoke-direct {v5, v7, v10, v15, v6}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v8, v10, v11, v6}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v5, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_INVITED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_INVITED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v6, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v5, v6
-
-    const-string v7, "Physical link connected"
+    const-string v8, "Physical link connected"
 
     const-string v10, "CONN_STAT_PHYSICAL_LINK_CONNECTED"
 
-    const/4 v11, 0x5
+    const/4 v12, 0x5
 
     const/16 v13, 0xf
 
-    invoke-direct {v6, v10, v11, v13, v7}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v6, v10, v12, v13, v8}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v6, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_PHYSICAL_LINK_CONNECTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v7, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object v6, v7
+    new-instance v8, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     const-string v10, "WLAN server started"
 
-    const-string v11, "CONN_STAT_WLAN_SERVER_STARTED"
+    const-string v12, "CONN_STAT_WLAN_SERVER_STARTED"
 
-    const/4 v12, 0x6
+    const/4 v14, 0x6
 
     const/16 v15, 0x12
 
-    invoke-direct {v7, v11, v12, v15, v10}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v8, v12, v14, v15, v10}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v7, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_WLAN_SERVER_STARTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v8, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_WLAN_SERVER_STARTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    move-object v10, v8
+
+    new-instance v8, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const-string v12, "WLAN server stopped"
+
+    const-string v14, "CONN_STAT_WLAN_SERVER_STOPPED"
+
+    const/16 v15, 0x13
+
+    invoke-direct {v8, v14, v7, v15, v12}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v8, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_WLAN_SERVER_STOPPED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v7, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const-string v12, "Connection Resource Released"
+
+    const-string v14, "CONN_STAT_CONNECTION_RESOURCES_RELEASED"
+
+    const/16 v15, 0x17
+
+    invoke-direct {v7, v14, v9, v15, v12}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v7, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_CONNECTION_RESOURCES_RELEASED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    move-object v9, v7
 
     move-object v7, v10
 
-    const-string v11, "WLAN server stopped"
-
-    const-string v12, "CONN_STAT_WLAN_SERVER_STOPPED"
-
-    const/16 v14, 0x13
-
-    invoke-direct {v10, v12, v8, v14, v11}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_WLAN_SERVER_STOPPED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
     new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v8, v10
+    const-string v12, "rpc channel initiated"
 
-    const-string v11, "Connection Resource Released"
+    const-string v14, "CONN_STAT_SERVICE_RPC_CHANNEL_UP"
 
-    const-string v12, "CONN_STAT_CONNECTION_RESOURCES_RELEASED"
+    const/16 v15, 0x9
 
-    move-object/from16 v44, v0
+    const/16 v13, 0x19
 
-    const/16 v0, 0x17
-
-    invoke-direct {v10, v12, v9, v0, v11}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_CONNECTION_RESOURCES_RELEASED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object v9, v10
-
-    const-string v11, "rpc channel initiated"
-
-    const-string v12, "CONN_STAT_SERVICE_RPC_CHANNEL_UP"
-
-    const/16 v13, 0x9
-
-    const/16 v0, 0x19
-
-    invoke-direct {v10, v12, v13, v0, v11}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v10, v14, v15, v13, v12}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_SERVICE_RPC_CHANNEL_UP:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v11, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v10, v11
+    const-string v14, "rpc channel closed"
 
-    const-string v12, "rpc channel closed"
+    const-string v15, "CONN_STAT_ERR_SERVICE_RPC_CHANNEL_DOWN"
 
-    const-string v13, "CONN_STAT_ERR_SERVICE_RPC_CHANNEL_DOWN"
+    const/16 v13, 0xa
 
-    const/16 v14, 0xa
+    const/16 v11, 0x1a
 
-    const/16 v0, 0x1a
+    invoke-direct {v12, v15, v13, v11, v14}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    invoke-direct {v11, v13, v14, v0, v12}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    sput-object v12, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SERVICE_RPC_CHANNEL_DOWN:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    sput-object v11, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SERVICE_RPC_CHANNEL_DOWN:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    move-object v13, v12
 
     new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object v11, v12
+    const/4 v14, -0x1
 
-    const/4 v13, -0x1
+    const-string v15, "General error"
 
-    const-string v14, "General error"
+    const-string v11, "CONN_STAT_GENERAL_ERROR"
 
-    const-string v15, "CONN_STAT_GENERAL_ERROR"
+    const/16 v5, 0xb
 
-    const/16 v0, 0xb
-
-    invoke-direct {v12, v15, v0, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v12, v11, v5, v14, v15}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v12, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_GENERAL_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    move-object v11, v13
 
-    move-object v12, v0
+    new-instance v13, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    const/4 v13, -0x2
+    const/4 v5, -0x2
 
     const-string v14, "Error: Illegal parameter"
 
     const-string v15, "CONN_STAT_ERR_ILLEGAL_PARAMETER"
 
-    move-object/from16 v45, v1
+    move-object/from16 v24, v0
 
-    const/16 v1, 0xc
+    const/16 v0, 0xc
 
-    invoke-direct {v0, v15, v1, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v13, v15, v0, v5, v14}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_ILLEGAL_PARAMETER:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v13, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_ILLEGAL_PARAMETER:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v14, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    const/16 v1, 0xf
+    const/16 v0, -0xe
 
-    move-object v13, v0
+    const-string v5, "Error: Service not found"
 
-    const/16 v14, -0xe
+    const-string v15, "CONN_STAT_ERR_SERVICE_NOT_FOUND"
 
-    const-string v15, "Error: Service not found"
+    move-object/from16 v25, v1
 
-    const-string v1, "CONN_STAT_ERR_SERVICE_NOT_FOUND"
+    const/16 v1, 0xd
 
-    move-object/from16 v46, v2
+    invoke-direct {v14, v15, v1, v0, v5}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const/16 v2, 0xd
+    sput-object v14, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SERVICE_NOT_FOUND:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    invoke-direct {v0, v1, v2, v14, v15}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    new-instance v15, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SERVICE_NOT_FOUND:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    const/16 v0, -0x10
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    const-string v1, "Error: Service incompatible"
 
-    const/16 v1, 0x13
+    const-string v5, "SERVICE_INCOMPATIBLE"
 
-    move-object v14, v0
+    move-object/from16 v23, v2
 
-    const/16 v2, -0x10
+    const/16 v2, 0xe
 
-    const-string v15, "Error: Service incompatible"
+    invoke-direct {v15, v5, v2, v0, v1}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v1, "SERVICE_INCOMPATIBLE"
-
-    move-object/from16 v47, v3
-
-    const/16 v3, 0xe
-
-    invoke-direct {v0, v1, v3, v2, v15}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SERVICE_INCOMPATIBLE:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v15, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SERVICE_INCOMPATIBLE:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    const/16 v1, 0x12
+    const/16 v1, -0x11
 
-    move-object v15, v0
+    const-string v2, "Error: Server occupied"
 
-    const/16 v2, -0x11
+    const-string v5, "SERVER_OCCUPIED"
 
-    const-string v3, "Error: Server occupied"
+    move-object/from16 v21, v3
 
-    const-string v1, "SERVER_OCCUPIED"
+    const/16 v3, 0xf
 
-    move-object/from16 v48, v4
-
-    const/16 v4, 0xf
-
-    invoke-direct {v0, v1, v4, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v3, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SERVER_OCCUPIED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v16, v0
+    const/16 v2, -0x13
 
-    const/16 v1, -0x13
+    const-string v3, "Error: Sever not exist"
 
-    const-string v2, "Error: Sever not exist"
-
-    const-string v3, "SERVER_NOT_EXIST"
-
-    const/16 v4, 0x10
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SERVER_NOT_EXIST:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object/from16 v17, v0
-
-    const/16 v1, -0x14
-
-    const-string v2, "Remote reject to connect"
-
-    const-string v3, "CONN_STAT_REMOTE_REJECTED"
-
-    const/16 v4, 0x11
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_REMOTE_REJECTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object/from16 v18, v0
-
-    const/16 v1, -0x15
-
-    const-string v2, "Error: Communication Error"
-
-    const-string v3, "COMMUNICATION_ERROR"
-
-    const/16 v4, 0x12
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->COMMUNICATION_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    const-string v5, "SERVER_NOT_EXIST"
 
     move-object/from16 v19, v0
 
-    const/16 v1, -0x16
+    const/16 v0, 0x10
 
-    const-string v2, "Error: Remote client not exist"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "REMOTE_CLIENT_NOT_EXIST"
-
-    const/16 v4, 0x13
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->REMOTE_CLIENT_NOT_EXIST:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SERVER_NOT_EXIST:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v20, v0
+    const/16 v2, -0x14
 
-    const/16 v1, -0x1b
+    const-string v3, "Remote reject to connect"
 
-    const-string v2, "comm type not supported"
+    const-string v5, "CONN_STAT_REMOTE_REJECTED"
 
-    const-string v3, "ERROR_CODE_COMMTYPE_NOT_SUPPORTED"
+    move-object/from16 v26, v1
 
-    const/16 v4, 0x14
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->ERROR_CODE_COMMTYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_REMOTE_REJECTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v21, v0
+    const/16 v2, -0x15
 
-    const/16 v1, -0x81
+    const-string v3, "Error: Communication Error"
 
-    const-string v2, "Error: Physical link error"
-
-    const-string v3, "PHYSICAL_LINK_ERROR"
-
-    const/16 v4, 0x15
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->PHYSICAL_LINK_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object/from16 v22, v0
-
-    const/16 v1, -0x7e
-
-    const-string v2, "Error: Same account not verified"
-
-    const-string v3, "SA_NOT_VERIFIED"
-
-    const/16 v4, 0x16
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SA_NOT_VERIFIED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object/from16 v23, v0
-
-    const/16 v1, -0x7f
-
-    const-string v2, "Error: Same account unknown"
-
-    const-string v3, "SA_VERIFIED_UNKNOWN"
-
-    const/16 v4, 0x17
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SA_VERIFIED_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object/from16 v24, v0
-
-    const/16 v1, -0x80
-
-    const-string v2, "Error: Not same account"
-
-    const-string v3, "SA_VERIFIED_FAILED"
-
-    const/16 v4, 0x18
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SA_VERIFIED_FAILED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object/from16 v25, v0
-
-    const/16 v1, -0x83
-
-    const-string v2, "Error: Endpoint not paired"
-
-    const-string v3, "CONN_STAT_ENDPOINT_NOT_PAIRED"
-
-    const/16 v4, 0x19
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ENDPOINT_NOT_PAIRED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    move-object/from16 v26, v0
-
-    const/16 v1, -0x84
-
-    const-string v2, "Error: WLAN server create error"
-
-    const-string v3, "CONN_STAT_WLAN_SERVER_CREATE_ERROR"
-
-    const/16 v4, 0x1a
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_WLAN_SERVER_CREATE_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    const-string v5, "COMMUNICATION_ERROR"
 
     move-object/from16 v27, v0
 
-    const/16 v1, -0x85
+    const/16 v0, 0x12
 
-    const-string v2, "WLAN client disconnected"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_WLAN_CLIENT_DISCONNECTED"
-
-    const/16 v4, 0x1b
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CLIENT_DISCONNECTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->COMMUNICATION_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v28, v0
+    const/16 v2, -0x16
 
-    const/16 v1, -0x8d
+    const-string v3, "Error: Remote client not exist"
 
-    const-string v2, "Busy to make new connection"
+    const-string v5, "REMOTE_CLIENT_NOT_EXIST"
 
-    const-string v3, "CONN_STAT_ERR_CONNECTION_BUSY"
+    move-object/from16 v16, v1
 
-    const/16 v4, 0x1c
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_CONNECTION_BUSY:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->REMOTE_CLIENT_NOT_EXIST:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x1b
+
+    const-string v3, "comm type not supported"
+
+    const-string v5, "ERROR_CODE_COMMTYPE_NOT_SUPPORTED"
+
+    move-object/from16 v17, v0
+
+    const/16 v0, 0x14
+
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->ERROR_CODE_COMMTYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x81
+
+    const-string v3, "Error: Physical link error"
+
+    const-string v5, "PHYSICAL_LINK_ERROR"
+
+    move-object/from16 v28, v1
+
+    const/16 v1, 0x15
+
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->PHYSICAL_LINK_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x7e
+
+    const-string v3, "Error: Same account not verified"
+
+    const-string v5, "SA_NOT_VERIFIED"
 
     move-object/from16 v29, v0
 
-    const/16 v1, -0x8f
+    const/16 v0, 0x16
 
-    const-string v2, "WLAN channel occupied"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_WLAN_CHANNEL_OCCUPIED"
-
-    const/16 v4, 0x1d
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CHANNEL_OCCUPIED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SA_NOT_VERIFIED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v30, v0
+    const/16 v2, -0x7f
 
-    const/16 v1, -0x90
+    const-string v3, "Error: Same account unknown"
 
-    const-string v2, "Connect type not supported by server"
+    const-string v5, "SA_VERIFIED_UNKNOWN"
 
-    const-string v3, "CONN_STAT_CONNECT_TYPE_NOT_SUPPORTED_BY_SERVER"
+    move-object/from16 v30, v1
 
-    const/16 v4, 0x1e
+    const/16 v1, 0x17
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_CONNECT_TYPE_NOT_SUPPORTED_BY_SERVER:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SA_VERIFIED_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x80
+
+    const-string v3, "Error: Not same account"
+
+    const-string v5, "SA_VERIFIED_FAILED"
+
+    move-object/from16 v18, v0
+
+    const/16 v0, 0x18
+
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->SA_VERIFIED_FAILED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v31, v0
+    const/16 v2, -0x83
 
-    const/16 v1, -0x91
+    const-string v3, "Error: Endpoint not paired"
 
-    const-string v2, "Passively disconnected and notified by remote"
+    const-string v5, "CONN_STAT_ENDPOINT_NOT_PAIRED"
 
-    const-string v3, "CONN_STAT_ERR_REMOTE_DISCONNECT_PASSIVE"
+    move-object/from16 v31, v1
 
-    const/16 v4, 0x1f
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_REMOTE_DISCONNECT_PASSIVE:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ENDPOINT_NOT_PAIRED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x84
+
+    const-string v3, "Error: WLAN server create error"
+
+    const-string v5, "CONN_STAT_WLAN_SERVER_CREATE_ERROR"
+
+    move-object/from16 v20, v0
+
+    const/16 v0, 0x1a
+
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_WLAN_SERVER_CREATE_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x85
+
+    const-string v3, "WLAN client disconnected"
+
+    const-string v5, "CONN_STAT_ERR_WLAN_CLIENT_DISCONNECTED"
+
+    move-object/from16 v22, v1
+
+    const/16 v1, 0x1b
+
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CLIENT_DISCONNECTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x8d
+
+    const-string v3, "Busy to make new connection"
+
+    const-string v5, "CONN_STAT_ERR_CONNECTION_BUSY"
 
     move-object/from16 v32, v0
 
-    const/16 v1, -0x92
+    const/16 v0, 0x1c
 
-    const-string v2, "WLAN WiFi Director not support"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_WLAN_WFD_NOT_SUPPORT"
-
-    const/16 v4, 0x20
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_WFD_NOT_SUPPORT:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_CONNECTION_BUSY:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v33, v0
+    const/16 v2, -0x8f
 
-    const/16 v1, -0x94
+    const-string v3, "WLAN channel occupied"
 
-    const-string v2, "Same account not logged in"
+    const-string v5, "CONN_STAT_ERR_WLAN_CHANNEL_OCCUPIED"
 
-    const-string v3, "CONN_STAT_ERR_SAME_ACCOUNT_NOT_LOGGED"
+    move-object/from16 v33, v1
 
-    const/16 v4, 0x21
+    const/16 v1, 0x1d
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SAME_ACCOUNT_NOT_LOGGED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CHANNEL_OCCUPIED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x90
+
+    const-string v3, "Connect type not supported by server"
+
+    const-string v5, "CONN_STAT_CONNECT_TYPE_NOT_SUPPORTED_BY_SERVER"
 
     move-object/from16 v34, v0
 
-    const/16 v1, -0x95
+    const/16 v0, 0x1e
 
-    const-string v2, "Same account connection failed"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_SAME_ACCOUNT_CONNECTION_FAILED"
-
-    const/16 v4, 0x22
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SAME_ACCOUNT_CONNECTION_FAILED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_CONNECT_TYPE_NOT_SUPPORTED_BY_SERVER:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v35, v0
+    const/16 v2, -0x91
 
-    const/16 v1, -0x96
+    const-string v3, "Passively disconnected and notified by remote"
 
-    const-string v2, "WLAN client create error"
+    const-string v5, "CONN_STAT_ERR_REMOTE_DISCONNECT_PASSIVE"
 
-    const-string v3, "CONN_STAT_ERR_WLAN_CLIENT_CREATE_ERROR"
+    move-object/from16 v35, v1
 
-    const/16 v4, 0x23
+    const/16 v1, 0x1f
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CLIENT_CREATE_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_REMOTE_DISCONNECT_PASSIVE:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x92
+
+    const-string v3, "WLAN WiFi Director not support"
+
+    const-string v5, "CONN_STAT_ERR_WLAN_WFD_NOT_SUPPORT"
 
     move-object/from16 v36, v0
 
-    const/16 v1, -0x97
+    const/16 v0, 0x20
 
-    const-string v2, "Can not request advanced without basic"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_NO_ADVANCED_WO_BASIC"
-
-    const/16 v4, 0x24
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_NO_ADVANCED_WO_BASIC:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_WFD_NOT_SUPPORT:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v37, v0
+    const/16 v2, -0x94
 
-    const/16 v1, -0x98
+    const-string v3, "Same account not logged in"
 
-    const-string v2, "Different type requested while advanced already up"
+    const-string v5, "CONN_STAT_ERR_SAME_ACCOUNT_NOT_LOGGED"
 
-    const-string v3, "CONN_STAT_ERR_DIFF_TYPE_ADVANCED_ALREADY_UP"
+    move-object/from16 v37, v1
 
-    const/16 v4, 0x25
+    const/16 v1, 0x21
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_DIFF_TYPE_ADVANCED_ALREADY_UP:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SAME_ACCOUNT_NOT_LOGGED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x95
+
+    const-string v3, "Same account connection failed"
+
+    const-string v5, "CONN_STAT_ERR_SAME_ACCOUNT_CONNECTION_FAILED"
 
     move-object/from16 v38, v0
 
-    const/16 v1, -0x99
+    const/16 v0, 0x22
 
-    const-string v2, "WLAN channel not supported"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_WLAN_CHANNEL_NOT_SUPPORT"
-
-    const/16 v4, 0x26
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CHANNEL_NOT_SUPPORT:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_SAME_ACCOUNT_CONNECTION_FAILED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v39, v0
+    const/16 v2, -0x96
 
-    const/16 v1, -0x9a
+    const-string v3, "WLAN client create error"
 
-    const-string v2, "comm data type not supported"
+    const-string v5, "CONN_STAT_ERR_WLAN_CLIENT_CREATE_ERROR"
 
-    const-string v3, "CONN_STAT_ERR_COMM_DATA_TYPE_NOT_SUPPORTED"
+    move-object/from16 v39, v1
 
-    const/16 v4, 0x27
+    const/16 v1, 0x23
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_COMM_DATA_TYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CLIENT_CREATE_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x97
+
+    const-string v3, "Can not request advanced without basic"
+
+    const-string v5, "CONN_STAT_ERR_NO_ADVANCED_WO_BASIC"
 
     move-object/from16 v40, v0
 
-    const/16 v1, -0x9c
+    const/16 v0, 0x24
 
-    const-string v2, "SSID password error"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_WLAN_SSID_PWD_ERROR"
-
-    const/16 v4, 0x28
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_SSID_PWD_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_NO_ADVANCED_WO_BASIC:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v41, v0
+    const/16 v2, -0x98
 
-    const/16 v1, -0x2328
+    const-string v3, "Different type requested while advanced already up"
 
-    const-string v2, "Error: Permission denied"
+    const-string v5, "CONN_STAT_ERR_DIFF_TYPE_ADVANCED_ALREADY_UP"
 
-    const-string v3, "CONN_STAT_ERR_PERMISSION_DENIED"
+    move-object/from16 v41, v1
 
-    const/16 v4, 0x29
+    const/16 v1, 0x25
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_PERMISSION_DENIED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_DIFF_TYPE_ADVANCED_ALREADY_UP:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x99
+
+    const-string v3, "WLAN channel not supported"
+
+    const-string v5, "CONN_STAT_ERR_WLAN_CHANNEL_NOT_SUPPORT"
 
     move-object/from16 v42, v0
 
-    const/16 v1, -0x2331
+    const/16 v0, 0x26
 
-    const-string v2, "Not support offline account"
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "CONN_STAT_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT"
-
-    const/16 v4, 0x2a
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_CHANNEL_NOT_SUPPORT:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v43, v0
+    const/16 v2, -0x9a
 
-    const/16 v1, -0x270f
+    const-string v3, "comm data type not supported"
 
-    const-string v2, "Unknown response code"
+    const-string v5, "CONN_STAT_ERR_COMM_DATA_TYPE_NOT_SUPPORTED"
 
-    const-string v3, "CONN_UNKNOWN"
+    move-object/from16 v43, v1
 
-    const/16 v4, 0x2b
+    const/16 v1, 0x27
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_COMM_DATA_TYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x9c
+
+    const-string v3, "SSID password error"
+
+    const-string v5, "CONN_STAT_ERR_WLAN_SSID_PWD_ERROR"
+
+    move-object/from16 v44, v0
+
+    const/16 v0, 0x28
+
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_WLAN_SSID_PWD_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x2328
+
+    const-string v3, "Error: Permission denied"
+
+    const-string v5, "CONN_STAT_ERR_PERMISSION_DENIED"
+
+    move-object/from16 v45, v1
+
+    const/16 v1, 0x29
+
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_PERMISSION_DENIED:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x2331
+
+    const-string v3, "Not support offline account"
+
+    const-string v5, "CONN_STAT_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT"
+
+    move-object/from16 v46, v0
+
+    const/16 v0, 0x2a
+
+    invoke-direct {v1, v5, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_STAT_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+
+    const/16 v2, -0x270f
+
+    const-string v3, "Unknown response code"
+
+    const-string v5, "CONN_UNKNOWN"
+
+    move-object/from16 v47, v1
+
+    const/16 v1, 0x2b
+
+    invoke-direct {v0, v5, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;->CONN_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
-    move-object/from16 v0, v44
+    move-object/from16 v1, v19
 
-    move-object/from16 v1, v45
+    move-object/from16 v19, v16
 
-    move-object/from16 v2, v46
+    move-object/from16 v16, v1
 
-    move-object/from16 v3, v47
+    move-object/from16 v1, v20
 
-    move-object/from16 v4, v48
+    move-object/from16 v20, v17
 
-    filled-new-array/range {v0 .. v43}, [Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
+    move-object/from16 v17, v26
+
+    move-object/from16 v26, v1
+
+    move-object/from16 v3, v21
+
+    move-object/from16 v2, v23
+
+    move-object/from16 v5, v24
+
+    move-object/from16 v1, v25
+
+    move-object/from16 v21, v28
+
+    move-object/from16 v23, v30
+
+    move-object/from16 v25, v31
+
+    move-object/from16 v28, v32
+
+    move-object/from16 v30, v34
+
+    move-object/from16 v31, v35
+
+    move-object/from16 v32, v36
+
+    move-object/from16 v34, v38
+
+    move-object/from16 v35, v39
+
+    move-object/from16 v36, v40
+
+    move-object/from16 v38, v42
+
+    move-object/from16 v39, v43
+
+    move-object/from16 v40, v44
+
+    move-object/from16 v42, v46
+
+    move-object/from16 v43, v47
+
+    move-object/from16 v44, v0
+
+    move-object/from16 v24, v18
+
+    move-object/from16 v18, v27
+
+    move-object/from16 v27, v22
+
+    move-object/from16 v22, v29
+
+    move-object/from16 v29, v33
+
+    move-object/from16 v33, v37
+
+    move-object/from16 v37, v41
+
+    move-object/from16 v41, v45
+
+    filled-new-array/range {v1 .. v44}, [Lcom/xiaomi/idm/constant/ResponseCode$ConnectCode;
 
     move-result-object v0
 
@@ -947,7 +977,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -14,7 +14,7 @@
 
 .field public e:I
 
-.field public final f:Lcom/android/camera/ui/q;
+.field public final f:Lcom/android/camera/ui/p;
 
 
 # direct methods
@@ -31,17 +31,17 @@
 
     iput v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->e:I
 
-    new-instance v0, Lcom/android/camera/ui/q;
+    new-instance v0, Lcom/android/camera/ui/p;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/q;
+    iput-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/p;
 
     const/4 v0, 0x0
 
     if-eqz p2, :cond_0
 
-    sget-object v1, LA/H3;->EdgeHorizonScrollView:[I
+    sget-object v1, LC/g3;->EdgeHorizonScrollView:[I
 
     invoke-virtual {p1, p2, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -60,7 +60,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -70,7 +70,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lr5/c;->k(Landroid/content/Context;)I
+    invoke-static {p1}, Lt5/c;->k(Landroid/content/Context;)I
 
     move-result p1
 
@@ -104,7 +104,7 @@
 .method public final a()Landroid/graphics/Paint;
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/q;
+    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/p;
 
     iget v1, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->e:I
 
@@ -112,13 +112,13 @@
 
     const/4 v0, 0x2
 
-    invoke-static {v0, v1}, Lcom/android/camera/ui/q;->a(II)Z
+    invoke-static {v0, v1}, Lcom/android/camera/ui/p;->a(II)Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/q;
+    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/p;
 
     iget v1, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->e:I
 
@@ -126,7 +126,7 @@
 
     const/16 v0, 0x8
 
-    invoke-static {v0, v1}, Lcom/android/camera/ui/q;->a(II)Z
+    invoke-static {v0, v1}, Lcom/android/camera/ui/p;->a(II)Z
 
     move-result v0
 
@@ -135,13 +135,13 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/q;
+    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/p;
 
     iget p0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->c:I
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p0}, Lcom/android/camera/ui/q;->c(I)Landroid/graphics/Paint;
+    invoke-static {p0}, Lcom/android/camera/ui/p;->c(I)Landroid/graphics/Paint;
 
     move-result-object p0
 
@@ -149,13 +149,13 @@
 
     :cond_1
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/q;
+    iget-object v0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/p;
 
     iget p0, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->d:I
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p0}, Lcom/android/camera/ui/q;->c(I)Landroid/graphics/Paint;
+    invoke-static {p0}, Lcom/android/camera/ui/p;->c(I)Landroid/graphics/Paint;
 
     move-result-object p0
 
@@ -205,15 +205,17 @@
 
     invoke-virtual/range {v3 .. v9}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
 
-    move-result v7
+    move-result p1
 
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/view/ViewGroup;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
+    move-object v2, v3
+
+    invoke-super {p0, v2, p2, p3, p4}, Landroid/view/ViewGroup;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
 
     move-result p3
 
     iget-boolean p4, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->a:Z
 
-    const/4 v2, 0x0
+    const/4 v3, 0x0
 
     if-eqz p4, :cond_0
 
@@ -234,12 +236,12 @@
     goto :goto_0
 
     :cond_0
-    move p2, v2
+    move p2, v3
 
     :goto_0
-    invoke-virtual {p1, p2, v2}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {v2, p2, v3}, Landroid/graphics/Canvas;->translate(FF)V
 
-    iget-object p2, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/q;
+    iget-object p2, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->f:Lcom/android/camera/ui/p;
 
     iget v3, p0, Lcom/android/camera/ui/EdgeHorizonScrollView;->c:I
 
@@ -251,11 +253,9 @@
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-object v2, p1
+    invoke-static/range {v0 .. v6}, Lcom/android/camera/ui/p;->b(IILandroid/graphics/Canvas;IILandroid/graphics/Paint;I)V
 
-    invoke-static/range {v0 .. v6}, Lcom/android/camera/ui/q;->b(IILandroid/graphics/Canvas;IILandroid/graphics/Paint;I)V
-
-    invoke-virtual {p1, v7}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v2, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return p3
 .end method

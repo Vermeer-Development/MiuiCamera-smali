@@ -10,13 +10,13 @@
     }
     d2 = {
         "",
-        "Lkf/j;",
+        "Lnf/h;",
         "",
         "",
         "pairs",
         "Landroid/os/Bundle;",
         "bundleOf",
-        "([Lkf/j;)Landroid/os/Bundle;",
+        "([Lnf/h;)Landroid/os/Bundle;",
         "()Landroid/os/Bundle;",
         "core-ktx_release"
     }
@@ -44,12 +44,12 @@
     return-object v0
 .end method
 
-.method public static final varargs bundleOf([Lkf/j;)Landroid/os/Bundle;
+.method public static final varargs bundleOf([Lnf/h;)Landroid/os/Bundle;
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([",
-            "Lkf/j<",
+            "Lnf/h<",
             "Ljava/lang/String;",
             "+",
             "Ljava/lang/Object;",
@@ -76,13 +76,13 @@
     aget-object v3, p0, v2
 
     .line 3
-    iget-object v4, v3, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v4, v3, Lnf/h;->a:Ljava/lang/Object;
 
     .line 4
     check-cast v4, Ljava/lang/String;
 
     .line 5
-    iget-object v3, v3, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v3, v3, Lnf/h;->b:Ljava/lang/Object;
 
     if-nez v3, :cond_0
 

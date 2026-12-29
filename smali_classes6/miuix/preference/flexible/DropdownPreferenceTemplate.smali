@@ -17,7 +17,7 @@
 .method public checkView(Landroid/view/ViewGroup;)V
     .locals 1
 
-    sget v0, LJi/x;->area_end2:I
+    sget v0, LNi/x;->area_end2:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 

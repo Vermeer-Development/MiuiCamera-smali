@@ -1,11 +1,11 @@
 .class public final Landroidx/core/util/SparseArrayKt$keyIterator$1;
-.super Llf/A;
+.super Lof/C;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/util/SparseArrayKt;->keyIterator(Landroid/util/SparseArray;)Llf/A;
+    value = Landroidx/core/util/SparseArrayKt;->keyIterator(Landroid/util/SparseArray;)Lof/C;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
     }
     d2 = {
         "androidx/core/util/SparseArrayKt$keyIterator$1",
-        "Llf/A;",
+        "Lof/C;",
         "",
         "hasNext",
         "()Z",
@@ -69,7 +69,7 @@
 
     iput-object p1, p0, Landroidx/core/util/SparseArrayKt$keyIterator$1;->$this_keyIterator:Landroid/util/SparseArray;
 
-    invoke-direct {p0}, Llf/A;-><init>()V
+    invoke-direct {p0}, Lof/C;-><init>()V
 
     return-void
 .end method
@@ -99,12 +99,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

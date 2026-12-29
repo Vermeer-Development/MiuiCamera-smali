@@ -27,7 +27,7 @@
         "",
         "checkUpdatedTable",
         "()Ljava/util/Set;",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "room-runtime_release"
@@ -70,9 +70,9 @@
 
     iget-object v0, p0, Landroidx/room/InvalidationTracker$refreshRunnable$1;->this$0:Landroidx/room/InvalidationTracker;
 
-    new-instance v1, Lmf/g;
+    new-instance v1, Lpf/g;
 
-    invoke-direct {v1}, Lmf/g;-><init>()V
+    invoke-direct {v1}, Lpf/g;-><init>()V
 
     invoke-virtual {v0}, Landroidx/room/InvalidationTracker;->getDatabase$room_runtime_release()Landroidx/room/RoomDatabase;
 
@@ -116,29 +116,29 @@
 
     move-result-object v4
 
-    invoke-virtual {v1, v4}, Lmf/g;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v4}, Lpf/g;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-static {v0, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, v3}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    invoke-static {v1}, LF7/a;->g(Lmf/g;)Lmf/g;
+    invoke-static {v1}, LC3/Y1;->d(Lpf/g;)Lpf/g;
 
     move-result-object v0
 
-    iget-object v1, v0, Lmf/g;->a:Lmf/c;
+    iget-object v1, v0, Lpf/g;->a:Lpf/c;
 
-    invoke-virtual {v1}, Lmf/c;->isEmpty()Z
+    invoke-virtual {v1}, Lpf/c;->isEmpty()Z
 
     move-result v1
 
@@ -164,7 +164,7 @@
 
     invoke-interface {p0}, Landroidx/sqlite/db/SupportSQLiteStatement;->executeUpdateDelete()I
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -181,10 +181,9 @@
     throw p0
 
     :cond_3
-    :goto_1
     return-object v0
 
-    :goto_2
+    :goto_1
     :try_start_1
     throw p0
     :try_end_1
@@ -193,7 +192,7 @@
     :catchall_1
     move-exception v1
 
-    invoke-static {v0, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v1
 .end method
@@ -226,7 +225,7 @@
     .catch Landroid/database/sqlite/SQLiteException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_0
 
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
@@ -236,14 +235,13 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_5
 
     invoke-virtual {p0}, Landroidx/room/AutoCloser;->decrementCountAndScheduleClose()V
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     :try_start_1
     iget-object v1, p0, Landroidx/room/InvalidationTracker$refreshRunnable$1;->this$0:Landroidx/room/InvalidationTracker;
 
@@ -263,7 +261,7 @@
     .catch Landroid/database/sqlite/SQLiteException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_1
 
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
@@ -273,14 +271,13 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_5
 
     invoke-virtual {p0}, Landroidx/room/AutoCloser;->decrementCountAndScheduleClose()V
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_1
     :try_start_2
     iget-object v1, p0, Landroidx/room/InvalidationTracker$refreshRunnable$1;->this$0:Landroidx/room/InvalidationTracker;
 
@@ -296,7 +293,7 @@
     .catch Landroid/database/sqlite/SQLiteException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    if-eqz v1, :cond_5
+    if-eqz v1, :cond_2
 
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
@@ -306,14 +303,13 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_5
 
     invoke-virtual {p0}, Landroidx/room/AutoCloser;->decrementCountAndScheduleClose()V
 
-    :cond_4
     return-void
 
-    :cond_5
+    :cond_2
     :try_start_3
     iget-object v1, p0, Landroidx/room/InvalidationTracker$refreshRunnable$1;->this$0:Landroidx/room/InvalidationTracker;
 
@@ -359,7 +355,7 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_3
 
     :goto_0
     invoke-virtual {v0}, Landroidx/room/AutoCloser;->decrementCountAndScheduleClose()V
@@ -401,7 +397,7 @@
 
     invoke-static {v2, v3, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    sget-object v2, Llf/x;->a:Llf/x;
+    sget-object v2, Lof/y;->a:Lof/y;
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_0
 
@@ -413,7 +409,7 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_3
 
     goto :goto_0
 
@@ -425,7 +421,7 @@
 
     invoke-static {v2, v3, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    sget-object v2, Llf/x;->a:Llf/x;
+    sget-object v2, Lof/y;->a:Lof/y;
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_0
 
@@ -437,17 +433,17 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_3
 
     goto :goto_0
 
-    :cond_6
+    :cond_3
     :goto_3
     invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
 
     move-result v0
 
-    if-nez v0, :cond_8
+    if-nez v0, :cond_5
 
     iget-object v0, p0, Landroidx/room/InvalidationTracker$refreshRunnable$1;->this$0:Landroidx/room/InvalidationTracker;
 
@@ -473,7 +469,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_7
+    if-eqz v1, :cond_4
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -496,8 +492,8 @@
 
     goto :goto_5
 
-    :cond_7
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    :cond_4
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_2
 
@@ -510,7 +506,7 @@
 
     throw p0
 
-    :cond_8
+    :cond_5
     :goto_6
     return-void
 
@@ -523,10 +519,10 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_9
+    if-eqz p0, :cond_6
 
     invoke-virtual {p0}, Landroidx/room/AutoCloser;->decrementCountAndScheduleClose()V
 
-    :cond_9
+    :cond_6
     throw v1
 .end method

@@ -197,7 +197,7 @@
 
     .line 13
     :cond_6
-    const-string/jumbo v7, "second"
+    const-string v7, "second"
 
     invoke-virtual {v7, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -214,13 +214,11 @@
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonReader;->endObject()V
 
     .line 15
-    new-instance p0, Ljava/util/GregorianCalendar;
-
-    move-object v0, p0
+    new-instance v0, Ljava/util/GregorianCalendar;
 
     invoke-direct/range {v0 .. v6}, Ljava/util/GregorianCalendar;-><init>(IIIIII)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public bridge synthetic write(Lcom/google/gson/stream/JsonWriter;Ljava/lang/Object;)V
@@ -339,7 +337,7 @@
     invoke-virtual {p1, v0, v1}, Lcom/google/gson/stream/JsonWriter;->value(J)Lcom/google/gson/stream/JsonWriter;
 
     .line 14
-    const-string/jumbo p0, "second"
+    const-string p0, "second"
 
     invoke-virtual {p1, p0}, Lcom/google/gson/stream/JsonWriter;->name(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
 

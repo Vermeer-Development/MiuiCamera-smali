@@ -309,7 +309,7 @@
     :goto_0
     invoke-direct {p0, v2}, Lcom/google/gson/stream/JsonWriter;->replaceTop(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/google/gson/stream/JsonWriter;->out:Ljava/io/Writer;
@@ -322,7 +322,7 @@
 
     invoke-direct {p0, v0}, Lcom/google/gson/stream/JsonWriter;->replaceTop(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     iget-object v0, p0, Lcom/google/gson/stream/JsonWriter;->out:Ljava/io/Writer;
@@ -333,14 +333,13 @@
 
     invoke-direct {p0}, Lcom/google/gson/stream/JsonWriter;->newline()V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     invoke-direct {p0, v2}, Lcom/google/gson/stream/JsonWriter;->replaceTop(I)V
 
     invoke-direct {p0}, Lcom/google/gson/stream/JsonWriter;->newline()V
 
-    :goto_1
     return-void
 .end method
 
@@ -435,7 +434,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Lcom/google/gson/stream/JsonWriter;->out:Ljava/io/Writer;
@@ -462,6 +461,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -1020,7 +1020,7 @@
 
     iput-object p1, p0, Lcom/google/gson/stream/JsonWriter;->separator:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object p1, p0, Lcom/google/gson/stream/JsonWriter;->indent:Ljava/lang/String;
@@ -1029,7 +1029,6 @@
 
     iput-object p1, p0, Lcom/google/gson/stream/JsonWriter;->separator:Ljava/lang/String;
 
-    :goto_0
     return-void
 .end method
 

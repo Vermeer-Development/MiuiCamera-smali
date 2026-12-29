@@ -56,7 +56,7 @@
 
     if-ne p1, p0, :cond_0
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 

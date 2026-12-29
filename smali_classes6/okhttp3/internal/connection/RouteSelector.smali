@@ -32,7 +32,7 @@
         "url",
         "Ljava/net/Proxy;",
         "proxy",
-        "Lkf/A;",
+        "Lnf/x;",
         "resetNextProxy",
         "(Lokhttp3/HttpUrl;Ljava/net/Proxy;)V",
         "",
@@ -167,7 +167,7 @@
 
     iput-object p4, p0, Lokhttp3/internal/connection/RouteSelector;->eventListener:Lokhttp3/EventListener;
 
-    sget-object p2, Llf/v;->a:Llf/v;
+    sget-object p2, Lof/w;->a:Lof/w;
 
     iput-object p2, p0, Lokhttp3/internal/connection/RouteSelector;->proxies:Ljava/util/List;
 
@@ -207,12 +207,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -411,7 +410,7 @@
 
     invoke-interface {v0, p0}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    goto :goto_4
+    return-void
 
     :cond_3
     invoke-static {v2}, Lokhttp3/internal/Util;->canParseAsIpAddress(Ljava/lang/String;)Z
@@ -424,7 +423,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
@@ -488,7 +487,6 @@
     goto :goto_3
 
     :cond_5
-    :goto_4
     return-void
 
     :cond_6
@@ -595,7 +593,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {p0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
@@ -701,13 +699,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -804,7 +801,7 @@
 
     check-cast v1, Ljava/lang/Iterable;
 
-    invoke-static {v0, v1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, v1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     iget-object p0, p0, Lokhttp3/internal/connection/RouteSelector;->postponedRoutes:Ljava/util/List;
 

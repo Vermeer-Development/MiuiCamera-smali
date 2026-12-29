@@ -46,7 +46,7 @@
 
     iget-object p1, p1, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;->mStyleWorkspace:Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;
 
-    invoke-virtual {p1}, Lcom/xiaomi/microfilm/vlog/vv/r;->isEmpty()Z
+    invoke-virtual {p1}, Lcom/xiaomi/microfilm/vlog/vv/n;->isEmpty()Z
 
     move-result p1
 
@@ -62,7 +62,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$1;->this$0:Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;->Yi(Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;)Landroid/widget/LinearLayout;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;->Zi(Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;)Landroid/widget/LinearLayout;
 
     move-result-object p0
 

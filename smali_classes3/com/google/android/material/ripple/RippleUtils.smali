@@ -514,7 +514,7 @@
 
     if-eqz v4, :cond_5
 
-    move v1, v5
+    return v5
 
     :cond_5
     return v1

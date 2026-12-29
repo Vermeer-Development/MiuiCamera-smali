@@ -26,35 +26,35 @@
 
 # virtual methods
 .method public setPathRotate(Landroid/view/View;Landroidx/constraintlayout/core/motion/utils/KeyCache;FJDD)Z
-    .locals 6
+    .locals 2
 
-    move-object v0, p0
+    move-wide v0, p4
 
-    move v1, p3
+    move-object p4, p1
 
-    move-wide v2, p4
+    move-object p5, p2
 
-    move-object v4, p1
+    move p1, p3
 
-    move-object v5, p2
+    move-wide p2, v0
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/constraintlayout/motion/utils/ViewTimeCycle;->get(FJLandroid/view/View;Landroidx/constraintlayout/core/motion/utils/KeyCache;)F
+    invoke-virtual/range {p0 .. p5}, Landroidx/constraintlayout/motion/utils/ViewTimeCycle;->get(FJLandroid/view/View;Landroidx/constraintlayout/core/motion/utils/KeyCache;)F
 
-    move-result p2
+    move-result p1
 
     invoke-static {p8, p9, p6, p7}, Ljava/lang/Math;->atan2(DD)D
 
-    move-result-wide p3
+    move-result-wide p2
 
-    invoke-static {p3, p4}, Ljava/lang/Math;->toDegrees(D)D
+    invoke-static {p2, p3}, Ljava/lang/Math;->toDegrees(D)D
 
-    move-result-wide p3
+    move-result-wide p2
 
-    double-to-float p3, p3
+    double-to-float p2, p2
 
-    add-float/2addr p2, p3
+    add-float/2addr p1, p2
 
-    invoke-virtual {p1, p2}, Landroid/view/View;->setRotation(F)V
+    invoke-virtual {p4, p1}, Landroid/view/View;->setRotation(F)V
 
     iget-boolean p0, p0, Landroidx/constraintlayout/core/motion/utils/TimeCycleSplineSet;->mContinue:Z
 

@@ -30,7 +30,7 @@
         "doInBackground",
         "(Ljava/lang/Object;)Ljava/lang/Object;",
         "result",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPostExecute",
         "Ljava/lang/Object;",
         "getParams",

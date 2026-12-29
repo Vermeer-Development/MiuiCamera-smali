@@ -58,7 +58,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -79,7 +79,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekToNext()V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -92,7 +92,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekToPrevious()V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_2
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -113,7 +113,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekForward()V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_3
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -126,7 +126,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->seekBack()V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_4
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -141,7 +141,7 @@
 
     invoke-static {p0, v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->access$2400(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;Lcom/google/android/exoplayer2/Player;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_5
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -168,7 +168,7 @@
 
     invoke-interface {v0, p0}, Lcom/google/android/exoplayer2/Player;->setRepeatMode(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_6
     iget-object v1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -187,7 +187,7 @@
 
     invoke-interface {v0, p0}, Lcom/google/android/exoplayer2/Player;->setShuffleModeEnabled(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_7
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -214,7 +214,7 @@
 
     invoke-static {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->access$3000(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_8
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -241,7 +241,7 @@
 
     invoke-static {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->access$3000(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_9
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
@@ -268,7 +268,7 @@
 
     invoke-static {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->access$3000(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_a
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;->this$0:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;

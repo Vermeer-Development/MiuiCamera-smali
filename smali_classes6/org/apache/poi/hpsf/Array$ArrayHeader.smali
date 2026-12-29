@@ -87,7 +87,7 @@
 
     const-string p2, " is not in [1; 31] range"
 
-    invoke-static {v0, v1, p1, p2}, LE5/a;->f(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p1, p2}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

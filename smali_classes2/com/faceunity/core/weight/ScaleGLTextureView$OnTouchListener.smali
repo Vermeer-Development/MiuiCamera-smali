@@ -22,7 +22,7 @@
         "",
         "",
         "scale",
-        "Lkf/A;",
+        "Lnf/x;",
         "onScale",
         "(F)V",
         "deltaX",

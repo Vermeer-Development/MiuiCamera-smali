@@ -92,15 +92,15 @@
 
     iput-object v1, v0, Lcom/android/camera/module/video/r;->d:Lcom/android/camera/module/video/q;
 
-    invoke-static {}, LQ1/e;->c()LQ1/e;
+    invoke-static {}, LS1/e;->c()LS1/e;
 
     move-result-object v1
 
-    iget-object v1, v1, LQ1/e;->a:LQ1/d;
+    iget-object v1, v1, LS1/e;->a:LS1/d;
 
     iget-object v2, v0, Lcom/android/camera/module/video/r;->d:Lcom/android/camera/module/video/q;
 
-    invoke-virtual {v1, v2}, LQ1/d;->c(LQ1/d$d;)V
+    invoke-virtual {v1, v2}, LS1/d;->c(LS1/d$d;)V
 
     :cond_0
     return-object v0
@@ -117,7 +117,7 @@
 
     const-string v2, "releaseMediaRecorder: camera , = "
 
-    invoke-static {p1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -138,9 +138,9 @@
 
     iget-object v2, v2, Lcom/android/camera/module/video/h;->b:Lcom/android/camera/module/video/v;
 
-    iget-object v2, v2, Lcom/android/camera/module/video/v;->f:Lcom/android/camera/module/video/s;
+    iget-object v2, v2, Lcom/android/camera/module/video/v;->f:Lcom/android/camera/module/video/t;
 
-    iget-boolean v2, v2, Lcom/android/camera/module/video/s;->h:Z
+    iget-boolean v2, v2, Lcom/android/camera/module/video/t;->h:Z
 
     const-string v4, "MediaRecorderCreator"
 

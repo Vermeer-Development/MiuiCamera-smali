@@ -100,7 +100,7 @@
 
     if-eqz p2, :cond_1
 
-    invoke-static {p2}, LQg/p;->R(Ljava/lang/CharSequence;)Z
+    invoke-static {p2}, LTg/p;->G(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
@@ -216,7 +216,7 @@
 
     const/16 v4, 0x2e
 
-    invoke-static {v1, v4, v2}, LQg/l;->F(Ljava/lang/String;CC)Ljava/lang/String;
+    invoke-static {v1, v4, v2}, LTg/l;->u(Ljava/lang/String;CC)Ljava/lang/String;
 
     move-result-object v1
 
@@ -265,9 +265,13 @@
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v2, v1, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v0
+
+    new-array v1, v1, [Ljava/lang/Object;
 
     invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 

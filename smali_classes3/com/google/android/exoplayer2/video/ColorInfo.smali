@@ -45,11 +45,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/Q;
+    new-instance v0, LAc/d0;
 
-    const/16 v1, 0xe
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LA/Q;-><init>(I)V
+    invoke-direct {v0, v1}, LAc/d0;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/video/ColorInfo;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -88,8 +88,6 @@
 
 .method public static isoColorPrimariesToColorSpace(I)I
     .locals 2
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     const/4 v0, 0x1
 
@@ -133,8 +131,6 @@
 
 .method public static isoTransferCharacteristicsToColorTransfer(I)I
     .locals 3
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     const/4 v0, 0x1
 
@@ -254,7 +250,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -264,7 +260,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/video/ColorInfo;
@@ -297,16 +293,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -446,7 +436,7 @@
     :goto_0
     const-string v1, ")"
 
-    invoke-static {v0, p0, v1}, LA/H2;->e(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LM4/w;->i(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

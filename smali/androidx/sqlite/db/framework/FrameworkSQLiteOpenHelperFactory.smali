@@ -49,7 +49,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;
+    new-instance v0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;
 
     iget-object v1, p1, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;->context:Landroid/content/Context;
 
@@ -61,9 +61,7 @@
 
     iget-boolean v5, p1, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;->allowDataLossOnRecovery:Z
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v5}, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;-><init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V
 
-    return-object p0
+    return-object v0
 .end method

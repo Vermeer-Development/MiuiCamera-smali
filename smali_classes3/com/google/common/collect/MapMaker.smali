@@ -8,6 +8,9 @@
     emulated = true
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/collect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -39,22 +42,13 @@
             ">;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field keyStrength:Lcom/google/common/collect/MapMakerInternalMap$Strength;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field useCustomMap:Z
 
 .field valueStrength:Lcom/google/common/collect/MapMakerInternalMap$Strength;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

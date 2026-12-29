@@ -106,25 +106,24 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 p0, 0xa0
 
-    :goto_0
     return p0
 .end method
 
 .method public static e()Z
     .locals 1
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -135,13 +134,12 @@
     :cond_0
     const/4 v0, 0x0
 
-    goto :goto_1
+    return v0
 
     :cond_1
     :goto_0
     const/4 v0, 0x1
 
-    :goto_1
     return v0
 .end method
 
@@ -166,7 +164,7 @@
 
     if-nez v1, :cond_0
 
-    return-object v0
+    goto :goto_1
 
     :cond_0
     const/4 v1, 0x0
@@ -204,6 +202,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-object v0
 .end method
 
@@ -293,7 +292,7 @@
     goto :goto_2
 
     :cond_0
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p1
 
@@ -434,13 +433,13 @@
     iput-boolean v2, p0, Lcom/android/camera/ui/ModeSelectView;->j:Z
 
     :cond_2
-    invoke-static {}, LV3/A0;->a()LV3/A0;
+    invoke-static {}, LX3/A0;->a()LX3/A0;
 
     move-result-object v0
 
     if-eqz v0, :cond_3
 
-    invoke-interface {v0}, LV3/A0;->U0()Z
+    invoke-interface {v0}, LX3/A0;->U0()Z
 
     move-result v0
 
@@ -466,7 +465,7 @@
 .method public final f(I)V
     .locals 5
 
-    invoke-static {p1}, Le0/n;->s(I)I
+    invoke-static {p1}, Lg0/r;->s(I)I
 
     move-result p1
 
@@ -495,7 +494,7 @@
 
     const-string v4, ", mode = "
 
-    invoke-static {v0, v1, v2, v3, v4}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2, v3, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -601,7 +600,7 @@
 
     const-string p0, "getItemText fail, pos is "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -702,7 +701,7 @@
     return p0
 
     :cond_0
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
@@ -721,7 +720,7 @@
     return p0
 
     :cond_1
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v0
 
@@ -835,7 +834,7 @@
     move v2, v0
 
     :goto_1
-    invoke-interface {p2, v3, v2}, Lcom/android/camera/ui/ModeSelectView$a;->d(Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;Z)V
+    invoke-interface {p2, v3, v2}, Lcom/android/camera/ui/ModeSelectView$a;->b(Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;Z)V
 
     goto :goto_0
 
@@ -927,11 +926,11 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/ui/ModeSelectView;->f(I)V
 
-    new-instance v0, LA/h0;
+    new-instance v0, LC/s1;
 
-    const/16 v1, 0x13
+    const/16 v1, 0xf
 
-    invoke-direct {v0, p0, v1}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -1035,13 +1034,13 @@
 
     move-result-object p0
 
-    const v0, 0x7f140102
+    const v0, 0x7f140105
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Lt6/a;->f(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lv6/a;->f(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1053,7 +1052,7 @@
 
     const-string v1, " mInit = "
 
-    invoke-static {p1, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1096,7 +1095,7 @@
     :cond_0
     if-eqz p1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget p1, p0, Lcom/android/camera/ui/ModeSelectView;->b:I
@@ -1152,7 +1151,7 @@
 
     const-string v4, ", newMode = "
 
-    invoke-static {v0, v2, p1, v4}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, p1, v4}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1174,9 +1173,9 @@
 
     move-result-object p0
 
-    invoke-virtual {v0, p1, p0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->sf(ILjava/lang/String;)V
+    invoke-virtual {v0, p1, p0}, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->uf(ILjava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     const-string p0, "mode selected listener is null!"
@@ -1320,18 +1319,25 @@
 
     const/4 v3, 0x2
 
-    if-ne v2, v3, :cond_7
+    if-ne v2, v3, :cond_8
 
     iget-boolean v2, p0, Lcom/android/camera/ui/ModeSelectView;->k:Z
 
-    if-eqz v2, :cond_8
+    if-eqz v2, :cond_7
+
+    goto :goto_3
 
     :cond_7
+    :goto_2
+    return-void
+
+    :cond_8
+    :goto_3
     iput-boolean v0, p0, Lcom/android/camera/ui/ModeSelectView;->k:Z
 
     const-string v2, "onScrolled selected mode is "
 
-    invoke-static {p1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1341,8 +1347,6 @@
 
     invoke-virtual {p0, p1, v1}, Lcom/android/camera/ui/ModeSelectView;->i(IZ)V
 
-    :cond_8
-    :goto_2
     return-void
 .end method
 
@@ -1358,13 +1362,13 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/A0;->a()LV3/A0;
+    invoke-static {}, LX3/A0;->a()LX3/A0;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-interface {v0}, LV3/A0;->U0()Z
+    invoke-interface {v0}, LX3/A0;->U0()Z
 
     move-result v0
 
@@ -1525,13 +1529,13 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "setVisibility: "
+    const-string v1, "setVisibility: "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     const/4 v1, 0x3
 
-    invoke-static {v1, v0}, LA/Q;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v0}, LAc/N;->d(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 

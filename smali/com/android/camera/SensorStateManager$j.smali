@@ -47,7 +47,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget-boolean v0, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean v0, Lcom/android/camera/SensorStateManager;->r0:Z
 
     iget-object p0, p0, Lcom/android/camera/SensorStateManager$j;->a:Lcom/android/camera/SensorStateManager;
 

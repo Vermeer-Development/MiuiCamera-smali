@@ -1,171 +1,101 @@
 .class public final LL3/b;
-.super Ljava/lang/Object;
+.super Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitInstallReporter;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:I
-
-.field public static b:I
-
-.field public static final c:Ljava/lang/String;
-
-.field public static final d:I
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    const-string v0, "persist.camera.bugHunterType"
-
-    const/4 v1, -0x1
-
-    invoke-static {v0, v1}, Lic/f;->e(Ljava/lang/String;I)I
-
-    move-result v0
-
-    sput v0, LL3/b;->a:I
-
-    sput v1, LL3/b;->b:I
-
-    const-string v0, "persist.camera.bugHunter.app.whitelist"
-
-    const-string v1, ""
-
-    invoke-static {v0, v1}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, LL3/b;->c:Ljava/lang/String;
-
-    const-string v0, "persist.camera.bugHunter.app.issueType"
-
-    const/16 v1, 0x11
-
-    invoke-static {v0, v1}, Lic/f;->e(Ljava/lang/String;I)I
-
-    move-result v0
-
-    sput v0, LL3/b;->d:I
-
-    return-void
-.end method
-
-.method public static a(Ljava/lang/StringBuilder;ILjava/lang/String;Ljava/lang/String;)V
-    .locals 1
-
-    const-string v0, " "
-
-    invoke-static {p0, p1, v0, p2, v0}, LA/P;->m(Ljava/lang/StringBuilder;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p1, "\n"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    return-void
-.end method
-
-.method public static b(I)LL3/a;
+# virtual methods
+.method public final onStartInstallOK(Ljava/util/List;J)V
     .locals 3
+    .param p1    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "LongLogTag"
+        }
+    .end annotation
 
-    const v0, 0xf4240
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;",
+            ">;J)V"
+        }
+    .end annotation
 
-    if-lt p0, v0, :cond_0
+    invoke-super {p0, p1, p2, p3}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitInstallReporter;->onStartInstallOK(Ljava/util/List;J)V
 
-    const v0, 0x98967f
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    if-gt p0, v0, :cond_0
-
-    sget-object p0, LL3/a;->C0:LL3/a;
-
-    goto :goto_0
+    move-result-object p0
 
     :cond_0
-    const v0, 0x5f5e100
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    if-lt p0, v0, :cond_1
+    move-result p1
 
-    const v0, 0x3b9ac9ff
+    if-eqz p1, :cond_2
 
-    if-gt p0, v0, :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    sget-object p0, LL3/a;->D0:LL3/a;
+    move-result-object p1
 
-    goto :goto_0
+    check-cast p1, Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;
 
-    :cond_1
-    sget-object p0, LL3/a;->a:LL3/a;
+    invoke-virtual {p1}, Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;->getInstallFlag()I
+
+    move-result p2
+
+    const/4 p3, 0x2
 
     const/4 v0, 0x0
 
-    new-array v0, v0, [Ljava/lang/Object;
+    const-string v1, "Split "
 
-    const-string v1, "BugHunterManager"
+    const-string v2, "SampleSplitInstallReporter"
 
-    const-string/jumbo v2, "undefine errorCode!"
+    if-ne p2, p3, :cond_1
 
-    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    iget-object p1, p1, Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;->splitName:Ljava/lang/String;
 
-    :goto_0
-    return-object p0
-.end method
+    const-string p2, " has been installed, don\'t need delivery this result"
 
-.method public static c()Z
-    .locals 4
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
+    invoke-static {v1, p1, p2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    sget-boolean v0, Lt6/b;->h:Z
+    move-result-object p1
 
-    const/4 v1, 0x0
+    new-array p2, v0, [Ljava/lang/Object;
 
-    if-nez v0, :cond_3
-
-    sget-boolean v0, Lt6/b;->j:Z
-
-    if-eqz v0, :cond_0
+    invoke-static {v2, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_0
 
-    :cond_0
-    sget v0, LL3/b;->b:I
-
-    const/4 v2, 0x1
-
-    if-eq v0, v2, :cond_2
-
-    const/4 v3, 0x2
-
-    if-eq v0, v3, :cond_1
-
-    return v1
-
     :cond_1
-    return v2
+    invoke-virtual {p1}, Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;->getInstallFlag()I
+
+    move-result p2
+
+    const/4 p3, 0x1
+
+    if-ne p2, p3, :cond_0
+
+    iget-object p1, p1, Lcom/iqiyi/android/qigsaw/core/splitreport/SplitBriefInfo;->splitName:Ljava/lang/String;
+
+    const-string p2, " is installed firstly, you can delivery this result"
+
+    invoke-static {v1, p1, p2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-array p2, v0, [Ljava/lang/Object;
+
+    invoke-static {v2, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_0
 
     :cond_2
-    invoke-static {}, LL3/n;->k()Z
-
-    move-result v0
-
-    xor-int/2addr v0, v2
-
-    return v0
-
-    :cond_3
-    :goto_0
-    const-string v0, "BugHunterManager"
-
-    const-string/jumbo v2, "when auto test, stress test, mtbf test, bug hunter should be disable"
-
-    invoke-static {v0, v2}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    return v1
+    return-void
 .end method

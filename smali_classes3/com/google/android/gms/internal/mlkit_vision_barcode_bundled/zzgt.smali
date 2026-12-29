@@ -608,7 +608,7 @@
 
     move-result v3
 
-    invoke-static {v3, v3, v5}, LA/S;->b(III)I
+    invoke-static {v3, v3, v5}, LA2/l;->e(III)I
 
     move-result v3
 

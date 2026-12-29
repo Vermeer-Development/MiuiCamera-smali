@@ -84,25 +84,7 @@
 
 
 # virtual methods
-.method public final n7(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
-    .locals 0
-
-    const-string p0, "inflater"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const p0, 0x7f0e0185
-
-    const/4 p3, 0x0
-
-    invoke-virtual {p1, p0, p2, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final o8(Landroid/view/View;)V
+.method public final j8(Landroid/view/View;)V
     .locals 4
 
     const-string/jumbo v0, "view"
@@ -145,7 +127,7 @@
 
     if-eqz v0, :cond_2
 
-    const v1, 0x7f141297
+    const v1, 0x7f14142d
 
     invoke-virtual {v0, v1}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
@@ -158,11 +140,11 @@
 
     invoke-direct {v0, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
-    const v1, 0x7f0809d8
+    const v1, 0x7f0809dc
 
     invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    const v1, 0x7f141192
+    const v1, 0x7f141322
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -177,11 +159,11 @@
     invoke-virtual {v1, v0}, Lmiuix/appcompat/app/ActionBar;->l(Landroid/widget/ImageView;)V
 
     :cond_3
-    new-instance v1, LK2/j;
+    new-instance v1, LM2/h;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LK2/j;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LM2/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -190,7 +172,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/c;->w(Landroid/content/Context;)Z
+    invoke-static {v0}, LH7/a;->k(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -214,20 +196,38 @@
 
     move-result-object v0
 
-    sget-object v1, LSg/V;->a:LZg/c;
+    sget-object v1, LVg/T;->a:Ldh/c;
 
-    new-instance v2, LK2/k;
+    new-instance v2, LM2/i;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p0, p1, v3}, LK2/k;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentSignaturePreview;Landroid/net/Uri;Lof/e;)V
+    invoke-direct {v2, p0, p1, v3}, LM2/i;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentSignaturePreview;Landroid/net/Uri;Lrf/e;)V
 
     const/4 p0, 0x2
 
-    invoke-static {v0, v1, v3, v2, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v1, v3, v2, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     :cond_4
     return-void
+.end method
+
+.method public final o7(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .locals 0
+
+    const-string p0, "inflater"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const p0, 0x7f0e0185
+
+    const/4 p3, 0x0
+
+    invoke-virtual {p1, p0, p2, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
@@ -345,7 +345,7 @@
 
     const v3, 0x7f0b01ed
 
-    invoke-static {v1, v3, v2, v0}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {v1, v3, v2, v0}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
     :cond_1
     invoke-super {p0, p1}, Lmiuix/appcompat/app/Fragment;->onOptionsItemSelected(Landroid/view/MenuItem;)Z

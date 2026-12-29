@@ -12,20 +12,20 @@
         "Lcom/xiaomi/idm/util/ResettableTimerTask;",
         "",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "task",
         "<init>",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "reschedule",
         "()V",
         "cancel",
-        "Lzf/a;",
-        "Lnj/c;",
+        "LCf/a;",
+        "Lrj/c;",
         "",
         "kotlin.jvm.PlatformType",
         "Ljava/lang/Runnable;",
         "expiringMap",
-        "Lnj/c;",
+        "Lrj/c;",
         "IDMSdk_release"
     }
     k = 0x1
@@ -39,10 +39,10 @@
 
 
 # instance fields
-.field private final expiringMap:Lnj/c;
+.field private final expiringMap:Lrj/c;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lnj/c<",
+            "Lrj/c<",
             "Ljava/lang/String;",
             "Ljava/lang/Runnable;",
             ">;"
@@ -50,11 +50,11 @@
     .end annotation
 .end field
 
-.field private final task:Lzf/a;
+.field private final task:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -62,13 +62,13 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;)V
+.method public constructor <init>(LCf/a;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -79,49 +79,49 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->task:Lzf/a;
+    iput-object p1, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->task:LCf/a;
 
-    invoke-static {}, Lnj/c;->b()Lnj/c$e;
+    invoke-static {}, Lrj/c;->a()Lrj/c$e;
 
     move-result-object p1
 
-    sget-object v0, Lnj/b;->a:Lnj/b;
+    sget-object v0, Lrj/b;->a:Lrj/b;
 
-    iput-object v0, p1, Lnj/c$e;->a:Lnj/b;
+    iput-object v0, p1, Lrj/c$e;->a:Lrj/b;
 
     sget-object v0, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
     const-wide/16 v1, 0x2
 
-    iput-wide v1, p1, Lnj/c$e;->d:J
+    iput-wide v1, p1, Lrj/c$e;->d:J
 
     const-string v1, "timeUnit"
 
-    invoke-static {v0, v1}, LFg/C;->u(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LC3/Y1;->C(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object v0, p1, Lnj/c$e;->c:Ljava/util/concurrent/TimeUnit;
+    iput-object v0, p1, Lrj/c$e;->c:Ljava/util/concurrent/TimeUnit;
 
-    new-instance v0, LFc/a;
+    new-instance v0, LHc/a;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p1, v0}, Lnj/c$e;->a(Lnj/a;)V
+    invoke-virtual {p1, v0}, Lrj/c$e;->a(Lrj/a;)V
 
-    new-instance v0, Lnj/c;
+    new-instance v0, Lrj/c;
 
-    invoke-direct {v0, p1}, Lnj/c;-><init>(Lnj/c$e;)V
+    invoke-direct {v0, p1}, Lrj/c;-><init>(Lrj/c$e;)V
 
-    iput-object v0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->expiringMap:Lnj/c;
+    iput-object v0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->expiringMap:Lrj/c;
 
-    new-instance p1, LA/k;
+    new-instance p1, LC/a1;
 
-    const/4 v1, 0x7
+    const/4 v1, 0x5
 
-    invoke-direct {p1, p0, v1}, LA/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v1}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
     const-string p0, ""
 
-    invoke-virtual {v0, p0, p1}, Lnj/c;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p0, p1}, Lrj/c;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -133,9 +133,9 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->task:Lzf/a;
+    iget-object p0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->task:LCf/a;
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     return-void
 .end method
@@ -177,9 +177,9 @@
 .method public final cancel()V
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->expiringMap:Lnj/c;
+    iget-object p0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->expiringMap:Lrj/c;
 
-    invoke-virtual {p0}, Lnj/c;->clear()V
+    invoke-virtual {p0}, Lrj/c;->clear()V
 
     return-void
 .end method
@@ -187,11 +187,11 @@
 .method public final reschedule()V
     .locals 1
 
-    iget-object p0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->expiringMap:Lnj/c;
+    iget-object p0, p0, Lcom/xiaomi/idm/util/ResettableTimerTask;->expiringMap:Lrj/c;
 
     const-string v0, ""
 
-    invoke-virtual {p0, v0}, Lnj/c;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lrj/c;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

@@ -57,7 +57,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Cj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/airbnb/lottie/LottieAnimationView;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Dj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/airbnb/lottie/LottieAnimationView;
 
     move-result-object v0
 

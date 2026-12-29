@@ -68,13 +68,12 @@
 
     if-ne p0, p1, :cond_1
 
-    goto :goto_0
+    return p1
 
     :cond_1
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public static isComponentExplicitlyEnabled(Landroid/content/Context;Ljava/lang/Class;)Z
@@ -135,13 +134,12 @@
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public static setComponentEnabled(Landroid/content/Context;Ljava/lang/Class;Z)V
@@ -276,7 +274,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     :goto_2
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
@@ -291,7 +289,7 @@
 
     const-string v5, "could not be "
 
-    invoke-static {p1, v4, v5}, LA/P;->k(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, v4, v5}, LAc/u;->f(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     if-eqz p2, :cond_3
 
@@ -306,6 +304,5 @@
 
     invoke-virtual {v2, v3, p1, p0}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_3
     return-void
 .end method

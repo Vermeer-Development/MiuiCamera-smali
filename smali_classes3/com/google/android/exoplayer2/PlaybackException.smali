@@ -118,11 +118,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/P;
+    new-instance v0, LC/X2;
 
-    const/16 v1, 0xf
+    const/16 v1, 0x8
 
-    invoke-direct {v0, v1}, LA/P;-><init>(I)V
+    invoke-direct {v0, v1}, LC/X2;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/PlaybackException;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -332,7 +332,7 @@
 
     const/4 v2, 0x0
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     :try_start_0
     const-class v1, Lcom/google/android/exoplayer2/PlaybackException;
@@ -364,12 +364,23 @@
     :cond_0
     if-nez v2, :cond_1
 
+    invoke-static {p0}, Lcom/google/android/exoplayer2/PlaybackException;->createRemoteException(Ljava/lang/String;)Landroid/os/RemoteException;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    return-object v2
+
     :catchall_0
     invoke-static {p0}, Lcom/google/android/exoplayer2/PlaybackException;->createRemoteException(Ljava/lang/String;)Landroid/os/RemoteException;
 
-    move-result-object v2
+    move-result-object p0
 
-    :cond_1
+    return-object p0
+
+    :cond_2
     return-object v2
 .end method
 
@@ -698,7 +709,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_5
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -710,7 +721,7 @@
 
     if-eq v2, v3, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
@@ -759,11 +770,11 @@
     return v1
 
     :cond_3
-    if-nez v2, :cond_6
+    if-nez v2, :cond_5
 
     if-eqz v3, :cond_4
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_4
     iget v2, p0, Lcom/google/android/exoplayer2/PlaybackException;->errorCode:I
@@ -794,16 +805,10 @@
 
     if-nez p0, :cond_5
 
-    goto :goto_0
-
-    :cond_5
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_6
-    :goto_1
+    :cond_5
+    :goto_0
     return v1
 .end method
 

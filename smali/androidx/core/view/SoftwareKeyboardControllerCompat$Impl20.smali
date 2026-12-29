@@ -112,7 +112,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->isInEditMode()Z
@@ -168,12 +168,13 @@
 
     if-eqz p0, :cond_4
 
-    new-instance p0, Landroidx/core/view/q;
+    new-instance p0, Landroidx/core/view/g;
 
-    invoke-direct {p0, v0}, Landroidx/core/view/q;-><init>(Landroid/view/View;)V
+    invoke-direct {p0, v0}, Landroidx/core/view/g;-><init>(Landroid/view/View;)V
 
     invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_4
+    :goto_2
     return-void
 .end method

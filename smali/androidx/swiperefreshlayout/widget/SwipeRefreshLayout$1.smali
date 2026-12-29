@@ -78,12 +78,11 @@
 
     iput p1, p0, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->mCurrentTargetOffsetTop:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p1}, Landroidx/swiperefreshlayout/widget/SwipeRefreshLayout;->reset()V
 
-    :goto_0
     return-void
 .end method
 

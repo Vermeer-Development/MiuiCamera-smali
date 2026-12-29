@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljf/a;
+.implements Lmf/a;
 
 
 # annotations
@@ -13,7 +13,7 @@
         "Ljava/lang/Object;",
         ">",
         "Ljava/lang/Object;",
-        "Ljf/a<",
+        "Lmf/a<",
         "TT;>;"
     }
 .end annotation

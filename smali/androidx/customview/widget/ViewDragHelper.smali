@@ -325,7 +325,9 @@
 
     if-lez p0, :cond_2
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     :goto_0
@@ -399,7 +401,7 @@
 
     if-lez p0, :cond_3
 
-    move v0, v2
+    return v2
 
     :cond_3
     return v0
@@ -420,7 +422,7 @@
 
     if-lez p0, :cond_5
 
-    move v0, v2
+    return v2
 
     :cond_5
     return v0
@@ -441,7 +443,7 @@
 
     if-lez p0, :cond_7
 
-    move v0, v2
+    return v2
 
     :cond_7
     return v0
@@ -472,13 +474,12 @@
 
     if-lez p0, :cond_1
 
-    goto :goto_0
+    return p3
 
     :cond_1
-    neg-float p3, p3
+    neg-float p0, p3
 
-    :goto_0
-    return p3
+    return p0
 
     :cond_2
     return p1
@@ -503,13 +504,12 @@
 
     if-lez p1, :cond_1
 
-    goto :goto_0
+    return p3
 
     :cond_1
-    neg-int p3, p3
+    neg-int p0, p3
 
-    :goto_0
-    return p3
+    return p0
 
     :cond_2
     return p1
@@ -1021,11 +1021,17 @@
     :cond_1
     move v7, p2
 
-    if-nez p3, :cond_2
+    if-nez p3, :cond_3
 
-    if-eqz p4, :cond_3
+    if-eqz p4, :cond_2
+
+    goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
+    :goto_0
     sub-int v8, v6, v0
 
     sub-int v9, v7, v1
@@ -1036,7 +1042,6 @@
 
     invoke-virtual/range {v4 .. v9}, Landroidx/customview/widget/ViewDragHelper$Callback;->onViewPositionChanged(Landroid/view/View;IIII)V
 
-    :cond_3
     return-void
 .end method
 
@@ -1045,13 +1050,19 @@
 
     iget-object v0, p0, Landroidx/customview/widget/ViewDragHelper;->mInitialMotionX:[F
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     array-length v1, v0
 
-    if-gt v1, p1, :cond_2
+    if-gt v1, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     add-int/lit8 p1, p1, 0x1
 
     new-array v1, p1, [F
@@ -1068,7 +1079,7 @@
 
     new-array p1, p1, [I
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     array-length v7, v0
 
@@ -1112,7 +1123,7 @@
 
     invoke-static {v0, v8, p1, v8, v7}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    :cond_1
+    :cond_2
     iput-object v1, p0, Landroidx/customview/widget/ViewDragHelper;->mInitialMotionX:[F
 
     iput-object v2, p0, Landroidx/customview/widget/ViewDragHelper;->mInitialMotionY:[F
@@ -1127,7 +1138,6 @@
 
     iput-object p1, p0, Landroidx/customview/widget/ViewDragHelper;->mEdgeDragsLocked:[I
 
-    :cond_2
     return-void
 .end method
 
@@ -1146,13 +1156,13 @@
 
     move-result v3
 
-    sub-int/2addr p1, v2
+    sub-int v4, p1, v2
 
-    sub-int/2addr p2, v3
+    sub-int v5, p2, v3
 
-    if-nez p1, :cond_0
+    if-nez v4, :cond_0
 
-    if-nez p2, :cond_0
+    if-nez v5, :cond_0
 
     iget-object p1, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
 
@@ -1165,33 +1175,37 @@
     return p1
 
     :cond_0
+    move v7, v5
+
     iget-object v5, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
-
-    move-object v4, p0
-
-    move v6, p1
-
-    move v7, p2
 
     move v8, p3
 
     move v9, p4
 
+    move v6, v4
+
+    move-object v4, p0
+
     invoke-direct/range {v4 .. v9}, Landroidx/customview/widget/ViewDragHelper;->computeSettleDuration(Landroid/view/View;IIII)I
 
-    move-result v6
+    move-result p0
 
-    iget-object v1, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
+    move-object p1, v4
 
-    move v4, p1
+    move v4, v6
 
-    move v5, p2
+    iget-object v1, p1, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
+
+    move v6, p0
+
+    move v5, v7
 
     invoke-virtual/range {v1 .. v6}, Landroid/widget/OverScroller;->startScroll(IIIII)V
 
-    const/4 p1, 0x2
+    const/4 p0, 0x2
 
-    invoke-virtual {p0, p1}, Landroidx/customview/widget/ViewDragHelper;->setDragState(I)V
+    invoke-virtual {p1, p0}, Landroidx/customview/widget/ViewDragHelper;->setDragState(I)V
 
     const/4 p0, 0x1
 
@@ -1263,7 +1277,9 @@
 
     if-le p2, p1, :cond_3
 
-    or-int/lit8 v0, v0, 0x8
+    or-int/lit8 p0, v0, 0x8
+
+    return p0
 
     :cond_3
     return v0
@@ -1572,137 +1588,132 @@
 .end method
 
 .method public canScroll(Landroid/view/View;ZIIII)Z
-    .locals 13
+    .locals 12
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
+    instance-of v0, p1, Landroid/view/ViewGroup;
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
+
     move-object v0, p1
 
-    instance-of v1, v0, Landroid/view/ViewGroup;
-
-    const/4 v2, 0x1
-
-    if-eqz v1, :cond_1
-
-    move-object v1, v0
-
-    check-cast v1, Landroid/view/ViewGroup;
+    check-cast v0, Landroid/view/ViewGroup;
 
     invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
 
-    move-result v3
+    move-result v2
 
     invoke-virtual {p1}, Landroid/view/View;->getScrollY()I
 
+    move-result v3
+
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
     move-result v4
 
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
+    sub-int/2addr v4, v1
+
+    :goto_0
+    if-ltz v4, :cond_1
+
+    invoke-virtual {v0, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v6
+
+    add-int v5, p5, v2
+
+    invoke-virtual {v6}, Landroid/view/View;->getLeft()I
+
+    move-result v7
+
+    if-lt v5, v7, :cond_0
+
+    invoke-virtual {v6}, Landroid/view/View;->getRight()I
+
+    move-result v7
+
+    if-ge v5, v7, :cond_0
+
+    add-int v7, p6, v3
+
+    invoke-virtual {v6}, Landroid/view/View;->getTop()I
+
+    move-result v8
+
+    if-lt v7, v8, :cond_0
+
+    invoke-virtual {v6}, Landroid/view/View;->getBottom()I
+
+    move-result v8
+
+    if-ge v7, v8, :cond_0
+
+    invoke-virtual {v6}, Landroid/view/View;->getLeft()I
+
+    move-result v8
+
+    sub-int v10, v5, v8
+
+    invoke-virtual {v6}, Landroid/view/View;->getTop()I
 
     move-result v5
 
-    sub-int/2addr v5, v2
+    sub-int v11, v7, v5
 
-    :goto_0
-    if-ltz v5, :cond_1
+    const/4 v7, 0x1
 
-    invoke-virtual {v1, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-object v5, p0
 
-    move-result-object v7
+    move v8, p3
 
-    add-int v6, p5, v3
+    move/from16 v9, p4
 
-    invoke-virtual {v7}, Landroid/view/View;->getLeft()I
-
-    move-result v8
-
-    if-lt v6, v8, :cond_0
-
-    invoke-virtual {v7}, Landroid/view/View;->getRight()I
-
-    move-result v8
-
-    if-ge v6, v8, :cond_0
-
-    add-int v8, p6, v4
-
-    invoke-virtual {v7}, Landroid/view/View;->getTop()I
-
-    move-result v9
-
-    if-lt v8, v9, :cond_0
-
-    invoke-virtual {v7}, Landroid/view/View;->getBottom()I
-
-    move-result v9
-
-    if-ge v8, v9, :cond_0
-
-    invoke-virtual {v7}, Landroid/view/View;->getLeft()I
-
-    move-result v9
-
-    sub-int v11, v6, v9
-
-    invoke-virtual {v7}, Landroid/view/View;->getTop()I
-
-    move-result v6
-
-    sub-int v12, v8, v6
-
-    const/4 v8, 0x1
-
-    move-object v6, p0
-
-    move/from16 v9, p3
-
-    move/from16 v10, p4
-
-    invoke-virtual/range {v6 .. v12}, Landroidx/customview/widget/ViewDragHelper;->canScroll(Landroid/view/View;ZIIII)Z
+    invoke-virtual/range {v5 .. v11}, Landroidx/customview/widget/ViewDragHelper;->canScroll(Landroid/view/View;ZIIII)Z
 
     move-result v6
 
     if-eqz v6, :cond_0
 
-    return v2
+    return v1
 
     :cond_0
-    add-int/lit8 v5, v5, -0x1
+    add-int/lit8 v4, v4, -0x1
 
     goto :goto_0
 
     :cond_1
-    if-eqz p2, :cond_2
+    if-eqz p2, :cond_3
 
-    move/from16 v1, p3
+    neg-int p0, p3
 
-    neg-int v1, v1
+    invoke-virtual {p1, p0}, Landroid/view/View;->canScrollHorizontally(I)Z
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->canScrollHorizontally(I)Z
+    move-result p0
 
-    move-result v1
+    if-nez p0, :cond_2
 
-    if-nez v1, :cond_3
+    move/from16 v9, p4
 
-    move/from16 v1, p4
+    neg-int p0, v9
 
-    neg-int v1, v1
+    invoke-virtual {p1, p0}, Landroid/view/View;->canScrollVertically(I)Z
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->canScrollVertically(I)Z
+    move-result p0
 
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    goto :goto_1
+    if-eqz p0, :cond_3
 
     :cond_2
-    const/4 v2, 0x0
+    return v1
 
     :cond_3
-    :goto_1
-    return v2
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public cancel()V
@@ -1904,7 +1915,7 @@
 
     if-lez p0, :cond_3
 
-    move v1, v2
+    return v2
 
     :cond_3
     return v1
@@ -1925,7 +1936,7 @@
 
     if-lez p0, :cond_5
 
-    move v1, v2
+    return v2
 
     :cond_5
     return v1
@@ -1946,14 +1957,14 @@
 
     if-lez p0, :cond_7
 
-    move v1, v2
+    return v2
 
     :cond_7
     return v1
 .end method
 
 .method public continueSettling(Z)Z
-    .locals 11
+    .locals 10
 
     iget v0, p0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
 
@@ -1973,42 +1984,42 @@
 
     invoke-virtual {v3}, Landroid/widget/OverScroller;->getCurrX()I
 
+    move-result v6
+
+    iget-object v3, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
+
+    invoke-virtual {v3}, Landroid/widget/OverScroller;->getCurrY()I
+
+    move-result v7
+
+    iget-object v3, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
+
+    invoke-virtual {v3}, Landroid/view/View;->getLeft()I
+
     move-result v3
 
-    iget-object v4, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
+    sub-int v8, v6, v3
 
-    invoke-virtual {v4}, Landroid/widget/OverScroller;->getCurrY()I
+    iget-object v3, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
 
-    move-result v10
+    invoke-virtual {v3}, Landroid/view/View;->getTop()I
 
-    iget-object v4, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
+    move-result v3
 
-    invoke-virtual {v4}, Landroid/view/View;->getLeft()I
-
-    move-result v4
-
-    sub-int v8, v3, v4
-
-    iget-object v4, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
-
-    invoke-virtual {v4}, Landroid/view/View;->getTop()I
-
-    move-result v4
-
-    sub-int v9, v10, v4
+    sub-int v9, v7, v3
 
     if-eqz v8, :cond_0
 
-    iget-object v4, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
+    iget-object v3, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
 
-    invoke-static {v4, v8}, Landroidx/core/view/ViewCompat;->offsetLeftAndRight(Landroid/view/View;I)V
+    invoke-static {v3, v8}, Landroidx/core/view/ViewCompat;->offsetLeftAndRight(Landroid/view/View;I)V
 
     :cond_0
     if-eqz v9, :cond_1
 
-    iget-object v4, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
+    iget-object v3, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
 
-    invoke-static {v4, v9}, Landroidx/core/view/ViewCompat;->offsetTopAndBottom(Landroid/view/View;I)V
+    invoke-static {v3, v9}, Landroidx/core/view/ViewCompat;->offsetTopAndBottom(Landroid/view/View;I)V
 
     :cond_1
     if-nez v8, :cond_2
@@ -2020,22 +2031,18 @@
 
     iget-object v5, p0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
 
-    move v6, v3
-
-    move v7, v10
-
     invoke-virtual/range {v4 .. v9}, Landroidx/customview/widget/ViewDragHelper$Callback;->onViewPositionChanged(Landroid/view/View;IIII)V
 
     :cond_3
     if-eqz v0, :cond_4
 
-    iget-object v4, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
+    iget-object v3, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
 
-    invoke-virtual {v4}, Landroid/widget/OverScroller;->getFinalX()I
+    invoke-virtual {v3}, Landroid/widget/OverScroller;->getFinalX()I
 
-    move-result v4
+    move-result v3
 
-    if-ne v3, v4, :cond_4
+    if-ne v6, v3, :cond_4
 
     iget-object v3, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
 
@@ -2043,7 +2050,7 @@
 
     move-result v3
 
-    if-ne v10, v3, :cond_4
+    if-ne v7, v3, :cond_4
 
     iget-object v0, p0, Landroidx/customview/widget/ViewDragHelper;->mScroller:Landroid/widget/OverScroller;
 
@@ -2073,7 +2080,9 @@
 
     if-ne p0, v2, :cond_7
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_7
     return v1
@@ -2187,9 +2196,9 @@
 
     move v6, p1
 
-    move v7, p3
-
     move v8, p2
+
+    move v7, p3
 
     move v9, p4
 
@@ -2342,12 +2351,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2364,13 +2372,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public isViewUnder(Landroid/view/View;II)Z
@@ -2558,7 +2565,7 @@
     :cond_6
     invoke-direct {p0, v0}, Landroidx/customview/widget/ViewDragHelper;->clearMotionHistory(I)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_7
     invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
@@ -2605,7 +2612,7 @@
 
     invoke-virtual {p0, p1, v0}, Landroidx/customview/widget/ViewDragHelper$Callback;->onEdgeTouched(II)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_8
     float-to-int v1, v2
@@ -2622,7 +2629,7 @@
 
     invoke-virtual {p0, p1, v0}, Landroidx/customview/widget/ViewDragHelper;->tryCaptureViewForDrag(Landroid/view/View;I)Z
 
-    goto/16 :goto_6
+    return-void
 
     :cond_9
     iget p1, p0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
@@ -2636,7 +2643,7 @@
     :cond_a
     invoke-virtual {p0}, Landroidx/customview/widget/ViewDragHelper;->cancel()V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_b
     iget v0, p0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
@@ -2706,7 +2713,7 @@
 
     invoke-direct {p0, p1}, Landroidx/customview/widget/ViewDragHelper;->saveLastMotion(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_d
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getPointerCount()I
@@ -2790,7 +2797,7 @@
     :goto_5
     invoke-direct {p0, p1}, Landroidx/customview/widget/ViewDragHelper;->saveLastMotion(Landroid/view/MotionEvent;)V
 
-    goto :goto_6
+    return-void
 
     :cond_12
     iget p1, p0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
@@ -2802,7 +2809,7 @@
     :cond_13
     invoke-virtual {p0}, Landroidx/customview/widget/ViewDragHelper;->cancel()V
 
-    goto :goto_6
+    return-void
 
     :cond_14
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
@@ -2957,7 +2964,7 @@
 .end method
 
 .method public shouldInterceptTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 16
+    .locals 17
     .param p1    # Landroid/view/MotionEvent;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -2967,17 +2974,17 @@
 
     move-object/from16 v1, p1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getActionMasked()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getActionIndex()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getActionIndex()I
 
     move-result v3
 
     if-nez v2, :cond_0
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/customview/widget/ViewDragHelper;->cancel()V
+    invoke-virtual {v0}, Landroidx/customview/widget/ViewDragHelper;->cancel()V
 
     :cond_0
     iget-object v4, v0, Landroidx/customview/widget/ViewDragHelper;->mVelocityTracker:Landroid/view/VelocityTracker;
@@ -2999,40 +3006,36 @@
 
     const/4 v6, 0x1
 
-    if-eqz v2, :cond_10
+    if-eqz v2, :cond_f
 
-    if-eq v2, v6, :cond_f
+    if-eq v2, v6, :cond_e
 
-    if-eq v2, v4, :cond_6
+    if-eq v2, v4, :cond_5
 
     const/4 v7, 0x3
 
-    if-eq v2, v7, :cond_f
+    if-eq v2, v7, :cond_e
 
     const/4 v7, 0x5
 
-    if-eq v2, v7, :cond_4
+    if-eq v2, v7, :cond_3
 
     const/4 v4, 0x6
 
-    if-eq v2, v4, :cond_3
+    if-eq v2, v4, :cond_2
+
+    goto/16 :goto_4
 
     :cond_2
-    :goto_0
-    const/4 v5, 0x0
-
-    goto/16 :goto_5
-
-    :cond_3
     invoke-virtual {v1, v3}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result v1
 
     invoke-direct {v0, v1}, Landroidx/customview/widget/ViewDragHelper;->clearMotionHistory(I)V
 
-    goto :goto_0
+    goto/16 :goto_4
 
-    :cond_4
+    :cond_3
     invoke-virtual {v1, v3}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result v2
@@ -3049,7 +3052,7 @@
 
     iget v3, v0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
 
-    if-nez v3, :cond_5
+    if-nez v3, :cond_4
 
     iget-object v1, v0, Landroidx/customview/widget/ViewDragHelper;->mInitialEdgesTouched:[I
 
@@ -3059,7 +3062,7 @@
 
     and-int v4, v1, v3
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_11
 
     iget-object v4, v0, Landroidx/customview/widget/ViewDragHelper;->mCallback:Landroidx/customview/widget/ViewDragHelper$Callback;
 
@@ -3067,10 +3070,10 @@
 
     invoke-virtual {v4, v1, v2}, Landroidx/customview/widget/ViewDragHelper$Callback;->onEdgeTouched(II)V
 
-    goto :goto_0
+    goto/16 :goto_4
 
-    :cond_5
-    if-ne v3, v4, :cond_2
+    :cond_4
+    if-ne v3, v4, :cond_11
 
     float-to-int v3, v7
 
@@ -3082,32 +3085,32 @@
 
     iget-object v3, v0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
 
-    if-ne v1, v3, :cond_2
+    if-ne v1, v3, :cond_11
 
     invoke-virtual {v0, v1, v2}, Landroidx/customview/widget/ViewDragHelper;->tryCaptureViewForDrag(Landroid/view/View;I)Z
 
-    goto :goto_0
+    goto/16 :goto_4
 
-    :cond_6
+    :cond_5
     iget-object v2, v0, Landroidx/customview/widget/ViewDragHelper;->mInitialMotionX:[F
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_11
 
     iget-object v2, v0, Landroidx/customview/widget/ViewDragHelper;->mInitialMotionY:[F
 
-    if-nez v2, :cond_7
+    if-nez v2, :cond_6
 
-    goto :goto_0
+    goto/16 :goto_4
 
-    :cond_7
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getPointerCount()I
+    :cond_6
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getPointerCount()I
 
     move-result v2
 
     const/4 v3, 0x0
 
-    :goto_1
-    if-ge v3, v2, :cond_e
+    :goto_0
+    if-ge v3, v2, :cond_d
 
     invoke-virtual {v1, v3}, Landroid/view/MotionEvent;->getPointerId(I)I
 
@@ -3117,11 +3120,11 @@
 
     move-result v7
 
-    if-nez v7, :cond_8
+    if-nez v7, :cond_7
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
-    :cond_8
+    :cond_7
     invoke-virtual {v1, v3}, Landroid/view/MotionEvent;->getX(I)F
 
     move-result v7
@@ -3150,23 +3153,23 @@
 
     move-result-object v7
 
-    if-eqz v7, :cond_9
+    if-eqz v7, :cond_8
 
     invoke-direct {v0, v7, v9, v10}, Landroidx/customview/widget/ViewDragHelper;->checkTouchSlop(Landroid/view/View;FF)Z
 
     move-result v8
 
-    if-eqz v8, :cond_9
+    if-eqz v8, :cond_8
 
     move v8, v6
 
-    goto :goto_2
+    goto :goto_1
 
-    :cond_9
+    :cond_8
     const/4 v8, 0x0
 
-    :goto_2
-    if-eqz v8, :cond_b
+    :goto_1
+    if-eqz v8, :cond_a
 
     invoke-virtual {v7}, Landroid/view/View;->getLeft()I
 
@@ -3208,64 +3211,64 @@
 
     move-result v15
 
-    if-eqz v14, :cond_a
+    if-eqz v14, :cond_9
 
-    if-lez v14, :cond_b
+    if-lez v14, :cond_a
 
-    if-ne v12, v11, :cond_b
+    if-ne v12, v11, :cond_a
+
+    :cond_9
+    if-eqz v15, :cond_d
+
+    if-lez v15, :cond_a
+
+    if-ne v5, v13, :cond_a
+
+    goto :goto_3
 
     :cond_a
-    if-eqz v15, :cond_e
-
-    if-lez v15, :cond_b
-
-    if-ne v5, v13, :cond_b
-
-    goto :goto_4
-
-    :cond_b
     invoke-direct {v0, v9, v10, v4}, Landroidx/customview/widget/ViewDragHelper;->reportNewEdgeDrags(FFI)V
 
     iget v5, v0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
 
-    if-ne v5, v6, :cond_c
+    if-ne v5, v6, :cond_b
 
-    goto :goto_4
+    goto :goto_3
 
-    :cond_c
-    if-eqz v8, :cond_d
+    :cond_b
+    if-eqz v8, :cond_c
 
     invoke-virtual {v0, v7, v4}, Landroidx/customview/widget/ViewDragHelper;->tryCaptureViewForDrag(Landroid/view/View;I)Z
 
     move-result v4
 
-    if-eqz v4, :cond_d
+    if-eqz v4, :cond_c
 
-    goto :goto_4
+    goto :goto_3
+
+    :cond_c
+    :goto_2
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
 
     :cond_d
     :goto_3
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_1
-
-    :cond_e
-    :goto_4
     invoke-direct/range {p0 .. p1}, Landroidx/customview/widget/ViewDragHelper;->saveLastMotion(Landroid/view/MotionEvent;)V
 
-    goto/16 :goto_0
+    goto :goto_4
+
+    :cond_e
+    invoke-virtual {v0}, Landroidx/customview/widget/ViewDragHelper;->cancel()V
+
+    goto :goto_4
 
     :cond_f
-    invoke-virtual/range {p0 .. p0}, Landroidx/customview/widget/ViewDragHelper;->cancel()V
-
-    goto/16 :goto_0
-
-    :cond_10
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
 
     move-result v2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getY()F
 
     move-result v3
 
@@ -3287,15 +3290,15 @@
 
     iget-object v3, v0, Landroidx/customview/widget/ViewDragHelper;->mCapturedView:Landroid/view/View;
 
-    if-ne v2, v3, :cond_11
+    if-ne v2, v3, :cond_10
 
     iget v3, v0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
 
-    if-ne v3, v4, :cond_11
+    if-ne v3, v4, :cond_10
 
     invoke-virtual {v0, v2, v1}, Landroidx/customview/widget/ViewDragHelper;->tryCaptureViewForDrag(Landroid/view/View;I)Z
 
-    :cond_11
+    :cond_10
     iget-object v2, v0, Landroidx/customview/widget/ViewDragHelper;->mInitialEdgesTouched:[I
 
     aget v2, v2, v1
@@ -3304,7 +3307,7 @@
 
     and-int v4, v2, v3
 
-    if-eqz v4, :cond_12
+    if-eqz v4, :cond_11
 
     iget-object v4, v0, Landroidx/customview/widget/ViewDragHelper;->mCallback:Landroidx/customview/widget/ViewDragHelper$Callback;
 
@@ -3312,16 +3315,18 @@
 
     invoke-virtual {v4, v2, v1}, Landroidx/customview/widget/ViewDragHelper$Callback;->onEdgeTouched(II)V
 
-    :cond_12
-    :goto_5
+    :cond_11
+    :goto_4
     iget v0, v0, Landroidx/customview/widget/ViewDragHelper;->mDragState:I
 
-    if-ne v0, v6, :cond_13
+    if-ne v0, v6, :cond_12
 
-    move v5, v6
+    return v6
 
-    :cond_13
-    return v5
+    :cond_12
+    const/16 v16, 0x0
+
+    return v16
 .end method
 
 .method public smoothSlideViewTo(Landroid/view/View;II)Z

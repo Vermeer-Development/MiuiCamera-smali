@@ -161,8 +161,6 @@
 
 .method public bridge synthetic next(Ljava/lang/Comparable;)Ljava/lang/Comparable;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     check-cast p1, Ljava/lang/Integer;
@@ -176,8 +174,6 @@
 
 .method public next(Ljava/lang/Integer;)Ljava/lang/Integer;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 2
     invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
@@ -190,7 +186,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     add-int/lit8 p0, p0, 0x1
@@ -200,7 +196,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -245,8 +240,6 @@
 
 .method public bridge synthetic previous(Ljava/lang/Comparable;)Ljava/lang/Comparable;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     check-cast p1, Ljava/lang/Integer;
@@ -260,8 +253,6 @@
 
 .method public previous(Ljava/lang/Integer;)Ljava/lang/Integer;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 2
     invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
@@ -274,7 +265,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     add-int/lit8 p0, p0, -0x1
@@ -284,7 +275,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

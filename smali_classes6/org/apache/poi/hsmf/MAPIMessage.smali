@@ -726,7 +726,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "th recipient"
+    const-string v1, "th recipient"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -824,7 +824,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "th recipient"
+    const-string v1, "th recipient"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -997,11 +997,11 @@
 
     move-result-object v1
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     array-length v2, v1
 
-    if-lez v2, :cond_2
+    if-lez v2, :cond_1
 
     const-string v2, "Content-Type:.*?charset=[\"\']?([^;\'\"]+)[\"\']?"
 
@@ -1016,7 +1016,7 @@
     const/4 v4, 0x0
 
     :goto_0
-    if-ge v4, v3, :cond_2
+    if-ge v4, v3, :cond_1
 
     aget-object v5, v1, v4
 
@@ -1026,7 +1026,7 @@
 
     move-result v6
 
-    if-eqz v6, :cond_1
+    if-eqz v6, :cond_0
 
     invoke-virtual {v2, v5}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
@@ -1036,46 +1036,45 @@
 
     move-result v6
 
-    if-eqz v6, :cond_1
+    if-eqz v6, :cond_0
 
     invoke-virtual {v5, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string/jumbo v2, "utf-8"
+    const-string v2, "utf-8"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v2
 
-    if-nez v2, :cond_0
+    if-nez v2, :cond_2
 
     invoke-virtual {p0, v1}, Lorg/apache/poi/hsmf/MAPIMessage;->set7BitEncoding(Ljava/lang/String;)V
     :try_end_0
     .catch Lorg/apache/poi/hsmf/exceptions/ChunkNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     add-int/lit8 v4, v4, 0x1
 
     goto :goto_0
 
     :catch_0
-    :cond_2
+    :cond_1
     :try_start_1
     invoke-virtual {p0}, Lorg/apache/poi/hsmf/MAPIMessage;->getHmtlBody()Ljava/lang/String;
 
     move-result-object v1
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_2
 
     invoke-virtual {v1}, Ljava/lang/String;->length()I
 
     move-result v2
 
-    if-lez v2, :cond_3
+    if-lez v2, :cond_2
 
     const-string v2, "<META\\s+HTTP-EQUIV=\"Content-Type\"\\s+CONTENT=\"text/html;\\s+charset=(.*?)\""
 
@@ -1091,7 +1090,7 @@
 
     move-result v2
 
-    if-eqz v2, :cond_3
+    if-eqz v2, :cond_2
 
     invoke-virtual {v1, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
@@ -1102,7 +1101,7 @@
     .catch Lorg/apache/poi/hsmf/exceptions/ChunkNotFoundException; {:try_start_1 .. :try_end_1} :catch_1
 
     :catch_1
-    :cond_3
+    :cond_2
     return-void
 .end method
 

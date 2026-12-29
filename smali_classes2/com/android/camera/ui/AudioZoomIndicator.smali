@@ -85,13 +85,13 @@
 
     invoke-virtual {v0, p2}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    sget-boolean p2, LG7/b;->i:Z
+    sget-boolean p2, LI7/c;->i:Z
 
-    sget-object p2, LG7/b$b;->a:LG7/b;
+    sget-object p2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LD/a;->b()Z
+    invoke-static {}, LF/a;->b()Z
 
     move-result p2
 
@@ -195,13 +195,13 @@
 
     float-to-int p1, p1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LD/a;->b()Z
+    invoke-static {}, LF/a;->b()Z
 
     move-result v1
 
@@ -233,7 +233,7 @@
     :goto_0
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LD/a;->b()Z
+    invoke-static {}, LF/a;->b()Z
 
     move-result p1
 
@@ -266,41 +266,39 @@
 .end method
 
 .method public final draw(Landroid/graphics/Canvas;)V
-    .locals 20
+    .locals 16
 
     move-object/from16 v0, p0
 
-    move-object/from16 v9, p1
-
-    iget v10, v0, Lcom/android/camera/ui/AudioZoomIndicator;->f:F
+    iget v9, v0, Lcom/android/camera/ui/AudioZoomIndicator;->f:F
 
     iget v1, v0, Lcom/android/camera/ui/AudioZoomIndicator;->e:F
 
     invoke-super/range {p0 .. p1}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LD/a;->b()Z
+    invoke-static {}, LF/a;->b()Z
 
     move-result v2
 
-    const/high16 v11, 0x437f0000    # 255.0f
+    const/high16 v10, 0x437f0000    # 255.0f
 
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
     const/16 v3, 0xff
 
     const/high16 v4, 0x40000000    # 2.0f
 
-    const/4 v13, 0x0
+    const/4 v12, 0x0
 
     if-eqz v2, :cond_2
 
-    new-array v2, v13, [Ljava/lang/Object;
+    new-array v2, v12, [Ljava/lang/Object;
 
     const-string v5, "AudioZoomIndicator"
 
@@ -308,203 +306,190 @@
 
     invoke-static {v5, v6, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    mul-float v14, v1, v4
+    mul-float v13, v1, v4
 
     iget-object v1, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
 
     invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    move v15, v12
+    move v1, v11
 
-    move v8, v13
+    move v14, v12
 
     :goto_0
-    iget v1, v0, Lcom/android/camera/ui/AudioZoomIndicator;->h:I
+    iget v2, v0, Lcom/android/camera/ui/AudioZoomIndicator;->h:I
 
-    const/16 v16, 0x0
+    const/4 v3, 0x0
 
-    if-ge v8, v1, :cond_0
+    if-ge v14, v2, :cond_0
 
-    add-float v4, v15, v14
+    add-float v4, v1, v13
 
-    add-float v5, v16, v14
+    add-float v5, v3, v13
 
-    iget v7, v0, Lcom/android/camera/ui/AudioZoomIndicator;->g:F
+    iget v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->g:F
 
-    iget-object v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
+    iget-object v8, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
+
+    move v7, v6
+
+    move v2, v1
 
     move-object/from16 v1, p1
 
-    move v2, v15
-
-    move/from16 v3, v16
-
-    move-object/from16 v16, v6
-
-    move v6, v7
-
-    move/from16 v17, v8
-
-    move-object/from16 v8, v16
-
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
-    add-float v1, v14, v10
+    move v15, v2
 
-    add-float/2addr v15, v1
+    add-float v1, v13, v9
 
-    add-int/lit8 v8, v17, 0x1
+    add-float/2addr v1, v15
+
+    add-int/lit8 v14, v14, 0x1
 
     goto :goto_0
 
     :cond_0
-    rsub-int/lit8 v8, v1, 0xa
+    move v15, v1
 
-    move/from16 v17, v15
+    rsub-int/lit8 v14, v2, 0xa
+
+    move v2, v15
 
     :goto_1
-    if-ge v13, v8, :cond_1
+    if-ge v12, v14, :cond_1
 
-    add-float v4, v17, v14
+    add-float v4, v2, v13
 
-    add-float v5, v16, v14
+    add-float v5, v3, v13
 
-    iget v7, v0, Lcom/android/camera/ui/AudioZoomIndicator;->g:F
+    iget v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->g:F
 
-    iget-object v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->b:Landroid/graphics/Paint;
+    iget-object v8, v0, Lcom/android/camera/ui/AudioZoomIndicator;->b:Landroid/graphics/Paint;
+
+    move v7, v6
 
     move-object/from16 v1, p1
 
-    move/from16 v2, v17
-
-    move/from16 v3, v16
-
-    move-object/from16 v18, v6
-
-    move v6, v7
-
-    move/from16 v19, v8
-
-    move-object/from16 v8, v18
-
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
-    add-float v1, v14, v10
+    add-float v1, v13, v9
 
-    add-float v17, v1, v17
+    add-float/2addr v2, v1
 
-    add-int/lit8 v13, v13, 0x1
-
-    move/from16 v8, v19
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_1
 
     :cond_1
     iget v1, v0, Lcom/android/camera/ui/AudioZoomIndicator;->i:F
 
-    cmpl-float v2, v1, v12
+    cmpl-float v2, v1, v11
 
     if-lez v2, :cond_5
 
     iget-object v2, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
 
-    mul-float/2addr v1, v11
+    mul-float/2addr v1, v10
 
     float-to-int v1, v1
 
     invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    add-float v3, v15, v14
+    add-float v1, v15, v13
 
-    add-float v4, v14, v16
+    add-float v4, v13, v3
 
-    iget v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->g:F
+    iget v5, v0, Lcom/android/camera/ui/AudioZoomIndicator;->g:F
 
     iget-object v7, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
 
+    move v6, v5
+
     move-object/from16 v0, p1
 
-    move v1, v15
-
-    move/from16 v2, v16
-
-    move v5, v6
-
-    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
-
-    goto :goto_4
-
-    :cond_2
-    iget-object v2, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
-
-    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setAlpha(I)V
+    move v2, v3
 
     move v3, v1
 
-    move v2, v13
+    move v1, v15
 
-    :goto_2
-    iget v5, v0, Lcom/android/camera/ui/AudioZoomIndicator;->h:I
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
-    if-ge v2, v5, :cond_3
+    return-void
+
+    :cond_2
+    move-object/from16 v2, p1
 
     iget-object v5, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {v9, v3, v1, v1, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v5, v3}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    mul-float v5, v1, v4
+    move v5, v1
 
-    add-float/2addr v5, v10
+    move v3, v12
 
-    add-float/2addr v3, v5
+    :goto_2
+    iget v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->h:I
 
-    add-int/lit8 v2, v2, 0x1
+    if-ge v3, v6, :cond_3
+
+    iget-object v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {v2, v5, v1, v1, v6}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    mul-float v6, v1, v4
+
+    add-float/2addr v6, v9
+
+    add-float/2addr v5, v6
+
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_2
 
     :cond_3
-    rsub-int/lit8 v2, v5, 0xa
+    rsub-int/lit8 v3, v6, 0xa
 
-    move v5, v3
+    move v6, v5
 
     :goto_3
-    if-ge v13, v2, :cond_4
+    if-ge v12, v3, :cond_4
 
-    iget-object v6, v0, Lcom/android/camera/ui/AudioZoomIndicator;->b:Landroid/graphics/Paint;
+    iget-object v7, v0, Lcom/android/camera/ui/AudioZoomIndicator;->b:Landroid/graphics/Paint;
 
-    invoke-virtual {v9, v5, v1, v1, v6}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v2, v6, v1, v1, v7}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    mul-float v6, v1, v4
+    mul-float v7, v1, v4
 
-    add-float/2addr v6, v10
+    add-float/2addr v7, v9
 
-    add-float/2addr v5, v6
+    add-float/2addr v6, v7
 
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_3
 
     :cond_4
-    iget v2, v0, Lcom/android/camera/ui/AudioZoomIndicator;->i:F
+    iget v3, v0, Lcom/android/camera/ui/AudioZoomIndicator;->i:F
 
-    cmpl-float v4, v2, v12
+    cmpl-float v4, v3, v11
 
     if-lez v4, :cond_5
 
     iget-object v4, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
 
-    mul-float/2addr v2, v11
+    mul-float/2addr v3, v10
 
-    float-to-int v2, v2
+    float-to-int v3, v3
 
-    invoke-virtual {v4, v2}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {v4, v3}, Landroid/graphics/Paint;->setAlpha(I)V
 
     iget-object v0, v0, Lcom/android/camera/ui/AudioZoomIndicator;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {v9, v3, v1, v1, v0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v2, v5, v1, v1, v0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :cond_5
-    :goto_4
     return-void
 .end method
 

@@ -59,12 +59,11 @@
 
     invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->removeAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

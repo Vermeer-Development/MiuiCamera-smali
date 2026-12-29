@@ -24,9 +24,9 @@
         "()Ljava/lang/Integer;",
         "Lcom/google/firebase/sessions/settings/SessionConfigs;",
         "sessionConfigs",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateConfigs",
-        "(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;",
+        "(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;",
         "com.google.firebase-firebase-sessions"
     }
     k = 0x1
@@ -52,14 +52,14 @@
 .method public abstract sessionsEnabled()Ljava/lang/Boolean;
 .end method
 
-.method public abstract updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+.method public abstract updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }

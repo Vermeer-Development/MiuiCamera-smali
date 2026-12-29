@@ -24,7 +24,7 @@
         "endsWith",
         "(Lokio/Buffer;Lokio/ByteString;)Z",
         "buffer",
-        "Lkf/A;",
+        "Lnf/x;",
         "deflate",
         "(Lokio/Buffer;)V",
         "close",
@@ -203,11 +203,11 @@
 
     iget-object v2, p0, Lokhttp3/internal/ws/MessageDeflater;->deflatedBytes:Lokio/Buffer;
 
-    const/4 v3, 0x0
+    const/4 v3, 0x1
 
-    const/4 v4, 0x1
+    const/4 v4, 0x0
 
-    invoke-static {v2, v3, v4, v3}, Lokio/Buffer;->readAndWriteUnsafe$default(Lokio/Buffer;Lokio/Buffer$UnsafeCursor;ILjava/lang/Object;)Lokio/Buffer$UnsafeCursor;
+    invoke-static {v2, v4, v3, v4}, Lokio/Buffer;->readAndWriteUnsafe$default(Lokio/Buffer;Lokio/Buffer$UnsafeCursor;ILjava/lang/Object;)Lokio/Buffer$UnsafeCursor;
 
     move-result-object v2
 
@@ -216,7 +216,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-static {v2, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {v2}, Ljava/io/Closeable;->close()V
 
     goto :goto_0
 
@@ -231,7 +231,7 @@
     :catchall_1
     move-exception p1
 
-    invoke-static {v2, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw p1
 

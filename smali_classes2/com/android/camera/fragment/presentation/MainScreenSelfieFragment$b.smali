@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/presentation/MainScreenSelfieFragment;->Mf(LA/a4;Z)V
+    value = Lcom/android/camera/fragment/presentation/MainScreenSelfieFragment;->e5(LC/A3;Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

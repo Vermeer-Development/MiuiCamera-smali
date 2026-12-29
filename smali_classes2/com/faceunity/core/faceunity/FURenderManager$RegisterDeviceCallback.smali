@@ -32,7 +32,7 @@
         "msg",
         "",
         "keyBundle",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRegister",
         "(ILjava/lang/String;[B)V",
         "Companion",

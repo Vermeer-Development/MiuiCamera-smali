@@ -39,7 +39,7 @@
         "",
         "keysToMigrate",
         "Lkotlin/Function2;",
-        "Lof/e;",
+        "Lrf/e;",
         "",
         "",
         "shouldRunMigration",
@@ -50,11 +50,11 @@
         "context",
         "name",
         "<init>",
-        "(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;Landroid/content/Context;Ljava/lang/String;)V",
-        "(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;)V",
+        "(LCf/a;Ljava/util/Set;LCf/p;LCf/q;Landroid/content/Context;Ljava/lang/String;)V",
+        "(LCf/a;Ljava/util/Set;LCf/p;LCf/q;)V",
         "sharedPreferencesName",
-        "(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lzf/p;Lzf/q;)V",
-        "Lkf/A;",
+        "(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;LCf/p;LCf/q;)V",
+        "Lnf/x;",
         "deleteSharedPreferences",
         "(Landroid/content/Context;Ljava/lang/String;)V",
         "Ljava/io/File;",
@@ -65,15 +65,15 @@
         "(Ljava/io/File;)Ljava/io/File;",
         "currentData",
         "shouldMigrate",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "cleanUp",
-        "(Lof/e;)Ljava/lang/Object;",
-        "Lzf/p;",
-        "Lzf/q;",
+        "(Lrf/e;)Ljava/lang/Object;",
+        "LCf/p;",
+        "LCf/q;",
         "Landroid/content/Context;",
         "Ljava/lang/String;",
         "sharedPrefs$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getSharedPrefs",
         "()Landroid/content/SharedPreferences;",
         "sharedPrefs",
@@ -106,13 +106,13 @@
     .end annotation
 .end field
 
-.field private final migrate:Lzf/q;
+.field private final migrate:LCf/q;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/q<",
+            "LCf/q<",
             "Landroidx/datastore/migrations/SharedPreferencesView;",
             "TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;",
             "Ljava/lang/Object;",
             ">;"
@@ -122,14 +122,14 @@
 
 .field private final name:Ljava/lang/String;
 
-.field private final sharedPrefs$delegate:Lkf/f;
+.field private final sharedPrefs$delegate:Lnf/e;
 
-.field private final shouldRunMigration:Lzf/p;
+.field private final shouldRunMigration:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
+            "LCf/p<",
             "TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Boolean;",
             ">;",
@@ -141,136 +141,20 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lzf/p;Lzf/q;)V
+.method public constructor <init>(LCf/a;LCf/q;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Landroid/content/Context;",
-            "Ljava/lang/String;",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
+            "LCf/a<",
+            "+",
+            "Landroid/content/SharedPreferences;",
             ">;",
-            "Lzf/p<",
-            "-TT;-",
-            "Lof/e<",
-            "-",
-            "Ljava/lang/Boolean;",
-            ">;+",
-            "Ljava/lang/Object;",
-            ">;",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroidx/datastore/migrations/SharedPreferencesView;",
             "-TT;-",
-            "Lof/e<",
-            "-TT;>;+",
-            "Ljava/lang/Object;",
-            ">;)V"
-        }
-    .end annotation
-
-    const-string v0, "context"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v0, "sharedPreferencesName"
-
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "keysToMigrate"
-
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v0, "shouldRunMigration"
-
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "migrate"
-
-    invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 23
-    new-instance v2, Landroidx/datastore/migrations/SharedPreferencesMigration$4;
-
-    invoke-direct {v2, p1, p2}, Landroidx/datastore/migrations/SharedPreferencesMigration$4;-><init>(Landroid/content/Context;Ljava/lang/String;)V
-
-    move-object v1, p0
-
-    move-object v3, p3
-
-    move-object v4, p4
-
-    move-object v5, p5
-
-    move-object v6, p1
-
-    move-object v7, p2
-
-    .line 24
-    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;Landroid/content/Context;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lzf/p;Lzf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 6
-
-    and-int/lit8 p7, p6, 0x4
-
-    if-eqz p7, :cond_0
-
-    .line 20
-    invoke-static {}, Landroidx/datastore/migrations/SharedPreferencesMigration_androidKt;->getMIGRATE_ALL_KEYS()Ljava/util/Set;
-
-    move-result-object p3
-
-    :cond_0
-    move-object v3, p3
-
-    and-int/lit8 p3, p6, 0x8
-
-    if-eqz p3, :cond_1
-
-    .line 21
-    new-instance p4, Landroidx/datastore/migrations/SharedPreferencesMigration$3;
-
-    const/4 p3, 0x0
-
-    invoke-direct {p4, p3}, Landroidx/datastore/migrations/SharedPreferencesMigration$3;-><init>(Lof/e;)V
-
-    :cond_1
-    move-object v4, p4
-
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move-object v5, p5
-
-    .line 22
-    invoke-direct/range {v0 .. v5}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lzf/p;Lzf/q;)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lzf/q;)V
-    .locals 9
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Ljava/lang/String;",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;",
-            "Lzf/q<",
-            "-",
-            "Landroidx/datastore/migrations/SharedPreferencesView;",
-            "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;)V"
@@ -278,120 +162,58 @@
     .end annotation
 
     .line 1
-    const-string v0, "context"
+    const-string/jumbo v0, "produceSharedPreferences"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sharedPreferencesName"
+    const-string v0, "migrate"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "keysToMigrate"
+    const/4 v6, 0x6
 
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v7, 0x0
 
-    const-string v0, "migrate"
-
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v7, 0x8
-
-    const/4 v8, 0x0
-
-    const/4 v5, 0x0
-
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move-object v3, p2
-
-    move-object v4, p3
-
-    move-object v6, p4
-
-    invoke-direct/range {v1 .. v8}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lzf/p;Lzf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lzf/q;)V
-    .locals 9
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Ljava/lang/String;",
-            "Lzf/q<",
-            "-",
-            "Landroidx/datastore/migrations/SharedPreferencesView;",
-            "-TT;-",
-            "Lof/e<",
-            "-TT;>;+",
-            "Ljava/lang/Object;",
-            ">;)V"
-        }
-    .end annotation
-
-    .line 2
-    const-string v0, "context"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v0, "sharedPreferencesName"
-
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "migrate"
-
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/16 v7, 0xc
-
-    const/4 v8, 0x0
+    const/4 v3, 0x0
 
     const/4 v4, 0x0
 
-    const/4 v5, 0x0
-
     move-object v1, p0
 
     move-object v2, p1
 
-    move-object v3, p2
+    move-object v5, p2
 
-    move-object v6, p3
-
-    invoke-direct/range {v1 .. v8}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;Lzf/p;Lzf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;)V
+.method public constructor <init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroid/content/SharedPreferences;",
             ">;",
             "Ljava/util/Set<",
             "Ljava/lang/String;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Boolean;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroidx/datastore/migrations/SharedPreferencesView;",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;)V"
@@ -429,12 +251,12 @@
     move-object v5, p4
 
     .line 19
-    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;Landroid/content/Context;Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
     and-int/lit8 p6, p5, 0x2
@@ -456,40 +278,40 @@
 
     const/4 p5, 0x0
 
-    invoke-direct {p3, p5}, Landroidx/datastore/migrations/SharedPreferencesMigration$2;-><init>(Lof/e;)V
+    invoke-direct {p3, p5}, Landroidx/datastore/migrations/SharedPreferencesMigration$2;-><init>(Lrf/e;)V
 
     .line 18
     :cond_1
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;)V
 
     return-void
 .end method
 
-.method private constructor <init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;Landroid/content/Context;Ljava/lang/String;)V
+.method private constructor <init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;Landroid/content/Context;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroid/content/SharedPreferences;",
             ">;",
             "Ljava/util/Set<",
             "Ljava/lang/String;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Boolean;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroidx/datastore/migrations/SharedPreferencesView;",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
@@ -503,10 +325,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    iput-object p3, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->shouldRunMigration:Lzf/p;
+    iput-object p3, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->shouldRunMigration:LCf/p;
 
     .line 7
-    iput-object p4, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->migrate:Lzf/q;
+    iput-object p4, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->migrate:LCf/q;
 
     .line 8
     iput-object p5, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->context:Landroid/content/Context;
@@ -515,11 +337,11 @@
     iput-object p6, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->name:Ljava/lang/String;
 
     .line 10
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->sharedPrefs$delegate:Lkf/f;
+    iput-object p1, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->sharedPrefs$delegate:Lnf/e;
 
     .line 11
     invoke-static {}, Landroidx/datastore/migrations/SharedPreferencesMigration_androidKt;->getMIGRATE_ALL_KEYS()Ljava/util/Set;
@@ -534,7 +356,7 @@
 
     .line 12
     :cond_0
-    invoke-static {p2}, Llf/t;->q0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p2}, Lof/u;->s0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p1
 
@@ -545,7 +367,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;Landroid/content/Context;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;Landroid/content/Context;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 7
 
     and-int/lit8 p7, p7, 0x4
@@ -557,16 +379,16 @@
 
     const/4 p7, 0x0
 
-    invoke-direct {p3, p7}, Landroidx/datastore/migrations/SharedPreferencesMigration$1;-><init>(Lof/e;)V
+    invoke-direct {p3, p7}, Landroidx/datastore/migrations/SharedPreferencesMigration$1;-><init>(Lrf/e;)V
 
     :cond_0
-    move-object v3, p3
-
     move-object v0, p0
 
     move-object v1, p1
 
     move-object v2, p2
+
+    move-object v3, p3
 
     move-object v4, p4
 
@@ -575,35 +397,35 @@
     move-object v6, p6
 
     .line 15
-    invoke-direct/range {v0 .. v6}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct/range {v0 .. v6}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;Landroid/content/Context;Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lzf/a;Ljava/util/Set;Lzf/q;)V
+.method public constructor <init>(LCf/a;Ljava/util/Set;LCf/q;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroid/content/SharedPreferences;",
             ">;",
             "Ljava/util/Set<",
             "Ljava/lang/String;",
             ">;",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroidx/datastore/migrations/SharedPreferencesView;",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;)V"
         }
     .end annotation
 
-    .line 3
+    .line 2
     const-string/jumbo v0, "produceSharedPreferences"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
@@ -630,25 +452,193 @@
 
     move-object v5, p3
 
-    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lzf/a;Lzf/q;)V
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;LCf/q;)V
+    .locals 9
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "Ljava/lang/String;",
+            "LCf/q<",
+            "-",
+            "Landroidx/datastore/migrations/SharedPreferencesView;",
+            "-TT;-",
+            "Lrf/e<",
+            "-TT;>;+",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 3
+    const-string v0, "context"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo v0, "sharedPreferencesName"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "migrate"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/16 v7, 0xc
+
+    const/4 v8, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move-object v6, p3
+
+    invoke-direct/range {v1 .. v8}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;LCf/p;LCf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;LCf/p;LCf/q;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "+",
-            "Landroid/content/SharedPreferences;",
+            "Landroid/content/Context;",
+            "Ljava/lang/String;",
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
             ">;",
-            "Lzf/q<",
+            "LCf/p<",
+            "-TT;-",
+            "Lrf/e<",
+            "-",
+            "Ljava/lang/Boolean;",
+            ">;+",
+            "Ljava/lang/Object;",
+            ">;",
+            "LCf/q<",
             "-",
             "Landroidx/datastore/migrations/SharedPreferencesView;",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
+            "-TT;>;+",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "context"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo v0, "sharedPreferencesName"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "keysToMigrate"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo v0, "shouldRunMigration"
+
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "migrate"
+
+    invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 23
+    new-instance v2, Landroidx/datastore/migrations/SharedPreferencesMigration$4;
+
+    invoke-direct {v2, p1, p2}, Landroidx/datastore/migrations/SharedPreferencesMigration$4;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    move-object v1, p0
+
+    move-object v6, p1
+
+    move-object v7, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    .line 24
+    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(LCf/a;Ljava/util/Set;LCf/p;LCf/q;Landroid/content/Context;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;LCf/p;LCf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 6
+
+    and-int/lit8 p7, p6, 0x4
+
+    if-eqz p7, :cond_0
+
+    .line 20
+    invoke-static {}, Landroidx/datastore/migrations/SharedPreferencesMigration_androidKt;->getMIGRATE_ALL_KEYS()Ljava/util/Set;
+
+    move-result-object p3
+
+    :cond_0
+    move-object v3, p3
+
+    and-int/lit8 p3, p6, 0x8
+
+    if-eqz p3, :cond_1
+
+    .line 21
+    new-instance p4, Landroidx/datastore/migrations/SharedPreferencesMigration$3;
+
+    const/4 p3, 0x0
+
+    invoke-direct {p4, p3}, Landroidx/datastore/migrations/SharedPreferencesMigration$3;-><init>(Lrf/e;)V
+
+    :cond_1
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    .line 22
+    invoke-direct/range {v0 .. v5}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;LCf/p;LCf/q;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;LCf/q;)V
+    .locals 9
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "Ljava/lang/String;",
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;",
+            "LCf/q<",
+            "-",
+            "Landroidx/datastore/migrations/SharedPreferencesView;",
+            "-TT;-",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;)V"
@@ -656,29 +646,39 @@
     .end annotation
 
     .line 4
-    const-string/jumbo v0, "produceSharedPreferences"
+    const-string v0, "context"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "migrate"
+    const-string/jumbo v0, "sharedPreferencesName"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const/4 v6, 0x6
+    const-string v0, "keysToMigrate"
 
-    const/4 v7, 0x0
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const/4 v3, 0x0
+    const-string v0, "migrate"
 
-    const/4 v4, 0x0
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/16 v7, 0x8
+
+    const/4 v8, 0x0
+
+    const/4 v5, 0x0
 
     move-object v1, p0
 
     move-object v2, p1
 
-    move-object v5, p2
+    move-object v3, p2
 
-    invoke-direct/range {v1 .. v7}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Lzf/a;Ljava/util/Set;Lzf/p;Lzf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    move-object v4, p3
+
+    move-object v6, p4
+
+    invoke-direct/range {v1 .. v8}, Landroidx/datastore/migrations/SharedPreferencesMigration;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/Set;LCf/p;LCf/q;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
@@ -694,9 +694,9 @@
 .method private final getSharedPrefs()Landroid/content/SharedPreferences;
     .locals 0
 
-    iget-object p0, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->sharedPrefs$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->sharedPrefs$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -752,7 +752,7 @@
 
     const-string v0, ".xml"
 
-    invoke-static {p2, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -763,14 +763,14 @@
 
 
 # virtual methods
-.method public cleanUp(Lof/e;)Ljava/lang/Object;
+.method public cleanUp(Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -860,7 +860,7 @@
     invoke-interface {p0}, Ljava/util/Set;->clear()V
 
     :cond_3
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
@@ -874,18 +874,18 @@
     throw p0
 .end method
 
-.method public migrate(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public migrate(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    iget-object v0, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->migrate:Lzf/q;
+    iget-object v0, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->migrate:LCf/q;
 
     new-instance v1, Landroidx/datastore/migrations/SharedPreferencesView;
 
@@ -897,19 +897,19 @@
 
     invoke-direct {v1, v2, p0}, Landroidx/datastore/migrations/SharedPreferencesView;-><init>(Landroid/content/SharedPreferences;Ljava/util/Set;)V
 
-    invoke-interface {v0, v1, p1, p2}, Lzf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, p1, p2}, LCf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public shouldMigrate(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public shouldMigrate(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Boolean;",
             ">;)",
@@ -942,12 +942,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/migrations/SharedPreferencesMigration$shouldMigrate$1;
 
-    invoke-direct {v0, p0, p2}, Landroidx/datastore/migrations/SharedPreferencesMigration$shouldMigrate$1;-><init>(Landroidx/datastore/migrations/SharedPreferencesMigration;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/datastore/migrations/SharedPreferencesMigration$shouldMigrate$1;-><init>(Landroidx/datastore/migrations/SharedPreferencesMigration;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Landroidx/datastore/migrations/SharedPreferencesMigration$shouldMigrate$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/migrations/SharedPreferencesMigration$shouldMigrate$1;->label:I
 
@@ -961,7 +961,7 @@
 
     check-cast p0, Landroidx/datastore/migrations/SharedPreferencesMigration;
 
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
@@ -975,15 +975,15 @@
     throw p0
 
     :cond_2
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    iget-object p2, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->shouldRunMigration:Lzf/p;
+    iget-object p2, p0, Landroidx/datastore/migrations/SharedPreferencesMigration;->shouldRunMigration:LCf/p;
 
     iput-object p0, v0, Landroidx/datastore/migrations/SharedPreferencesMigration$shouldMigrate$1;->L$0:Ljava/lang/Object;
 
     iput v3, v0, Landroidx/datastore/migrations/SharedPreferencesMigration$shouldMigrate$1;->label:I
 
-    invoke-interface {p2, p1, v0}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p1, v0}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
 

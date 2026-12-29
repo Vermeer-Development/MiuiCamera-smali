@@ -25,104 +25,94 @@
 
 # direct methods
 .method public constructor <init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJJZZZZ)V
-    .locals 8
+    .locals 7
 
-    move-object v0, p0
+    move/from16 v0, p10
 
-    move/from16 v1, p10
+    move/from16 v1, p11
 
-    move/from16 v2, p11
+    move/from16 v2, p12
 
-    move/from16 v3, p12
-
-    move/from16 v4, p13
+    move/from16 v3, p13
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v5, 0x1
+    const/4 v4, 0x1
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
-    if-eqz v4, :cond_1
+    if-eqz v3, :cond_1
 
-    if-eqz v2, :cond_0
+    if-eqz v1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    move v7, v6
+    move v6, v5
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    move v7, v5
+    move v6, v4
 
     :goto_1
-    invoke-static {v7}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {v6}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
-    if-eqz v3, :cond_3
+    if-eqz v2, :cond_3
 
-    if-eqz v2, :cond_2
+    if-eqz v1, :cond_2
 
     goto :goto_2
 
     :cond_2
-    move v7, v6
+    move v6, v5
 
     goto :goto_3
 
     :cond_3
     :goto_2
-    move v7, v5
+    move v6, v4
 
     :goto_3
-    invoke-static {v7}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {v6}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
-    if-eqz v1, :cond_5
+    if-eqz v0, :cond_5
+
+    if-nez v1, :cond_4
 
     if-nez v2, :cond_4
 
     if-nez v3, :cond_4
 
-    if-nez v4, :cond_4
-
     goto :goto_4
 
     :cond_4
-    move v5, v6
+    move v4, v5
 
     :cond_5
     :goto_4
-    invoke-static {v5}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {v4}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
-    move-object v5, p1
+    iput-object p1, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iput-object v5, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iput-wide p2, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
 
-    move-wide v5, p2
+    iput-wide p4, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->requestedContentPositionUs:J
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
+    iput-wide p6, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->endPositionUs:J
 
-    move-wide v5, p4
+    move-wide p1, p8
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->requestedContentPositionUs:J
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
 
-    move-wide v5, p6
+    iput-boolean v0, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFollowedByTransitionToSameStream:Z
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->endPositionUs:J
+    iput-boolean v1, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelinePeriod:Z
 
-    move-wide/from16 v5, p8
+    iput-boolean v2, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelineWindow:Z
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
-
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFollowedByTransitionToSameStream:Z
-
-    iput-boolean v2, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelinePeriod:Z
-
-    iput-boolean v3, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelineWindow:Z
-
-    iput-boolean v4, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
+    iput-boolean v3, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
 
     return-void
 .end method
@@ -130,7 +120,7 @@
 
 # virtual methods
 .method public copyWithRequestedContentPositionUs(J)Lcom/google/android/exoplayer2/MediaPeriodInfo;
-    .locals 17
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -140,43 +130,36 @@
 
     if-nez v1, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    new-instance v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    new-instance v2, Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
+    iget-wide v4, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
 
-    iget-wide v9, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->endPositionUs:J
+    iget-wide v8, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->endPositionUs:J
 
-    iget-wide v11, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
+    iget-wide v10, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
 
-    iget-boolean v13, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFollowedByTransitionToSameStream:Z
+    iget-boolean v12, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFollowedByTransitionToSameStream:Z
 
-    iget-boolean v14, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelinePeriod:Z
+    iget-boolean v13, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelinePeriod:Z
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelineWindow:Z
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelineWindow:Z
 
-    iget-boolean v0, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
+    iget-boolean v15, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
 
-    move-object v3, v1
+    move-wide/from16 v6, p1
 
-    move-wide/from16 v7, p1
+    invoke-direct/range {v2 .. v15}, Lcom/google/android/exoplayer2/MediaPeriodInfo;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJJZZZZ)V
 
-    move/from16 v16, v0
-
-    invoke-direct/range {v3 .. v16}, Lcom/google/android/exoplayer2/MediaPeriodInfo;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJJZZZZ)V
-
-    move-object v0, v1
-
-    :goto_0
-    return-object v0
+    return-object v2
 .end method
 
 .method public copyWithStartPositionUs(J)Lcom/google/android/exoplayer2/MediaPeriodInfo;
-    .locals 17
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -186,39 +169,32 @@
 
     if-nez v1, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    new-instance v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    new-instance v2, Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v7, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->requestedContentPositionUs:J
+    iget-wide v6, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->requestedContentPositionUs:J
 
-    iget-wide v9, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->endPositionUs:J
+    iget-wide v8, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->endPositionUs:J
 
-    iget-wide v11, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
+    iget-wide v10, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
 
-    iget-boolean v13, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFollowedByTransitionToSameStream:Z
+    iget-boolean v12, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFollowedByTransitionToSameStream:Z
 
-    iget-boolean v14, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelinePeriod:Z
+    iget-boolean v13, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelinePeriod:Z
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelineWindow:Z
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isLastInTimelineWindow:Z
 
-    iget-boolean v0, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
+    iget-boolean v15, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
 
-    move-object v3, v1
+    move-wide/from16 v4, p1
 
-    move-wide/from16 v5, p1
+    invoke-direct/range {v2 .. v15}, Lcom/google/android/exoplayer2/MediaPeriodInfo;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJJZZZZ)V
 
-    move/from16 v16, v0
-
-    invoke-direct/range {v3 .. v16}, Lcom/google/android/exoplayer2/MediaPeriodInfo;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJJZZZZ)V
-
-    move-object v0, v1
-
-    :goto_0
-    return-object v0
+    return-object v2
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -237,7 +213,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -247,7 +223,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/MediaPeriodInfo;
@@ -318,16 +294,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 

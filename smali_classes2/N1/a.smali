@@ -3,23 +3,18 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lp2/g$b;
-.implements Lio/reactivex/CompletableOnSubscribe;
+.implements Lt2/e$c;
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/Object;
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    iput-object p1, p0, LN1/a;->a:Ljava/lang/Object;
-
-    iput-object p2, p0, LN1/a;->b:Ljava/lang/Object;
+    iput p1, p0, LN1/a;->a:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -28,58 +23,102 @@
 
 
 # virtual methods
-.method public onUpdate()V
-    .locals 3
+.method public final updateResource(I)Lt2/f;
+    .locals 4
 
-    iget-object v0, p0, LN1/a;->a:Ljava/lang/Object;
+    iget p0, p0, LN1/a;->a:I
 
-    check-cast v0, LN1/c;
+    packed-switch p0, :pswitch_data_0
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->Z7(I)Lt2/f;
 
-    iget-object p0, p0, LN1/a;->b:Ljava/lang/Object;
+    move-result-object p0
 
-    check-cast p0, Lb0/f;
+    return-object p0
 
-    if-nez p0, :cond_0
+    :pswitch_0
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->C5(I)Lt2/f;
 
-    goto :goto_0
+    move-result-object p0
 
-    :cond_0
-    const/16 v0, 0xbf
+    return-object p0
 
-    invoke-virtual {p0, v0}, Lb0/f;->j(I)I
+    :pswitch_1
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->t(I)Lt2/f;
 
-    move-result p0
+    move-result-object p0
 
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
+    return-object p0
 
-    move-result-object v0
+    :pswitch_2
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->J(I)Lt2/f;
 
-    new-instance v1, LA3/E0;
+    move-result-object p0
 
-    const/4 v2, 0x1
+    return-object p0
 
-    invoke-direct {v1, p0, v2}, LA3/E0;-><init>(II)V
+    :pswitch_3
+    const/4 p0, 0x2
 
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    new-array p1, p0, [I
 
-    :goto_0
-    return-void
-.end method
+    new-array p0, p0, [Ljava/lang/String;
 
-.method public subscribe(Lio/reactivex/CompletableEmitter;)V
-    .locals 1
+    const v0, 0x7f080451
 
-    iget-object v0, p0, LN1/a;->a:Ljava/lang/Object;
+    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->getBackgroundResourceId(I)I
 
-    check-cast v0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+    move-result v1
 
-    iget-object p0, p0, LN1/a;->b:Ljava/lang/Object;
+    new-instance v2, Lt2/f;
 
-    check-cast p0, Ljava/lang/String;
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {v0, p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Wi(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Ljava/lang/String;Lio/reactivex/CompletableEmitter;)V
+    iput v0, v2, Lt2/f;->a:I
 
-    return-void
+    iput v1, v2, Lt2/f;->d:I
+
+    const/4 v0, 0x0
+
+    iput v0, v2, Lt2/f;->e:I
+
+    const v1, 0x7f140975
+
+    iput v1, v2, Lt2/f;->f:I
+
+    const/4 v1, 0x0
+
+    iput-object v1, v2, Lt2/f;->g:Ljava/lang/String;
+
+    iput-boolean v0, v2, Lt2/f;->h:Z
+
+    const/4 v3, 0x1
+
+    iput-boolean v3, v2, Lt2/f;->i:Z
+
+    iput v0, v2, Lt2/f;->j:I
+
+    iput-object v1, v2, Lt2/f;->k:Ljava/lang/String;
+
+    iput-boolean v0, v2, Lt2/f;->l:Z
+
+    iput-boolean v3, v2, Lt2/f;->m:Z
+
+    iput-boolean v3, v2, Lt2/f;->n:Z
+
+    iput-object p1, v2, Lt2/f;->b:[I
+
+    iput-object p0, v2, Lt2/f;->c:[Ljava/lang/String;
+
+    return-object v2
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

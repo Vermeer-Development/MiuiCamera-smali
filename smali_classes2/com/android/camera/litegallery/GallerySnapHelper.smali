@@ -41,7 +41,7 @@
 
     const/16 p2, 0x9
 
-    invoke-static {p2}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p2
 

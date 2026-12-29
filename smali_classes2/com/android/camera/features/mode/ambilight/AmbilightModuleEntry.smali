@@ -28,53 +28,53 @@
     return-object p0
 .end method
 
-.method public getModeItem()Lo2/a;
+.method public getModeItem()Lq2/a;
     .locals 4
 
-    const v0, 0x7f080c7a
+    const v0, 0x7f080c7e
 
-    const v1, 0x7f080c79
+    const v1, 0x7f080c7d
 
-    const v2, 0x7f08054b
+    const v2, 0x7f08054c
 
-    const v3, 0x7f080c7b
+    const v3, 0x7f080c7f
 
     filled-new-array {v2, v3, v0, v1}, [I
 
     move-result-object v0
 
-    const v1, 0x7f140a91
+    const v1, 0x7f140b68
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/module/entry/BaseModuleEntry;->createComponentDataItem([II)Lcom/android/camera/data/data/d;
 
     move-result-object p0
 
-    new-instance v0, Lo2/a$a;
+    new-instance v0, Lq2/a$a;
 
-    invoke-direct {v0}, Lo2/a$a;-><init>()V
+    invoke-direct {v0}, Lq2/a$a;-><init>()V
 
-    iput-object p0, v0, Lo2/a$a;->a:Lcom/android/camera/data/data/d;
+    iput-object p0, v0, Lq2/a$a;->a:Lcom/android/camera/data/data/d;
 
-    invoke-virtual {v0}, Lo2/a$a;->a()Lo2/a;
+    invoke-virtual {v0}, Lq2/a$a;->a()Lq2/a;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public getModeUI()Lc1/n;
+.method public getModeUI()Le1/l;
     .locals 1
 
-    new-instance v0, Ld1/b;
+    new-instance v0, Lf1/a;
 
     iget-object p0, p0, Lcom/android/camera/module/entry/BaseModuleEntry;->mContext:Landroid/content/Context;
 
-    invoke-direct {v0, p0}, Lc1/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Le1/c;-><init>(Landroid/content/Context;)V
 
     return-object v0
 .end method
 
-.method public getModule()Lcom/android/camera/module/M;
+.method public getModule()Lcom/android/camera/module/H;
     .locals 0
 
     new-instance p0, Lcom/android/camera/module/AmbilightModule;
@@ -84,14 +84,14 @@
     return-object p0
 .end method
 
-.method public getModuleDevice()Lc1/o;
+.method public getModuleDevice()Le1/m;
     .locals 1
 
-    new-instance p0, Ld1/c;
+    new-instance p0, Lf1/b;
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, v0}, Lc1/a;-><init>(I)V
+    invoke-direct {p0, v0}, Le1/a;-><init>(I)V
 
     return-object p0
 .end method
@@ -107,15 +107,15 @@
 .method public support()Z
     .locals 1
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->K1()Z
+    invoke-virtual {p0}, LI7/c;->J1()Z
 
     move-result v0
 
-    invoke-virtual {p0}, LG7/b;->t1()Z
+    invoke-virtual {p0}, LI7/c;->t1()Z
 
     move-result p0
 
@@ -128,11 +128,10 @@
 
     if-ne v0, p0, :cond_1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

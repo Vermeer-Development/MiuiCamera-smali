@@ -1,110 +1,159 @@
-.class public final synthetic Lcom/android/camera/module/video/w;
+.class public final Lcom/android/camera/module/video/w;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lcom/android/camera/module/VideoBase$e;
-.implements Lcom/google/android/exoplayer2/util/ListenerSet$Event;
-.implements Lcom/xiaomi/continuity/netbus/d$d;
 
+# static fields
+.field public static final a:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Ljava/lang/Object;
+.field public static final b:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
-    iput p1, p0, Lcom/android/camera/module/video/w;->a:I
+    new-instance v0, Ljava/util/ArrayList;
 
-    iput-object p2, p0, Lcom/android/camera/module/video/w;->b:Ljava/lang/Object;
+    const/16 v1, 0x8
 
-    iput-object p3, p0, Lcom/android/camera/module/video/w;->c:Ljava/lang/Object;
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, Lcom/android/camera/module/video/w;->a:Ljava/util/ArrayList;
 
-    return-void
-.end method
+    new-instance v2, Ljava/util/ArrayList;
 
+    invoke-direct {v2, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-# virtual methods
-.method public a(Ljava/util/List;)V
-    .locals 1
+    sput-object v2, Lcom/android/camera/module/video/w;->b:Ljava/util/ArrayList;
 
-    iget v0, p0, Lcom/android/camera/module/video/w;->a:I
+    const-string v1, "slow_motion_480"
 
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, p0, Lcom/android/camera/module/video/w;->b:Ljava/lang/Object;
+    const-string v1, "slow_motion_960"
 
-    check-cast v0, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object p0, p0, Lcom/android/camera/module/video/w;->c:Ljava/lang/Object;
+    const-string v1, "slow_motion_1920"
 
-    check-cast p0, Lcom/android/camera/module/VideoBase$e;
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;->Xj(Lcom/android/camera/features/mode/cinemaster/CinemasterModule;Lcom/android/camera/module/VideoBase$e;Ljava/util/List;)V
+    const-string v1, "slow_motion_3840"
 
-    return-void
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :pswitch_0
-    iget-object v0, p0, Lcom/android/camera/module/video/w;->b:Ljava/lang/Object;
+    const-string v0, "slow_motion_120"
 
-    check-cast v0, Lcom/android/camera/module/video/SlowMotionModule;
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object p0, p0, Lcom/android/camera/module/video/w;->c:Ljava/lang/Object;
+    const-string v0, "slow_motion_240"
 
-    check-cast p0, Lcom/android/camera/module/VideoBase$e;
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera/module/video/SlowMotionModule;->ak(Lcom/android/camera/module/video/SlowMotionModule;Lcom/android/camera/module/VideoBase$e;Ljava/util/List;)V
+    const-string v0, "slow_motion_480_direct"
 
-    return-void
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    nop
+    const-string v0, "slow_motion_960_direct"
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public d(Ljava/lang/Exception;)V
-    .locals 1
-
-    iget-object v0, p0, Lcom/android/camera/module/video/w;->c:Ljava/lang/Object;
-
-    check-cast v0, Lyc/c;
-
-    iget-object p0, p0, Lcom/android/camera/module/video/w;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/continuity/netbus/NetBusManager;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {p1, v0}, Lcom/xiaomi/continuity/netbus/NetBusManager;->b(Ljava/lang/Exception;Lyc/c;)V
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method
 
-.method public invoke(Ljava/lang/Object;)V
+.method public static final a(Ljava/lang/String;)I
     .locals 1
 
-    check-cast p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
+    if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/video/w;->b:Ljava/lang/Object;
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
-    check-cast v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
+    move-result v0
 
-    iget-object p0, p0, Lcom/android/camera/module/video/w;->c:Ljava/lang/Object;
+    sparse-switch v0, :sswitch_data_0
 
-    check-cast p0, Ljava/lang/Exception;
+    goto :goto_0
 
-    invoke-static {v0, p0, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->f0(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;Lcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
+    :sswitch_0
+    const-string v0, "slow_motion_960"
 
-    return-void
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :sswitch_1
+    const-string v0, "slow_motion_480"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    const/16 p0, 0x78
+
+    return p0
+
+    :sswitch_2
+    const-string v0, "slow_motion_3840"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/16 p0, 0x3c0
+
+    return p0
+
+    :sswitch_3
+    const-string v0, "slow_motion_1920"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/16 p0, 0x1e0
+
+    return p0
+
+    :cond_2
+    :goto_0
+    const/16 p0, 0xf0
+
+    return p0
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x4d7933ef -> :sswitch_3
+        -0x4d784eb4 -> :sswitch_2
+        -0x449040df -> :sswitch_1
+        -0x44902e58 -> :sswitch_0
+    .end sparse-switch
 .end method

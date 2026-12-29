@@ -30,13 +30,13 @@
 .method public final test(Ljava/lang/Object;)Z
     .locals 1
 
+    iget-object v0, p0, Landroidx/window/embedding/c;->b:Ljava/util/Set;
+
     check-cast p1, Landroid/util/Pair;
 
-    iget-object v0, p0, Landroidx/window/embedding/c;->a:Landroidx/window/embedding/EmbeddingAdapter;
+    iget-object p0, p0, Landroidx/window/embedding/c;->a:Landroidx/window/embedding/EmbeddingAdapter;
 
-    iget-object p0, p0, Landroidx/window/embedding/c;->b:Ljava/util/Set;
-
-    invoke-static {v0, p0, p1}, Landroidx/window/embedding/EmbeddingAdapter;->a(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;Landroid/util/Pair;)Z
+    invoke-static {p0, v0, p1}, Landroidx/window/embedding/EmbeddingAdapter;->d(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;Landroid/util/Pair;)Z
 
     move-result p0
 

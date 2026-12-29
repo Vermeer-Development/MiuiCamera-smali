@@ -3,12 +3,4 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/a;
-
-
-# virtual methods
-.method public abstract F0()V
-.end method
-
-.method public abstract z5(B)Z
-.end method
+.implements LU3/a;

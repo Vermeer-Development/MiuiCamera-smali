@@ -102,49 +102,45 @@
 
     sput-object v5, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 
-    new-instance v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
+    move v8, v6
+
+    new-instance v6, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 
     const-string v11, "BITMAP"
 
     const/4 v12, 0x6
 
-    invoke-direct {v8, v11, v12, v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v11, v12, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
 
-    sput-object v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
+    sput-object v6, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 
-    new-instance v11, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
+    move v8, v7
 
-    const-string v6, "CM_SAMPLE_BUFFER_REF"
+    new-instance v7, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 
-    invoke-direct {v11, v6, v7, v9}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
+    const-string v11, "CM_SAMPLE_BUFFER_REF"
 
-    sput-object v11, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
+    invoke-direct {v7, v11, v8, v9}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
+
+    sput-object v7, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
+
+    new-instance v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
+
+    const-string v9, "UI_IMAGE"
+
+    invoke-direct {v8, v9, v10, v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
+
+    sput-object v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 
     new-instance v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 
-    const-string v6, "UI_IMAGE"
+    const-string v10, "CV_PIXEL_BUFFER_REF"
 
-    invoke-direct {v9, v6, v10, v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
+    const/16 v11, 0x9
 
-    sput-object v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
+    invoke-direct {v9, v10, v11, v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
 
-    new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
-
-    const-string v6, "CV_PIXEL_BUFFER_REF"
-
-    const/16 v7, 0x9
-
-    invoke-direct {v10, v6, v7, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;-><init>(Ljava/lang/String;II)V
-
-    sput-object v10, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
-
-    move-object v6, v8
-
-    move-object v7, v11
-
-    move-object v8, v9
-
-    move-object v9, v10
+    sput-object v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 
     filled-new-array/range {v0 .. v9}, [Lcom/google/android/gms/internal/mlkit_vision_barcode/zzqi;
 

@@ -38,15 +38,15 @@
 .method public final run()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/common/f;->a:Landroid/view/View;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/common/f;->c:Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/common/f;->b:Landroid/content/Context;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/common/f;->a:Landroid/view/View;
 
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/common/f;->c:Lcom/android/camera/ui/StrokeAdaptiveTextView;
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/common/f;->b:Landroid/content/Context;
 
     iget p0, p0, Lcom/android/camera2/compat/theme/common/f;->d:F
 
-    invoke-static {v0, v1, v2, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->g(Landroid/view/View;Landroid/content/Context;Lcom/android/camera/ui/StrokeAdaptiveTextView;F)V
+    invoke-static {v1, v2, v0, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenu;->g(Landroid/view/View;Landroid/content/Context;Lcom/android/camera/ui/StrokeAdaptiveTextView;F)V
 
     return-void
 .end method

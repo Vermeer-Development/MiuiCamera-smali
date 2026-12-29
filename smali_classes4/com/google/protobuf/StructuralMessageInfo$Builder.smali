@@ -100,7 +100,7 @@
 
     invoke-static {v0}, Ljava/util/Collections;->sort(Ljava/util/List;)V
 
-    new-instance v0, Lcom/google/protobuf/StructuralMessageInfo;
+    new-instance v1, Lcom/google/protobuf/StructuralMessageInfo;
 
     iget-object v2, p0, Lcom/google/protobuf/StructuralMessageInfo$Builder;->syntax:Lcom/google/protobuf/ProtoSyntax;
 
@@ -108,27 +108,25 @@
 
     iget-object v4, p0, Lcom/google/protobuf/StructuralMessageInfo$Builder;->checkInitialized:[I
 
-    iget-object v1, p0, Lcom/google/protobuf/StructuralMessageInfo$Builder;->fields:Ljava/util/List;
+    iget-object v0, p0, Lcom/google/protobuf/StructuralMessageInfo$Builder;->fields:Ljava/util/List;
 
     const/4 v5, 0x0
 
     new-array v5, v5, [Lcom/google/protobuf/FieldInfo;
 
-    invoke-interface {v1, v5}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-interface {v0, v5}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    move-object v5, v1
+    move-object v5, v0
 
     check-cast v5, [Lcom/google/protobuf/FieldInfo;
 
     iget-object v6, p0, Lcom/google/protobuf/StructuralMessageInfo$Builder;->defaultInstance:Ljava/lang/Object;
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Lcom/google/protobuf/StructuralMessageInfo;-><init>(Lcom/google/protobuf/ProtoSyntax;Z[I[Lcom/google/protobuf/FieldInfo;Ljava/lang/Object;)V
 
-    return-object v0
+    return-object v1
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;

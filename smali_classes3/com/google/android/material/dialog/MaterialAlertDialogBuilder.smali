@@ -280,7 +280,9 @@
 
     invoke-static {p0}, Lcom/google/android/material/dialog/MaterialAlertDialogBuilder;->getMaterialAlertDialogThemeOverlay(Landroid/content/Context;)I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_0
     return p1
@@ -473,14 +475,13 @@
 
     iput p1, v0, Landroid/graphics/Rect;->left:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/dialog/MaterialAlertDialogBuilder;->backgroundInsets:Landroid/graphics/Rect;
 
     iput p1, v0, Landroid/graphics/Rect;->right:I
 
-    :goto_0
     return-object p0
 .end method
 
@@ -520,14 +521,13 @@
 
     iput p1, v0, Landroid/graphics/Rect;->right:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/dialog/MaterialAlertDialogBuilder;->backgroundInsets:Landroid/graphics/Rect;
 
     iput p1, v0, Landroid/graphics/Rect;->left:I
 
-    :goto_0
     return-object p0
 .end method
 

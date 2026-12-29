@@ -8,6 +8,9 @@
     emulated = true
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/collect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -32,7 +35,7 @@
 
 
 # instance fields
-.field private transient keyType:Ljava/lang/Class;
+.field transient keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/Class<",
@@ -41,7 +44,7 @@
     .end annotation
 .end field
 
-.field private transient valueType:Ljava/lang/Class;
+.field transient valueTypeOrObjectUnderJ2cl:Ljava/lang/Class;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/Class<",
@@ -74,9 +77,9 @@
 
     invoke-direct {p0, v0, v1}, Lcom/google/common/collect/AbstractBiMap;-><init>(Ljava/util/Map;Ljava/util/Map;)V
 
-    iput-object p1, p0, Lcom/google/common/collect/EnumBiMap;->keyType:Ljava/lang/Class;
+    iput-object p1, p0, Lcom/google/common/collect/EnumBiMap;->keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
-    iput-object p2, p0, Lcom/google/common/collect/EnumBiMap;->valueType:Ljava/lang/Class;
+    iput-object p2, p0, Lcom/google/common/collect/EnumBiMap;->valueTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     return-void
 .end method
@@ -124,11 +127,11 @@
     .end annotation
 
     .line 2
-    invoke-static {p0}, Lcom/google/common/collect/EnumBiMap;->inferKeyType(Ljava/util/Map;)Ljava/lang/Class;
+    invoke-static {p0}, Lcom/google/common/collect/EnumBiMap;->inferKeyTypeOrObjectUnderJ2cl(Ljava/util/Map;)Ljava/lang/Class;
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/google/common/collect/EnumBiMap;->inferValueType(Ljava/util/Map;)Ljava/lang/Class;
+    invoke-static {p0}, Lcom/google/common/collect/EnumBiMap;->inferValueTypeOrObjectUnderJ2cl(Ljava/util/Map;)Ljava/lang/Class;
 
     move-result-object v1
 
@@ -142,7 +145,7 @@
     return-object v0
 .end method
 
-.method public static inferKeyType(Ljava/util/Map;)Ljava/lang/Class;
+.method public static inferKeyTypeOrObjectUnderJ2cl(Ljava/util/Map;)Ljava/lang/Class;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -162,9 +165,7 @@
 
     check-cast p0, Lcom/google/common/collect/EnumBiMap;
 
-    invoke-virtual {p0}, Lcom/google/common/collect/EnumBiMap;->keyType()Ljava/lang/Class;
-
-    move-result-object p0
+    iget-object p0, p0, Lcom/google/common/collect/EnumBiMap;->keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     return-object p0
 
@@ -175,9 +176,7 @@
 
     check-cast p0, Lcom/google/common/collect/EnumHashBiMap;
 
-    invoke-virtual {p0}, Lcom/google/common/collect/EnumHashBiMap;->keyType()Ljava/lang/Class;
-
-    move-result-object p0
+    iget-object p0, p0, Lcom/google/common/collect/EnumHashBiMap;->keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     return-object p0
 
@@ -204,14 +203,14 @@
 
     check-cast p0, Ljava/lang/Enum;
 
-    invoke-virtual {p0}, Ljava/lang/Enum;->getDeclaringClass()Ljava/lang/Class;
+    invoke-static {p0}, Lcom/google/common/collect/Platform;->getDeclaringClassOrObjectForJ2cl(Ljava/lang/Enum;)Ljava/lang/Class;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static inferValueType(Ljava/util/Map;)Ljava/lang/Class;
+.method private static inferValueTypeOrObjectUnderJ2cl(Ljava/util/Map;)Ljava/lang/Class;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -231,7 +230,7 @@
 
     check-cast p0, Lcom/google/common/collect/EnumBiMap;
 
-    iget-object p0, p0, Lcom/google/common/collect/EnumBiMap;->valueType:Ljava/lang/Class;
+    iget-object p0, p0, Lcom/google/common/collect/EnumBiMap;->valueTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     return-object p0
 
@@ -258,7 +257,7 @@
 
     check-cast p0, Ljava/lang/Enum;
 
-    invoke-virtual {p0}, Ljava/lang/Enum;->getDeclaringClass()Ljava/lang/Class;
+    invoke-static {p0}, Lcom/google/common/collect/Platform;->getDeclaringClassOrObjectForJ2cl(Ljava/lang/Enum;)Ljava/lang/Class;
 
     move-result-object p0
 
@@ -285,7 +284,7 @@
 
     check-cast v0, Ljava/lang/Class;
 
-    iput-object v0, p0, Lcom/google/common/collect/EnumBiMap;->keyType:Ljava/lang/Class;
+    iput-object v0, p0, Lcom/google/common/collect/EnumBiMap;->keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     invoke-virtual {p1}, Ljava/io/ObjectInputStream;->readObject()Ljava/lang/Object;
 
@@ -293,17 +292,17 @@
 
     check-cast v0, Ljava/lang/Class;
 
-    iput-object v0, p0, Lcom/google/common/collect/EnumBiMap;->valueType:Ljava/lang/Class;
+    iput-object v0, p0, Lcom/google/common/collect/EnumBiMap;->valueTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     new-instance v0, Ljava/util/EnumMap;
 
-    iget-object v1, p0, Lcom/google/common/collect/EnumBiMap;->keyType:Ljava/lang/Class;
+    iget-object v1, p0, Lcom/google/common/collect/EnumBiMap;->keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     invoke-direct {v0, v1}, Ljava/util/EnumMap;-><init>(Ljava/lang/Class;)V
 
     new-instance v1, Ljava/util/EnumMap;
 
-    iget-object v2, p0, Lcom/google/common/collect/EnumBiMap;->valueType:Ljava/lang/Class;
+    iget-object v2, p0, Lcom/google/common/collect/EnumBiMap;->valueTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     invoke-direct {v1, v2}, Ljava/util/EnumMap;-><init>(Ljava/lang/Class;)V
 
@@ -327,11 +326,11 @@
 
     invoke-virtual {p1}, Ljava/io/ObjectOutputStream;->defaultWriteObject()V
 
-    iget-object v0, p0, Lcom/google/common/collect/EnumBiMap;->keyType:Ljava/lang/Class;
+    iget-object v0, p0, Lcom/google/common/collect/EnumBiMap;->keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     invoke-virtual {p1, v0}, Ljava/io/ObjectOutputStream;->writeObject(Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/google/common/collect/EnumBiMap;->valueType:Ljava/lang/Class;
+    iget-object v0, p0, Lcom/google/common/collect/EnumBiMap;->valueTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     invoke-virtual {p1, v0}, Ljava/io/ObjectOutputStream;->writeObject(Ljava/lang/Object;)V
 
@@ -414,10 +413,6 @@
 
 .method public bridge synthetic containsValue(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-super {p0, p1}, Lcom/google/common/collect/AbstractBiMap;->containsValue(Ljava/lang/Object;)Z
 
@@ -449,9 +444,6 @@
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-super {p0, p1, p2}, Lcom/google/common/collect/AbstractBiMap;->forcePut(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
@@ -481,6 +473,9 @@
 
 .method public keyType()Ljava/lang/Class;
     .locals 0
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -489,7 +484,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/google/common/collect/EnumBiMap;->keyType:Ljava/lang/Class;
+    iget-object p0, p0, Lcom/google/common/collect/EnumBiMap;->keyTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     return-object p0
 .end method
@@ -505,9 +500,6 @@
         .end annotation
     .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-super {p0, p1, p2}, Lcom/google/common/collect/AbstractBiMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -527,14 +519,7 @@
 
 .method public bridge synthetic remove(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-super {p0, p1}, Lcom/google/common/collect/AbstractBiMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
@@ -546,6 +531,9 @@
 
 .method public valueType()Ljava/lang/Class;
     .locals 0
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -554,7 +542,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/google/common/collect/EnumBiMap;->valueType:Ljava/lang/Class;
+    iget-object p0, p0, Lcom/google/common/collect/EnumBiMap;->valueTypeOrObjectUnderJ2cl:Ljava/lang/Class;
 
     return-object p0
 .end method

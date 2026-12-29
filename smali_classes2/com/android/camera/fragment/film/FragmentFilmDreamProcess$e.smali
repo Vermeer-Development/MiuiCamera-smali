@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
-        "LV3/d0;",
+        "LX3/d0;",
         ">;"
     }
 .end annotation
@@ -30,7 +30,7 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 2
 
-    check-cast p1, LV3/d0;
+    check-cast p1, LX3/d0;
 
     const/4 p0, 0x6
 
@@ -38,11 +38,11 @@
 
     const/16 v1, 0x14
 
-    invoke-interface {p1, p0, v0, v1}, LV3/d0;->Na(III)V
+    invoke-interface {p1, p0, v0, v1}, LX3/d0;->La(III)V
 
     const/16 p0, 0xf2
 
-    invoke-interface {p1, v0, p0, v1}, LV3/d0;->Na(III)V
+    invoke-interface {p1, v0, p0, v1}, LX3/d0;->La(III)V
 
     return-void
 .end method

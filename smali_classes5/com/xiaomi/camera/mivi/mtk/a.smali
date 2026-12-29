@@ -13,11 +13,9 @@
 
 .field public final synthetic c:J
 
-.field public final synthetic d:Ljava/lang/String;
-
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;JLjava/lang/String;)V
+.method public synthetic constructor <init>(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;J)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -27,8 +25,6 @@
     iput-object p2, p0, Lcom/xiaomi/camera/mivi/mtk/a;->b:Ljava/lang/String;
 
     iput-wide p3, p0, Lcom/xiaomi/camera/mivi/mtk/a;->c:J
-
-    iput-object p5, p0, Lcom/xiaomi/camera/mivi/mtk/a;->d:Ljava/lang/String;
 
     return-void
 .end method
@@ -44,9 +40,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/camera/mivi/mtk/a;->c:J
 
-    iget-object p0, p0, Lcom/xiaomi/camera/mivi/mtk/a;->d:Ljava/lang/String;
-
-    invoke-static {v0, v1, v2, v3, p0}, Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;->d(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;JLjava/lang/String;)V
+    invoke-static {v0, v1, v2, v3}, Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;->c(Lcom/xiaomi/camera/mivi/mtk/MIVICaptureManagerMtkImpl;Ljava/lang/String;J)V
 
     return-void
 .end method

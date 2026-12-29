@@ -306,7 +306,7 @@
 
     invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz p2, :cond_1
@@ -323,12 +323,11 @@
 
     invoke-interface {p0, v0, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -1114,7 +1113,7 @@
     goto :goto_0
 
     :cond_0
-    move v0, v1
+    return v1
 
     :cond_1
     :goto_0
@@ -1132,7 +1131,7 @@
     goto :goto_1
 
     :cond_2
-    move v0, v1
+    return v1
 
     :cond_3
     :goto_1
@@ -1150,7 +1149,7 @@
     goto :goto_2
 
     :cond_4
-    move v0, v1
+    return v1
 
     :cond_5
     :goto_2
@@ -1277,7 +1276,7 @@
 
     invoke-virtual {p0, v0, v1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -1295,13 +1294,13 @@
 
     sget-object v3, Landroidx/datastore/preferences/protobuf/WireFormat$JavaType;->MESSAGE:Landroidx/datastore/preferences/protobuf/WireFormat$JavaType;
 
-    if-ne v2, v3, :cond_6
+    if-ne v2, v3, :cond_7
 
     invoke-virtual {p0, v0}, Landroidx/datastore/preferences/protobuf/FieldSet;->getField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;)Ljava/lang/Object;
 
     move-result-object v2
 
-    if-nez v2, :cond_4
+    if-nez v2, :cond_5
 
     iget-object v2, p0, Landroidx/datastore/preferences/protobuf/FieldSet;->fields:Landroidx/datastore/preferences/protobuf/SmallSortedMap;
 
@@ -1311,16 +1310,17 @@
 
     invoke-virtual {v2, v0, p1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz v1, :cond_7
+    if-eqz v1, :cond_4
 
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Landroidx/datastore/preferences/protobuf/FieldSet;->hasLazyField:Z
 
-    goto :goto_1
-
     :cond_4
-    if-eqz v1, :cond_5
+    return-void
+
+    :cond_5
+    if-eqz v1, :cond_6
 
     check-cast p1, Landroidx/datastore/preferences/protobuf/LazyField;
 
@@ -1328,7 +1328,7 @@
 
     move-result-object p1
 
-    :cond_5
+    :cond_6
     check-cast v2, Landroidx/datastore/preferences/protobuf/MessageLite;
 
     invoke-interface {v2}, Landroidx/datastore/preferences/protobuf/MessageLite;->toBuilder()Landroidx/datastore/preferences/protobuf/MessageLite$Builder;
@@ -1349,9 +1349,9 @@
 
     invoke-virtual {p0, v0, p1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
-    :cond_6
+    :cond_7
     if-nez v1, :cond_8
 
     iget-object p0, p0, Landroidx/datastore/preferences/protobuf/FieldSet;->fields:Landroidx/datastore/preferences/protobuf/SmallSortedMap;
@@ -1362,8 +1362,6 @@
 
     invoke-virtual {p0, v0, p1}, Landroidx/datastore/preferences/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :cond_7
-    :goto_1
     return-void
 
     :cond_8
@@ -1524,7 +1522,7 @@
 
     invoke-virtual {p0, p2, p3}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeGroup(ILandroidx/datastore/preferences/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -1537,7 +1535,6 @@
 
     invoke-static {p0, p1, p3}, Landroidx/datastore/preferences/protobuf/FieldSet;->writeElementNoTag(Landroidx/datastore/preferences/protobuf/CodedOutputStream;Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1559,7 +1556,7 @@
 
     packed-switch p1, :pswitch_data_0
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_0
     instance-of p1, p2, Landroidx/datastore/preferences/protobuf/Internal$EnumLite;
@@ -1574,7 +1571,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeEnumNoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     check-cast p2, Ljava/lang/Integer;
@@ -1585,7 +1582,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeEnumNoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
     check-cast p2, Ljava/lang/Long;
@@ -1596,7 +1593,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeSInt64NoTag(J)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
     check-cast p2, Ljava/lang/Integer;
@@ -1607,7 +1604,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeSInt32NoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_3
     check-cast p2, Ljava/lang/Long;
@@ -1618,7 +1615,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeSFixed64NoTag(J)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_4
     check-cast p2, Ljava/lang/Integer;
@@ -1629,7 +1626,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeSFixed32NoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_5
     check-cast p2, Ljava/lang/Integer;
@@ -1640,7 +1637,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeUInt32NoTag(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_6
     instance-of p1, p2, Landroidx/datastore/preferences/protobuf/ByteString;
@@ -1651,14 +1648,14 @@
 
     invoke-virtual {p0, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeBytesNoTag(Landroidx/datastore/preferences/protobuf/ByteString;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     check-cast p2, [B
 
     invoke-virtual {p0, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeByteArrayNoTag([B)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_7
     instance-of p1, p2, Landroidx/datastore/preferences/protobuf/ByteString;
@@ -1669,28 +1666,28 @@
 
     invoke-virtual {p0, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeBytesNoTag(Landroidx/datastore/preferences/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     check-cast p2, Ljava/lang/String;
 
     invoke-virtual {p0, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeStringNoTag(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_8
     check-cast p2, Landroidx/datastore/preferences/protobuf/MessageLite;
 
     invoke-virtual {p0, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeMessageNoTag(Landroidx/datastore/preferences/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_9
     check-cast p2, Landroidx/datastore/preferences/protobuf/MessageLite;
 
     invoke-virtual {p0, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeGroupNoTag(Landroidx/datastore/preferences/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_a
     check-cast p2, Ljava/lang/Boolean;
@@ -1701,7 +1698,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeBoolNoTag(Z)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_b
     check-cast p2, Ljava/lang/Integer;
@@ -1712,7 +1709,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeFixed32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_c
     check-cast p2, Ljava/lang/Long;
@@ -1723,7 +1720,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeFixed64NoTag(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_d
     check-cast p2, Ljava/lang/Integer;
@@ -1734,7 +1731,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeInt32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_e
     check-cast p2, Ljava/lang/Long;
@@ -1745,7 +1742,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeUInt64NoTag(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_f
     check-cast p2, Ljava/lang/Long;
@@ -1756,7 +1753,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeInt64NoTag(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_10
     check-cast p2, Ljava/lang/Float;
@@ -1767,7 +1764,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeFloatNoTag(F)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_11
     check-cast p2, Ljava/lang/Double;
@@ -1778,7 +1775,6 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeDoubleNoTag(D)V
 
-    :goto_0
     return-void
 
     :pswitch_data_0
@@ -1835,7 +1831,7 @@
 
     move-result v2
 
-    if-eqz v2, :cond_3
+    if-eqz v2, :cond_4
 
     check-cast p1, Ljava/util/List;
 
@@ -1857,7 +1853,7 @@
 
     if-eqz p0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     const/4 p0, 0x2
@@ -1889,7 +1885,7 @@
     invoke-virtual {p2, v1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeUInt32NoTag(I)V
 
     :goto_1
-    if-ge v3, v2, :cond_5
+    if-ge v3, v2, :cond_3
 
     invoke-interface {p1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -1903,7 +1899,7 @@
 
     :cond_2
     :goto_2
-    if-ge v3, v2, :cond_5
+    if-ge v3, v2, :cond_3
 
     invoke-interface {p1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -1916,9 +1912,13 @@
     goto :goto_2
 
     :cond_3
+    :goto_3
+    return-void
+
+    :cond_4
     instance-of p0, p1, Landroidx/datastore/preferences/protobuf/LazyField;
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_5
 
     check-cast p1, Landroidx/datastore/preferences/protobuf/LazyField;
 
@@ -1928,13 +1928,11 @@
 
     invoke-static {p2, v0, v1, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->writeElement(Landroidx/datastore/preferences/protobuf/CodedOutputStream;Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;ILjava/lang/Object;)V
 
-    goto :goto_3
-
-    :cond_4
-    invoke-static {p2, v0, v1, p1}, Landroidx/datastore/preferences/protobuf/FieldSet;->writeElement(Landroidx/datastore/preferences/protobuf/CodedOutputStream;Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;ILjava/lang/Object;)V
+    return-void
 
     :cond_5
-    :goto_3
+    invoke-static {p2, v0, v1, p1}, Landroidx/datastore/preferences/protobuf/FieldSet;->writeElement(Landroidx/datastore/preferences/protobuf/CodedOutputStream;Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;ILjava/lang/Object;)V
+
     return-void
 .end method
 
@@ -2018,7 +2016,7 @@
 
     invoke-virtual {p2, p1, p0}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeRawMessageSetExtension(ILandroidx/datastore/preferences/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     .line 13
     :cond_0
@@ -2036,7 +2034,7 @@
 
     invoke-virtual {p2, p1, p0}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->writeMessageSetExtension(ILandroidx/datastore/preferences/protobuf/MessageLite;)V
 
-    goto :goto_0
+    return-void
 
     .line 14
     :cond_1
@@ -2046,7 +2044,6 @@
 
     invoke-static {p0, p1, p2}, Landroidx/datastore/preferences/protobuf/FieldSet;->writeField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/CodedOutputStream;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2404,14 +2401,13 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-static {p0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2717,12 +2713,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :cond_1

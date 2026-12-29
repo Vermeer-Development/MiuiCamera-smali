@@ -49,9 +49,9 @@
 
     iput-object p3, p1, Landroidx/concurrent/futures/AbstractResolvableFuture;->listeners:Landroidx/concurrent/futures/AbstractResolvableFuture$Listener;
 
-    monitor-exit p1
-
     const/4 p0, 0x1
+
+    monitor-exit p1
 
     return p0
 
@@ -61,9 +61,9 @@
     goto :goto_0
 
     :cond_0
-    monitor-exit p1
-
     const/4 p0, 0x0
+
+    monitor-exit p1
 
     return p0
 
@@ -97,9 +97,9 @@
 
     iput-object p3, p1, Landroidx/concurrent/futures/AbstractResolvableFuture;->value:Ljava/lang/Object;
 
-    monitor-exit p1
-
     const/4 p0, 0x1
+
+    monitor-exit p1
 
     return p0
 
@@ -109,9 +109,9 @@
     goto :goto_0
 
     :cond_0
-    monitor-exit p1
-
     const/4 p0, 0x0
+
+    monitor-exit p1
 
     return p0
 
@@ -145,9 +145,9 @@
 
     iput-object p3, p1, Landroidx/concurrent/futures/AbstractResolvableFuture;->waiters:Landroidx/concurrent/futures/AbstractResolvableFuture$Waiter;
 
-    monitor-exit p1
-
     const/4 p0, 0x1
+
+    monitor-exit p1
 
     return p0
 
@@ -157,9 +157,9 @@
     goto :goto_0
 
     :cond_0
-    monitor-exit p1
-
     const/4 p0, 0x0
+
+    monitor-exit p1
 
     return p0
 

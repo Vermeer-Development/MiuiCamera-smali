@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/r;
+.implements LCf/r;
 
 
 # instance fields
@@ -50,13 +50,13 @@
 
     check-cast v6, Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment;
 
+    iget-object v0, p0, Lcom/xiaomi/idm/api/r;->a:Lcom/xiaomi/idm/api/IDMServer;
+
     iget-object v1, p0, Lcom/xiaomi/idm/api/r;->b:Ljava/lang/String;
 
     iget-object v2, p0, Lcom/xiaomi/idm/api/r;->c:Ljava/lang/String;
 
-    iget-object v0, p0, Lcom/xiaomi/idm/api/r;->a:Lcom/xiaomi/idm/api/IDMServer;
-
-    invoke-static/range {v0 .. v6}, Lcom/xiaomi/idm/api/IDMServer;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/idm/task/SendBlockTask;[BLjava/lang/String;Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment;)Lkf/A;
+    invoke-static/range {v0 .. v6}, Lcom/xiaomi/idm/api/IDMServer;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/idm/task/SendBlockTask;[BLjava/lang/String;Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment;)Lnf/x;
 
     move-result-object p0
 

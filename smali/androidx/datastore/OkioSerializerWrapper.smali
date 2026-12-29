@@ -33,13 +33,13 @@
         "Lokio/BufferedSource;",
         "source",
         "readFrom",
-        "(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;",
+        "(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;",
         "t",
         "Lokio/BufferedSink;",
         "sink",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
-        "(Ljava/lang/Object;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;",
         "Landroidx/datastore/core/Serializer;",
         "getDefaultValue",
         "()Ljava/lang/Object;",
@@ -108,13 +108,13 @@
     return-object p0
 .end method
 
-.method public readFrom(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;
+.method public readFrom(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/BufferedSource;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -126,22 +126,22 @@
 
     move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Landroidx/datastore/core/Serializer;->readFrom(Ljava/io/InputStream;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2}, Landroidx/datastore/core/Serializer;->readFrom(Ljava/io/InputStream;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;
+.method public writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
             "Lokio/BufferedSink;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -153,18 +153,18 @@
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p2, p3}, Landroidx/datastore/core/Serializer;->writeTo(Ljava/lang/Object;Ljava/io/OutputStream;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3}, Landroidx/datastore/core/Serializer;->writeTo(Ljava/lang/Object;Ljava/io/OutputStream;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

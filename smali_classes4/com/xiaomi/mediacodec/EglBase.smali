@@ -117,7 +117,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/xiaomi/mediacodec/EglBase14;-><init>(Lcom/xiaomi/mediacodec/EglBase14$Context;[I)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/xiaomi/mediacodec/EglBase10;
@@ -126,7 +126,6 @@
 
     invoke-direct {v0, p0, p1}, Lcom/xiaomi/mediacodec/EglBase10;-><init>(Lcom/xiaomi/mediacodec/EglBase10$Context;[I)V
 
-    :goto_0
     return-object v0
 .end method
 

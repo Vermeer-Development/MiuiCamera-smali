@@ -75,7 +75,9 @@
     :cond_0
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object p1

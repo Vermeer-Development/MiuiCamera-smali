@@ -35,9 +35,6 @@
             "()TK;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public abstract getNext()Lcom/google/common/cache/ReferenceEntry;
@@ -47,9 +44,6 @@
             "Lcom/google/common/cache/ReferenceEntry<",
             "TK;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 
@@ -100,9 +94,6 @@
             "Lcom/google/common/cache/LocalCache$ValueReference<",
             "TK;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 

@@ -91,19 +91,19 @@
 .method public final a(Landroid/view/MotionEvent;ZZZ)V
     .locals 2
 
-    invoke-static {}, LF0/f;->c()LF0/f;
+    invoke-static {}, LH0/f;->c()LH0/f;
 
     move-result-object v0
 
-    iget v0, v0, LF0/f;->b:I
+    iget v0, v0, LH0/f;->b:I
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v1
 
@@ -181,7 +181,7 @@
 
     if-eq p1, p2, :cond_5
 
-    return-void
+    goto :goto_4
 
     :cond_5
     if-eqz p4, :cond_9
@@ -241,7 +241,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->d:I
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_9
     :goto_3
@@ -252,12 +252,13 @@
     :cond_a
     if-nez p2, :cond_b
 
+    :goto_4
     return-void
 
     :cond_b
     iput v0, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->d:I
 
-    :goto_4
+    :goto_5
     return-void
 .end method
 
@@ -320,43 +321,43 @@
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->restore()V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->save()I
 
     iget v7, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->b:F
 
-    iget v0, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->f:I
+    iget p1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->f:I
 
-    int-to-float v0, v0
+    int-to-float p1, p1
 
-    add-float v9, v7, v0
+    add-float v9, v7, p1
 
-    iget v0, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->c:I
+    iget p1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->c:I
 
-    int-to-float v10, v0
+    int-to-float v10, p1
 
     iget-object v11, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->e:Landroid/graphics/Paint;
 
     const/4 v8, 0x0
 
-    move-object v6, p1
+    move-object v6, v0
 
     invoke-virtual/range {v6 .. v11}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->h:Landroid/graphics/Matrix;
+    iget-object p1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->h:Landroid/graphics/Matrix;
 
     iget v1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->b:F
 
-    invoke-virtual {v0, v1, v2}, Landroid/graphics/Matrix;->setTranslate(FF)V
+    invoke-virtual {p1, v1, v2}, Landroid/graphics/Matrix;->setTranslate(FF)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->g:Landroid/graphics/LinearGradient;
+    iget-object p1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->g:Landroid/graphics/LinearGradient;
 
     iget-object p0, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->h:Landroid/graphics/Matrix;
 
-    invoke-virtual {v0, p0}, Landroid/graphics/Shader;->setLocalMatrix(Landroid/graphics/Matrix;)V
+    invoke-virtual {p1, p0}, Landroid/graphics/Shader;->setLocalMatrix(Landroid/graphics/Matrix;)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->restore()V
 
     return-void
 .end method
@@ -366,25 +367,25 @@
 
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onSizeChanged(IIII)V
 
-    sget-object p3, LY/d;->c:LY/d;
+    sget-object p3, La0/d;->c:La0/d;
 
     const p4, 0x7f06008c
 
     const/4 v0, 0x1
 
-    invoke-virtual {p3, p4, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p3, p4, v0}, La0/d;->a(IZ)I
 
     move-result v6
 
-    sget-object p3, LY/d;->c:LY/d;
+    sget-object p3, La0/d;->c:La0/d;
 
     const p4, 0x7f060ac5
 
-    invoke-virtual {p3, p4, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p3, p4, v0}, La0/d;->a(IZ)I
 
     move-result v7
 
-    new-instance p3, Landroid/graphics/LinearGradient;
+    new-instance v1, Landroid/graphics/LinearGradient;
 
     int-to-float v4, p1
 
@@ -396,15 +397,13 @@
 
     const/4 v3, 0x0
 
-    move-object v1, p3
-
     invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
 
-    iput-object p3, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->g:Landroid/graphics/LinearGradient;
+    iput-object v1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->g:Landroid/graphics/LinearGradient;
 
     iget-object p1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, p3}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     new-instance p1, Landroid/graphics/Matrix;
 

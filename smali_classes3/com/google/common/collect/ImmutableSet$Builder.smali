@@ -30,9 +30,6 @@
 .field hashTable:[Ljava/lang/Object;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
@@ -235,7 +232,7 @@
     .line 9
     iget-object v0, p0, Lcom/google/common/collect/ImmutableSet$Builder;->hashTable:[Ljava/lang/Object;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     .line 10
     array-length v0, p1
@@ -243,7 +240,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_1
+    if-ge v1, v0, :cond_0
 
     aget-object v2, p1, v1
 
@@ -254,11 +251,13 @@
 
     goto :goto_0
 
-    .line 12
     :cond_0
+    return-object p0
+
+    .line 12
+    :cond_1
     invoke-super {p0, p1}, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->add([Ljava/lang/Object;)Lcom/google/common/collect/ImmutableCollection$Builder;
 
-    :cond_1
     return-object p0
 .end method
 
@@ -309,7 +308,7 @@
     .line 4
     iget-object v0, p0, Lcom/google/common/collect/ImmutableSet$Builder;->hashTable:[Ljava/lang/Object;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     .line 5
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -321,7 +320,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -332,11 +331,13 @@
 
     goto :goto_0
 
-    .line 7
     :cond_0
+    return-object p0
+
+    .line 7
+    :cond_1
     invoke-super {p0, p1}, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->addAll(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableCollection$Builder;
 
-    :cond_1
     return-object p0
 .end method
 
@@ -457,19 +458,17 @@
 
     .line 5
     :goto_1
-    new-instance v0, Lcom/google/common/collect/RegularImmutableSet;
+    new-instance v2, Lcom/google/common/collect/RegularImmutableSet;
 
     iget v4, p0, Lcom/google/common/collect/ImmutableSet$Builder;->hashCode:I
 
     iget-object v5, p0, Lcom/google/common/collect/ImmutableSet$Builder;->hashTable:[Ljava/lang/Object;
 
-    array-length v2, v5
+    array-length v0, v5
 
-    add-int/lit8 v6, v2, -0x1
+    add-int/lit8 v6, v0, -0x1
 
     iget v7, p0, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->size:I
-
-    move-object v2, v0
 
     invoke-direct/range {v2 .. v7}, Lcom/google/common/collect/RegularImmutableSet;-><init>([Ljava/lang/Object;I[Ljava/lang/Object;II)V
 
@@ -483,25 +482,25 @@
 
     invoke-static {v0, v2}, Lcom/google/common/collect/ImmutableSet;->access$100(I[Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSet;
 
-    move-result-object v0
+    move-result-object v2
 
     .line 7
-    invoke-virtual {v0}, Ljava/util/AbstractCollection;->size()I
+    invoke-virtual {v2}, Ljava/util/AbstractCollection;->size()I
 
-    move-result v2
+    move-result v0
 
-    iput v2, p0, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->size:I
+    iput v0, p0, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->size:I
 
     .line 8
     :goto_2
     iput-boolean v1, p0, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->forceCopy:Z
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     .line 9
-    iput-object v1, p0, Lcom/google/common/collect/ImmutableSet$Builder;->hashTable:[Ljava/lang/Object;
+    iput-object v0, p0, Lcom/google/common/collect/ImmutableSet$Builder;->hashTable:[Ljava/lang/Object;
 
-    return-object v0
+    return-object v2
 
     .line 10
     :cond_2
@@ -545,14 +544,14 @@
 
     iget-object v0, p0, Lcom/google/common/collect/ImmutableSet$Builder;->hashTable:[Ljava/lang/Object;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     const/4 v0, 0x0
 
     :goto_0
     iget v1, p1, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->size:I
 
-    if-ge v0, v1, :cond_1
+    if-ge v0, v1, :cond_0
 
     iget-object v1, p1, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->contents:[Ljava/lang/Object;
 
@@ -567,12 +566,14 @@
     goto :goto_0
 
     :cond_0
+    return-object p0
+
+    :cond_1
     iget-object v0, p1, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->contents:[Ljava/lang/Object;
 
     iget p1, p1, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->size:I
 
     invoke-virtual {p0, v0, p1}, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->addAll([Ljava/lang/Object;I)V
 
-    :cond_1
     return-object p0
 .end method

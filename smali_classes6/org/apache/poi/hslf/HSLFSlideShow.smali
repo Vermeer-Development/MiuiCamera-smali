@@ -397,7 +397,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -426,7 +426,6 @@
 
     iput-object v0, p0, Lorg/apache/poi/hslf/HSLFSlideShow;->currentUser:Lorg/apache/poi/hslf/record/CurrentUserAtom;
 
-    :goto_0
     return-void
 .end method
 
@@ -547,7 +546,7 @@
 
     const-string v4, ""
 
-    invoke-static {v4, v6, v3, v7}, LB3/d;->e(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
+    invoke-static {v4, v6, v3, v7}, LA2/l;->p(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
 
     goto :goto_1
 
@@ -720,7 +719,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1294,7 +1293,7 @@
     const-string p1, "Couldn\'t find the new location of the UserEditAtom that used to be at "
 
     .line 41
-    invoke-static {v3, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
